@@ -22599,6 +22599,26 @@
             <source>Add %1</source>
             <translation>%1 öğesini ekle</translation>
         </message>
+        <message>
+            <source>Learned words</source>
+            <translation>Öğrenilen sözcükler</translation>
+        </message>
+        <message>
+            <source>Clear learned words</source>
+            <translation>Öğrenilen sözcükleri temizle</translation>
+        </message>
+        <message>
+            <source>Hindi and Marathi typing puts the words you pick first. They never leave this PC</source>
+            <translation>Hintçe ve Marathi yazarken seçtiğiniz sözcükler ilk sırada gelir. Bu bilgisayardan asla çıkmazlar</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Temizlendi</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Temizle</translation>
+        </message>
     </context>
     <context>
         <name>TypingPage</name>

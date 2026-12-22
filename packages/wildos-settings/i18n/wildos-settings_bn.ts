@@ -22614,6 +22614,26 @@
             <source>Add %1</source>
             <translation>%1 যোগ করুন</translation>
         </message>
+        <message>
+            <source>Learned words</source>
+            <translation>শেখা শব্দ</translation>
+        </message>
+        <message>
+            <source>Clear learned words</source>
+            <translation>শেখা শব্দ মুছুন</translation>
+        </message>
+        <message>
+            <source>Hindi and Marathi typing puts the words you pick first. They never leave this PC</source>
+            <translation>হিন্দি ও মারাঠি টাইপিং আপনার বেছে নেওয়া শব্দ সবার আগে দেখায়। সেগুলো কখনও এই পিসির বাইরে যায় না</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>মোছা হয়েছে</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>মুছে দিন</translation>
+        </message>
     </context>
     <context>
         <name>TypingPage</name>

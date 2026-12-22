@@ -22614,6 +22614,26 @@
             <source>Add %1</source>
             <translation>Προσθήκη %1</translation>
         </message>
+        <message>
+            <source>Learned words</source>
+            <translation>Λέξεις που έμαθε</translation>
+        </message>
+        <message>
+            <source>Clear learned words</source>
+            <translation>Απαλοιφή λέξεων που έμαθε</translation>
+        </message>
+        <message>
+            <source>Hindi and Marathi typing puts the words you pick first. They never leave this PC</source>
+            <translation>Η πληκτρολόγηση σε Χίντι και Μαράθι βάζει πρώτες τις λέξεις που επιλέγετε. Δεν φεύγουν ποτέ από αυτόν τον υπολογιστή</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Έγινε απαλοιφή</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Απαλοιφή</translation>
+        </message>
     </context>
     <context>
         <name>TypingPage</name>

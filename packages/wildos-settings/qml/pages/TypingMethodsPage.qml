@@ -85,4 +85,56 @@ PageScroll {
             }
         }
     }
+
+    // Hindi and Marathi put the words someone picks first from then on.
+    ColumnLayout {
+        Layout.fillWidth: true
+        visible: Keyboard.learnsWords
+        spacing: 10
+
+        SectionTitle {
+            Layout.fillWidth: true
+            text: qsTr("Learned words")
+        }
+
+        UI.Card {
+            Layout.fillWidth: true
+
+            UI.SettingRow {
+                iconName: "delete"
+                title: qsTr("Clear learned words")
+                description: qsTr("Hindi and Marathi typing puts the words you pick first. They never leave this PC")
+
+                UI.Button {
+                    id: clearButton
+                    // Said on the button for a moment, as nothing else here shows it.
+                    property bool cleared: false
+                    property bool busy: false
+                    anchors.verticalCenter: parent.verticalCenter
+                    text: cleared ? qsTr("Cleared") : qsTr("Clear")
+                    enabled: !cleared && !busy
+                    Accessible.name: qsTr("Clear learned words")
+                    onClicked: {
+                        busy = true;
+                        Keyboard.clearLearnedWords();
+                    }
+
+                    Connections {
+                        target: Keyboard
+                        function onWordsCleared(ok) {
+                            clearButton.busy = false;
+                            clearButton.cleared = ok;
+                            clearedTimer.restart();
+                        }
+                    }
+
+                    Timer {
+                        id: clearedTimer
+                        interval: 3000
+                        onTriggered: clearButton.cleared = false
+                    }
+                }
+            }
+        }
+    }
 }

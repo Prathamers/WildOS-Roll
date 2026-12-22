@@ -1074,6 +1074,51 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
     fi
     cp "$cached"/*.deb "$WORK/repo/"
 )
+# Varnam's Fcitx 5 engine, behind Settings' Hindi and Marathi typing methods,
+# with the patch from build/patches/fcitx5-varnam: its list shows each word
+# once with the best match first, and a clicked word is typed. The engine
+# itself (libgovarnam1) is Debian's own. Cached like Calamares.
+(
+    cd "$WORK"
+    version=$(apt-cache policy fcitx5-varnam | sed -n 's/^  Candidate: //p')
+    if [ -z "$version" ] || [ "$version" = "(none)" ]; then
+        apt-get update -qq
+        version=$(apt-cache policy fcitx5-varnam | sed -n 's/^  Candidate: //p')
+    fi
+    # A rebuild by Debian alone (+b1) has the same source.
+    version=${version%+b[0-9]*}
+    stamp=$(cat "$SRC"/build/patches/fcitx5-varnam/*.patch | sha256sum | cut -c1-12)
+    cached="$REBUILDS/fcitx5-varnam/$version$(wildos_suffix fcitx5-varnam)-$stamp"
+    if [ ! -d "$cached" ]; then
+        log "Building patched fcitx5-varnam $version"
+        echo "deb-src http://deb.debian.org/debian $SUITE main" > /etc/apt/sources.list.d/wildos-src.list
+        apt-get update -qq
+        DEBIAN_FRONTEND=noninteractive apt-get build-dep -y -qq --only-source "fcitx5-varnam=$version" >/dev/null
+        rm -rf varnam-src && mkdir varnam-src && cd varnam-src
+        apt-get source -qq --only-source "fcitx5-varnam=$version" >/dev/null
+        cd fcitx5-varnam-*/
+        mkdir -p debian/patches
+        for patch in "$SRC"/build/patches/fcitx5-varnam/*.patch; do
+            cp "$patch" debian/patches/
+            basename "$patch" >> debian/patches/series
+        done
+        {
+            printf 'fcitx5-varnam (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix fcitx5-varnam)" "$SUITE"
+            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/fcitx5-varnam" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            cat debian/changelog
+        } > debian/changelog.new
+        mv debian/changelog.new debian/changelog
+        DEB_BUILD_OPTIONS="nocheck nodoc parallel=$BUILD_THREADS" dpkg-buildpackage -us -uc -b >/dev/null
+        fill="$cached.part.$BASHPID"
+        rm -rf "$fill" && mkdir -p "$fill"
+        cp ../*+wildos[0-9]*_*.deb "$fill/"
+        rm -f "$fill"/*dbgsym*
+        cd "$WORK" && rm -rf varnam-src
+        mv -T "$fill" "$cached" 2>/dev/null || rm -rf "$fill"
+    fi
+    cp "$cached"/*.deb "$WORK/repo/"
+)
 # KXmlGui, the main window framework of KDE's apps, with the patch from
 # build/patches/kxmlgui: windows with a hamburger menu start without their
 # menu bar, so every app has a slim header. Republished +wildos1 like KIO.

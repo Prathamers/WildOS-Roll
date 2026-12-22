@@ -22614,6 +22614,26 @@
             <source>Add %1</source>
             <translation>Añadir %1</translation>
         </message>
+        <message>
+            <source>Learned words</source>
+            <translation>Palabras aprendidas</translation>
+        </message>
+        <message>
+            <source>Clear learned words</source>
+            <translation>Borrar las palabras aprendidas</translation>
+        </message>
+        <message>
+            <source>Hindi and Marathi typing puts the words you pick first. They never leave this PC</source>
+            <translation>La escritura en hindi y maratí pone primero las palabras que eliges. Nunca salen de este PC</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Borrado</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Borrar</translation>
+        </message>
     </context>
     <context>
         <name>TypingPage</name>

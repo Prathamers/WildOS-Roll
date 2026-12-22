@@ -22614,6 +22614,26 @@
             <source>Add %1</source>
             <translation>Lisa %1</translation>
         </message>
+        <message>
+            <source>Learned words</source>
+            <translation>Õpitud sõnad</translation>
+        </message>
+        <message>
+            <source>Clear learned words</source>
+            <translation>Tühjenda õpitud sõnad</translation>
+        </message>
+        <message>
+            <source>Hindi and Marathi typing puts the words you pick first. They never leave this PC</source>
+            <translation>Hindi ja marathi keeles tippides on valitud sõnad esimesed. Need ei lahku kunagi sellest arvutist</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Tühjendatud</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Tühjenda</translation>
+        </message>
     </context>
     <context>
         <name>TypingPage</name>

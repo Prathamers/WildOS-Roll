@@ -543,6 +543,32 @@ bool Keyboard::methodInUse() const
     });
 }
 
+bool Keyboard::learnsWords() const
+{
+    return std::any_of(m_layouts.cbegin(), m_layouts.cend(), [](const Layout &l) {
+        const QString engine = TypingMethods::engine(l.method);
+        return TypingMethods::isPhonetic(engine) && TypingMethods::installed(engine);
+    });
+}
+
+void Keyboard::clearLearnedWords()
+{
+    // Both languages, whether or not both are in the list now. The helper
+    // leaves alone one that was never used.
+    auto process = new QProcess(this);
+    connect(process, &QProcess::finished, this, [this, process](int code, QProcess::ExitStatus status) {
+        process->deleteLater();
+        Q_EMIT wordsCleared(status == QProcess::NormalExit && code == 0);
+    });
+    connect(process, &QProcess::errorOccurred, this, [this, process](QProcess::ProcessError error) {
+        if (error == QProcess::FailedToStart) {
+            process->deleteLater();
+            Q_EMIT wordsCleared(false);
+        }
+    });
+    process->start(QStringLiteral("/usr/libexec/wildos/phonetic-forget"), {QStringLiteral("hi"), QStringLiteral("mr")});
+}
+
 void Keyboard::download()
 {
     if (m_process) {

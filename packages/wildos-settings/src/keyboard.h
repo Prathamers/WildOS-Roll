@@ -47,6 +47,8 @@ class Keyboard : public QObject
     // Some layout has a typing method, so Fcitx has the on-screen
     // keyboard's place in KWin.
     Q_PROPERTY(bool methodInUse READ methodInUse NOTIFY changed)
+    // Hindi or Marathi is in the list and ready: they learn the words picked.
+    Q_PROPERTY(bool learnsWords READ learnsWords NOTIFY methodChanged)
     Q_PROPERTY(bool downloading READ downloading NOTIFY methodChanged)
     Q_PROPERTY(QString downloadStep READ downloadStep NOTIFY methodChanged)
     Q_PROPERTY(QString downloadError READ downloadError NOTIFY methodChanged)
@@ -73,6 +75,7 @@ public:
     bool screenshotEditor() const { return m_screenshotEditor; }
     bool methodMissing() const;
     bool methodInUse() const;
+    bool learnsWords() const;
     bool downloading() const { return m_process != nullptr; }
     QString downloadStep() const { return m_step; }
     QString downloadError() const { return m_error; }
@@ -91,6 +94,9 @@ public:
     Q_INVOKABLE void addMethod(const QString &method);
     Q_INVOKABLE void removeMethod(const QString &method);
     static QString methodName(const QString &method);
+    // Forgets every word Hindi and Marathi typing learned; wordsCleared
+    // says whether it worked.
+    Q_INVOKABLE void clearLearnedWords();
     // Fetches what the typing methods in the list need.
     Q_INVOKABLE void download();
     Q_INVOKABLE void remove(int index);
@@ -112,6 +118,7 @@ Q_SIGNALS:
     void changed();
     void currentChanged();
     void methodChanged();
+    void wordsCleared(bool ok);
 
 private Q_SLOTS:
     void onLayoutChanged(uint index);

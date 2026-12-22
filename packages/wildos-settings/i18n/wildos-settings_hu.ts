@@ -22599,6 +22599,26 @@
             <source>Add %1</source>
             <translation>%1 hozzáadása</translation>
         </message>
+        <message>
+            <source>Learned words</source>
+            <translation>Megtanult szavak</translation>
+        </message>
+        <message>
+            <source>Clear learned words</source>
+            <translation>Megtanult szavak törlése</translation>
+        </message>
+        <message>
+            <source>Hindi and Marathi typing puts the words you pick first. They never leave this PC</source>
+            <translation>Hindi és maráthi gépeléskor a kiválasztott szavak kerülnek előre. Soha nem hagyják el ezt a számítógépet</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Törölve</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Törlés</translation>
+        </message>
     </context>
     <context>
         <name>TypingPage</name>

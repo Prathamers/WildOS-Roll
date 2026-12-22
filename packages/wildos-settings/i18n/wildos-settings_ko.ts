@@ -22599,6 +22599,26 @@
             <source>Add %1</source>
             <translation>%1 추가</translation>
         </message>
+        <message>
+            <source>Learned words</source>
+            <translation>학습한 단어</translation>
+        </message>
+        <message>
+            <source>Clear learned words</source>
+            <translation>학습한 단어 지우기</translation>
+        </message>
+        <message>
+            <source>Hindi and Marathi typing puts the words you pick first. They never leave this PC</source>
+            <translation>힌디어와 마라티어 입력에서는 선택한 단어가 먼저 나옵니다. 단어는 이 PC를 벗어나지 않습니다</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>지웠습니다</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>지우기</translation>
+        </message>
     </context>
     <context>
         <name>TypingPage</name>

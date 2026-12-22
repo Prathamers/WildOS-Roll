@@ -48,10 +48,11 @@ inline const QList<Method> &all()
         // Avro Phonetic, how most of Bangladesh types Bangla: a word typed
         // in English letters as it sounds.
         {"bangla-avro", "openbangla", "openbangla", "bn"},
-        // The same idea for Indian languages, through m17n's ITRANS
-        // transliteration.
-        {"hindi", "m17n_hi_itrans", "m17n", "hi"},
-        {"marathi", "m17n_mr_itrans", "m17n", "mr"},
+        // The same for Hindi and Marathi through Varnam, with Wild OS's own
+        // word lists (wildos-phonetic).
+        {"hindi", "hi", "phonetic", "hi"},
+        {"marathi", "mr", "phonetic", "mr"},
+        // Exact ITRANS spelling, with no suggestions, through m17n.
         {"tamil", "m17n_ta_itrans", "m17n", "ta"},
         {"telugu", "m17n_te_itrans", "m17n", "te"},
     };
@@ -68,15 +69,31 @@ inline const Method *find(const QString &method)
     return nullptr;
 }
 
+// Varnam's engines are named after their language alone.
+inline bool isPhonetic(const QString &engine)
+{
+    return engine == QLatin1String("hi") || engine == QLatin1String("mr");
+}
+
+// The words a person starts out with, which wildos-phonetic installs.
+inline QString startingWords(const QString &engine)
+{
+    return QStringLiteral("/usr/share/wildos/phonetic/") + engine + QStringLiteral(".learnings");
+}
+
 // The Fcitx addon an engine comes in: m17n carries a whole family.
 inline QString addonOf(const QString &engine)
 {
+    if (isPhonetic(engine)) {
+        return QStringLiteral("varnamfcitx");
+    }
     return engine.startsWith(QLatin1String("m17n_")) ? QStringLiteral("m17n") : engine;
 }
 
 inline bool installed(const QString &engine)
 {
-    return !engine.isEmpty() && QFile::exists(QStringLiteral("/usr/share/fcitx5/addon/") + addonOf(engine) + QStringLiteral(".conf"));
+    return !engine.isEmpty() && QFile::exists(QStringLiteral("/usr/share/fcitx5/addon/") + addonOf(engine) + QStringLiteral(".conf"))
+        && (!isPhonetic(engine) || QFile::exists(startingWords(engine)));
 }
 
 // Everything the download brings. Lotus comes with Fcitx's GTK 3 module,
@@ -108,30 +125,34 @@ inline QString language(const QString &method)
     return m ? QString::fromLatin1(m->language) : QString();
 }
 
-// The engine a method runs on here: Lotus, or Bamboo (what Wild OS used
-// before Lotus) on a PC that has not downloaded Lotus yet, so typing keeps
-// working until it has.
+// What Wild OS used for a method before the engine it uses now.
+inline QString olderEngine(const QString &engine)
+{
+    if (engine == QLatin1String("lotus")) {
+        return QStringLiteral("bamboo");
+    }
+    return isPhonetic(engine) ? QStringLiteral("m17n_%1_itrans").arg(engine) : QString();
+}
+
+// The engine a method runs on here, or the older one on a PC that has not
+// downloaded the new one yet, so typing keeps working until it has.
 inline QString engineInUse(const QString &method)
 {
     const QString wanted = engine(method);
     if (wanted.isEmpty() || installed(wanted)) {
         return wanted;
     }
-    if (wanted == QLatin1String("lotus") && installed(QStringLiteral("bamboo"))) {
-        return QStringLiteral("bamboo");
-    }
-    return {};
+    const QString older = olderEngine(wanted);
+    return installed(older) ? older : QString();
 }
 
 // Engines Wild OS sets up itself. Fcitx running any other one was set up by
 // the person using it, and is left alone.
 inline bool ours(const QString &engine)
 {
-    if (engine == QLatin1String("bamboo")) {
-        return true;
-    }
     for (const Method &m : all()) {
-        if (engine == QLatin1String(m.engine)) {
+        const QString current = QString::fromLatin1(m.engine);
+        if (engine == current || (!engine.isEmpty() && engine == olderEngine(current))) {
             return true;
         }
     }

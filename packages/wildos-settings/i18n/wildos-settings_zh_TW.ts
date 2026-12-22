@@ -22599,6 +22599,26 @@
             <source>Add %1</source>
             <translation>新增 %1</translation>
         </message>
+        <message>
+            <source>Learned words</source>
+            <translation>學到的字詞</translation>
+        </message>
+        <message>
+            <source>Clear learned words</source>
+            <translation>清除學到的字詞</translation>
+        </message>
+        <message>
+            <source>Hindi and Marathi typing puts the words you pick first. They never leave this PC</source>
+            <translation>輸入印地文和馬拉地文時，您選過的字詞會排在最前面。這些字詞絕不會離開這部電腦</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>已清除</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>清除</translation>
+        </message>
     </context>
     <context>
         <name>TypingPage</name>

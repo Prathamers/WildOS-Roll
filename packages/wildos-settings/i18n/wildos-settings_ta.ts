@@ -22614,6 +22614,26 @@
             <source>Add %1</source>
             <translation>%1 ஐச் சேர்</translation>
         </message>
+        <message>
+            <source>Learned words</source>
+            <translation>கற்றுக்கொண்ட சொற்கள்</translation>
+        </message>
+        <message>
+            <source>Clear learned words</source>
+            <translation>கற்றுக்கொண்ட சொற்களை அழி</translation>
+        </message>
+        <message>
+            <source>Hindi and Marathi typing puts the words you pick first. They never leave this PC</source>
+            <translation>இந்தி, மராத்தி தட்டச்சில் நீங்கள் தேர்ந்தெடுக்கும் சொற்கள் முதலில் வரும். அவை இந்தக் கணினியை விட்டு ஒருபோதும் வெளியேறாது</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>அழிக்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>அழி</translation>
+        </message>
     </context>
     <context>
         <name>TypingPage</name>

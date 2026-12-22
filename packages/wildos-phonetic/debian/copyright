@@ -1,0 +1,26 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: wildos-phonetic
+
+Files: *
+Copyright: 2026 Wild OS Developers
+License: GPL-3+
+ On Debian systems, the full text of the GNU General Public License version 3
+ can be found in /usr/share/common-licenses/GPL-3.
+
+Files: words/*
+Copyright: Wikipedia contributors
+           2020 Google LLC (Dakshina dataset)
+           Tatoeba contributors
+           OpenSubtitles contributors, Hermit Dave
+License: CC-BY-SA-4.0
+Comment: The words and how common they are were counted by Wild OS (see
+ tools/collect-words.py) in the articles of the Hindi and Marathi Wikipedias
+ of December 2026 (CC BY-SA 4.0, https://hi.wikipedia.org and
+ https://mr.wikipedia.org), Tatoeba's sentences (CC BY 2.0 FR,
+ https://tatoeba.org) and, for Hindi, FrequencyWords' subtitle word counts
+ (CC BY-SA 4.0, https://github.com/hermitdave/FrequencyWords). The spellings
+ in English letters are from the Dakshina dataset by Google (CC BY-SA 4.0,
+ https://github.com/google-research-datasets/dakshina).
+
+License: CC-BY-SA-4.0
+ The full text is at https://creativecommons.org/licenses/by-sa/4.0/legalcode

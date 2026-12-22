@@ -22614,6 +22614,26 @@
             <source>Add %1</source>
             <translation>%1ను జోడించు</translation>
         </message>
+        <message>
+            <source>Learned words</source>
+            <translation>నేర్చుకున్న పదాలు</translation>
+        </message>
+        <message>
+            <source>Clear learned words</source>
+            <translation>నేర్చుకున్న పదాలను క్లియర్ చేయి</translation>
+        </message>
+        <message>
+            <source>Hindi and Marathi typing puts the words you pick first. They never leave this PC</source>
+            <translation>హిందీ, మరాఠీ టైపింగ్‌లో మీరు ఎంచుకునే పదాలు ముందుగా వస్తాయి. అవి ఈ PC నుండి ఎప్పుడూ బయటకు వెళ్లవు</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>క్లియర్ చేయబడింది</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>క్లియర్ చేయి</translation>
+        </message>
     </context>
     <context>
         <name>TypingPage</name>

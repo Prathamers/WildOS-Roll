@@ -1,3 +1,13 @@
+wildos-settings (0.1.313) trixie; urgency=medium
+
+  * Hindi and Marathi (Time and language > Typing methods) suggest matching
+    words as you type in English letters, the way people spell them, and put
+    the ones you pick first. They work offline, and Clear learned words
+    forgets what they learned. Anyone who has either gets the new version
+    with the Download button there.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 20:40:00 +0000
+
 wildos-settings (0.1.312) trixie; urgency=medium
 
   * Locking the screen checks for updates, at most once an hour and not on

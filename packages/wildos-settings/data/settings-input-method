@@ -11,8 +11,9 @@
 #                    bamboo, what Wild OS used before, still works),
 #                    chinese (Pinyin), chewing (Zhuyin), mozc (Japanese),
 #                    hangul (Korean), openbangla (Bangla, Wild OS's own
-#                    build) or m17n (Indian languages). Exit 6 when the
-#                    download failed.
+#                    build), phonetic (Hindi and Marathi with word
+#                    suggestions) or m17n (Tamil and Telugu). Exit 6 when
+#                    the download failed.
 #   move             PCs where someone has Telex or VNI get Lotus (they
 #                    had Bamboo before) and its server for each of them.
 #                    Run by wildos-settings' postinst once its update has
@@ -85,6 +86,7 @@ install)
     mozc) packages="fcitx5 fcitx5-mozc fcitx5-frontend-gtk3" ;;
     hangul) packages="fcitx5 fcitx5-hangul fcitx5-frontend-gtk3" ;;
     openbangla) packages="fcitx5 fcitx5-openbangla fcitx5-frontend-gtk3" ;;
+    phonetic) packages="fcitx5 fcitx5-varnam wildos-phonetic fcitx5-frontend-gtk3" ;;
     m17n) packages="fcitx5 fcitx5-m17n fcitx5-frontend-gtk3" ;;
     *) echo "unknown engine: ${2:-}" >&2; exit 2 ;;
     esac
@@ -126,7 +128,7 @@ move)
     log "move: done"
     ;;
 *)
-    echo "usage: $0 install lotus|bamboo|chinese|chewing|mozc|hangul|openbangla|m17n, or $0 move" >&2
+    echo "usage: $0 install lotus|bamboo|chinese|chewing|mozc|hangul|openbangla|phonetic|m17n, or $0 move" >&2
     exit 2
     ;;
 esac

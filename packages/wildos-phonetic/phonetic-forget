@@ -1,0 +1,53 @@
+#!/usr/bin/python3
+"""Clears what Hindi or Marathi typing has learned from one person.
+
+    phonetic-forget hi|mr...
+
+Their word file goes back to the words it came with. It is changed in place
+because Fcitx may have it open.
+"""
+
+import os
+import re
+import sqlite3
+import sys
+
+BASE = "/usr/share/wildos/phonetic"
+
+languages = sys.argv[1:]
+if not languages or not all(re.fullmatch("[a-z]{2,3}", language) for language in languages):
+    sys.exit("usage: phonetic-forget hi|mr...")
+data = os.environ.get("XDG_DATA_HOME") or os.path.expanduser("~/.local/share")
+
+
+def forget(own, base):
+    db = sqlite3.connect(own, timeout=10, isolation_level=None)
+    # Freed pages would keep the words readable in the file.
+    db.execute("pragma secure_delete = on")
+    db.execute("attach ? as base", (base,))
+    db.execute("begin immediate")
+    db.execute("delete from patterns where not exists (select 1 from base.patterns b"
+               " where b.pattern = patterns.pattern and b.word_id = patterns.word_id)")
+    db.execute("delete from words where not exists"
+               " (select 1 from base.words b where b.id = words.id and b.word = words.word)")
+    db.execute("update words set learned_on = 0, weight = (select b.weight from base.words b where b.id = words.id)"
+               " where learned_on <> 0")
+    db.execute("insert into words select * from base.words b where not exists (select 1 from words w where w.id = b.id)")
+    db.execute("insert or ignore into patterns select * from base.patterns")
+    db.execute("insert into words_fts (words_fts) values ('rebuild')")
+    db.execute("commit")
+    db.execute("detach base")
+    try:
+        db.execute("vacuum")
+        db.execute("pragma wal_checkpoint(truncate)")
+    except sqlite3.OperationalError:
+        # Fcitx is reading. The words are gone from the list, and their space
+        # in the file is used again later.
+        pass
+    db.close()
+
+
+for language in languages:
+    own = os.path.join(data, "varnam", "learnings", language + ".vst.learnings")
+    if os.path.exists(own):
+        forget(own, os.path.join(os.environ.get("WILDOS_PHONETIC_DIR", BASE), language + ".learnings"))

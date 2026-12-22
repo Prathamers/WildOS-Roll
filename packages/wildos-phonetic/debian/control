@@ -1,0 +1,27 @@
+Source: wildos-phonetic
+Section: utils
+Priority: optional
+Maintainer: Wild OS Developers <dev@wildos.io>
+Build-Depends: debhelper-compat (= 13), python3, libgovarnam1
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+
+Package: wildos-phonetic
+Architecture: all
+Depends:
+ ${misc:Depends},
+# With the patch that lists each word once and types a clicked one.
+ fcitx5-varnam (>= 0.0.2-1+wildos1),
+ python3,
+# Debian's Hindi scheme is the same file and needs Varnam's exact spelling.
+Conflicts: varnam-schemes-hi
+Replaces: varnam-schemes-hi
+Provides: varnam-schemes-hi
+Description: Hindi and Marathi phonetic typing with word suggestions
+ What the Varnam typing engine needs to turn Hindi and Marathi typed in
+ English letters, as people spell them in messages, into Devanagari: how
+ each letter can be read, 60,000 words for each language with how common
+ they are, and how people spell many of them.
+ .
+ Settings downloads it with the Hindi and Marathi typing methods. Everything
+ happens on the PC, and the words someone picks stay in their own home.

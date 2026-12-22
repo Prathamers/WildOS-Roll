@@ -1,0 +1,7 @@
+wildos-phonetic (0.1.0) trixie; urgency=medium
+
+  * Hindi and Marathi typed in English letters, the way people spell them in
+    messages, with a list of matching words to pick from. Works offline, and
+    the words it learns stay on the PC.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 16:30:00 +0000

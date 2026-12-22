@@ -1,0 +1,28 @@
+#!/usr/bin/make -f
+
+LANGUAGES = hi mr
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	mkdir -p build
+	set -e; for l in $(LANGUAGES); do \
+		rm -f build/$$l.vst build/$$l.learnings; \
+		python3 -I make-scheme.py $$l build/$$l.vst; \
+		python3 -I make-words.py words/$$l.txt build/$$l.learnings; \
+	done
+
+# Types through Varnam itself, where the builder has it.
+override_dh_auto_test:
+	if ldconfig -p | grep -q libgovarnam.so.1; then python3 tests/typing_test.py build; else echo "no libgovarnam1, typing not tested"; fi
+
+override_dh_auto_install:
+	set -e; for l in $(LANGUAGES); do \
+		install -D -m 0644 build/$$l.vst debian/wildos-phonetic/usr/share/varnam/schemes/$$l.vst; \
+		install -D -m 0644 build/$$l.learnings debian/wildos-phonetic/usr/share/wildos/phonetic/$$l.learnings; \
+	done
+	install -D -m 0755 phonetic-forget debian/wildos-phonetic/usr/libexec/wildos/phonetic-forget
+
+override_dh_auto_clean:
+	rm -rf build

@@ -204,3 +204,9 @@ RUN apt-get update \
 RUN apt-get update \
     && apt-get install -y --no-install-recommends libkf6statusnotifieritem-dev \
     && rm -rf /var/lib/apt/lists/*
+
+# wildos-phonetic's tests type Hindi and Marathi through Varnam. Last, so
+# no layer above is built again.
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends libgovarnam1 \
+    && rm -rf /var/lib/apt/lists/*

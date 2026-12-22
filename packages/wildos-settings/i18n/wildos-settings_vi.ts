@@ -22599,6 +22599,26 @@
             <source>Add %1</source>
             <translation>Thêm %1</translation>
         </message>
+        <message>
+            <source>Learned words</source>
+            <translation>Từ đã học</translation>
+        </message>
+        <message>
+            <source>Clear learned words</source>
+            <translation>Xóa từ đã học</translation>
+        </message>
+        <message>
+            <source>Hindi and Marathi typing puts the words you pick first. They never leave this PC</source>
+            <translation>Khi gõ tiếng Hindi và tiếng Marathi, những từ bạn chọn sẽ hiện đầu tiên. Chúng không bao giờ rời khỏi PC này</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Đã xóa</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Xóa</translation>
+        </message>
     </context>
     <context>
         <name>TypingPage</name>

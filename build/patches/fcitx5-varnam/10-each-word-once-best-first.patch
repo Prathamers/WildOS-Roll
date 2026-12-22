@@ -1,0 +1,317 @@
+Description: Show each word once, best match first, and type a clicked word
+ The popup repeated words, put the letter-by-letter spelling of a short word
+ before the real word ("kay" gave कय before काय), and clicking a word only
+ marked it. A number typed on the second page picked from the first one, a
+ word chosen with the arrows stayed chosen after another letter was typed,
+ and every key press leaked its suggestions.
+Author: Wild OS Developers <dev@wildos.io>
+Last-Update: 2026-12-22
+--- a/src/varnam_candidate.cpp
++++ b/src/varnam_candidate.cpp
+@@ -12,7 +12,8 @@
+ 
+ void VarnamCandidateWord::select(InputContext *inputContext) const {
+   auto state = inputContext->propertyFor(engine_->factory());
+-  state->selectCandidate(index_);
++  state->commitWord(text().toStringForCommit());
++  state->updateUI();
+ }
+ 
+ VarnamCandidateList::VarnamCandidateList(VarnamEngine *engine, InputContext *ic)
+@@ -36,6 +37,7 @@
+     setPage(currentPage());
+     setCursorPositionAfterPaging(CursorPositionAfterPaging::ResetToFirst);
+   }
++  ic_->propertyFor(engine_->factory())->selectCandidate(cursorIndex());
+   ic_->updateUserInterface(UserInterfaceComponent::InputPanel);
+ }
+ 
+@@ -43,8 +45,9 @@
+   CommonCandidateList::next();
+   if (currentPage() < totalPages()) {
+     setPage(currentPage());
+-    setGlobalCursorIndex(pageSize() * currentPage() - (pageSize() - 1));
++    setGlobalCursorIndex(pageSize() * currentPage());
+   }
++  ic_->propertyFor(engine_->factory())->selectCandidate(cursorIndex());
+   ic_->updateUserInterface(UserInterfaceComponent::InputPanel);
+ }
+ 
+--- a/src/varnam_state.cpp
++++ b/src/varnam_state.cpp
+@@ -10,6 +10,7 @@
+ #include <fcitx-utils/utf8.h>
+ #include <fcitx/inputpanel.h>
+ 
++#include <algorithm>
+ #include <iterator>
+ #include <limits>
+ #include <sstream>
+@@ -20,17 +21,12 @@
+ 
+ VarnamState::VarnamState(VarnamEngine *engine, InputContext &ic)
+     : ic_(&ic), engine_(engine) {
+-  result_ = nullptr;
+   cursor = std::numeric_limits<unsigned int>::max();
+-  candidateSelected = 0;
++  candidateSelected = -1;
+   lastTypedCharIsDigit = false;
+ }
+ 
+-VarnamState::~VarnamState() {
+-  if (result_) {
+-    varray_free(result_, nullptr);
+-  }
+-}
++VarnamState::~VarnamState() = default;
+ 
+ std::string VarnamState::bufferToString() {
+   std::string str;
+@@ -61,13 +57,43 @@
+ #ifdef DEBUG_MODE
+   VARNAM_INFO() << "transliterate preedit:" << preedit;
+ #endif
+-  int rv = VARNAM_SUCCESS;
+-  rv = varnam_transliterate(engine_->getVarnamHandle(), 1,
+-                            (char *)preedit.c_str(), &result_);
+-  if (rv != VARNAM_SUCCESS) {
++  words_.clear();
++  candidateSelected = -1;
++  if (preedit.empty()) {
++    return true;
++  }
++  TransliterationResult *result = nullptr;
++  int rv = varnam_transliterate_advanced(engine_->getVarnamHandle(), 1,
++                                         preedit.data(), &result);
++  if (rv != VARNAM_SUCCESS || result == nullptr) {
+     VARNAM_WARN() << "varnam transliterate failed! err:" << rv;
+     return false;
+   }
++  // Words that are written as typed come first, then the plain spelling,
++  // then longer words. varnam_transliterate puts the plain spelling before
++  // words from the dictionary when it is short, and repeats words.
++  for (varray *list :
++       {result->ExactWords, result->GreedyTokenized, result->ExactMatches,
++        result->PatternDictionarySuggestions, result->DictionarySuggestions,
++        result->TokenizerSuggestions}) {
++    if (list == nullptr) {
++      continue;
++    }
++    for (int i = 0; i < varray_length(list); i++) {
++      auto *suggestion = static_cast<Suggestion *>(varray_get(list, i));
++      std::string word(suggestion->Word);
++      if (!word.empty() &&
++          std::find(words_.begin(), words_.end(), word) == words_.end()) {
++        words_.push_back(std::move(word));
++      }
++    }
++    varray_free(list, [](void *item) {
++      auto *suggestion = static_cast<Suggestion *>(item);
++      free(suggestion->Word);
++      free(suggestion);
++    });
++  }
++  free(result);
+   return true;
+ }
+ 
+@@ -102,7 +128,7 @@
+     if (key.sym() == FcitxKey_Delete) {
+       auto candidates = ic_->inputPanel().candidateList();
+       std::string wordToUnlearn(
+-          candidates->candidate(candidateSelected)
++          candidates->candidate(std::max(candidates->cursorIndex(), 0))
+               .text()
+               .toStringForCommit()); // TODO try unique_ptr<char[]>
+       if (wordToUnlearn.empty()) {
+@@ -280,28 +306,19 @@
+     ++cursor;
+   }
+ 
+-  if (result_) {
+-    varray_clear(result_);
+-  } else {
+-    result_ = varray_init();
+-  }
+-
+   getVarnamResult();
+   updateUI();
+   keyEvent.filterAndAccept();
+ }
+ 
+ void VarnamState::setLookupTable() {
+-  if (!result_) {
+-    return;
+-  }
+   auto candidates = std::make_unique<VarnamCandidateList>(engine_, ic_);
+   candidates->setSelectionKey(selectionKeys);
+   candidates->setCursorPositionAfterPaging(
+       CursorPositionAfterPaging::ResetToFirst);
+   candidates->setPageSize(engine_->getConfig()->pageSize.value());
+ 
+-  int count = varray_length(result_);
++  int count = words_.size();
+   char preeditAppended = 0;
+   for (int i = 0; i < count; i++) {
+     if ((candidates->pageSize() == 10) &&
+@@ -311,8 +328,7 @@
+                                               preedit_.toString().c_str(), i);
+       ++preeditAppended;
+     }
+-    vword *word = static_cast<vword *>(varray_get(result_, i));
+-    candidates->append<VarnamCandidateWord>(engine_, word->text,
++    candidates->append<VarnamCandidateWord>(engine_, words_[i].c_str(),
+                                             preeditAppended ? i + 1 : i);
+   }
+   if (!preeditAppended) {
+@@ -354,39 +370,41 @@
+ #ifdef DEBUG_MODE
+   VARNAM_INFO() << "select candidate at :" << index;
+ #endif
+-  if (!candidateList_ || candidateList_->size() <= index) {
++  if (!candidateList_ || index < 0 || candidateList_->size() <= index) {
+     return;
+   }
+-  if (index == 9) {
+-    candidateSelected = 0;
+-  } else {
+-    if (candidateList_->size() <= index) {
+-      return;
+-    }
+-    candidateSelected = index;
++  candidateSelected = index;
++}
++
++void VarnamState::commitWord(const std::string &word) {
++  bool typed = word == preedit_.toStringForCommit();
++  ic_->commitString(word);
++  if (!typed && engine_->getConfig()->shouldLearnWords.value() &&
++      !ic_->capabilityFlags().test(CapabilityFlag::PasswordOrSensitive)) {
++    std::thread learnThread(varnam_learn_word, engine_->getVarnamHandle(), word,
++                            0);
++    learnThread.detach();
+   }
++  reset();
+ }
+ 
+ void VarnamState::commitText(const FcitxKeySym &key) {
+   auto candidates = ic_->inputPanel().candidateList();
+   std::string stringToCommit;
+ 
+-  if (key == FcitxKey_Escape || key == FcitxKey_0 || candidates == nullptr ||
+-      candidates->size() <= 1 || result_ == nullptr ||
+-      varray_is_empty(result_) || lastTypedCharIsDigit) {
+-
+-    stringToCommit.assign(preedit_.toStringForCommit());
+-    candidateSelected = 0;
+-  } else if ((candidates->cursorIndex() <= 0) && !candidateSelected) {
+-    vword *first_result = static_cast<vword *>(varray_get(result_, 0));
+-    if (first_result != nullptr) {
+-      stringToCommit.assign(first_result->text);
+-      candidateSelected = 1;
+-    }
++  bool typed = key == FcitxKey_Escape || key == FcitxKey_0 ||
++               candidates == nullptr || candidates->empty() || words_.empty() ||
++               lastTypedCharIsDigit;
++  if (typed) {
++    stringToCommit = preedit_.toStringForCommit();
+   } else {
+-    stringToCommit.assign(
+-        candidates->candidate(candidateSelected).text().toStringForCommit());
++    int index =
++        candidateSelected >= 0 ? candidateSelected : candidates->cursorIndex();
++    index = std::clamp(index, 0, candidates->size() - 1);
++    stringToCommit = candidates->candidate(index).text().toStringForCommit();
++    typed = stringToCommit == preedit_.toStringForCommit();
+   }
++  std::string wordToLearn(stringToCommit);
+ 
+   if (isWordBreak(key)) {
+     stringToCommit = stringutils::concat(stringToCommit, getWordBreakChar(key));
+@@ -399,14 +417,13 @@
+ 
+   if (stringToCommit.empty() || lastTypedCharIsDigit ||
+       ic_->capabilityFlags().test(CapabilityFlag::PasswordOrSensitive) ||
+-      !engine_->getConfig()->shouldLearnWords.value() || !candidateSelected) {
++      !engine_->getConfig()->shouldLearnWords.value() || typed) {
+     reset();
+     return;
+   }
+ #ifdef DEBUG_MODE
+   VARNAM_INFO() << "learn word:" << stringToCommit;
+ #endif
+-  std::string wordToLearn(stringToCommit); // [TODO] try unique_ptr<char[]>
+   std::thread learnThread(varnam_learn_word, engine_->getVarnamHandle(),
+                           std::move(wordToLearn), 0);
+   learnThread.detach();
+@@ -420,13 +437,6 @@
+     ic_->updateUserInterface(UserInterfaceComponent::InputPanel);
+     return;
+   }
+-  if (result_ == nullptr) {
+-    return;
+-  }
+-  if (varray_length(result_) == 0x00) {
+-    return;
+-  }
+-
+   preedit_.clear();
+   preedit_.append(bufferToString(), TextFormatFlag::HighLight);
+   if (cursor > preedit_.textLength()) {
+@@ -446,13 +456,11 @@
+ 
+ void VarnamState::reset() {
+   cursor = std::numeric_limits<unsigned int>::max();
+-  candidateSelected = 0;
++  candidateSelected = -1;
+   lastTypedCharIsDigit = false;
+   buffer_.clear();
+   preedit_.clear();
+-  if (result_) {
+-    varray_clear(result_);
+-  }
++  words_.clear();
+ }
+ 
+ } // namespace fcitx
+\ No newline at end of file
+--- a/src/varnam_state.h
++++ b/src/varnam_state.h
+@@ -6,6 +6,9 @@
+ #include <fcitx/inputcontext.h>
+ #include <fcitx/text.h>
+ 
++#include <string>
++#include <vector>
++
+ extern "C" {
+ #include <libgovarnam/libgovarnam.h>
+ }
+@@ -19,7 +22,7 @@
+ private:
+   // Private Variables
+   unsigned int cursor;
+-  char candidateSelected;
++  int candidateSelected; // on the page shown, -1 for the highlighted one
+   bool lastTypedCharIsDigit;
+ 
+   InputContext *ic_;
+@@ -27,7 +30,7 @@
+   Text preedit_;
+ 
+   std::vector<char> buffer_;
+-  varray *result_;
++  std::vector<std::string> words_;
+ 
+   // Private Methods
+ 
+@@ -57,6 +60,9 @@
+   // Update Lookup table entries
+   void updateLookupTable(const PageAction &);
+ 
++  // Commit a word clicked in the Candidate List
++  void commitWord(const std::string &);
++
+   // Select Candidate from Candidate List/Lookup Table
+   void selectCandidate(int);
+ 

@@ -22599,6 +22599,26 @@
             <source>Add %1</source>
             <translation>%1 を追加</translation>
         </message>
+        <message>
+            <source>Learned words</source>
+            <translation>学習した単語</translation>
+        </message>
+        <message>
+            <source>Clear learned words</source>
+            <translation>学習した単語をクリア</translation>
+        </message>
+        <message>
+            <source>Hindi and Marathi typing puts the words you pick first. They never leave this PC</source>
+            <translation>ヒンディー語とマラーティー語の入力では、選んだ単語が最初に表示されます。単語がこの PC の外に出ることはありません</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>クリアしました</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>クリア</translation>
+        </message>
     </context>
     <context>
         <name>TypingPage</name>

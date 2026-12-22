@@ -412,6 +412,32 @@ bool setEngineMethod(const QString &engine, const QString &name)
     return writeFile(path, lines.join('\n') + '\n');
 }
 
+// Varnam keeps every word it knows in the person's own file, so Hindi and
+// Marathi typing starts from a copy of Wild OS's words. It has to be there
+// before Fcitx first opens the engine, which would make an empty one.
+void ensureWords(const QStringList &engines)
+{
+    for (const QString &engine : engines) {
+        const QString source = TypingMethods::startingWords(engine);
+        if (!TypingMethods::isPhonetic(engine) || !QFile::exists(source)) {
+            continue;
+        }
+        const QDir dir(QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + QStringLiteral("/varnam/learnings"));
+        const QString own = dir.filePath(engine + QStringLiteral(".vst.learnings"));
+        if (QFile::exists(own)) {
+            continue;
+        }
+        QDir().mkpath(dir.path());
+        const QString part = own + QStringLiteral(".part");
+        QFile::remove(part);
+        if (QFile::copy(source, part)) {
+            // What someone types is nobody else's to read.
+            QFile::setPermissions(part, QFile::ReadOwner | QFile::WriteOwner);
+            QFile::rename(part, own);
+        }
+    }
+}
+
 // Older apps that run through XWayland (Steam, Wine) find Fcitx through XIM,
 // which they look for at start-up; this reaches them from the next sign-in.
 QString xwaylandFile()
@@ -475,6 +501,7 @@ void TypingFollower::sync()
         method = method.trimmed();
     }
     const bool wanted = !enginesWanted().isEmpty();
+    ensureWords(enginesWanted());
 
     const bool fcitx = kwinRunsFcitx();
     // What was there before is only written when Wild OS hands typing to
@@ -555,8 +582,9 @@ void TypingFollower::giveBack()
 
 // The engines the list needs, in Fcitx's group beside whatever the person
 // has there, through Fcitx itself: it keeps its profile in memory and writes
-// it back when it stops, so a change to the file would be lost. Bamboo,
-// which Wild OS put there before Lotus, gives its place to Lotus.
+// it back when it stops, so a change to the file would be lost. An engine
+// Wild OS put there before it moved to another (Bamboo before Lotus) gives
+// its place to the new one.
 void TypingFollower::addEngines()
 {
     const QStringList engines = enginesWanted();
@@ -577,14 +605,18 @@ void TypingFollower::addEngines()
     const QSet<QString> available = availableEngines();
 
     bool changed = false;
-    if (engines.contains(QLatin1String("lotus")) && available.contains(QStringLiteral("lotus"))) {
+    for (const QString &engine : engines) {
+        const QString older = TypingMethods::olderEngine(engine);
+        if (older.isEmpty() || !available.contains(engine)) {
+            continue;
+        }
         for (FcitxItem &item : items) {
-            if (item.name == QLatin1String("bamboo")) {
-                item.name = QStringLiteral("lotus");
+            if (item.name == older) {
+                item.name = engine;
                 changed = true;
             }
         }
-        // Two Lotus entries if the person had added it as well.
+        // Two entries if the person had added the new one as well.
         QSet<QString> seen;
         items.erase(std::remove_if(items.begin(), items.end(),
                                    [&seen](const FcitxItem &item) {

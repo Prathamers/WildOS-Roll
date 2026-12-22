@@ -1,0 +1,42 @@
+# English words people type with their English spelling: the spelling, then
+# every way Hindi and Marathi write it. collect-words.py adds them.
+phone फोन फ़ोन
+mobile मोबाइल मोबाईल
+time टाइम टाईम
+file फाइल फ़ाइल फाईल
+online ऑनलाइन ऑनलाईन
+website वेबसाइट वेबसाईट
+number नंबर नम्बर
+photo फोटो फ़ोटो
+video वीडियो विडियो व्हिडिओ
+police पुलिस पोलीस
+office ऑफिस ऑफ़िस
+college कॉलेज
+university यूनिवर्सिटी युनिव्हर्सिटी
+hospital अस्पताल हॉस्पिटल
+hotel होटल हॉटेल
+bus बस
+train ट्रेन
+car कार
+road रोड
+market मार्केट
+company कंपनी कम्पनी
+manager मैनेजर मॅनेजर
+engineer इंजीनियर इंजिनिअर
+minister मिनिस्टर
+cricket क्रिकेट
+match मैच मॅच
+team टीम
+game गेम
+film फिल्म फ़िल्म
+music म्यूजिक म्यूज़िक म्युझिक
+internet इंटरनेट
+software सॉफ्टवेयर सॉफ़्टवेयर सॉफ्टवेअर
+facebook फेसबुक फ़ेसबुक
+google गूगल गुगल
+email ईमेल
+message मैसेज मेसेज
+class क्लास
+please प्लीज प्लीज़
+sorry सॉरी
+bank बैंक बँक
