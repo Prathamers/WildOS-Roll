@@ -703,6 +703,7 @@ class Desktop(unittest.TestCase):
             svc = system.Service.__new__(system.Service)
             svc.domain, svc.cfg = "wildos-windows", {"when_idle": "automatic"}
             svc.busy_action, svc.saving, svc.upkeep_running = None, False, False
+            svc.internet = mock.Mock(working=False)
             svc.state = {"owner_uid": 1000, "tune": "1", "kept": {"at": 1}, "file_sharing": True, "when_idle": "save"}
             svc.save_state = lambda: None
             cancelled = []

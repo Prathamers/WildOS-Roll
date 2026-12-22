@@ -13272,6 +13272,10 @@
             <source>Every update installed, with its version</source>
             <translation>Bawat update na na-install, kasama ang bersyon nito</translation>
         </message>
+        <message>
+            <source>What it can reach</source>
+            <translation>Ang naaabot nito</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -23327,41 +23331,65 @@
         </message>
     </context>
     <context>
-        <name>WindowsApps</name>
+        <name>WindowsAppPage</name>
         <message>
-            <source>Documents</source>
-            <translation>Mga Dokumento</translation>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Hindi na naka-install. Mananatili itong offline kung ii-install mo ulit.</translation>
         </message>
         <message>
-            <source>Its own folder</source>
-            <translation>Sarili nitong folder</translation>
+            <source>Runs in Windows mode</source>
+            <translation>Tumatakbo sa Windows mode</translation>
         </message>
         <message>
-            <source>Printer</source>
-            <translation>Printer</translation>
+            <source>Uninstall</source>
+            <translation>I-uninstall</translation>
         </message>
         <message>
             <source>Internet</source>
             <translation>Internet</translation>
         </message>
         <message>
-            <source>No internet</source>
-            <translation>Walang internet</translation>
+            <source>On</source>
+            <translation>Naka-on</translation>
+        </message>
+        <message>
+            <source>This also applies to %1, which is the same program.</source>
+            <translation>Nalalapat din ito sa %1, na parehong program.</translation>
+        </message>
+        <message>
+            <source>This blocks the app's own programs. Parts of Windows it uses, such as web pages inside the app, may still go online, and a program run as administrator in Windows can undo it.</source>
+            <translation>Hinaharang nito ang sariling mga program ng app. Maaaring makapag-online pa rin ang mga bahagi ng Windows na ginagamit nito, gaya ng mga web page sa loob ng app, at maaari itong i-undo ng program na pinapatakbo bilang administrator sa Windows.</translation>
+        </message>
+        <message>
+            <source>Shared by every Windows app</source>
+            <translation>Pinaghahatian ng lahat ng Windows app</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation>Mga file at folder</translation>
+        </message>
+        <message>
+            <source>Every app in Windows mode can open the folders you share, so this can't be set for one app.</source>
+            <translation>Mabubuksan ng bawat app sa Windows mode ang mga folder na ibinabahagi mo, kaya hindi ito maitatakda para sa isang app.</translation>
+        </message>
+        <message>
+            <source>Camera and microphone</source>
+            <translation>Camera at mikropono</translation>
+        </message>
+        <message>
+            <source>Chosen for all Windows apps together</source>
+            <translation>Pinipili para sa lahat ng Windows app nang sabay-sabay</translation>
+        </message>
+        <message>
+            <source>Printers</source>
+            <translation>Mga printer</translation>
         </message>
     </context>
     <context>
         <name>WindowsAppsPage</name>
         <message>
-            <source>Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.</source>
-            <translation>Tumatakbo ang mga Windows app sa sarili nilang sandbox. Naaabot lang ng bawat isa ang pinapayagan mo, at maaari mo itong baguhin anumang oras.</translation>
-        </message>
-        <message>
             <source>Windows app support</source>
             <translation>Suporta sa Windows app</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps in a sandbox. Turn off to block every Windows app.</source>
-            <translation>Pinapatakbo ang mga Windows app sa sandbox. I-off para i-block ang lahat ng Windows app.</translation>
         </message>
         <message>
             <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
@@ -23376,40 +23404,12 @@
             <translation>Naka-off</translation>
         </message>
         <message>
-            <source>Starting permissions for new apps</source>
-            <translation>Panimulang pahintulot para sa mga bagong app</translation>
-        </message>
-        <message>
-            <source>What a newly installed Windows app can reach until you change it</source>
-            <translation>Ang naaabot ng bagong na-install na Windows app hanggang baguhin mo ito</translation>
-        </message>
-        <message>
-            <source>Starting permissions</source>
-            <translation>Panimulang pahintulot</translation>
-        </message>
-        <message>
-            <source>Documents only, no internet</source>
-            <translation>Mga dokumento lang, walang internet</translation>
-        </message>
-        <message>
-            <source>Documents and internet</source>
-            <translation>Mga dokumento at internet</translation>
-        </message>
-        <message>
-            <source>Its own folder only, no internet</source>
-            <translation>Sarili nitong folder lang, walang internet</translation>
-        </message>
-        <message>
             <source>Installed Windows apps</source>
             <translation>Mga naka-install na Windows app</translation>
         </message>
         <message>
             <source>Uninstall</source>
             <translation>I-uninstall</translation>
-        </message>
-        <message>
-            <source>Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.</source>
-            <translation>Tumatakbo sa Windows mode. Para i-uninstall ito, buksan ang Windows desktop mula sa pahina ng Windows mode.</translation>
         </message>
         <message>
             <source>No Windows apps yet</source>
@@ -23454,6 +23454,34 @@
         <message>
             <source>Cancel</source>
             <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.</source>
+            <translation>Tumatakbo ang mga Windows app sa Windows mode, isang kopya ng Windows na hiwalay sa iba pang bahagi ng PC na ito. Pinaghahatian ng lahat ang mga folder at device na pinapayagan mo roon. Pumili ng app para pigilan itong mag-online.</translation>
+        </message>
+        <message>
+            <source>Opens Windows programs and installers. Apps already in Windows mode still open when this is off.</source>
+            <translation>Nagbubukas ng mga program at installer ng Windows. Bumubukas pa rin ang mga app na nasa Windows mode na kapag naka-off ito.</translation>
+        </message>
+        <message>
+            <source>What a new Windows app can reach</source>
+            <translation>Ano ang maaabot ng bagong Windows app</translation>
+        </message>
+        <message>
+            <source>The internet, and the folders and devices you share with Windows mode</source>
+            <translation>Ang internet, at ang mga folder at device na ibinabahagi mo sa Windows mode</translation>
+        </message>
+        <message>
+            <source>From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.</source>
+            <translation>Mula sa mas naunang Wild OS. Hindi na ito mabubuksan, pero itinatago ang mga file nito hanggang sa i-uninstall mo ito.</translation>
+        </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Tumatakbo sa Windows mode</translation>
+        </message>
+        <message>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Hindi na naka-install. Mananatili itong offline kung ii-install mo ulit.</translation>
         </message>
     </context>
     <context>
@@ -23638,6 +23666,50 @@
         <message>
             <source>The details couldn't be read.</source>
             <translation>Hindi nabasa ang mga detalye.</translation>
+        </message>
+        <message>
+            <source>No internet</source>
+            <translation>Walang internet</translation>
+        </message>
+        <message>
+            <source>Blocked by the firewall inside Windows.</source>
+            <translation>Hinarang ng firewall sa loob ng Windows.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Sinusuri</translation>
+        </message>
+        <message>
+            <source>Waiting for Windows to confirm the change.</source>
+            <translation>Hinihintay na kumpirmahin ng Windows ang pagbabago.</translation>
+        </message>
+        <message>
+            <source>Not blocked</source>
+            <translation>Hindi naka-block</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The block is made when it starts, before the app opens.</source>
+            <translation>Hindi tumatakbo ang Windows. Gagawin ang pag-block kapag nagsimula ito, bago bumukas ang app.</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The app can go online again once it starts.</source>
+            <translation>Hindi tumatakbo ang Windows. Makakapag-online ulit ang app kapag nagsimula ito.</translation>
+        </message>
+        <message>
+            <source>Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs.</source>
+            <translation>Hindi pa inaalis ng Windows ang pag-block. Patuloy na sumusubok ang Wild OS habang tumatakbo ang Windows.</translation>
+        </message>
+        <message>
+            <source>Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.</source>
+            <translation>Hindi kinumpirma ng Windows ang pag-block, kaya maaaring makapag-online pa rin ang app na ito. Patuloy na sumusubok ang Wild OS habang tumatakbo ang Windows.</translation>
+        </message>
+        <message>
+            <source>The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.</source>
+            <translation>Naka-off ang firewall sa loob ng Windows, kaya makakapag-online pa rin ang app na ito. I-on ito sa Windows desktop.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>May nagkamali. Walang binago.</translation>
         </message>
     </context>
     <context>

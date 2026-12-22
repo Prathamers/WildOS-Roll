@@ -13304,6 +13304,10 @@
             <source>Every update installed, with its version</source>
             <translation>كل تحديث مثبّت مع إصداره</translation>
         </message>
+        <message>
+            <source>What it can reach</source>
+            <translation>ما يمكنه الوصول إليه</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -23391,41 +23395,65 @@
         </message>
     </context>
     <context>
-        <name>WindowsApps</name>
+        <name>WindowsAppPage</name>
         <message>
-            <source>Documents</source>
-            <translation>المستندات</translation>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>لم يعد مثبتًا. سيبقى غير متصل إذا ثبّته مرة أخرى.</translation>
         </message>
         <message>
-            <source>Its own folder</source>
-            <translation>مجلده الخاص</translation>
+            <source>Runs in Windows mode</source>
+            <translation>يعمل في وضع Windows</translation>
         </message>
         <message>
-            <source>Printer</source>
-            <translation>طابعة</translation>
+            <source>Uninstall</source>
+            <translation>إلغاء التثبيت</translation>
         </message>
         <message>
             <source>Internet</source>
             <translation>الإنترنت</translation>
         </message>
         <message>
-            <source>No internet</source>
-            <translation>لا يوجد إنترنت</translation>
+            <source>On</source>
+            <translation>تشغيل</translation>
+        </message>
+        <message>
+            <source>This also applies to %1, which is the same program.</source>
+            <translation>ينطبق هذا أيضًا على %1، لأنه البرنامج نفسه.</translation>
+        </message>
+        <message>
+            <source>This blocks the app's own programs. Parts of Windows it uses, such as web pages inside the app, may still go online, and a program run as administrator in Windows can undo it.</source>
+            <translation>يحظر هذا برامج التطبيق نفسه. قد تظل أجزاء Windows التي يستخدمها، مثل صفحات الويب داخل التطبيق، قادرة على الاتصال بالإنترنت، ويمكن لبرنامج يعمل كمسؤول في Windows إلغاء الحظر.</translation>
+        </message>
+        <message>
+            <source>Shared by every Windows app</source>
+            <translation>مشترك بين كل تطبيقات Windows</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation>الملفات والمجلدات</translation>
+        </message>
+        <message>
+            <source>Every app in Windows mode can open the folders you share, so this can't be set for one app.</source>
+            <translation>يمكن لكل تطبيق في وضع Windows فتح المجلدات التي تشاركها، لذلك لا يمكن ضبط هذا لتطبيق واحد.</translation>
+        </message>
+        <message>
+            <source>Camera and microphone</source>
+            <translation>الكاميرا والميكروفون</translation>
+        </message>
+        <message>
+            <source>Chosen for all Windows apps together</source>
+            <translation>يُحدَّد لكل تطبيقات Windows معًا</translation>
+        </message>
+        <message>
+            <source>Printers</source>
+            <translation>الطابعات</translation>
         </message>
     </context>
     <context>
         <name>WindowsAppsPage</name>
         <message>
-            <source>Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.</source>
-            <translation>تعمل تطبيقات Windows في وضع حماية خاص بها. لا يصل كل تطبيق إلا إلى ما تسمح به، ويمكنك تغيير ذلك في أي وقت.</translation>
-        </message>
-        <message>
             <source>Windows app support</source>
             <translation>دعم تطبيقات Windows</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps in a sandbox. Turn off to block every Windows app.</source>
-            <translation>يشغّل تطبيقات Windows في وضع حماية. أوقفه لحظر كل تطبيقات Windows.</translation>
         </message>
         <message>
             <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
@@ -23440,40 +23468,12 @@
             <translation>إيقاف</translation>
         </message>
         <message>
-            <source>Starting permissions for new apps</source>
-            <translation>أذونات البدء للتطبيقات الجديدة</translation>
-        </message>
-        <message>
-            <source>What a newly installed Windows app can reach until you change it</source>
-            <translation>ما يمكن لتطبيق Windows مثبّت حديثًا الوصول إليه إلى أن تغيّره</translation>
-        </message>
-        <message>
-            <source>Starting permissions</source>
-            <translation>أذونات البدء</translation>
-        </message>
-        <message>
-            <source>Documents only, no internet</source>
-            <translation>المستندات فقط، دون إنترنت</translation>
-        </message>
-        <message>
-            <source>Documents and internet</source>
-            <translation>المستندات والإنترنت</translation>
-        </message>
-        <message>
-            <source>Its own folder only, no internet</source>
-            <translation>مجلده الخاص فقط، دون إنترنت</translation>
-        </message>
-        <message>
             <source>Installed Windows apps</source>
             <translation>تطبيقات Windows المثبّتة</translation>
         </message>
         <message>
             <source>Uninstall</source>
             <translation>إلغاء التثبيت</translation>
-        </message>
-        <message>
-            <source>Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.</source>
-            <translation>يعمل في وضع Windows. لإلغاء تثبيته، افتح سطح مكتب Windows من صفحة وضع Windows.</translation>
         </message>
         <message>
             <source>No Windows apps yet</source>
@@ -23518,6 +23518,34 @@
         <message>
             <source>Cancel</source>
             <translation>إلغاء الأمر</translation>
+        </message>
+        <message>
+            <source>Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.</source>
+            <translation>تعمل تطبيقات Windows في وضع Windows، وهو نسخة من Windows مفصولة عن بقية هذا الكمبيوتر. تتشارك جميعها المجلدات والأجهزة التي تسمح بها هناك. اختر تطبيقًا لمنعه من الاتصال بالإنترنت.</translation>
+        </message>
+        <message>
+            <source>Opens Windows programs and installers. Apps already in Windows mode still open when this is off.</source>
+            <translation>يفتح برامج Windows وبرامج التثبيت. تظل التطبيقات الموجودة بالفعل في وضع Windows تفتح عند إيقاف هذا.</translation>
+        </message>
+        <message>
+            <source>What a new Windows app can reach</source>
+            <translation>ما يمكن لتطبيق Windows جديد الوصول إليه</translation>
+        </message>
+        <message>
+            <source>The internet, and the folders and devices you share with Windows mode</source>
+            <translation>الإنترنت، والمجلدات والأجهزة التي تشاركها مع وضع Windows</translation>
+        </message>
+        <message>
+            <source>From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.</source>
+            <translation>من إصدار سابق من Wild OS. لم يعد من الممكن فتحه، ولكن يتم الاحتفاظ بملفاته حتى تلغي تثبيته.</translation>
+        </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>يعمل في وضع Windows</translation>
+        </message>
+        <message>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>لم يعد مثبتًا. سيبقى غير متصل إذا ثبّته مرة أخرى.</translation>
         </message>
     </context>
     <context>
@@ -23706,6 +23734,50 @@
         <message>
             <source>The details couldn't be read.</source>
             <translation>تعذرت قراءة التفاصيل.</translation>
+        </message>
+        <message>
+            <source>No internet</source>
+            <translation>لا يوجد إنترنت</translation>
+        </message>
+        <message>
+            <source>Blocked by the firewall inside Windows.</source>
+            <translation>محظور بواسطة جدار الحماية داخل Windows.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>جارٍ الفحص</translation>
+        </message>
+        <message>
+            <source>Waiting for Windows to confirm the change.</source>
+            <translation>في انتظار أن يؤكد Windows التغيير.</translation>
+        </message>
+        <message>
+            <source>Not blocked</source>
+            <translation>غير محظور</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The block is made when it starts, before the app opens.</source>
+            <translation>Windows لا يعمل. يُطبَّق الحظر عند بدء تشغيله، قبل فتح التطبيق.</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The app can go online again once it starts.</source>
+            <translation>Windows لا يعمل. يمكن للتطبيق الاتصال بالإنترنت مجددًا بعد بدء تشغيله.</translation>
+        </message>
+        <message>
+            <source>Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs.</source>
+            <translation>لم يُزِل Windows الحظر بعد. يواصل Wild OS المحاولة أثناء عمل Windows.</translation>
+        </message>
+        <message>
+            <source>Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.</source>
+            <translation>لم يؤكد Windows الحظر، لذلك قد يظل هذا التطبيق قادرًا على الاتصال بالإنترنت. يواصل Wild OS المحاولة أثناء عمل Windows.</translation>
+        </message>
+        <message>
+            <source>The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.</source>
+            <translation>جدار الحماية داخل Windows متوقف، لذلك لا يزال بإمكان هذا التطبيق الاتصال بالإنترنت. شغّله من سطح مكتب Windows.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>حدث خطأ. لم يتغير شيء.</translation>
         </message>
     </context>
     <context>

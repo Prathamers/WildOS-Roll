@@ -13280,6 +13280,10 @@
             <source>Every update installed, with its version</source>
             <translation>Fiecare actualizare instalată, cu versiunea sa</translation>
         </message>
+        <message>
+            <source>What it can reach</source>
+            <translation>La ce poate ajunge</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -23343,41 +23347,65 @@
         </message>
     </context>
     <context>
-        <name>WindowsApps</name>
+        <name>WindowsAppPage</name>
         <message>
-            <source>Documents</source>
-            <translation>Documente</translation>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Nu mai este instalată. Rămâne offline dacă o instalați din nou.</translation>
         </message>
         <message>
-            <source>Its own folder</source>
-            <translation>Propriul folder</translation>
+            <source>Runs in Windows mode</source>
+            <translation>Rulează în modul Windows</translation>
         </message>
         <message>
-            <source>Printer</source>
-            <translation>Imprimantă</translation>
+            <source>Uninstall</source>
+            <translation>Dezinstalare</translation>
         </message>
         <message>
             <source>Internet</source>
             <translation>Internet</translation>
         </message>
         <message>
-            <source>No internet</source>
-            <translation>Fără internet</translation>
+            <source>On</source>
+            <translation>Activat</translation>
+        </message>
+        <message>
+            <source>This also applies to %1, which is the same program.</source>
+            <translation>Se aplică și pentru %1, care este același program.</translation>
+        </message>
+        <message>
+            <source>This blocks the app's own programs. Parts of Windows it uses, such as web pages inside the app, may still go online, and a program run as administrator in Windows can undo it.</source>
+            <translation>Aceasta blochează programele proprii ale aplicației. Componentele Windows pe care le folosește, cum ar fi paginile web din aplicație, se pot conecta în continuare, iar un program rulat ca administrator în Windows poate anula blocarea.</translation>
+        </message>
+        <message>
+            <source>Shared by every Windows app</source>
+            <translation>Partajate de toate aplicațiile Windows</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation>Fișiere și foldere</translation>
+        </message>
+        <message>
+            <source>Every app in Windows mode can open the folders you share, so this can't be set for one app.</source>
+            <translation>Orice aplicație din modul Windows poate deschide folderele partajate, deci acest lucru nu se poate seta pentru o singură aplicație.</translation>
+        </message>
+        <message>
+            <source>Camera and microphone</source>
+            <translation>Cameră și microfon</translation>
+        </message>
+        <message>
+            <source>Chosen for all Windows apps together</source>
+            <translation>Se alege pentru toate aplicațiile Windows împreună</translation>
+        </message>
+        <message>
+            <source>Printers</source>
+            <translation>Imprimante</translation>
         </message>
     </context>
     <context>
         <name>WindowsAppsPage</name>
         <message>
-            <source>Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.</source>
-            <translation>Aplicațiile Windows rulează în propriul sandbox. Fiecare ajunge doar la ce permiteți, iar puteți schimba asta oricând.</translation>
-        </message>
-        <message>
             <source>Windows app support</source>
             <translation>Suport pentru aplicații Windows</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps in a sandbox. Turn off to block every Windows app.</source>
-            <translation>Rulează aplicațiile Windows într-un sandbox. Dezactivați pentru a bloca toate aplicațiile Windows.</translation>
         </message>
         <message>
             <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
@@ -23392,40 +23420,12 @@
             <translation>Dezactivat</translation>
         </message>
         <message>
-            <source>Starting permissions for new apps</source>
-            <translation>Permisiuni inițiale pentru aplicațiile noi</translation>
-        </message>
-        <message>
-            <source>What a newly installed Windows app can reach until you change it</source>
-            <translation>Ce poate accesa o aplicație Windows nou instalată până o schimbați</translation>
-        </message>
-        <message>
-            <source>Starting permissions</source>
-            <translation>Permisiuni inițiale</translation>
-        </message>
-        <message>
-            <source>Documents only, no internet</source>
-            <translation>Doar documente, fără internet</translation>
-        </message>
-        <message>
-            <source>Documents and internet</source>
-            <translation>Documente și internet</translation>
-        </message>
-        <message>
-            <source>Its own folder only, no internet</source>
-            <translation>Doar propriul folder, fără internet</translation>
-        </message>
-        <message>
             <source>Installed Windows apps</source>
             <translation>Aplicații Windows instalate</translation>
         </message>
         <message>
             <source>Uninstall</source>
             <translation>Dezinstalare</translation>
-        </message>
-        <message>
-            <source>Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.</source>
-            <translation>Rulează în modul Windows. Pentru a o dezinstala, deschideți desktopul Windows din pagina Mod Windows.</translation>
         </message>
         <message>
             <source>No Windows apps yet</source>
@@ -23470,6 +23470,34 @@
         <message>
             <source>Cancel</source>
             <translation>Anulare</translation>
+        </message>
+        <message>
+            <source>Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.</source>
+            <translation>Aplicațiile Windows rulează în modul Windows, o copie de Windows separată de restul acestui PC. Toate folosesc în comun folderele și dispozitivele permise acolo. Alegeți o aplicație pentru a-i opri accesul la internet.</translation>
+        </message>
+        <message>
+            <source>Opens Windows programs and installers. Apps already in Windows mode still open when this is off.</source>
+            <translation>Deschide programe și programe de instalare Windows. Aplicațiile aflate deja în modul Windows se deschid și când această opțiune este dezactivată.</translation>
+        </message>
+        <message>
+            <source>What a new Windows app can reach</source>
+            <translation>La ce are acces o aplicație Windows nouă</translation>
+        </message>
+        <message>
+            <source>The internet, and the folders and devices you share with Windows mode</source>
+            <translation>Internetul, precum și folderele și dispozitivele partajate cu modul Windows</translation>
+        </message>
+        <message>
+            <source>From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.</source>
+            <translation>Dintr-o versiune anterioară de Wild OS. Nu se mai poate deschide, dar fișierele ei sunt păstrate până la dezinstalare.</translation>
+        </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Rulează în modul Windows</translation>
+        </message>
+        <message>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Nu mai este instalată. Rămâne offline dacă o instalați din nou.</translation>
         </message>
     </context>
     <context>
@@ -23655,6 +23683,50 @@
         <message>
             <source>The details couldn't be read.</source>
             <translation>Detaliile nu au putut fi citite.</translation>
+        </message>
+        <message>
+            <source>No internet</source>
+            <translation>Fără internet</translation>
+        </message>
+        <message>
+            <source>Blocked by the firewall inside Windows.</source>
+            <translation>Blocată de firewallul din Windows.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Se verifică</translation>
+        </message>
+        <message>
+            <source>Waiting for Windows to confirm the change.</source>
+            <translation>Se așteaptă ca Windows să confirme modificarea.</translation>
+        </message>
+        <message>
+            <source>Not blocked</source>
+            <translation>Neblocată</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The block is made when it starts, before the app opens.</source>
+            <translation>Windows nu rulează. Blocarea se aplică la pornirea lui, înainte ca aplicația să se deschidă.</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The app can go online again once it starts.</source>
+            <translation>Windows nu rulează. Aplicația se va putea conecta din nou după pornirea lui.</translation>
+        </message>
+        <message>
+            <source>Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows nu a eliminat încă blocarea. Wild OS încearcă în continuare cât timp rulează Windows.</translation>
+        </message>
+        <message>
+            <source>Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows nu a confirmat blocarea, deci această aplicație s-ar putea conecta în continuare. Wild OS încearcă în continuare cât timp rulează Windows.</translation>
+        </message>
+        <message>
+            <source>The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.</source>
+            <translation>Firewallul din Windows este dezactivat, deci această aplicație se poate conecta în continuare. Activați-l pe desktopul Windows.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Ceva nu a mers bine. Nu s-a modificat nimic.</translation>
         </message>
     </context>
     <context>

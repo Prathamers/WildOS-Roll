@@ -13264,6 +13264,10 @@
             <source>Every update installed, with its version</source>
             <translation>Minden telepített frissítés a verziójával</translation>
         </message>
+        <message>
+            <source>What it can reach</source>
+            <translation>Mit érhet el</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -23311,41 +23315,65 @@
         </message>
     </context>
     <context>
-        <name>WindowsApps</name>
+        <name>WindowsAppPage</name>
         <message>
-            <source>Documents</source>
-            <translation>Dokumentumok</translation>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Már nincs telepítve. Ha újra telepíti, offline marad.</translation>
         </message>
         <message>
-            <source>Its own folder</source>
-            <translation>Saját mappa</translation>
+            <source>Runs in Windows mode</source>
+            <translation>Windows-módban fut</translation>
         </message>
         <message>
-            <source>Printer</source>
-            <translation>Nyomtató</translation>
+            <source>Uninstall</source>
+            <translation>Eltávolítás</translation>
         </message>
         <message>
             <source>Internet</source>
             <translation>Internet</translation>
         </message>
         <message>
-            <source>No internet</source>
-            <translation>Nincs internet</translation>
+            <source>On</source>
+            <translation>Be</translation>
+        </message>
+        <message>
+            <source>This also applies to %1, which is the same program.</source>
+            <translation>Ez a következőre is vonatkozik, mert ugyanaz a program: %1.</translation>
+        </message>
+        <message>
+            <source>This blocks the app's own programs. Parts of Windows it uses, such as web pages inside the app, may still go online, and a program run as administrator in Windows can undo it.</source>
+            <translation>Ez az alkalmazás saját programjait tiltja le. A Windows általa használt részei, például az alkalmazáson belüli weblapok, továbbra is csatlakozhatnak, és egy rendszergazdaként futtatott program a Windowsban visszavonhatja a tiltást.</translation>
+        </message>
+        <message>
+            <source>Shared by every Windows app</source>
+            <translation>Minden Windows-alkalmazás közösen használja</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation>Fájlok és mappák</translation>
+        </message>
+        <message>
+            <source>Every app in Windows mode can open the folders you share, so this can't be set for one app.</source>
+            <translation>A Windows-módban lévő összes alkalmazás megnyithatja a megosztott mappákat, ezért ez nem állítható be egyetlen alkalmazáshoz.</translation>
+        </message>
+        <message>
+            <source>Camera and microphone</source>
+            <translation>Kamera és mikrofon</translation>
+        </message>
+        <message>
+            <source>Chosen for all Windows apps together</source>
+            <translation>Az összes Windows-alkalmazásra együtt választható ki</translation>
+        </message>
+        <message>
+            <source>Printers</source>
+            <translation>Nyomtatók</translation>
         </message>
     </context>
     <context>
         <name>WindowsAppsPage</name>
         <message>
-            <source>Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.</source>
-            <translation>A Windows-alkalmazások saját védett környezetben futnak. Mindegyik csak azt éri el, amit engedélyez, és ezt bármikor módosíthatja.</translation>
-        </message>
-        <message>
             <source>Windows app support</source>
             <translation>Windows-alkalmazások támogatása</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps in a sandbox. Turn off to block every Windows app.</source>
-            <translation>Védett környezetben futtatja a Windows-alkalmazásokat. Kapcsolja ki az összes Windows-alkalmazás letiltásához.</translation>
         </message>
         <message>
             <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
@@ -23360,40 +23388,12 @@
             <translation>Ki</translation>
         </message>
         <message>
-            <source>Starting permissions for new apps</source>
-            <translation>Kezdeti engedélyek az új alkalmazásokhoz</translation>
-        </message>
-        <message>
-            <source>What a newly installed Windows app can reach until you change it</source>
-            <translation>Amit egy újonnan telepített Windows-alkalmazás elér, amíg meg nem változtatja</translation>
-        </message>
-        <message>
-            <source>Starting permissions</source>
-            <translation>Kezdeti engedélyek</translation>
-        </message>
-        <message>
-            <source>Documents only, no internet</source>
-            <translation>Csak dokumentumok, internet nélkül</translation>
-        </message>
-        <message>
-            <source>Documents and internet</source>
-            <translation>Dokumentumok és internet</translation>
-        </message>
-        <message>
-            <source>Its own folder only, no internet</source>
-            <translation>Csak a saját mappa, internet nélkül</translation>
-        </message>
-        <message>
             <source>Installed Windows apps</source>
             <translation>Telepített Windows-alkalmazások</translation>
         </message>
         <message>
             <source>Uninstall</source>
             <translation>Eltávolítás</translation>
-        </message>
-        <message>
-            <source>Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.</source>
-            <translation>Windows-módban fut. Az eltávolításhoz nyissa meg a Windows asztalt a Windows-mód oldalról.</translation>
         </message>
         <message>
             <source>No Windows apps yet</source>
@@ -23438,6 +23438,34 @@
         <message>
             <source>Cancel</source>
             <translation>Mégse</translation>
+        </message>
+        <message>
+            <source>Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.</source>
+            <translation>A Windows-alkalmazások Windows-módban futnak, amely a Windows számítógép többi részétől elkülönített példánya. Mind közösen használják az ott engedélyezett mappákat és eszközöket. Válasszon egy alkalmazást, ha meg szeretné akadályozni, hogy csatlakozzon az internethez.</translation>
+        </message>
+        <message>
+            <source>Opens Windows programs and installers. Apps already in Windows mode still open when this is off.</source>
+            <translation>Windows-programokat és telepítőket nyit meg. A már Windows-módban lévő alkalmazások akkor is megnyílnak, ha ez ki van kapcsolva.</translation>
+        </message>
+        <message>
+            <source>What a new Windows app can reach</source>
+            <translation>Mihez férhet hozzá egy új Windows-alkalmazás</translation>
+        </message>
+        <message>
+            <source>The internet, and the folders and devices you share with Windows mode</source>
+            <translation>Az internethez, valamint a Windows-móddal megosztott mappákhoz és eszközökhöz</translation>
+        </message>
+        <message>
+            <source>From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.</source>
+            <translation>Egy korábbi Wild OS-ből származik. Már nem nyitható meg, de a fájljai megmaradnak, amíg el nem távolítja.</translation>
+        </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Windows-módban fut</translation>
+        </message>
+        <message>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Már nincs telepítve. Ha újra telepíti, offline marad.</translation>
         </message>
     </context>
     <context>
@@ -23621,6 +23649,50 @@
         <message>
             <source>The details couldn't be read.</source>
             <translation>A részleteket nem sikerült beolvasni.</translation>
+        </message>
+        <message>
+            <source>No internet</source>
+            <translation>Nincs internet</translation>
+        </message>
+        <message>
+            <source>Blocked by the firewall inside Windows.</source>
+            <translation>A Windows tűzfala letiltotta.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Ellenőrzés</translation>
+        </message>
+        <message>
+            <source>Waiting for Windows to confirm the change.</source>
+            <translation>Várakozás arra, hogy a Windows megerősítse a módosítást.</translation>
+        </message>
+        <message>
+            <source>Not blocked</source>
+            <translation>Nincs letiltva</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The block is made when it starts, before the app opens.</source>
+            <translation>A Windows nem fut. A tiltás az indulásakor jön létre, mielőtt az alkalmazás megnyílik.</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The app can go online again once it starts.</source>
+            <translation>A Windows nem fut. Az alkalmazás az indulása után újra csatlakozhat.</translation>
+        </message>
+        <message>
+            <source>Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs.</source>
+            <translation>A Windows még nem oldotta fel a tiltást. A Wild OS tovább próbálkozik, amíg a Windows fut.</translation>
+        </message>
+        <message>
+            <source>Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.</source>
+            <translation>A Windows nem erősítette meg a tiltást, ezért ez az alkalmazás továbbra is csatlakozhat az internethez. A Wild OS tovább próbálkozik, amíg a Windows fut.</translation>
+        </message>
+        <message>
+            <source>The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.</source>
+            <translation>A Windows tűzfala ki van kapcsolva, ezért ez az alkalmazás továbbra is csatlakozhat az internethez. Kapcsolja be a Windows asztalán.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Hiba történt. Semmi nem változott.</translation>
         </message>
     </context>
     <context>

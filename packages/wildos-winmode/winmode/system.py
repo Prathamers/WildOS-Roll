@@ -24,7 +24,7 @@ import time
 from gi.repository import Gio, GLib
 
 from . import (activation, config, cpus, dbusutil, existing, gpu, documents, firewall, guestlink, hostinfo, lifecycle, paths,
-               problems, qga, setup, usb, virsh)
+               problems, qga, reach, setup, usb, virsh)
 
 XML = """
 <node>
@@ -75,6 +75,10 @@ XML = """
     <method name="SetOption">
       <arg name="key" type="s" direction="in"/>
       <arg name="value" type="s" direction="in"/>
+      <arg type="s" direction="out"/>
+    </method>
+    <method name="InternetAccess">
+      <arg name="apps" type="s" direction="in"/>
       <arg type="s" direction="out"/>
     </method>
     <method name="SetWarm">
@@ -435,6 +439,7 @@ class Service:
         self.bind_lock = threading.Lock()
         self.link = guestlink.GuestLink(self.guest_event, self.guest_state)
         self.usb = usb.UsbManager(self)
+        self.internet = reach.InternetAccess(self, log)
         self.export = dbusutil.Exported(bus, config.OBJECT_PATH, XML, config.HOST_INTERFACE, {
             "Status": (self.m_status, "s", False),
             "Wake": (self.m_wake, "s", True),
@@ -451,6 +456,7 @@ class Service:
             "Uninstall": (self.m_uninstall, "s", True),
             "SetTheme": (self.m_set_theme, "s", True),
             "SetOption": (self.m_set_option, "s", True),
+            "InternetAccess": (self.m_internet_access, "s", True),
             "SetWarm": (self.m_set_warm, "s", True),
             "ConnectionChanged": (self.m_connection, None, True),
             "KeepRunning": (self.m_keep_running, None, True),
@@ -828,6 +834,7 @@ class Service:
                 self.connect_guest()
             else:
                 self.link.request({"type": "windows"}, self.guest_event)
+            self.internet.slow_check()
         return True
 
     def trim_memory(self):
@@ -1224,6 +1231,8 @@ class Service:
             self.link.close()
             if st != "paused":
                 self.set_windows({})
+        if st not in ("running", "paused"):
+            self.internet.stopped()
         self.schedule_idle()
         self.follow_libvirt(st)
         if st != prev:
@@ -1297,6 +1306,7 @@ class Service:
             self.resume_activation_cleanup()
             self.guest_upkeep()
             self.check_activation()
+            self.internet.run()
         self.changed()
 
     def check_activation(self):
@@ -1468,6 +1478,7 @@ class Service:
             # An app opened from inside Windows (the Windows desktop, or a
             # program starting another) never went through wake.
             self.full_memory()
+        self.internet.windows_open([w.get("image") for w in after])
         self.schedule_idle()
         if before != after:
             self.export.emit("WindowsChanged", "(s)", json.dumps(after))
@@ -1923,6 +1934,8 @@ class Service:
         if not self.wait_rdp(30 if st != "shut off" else 240):
             raise RuntimeError("Windows isn't accepting the connection")
         stages["remote_desktop"] = round(time.monotonic() - t0, 2)
+        where[0] = "internet_access"
+        self.internet.before_app()
         if st == "shut off" and self.state.get("existing"):
             self.sign_out_console()
             stages["console_signed_out"] = round(time.monotonic() - t0, 2)
@@ -2072,6 +2085,9 @@ class Service:
             "folders": self.cfg["folders"],
             "setup": self.setup.status(),
             "activation": self.activation.status(),
+            # {id: {name, state, reason, ...}}: apps kept off the internet
+            # (reach.InternetAccess.state_of).
+            "internet": self.internet.status(),
         }
 
     def m_status(self, sender):
@@ -2390,6 +2406,10 @@ class Service:
         if self.link.connected:
             self.link.send(dict(theme, type="theme"))
         return ""
+
+    def m_internet_access(self, sender, apps_json):
+        """Keeps Windows apps off the internet, or lets them back on."""
+        return self.claim(sender) or self.internet.change(apps_json)
 
     def m_set_warm(self, sender, warm_json):
         """Which apps wild-guest keeps warm (brief 5.5a), from the agent:
@@ -2825,7 +2845,7 @@ class Service:
         """From a worker thread. Whatever Windows was doing is ended, not
         saved: it is about to be deleted."""
         deadline = time.monotonic() + 120
-        while (self.busy_action or self.saving or self.upkeep_running) and time.monotonic() < deadline:
+        while (self.busy_action or self.saving or self.upkeep_running or self.internet.working) and time.monotonic() < deadline:
             time.sleep(0.2)
         try:
             disks = [d for d in virsh.disk_files(self.domain) if d.startswith(config.STATE_DIR + os.sep)]

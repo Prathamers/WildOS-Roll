@@ -13264,6 +13264,10 @@
             <source>Every update installed, with its version</source>
             <translation>已安装的所有更新及其版本</translation>
         </message>
+        <message>
+            <source>What it can reach</source>
+            <translation>它可以访问的内容</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -23311,41 +23315,65 @@
         </message>
     </context>
     <context>
-        <name>WindowsApps</name>
+        <name>WindowsAppPage</name>
         <message>
-            <source>Documents</source>
-            <translation>文档</translation>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>已不再安装。如果重新安装，它仍会保持离线。</translation>
         </message>
         <message>
-            <source>Its own folder</source>
-            <translation>它自己的文件夹</translation>
+            <source>Runs in Windows mode</source>
+            <translation>在 Windows 模式下运行</translation>
         </message>
         <message>
-            <source>Printer</source>
-            <translation>打印机</translation>
+            <source>Uninstall</source>
+            <translation>卸载</translation>
         </message>
         <message>
             <source>Internet</source>
             <translation>互联网</translation>
         </message>
         <message>
-            <source>No internet</source>
-            <translation>无 Internet 连接</translation>
+            <source>On</source>
+            <translation>开</translation>
+        </message>
+        <message>
+            <source>This also applies to %1, which is the same program.</source>
+            <translation>这也适用于 %1，因为它们是同一个程序。</translation>
+        </message>
+        <message>
+            <source>This blocks the app's own programs. Parts of Windows it uses, such as web pages inside the app, may still go online, and a program run as administrator in Windows can undo it.</source>
+            <translation>这会阻止应用自身的程序。应用使用的 Windows 组件（例如应用内的网页）仍可能联网，并且在 Windows 中以管理员身份运行的程序可以撤销阻止。</translation>
+        </message>
+        <message>
+            <source>Shared by every Windows app</source>
+            <translation>所有 Windows 应用共用</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation>文件和文件夹</translation>
+        </message>
+        <message>
+            <source>Every app in Windows mode can open the folders you share, so this can't be set for one app.</source>
+            <translation>Windows 模式中的每个应用都能打开你共享的文件夹，因此无法针对单个应用设置。</translation>
+        </message>
+        <message>
+            <source>Camera and microphone</source>
+            <translation>相机和麦克风</translation>
+        </message>
+        <message>
+            <source>Chosen for all Windows apps together</source>
+            <translation>为所有 Windows 应用统一选择</translation>
+        </message>
+        <message>
+            <source>Printers</source>
+            <translation>打印机</translation>
         </message>
     </context>
     <context>
         <name>WindowsAppsPage</name>
         <message>
-            <source>Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.</source>
-            <translation>Windows 应用在各自的沙盒中运行。每个应用只能访问你允许的内容，你可以随时更改。</translation>
-        </message>
-        <message>
             <source>Windows app support</source>
             <translation>Windows 应用支持</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps in a sandbox. Turn off to block every Windows app.</source>
-            <translation>在沙盒中运行 Windows 应用。关闭后将阻止所有 Windows 应用。</translation>
         </message>
         <message>
             <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
@@ -23360,40 +23388,12 @@
             <translation>关</translation>
         </message>
         <message>
-            <source>Starting permissions for new apps</source>
-            <translation>新应用的初始权限</translation>
-        </message>
-        <message>
-            <source>What a newly installed Windows app can reach until you change it</source>
-            <translation>新安装的 Windows 应用在你更改之前可以访问的内容</translation>
-        </message>
-        <message>
-            <source>Starting permissions</source>
-            <translation>初始权限</translation>
-        </message>
-        <message>
-            <source>Documents only, no internet</source>
-            <translation>仅文档，无 Internet</translation>
-        </message>
-        <message>
-            <source>Documents and internet</source>
-            <translation>文档和 Internet</translation>
-        </message>
-        <message>
-            <source>Its own folder only, no internet</source>
-            <translation>仅它自己的文件夹，无 Internet</translation>
-        </message>
-        <message>
             <source>Installed Windows apps</source>
             <translation>已安装的 Windows 应用</translation>
         </message>
         <message>
             <source>Uninstall</source>
             <translation>卸载</translation>
-        </message>
-        <message>
-            <source>Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.</source>
-            <translation>在 Windows 模式中运行。要卸载它，请从“Windows 模式”页面打开 Windows 桌面。</translation>
         </message>
         <message>
             <source>No Windows apps yet</source>
@@ -23438,6 +23438,34 @@
         <message>
             <source>Cancel</source>
             <translation>取消</translation>
+        </message>
+        <message>
+            <source>Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.</source>
+            <translation>Windows 应用在 Windows 模式下运行，这是与此电脑其余部分隔开的一份 Windows。所有应用共用你在其中允许的文件夹和设备。选择一个应用可阻止它联网。</translation>
+        </message>
+        <message>
+            <source>Opens Windows programs and installers. Apps already in Windows mode still open when this is off.</source>
+            <translation>打开 Windows 程序和安装程序。关闭后，已在 Windows 模式中的应用仍可打开。</translation>
+        </message>
+        <message>
+            <source>What a new Windows app can reach</source>
+            <translation>新的 Windows 应用可以访问的内容</translation>
+        </message>
+        <message>
+            <source>The internet, and the folders and devices you share with Windows mode</source>
+            <translation>Internet，以及你与 Windows 模式共享的文件夹和设备</translation>
+        </message>
+        <message>
+            <source>From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.</source>
+            <translation>来自较早版本的 Wild OS。它已无法打开，但在你卸载之前会保留其文件。</translation>
+        </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>在 Windows 模式下运行</translation>
+        </message>
+        <message>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>已不再安装。如果重新安装，它仍会保持离线。</translation>
         </message>
     </context>
     <context>
@@ -23621,6 +23649,50 @@
         <message>
             <source>The details couldn't be read.</source>
             <translation>无法读取详细信息。</translation>
+        </message>
+        <message>
+            <source>No internet</source>
+            <translation>无 Internet 连接</translation>
+        </message>
+        <message>
+            <source>Blocked by the firewall inside Windows.</source>
+            <translation>已被 Windows 中的防火墙阻止。</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>正在检查</translation>
+        </message>
+        <message>
+            <source>Waiting for Windows to confirm the change.</source>
+            <translation>正在等待 Windows 确认更改。</translation>
+        </message>
+        <message>
+            <source>Not blocked</source>
+            <translation>未阻止</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The block is made when it starts, before the app opens.</source>
+            <translation>Windows 未运行。它启动时会在应用打开之前设置阻止。</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The app can go online again once it starts.</source>
+            <translation>Windows 未运行。它启动后，应用可以再次联网。</translation>
+        </message>
+        <message>
+            <source>Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows 尚未取消阻止。Windows 运行期间，Wild OS 会继续尝试。</translation>
+        </message>
+        <message>
+            <source>Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows 未确认阻止，因此此应用可能仍会联网。Windows 运行期间，Wild OS 会继续尝试。</translation>
+        </message>
+        <message>
+            <source>The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.</source>
+            <translation>Windows 中的防火墙已关闭，因此此应用仍可联网。请在 Windows 桌面中将其打开。</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>出现问题。未做任何更改。</translation>
         </message>
     </context>
     <context>

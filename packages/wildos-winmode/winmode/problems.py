@@ -72,6 +72,7 @@ SENTENCES = {
     "closed": "{name} closed before it opened. It may have run into a problem.",
     "cancelled": "Opening {name} was cancelled.",
     "already_running": "{name} is already running in Windows, in the background, and didn't open a window this time.",
+    "may_go_online": "{name} may still be able to go online. See Windows apps in Settings.",
     "no_result": "{name} didn't open, and Windows mode never heard why.",
     "not_started": "{name} didn't open. Try again, or restart the PC.",
 }

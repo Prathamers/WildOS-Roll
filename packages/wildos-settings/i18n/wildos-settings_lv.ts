@@ -13280,6 +13280,10 @@
             <source>Every update installed, with its version</source>
             <translation>Visi instalētie atjauninājumi ar versijām</translation>
         </message>
+        <message>
+            <source>What it can reach</source>
+            <translation>Ko tā var sasniegt</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -23343,41 +23347,65 @@
         </message>
     </context>
     <context>
-        <name>WindowsApps</name>
+        <name>WindowsAppPage</name>
         <message>
-            <source>Documents</source>
-            <translation>Dokumenti</translation>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Vairs nav instalēta. Ja to instalēsiet vēlreiz, tā paliks bezsaistē.</translation>
         </message>
         <message>
-            <source>Its own folder</source>
-            <translation>Sava mape</translation>
+            <source>Runs in Windows mode</source>
+            <translation>Darbojas Windows režīmā</translation>
         </message>
         <message>
-            <source>Printer</source>
-            <translation>Printeris</translation>
+            <source>Uninstall</source>
+            <translation>Atinstalēt</translation>
         </message>
         <message>
             <source>Internet</source>
             <translation>Internets</translation>
         </message>
         <message>
-            <source>No internet</source>
-            <translation>Nav interneta</translation>
+            <source>On</source>
+            <translation>Ieslēgts</translation>
+        </message>
+        <message>
+            <source>This also applies to %1, which is the same program.</source>
+            <translation>Tas attiecas arī uz %1, jo tā ir tā pati programma.</translation>
+        </message>
+        <message>
+            <source>This blocks the app's own programs. Parts of Windows it uses, such as web pages inside the app, may still go online, and a program run as administrator in Windows can undo it.</source>
+            <translation>Tas bloķē pašas lietotnes programmas. Windows daļas, ko tā izmanto, piemēram, tīmekļa lapas lietotnē, joprojām var piekļūt internetam, un programma, kas sistēmā Windows palaista kā administrators, var bloķēšanu atcelt.</translation>
+        </message>
+        <message>
+            <source>Shared by every Windows app</source>
+            <translation>Kopīgs visām Windows lietotnēm</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation>Faili un mapes</translation>
+        </message>
+        <message>
+            <source>Every app in Windows mode can open the folders you share, so this can't be set for one app.</source>
+            <translation>Katra lietotne Windows režīmā var atvērt kopīgotās mapes, tāpēc to nevar iestatīt vienai lietotnei.</translation>
+        </message>
+        <message>
+            <source>Camera and microphone</source>
+            <translation>Kamera un mikrofons</translation>
+        </message>
+        <message>
+            <source>Chosen for all Windows apps together</source>
+            <translation>Izvēlas visām Windows lietotnēm kopā</translation>
+        </message>
+        <message>
+            <source>Printers</source>
+            <translation>Printeri</translation>
         </message>
     </context>
     <context>
         <name>WindowsAppsPage</name>
         <message>
-            <source>Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.</source>
-            <translation>Windows lietotnes darbojas savā izolētajā vidē. Katra sasniedz tikai to, ko atļaujat, un to varat mainīt jebkurā laikā.</translation>
-        </message>
-        <message>
             <source>Windows app support</source>
             <translation>Windows lietotņu atbalsts</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps in a sandbox. Turn off to block every Windows app.</source>
-            <translation>Darbina Windows lietotnes izolētā vidē. Izslēdziet, lai bloķētu visas Windows lietotnes.</translation>
         </message>
         <message>
             <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
@@ -23392,40 +23420,12 @@
             <translation>Izslēgts</translation>
         </message>
         <message>
-            <source>Starting permissions for new apps</source>
-            <translation>Sākotnējās atļaujas jaunām lietotnēm</translation>
-        </message>
-        <message>
-            <source>What a newly installed Windows app can reach until you change it</source>
-            <translation>Ko jaunajai Windows lietotnei var sasniegt, līdz to mainīsiet</translation>
-        </message>
-        <message>
-            <source>Starting permissions</source>
-            <translation>Sākotnējās atļaujas</translation>
-        </message>
-        <message>
-            <source>Documents only, no internet</source>
-            <translation>Tikai dokumenti, bez interneta</translation>
-        </message>
-        <message>
-            <source>Documents and internet</source>
-            <translation>Dokumenti un internets</translation>
-        </message>
-        <message>
-            <source>Its own folder only, no internet</source>
-            <translation>Tikai sava mape, bez interneta</translation>
-        </message>
-        <message>
             <source>Installed Windows apps</source>
             <translation>Instalētās Windows lietotnes</translation>
         </message>
         <message>
             <source>Uninstall</source>
             <translation>Atinstalēt</translation>
-        </message>
-        <message>
-            <source>Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.</source>
-            <translation>Darbojas Windows režīmā. Lai to atinstalētu, atveriet Windows darbvirsmu lapā Windows režīms.</translation>
         </message>
         <message>
             <source>No Windows apps yet</source>
@@ -23470,6 +23470,34 @@
         <message>
             <source>Cancel</source>
             <translation>Atcelt</translation>
+        </message>
+        <message>
+            <source>Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.</source>
+            <translation>Windows lietotnes darbojas Windows režīmā, kas ir no pārējā datora nošķirta Windows kopija. Tās visas izmanto mapes un ierīces, kuras tur atļaujat. Izvēlieties lietotni, lai liegtu tai piekļuvi internetam.</translation>
+        </message>
+        <message>
+            <source>Opens Windows programs and installers. Apps already in Windows mode still open when this is off.</source>
+            <translation>Atver Windows programmas un instalētājus. Lietotnes, kas jau ir Windows režīmā, atveras arī tad, ja šis ir izslēgts.</translation>
+        </message>
+        <message>
+            <source>What a new Windows app can reach</source>
+            <translation>Kam var piekļūt jauna Windows lietotne</translation>
+        </message>
+        <message>
+            <source>The internet, and the folders and devices you share with Windows mode</source>
+            <translation>Internetam, kā arī mapēm un ierīcēm, ko kopīgojat ar Windows režīmu</translation>
+        </message>
+        <message>
+            <source>From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.</source>
+            <translation>No agrākas Wild OS versijas. To vairs nevar atvērt, bet tās faili tiek saglabāti, līdz to atinstalējat.</translation>
+        </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Darbojas Windows režīmā</translation>
+        </message>
+        <message>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Vairs nav instalēta. Ja to instalēsiet vēlreiz, tā paliks bezsaistē.</translation>
         </message>
     </context>
     <context>
@@ -23655,6 +23683,50 @@
         <message>
             <source>The details couldn't be read.</source>
             <translation>Informāciju nevarēja nolasīt.</translation>
+        </message>
+        <message>
+            <source>No internet</source>
+            <translation>Nav interneta</translation>
+        </message>
+        <message>
+            <source>Blocked by the firewall inside Windows.</source>
+            <translation>Bloķē Windows ugunsmūris.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Notiek pārbaude</translation>
+        </message>
+        <message>
+            <source>Waiting for Windows to confirm the change.</source>
+            <translation>Gaida, līdz Windows apstiprinās izmaiņas.</translation>
+        </message>
+        <message>
+            <source>Not blocked</source>
+            <translation>Nav bloķēta</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The block is made when it starts, before the app opens.</source>
+            <translation>Windows nedarbojas. Bloķēšana tiek iestatīta, kad tā startē, pirms lietotnes atvēršanas.</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The app can go online again once it starts.</source>
+            <translation>Windows nedarbojas. Kad tā startēs, lietotne atkal varēs piekļūt internetam.</translation>
+        </message>
+        <message>
+            <source>Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows vēl nav noņēmusi bloķēšanu. Wild OS turpina mēģināt, kamēr Windows darbojas.</translation>
+        </message>
+        <message>
+            <source>Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows neapstiprināja bloķēšanu, tāpēc šī lietotne, iespējams, joprojām var piekļūt internetam. Wild OS turpina mēģināt, kamēr Windows darbojas.</translation>
+        </message>
+        <message>
+            <source>The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.</source>
+            <translation>Windows ugunsmūris ir izslēgts, tāpēc šī lietotne joprojām var piekļūt internetam. Ieslēdziet to Windows darbvirsmā.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Radās kļūda. Nekas netika mainīts.</translation>
         </message>
     </context>
     <context>

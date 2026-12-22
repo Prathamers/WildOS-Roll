@@ -13272,6 +13272,10 @@
             <source>Every update installed, with its version</source>
             <translation>நிறுவப்பட்ட ஒவ்வொரு புதுப்பிப்பும், அதன் பதிப்புடன்</translation>
         </message>
+        <message>
+            <source>What it can reach</source>
+            <translation>இது எதை அணுகலாம்</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -23327,41 +23331,65 @@
         </message>
     </context>
     <context>
-        <name>WindowsApps</name>
+        <name>WindowsAppPage</name>
         <message>
-            <source>Documents</source>
-            <translation>ஆவணங்கள்</translation>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>இனி நிறுவப்பட்டில்லை. மீண்டும் நிறுவினாலும் இது ஆஃப்லைனில் இருக்கும்.</translation>
         </message>
         <message>
-            <source>Its own folder</source>
-            <translation>அதன் சொந்தக் கோப்புறை</translation>
+            <source>Runs in Windows mode</source>
+            <translation>Windows பயன்முறையில் இயங்குகிறது</translation>
         </message>
         <message>
-            <source>Printer</source>
-            <translation>அச்சுப்பொறி</translation>
+            <source>Uninstall</source>
+            <translation>நிறுவல் நீக்கு</translation>
         </message>
         <message>
             <source>Internet</source>
             <translation>இணையம்</translation>
         </message>
         <message>
-            <source>No internet</source>
-            <translation>இணையம் இல்லை</translation>
+            <source>On</source>
+            <translation>இயக்கத்தில்</translation>
+        </message>
+        <message>
+            <source>This also applies to %1, which is the same program.</source>
+            <translation>இது %1-க்கும் பொருந்தும், ஏனெனில் அது அதே நிரல்.</translation>
+        </message>
+        <message>
+            <source>This blocks the app's own programs. Parts of Windows it uses, such as web pages inside the app, may still go online, and a program run as administrator in Windows can undo it.</source>
+            <translation>இது பயன்பாட்டின் சொந்த நிரல்களைத் தடுக்கிறது. பயன்பாட்டிற்குள் உள்ள வலைப்பக்கங்கள் போன்ற, அது பயன்படுத்தும் Windows பகுதிகள் இன்னும் ஆன்லைனில் செல்லலாம், மேலும் Windows-இல் நிர்வாகியாக இயக்கப்படும் நிரல் இதை நீக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Shared by every Windows app</source>
+            <translation>எல்லா Windows பயன்பாடுகளும் பகிர்பவை</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation>கோப்புகளும் கோப்புறைகளும்</translation>
+        </message>
+        <message>
+            <source>Every app in Windows mode can open the folders you share, so this can't be set for one app.</source>
+            <translation>Windows பயன்முறையில் உள்ள ஒவ்வொரு பயன்பாடும் நீங்கள் பகிரும் கோப்புறைகளைத் திறக்கலாம், எனவே இதை ஒரு பயன்பாட்டிற்கு மட்டும் அமைக்க முடியாது.</translation>
+        </message>
+        <message>
+            <source>Camera and microphone</source>
+            <translation>கேமரா மற்றும் மைக்ரோஃபோன்</translation>
+        </message>
+        <message>
+            <source>Chosen for all Windows apps together</source>
+            <translation>எல்லா Windows பயன்பாடுகளுக்கும் ஒன்றாகத் தேர்ந்தெடுக்கப்படும்</translation>
+        </message>
+        <message>
+            <source>Printers</source>
+            <translation>அச்சுப்பொறிகள்</translation>
         </message>
     </context>
     <context>
         <name>WindowsAppsPage</name>
         <message>
-            <source>Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.</source>
-            <translation>Windows பயன்பாடுகள் தங்களுக்கே உரிய சாண்ட்பாக்ஸில் இயங்கும். ஒவ்வொன்றும் நீங்கள் அனுமதிப்பதை மட்டுமே அணுகும், அதை எப்போது வேண்டுமானாலும் மாற்றலாம்.</translation>
-        </message>
-        <message>
             <source>Windows app support</source>
             <translation>Windows பயன்பாட்டு ஆதரவு</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps in a sandbox. Turn off to block every Windows app.</source>
-            <translation>Windows பயன்பாடுகளை சாண்ட்பாக்ஸில் இயக்கும். ஒவ்வொரு Windows பயன்பாட்டையும் தடுக்க முடக்கவும்.</translation>
         </message>
         <message>
             <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
@@ -23376,40 +23404,12 @@
             <translation>முடக்கத்தில்</translation>
         </message>
         <message>
-            <source>Starting permissions for new apps</source>
-            <translation>புதிய பயன்பாடுகளுக்கான தொடக்க அனுமதிகள்</translation>
-        </message>
-        <message>
-            <source>What a newly installed Windows app can reach until you change it</source>
-            <translation>நீங்கள் மாற்றும் வரை புதிதாக நிறுவிய Windows பயன்பாடு எதை அணுகலாம்</translation>
-        </message>
-        <message>
-            <source>Starting permissions</source>
-            <translation>தொடக்க அனுமதிகள்</translation>
-        </message>
-        <message>
-            <source>Documents only, no internet</source>
-            <translation>ஆவணங்கள் மட்டும், இணையம் இல்லை</translation>
-        </message>
-        <message>
-            <source>Documents and internet</source>
-            <translation>ஆவணங்கள் மற்றும் இணையம்</translation>
-        </message>
-        <message>
-            <source>Its own folder only, no internet</source>
-            <translation>அதன் சொந்தக் கோப்புறை மட்டும், இணையம் இல்லை</translation>
-        </message>
-        <message>
             <source>Installed Windows apps</source>
             <translation>நிறுவப்பட்ட Windows பயன்பாடுகள்</translation>
         </message>
         <message>
             <source>Uninstall</source>
             <translation>நிறுவல் நீக்கு</translation>
-        </message>
-        <message>
-            <source>Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.</source>
-            <translation>Windows பயன்முறையில் இயங்குகிறது. நிறுவல் நீக்க, Windows பயன்முறைப் பக்கத்திலிருந்து Windows டெஸ்க்டாப்பைத் திறக்கவும்.</translation>
         </message>
         <message>
             <source>No Windows apps yet</source>
@@ -23454,6 +23454,34 @@
         <message>
             <source>Cancel</source>
             <translation>ரத்துசெய்</translation>
+        </message>
+        <message>
+            <source>Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.</source>
+            <translation>Windows பயன்பாடுகள் Windows பயன்முறையில் இயங்குகின்றன. இது இந்த PC-இன் மற்ற பகுதிகளிலிருந்து பிரித்து வைக்கப்பட்ட Windows நகல். நீங்கள் அங்கு அனுமதிக்கும் கோப்புறைகளையும் சாதனங்களையும் அவை அனைத்தும் பகிர்கின்றன. ஒரு பயன்பாடு ஆன்லைனில் செல்வதைத் தடுக்க அதைத் தேர்ந்தெடுக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Opens Windows programs and installers. Apps already in Windows mode still open when this is off.</source>
+            <translation>Windows நிரல்களையும் நிறுவிகளையும் திறக்கும். இது முடக்கப்பட்டிருந்தாலும் Windows பயன்முறையில் ஏற்கனவே உள்ள பயன்பாடுகள் திறக்கும்.</translation>
+        </message>
+        <message>
+            <source>What a new Windows app can reach</source>
+            <translation>புதிய Windows பயன்பாடு அணுகக்கூடியவை</translation>
+        </message>
+        <message>
+            <source>The internet, and the folders and devices you share with Windows mode</source>
+            <translation>இணையம், மற்றும் Windows பயன்முறையுடன் நீங்கள் பகிரும் கோப்புறைகள், சாதனங்கள்</translation>
+        </message>
+        <message>
+            <source>From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.</source>
+            <translation>முந்தைய Wild OS-இலிருந்து வந்தது. இதை இனி திறக்க முடியாது, ஆனால் நீங்கள் நிறுவல் நீக்கும் வரை அதன் கோப்புகள் வைக்கப்படும்.</translation>
+        </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Windows பயன்முறையில் இயங்குகிறது</translation>
+        </message>
+        <message>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>இனி நிறுவப்பட்டில்லை. மீண்டும் நிறுவினாலும் இது ஆஃப்லைனில் இருக்கும்.</translation>
         </message>
     </context>
     <context>
@@ -23638,6 +23666,50 @@
         <message>
             <source>The details couldn't be read.</source>
             <translation>விவரங்களைப் படிக்க முடியவில்லை.</translation>
+        </message>
+        <message>
+            <source>No internet</source>
+            <translation>இணையம் இல்லை</translation>
+        </message>
+        <message>
+            <source>Blocked by the firewall inside Windows.</source>
+            <translation>Windows-இல் உள்ள ஃபயர்வால் தடுத்துள்ளது.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>சரிபார்க்கிறது</translation>
+        </message>
+        <message>
+            <source>Waiting for Windows to confirm the change.</source>
+            <translation>Windows மாற்றத்தை உறுதிப்படுத்த காத்திருக்கிறது.</translation>
+        </message>
+        <message>
+            <source>Not blocked</source>
+            <translation>தடுக்கப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The block is made when it starts, before the app opens.</source>
+            <translation>Windows இயங்கவில்லை. அது தொடங்கும்போது, பயன்பாடு திறக்கும் முன் தடை அமைக்கப்படும்.</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The app can go online again once it starts.</source>
+            <translation>Windows இயங்கவில்லை. அது தொடங்கியதும் பயன்பாடு மீண்டும் ஆன்லைனில் செல்லலாம்.</translation>
+        </message>
+        <message>
+            <source>Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows இன்னும் தடையை நீக்கவில்லை. Windows இயங்கும் வரை Wild OS தொடர்ந்து முயலும்.</translation>
+        </message>
+        <message>
+            <source>Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows தடையை உறுதிப்படுத்தவில்லை, எனவே இந்தப் பயன்பாடு இன்னும் ஆன்லைனில் செல்லலாம். Windows இயங்கும் வரை Wild OS தொடர்ந்து முயலும்.</translation>
+        </message>
+        <message>
+            <source>The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.</source>
+            <translation>Windows-இல் உள்ள ஃபயர்வால் முடக்கப்பட்டுள்ளது, எனவே இந்தப் பயன்பாடு இன்னும் ஆன்லைனில் செல்லலாம். Windows டெஸ்க்டாப்பில் அதை இயக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>ஏதோ தவறாகிவிட்டது. எதுவும் மாற்றப்படவில்லை.</translation>
         </message>
     </context>
     <context>

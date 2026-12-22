@@ -904,6 +904,10 @@
             <source>Restart this PC to finish.</source>
             <translation>முடிக்க இந்தக் கணினியை மறுதொடக்கம் செய்யவும்.</translation>
         </message>
+        <message>
+            <source>%1 may still be able to go online. See Windows apps in Settings.</source>
+            <translation>%1 இன்னும் ஆன்லைனில் செல்லக்கூடும். அமைப்புகளில் Windows பயன்பாடுகளைப் பார்க்கவும்.</translation>
+        </message>
     </context>
     <context>
         <name>SetupApp</name>

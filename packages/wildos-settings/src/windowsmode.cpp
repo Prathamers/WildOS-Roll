@@ -170,6 +170,63 @@ void WindowsMode::setProductKey(const QString &key)
     });
 }
 
+void WindowsMode::setAppInternet(const QString &app, bool allowed)
+{
+    if (!serviceInterface()) {
+        Q_EMIT appInternetDone(app, tr("Windows mode isn't installed on this PC."));
+        return;
+    }
+    serviceInterface()->setTimeout(25000);
+    auto *watcher = new QDBusPendingCallWatcher(serviceInterface()->asyncCall(QStringLiteral("SetAppInternet"), app, allowed), this);
+    connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, watcher, app] {
+        watcher->deleteLater();
+        const QDBusPendingReply<QString> reply = *watcher;
+        // The service's own reasons are in English only.
+        Q_EMIT appInternetDone(app, reply.isError() ? tr("Windows mode didn't answer. Restart the PC, then try again.")
+            : reply.value().isEmpty() ? QString() : tr("Something went wrong. Nothing was changed."));
+        refresh();
+    });
+}
+
+QVariantMap WindowsMode::internetAccess(const QVariantMap &app) const
+{
+    // The states of wildos-winmode's reach.InternetAccess.state_of.
+    const QString state = app.value(QStringLiteral("internet")).toString();
+    const QString reason = app.value(QStringLiteral("internetReason")).toString();
+    const auto words = [](bool wanted, const QString &status, const QString &text, bool warning = false) {
+        return QVariantMap{{QStringLiteral("wanted"), wanted}, {QStringLiteral("status"), status},
+                           {QStringLiteral("text"), text}, {QStringLiteral("warning"), warning}};
+    };
+    if (state.isEmpty() || state == QLatin1String("allowed")) {
+        return words(true, {}, {});
+    }
+    if (state == QLatin1String("blocked")) {
+        return words(false, tr("No internet"), tr("Blocked by the firewall inside Windows."));
+    }
+    if (state == QLatin1String("checking")) {
+        return words(false, tr("Checking"), tr("Waiting for Windows to confirm the change."));
+    }
+    if (state == QLatin1String("pending")) {
+        return words(false, tr("Not blocked"), tr("Windows isn't running. The block is made when it starts, before the app opens."));
+    }
+    if (state == QLatin1String("unblocking")) {
+        return words(true, tr("Checking"), tr("Waiting for Windows to confirm the change."));
+    }
+    if (state == QLatin1String("unblock-pending")) {
+        return words(true, tr("No internet"), tr("Windows isn't running. The app can go online again once it starts."));
+    }
+    if (state == QLatin1String("unblock-failed")) {
+        return words(true, tr("No internet"), tr("Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs."), true);
+    }
+    // Anything else, a state this version doesn't know included, is not a
+    // block to rely on.
+    QString text = tr("Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.");
+    if (reason == QLatin1String("firewall-off")) {
+        text = tr("The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.");
+    }
+    return words(false, tr("Not blocked"), text, true);
+}
+
 void WindowsMode::power(const QString &action)
 {
     if (!serviceInterface() || !m_powerAction.isEmpty()) {

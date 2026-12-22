@@ -904,6 +904,10 @@
             <source>Restart this PC to finish.</source>
             <translation>Restartējiet šo datoru, lai pabeigtu.</translation>
         </message>
+        <message>
+            <source>%1 may still be able to go online. See Windows apps in Settings.</source>
+            <translation>%1, iespējams, joprojām var piekļūt internetam. Skatiet sadaļu Windows lietotnes iestatījumos.</translation>
+        </message>
     </context>
     <context>
         <name>SetupApp</name>

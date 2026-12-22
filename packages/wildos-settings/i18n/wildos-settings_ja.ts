@@ -13264,6 +13264,10 @@
             <source>Every update installed, with its version</source>
             <translation>インストールされたすべての更新プログラムとそのバージョン</translation>
         </message>
+        <message>
+            <source>What it can reach</source>
+            <translation>アクセスできるもの</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -23311,41 +23315,65 @@
         </message>
     </context>
     <context>
-        <name>WindowsApps</name>
+        <name>WindowsAppPage</name>
         <message>
-            <source>Documents</source>
-            <translation>ドキュメント</translation>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>インストールされていません。もう一度インストールしてもオフラインのままです。</translation>
         </message>
         <message>
-            <source>Its own folder</source>
-            <translation>専用フォルダー</translation>
+            <source>Runs in Windows mode</source>
+            <translation>Windows モードで実行されます</translation>
         </message>
         <message>
-            <source>Printer</source>
-            <translation>プリンター</translation>
+            <source>Uninstall</source>
+            <translation>アンインストール</translation>
         </message>
         <message>
             <source>Internet</source>
             <translation>インターネット</translation>
         </message>
         <message>
-            <source>No internet</source>
-            <translation>インターネットなし</translation>
+            <source>On</source>
+            <translation>オン</translation>
+        </message>
+        <message>
+            <source>This also applies to %1, which is the same program.</source>
+            <translation>同じプログラムである %1 にも適用されます。</translation>
+        </message>
+        <message>
+            <source>This blocks the app's own programs. Parts of Windows it uses, such as web pages inside the app, may still go online, and a program run as administrator in Windows can undo it.</source>
+            <translation>アプリ自体のプログラムをブロックします。アプリ内の Web ページなど、アプリが使う Windows の機能は引き続きオンラインになることがあります。また、Windows で管理者として実行したプログラムはブロックを解除できます。</translation>
+        </message>
+        <message>
+            <source>Shared by every Windows app</source>
+            <translation>すべての Windows アプリで共有</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation>ファイルとフォルダー</translation>
+        </message>
+        <message>
+            <source>Every app in Windows mode can open the folders you share, so this can't be set for one app.</source>
+            <translation>Windows モードのすべてのアプリが共有フォルダーを開けるため、アプリごとには設定できません。</translation>
+        </message>
+        <message>
+            <source>Camera and microphone</source>
+            <translation>カメラとマイク</translation>
+        </message>
+        <message>
+            <source>Chosen for all Windows apps together</source>
+            <translation>すべての Windows アプリでまとめて設定します</translation>
+        </message>
+        <message>
+            <source>Printers</source>
+            <translation>プリンター</translation>
         </message>
     </context>
     <context>
         <name>WindowsAppsPage</name>
         <message>
-            <source>Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.</source>
-            <translation>Windows アプリは、それぞれ独自のサンドボックスで実行されます。各アプリはお客様が許可したものにのみアクセスでき、いつでも変更できます。</translation>
-        </message>
-        <message>
             <source>Windows app support</source>
             <translation>Windows アプリのサポート</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps in a sandbox. Turn off to block every Windows app.</source>
-            <translation>Windows アプリをサンドボックスで実行します。オフにすると、すべての Windows アプリがブロックされます。</translation>
         </message>
         <message>
             <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
@@ -23360,40 +23388,12 @@
             <translation>オフ</translation>
         </message>
         <message>
-            <source>Starting permissions for new apps</source>
-            <translation>新しいアプリの初期のアクセス許可</translation>
-        </message>
-        <message>
-            <source>What a newly installed Windows app can reach until you change it</source>
-            <translation>新しくインストールした Windows アプリが、変更するまでアクセスできるもの</translation>
-        </message>
-        <message>
-            <source>Starting permissions</source>
-            <translation>初期のアクセス許可</translation>
-        </message>
-        <message>
-            <source>Documents only, no internet</source>
-            <translation>ドキュメントのみ、インターネットなし</translation>
-        </message>
-        <message>
-            <source>Documents and internet</source>
-            <translation>ドキュメントとインターネット</translation>
-        </message>
-        <message>
-            <source>Its own folder only, no internet</source>
-            <translation>専用フォルダーのみ、インターネットなし</translation>
-        </message>
-        <message>
             <source>Installed Windows apps</source>
             <translation>インストール済みの Windows アプリ</translation>
         </message>
         <message>
             <source>Uninstall</source>
             <translation>アンインストール</translation>
-        </message>
-        <message>
-            <source>Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.</source>
-            <translation>Windows モードで実行されます。アンインストールするには、[Windows モード] ページから Windows デスクトップを開いてください。</translation>
         </message>
         <message>
             <source>No Windows apps yet</source>
@@ -23438,6 +23438,34 @@
         <message>
             <source>Cancel</source>
             <translation>キャンセル</translation>
+        </message>
+        <message>
+            <source>Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.</source>
+            <translation>Windows アプリは、この PC の他の部分から切り離された Windows である Windows モードで実行されます。すべてのアプリが、そこで許可したフォルダーとデバイスを共有します。インターネット接続を止めるには、アプリを選んでください。</translation>
+        </message>
+        <message>
+            <source>Opens Windows programs and installers. Apps already in Windows mode still open when this is off.</source>
+            <translation>Windows のプログラムとインストーラーを開きます。すでに Windows モードにあるアプリは、オフにしても開けます。</translation>
+        </message>
+        <message>
+            <source>What a new Windows app can reach</source>
+            <translation>新しい Windows アプリがアクセスできるもの</translation>
+        </message>
+        <message>
+            <source>The internet, and the folders and devices you share with Windows mode</source>
+            <translation>インターネットと、Windows モードと共有しているフォルダーとデバイス</translation>
+        </message>
+        <message>
+            <source>From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.</source>
+            <translation>以前の Wild OS のアプリです。もう開けませんが、アンインストールするまでファイルは残ります。</translation>
+        </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Windows モードで実行されます</translation>
+        </message>
+        <message>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>インストールされていません。もう一度インストールしてもオフラインのままです。</translation>
         </message>
     </context>
     <context>
@@ -23621,6 +23649,50 @@
         <message>
             <source>The details couldn't be read.</source>
             <translation>詳細を読み取れませんでした。</translation>
+        </message>
+        <message>
+            <source>No internet</source>
+            <translation>インターネットなし</translation>
+        </message>
+        <message>
+            <source>Blocked by the firewall inside Windows.</source>
+            <translation>Windows のファイアウォールでブロックされています。</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>確認中</translation>
+        </message>
+        <message>
+            <source>Waiting for Windows to confirm the change.</source>
+            <translation>Windows が変更を確認するのを待っています。</translation>
+        </message>
+        <message>
+            <source>Not blocked</source>
+            <translation>ブロックされていません</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The block is made when it starts, before the app opens.</source>
+            <translation>Windows は実行されていません。ブロックは Windows の起動時、アプリが開く前に設定されます。</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The app can go online again once it starts.</source>
+            <translation>Windows は実行されていません。Windows が起動すると、アプリは再びオンラインになれます。</translation>
+        </message>
+        <message>
+            <source>Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows はまだブロックを解除していません。Windows の実行中、Wild OS は再試行を続けます。</translation>
+        </message>
+        <message>
+            <source>Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows がブロックを確認できなかったため、このアプリはまだオンラインになれる可能性があります。Windows の実行中、Wild OS は再試行を続けます。</translation>
+        </message>
+        <message>
+            <source>The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.</source>
+            <translation>Windows のファイアウォールがオフのため、このアプリはまだオンラインになれます。Windows デスクトップでオンにしてください。</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>問題が発生しました。何も変更されていません。</translation>
         </message>
     </context>
     <context>

@@ -22,7 +22,7 @@ import time
 
 from gi.repository import Gio, GLib
 
-from . import config, dbusutil, documents, launchers, launchlog, msdl, paths, problems, rdp, theme, xsmp
+from . import config, dbusutil, documents, launchers, launchlog, msdl, paths, problems, rdp, reach, theme, xsmp
 
 XML = """
 <node>
@@ -65,6 +65,11 @@ XML = """
       <arg name="value" type="s" direction="in"/>
       <arg type="s" direction="out"/>
     </method>
+    <method name="SetAppInternet">
+      <arg name="app" type="s" direction="in"/>
+      <arg name="allowed" type="b" direction="in"/>
+      <arg type="s" direction="out"/>
+    </method>
     <method name="SetProductKey">
       <arg name="key" type="s" direction="in"/>
       <arg type="s" direction="out"/>
@@ -102,6 +107,9 @@ ACTIVATING = ("Windows is open for activation. Finish in the Windows desktop, or
 # How often Windows is asked whether it is activated while the person works
 # through Microsoft's troubleshooter.
 ACTIVATION_CHECK_SECONDS = 10
+# A blocked app that has moved is looked for in Windows' Start menu this
+# often.
+INTERNET_LOOK_S = 600
 # How long a launch waits for a new connection's session to be up.
 SESSION_WAIT = 90
 # Seconds after sign-in before Windows is started ahead of time.
@@ -414,6 +422,10 @@ class Agent:
         rdp.DEVICES.update(self.devices())
         self.credential_waiters = None
         self.host = {}
+        # What follow_internet last sent, asked Windows and told the person.
+        self.internet_sent = None
+        self.internet_looked = -INTERNET_LOOK_S
+        self.internet_told = set()
         self.windows = []
         self.queue = []
         # The sign-in-only connection after Windows starts ahead of time.
@@ -501,6 +513,7 @@ class Agent:
             "Power": (self.m_power, "s", False),
             "Documents": (self.m_documents, "s", False),
             "SetOption": (self.m_set_option, "s", False),
+            "SetAppInternet": (self.m_set_app_internet, "s", False),
             "SetProductKey": (self.m_set_product_key, "s", False),
             "CheckUpdates": (lambda sender: NOT_YET, "s", False),
             "OpenDesktop": (self.m_open_desktop, "s", False),
@@ -727,6 +740,7 @@ class Agent:
                 self.offer_desktop(st)
                 self.end_connection_if_gone(st)
                 self.send_windows_state()
+                self.follow_internet()
                 self.preconnect_soon(st.get("last"))
                 if st.get("activation") and not self.activation and not self.activation_tidied:
                     self.activation_tidied = True
@@ -2467,8 +2481,12 @@ class Agent:
             "notice": setup.get("notice"),
             "licence": setup.get("licence") or {},
             "options": options,
-            "apps": [{"id": i, "name": a["name"], "icon": launchers.PREFIX + i, "open": i in open_ids}
+            "apps": [{"id": i, "name": a["name"], "icon": launchers.PREFIX + i, "open": i in open_ids, **self.app_internet(i)}
                         for i, a in sorted(self.registry.items(), key=lambda kv: kv[1]["name"].lower())],
+            # Apps no longer in Windows' Start menu that stay blocked, so one
+            # installed again later is still kept off the internet.
+            "keptOffline": [{"id": i, "name": e.get("name", i), **self.app_internet(i)}
+                            for i, e in sorted((h.get("internet") or {}).items()) if i not in self.registry],
             "lifecycle": h.get("state"),
             "diskBytes": h.get("disk_bytes") or 0,
             "memoryPending": bool(h.get("memory_pending")),
@@ -2508,6 +2526,58 @@ class Agent:
             # or "", and how the last one went ({activated, message}).
             "activation": {"state": self.activation or "", "result": self.activation_result},
         }
+
+    def app_internet(self, app_id):
+        """An app's internet access for Settings: allowed, or how far its
+        block has got (reach.InternetAccess.state_of), and the other Start
+        entries for the same program, which share it."""
+        e = (self.host.get("internet") or {}).get(app_id) or {}
+        same = [self.registry[i]["name"] for i in reach.same_program(app_id, self.registry) if i != app_id]
+        return {"internet": e.get("state", "allowed"), "internetReason": e.get("reason", ""), "sameProgram": same}
+
+    def follow_internet(self):
+        """Keeps the system service's blocks on the programs Windows' Start
+        menu has now, and says so when one stops holding."""
+        known = self.host.get("internet")
+        if not isinstance(known, dict):
+            return
+        changed = reach.updates(self.registry, known) if self.registry else []
+        # Sent once: a record the service won't take isn't offered again.
+        if changed and changed != self.internet_sent:
+            self.internet_sent = changed
+            self.call("InternetAccess", (json.dumps(changed),), "(s)")
+        for app_id, e in known.items():
+            if e.get("state") != "failed":
+                if e.get("state") == "blocked":
+                    self.internet_told.discard(app_id)
+                continue
+            if app_id not in self.registry:
+                continue
+            if e.get("reason") == "missing" and time.monotonic() - self.internet_looked > INTERNET_LOOK_S:
+                # Its program moved: the Start menu says where to.
+                self.internet_looked = time.monotonic()
+                self.m_refresh(None)
+            if app_id not in self.internet_told:
+                self.internet_told.add(app_id)
+                self.notify(problems.sentence("may_go_online", e.get("name", app_id)))
+        self.internet_told &= set(known)
+
+    def m_set_app_internet(self, sender, app_id, allowed, defer):
+        """Settings' switch for one app. "" once the choice is kept; whether
+        Windows holds it yet is in the status."""
+        known = self.host.get("internet") or {}
+        ids = reach.same_program(app_id, self.registry) or ([app_id] if app_id in known else [])
+        if not ids:
+            return "That Windows app isn't installed any more."
+        records = []
+        for i in ids:
+            r = {"id": i} if allowed else reach.record(i, self.registry)
+            if r is None:
+                return "Windows can't keep that app off the internet."
+            records.append(dict(r, blocked=not allowed))
+        self.call("InternetAccess", (json.dumps(records),), "(s)",
+                  lambda r: defer.done(r if isinstance(r, str) else "That setting couldn't be changed."))
+        return defer
 
     def app_summary(self, app_id):
         app = self.registry.get(app_id)
@@ -2631,6 +2701,7 @@ class Agent:
                 self.registry = launchers.write_all(apps)
                 launchers.set_defaults(self.registry, bool(self.options.get("open_files")))
                 self.push_warm()
+                self.follow_internet()
                 msg = ""
                 self.changed()
             if defer:

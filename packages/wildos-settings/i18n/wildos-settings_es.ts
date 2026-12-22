@@ -13272,6 +13272,10 @@
             <source>Every update installed, with its version</source>
             <translation>Todas las actualizaciones instaladas, con su versión</translation>
         </message>
+        <message>
+            <source>What it can reach</source>
+            <translation>A qué puede acceder</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -23327,41 +23331,65 @@
         </message>
     </context>
     <context>
-        <name>WindowsApps</name>
+        <name>WindowsAppPage</name>
         <message>
-            <source>Documents</source>
-            <translation>Documentos</translation>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Ya no está instalada. Seguirá sin conexión si la vuelves a instalar.</translation>
         </message>
         <message>
-            <source>Its own folder</source>
-            <translation>Su propia carpeta</translation>
+            <source>Runs in Windows mode</source>
+            <translation>Se ejecuta en el modo Windows</translation>
         </message>
         <message>
-            <source>Printer</source>
-            <translation>Impresora</translation>
+            <source>Uninstall</source>
+            <translation>Desinstalar</translation>
         </message>
         <message>
             <source>Internet</source>
             <translation>Internet</translation>
         </message>
         <message>
-            <source>No internet</source>
-            <translation>Sin Internet</translation>
+            <source>On</source>
+            <translation>Activado</translation>
+        </message>
+        <message>
+            <source>This also applies to %1, which is the same program.</source>
+            <translation>Esto también se aplica a %1, que es el mismo programa.</translation>
+        </message>
+        <message>
+            <source>This blocks the app's own programs. Parts of Windows it uses, such as web pages inside the app, may still go online, and a program run as administrator in Windows can undo it.</source>
+            <translation>Esto bloquea los programas propios de la aplicación. Las partes de Windows que usa, como las páginas web dentro de la aplicación, aún pueden conectarse, y un programa ejecutado como administrador en Windows puede deshacerlo.</translation>
+        </message>
+        <message>
+            <source>Shared by every Windows app</source>
+            <translation>Compartido por todas las aplicaciones de Windows</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation>Archivos y carpetas</translation>
+        </message>
+        <message>
+            <source>Every app in Windows mode can open the folders you share, so this can't be set for one app.</source>
+            <translation>Todas las aplicaciones del modo Windows pueden abrir las carpetas que compartes, así que esto no se puede configurar para una sola aplicación.</translation>
+        </message>
+        <message>
+            <source>Camera and microphone</source>
+            <translation>Cámara y micrófono</translation>
+        </message>
+        <message>
+            <source>Chosen for all Windows apps together</source>
+            <translation>Se elige para todas las aplicaciones de Windows a la vez</translation>
+        </message>
+        <message>
+            <source>Printers</source>
+            <translation>Impresoras</translation>
         </message>
     </context>
     <context>
         <name>WindowsAppsPage</name>
         <message>
-            <source>Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.</source>
-            <translation>Las aplicaciones de Windows se ejecutan en su propio espacio aislado. Cada una solo accede a lo que permitas, y puedes cambiarlo en cualquier momento.</translation>
-        </message>
-        <message>
             <source>Windows app support</source>
             <translation>Compatibilidad con aplicaciones de Windows</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps in a sandbox. Turn off to block every Windows app.</source>
-            <translation>Ejecuta aplicaciones de Windows en un espacio aislado. Desactívalo para bloquear todas las aplicaciones de Windows.</translation>
         </message>
         <message>
             <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
@@ -23376,40 +23404,12 @@
             <translation>Desactivado</translation>
         </message>
         <message>
-            <source>Starting permissions for new apps</source>
-            <translation>Permisos iniciales para aplicaciones nuevas</translation>
-        </message>
-        <message>
-            <source>What a newly installed Windows app can reach until you change it</source>
-            <translation>A qué puede acceder una aplicación de Windows recién instalada hasta que lo cambies</translation>
-        </message>
-        <message>
-            <source>Starting permissions</source>
-            <translation>Permisos iniciales</translation>
-        </message>
-        <message>
-            <source>Documents only, no internet</source>
-            <translation>Solo documentos, sin Internet</translation>
-        </message>
-        <message>
-            <source>Documents and internet</source>
-            <translation>Documentos e Internet</translation>
-        </message>
-        <message>
-            <source>Its own folder only, no internet</source>
-            <translation>Solo su propia carpeta, sin Internet</translation>
-        </message>
-        <message>
             <source>Installed Windows apps</source>
             <translation>Aplicaciones de Windows instaladas</translation>
         </message>
         <message>
             <source>Uninstall</source>
             <translation>Desinstalar</translation>
-        </message>
-        <message>
-            <source>Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.</source>
-            <translation>Se ejecuta en modo Windows. Para desinstalarla, abre el escritorio de Windows desde la página del modo Windows.</translation>
         </message>
         <message>
             <source>No Windows apps yet</source>
@@ -23454,6 +23454,34 @@
         <message>
             <source>Cancel</source>
             <translation>Cancelar</translation>
+        </message>
+        <message>
+            <source>Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.</source>
+            <translation>Las aplicaciones de Windows se ejecutan en el modo Windows, una copia de Windows separada del resto de este PC. Todas comparten las carpetas y los dispositivos que permitas allí. Elige una aplicación para impedir que se conecte a Internet.</translation>
+        </message>
+        <message>
+            <source>Opens Windows programs and installers. Apps already in Windows mode still open when this is off.</source>
+            <translation>Abre programas e instaladores de Windows. Las aplicaciones que ya están en el modo Windows se abren aunque esto esté desactivado.</translation>
+        </message>
+        <message>
+            <source>What a new Windows app can reach</source>
+            <translation>A qué puede acceder una aplicación de Windows nueva</translation>
+        </message>
+        <message>
+            <source>The internet, and the folders and devices you share with Windows mode</source>
+            <translation>Internet y las carpetas y dispositivos que compartes con el modo Windows</translation>
+        </message>
+        <message>
+            <source>From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.</source>
+            <translation>De una versión anterior de Wild OS. Ya no se puede abrir, pero sus archivos se conservan hasta que la desinstales.</translation>
+        </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Se ejecuta en el modo Windows</translation>
+        </message>
+        <message>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Ya no está instalada. Seguirá sin conexión si la vuelves a instalar.</translation>
         </message>
     </context>
     <context>
@@ -23638,6 +23666,50 @@
         <message>
             <source>The details couldn't be read.</source>
             <translation>No se pudieron leer los detalles.</translation>
+        </message>
+        <message>
+            <source>No internet</source>
+            <translation>Sin Internet</translation>
+        </message>
+        <message>
+            <source>Blocked by the firewall inside Windows.</source>
+            <translation>Bloqueada por el firewall de Windows.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Comprobando</translation>
+        </message>
+        <message>
+            <source>Waiting for Windows to confirm the change.</source>
+            <translation>Esperando a que Windows confirme el cambio.</translation>
+        </message>
+        <message>
+            <source>Not blocked</source>
+            <translation>No bloqueada</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The block is made when it starts, before the app opens.</source>
+            <translation>Windows no se está ejecutando. El bloqueo se aplica cuando se inicia, antes de que se abra la aplicación.</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The app can go online again once it starts.</source>
+            <translation>Windows no se está ejecutando. La aplicación podrá volver a conectarse cuando se inicie.</translation>
+        </message>
+        <message>
+            <source>Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows aún no ha quitado el bloqueo. Wild OS sigue intentándolo mientras Windows se ejecuta.</translation>
+        </message>
+        <message>
+            <source>Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows no ha confirmado el bloqueo, así que esta aplicación aún podría conectarse. Wild OS sigue intentándolo mientras Windows se ejecuta.</translation>
+        </message>
+        <message>
+            <source>The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.</source>
+            <translation>El firewall de Windows está desactivado, así que esta aplicación aún puede conectarse. Actívalo en el escritorio de Windows.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Algo ha salido mal. No se ha cambiado nada.</translation>
         </message>
     </context>
     <context>

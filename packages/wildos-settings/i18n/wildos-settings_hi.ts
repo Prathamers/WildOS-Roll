@@ -13272,6 +13272,10 @@
             <source>Every update installed, with its version</source>
             <translation>इंस्टॉल किया गया हर अपडेट, उसके संस्करण के साथ</translation>
         </message>
+        <message>
+            <source>What it can reach</source>
+            <translation>यह क्या उपयोग कर सकता है</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -23327,41 +23331,65 @@
         </message>
     </context>
     <context>
-        <name>WindowsApps</name>
+        <name>WindowsAppPage</name>
         <message>
-            <source>Documents</source>
-            <translation>दस्तावेज़</translation>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>अब इंस्टॉल नहीं है। दोबारा इंस्टॉल करने पर भी यह ऑफ़लाइन रहेगा।</translation>
         </message>
         <message>
-            <source>Its own folder</source>
-            <translation>इसका अपना फ़ोल्डर</translation>
+            <source>Runs in Windows mode</source>
+            <translation>Windows मोड में चलता है</translation>
         </message>
         <message>
-            <source>Printer</source>
-            <translation>प्रिंटर</translation>
+            <source>Uninstall</source>
+            <translation>अनइंस्टॉल करें</translation>
         </message>
         <message>
             <source>Internet</source>
             <translation>इंटरनेट</translation>
         </message>
         <message>
-            <source>No internet</source>
-            <translation>इंटरनेट नहीं है</translation>
+            <source>On</source>
+            <translation>चालू</translation>
+        </message>
+        <message>
+            <source>This also applies to %1, which is the same program.</source>
+            <translation>यह %1 पर भी लागू होता है, क्योंकि वह वही प्रोग्राम है।</translation>
+        </message>
+        <message>
+            <source>This blocks the app's own programs. Parts of Windows it uses, such as web pages inside the app, may still go online, and a program run as administrator in Windows can undo it.</source>
+            <translation>यह ऐप के अपने प्रोग्राम को ब्लॉक करता है। Windows के जिन हिस्सों का यह उपयोग करता है, जैसे ऐप के अंदर के वेब पेज, वे अब भी ऑनलाइन जा सकते हैं, और Windows में व्यवस्थापक के रूप में चलाया गया प्रोग्राम इसे पूर्ववत कर सकता है।</translation>
+        </message>
+        <message>
+            <source>Shared by every Windows app</source>
+            <translation>सभी Windows ऐप्स में साझा</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation>फ़ाइलें और फ़ोल्डर</translation>
+        </message>
+        <message>
+            <source>Every app in Windows mode can open the folders you share, so this can't be set for one app.</source>
+            <translation>Windows मोड का हर ऐप आपके साझा किए गए फ़ोल्डर खोल सकता है, इसलिए इसे किसी एक ऐप के लिए सेट नहीं किया जा सकता।</translation>
+        </message>
+        <message>
+            <source>Camera and microphone</source>
+            <translation>कैमरा और माइक्रोफ़ोन</translation>
+        </message>
+        <message>
+            <source>Chosen for all Windows apps together</source>
+            <translation>सभी Windows ऐप्स के लिए एक साथ चुना जाता है</translation>
+        </message>
+        <message>
+            <source>Printers</source>
+            <translation>प्रिंटर</translation>
         </message>
     </context>
     <context>
         <name>WindowsAppsPage</name>
         <message>
-            <source>Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.</source>
-            <translation>Windows ऐप्स अपने सैंडबॉक्स में चलते हैं। हर एक केवल वहीं पहुँचता है जिसकी आप अनुमति देते हैं, और आप इसे कभी भी बदल सकते हैं।</translation>
-        </message>
-        <message>
             <source>Windows app support</source>
             <translation>Windows ऐप सपोर्ट</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps in a sandbox. Turn off to block every Windows app.</source>
-            <translation>Windows ऐप्स को सैंडबॉक्स में चलाता है। हर Windows ऐप को रोकने के लिए बंद करें।</translation>
         </message>
         <message>
             <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
@@ -23376,40 +23404,12 @@
             <translation>बंद</translation>
         </message>
         <message>
-            <source>Starting permissions for new apps</source>
-            <translation>नए ऐप्स के लिए शुरुआती अनुमतियाँ</translation>
-        </message>
-        <message>
-            <source>What a newly installed Windows app can reach until you change it</source>
-            <translation>नया इंस्टॉल किया Windows ऐप आपके बदलने तक क्या उपयोग कर सकता है</translation>
-        </message>
-        <message>
-            <source>Starting permissions</source>
-            <translation>शुरुआती अनुमतियाँ</translation>
-        </message>
-        <message>
-            <source>Documents only, no internet</source>
-            <translation>केवल दस्तावेज़, इंटरनेट नहीं</translation>
-        </message>
-        <message>
-            <source>Documents and internet</source>
-            <translation>दस्तावेज़ और इंटरनेट</translation>
-        </message>
-        <message>
-            <source>Its own folder only, no internet</source>
-            <translation>केवल अपना फ़ोल्डर, इंटरनेट नहीं</translation>
-        </message>
-        <message>
             <source>Installed Windows apps</source>
             <translation>इंस्टॉल किए Windows ऐप्स</translation>
         </message>
         <message>
             <source>Uninstall</source>
             <translation>अनइंस्टॉल करें</translation>
-        </message>
-        <message>
-            <source>Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.</source>
-            <translation>Windows मोड में चलता है। इसे अनइंस्टॉल करने के लिए Windows मोड पेज से Windows डेस्कटॉप खोलें।</translation>
         </message>
         <message>
             <source>No Windows apps yet</source>
@@ -23454,6 +23454,34 @@
         <message>
             <source>Cancel</source>
             <translation>रद्द करें</translation>
+        </message>
+        <message>
+            <source>Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.</source>
+            <translation>Windows ऐप्स Windows मोड में चलते हैं, जो इस PC के बाकी हिस्से से अलग रखी गई Windows की एक प्रति है। वे सभी वहाँ आपके अनुमति दिए गए फ़ोल्डर और डिवाइस साझा करते हैं। किसी ऐप को ऑनलाइन जाने से रोकने के लिए उसे चुनें।</translation>
+        </message>
+        <message>
+            <source>Opens Windows programs and installers. Apps already in Windows mode still open when this is off.</source>
+            <translation>Windows प्रोग्राम और इंस्टॉलर खोलता है। इसके बंद होने पर भी Windows मोड में पहले से मौजूद ऐप्स खुलते हैं।</translation>
+        </message>
+        <message>
+            <source>What a new Windows app can reach</source>
+            <translation>नया Windows ऐप किन चीज़ों तक पहुँच सकता है</translation>
+        </message>
+        <message>
+            <source>The internet, and the folders and devices you share with Windows mode</source>
+            <translation>इंटरनेट, और वे फ़ोल्डर और डिवाइस जिन्हें आप Windows मोड के साथ साझा करते हैं</translation>
+        </message>
+        <message>
+            <source>From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.</source>
+            <translation>पुराने Wild OS से। यह अब नहीं खुल सकता, लेकिन अनइंस्टॉल करने तक इसकी फ़ाइलें रखी जाती हैं।</translation>
+        </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Windows मोड में चलता है</translation>
+        </message>
+        <message>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>अब इंस्टॉल नहीं है। दोबारा इंस्टॉल करने पर भी यह ऑफ़लाइन रहेगा।</translation>
         </message>
     </context>
     <context>
@@ -23638,6 +23666,50 @@
         <message>
             <source>The details couldn't be read.</source>
             <translation>विवरण पढ़े नहीं जा सके।</translation>
+        </message>
+        <message>
+            <source>No internet</source>
+            <translation>इंटरनेट नहीं है</translation>
+        </message>
+        <message>
+            <source>Blocked by the firewall inside Windows.</source>
+            <translation>Windows के अंदर के फ़ायरवॉल ने ब्लॉक किया है।</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>जाँच हो रही है</translation>
+        </message>
+        <message>
+            <source>Waiting for Windows to confirm the change.</source>
+            <translation>Windows द्वारा बदलाव की पुष्टि की प्रतीक्षा है।</translation>
+        </message>
+        <message>
+            <source>Not blocked</source>
+            <translation>ब्लॉक नहीं है</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The block is made when it starts, before the app opens.</source>
+            <translation>Windows नहीं चल रहा है। इसके शुरू होने पर, ऐप खुलने से पहले, ब्लॉक लगाया जाता है।</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The app can go online again once it starts.</source>
+            <translation>Windows नहीं चल रहा है। इसके शुरू होने के बाद ऐप फिर से ऑनलाइन जा सकता है।</translation>
+        </message>
+        <message>
+            <source>Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows ने अभी तक ब्लॉक नहीं हटाया है। Windows के चलने तक Wild OS कोशिश करता रहता है।</translation>
+        </message>
+        <message>
+            <source>Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows ने ब्लॉक की पुष्टि नहीं की, इसलिए यह ऐप अब भी ऑनलाइन जा सकता है। Windows के चलने तक Wild OS कोशिश करता रहता है।</translation>
+        </message>
+        <message>
+            <source>The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.</source>
+            <translation>Windows के अंदर का फ़ायरवॉल बंद है, इसलिए यह ऐप अब भी ऑनलाइन जा सकता है। इसे Windows डेस्कटॉप में चालू करें।</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>कुछ गड़बड़ हो गई। कुछ भी नहीं बदला गया।</translation>
         </message>
     </context>
     <context>

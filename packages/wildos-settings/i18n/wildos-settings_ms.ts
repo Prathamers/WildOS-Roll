@@ -13264,6 +13264,10 @@
             <source>Every update installed, with its version</source>
             <translation>Setiap kemas kini yang dipasang, dengan versinya</translation>
         </message>
+        <message>
+            <source>What it can reach</source>
+            <translation>Apa yang boleh dicapainya</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -23311,41 +23315,65 @@
         </message>
     </context>
     <context>
-        <name>WindowsApps</name>
+        <name>WindowsAppPage</name>
         <message>
-            <source>Documents</source>
-            <translation>Dokumen</translation>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Tidak lagi dipasang. Apl ini kekal di luar talian jika anda memasangnya semula.</translation>
         </message>
         <message>
-            <source>Its own folder</source>
-            <translation>Folder tersendiri</translation>
+            <source>Runs in Windows mode</source>
+            <translation>Berjalan dalam Mod Windows</translation>
         </message>
         <message>
-            <source>Printer</source>
-            <translation>Pencetak</translation>
+            <source>Uninstall</source>
+            <translation>Nyahpasang</translation>
         </message>
         <message>
             <source>Internet</source>
             <translation>Internet</translation>
         </message>
         <message>
-            <source>No internet</source>
-            <translation>Tiada internet</translation>
+            <source>On</source>
+            <translation>Hidup</translation>
+        </message>
+        <message>
+            <source>This also applies to %1, which is the same program.</source>
+            <translation>Ini juga terpakai pada %1, iaitu program yang sama.</translation>
+        </message>
+        <message>
+            <source>This blocks the app's own programs. Parts of Windows it uses, such as web pages inside the app, may still go online, and a program run as administrator in Windows can undo it.</source>
+            <translation>Ini menyekat program apl itu sendiri. Bahagian Windows yang digunakannya, seperti halaman web dalam apl, mungkin masih boleh masuk ke Internet, dan program yang dijalankan sebagai pentadbir dalam Windows boleh membatalkannya.</translation>
+        </message>
+        <message>
+            <source>Shared by every Windows app</source>
+            <translation>Dikongsi oleh semua apl Windows</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation>Fail dan folder</translation>
+        </message>
+        <message>
+            <source>Every app in Windows mode can open the folders you share, so this can't be set for one app.</source>
+            <translation>Setiap apl dalam Mod Windows boleh membuka folder yang anda kongsi, jadi ini tidak boleh ditetapkan untuk satu apl.</translation>
+        </message>
+        <message>
+            <source>Camera and microphone</source>
+            <translation>Kamera dan mikrofon</translation>
+        </message>
+        <message>
+            <source>Chosen for all Windows apps together</source>
+            <translation>Dipilih untuk semua apl Windows bersama-sama</translation>
+        </message>
+        <message>
+            <source>Printers</source>
+            <translation>Pencetak</translation>
         </message>
     </context>
     <context>
         <name>WindowsAppsPage</name>
         <message>
-            <source>Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.</source>
-            <translation>Apl Windows berjalan dalam kotak pasir tersendiri. Setiap satu hanya mencapai apa yang anda benarkan, dan anda boleh mengubahnya pada bila-bila masa.</translation>
-        </message>
-        <message>
             <source>Windows app support</source>
             <translation>Sokongan apl Windows</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps in a sandbox. Turn off to block every Windows app.</source>
-            <translation>Menjalankan apl Windows dalam kotak pasir. Matikan untuk menyekat setiap apl Windows.</translation>
         </message>
         <message>
             <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
@@ -23360,40 +23388,12 @@
             <translation>Mati</translation>
         </message>
         <message>
-            <source>Starting permissions for new apps</source>
-            <translation>Kebenaran permulaan untuk apl baharu</translation>
-        </message>
-        <message>
-            <source>What a newly installed Windows app can reach until you change it</source>
-            <translation>Apa yang boleh dicapai oleh apl Windows yang baru dipasang sehingga anda mengubahnya</translation>
-        </message>
-        <message>
-            <source>Starting permissions</source>
-            <translation>Kebenaran permulaan</translation>
-        </message>
-        <message>
-            <source>Documents only, no internet</source>
-            <translation>Dokumen sahaja, tiada internet</translation>
-        </message>
-        <message>
-            <source>Documents and internet</source>
-            <translation>Dokumen dan internet</translation>
-        </message>
-        <message>
-            <source>Its own folder only, no internet</source>
-            <translation>Folder tersendiri sahaja, tiada internet</translation>
-        </message>
-        <message>
             <source>Installed Windows apps</source>
             <translation>Apl Windows yang dipasang</translation>
         </message>
         <message>
             <source>Uninstall</source>
             <translation>Nyahpasang</translation>
-        </message>
-        <message>
-            <source>Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.</source>
-            <translation>Berjalan dalam Mod Windows. Untuk menyahpasangnya, buka desktop Windows daripada halaman Mod Windows.</translation>
         </message>
         <message>
             <source>No Windows apps yet</source>
@@ -23438,6 +23438,34 @@
         <message>
             <source>Cancel</source>
             <translation>Batal</translation>
+        </message>
+        <message>
+            <source>Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.</source>
+            <translation>Apl Windows berjalan dalam Mod Windows, salinan Windows yang terpisah daripada bahagian lain PC ini. Semuanya berkongsi folder dan peranti yang anda benarkan di sana. Pilih apl untuk menghalangnya daripada masuk ke Internet.</translation>
+        </message>
+        <message>
+            <source>Opens Windows programs and installers. Apps already in Windows mode still open when this is off.</source>
+            <translation>Membuka program dan pemasang Windows. Apl yang sudah ada dalam Mod Windows tetap dibuka apabila ini dimatikan.</translation>
+        </message>
+        <message>
+            <source>What a new Windows app can reach</source>
+            <translation>Perkara yang boleh dicapai oleh apl Windows baharu</translation>
+        </message>
+        <message>
+            <source>The internet, and the folders and devices you share with Windows mode</source>
+            <translation>Internet, serta folder dan peranti yang anda kongsi dengan Mod Windows</translation>
+        </message>
+        <message>
+            <source>From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.</source>
+            <translation>Daripada Wild OS yang lebih awal. Apl ini tidak boleh dibuka lagi, tetapi failnya disimpan sehingga anda menyahpasangnya.</translation>
+        </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Berjalan dalam Mod Windows</translation>
+        </message>
+        <message>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Tidak lagi dipasang. Apl ini kekal di luar talian jika anda memasangnya semula.</translation>
         </message>
     </context>
     <context>
@@ -23621,6 +23649,50 @@
         <message>
             <source>The details couldn't be read.</source>
             <translation>Butiran tidak dapat dibaca.</translation>
+        </message>
+        <message>
+            <source>No internet</source>
+            <translation>Tiada internet</translation>
+        </message>
+        <message>
+            <source>Blocked by the firewall inside Windows.</source>
+            <translation>Disekat oleh tembok api dalam Windows.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Menyemak</translation>
+        </message>
+        <message>
+            <source>Waiting for Windows to confirm the change.</source>
+            <translation>Menunggu Windows mengesahkan perubahan.</translation>
+        </message>
+        <message>
+            <source>Not blocked</source>
+            <translation>Tidak disekat</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The block is made when it starts, before the app opens.</source>
+            <translation>Windows tidak berjalan. Sekatan dibuat apabila Windows bermula, sebelum apl dibuka.</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The app can go online again once it starts.</source>
+            <translation>Windows tidak berjalan. Apl boleh masuk ke Internet semula selepas Windows bermula.</translation>
+        </message>
+        <message>
+            <source>Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows belum mengalih keluar sekatan. Wild OS terus mencuba selagi Windows berjalan.</translation>
+        </message>
+        <message>
+            <source>Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows tidak mengesahkan sekatan, jadi apl ini mungkin masih boleh masuk ke Internet. Wild OS terus mencuba selagi Windows berjalan.</translation>
+        </message>
+        <message>
+            <source>The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.</source>
+            <translation>Tembok api dalam Windows dimatikan, jadi apl ini masih boleh masuk ke Internet. Hidupkannya pada desktop Windows.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Sesuatu tidak kena. Tiada apa-apa diubah.</translation>
         </message>
     </context>
     <context>

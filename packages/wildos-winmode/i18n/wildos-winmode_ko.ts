@@ -904,6 +904,10 @@
             <source>Restart this PC to finish.</source>
             <translation>완료하려면 이 PC를 다시 시작하세요.</translation>
         </message>
+        <message>
+            <source>%1 may still be able to go online. See Windows apps in Settings.</source>
+            <translation>%1 앱이 아직 인터넷에 연결할 수 있습니다. 설정의 Windows 앱을 확인하세요.</translation>
+        </message>
     </context>
     <context>
         <name>SetupApp</name>

@@ -904,6 +904,10 @@
             <source>Restart this PC to finish.</source>
             <translation>Перезавантажте цей ПК, щоб завершити.</translation>
         </message>
+        <message>
+            <source>%1 may still be able to go online. See Windows apps in Settings.</source>
+            <translation>Можливо, %1 і далі може виходити в Інтернет. Відкрийте «Програми Windows» у Параметрах.</translation>
+        </message>
     </context>
     <context>
         <name>SetupApp</name>

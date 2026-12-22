@@ -13,6 +13,7 @@ winmode/lifecycle.py usr/lib/wildos/winmode/winmode
 winmode/paths.py usr/lib/wildos/winmode/winmode
 winmode/problems.py usr/lib/wildos/winmode/winmode
 winmode/qga.py usr/lib/wildos/winmode/winmode
+winmode/reach.py usr/lib/wildos/winmode/winmode
 winmode/rdp.py usr/lib/wildos/winmode/winmode
 winmode/system.py usr/lib/wildos/winmode/winmode
 winmode/theme.py usr/lib/wildos/winmode/winmode
@@ -34,6 +35,7 @@ guest/prompts.ps1 usr/share/wildos/winmode/guest
 guest/speed.ps1 usr/share/wildos/winmode/guest
 guest/gpu-driver.ps1 usr/share/wildos/winmode/guest
 guest/guide.ps1 usr/share/wildos/winmode/guest
+guest/internet.ps1 usr/share/wildos/winmode/guest
 data/mimeapps.list usr/share/wildos/winmode
 data/windows-desktop-action.ini usr/share/wildos/winmode
 data/org.wildos.WindowsMode1.conf usr/share/dbus-1/system.d

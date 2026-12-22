@@ -13280,6 +13280,10 @@
             <source>Every update installed, with its version</source>
             <translation>Visi įdiegti naujinimai su versijomis</translation>
         </message>
+        <message>
+            <source>What it can reach</source>
+            <translation>Ką ji gali pasiekti</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -23343,41 +23347,65 @@
         </message>
     </context>
     <context>
-        <name>WindowsApps</name>
+        <name>WindowsAppPage</name>
         <message>
-            <source>Documents</source>
-            <translation>Dokumentai</translation>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Nebeįdiegta. Jei įdiegsite iš naujo, ji liks neprisijungusi.</translation>
         </message>
         <message>
-            <source>Its own folder</source>
-            <translation>Jo paties aplankas</translation>
+            <source>Runs in Windows mode</source>
+            <translation>Veikia „Windows“ režimu</translation>
         </message>
         <message>
-            <source>Printer</source>
-            <translation>Spausdintuvas</translation>
+            <source>Uninstall</source>
+            <translation>Pašalinti</translation>
         </message>
         <message>
             <source>Internet</source>
             <translation>Internetas</translation>
         </message>
         <message>
-            <source>No internet</source>
-            <translation>Nėra interneto</translation>
+            <source>On</source>
+            <translation>Įjungta</translation>
+        </message>
+        <message>
+            <source>This also applies to %1, which is the same program.</source>
+            <translation>Tai taikoma ir programai %1, nes tai ta pati programa.</translation>
+        </message>
+        <message>
+            <source>This blocks the app's own programs. Parts of Windows it uses, such as web pages inside the app, may still go online, and a program run as administrator in Windows can undo it.</source>
+            <translation>Taip užblokuojamos pačios programos vykdomosios dalys. Jos naudojamos „Windows“ dalys, pvz., tinklalapiai programoje, vis tiek gali prisijungti, o „Windows“ administratoriaus teisėmis paleista programa gali blokavimą atšaukti.</translation>
+        </message>
+        <message>
+            <source>Shared by every Windows app</source>
+            <translation>Bendra visoms „Windows“ programoms</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation>Failai ir aplankai</translation>
+        </message>
+        <message>
+            <source>Every app in Windows mode can open the folders you share, so this can't be set for one app.</source>
+            <translation>Kiekviena „Windows“ režimo programa gali atidaryti bendrinamus aplankus, todėl to negalima nustatyti vienai programai.</translation>
+        </message>
+        <message>
+            <source>Camera and microphone</source>
+            <translation>Kamera ir mikrofonas</translation>
+        </message>
+        <message>
+            <source>Chosen for all Windows apps together</source>
+            <translation>Pasirenkama visoms „Windows“ programoms kartu</translation>
+        </message>
+        <message>
+            <source>Printers</source>
+            <translation>Spausdintuvai</translation>
         </message>
     </context>
     <context>
         <name>WindowsAppsPage</name>
         <message>
-            <source>Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.</source>
-            <translation>„Windows“ programos veikia savo smėlio dėžėje. Kiekviena pasiekia tik tai, ką leidžiate, ir tai galite keisti bet kada.</translation>
-        </message>
-        <message>
             <source>Windows app support</source>
             <translation>„Windows“ programų palaikymas</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps in a sandbox. Turn off to block every Windows app.</source>
-            <translation>Paleidžia „Windows“ programas smėlio dėžėje. Išjunkite, kad užblokuotumėte visas „Windows“ programas.</translation>
         </message>
         <message>
             <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
@@ -23392,40 +23420,12 @@
             <translation>Išjungta</translation>
         </message>
         <message>
-            <source>Starting permissions for new apps</source>
-            <translation>Pradiniai naujų programų leidimai</translation>
-        </message>
-        <message>
-            <source>What a newly installed Windows app can reach until you change it</source>
-            <translation>Ką naujai įdiegta „Windows“ programa gali pasiekti, kol to nepakeisite</translation>
-        </message>
-        <message>
-            <source>Starting permissions</source>
-            <translation>Pradiniai leidimai</translation>
-        </message>
-        <message>
-            <source>Documents only, no internet</source>
-            <translation>Tik dokumentai, be interneto</translation>
-        </message>
-        <message>
-            <source>Documents and internet</source>
-            <translation>Dokumentai ir internetas</translation>
-        </message>
-        <message>
-            <source>Its own folder only, no internet</source>
-            <translation>Tik jos pačios aplankas, be interneto</translation>
-        </message>
-        <message>
             <source>Installed Windows apps</source>
             <translation>Įdiegtos „Windows“ programos</translation>
         </message>
         <message>
             <source>Uninstall</source>
             <translation>Pašalinti</translation>
-        </message>
-        <message>
-            <source>Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.</source>
-            <translation>Veikia „Windows“ režime. Kad ją pašalintumėte, atidarykite „Windows“ darbalaukį „Windows“ režimo puslapyje.</translation>
         </message>
         <message>
             <source>No Windows apps yet</source>
@@ -23470,6 +23470,34 @@
         <message>
             <source>Cancel</source>
             <translation>Atšaukti</translation>
+        </message>
+        <message>
+            <source>Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.</source>
+            <translation>„Windows“ programos veikia „Windows“ režimu, atskiroje nuo likusio šio kompiuterio „Windows“ kopijoje. Visos jos naudojasi ten leidžiamais aplankais ir įrenginiais. Pasirinkite programą, kad neleistumėte jai prisijungti prie interneto.</translation>
+        </message>
+        <message>
+            <source>Opens Windows programs and installers. Apps already in Windows mode still open when this is off.</source>
+            <translation>Atidaro „Windows“ programas ir diegimo programas. Programos, kurios jau veikia „Windows“ režimu, atidaromos ir tada, kai tai išjungta.</translation>
+        </message>
+        <message>
+            <source>What a new Windows app can reach</source>
+            <translation>Ką gali pasiekti nauja „Windows“ programa</translation>
+        </message>
+        <message>
+            <source>The internet, and the folders and devices you share with Windows mode</source>
+            <translation>Internetą ir aplankus bei įrenginius, kuriuos bendrinate su „Windows“ režimu</translation>
+        </message>
+        <message>
+            <source>From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.</source>
+            <translation>Iš ankstesnės „Wild OS“ versijos. Jos nebegalima atidaryti, bet jos failai saugomi, kol ją pašalinsite.</translation>
+        </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Veikia „Windows“ režimu</translation>
+        </message>
+        <message>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Nebeįdiegta. Jei įdiegsite iš naujo, ji liks neprisijungusi.</translation>
         </message>
     </context>
     <context>
@@ -23655,6 +23683,50 @@
         <message>
             <source>The details couldn't be read.</source>
             <translation>Išsamios informacijos nepavyko perskaityti.</translation>
+        </message>
+        <message>
+            <source>No internet</source>
+            <translation>Nėra interneto</translation>
+        </message>
+        <message>
+            <source>Blocked by the firewall inside Windows.</source>
+            <translation>Blokuoja „Windows“ užkarda.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Tikrinama</translation>
+        </message>
+        <message>
+            <source>Waiting for Windows to confirm the change.</source>
+            <translation>Laukiama, kol „Windows“ patvirtins pakeitimą.</translation>
+        </message>
+        <message>
+            <source>Not blocked</source>
+            <translation>Neužblokuota</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The block is made when it starts, before the app opens.</source>
+            <translation>„Windows“ neveikia. Blokavimas nustatomas ją paleidus, prieš atidarant programą.</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The app can go online again once it starts.</source>
+            <translation>„Windows“ neveikia. Ją paleidus programa vėl galės prisijungti.</translation>
+        </message>
+        <message>
+            <source>Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs.</source>
+            <translation>„Windows“ dar nepanaikino blokavimo. „Wild OS“ bando toliau, kol veikia „Windows“.</translation>
+        </message>
+        <message>
+            <source>Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.</source>
+            <translation>„Windows“ nepatvirtino blokavimo, todėl ši programa vis dar gali prisijungti prie interneto. „Wild OS“ bando toliau, kol veikia „Windows“.</translation>
+        </message>
+        <message>
+            <source>The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.</source>
+            <translation>„Windows“ užkarda išjungta, todėl ši programa vis dar gali prisijungti prie interneto. Įjunkite ją „Windows“ darbalaukyje.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Kažkas nepavyko. Niekas nepakeista.</translation>
         </message>
     </context>
     <context>

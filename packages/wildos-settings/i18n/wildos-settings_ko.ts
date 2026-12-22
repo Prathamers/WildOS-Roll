@@ -13264,6 +13264,10 @@
             <source>Every update installed, with its version</source>
             <translation>설치된 모든 업데이트 및 버전</translation>
         </message>
+        <message>
+            <source>What it can reach</source>
+            <translation>접근할 수 있는 항목</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -23311,41 +23315,65 @@
         </message>
     </context>
     <context>
-        <name>WindowsApps</name>
+        <name>WindowsAppPage</name>
         <message>
-            <source>Documents</source>
-            <translation>문서</translation>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>더 이상 설치되어 있지 않습니다. 다시 설치해도 오프라인 상태로 유지됩니다.</translation>
         </message>
         <message>
-            <source>Its own folder</source>
-            <translation>자체 폴더</translation>
+            <source>Runs in Windows mode</source>
+            <translation>Windows 모드에서 실행됩니다</translation>
         </message>
         <message>
-            <source>Printer</source>
-            <translation>프린터</translation>
+            <source>Uninstall</source>
+            <translation>제거</translation>
         </message>
         <message>
             <source>Internet</source>
             <translation>인터넷</translation>
         </message>
         <message>
-            <source>No internet</source>
-            <translation>인터넷 없음</translation>
+            <source>On</source>
+            <translation>켬</translation>
+        </message>
+        <message>
+            <source>This also applies to %1, which is the same program.</source>
+            <translation>같은 프로그램인 %1에도 적용됩니다.</translation>
+        </message>
+        <message>
+            <source>This blocks the app's own programs. Parts of Windows it uses, such as web pages inside the app, may still go online, and a program run as administrator in Windows can undo it.</source>
+            <translation>앱 자체의 프로그램을 차단합니다. 앱 안의 웹 페이지처럼 앱이 사용하는 Windows 구성 요소는 계속 인터넷에 연결할 수 있으며, Windows에서 관리자 권한으로 실행한 프로그램은 차단을 해제할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Shared by every Windows app</source>
+            <translation>모든 Windows 앱이 공유</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation>파일 및 폴더</translation>
+        </message>
+        <message>
+            <source>Every app in Windows mode can open the folders you share, so this can't be set for one app.</source>
+            <translation>Windows 모드의 모든 앱이 공유 폴더를 열 수 있으므로 앱 하나에만 설정할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>Camera and microphone</source>
+            <translation>카메라 및 마이크</translation>
+        </message>
+        <message>
+            <source>Chosen for all Windows apps together</source>
+            <translation>모든 Windows 앱에 함께 적용됩니다</translation>
+        </message>
+        <message>
+            <source>Printers</source>
+            <translation>프린터</translation>
         </message>
     </context>
     <context>
         <name>WindowsAppsPage</name>
         <message>
-            <source>Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.</source>
-            <translation>Windows 앱은 자체 샌드박스에서 실행됩니다. 각 앱은 허용한 항목에만 접근할 수 있으며 언제든지 변경할 수 있습니다.</translation>
-        </message>
-        <message>
             <source>Windows app support</source>
             <translation>Windows 앱 지원</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps in a sandbox. Turn off to block every Windows app.</source>
-            <translation>샌드박스에서 Windows 앱을 실행합니다. 끄면 모든 Windows 앱이 차단됩니다.</translation>
         </message>
         <message>
             <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
@@ -23360,40 +23388,12 @@
             <translation>꺼짐</translation>
         </message>
         <message>
-            <source>Starting permissions for new apps</source>
-            <translation>새 앱의 시작 권한</translation>
-        </message>
-        <message>
-            <source>What a newly installed Windows app can reach until you change it</source>
-            <translation>새로 설치한 Windows 앱이 변경하기 전까지 접근할 수 있는 항목</translation>
-        </message>
-        <message>
-            <source>Starting permissions</source>
-            <translation>시작 권한</translation>
-        </message>
-        <message>
-            <source>Documents only, no internet</source>
-            <translation>문서만, 인터넷 없음</translation>
-        </message>
-        <message>
-            <source>Documents and internet</source>
-            <translation>문서 및 인터넷</translation>
-        </message>
-        <message>
-            <source>Its own folder only, no internet</source>
-            <translation>자체 폴더만, 인터넷 없음</translation>
-        </message>
-        <message>
             <source>Installed Windows apps</source>
             <translation>설치된 Windows 앱</translation>
         </message>
         <message>
             <source>Uninstall</source>
             <translation>제거</translation>
-        </message>
-        <message>
-            <source>Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.</source>
-            <translation>Windows 모드에서 실행됩니다. 제거하려면 Windows 모드 페이지에서 Windows 바탕 화면을 여세요.</translation>
         </message>
         <message>
             <source>No Windows apps yet</source>
@@ -23438,6 +23438,34 @@
         <message>
             <source>Cancel</source>
             <translation>취소</translation>
+        </message>
+        <message>
+            <source>Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.</source>
+            <translation>Windows 앱은 이 PC의 나머지 부분과 분리된 Windows인 Windows 모드에서 실행됩니다. 모든 앱이 그곳에서 허용한 폴더와 장치를 공유합니다. 인터넷 연결을 막으려면 앱을 선택하세요.</translation>
+        </message>
+        <message>
+            <source>Opens Windows programs and installers. Apps already in Windows mode still open when this is off.</source>
+            <translation>Windows 프로그램과 설치 프로그램을 엽니다. 이미 Windows 모드에 있는 앱은 이 설정을 꺼도 열립니다.</translation>
+        </message>
+        <message>
+            <source>What a new Windows app can reach</source>
+            <translation>새 Windows 앱이 액세스할 수 있는 항목</translation>
+        </message>
+        <message>
+            <source>The internet, and the folders and devices you share with Windows mode</source>
+            <translation>인터넷과 Windows 모드에 공유한 폴더 및 장치</translation>
+        </message>
+        <message>
+            <source>From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.</source>
+            <translation>이전 버전의 Wild OS에서 설치한 앱입니다. 더 이상 열 수 없지만 제거할 때까지 파일이 보관됩니다.</translation>
+        </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Windows 모드에서 실행됩니다</translation>
+        </message>
+        <message>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>더 이상 설치되어 있지 않습니다. 다시 설치해도 오프라인 상태로 유지됩니다.</translation>
         </message>
     </context>
     <context>
@@ -23621,6 +23649,50 @@
         <message>
             <source>The details couldn't be read.</source>
             <translation>세부 정보를 읽을 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>No internet</source>
+            <translation>인터넷 없음</translation>
+        </message>
+        <message>
+            <source>Blocked by the firewall inside Windows.</source>
+            <translation>Windows의 방화벽이 차단했습니다.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>확인 중</translation>
+        </message>
+        <message>
+            <source>Waiting for Windows to confirm the change.</source>
+            <translation>Windows가 변경을 확인하기를 기다리는 중입니다.</translation>
+        </message>
+        <message>
+            <source>Not blocked</source>
+            <translation>차단되지 않음</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The block is made when it starts, before the app opens.</source>
+            <translation>Windows가 실행되고 있지 않습니다. Windows가 시작될 때 앱이 열리기 전에 차단됩니다.</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The app can go online again once it starts.</source>
+            <translation>Windows가 실행되고 있지 않습니다. Windows가 시작되면 앱이 다시 인터넷에 연결할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows가 아직 차단을 해제하지 않았습니다. Windows가 실행되는 동안 Wild OS가 계속 시도합니다.</translation>
+        </message>
+        <message>
+            <source>Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows가 차단을 확인하지 않아 이 앱이 아직 인터넷에 연결할 수 있습니다. Windows가 실행되는 동안 Wild OS가 계속 시도합니다.</translation>
+        </message>
+        <message>
+            <source>The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.</source>
+            <translation>Windows의 방화벽이 꺼져 있어 이 앱이 아직 인터넷에 연결할 수 있습니다. Windows 바탕 화면에서 켜세요.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>문제가 발생했습니다. 변경된 내용은 없습니다.</translation>
         </message>
     </context>
     <context>

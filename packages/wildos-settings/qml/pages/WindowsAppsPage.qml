@@ -3,20 +3,20 @@ import QtQuick.Layouts
 import WildOS.Settings
 import WildOS.UI as UI
 
-// Windows apps, laid out as WinAppsSettings.dc.html. The App Bridge runs
-// each Windows app in a Wine prefix of its own; this page holds its two
-// settings, lists the apps it has set up and can remove them. Until the
-// bridge is installed the switches are held back and say so.
+// Windows apps, laid out as WinAppsSettings.dc.html. Every Windows app runs in
+// Windows mode, where they all share one Windows; each opens a page saying
+// what it can reach. Apps an early Wild OS ran with Wine, in a sandbox each,
+// can't open any more and are listed only so their folders can be removed.
 PageScroll {
     id: page
 
     property var removing: null
-    readonly property var windowsModeApps: WindowsMode.state === "ready" ? (WindowsMode.status.apps || []) : []
+    readonly property var windowsModeApps: WindowsMode.state === "ready" ? (WindowsMode.status.apps || []).concat(WindowsMode.status.keptOffline || []) : []
 
     UI.Label {
         Layout.fillWidth: true
         Layout.maximumWidth: 720
-        text: qsTr("Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.")
+        text: qsTr("Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.")
         size: 14
         lineHeightMode: Text.FixedHeight
         lineHeight: 22 * UI.Style.textScale
@@ -34,7 +34,7 @@ PageScroll {
             UI.SettingRow {
                 title: qsTr("Windows app support")
                 description: WindowsApps.installed
-                    ? qsTr("Runs Windows apps in a sandbox. Turn off to block every Windows app.")
+                    ? qsTr("Opens Windows programs and installers. Apps already in Windows mode still open when this is off.")
                     : qsTr("The part of Wild OS that runs Windows apps is not installed on this computer yet.")
                 enabled: WindowsApps.installed
                 status: (WindowsApps.installed && WindowsApps.enabled) ? qsTr("On") : qsTr("Off")
@@ -48,22 +48,11 @@ PageScroll {
             }
 
             UI.SettingRow {
-                title: qsTr("Starting permissions for new apps")
-                description: qsTr("What a newly installed Windows app can reach until you change it")
-
-                UI.ComboBox {
-                    anchors.verticalCenter: parent.verticalCenter
-                    Accessible.name: qsTr("Starting permissions")
-                    enabled: WindowsApps.installed && WindowsApps.enabled
-                    model: [
-                        { value: "documents-offline", text: qsTr("Documents only, no internet") },
-                        { value: "documents-online", text: qsTr("Documents and internet") },
-                        { value: "own-offline", text: qsTr("Its own folder only, no internet") }
-                    ]
-                    readonly property var choice: WindowsApps.startingPermissions
-                    currentIndex: model ? model.findIndex(o => o.value === choice) : -1
-                    onActivated: index => WindowsApps.setStartingPermissions(model[index].value)
-                }
+                visible: WindowsMode.state === "ready"
+                title: qsTr("What a new Windows app can reach")
+                description: qsTr("The internet, and the folders and devices you share with Windows mode")
+                chevron: true
+                onClicked: Navigator.openSetting("windowsmode", "Folders Windows apps can see")
             }
         }
     }
@@ -121,6 +110,7 @@ PageScroll {
                         iconName: "windowsapps"
                         themeIcon: modelData.icon
                         title: modelData.title
+                        description: qsTr("From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.")
 
                         UI.Button {
                             anchors.verticalCenter: parent.verticalCenter
@@ -130,32 +120,34 @@ PageScroll {
                                 appDialog.open();
                             }
                         }
-
-                        below: Repeater {
-                            model: app.modelData.permissions
-
-                            UI.Chip {
-                                required property var modelData
-                                text: modelData.text
-                                granted: modelData.granted
-                            }
-                        }
                     }
                 }
 
                 // Apps installed inside Windows mode, as its Start menu lists
-                // them. They are removed inside Windows, like any program.
+                // them, then blocked ones that have gone from it.
                 Repeater {
                     model: page.windowsModeApps
 
                     UI.SettingRow {
+                        id: modeApp
                         required property var modelData
+                        readonly property var access: WindowsMode.internetAccess(modelData)
                         minHeight: 68
                         iconTile: true
                         iconName: "windowsapps"
-                        themeIcon: modelData.icon
+                        themeIcon: modelData.icon || ""
                         title: modelData.name
-                        description: qsTr("Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.")
+                        description: modelData.icon ? qsTr("Runs in Windows mode") : qsTr("No longer installed. It stays offline if you install it again.")
+                        // The one or two words always fit beside the name, and
+                        // wrapping them made the row measure itself in a circle.
+                        wrapBelow: 0
+                        status: access.status
+                        statusColor: access.warning ? UI.Style.warning : UI.Style.inkMuted
+                        chevron: true
+                        onClicked: {
+                            Navigator.subject = modeApp.modelData.id;
+                            Navigator.open("windowsapp");
+                        }
                     }
                 }
 

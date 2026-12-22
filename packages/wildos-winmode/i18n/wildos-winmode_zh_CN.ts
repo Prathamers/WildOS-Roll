@@ -904,6 +904,10 @@
             <source>Restart this PC to finish.</source>
             <translation>重启这台电脑以完成操作。</translation>
         </message>
+        <message>
+            <source>%1 may still be able to go online. See Windows apps in Settings.</source>
+            <translation>%1 可能仍能联网。请查看“设置”中的“Windows 应用”。</translation>
+        </message>
     </context>
     <context>
         <name>SetupApp</name>

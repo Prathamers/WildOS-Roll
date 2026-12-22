@@ -13264,6 +13264,10 @@
             <source>Every update installed, with its version</source>
             <translation>Yüklenen her güncelleştirme, sürümüyle birlikte</translation>
         </message>
+        <message>
+            <source>What it can reach</source>
+            <translation>Erişebildikleri</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -23311,41 +23315,65 @@
         </message>
     </context>
     <context>
-        <name>WindowsApps</name>
+        <name>WindowsAppPage</name>
         <message>
-            <source>Documents</source>
-            <translation>Belgeler</translation>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Artık yüklü değil. Yeniden yüklerseniz çevrimdışı kalır.</translation>
         </message>
         <message>
-            <source>Its own folder</source>
-            <translation>Kendi klasörü</translation>
+            <source>Runs in Windows mode</source>
+            <translation>Windows modunda çalışır</translation>
         </message>
         <message>
-            <source>Printer</source>
-            <translation>Yazıcı</translation>
+            <source>Uninstall</source>
+            <translation>Kaldır</translation>
         </message>
         <message>
             <source>Internet</source>
             <translation>İnternet</translation>
         </message>
         <message>
-            <source>No internet</source>
-            <translation>İnternet yok</translation>
+            <source>On</source>
+            <translation>Açık</translation>
+        </message>
+        <message>
+            <source>This also applies to %1, which is the same program.</source>
+            <translation>Bu, aynı program olduğu için şunlar için de geçerlidir: %1.</translation>
+        </message>
+        <message>
+            <source>This blocks the app's own programs. Parts of Windows it uses, such as web pages inside the app, may still go online, and a program run as administrator in Windows can undo it.</source>
+            <translation>Bu, uygulamanın kendi programlarını engeller. Kullandığı Windows parçaları, örneğin uygulama içindeki web sayfaları, yine de internete bağlanabilir ve Windows'ta yönetici olarak çalıştırılan bir program engeli kaldırabilir.</translation>
+        </message>
+        <message>
+            <source>Shared by every Windows app</source>
+            <translation>Tüm Windows uygulamalarının ortak kullandıkları</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation>Dosyalar ve klasörler</translation>
+        </message>
+        <message>
+            <source>Every app in Windows mode can open the folders you share, so this can't be set for one app.</source>
+            <translation>Windows modundaki her uygulama paylaştığınız klasörleri açabilir, bu yüzden bu tek bir uygulama için ayarlanamaz.</translation>
+        </message>
+        <message>
+            <source>Camera and microphone</source>
+            <translation>Kamera ve mikrofon</translation>
+        </message>
+        <message>
+            <source>Chosen for all Windows apps together</source>
+            <translation>Tüm Windows uygulamaları için birlikte seçilir</translation>
+        </message>
+        <message>
+            <source>Printers</source>
+            <translation>Yazıcılar</translation>
         </message>
     </context>
     <context>
         <name>WindowsAppsPage</name>
         <message>
-            <source>Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.</source>
-            <translation>Windows uygulamaları kendi korumalı alanlarında çalışır. Her biri yalnızca izin verdiğinize erişir ve bunu istediğiniz zaman değiştirebilirsiniz.</translation>
-        </message>
-        <message>
             <source>Windows app support</source>
             <translation>Windows uygulama desteği</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps in a sandbox. Turn off to block every Windows app.</source>
-            <translation>Windows uygulamalarını korumalı alanda çalıştırır. Her Windows uygulamasını engellemek için kapatın.</translation>
         </message>
         <message>
             <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
@@ -23360,40 +23388,12 @@
             <translation>Kapalı</translation>
         </message>
         <message>
-            <source>Starting permissions for new apps</source>
-            <translation>Yeni uygulamalar için başlangıç izinleri</translation>
-        </message>
-        <message>
-            <source>What a newly installed Windows app can reach until you change it</source>
-            <translation>Yeni yüklenen bir Windows uygulamasının siz değiştirene kadar erişebildikleri</translation>
-        </message>
-        <message>
-            <source>Starting permissions</source>
-            <translation>Başlangıç izinleri</translation>
-        </message>
-        <message>
-            <source>Documents only, no internet</source>
-            <translation>Yalnızca Belgeler, internet yok</translation>
-        </message>
-        <message>
-            <source>Documents and internet</source>
-            <translation>Belgeler ve internet</translation>
-        </message>
-        <message>
-            <source>Its own folder only, no internet</source>
-            <translation>Yalnızca kendi klasörü, internet yok</translation>
-        </message>
-        <message>
             <source>Installed Windows apps</source>
             <translation>Yüklü Windows uygulamaları</translation>
         </message>
         <message>
             <source>Uninstall</source>
             <translation>Kaldır</translation>
-        </message>
-        <message>
-            <source>Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.</source>
-            <translation>Windows modunda çalışır. Kaldırmak için Windows modu sayfasından Windows masaüstünü açın.</translation>
         </message>
         <message>
             <source>No Windows apps yet</source>
@@ -23438,6 +23438,34 @@
         <message>
             <source>Cancel</source>
             <translation>İptal</translation>
+        </message>
+        <message>
+            <source>Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.</source>
+            <translation>Windows uygulamaları Windows modunda, yani bu bilgisayarın geri kalanından ayrı bir Windows kopyasında çalışır. Hepsi orada izin verdiğiniz klasörleri ve cihazları paylaşır. İnternete bağlanmasını engellemek için bir uygulama seçin.</translation>
+        </message>
+        <message>
+            <source>Opens Windows programs and installers. Apps already in Windows mode still open when this is off.</source>
+            <translation>Windows programlarını ve yükleyicilerini açar. Windows modunda bulunan uygulamalar bu kapalıyken de açılır.</translation>
+        </message>
+        <message>
+            <source>What a new Windows app can reach</source>
+            <translation>Yeni bir Windows uygulamasının erişebildikleri</translation>
+        </message>
+        <message>
+            <source>The internet, and the folders and devices you share with Windows mode</source>
+            <translation>İnternet ile Windows moduyla paylaştığınız klasörler ve cihazlar</translation>
+        </message>
+        <message>
+            <source>From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.</source>
+            <translation>Önceki bir Wild OS sürümünden. Artık açılamaz, ancak siz kaldırana kadar dosyaları saklanır.</translation>
+        </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Windows modunda çalışır</translation>
+        </message>
+        <message>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Artık yüklü değil. Yeniden yüklerseniz çevrimdışı kalır.</translation>
         </message>
     </context>
     <context>
@@ -23621,6 +23649,50 @@
         <message>
             <source>The details couldn't be read.</source>
             <translation>Ayrıntılar okunamadı.</translation>
+        </message>
+        <message>
+            <source>No internet</source>
+            <translation>İnternet yok</translation>
+        </message>
+        <message>
+            <source>Blocked by the firewall inside Windows.</source>
+            <translation>Windows'un güvenlik duvarı tarafından engellendi.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Denetleniyor</translation>
+        </message>
+        <message>
+            <source>Waiting for Windows to confirm the change.</source>
+            <translation>Windows'un değişikliği onaylaması bekleniyor.</translation>
+        </message>
+        <message>
+            <source>Not blocked</source>
+            <translation>Engellenmedi</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The block is made when it starts, before the app opens.</source>
+            <translation>Windows çalışmıyor. Engel, Windows başladığında, uygulama açılmadan önce uygulanır.</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The app can go online again once it starts.</source>
+            <translation>Windows çalışmıyor. Windows başladığında uygulama yeniden internete bağlanabilir.</translation>
+        </message>
+        <message>
+            <source>Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows engeli henüz kaldırmadı. Windows çalıştığı sürece Wild OS denemeye devam eder.</translation>
+        </message>
+        <message>
+            <source>Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows engeli onaylamadı, bu yüzden bu uygulama hâlâ internete bağlanabilir. Windows çalıştığı sürece Wild OS denemeye devam eder.</translation>
+        </message>
+        <message>
+            <source>The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.</source>
+            <translation>Windows'un güvenlik duvarı kapalı, bu yüzden bu uygulama hâlâ internete bağlanabilir. Windows masaüstünde açın.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Bir şeyler ters gitti. Hiçbir şey değiştirilmedi.</translation>
         </message>
     </context>
     <context>

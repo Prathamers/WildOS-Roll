@@ -904,6 +904,10 @@
             <source>Restart this PC to finish.</source>
             <translation>Paleiskite šį kompiuterį iš naujo, kad baigtumėte.</translation>
         </message>
+        <message>
+            <source>%1 may still be able to go online. See Windows apps in Settings.</source>
+            <translation>%1 galbūt vis dar gali prisijungti prie interneto. Žr. „Windows“ programas nustatymuose.</translation>
+        </message>
     </context>
     <context>
         <name>SetupApp</name>

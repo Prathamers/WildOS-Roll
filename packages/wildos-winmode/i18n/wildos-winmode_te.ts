@@ -904,6 +904,10 @@
             <source>Restart this PC to finish.</source>
             <translation>పూర్తి చేయడానికి ఈ PCని పునఃప్రారంభించండి.</translation>
         </message>
+        <message>
+            <source>%1 may still be able to go online. See Windows apps in Settings.</source>
+            <translation>%1 ఇప్పటికీ ఆన్‌లైన్‌కు వెళ్లవచ్చు. సెట్టింగ్‌లలో Windows యాప్‌లను చూడండి.</translation>
+        </message>
     </context>
     <context>
         <name>SetupApp</name>

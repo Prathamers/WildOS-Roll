@@ -13264,6 +13264,10 @@
             <source>Every update installed, with its version</source>
             <translation>Mọi bản cập nhật đã cài đặt, kèm phiên bản</translation>
         </message>
+        <message>
+            <source>What it can reach</source>
+            <translation>Những gì ứng dụng có thể truy cập</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -23311,41 +23315,65 @@
         </message>
     </context>
     <context>
-        <name>WindowsApps</name>
+        <name>WindowsAppPage</name>
         <message>
-            <source>Documents</source>
-            <translation>Tài liệu</translation>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Không còn được cài đặt. Ứng dụng vẫn ngoại tuyến nếu bạn cài đặt lại.</translation>
         </message>
         <message>
-            <source>Its own folder</source>
-            <translation>Thư mục riêng của ứng dụng</translation>
+            <source>Runs in Windows mode</source>
+            <translation>Chạy trong chế độ Windows</translation>
         </message>
         <message>
-            <source>Printer</source>
-            <translation>Máy in</translation>
+            <source>Uninstall</source>
+            <translation>Gỡ cài đặt</translation>
         </message>
         <message>
             <source>Internet</source>
             <translation>Internet</translation>
         </message>
         <message>
-            <source>No internet</source>
-            <translation>Không có internet</translation>
+            <source>On</source>
+            <translation>Bật</translation>
+        </message>
+        <message>
+            <source>This also applies to %1, which is the same program.</source>
+            <translation>Điều này cũng áp dụng cho %1, vì đó là cùng một chương trình.</translation>
+        </message>
+        <message>
+            <source>This blocks the app's own programs. Parts of Windows it uses, such as web pages inside the app, may still go online, and a program run as administrator in Windows can undo it.</source>
+            <translation>Thao tác này chặn các chương trình của chính ứng dụng. Các phần của Windows mà ứng dụng dùng, như trang web bên trong ứng dụng, có thể vẫn truy cập Internet, và một chương trình chạy với quyền quản trị viên trong Windows có thể hủy việc chặn.</translation>
+        </message>
+        <message>
+            <source>Shared by every Windows app</source>
+            <translation>Dùng chung cho mọi ứng dụng Windows</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation>Tệp và thư mục</translation>
+        </message>
+        <message>
+            <source>Every app in Windows mode can open the folders you share, so this can't be set for one app.</source>
+            <translation>Mọi ứng dụng trong chế độ Windows đều mở được các thư mục bạn chia sẻ, nên không thể đặt riêng cho một ứng dụng.</translation>
+        </message>
+        <message>
+            <source>Camera and microphone</source>
+            <translation>Camera và micrô</translation>
+        </message>
+        <message>
+            <source>Chosen for all Windows apps together</source>
+            <translation>Được chọn chung cho tất cả ứng dụng Windows</translation>
+        </message>
+        <message>
+            <source>Printers</source>
+            <translation>Máy in</translation>
         </message>
     </context>
     <context>
         <name>WindowsAppsPage</name>
         <message>
-            <source>Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.</source>
-            <translation>Ứng dụng Windows chạy trong sandbox riêng. Mỗi ứng dụng chỉ truy cập được những gì bạn cho phép, và bạn có thể thay đổi bất cứ lúc nào.</translation>
-        </message>
-        <message>
             <source>Windows app support</source>
             <translation>Hỗ trợ ứng dụng Windows</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps in a sandbox. Turn off to block every Windows app.</source>
-            <translation>Chạy ứng dụng Windows trong sandbox. Tắt để chặn mọi ứng dụng Windows.</translation>
         </message>
         <message>
             <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
@@ -23360,40 +23388,12 @@
             <translation>Tắt</translation>
         </message>
         <message>
-            <source>Starting permissions for new apps</source>
-            <translation>Quyền ban đầu cho ứng dụng mới</translation>
-        </message>
-        <message>
-            <source>What a newly installed Windows app can reach until you change it</source>
-            <translation>Những gì ứng dụng Windows mới cài có thể truy cập cho đến khi bạn thay đổi</translation>
-        </message>
-        <message>
-            <source>Starting permissions</source>
-            <translation>Quyền ban đầu</translation>
-        </message>
-        <message>
-            <source>Documents only, no internet</source>
-            <translation>Chỉ Tài liệu, không có internet</translation>
-        </message>
-        <message>
-            <source>Documents and internet</source>
-            <translation>Tài liệu và internet</translation>
-        </message>
-        <message>
-            <source>Its own folder only, no internet</source>
-            <translation>Chỉ thư mục riêng, không có internet</translation>
-        </message>
-        <message>
             <source>Installed Windows apps</source>
             <translation>Ứng dụng Windows đã cài</translation>
         </message>
         <message>
             <source>Uninstall</source>
             <translation>Gỡ cài đặt</translation>
-        </message>
-        <message>
-            <source>Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.</source>
-            <translation>Chạy trong chế độ Windows. Để gỡ cài đặt, hãy mở màn hình nền Windows từ trang chế độ Windows.</translation>
         </message>
         <message>
             <source>No Windows apps yet</source>
@@ -23438,6 +23438,34 @@
         <message>
             <source>Cancel</source>
             <translation>Hủy</translation>
+        </message>
+        <message>
+            <source>Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.</source>
+            <translation>Ứng dụng Windows chạy trong chế độ Windows, một bản Windows tách biệt với phần còn lại của PC này. Tất cả dùng chung các thư mục và thiết bị bạn cho phép ở đó. Chọn một ứng dụng để ngăn ứng dụng đó truy cập Internet.</translation>
+        </message>
+        <message>
+            <source>Opens Windows programs and installers. Apps already in Windows mode still open when this is off.</source>
+            <translation>Mở các chương trình và trình cài đặt Windows. Ứng dụng đã có trong chế độ Windows vẫn mở được khi mục này tắt.</translation>
+        </message>
+        <message>
+            <source>What a new Windows app can reach</source>
+            <translation>Ứng dụng Windows mới có thể truy cập những gì</translation>
+        </message>
+        <message>
+            <source>The internet, and the folders and devices you share with Windows mode</source>
+            <translation>Internet cùng các thư mục và thiết bị bạn chia sẻ với chế độ Windows</translation>
+        </message>
+        <message>
+            <source>From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.</source>
+            <translation>Từ phiên bản Wild OS cũ hơn. Ứng dụng này không mở được nữa, nhưng các tệp của nó được giữ lại cho đến khi bạn gỡ cài đặt.</translation>
+        </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Chạy trong chế độ Windows</translation>
+        </message>
+        <message>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Không còn được cài đặt. Ứng dụng vẫn ngoại tuyến nếu bạn cài đặt lại.</translation>
         </message>
     </context>
     <context>
@@ -23621,6 +23649,50 @@
         <message>
             <source>The details couldn't be read.</source>
             <translation>Không thể đọc chi tiết.</translation>
+        </message>
+        <message>
+            <source>No internet</source>
+            <translation>Không có internet</translation>
+        </message>
+        <message>
+            <source>Blocked by the firewall inside Windows.</source>
+            <translation>Bị tường lửa trong Windows chặn.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Đang kiểm tra</translation>
+        </message>
+        <message>
+            <source>Waiting for Windows to confirm the change.</source>
+            <translation>Đang chờ Windows xác nhận thay đổi.</translation>
+        </message>
+        <message>
+            <source>Not blocked</source>
+            <translation>Chưa bị chặn</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The block is made when it starts, before the app opens.</source>
+            <translation>Windows không chạy. Việc chặn được thực hiện khi Windows khởi động, trước khi ứng dụng mở.</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The app can go online again once it starts.</source>
+            <translation>Windows không chạy. Ứng dụng có thể truy cập Internet trở lại khi Windows khởi động.</translation>
+        </message>
+        <message>
+            <source>Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows chưa gỡ bỏ việc chặn. Wild OS tiếp tục thử trong khi Windows đang chạy.</translation>
+        </message>
+        <message>
+            <source>Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows chưa xác nhận việc chặn, nên ứng dụng này có thể vẫn truy cập được Internet. Wild OS tiếp tục thử trong khi Windows đang chạy.</translation>
+        </message>
+        <message>
+            <source>The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.</source>
+            <translation>Tường lửa trong Windows đang tắt, nên ứng dụng này vẫn truy cập được Internet. Hãy bật tường lửa trên màn hình Windows.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Đã xảy ra lỗi. Chưa có gì bị thay đổi.</translation>
         </message>
     </context>
     <context>

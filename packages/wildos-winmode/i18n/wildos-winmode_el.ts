@@ -904,6 +904,10 @@
             <source>Restart this PC to finish.</source>
             <translation>Κάντε επανεκκίνηση του υπολογιστή για να ολοκληρωθεί η διαδικασία.</translation>
         </message>
+        <message>
+            <source>%1 may still be able to go online. See Windows apps in Settings.</source>
+            <translation>Η εφαρμογή %1 ίσως μπορεί ακόμη να συνδεθεί στο διαδίκτυο. Δείτε τις Εφαρμογές Windows στις Ρυθμίσεις.</translation>
+        </message>
     </context>
     <context>
         <name>SetupApp</name>

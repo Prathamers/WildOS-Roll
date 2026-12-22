@@ -214,7 +214,9 @@ QtObject {
             keywords: "x11 xwayland legacy older apps keyboard shortcuts push to talk eavesdrop global shortcuts" },
 
         "windowsapps": { title: QT_TR_NOOP("Windows apps"), icon: "windowsapps", component: "WindowsAppsPage",
-            keywords: "windows exe msi programs wine run windows programs compatibility sandbox" },
+            keywords: "windows exe msi programs wine run windows programs compatibility sandbox internet access block app firewall permissions reach" },
+        // One Windows app, chosen on Windows apps (Navigator.subject).
+        "windowsapp": { title: QT_TR_NOOP("What it can reach"), parent: "windowsapps", icon: "windowsapps", component: "WindowsAppPage" },
         "windowsmode": { title: QT_TR_NOOP("Windows mode"), parent: "windowsapps", icon: "windowsapps", component: "WindowsModePage",
             description: QT_TR_NOOP("Real Windows in the background, for Office and other programs"),
             keywords: "windows mode virtual machine vm office word excel licence product key activation remoteapp memory repair border frame colour color edge qubes" },
@@ -458,6 +460,9 @@ QtObject {
         }
         if (p.window) {
             return KcmHost.available(p.window);
+        }
+        if (id === "windowsapp") {
+            return Navigator.subject.length > 0;
         }
         if (id === "startupdisk") {
             return StartupDisk.installed;
@@ -719,7 +724,8 @@ QtObject {
         const named = aliases[tokens.join("")] || aliases[tokens.join("-")] || "";
         const found = [];
         for (const id in all) {
-            if (!exists(id)) {
+            // The page of one Windows app means nothing without the app.
+            if (!exists(id) || id === "windowsapp") {
                 continue;
             }
             const entry = searchIndex[id];

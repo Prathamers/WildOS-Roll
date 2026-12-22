@@ -13280,6 +13280,10 @@
             <source>Every update installed, with its version</source>
             <translation>Všetky nainštalované aktualizácie a ich verzie</translation>
         </message>
+        <message>
+            <source>What it can reach</source>
+            <translation>K čomu sa dostane</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -23343,41 +23347,65 @@
         </message>
     </context>
     <context>
-        <name>WindowsApps</name>
+        <name>WindowsAppPage</name>
         <message>
-            <source>Documents</source>
-            <translation>Dokumenty</translation>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Už nie je nainštalovaná. Ak ju nainštalujete znova, zostane offline.</translation>
         </message>
         <message>
-            <source>Its own folder</source>
-            <translation>Vlastný priečinok</translation>
+            <source>Runs in Windows mode</source>
+            <translation>Beží v režime Windows</translation>
         </message>
         <message>
-            <source>Printer</source>
-            <translation>Tlačiareň</translation>
+            <source>Uninstall</source>
+            <translation>Odinštalovať</translation>
         </message>
         <message>
             <source>Internet</source>
             <translation>Internet</translation>
         </message>
         <message>
-            <source>No internet</source>
-            <translation>Bez internetu</translation>
+            <source>On</source>
+            <translation>Zapnuté</translation>
+        </message>
+        <message>
+            <source>This also applies to %1, which is the same program.</source>
+            <translation>Platí to aj pre %1, pretože ide o rovnaký program.</translation>
+        </message>
+        <message>
+            <source>This blocks the app's own programs. Parts of Windows it uses, such as web pages inside the app, may still go online, and a program run as administrator in Windows can undo it.</source>
+            <translation>Týmto sa zablokujú vlastné programy aplikácie. Časti systému Windows, ktoré používa, napríklad webové stránky v aplikácii, sa môžu naďalej pripájať a program spustený v systéme Windows ako správca môže blokovanie zrušiť.</translation>
+        </message>
+        <message>
+            <source>Shared by every Windows app</source>
+            <translation>Zdieľané všetkými aplikáciami Windows</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation>Súbory a priečinky</translation>
+        </message>
+        <message>
+            <source>Every app in Windows mode can open the folders you share, so this can't be set for one app.</source>
+            <translation>Každá aplikácia v režime Windows môže otvoriť zdieľané priečinky, takže sa to nedá nastaviť pre jednu aplikáciu.</translation>
+        </message>
+        <message>
+            <source>Camera and microphone</source>
+            <translation>Kamera a mikrofón</translation>
+        </message>
+        <message>
+            <source>Chosen for all Windows apps together</source>
+            <translation>Vyberá sa pre všetky aplikácie Windows spoločne</translation>
+        </message>
+        <message>
+            <source>Printers</source>
+            <translation>Tlačiarne</translation>
         </message>
     </context>
     <context>
         <name>WindowsAppsPage</name>
         <message>
-            <source>Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.</source>
-            <translation>Aplikácie pre Windows bežia vo vlastnom izolovanom prostredí. Každá sa dostane iba k tomu, čo povolíte, a môžete to kedykoľvek zmeniť.</translation>
-        </message>
-        <message>
             <source>Windows app support</source>
             <translation>Podpora aplikácií pre Windows</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps in a sandbox. Turn off to block every Windows app.</source>
-            <translation>Spúšťa aplikácie pre Windows v izolovanom prostredí. Vypnutím zablokujete všetky aplikácie pre Windows.</translation>
         </message>
         <message>
             <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
@@ -23392,40 +23420,12 @@
             <translation>Vypnuté</translation>
         </message>
         <message>
-            <source>Starting permissions for new apps</source>
-            <translation>Východiskové povolenia pre nové aplikácie</translation>
-        </message>
-        <message>
-            <source>What a newly installed Windows app can reach until you change it</source>
-            <translation>K čomu sa novo nainštalovaná aplikácia pre Windows dostane, kým to nezmeníte</translation>
-        </message>
-        <message>
-            <source>Starting permissions</source>
-            <translation>Východiskové povolenia</translation>
-        </message>
-        <message>
-            <source>Documents only, no internet</source>
-            <translation>Iba dokumenty, bez internetu</translation>
-        </message>
-        <message>
-            <source>Documents and internet</source>
-            <translation>Dokumenty a internet</translation>
-        </message>
-        <message>
-            <source>Its own folder only, no internet</source>
-            <translation>Iba vlastný priečinok, bez internetu</translation>
-        </message>
-        <message>
             <source>Installed Windows apps</source>
             <translation>Nainštalované aplikácie pre Windows</translation>
         </message>
         <message>
             <source>Uninstall</source>
             <translation>Odinštalovať</translation>
-        </message>
-        <message>
-            <source>Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.</source>
-            <translation>Beží v režime Windows. Ak ju chcete odinštalovať, otvorte pracovnú plochu Windows na stránke režimu Windows.</translation>
         </message>
         <message>
             <source>No Windows apps yet</source>
@@ -23470,6 +23470,34 @@
         <message>
             <source>Cancel</source>
             <translation>Zrušiť</translation>
+        </message>
+        <message>
+            <source>Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.</source>
+            <translation>Aplikácie Windows bežia v režime Windows, čo je kópia systému Windows oddelená od zvyšku tohto počítača. Všetky zdieľajú priečinky a zariadenia, ktoré tam povolíte. Vyberte aplikáciu, ktorej chcete zabrániť v prístupe na internet.</translation>
+        </message>
+        <message>
+            <source>Opens Windows programs and installers. Apps already in Windows mode still open when this is off.</source>
+            <translation>Otvára programy a inštalátory pre Windows. Aplikácie, ktoré už sú v režime Windows, sa otvoria, aj keď je táto možnosť vypnutá.</translation>
+        </message>
+        <message>
+            <source>What a new Windows app can reach</source>
+            <translation>K čomu má prístup nová aplikácia Windows</translation>
+        </message>
+        <message>
+            <source>The internet, and the folders and devices you share with Windows mode</source>
+            <translation>Internet a priečinky a zariadenia, ktoré zdieľate s režimom Windows</translation>
+        </message>
+        <message>
+            <source>From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.</source>
+            <translation>Zo staršej verzie Wild OS. Už sa nedá otvoriť, ale jej súbory sa zachovajú, kým ju neodinštalujete.</translation>
+        </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Beží v režime Windows</translation>
+        </message>
+        <message>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Už nie je nainštalovaná. Ak ju nainštalujete znova, zostane offline.</translation>
         </message>
     </context>
     <context>
@@ -23655,6 +23683,50 @@
         <message>
             <source>The details couldn't be read.</source>
             <translation>Podrobnosti sa nepodarilo prečítať.</translation>
+        </message>
+        <message>
+            <source>No internet</source>
+            <translation>Bez internetu</translation>
+        </message>
+        <message>
+            <source>Blocked by the firewall inside Windows.</source>
+            <translation>Blokované bránou firewall v systéme Windows.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Kontroluje sa</translation>
+        </message>
+        <message>
+            <source>Waiting for Windows to confirm the change.</source>
+            <translation>Čaká sa, kým Windows potvrdí zmenu.</translation>
+        </message>
+        <message>
+            <source>Not blocked</source>
+            <translation>Neblokované</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The block is made when it starts, before the app opens.</source>
+            <translation>Windows nie je spustený. Blokovanie sa nastaví pri jeho spustení, skôr než sa aplikácia otvorí.</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The app can go online again once it starts.</source>
+            <translation>Windows nie je spustený. Po jeho spustení sa aplikácia bude môcť znova pripojiť.</translation>
+        </message>
+        <message>
+            <source>Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows blokovanie ešte nezrušil. Wild OS to bude skúšať, kým Windows beží.</translation>
+        </message>
+        <message>
+            <source>Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows blokovanie nepotvrdil, takže táto aplikácia sa možno môže naďalej pripájať. Wild OS to bude skúšať, kým Windows beží.</translation>
+        </message>
+        <message>
+            <source>The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.</source>
+            <translation>Brána firewall v systéme Windows je vypnutá, takže táto aplikácia sa môže naďalej pripájať. Zapnite ju na pracovnej ploche Windows.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Niečo sa pokazilo. Nič sa nezmenilo.</translation>
         </message>
     </context>
     <context>

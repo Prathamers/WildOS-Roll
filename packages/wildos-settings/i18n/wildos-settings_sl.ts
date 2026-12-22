@@ -13288,6 +13288,10 @@
             <source>Every update installed, with its version</source>
             <translation>Vse nameščene posodobitve z različicami</translation>
         </message>
+        <message>
+            <source>What it can reach</source>
+            <translation>Do česa lahko dostopa</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -23359,41 +23363,65 @@
         </message>
     </context>
     <context>
-        <name>WindowsApps</name>
+        <name>WindowsAppPage</name>
         <message>
-            <source>Documents</source>
-            <translation>Dokumenti</translation>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Ni več nameščena. Če jo znova namestite, ostane brez povezave.</translation>
         </message>
         <message>
-            <source>Its own folder</source>
-            <translation>Lastna mapa</translation>
+            <source>Runs in Windows mode</source>
+            <translation>Izvaja se v načinu Windows</translation>
         </message>
         <message>
-            <source>Printer</source>
-            <translation>Tiskalnik</translation>
+            <source>Uninstall</source>
+            <translation>Odstrani</translation>
         </message>
         <message>
             <source>Internet</source>
             <translation>Internet</translation>
         </message>
         <message>
-            <source>No internet</source>
-            <translation>Ni interneta</translation>
+            <source>On</source>
+            <translation>Vklopljeno</translation>
+        </message>
+        <message>
+            <source>This also applies to %1, which is the same program.</source>
+            <translation>To velja tudi za %1, saj gre za isti program.</translation>
+        </message>
+        <message>
+            <source>This blocks the app's own programs. Parts of Windows it uses, such as web pages inside the app, may still go online, and a program run as administrator in Windows can undo it.</source>
+            <translation>To blokira lastne programe aplikacije. Deli sistema Windows, ki jih uporablja, na primer spletne strani v aplikaciji, lahko še vedno dostopajo do interneta, program, zagnan kot skrbnik v sistemu Windows, pa lahko blokado razveljavi.</translation>
+        </message>
+        <message>
+            <source>Shared by every Windows app</source>
+            <translation>V skupni rabi vseh aplikacij za Windows</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation>Datoteke in mape</translation>
+        </message>
+        <message>
+            <source>Every app in Windows mode can open the folders you share, so this can't be set for one app.</source>
+            <translation>Vsaka aplikacija v načinu Windows lahko odpre mape v skupni rabi, zato tega ni mogoče nastaviti za eno aplikacijo.</translation>
+        </message>
+        <message>
+            <source>Camera and microphone</source>
+            <translation>Kamera in mikrofon</translation>
+        </message>
+        <message>
+            <source>Chosen for all Windows apps together</source>
+            <translation>Izbere se za vse aplikacije za Windows skupaj</translation>
+        </message>
+        <message>
+            <source>Printers</source>
+            <translation>Tiskalniki</translation>
         </message>
     </context>
     <context>
         <name>WindowsAppsPage</name>
         <message>
-            <source>Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.</source>
-            <translation>Aplikacije za Windows se izvajajo v lastnem peskovniku. Vsaka doseže samo to, kar dovolite, in to lahko kadar koli spremenite.</translation>
-        </message>
-        <message>
             <source>Windows app support</source>
             <translation>Podpora za aplikacije za Windows</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps in a sandbox. Turn off to block every Windows app.</source>
-            <translation>Izvaja aplikacije za Windows v peskovniku. Izklopite, da blokirate vse aplikacije za Windows.</translation>
         </message>
         <message>
             <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
@@ -23408,40 +23436,12 @@
             <translation>Izklopljeno</translation>
         </message>
         <message>
-            <source>Starting permissions for new apps</source>
-            <translation>Začetna dovoljenja za nove aplikacije</translation>
-        </message>
-        <message>
-            <source>What a newly installed Windows app can reach until you change it</source>
-            <translation>Do česa lahko na novo nameščena aplikacija za Windows dostopa, dokler tega ne spremenite</translation>
-        </message>
-        <message>
-            <source>Starting permissions</source>
-            <translation>Začetna dovoljenja</translation>
-        </message>
-        <message>
-            <source>Documents only, no internet</source>
-            <translation>Samo dokumenti, brez interneta</translation>
-        </message>
-        <message>
-            <source>Documents and internet</source>
-            <translation>Dokumenti in internet</translation>
-        </message>
-        <message>
-            <source>Its own folder only, no internet</source>
-            <translation>Samo lastna mapa, brez interneta</translation>
-        </message>
-        <message>
             <source>Installed Windows apps</source>
             <translation>Nameščene aplikacije za Windows</translation>
         </message>
         <message>
             <source>Uninstall</source>
             <translation>Odstrani</translation>
-        </message>
-        <message>
-            <source>Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.</source>
-            <translation>Izvaja se v načinu Windows. Če jo želite odstraniti, odprite namizje Windows na strani načina Windows.</translation>
         </message>
         <message>
             <source>No Windows apps yet</source>
@@ -23486,6 +23486,34 @@
         <message>
             <source>Cancel</source>
             <translation>Prekliči</translation>
+        </message>
+        <message>
+            <source>Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.</source>
+            <translation>Aplikacije za Windows se izvajajo v načinu Windows, kopiji sistema Windows, ločeni od preostalega dela tega računalnika. Vse uporabljajo mape in naprave, ki jih tam dovolite. Izberite aplikacijo, da ji preprečite dostop do interneta.</translation>
+        </message>
+        <message>
+            <source>Opens Windows programs and installers. Apps already in Windows mode still open when this is off.</source>
+            <translation>Odpira programe in namestitvene programe za Windows. Aplikacije, ki so že v načinu Windows, se odprejo tudi, ko je to izklopljeno.</translation>
+        </message>
+        <message>
+            <source>What a new Windows app can reach</source>
+            <translation>Do česa ima dostop nova aplikacija za Windows</translation>
+        </message>
+        <message>
+            <source>The internet, and the folders and devices you share with Windows mode</source>
+            <translation>Internet ter mape in naprave, ki jih dajete v skupno rabo z načinom Windows</translation>
+        </message>
+        <message>
+            <source>From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.</source>
+            <translation>Iz starejše različice Wild OS. Ni je več mogoče odpreti, vendar so njene datoteke ohranjene, dokler je ne odstranite.</translation>
+        </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Izvaja se v načinu Windows</translation>
+        </message>
+        <message>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Ni več nameščena. Če jo znova namestite, ostane brez povezave.</translation>
         </message>
     </context>
     <context>
@@ -23672,6 +23700,50 @@
         <message>
             <source>The details couldn't be read.</source>
             <translation>Podrobnosti ni bilo mogoče prebrati.</translation>
+        </message>
+        <message>
+            <source>No internet</source>
+            <translation>Ni interneta</translation>
+        </message>
+        <message>
+            <source>Blocked by the firewall inside Windows.</source>
+            <translation>Blokira požarni zid v sistemu Windows.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Preverjanje</translation>
+        </message>
+        <message>
+            <source>Waiting for Windows to confirm the change.</source>
+            <translation>Čakanje, da Windows potrdi spremembo.</translation>
+        </message>
+        <message>
+            <source>Not blocked</source>
+            <translation>Ni blokirano</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The block is made when it starts, before the app opens.</source>
+            <translation>Windows se ne izvaja. Blokada se nastavi ob njegovem zagonu, preden se aplikacija odpre.</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The app can go online again once it starts.</source>
+            <translation>Windows se ne izvaja. Aplikacija bo po njegovem zagonu znova lahko dostopala do interneta.</translation>
+        </message>
+        <message>
+            <source>Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows še ni odstranil blokade. Wild OS poskuša znova, dokler se Windows izvaja.</translation>
+        </message>
+        <message>
+            <source>Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows ni potrdil blokade, zato ta aplikacija morda še vedno lahko dostopa do interneta. Wild OS poskuša znova, dokler se Windows izvaja.</translation>
+        </message>
+        <message>
+            <source>The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.</source>
+            <translation>Požarni zid v sistemu Windows je izklopljen, zato ta aplikacija še vedno lahko dostopa do interneta. Vklopite ga na namizju sistema Windows.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Nekaj je šlo narobe. Nič ni bilo spremenjeno.</translation>
         </message>
     </context>
     <context>

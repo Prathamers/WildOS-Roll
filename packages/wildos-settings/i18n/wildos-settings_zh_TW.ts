@@ -13264,6 +13264,10 @@
             <source>Every update installed, with its version</source>
             <translation>已安裝的所有更新及其版本</translation>
         </message>
+        <message>
+            <source>What it can reach</source>
+            <translation>它可以存取的項目</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -23311,41 +23315,65 @@
         </message>
     </context>
     <context>
-        <name>WindowsApps</name>
+        <name>WindowsAppPage</name>
         <message>
-            <source>Documents</source>
-            <translation>文件</translation>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>已不再安裝。如果重新安裝，它仍會保持離線。</translation>
         </message>
         <message>
-            <source>Its own folder</source>
-            <translation>專屬資料夾</translation>
+            <source>Runs in Windows mode</source>
+            <translation>在 Windows 模式中執行</translation>
         </message>
         <message>
-            <source>Printer</source>
-            <translation>印表機</translation>
+            <source>Uninstall</source>
+            <translation>解除安裝</translation>
         </message>
         <message>
             <source>Internet</source>
             <translation>網際網路</translation>
         </message>
         <message>
-            <source>No internet</source>
-            <translation>沒有網際網路</translation>
+            <source>On</source>
+            <translation>開</translation>
+        </message>
+        <message>
+            <source>This also applies to %1, which is the same program.</source>
+            <translation>這也適用於 %1，因為它們是同一個程式。</translation>
+        </message>
+        <message>
+            <source>This blocks the app's own programs. Parts of Windows it uses, such as web pages inside the app, may still go online, and a program run as administrator in Windows can undo it.</source>
+            <translation>這會封鎖應用程式本身的程式。應用程式使用的 Windows 元件 (例如應用程式內的網頁) 仍可能連線，而在 Windows 中以系統管理員身分執行的程式可以取消封鎖。</translation>
+        </message>
+        <message>
+            <source>Shared by every Windows app</source>
+            <translation>所有 Windows 應用程式共用</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation>檔案和資料夾</translation>
+        </message>
+        <message>
+            <source>Every app in Windows mode can open the folders you share, so this can't be set for one app.</source>
+            <translation>Windows 模式中的每個應用程式都能開啟您共用的資料夾，因此無法針對單一應用程式設定。</translation>
+        </message>
+        <message>
+            <source>Camera and microphone</source>
+            <translation>相機和麥克風</translation>
+        </message>
+        <message>
+            <source>Chosen for all Windows apps together</source>
+            <translation>為所有 Windows 應用程式一起選擇</translation>
+        </message>
+        <message>
+            <source>Printers</source>
+            <translation>印表機</translation>
         </message>
     </context>
     <context>
         <name>WindowsAppsPage</name>
         <message>
-            <source>Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.</source>
-            <translation>Windows 應用程式在各自的沙箱中執行。每個應用程式只能存取您允許的項目，您可以隨時變更。</translation>
-        </message>
-        <message>
             <source>Windows app support</source>
             <translation>Windows 應用程式支援</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps in a sandbox. Turn off to block every Windows app.</source>
-            <translation>在沙箱中執行 Windows 應用程式。關閉後會封鎖所有 Windows 應用程式。</translation>
         </message>
         <message>
             <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
@@ -23360,40 +23388,12 @@
             <translation>關</translation>
         </message>
         <message>
-            <source>Starting permissions for new apps</source>
-            <translation>新應用程式的初始權限</translation>
-        </message>
-        <message>
-            <source>What a newly installed Windows app can reach until you change it</source>
-            <translation>新安裝的 Windows 應用程式在您變更之前可以存取的內容</translation>
-        </message>
-        <message>
-            <source>Starting permissions</source>
-            <translation>初始權限</translation>
-        </message>
-        <message>
-            <source>Documents only, no internet</source>
-            <translation>僅限文件，無網際網路</translation>
-        </message>
-        <message>
-            <source>Documents and internet</source>
-            <translation>文件和網際網路</translation>
-        </message>
-        <message>
-            <source>Its own folder only, no internet</source>
-            <translation>僅限專屬資料夾，無網際網路</translation>
-        </message>
-        <message>
             <source>Installed Windows apps</source>
             <translation>已安裝的 Windows 應用程式</translation>
         </message>
         <message>
             <source>Uninstall</source>
             <translation>解除安裝</translation>
-        </message>
-        <message>
-            <source>Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.</source>
-            <translation>在 Windows 模式中執行。若要解除安裝，請從 Windows 模式頁面開啟 Windows 桌面。</translation>
         </message>
         <message>
             <source>No Windows apps yet</source>
@@ -23438,6 +23438,34 @@
         <message>
             <source>Cancel</source>
             <translation>取消</translation>
+        </message>
+        <message>
+            <source>Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.</source>
+            <translation>Windows 應用程式在 Windows 模式中執行，這是與此電腦其他部分隔開的一份 Windows。所有應用程式共用您在其中允許的資料夾和裝置。選擇應用程式即可阻止它連上網際網路。</translation>
+        </message>
+        <message>
+            <source>Opens Windows programs and installers. Apps already in Windows mode still open when this is off.</source>
+            <translation>開啟 Windows 程式和安裝程式。關閉後，已在 Windows 模式中的應用程式仍可開啟。</translation>
+        </message>
+        <message>
+            <source>What a new Windows app can reach</source>
+            <translation>新的 Windows 應用程式可以存取的項目</translation>
+        </message>
+        <message>
+            <source>The internet, and the folders and devices you share with Windows mode</source>
+            <translation>網際網路，以及您與 Windows 模式共用的資料夾和裝置</translation>
+        </message>
+        <message>
+            <source>From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.</source>
+            <translation>來自較早版本的 Wild OS。它已無法開啟，但在您解除安裝之前會保留其檔案。</translation>
+        </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>在 Windows 模式中執行</translation>
+        </message>
+        <message>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>已不再安裝。如果重新安裝，它仍會保持離線。</translation>
         </message>
     </context>
     <context>
@@ -23621,6 +23649,50 @@
         <message>
             <source>The details couldn't be read.</source>
             <translation>無法讀取詳細資料。</translation>
+        </message>
+        <message>
+            <source>No internet</source>
+            <translation>沒有網際網路</translation>
+        </message>
+        <message>
+            <source>Blocked by the firewall inside Windows.</source>
+            <translation>已被 Windows 中的防火牆封鎖。</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>正在檢查</translation>
+        </message>
+        <message>
+            <source>Waiting for Windows to confirm the change.</source>
+            <translation>正在等候 Windows 確認變更。</translation>
+        </message>
+        <message>
+            <source>Not blocked</source>
+            <translation>未封鎖</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The block is made when it starts, before the app opens.</source>
+            <translation>Windows 未執行。它啟動時會在應用程式開啟之前設定封鎖。</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The app can go online again once it starts.</source>
+            <translation>Windows 未執行。它啟動後，應用程式就能再次連線。</translation>
+        </message>
+        <message>
+            <source>Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows 尚未取消封鎖。Windows 執行期間，Wild OS 會繼續嘗試。</translation>
+        </message>
+        <message>
+            <source>Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows 未確認封鎖，因此此應用程式可能仍會連線。Windows 執行期間，Wild OS 會繼續嘗試。</translation>
+        </message>
+        <message>
+            <source>The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.</source>
+            <translation>Windows 中的防火牆已關閉，因此此應用程式仍可連線。請在 Windows 桌面中將其開啟。</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>發生錯誤。沒有變更任何內容。</translation>
         </message>
     </context>
     <context>

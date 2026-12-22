@@ -1,3 +1,11 @@
+wildos-settings (0.1.302) trixie; urgency=medium
+
+  * Windows apps: each app has a page saying what it can reach, with a
+    switch for the internet. The page no longer says Windows apps run in a
+    sandbox each, or offers starting permissions, which did nothing.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 15:00:00 +0000
+
 wildos-settings (0.1.301) trixie; urgency=medium
 
   * Personalisation, Taskbar has a Transparency slider, from solid to clearly

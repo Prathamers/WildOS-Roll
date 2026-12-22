@@ -11,6 +11,9 @@ QtObject {
     // its saved passwords dialog, --page update-install asks Updates to
     // install what is waiting). The page clears it when done.
     property string request: ""
+    // What a page about one of many things is about: the Windows app whose
+    // page "windowsapp" is.
+    property string subject: ""
 
     function open(id) {
         if (window) {

@@ -68,23 +68,10 @@ bool WindowsApps::enabled() const
     return settings().readEntry("Enabled", true);
 }
 
-QString WindowsApps::startingPermissions() const
-{
-    return settings().readEntry("StartingPermissions", QStringLiteral("documents-offline"));
-}
-
 void WindowsApps::setEnabled(bool on)
 {
     KConfigGroup group = settings();
     group.writeEntry("Enabled", on, KConfig::Notify);
-    group.sync();
-    Q_EMIT settingsChanged();
-}
-
-void WindowsApps::setStartingPermissions(const QString &value)
-{
-    KConfigGroup group = settings();
-    group.writeEntry("StartingPermissions", value, KConfig::Notify);
     group.sync();
     Q_EMIT settingsChanged();
 }
@@ -124,31 +111,18 @@ void WindowsApps::reload()
             icon = file.readIcon();
         }
 
-        QVariantList permissions;
         const QString appConf = prefix + QStringLiteral("/app.conf");
         if (QFileInfo::exists(appConf)) {
             KSharedConfig::Ptr conf = KSharedConfig::openConfig(appConf, KConfig::SimpleConfig);
             const KConfigGroup group = conf->group(QStringLiteral("App"));
             title = group.readEntry("Name", title);
             icon = group.readEntry("Icon", icon);
-            const KConfigGroup p = conf->group(QStringLiteral("Permissions"));
-            const bool documents = p.readEntry("Documents", false);
-            const bool printer = p.readEntry("Printer", false);
-            const bool internet = p.readEntry("Internet", false);
-            permissions << QVariantMap{{QStringLiteral("text"), documents ? tr("Documents") : tr("Its own folder")},
-                                       {QStringLiteral("granted"), true}};
-            if (printer) {
-                permissions << QVariantMap{{QStringLiteral("text"), tr("Printer")}, {QStringLiteral("granted"), true}};
-            }
-            permissions << QVariantMap{{QStringLiteral("text"), internet ? tr("Internet") : tr("No internet")},
-                                       {QStringLiteral("granted"), internet}};
         }
 
         list << QVariantMap{
             {QStringLiteral("name"), name},
             {QStringLiteral("title"), title},
             {QStringLiteral("icon"), icon},
-            {QStringLiteral("permissions"), permissions},
             {QStringLiteral("launchers"), launchers},
         };
     }

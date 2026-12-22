@@ -13264,6 +13264,10 @@
             <source>Every update installed, with its version</source>
             <translation>การอัปเดตทั้งหมดที่ติดตั้ง พร้อมเวอร์ชัน</translation>
         </message>
+        <message>
+            <source>What it can reach</source>
+            <translation>สิ่งที่เข้าถึงได้</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -23311,41 +23315,65 @@
         </message>
     </context>
     <context>
-        <name>WindowsApps</name>
+        <name>WindowsAppPage</name>
         <message>
-            <source>Documents</source>
-            <translation>เอกสาร</translation>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>ไม่ได้ติดตั้งแล้ว หากติดตั้งอีกครั้งจะยังคงออฟไลน์</translation>
         </message>
         <message>
-            <source>Its own folder</source>
-            <translation>โฟลเดอร์ของแอปเอง</translation>
+            <source>Runs in Windows mode</source>
+            <translation>ทำงานในโหมด Windows</translation>
         </message>
         <message>
-            <source>Printer</source>
-            <translation>เครื่องพิมพ์</translation>
+            <source>Uninstall</source>
+            <translation>ถอนการติดตั้ง</translation>
         </message>
         <message>
             <source>Internet</source>
             <translation>อินเทอร์เน็ต</translation>
         </message>
         <message>
-            <source>No internet</source>
-            <translation>ไม่มีอินเทอร์เน็ต</translation>
+            <source>On</source>
+            <translation>เปิด</translation>
+        </message>
+        <message>
+            <source>This also applies to %1, which is the same program.</source>
+            <translation>มีผลกับ %1 ด้วย เพราะเป็นโปรแกรมเดียวกัน</translation>
+        </message>
+        <message>
+            <source>This blocks the app's own programs. Parts of Windows it uses, such as web pages inside the app, may still go online, and a program run as administrator in Windows can undo it.</source>
+            <translation>การตั้งค่านี้บล็อกโปรแกรมของแอปเอง ส่วนของ Windows ที่แอปใช้ เช่น หน้าเว็บภายในแอป อาจยังออนไลน์ได้ และโปรแกรมที่เรียกใช้ในฐานะผู้ดูแลระบบใน Windows สามารถยกเลิกการบล็อกได้</translation>
+        </message>
+        <message>
+            <source>Shared by every Windows app</source>
+            <translation>ใช้ร่วมกันโดยแอป Windows ทุกแอป</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation>ไฟล์และโฟลเดอร์</translation>
+        </message>
+        <message>
+            <source>Every app in Windows mode can open the folders you share, so this can't be set for one app.</source>
+            <translation>ทุกแอปในโหมด Windows เปิดโฟลเดอร์ที่คุณแชร์ได้ จึงตั้งค่านี้สำหรับแอปเดียวไม่ได้</translation>
+        </message>
+        <message>
+            <source>Camera and microphone</source>
+            <translation>กล้องและไมโครโฟน</translation>
+        </message>
+        <message>
+            <source>Chosen for all Windows apps together</source>
+            <translation>เลือกสำหรับแอป Windows ทั้งหมดพร้อมกัน</translation>
+        </message>
+        <message>
+            <source>Printers</source>
+            <translation>เครื่องพิมพ์</translation>
         </message>
     </context>
     <context>
         <name>WindowsAppsPage</name>
         <message>
-            <source>Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.</source>
-            <translation>แอป Windows ทำงานในแซนด์บ็อกซ์ของตัวเอง แต่ละแอปเข้าถึงได้เฉพาะสิ่งที่คุณอนุญาต และคุณเปลี่ยนได้ทุกเมื่อ</translation>
-        </message>
-        <message>
             <source>Windows app support</source>
             <translation>การรองรับแอป Windows</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps in a sandbox. Turn off to block every Windows app.</source>
-            <translation>เรียกใช้แอป Windows ในแซนด์บ็อกซ์ ปิดเพื่อบล็อกแอป Windows ทั้งหมด</translation>
         </message>
         <message>
             <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
@@ -23360,40 +23388,12 @@
             <translation>ปิด</translation>
         </message>
         <message>
-            <source>Starting permissions for new apps</source>
-            <translation>สิทธิ์เริ่มต้นสำหรับแอปใหม่</translation>
-        </message>
-        <message>
-            <source>What a newly installed Windows app can reach until you change it</source>
-            <translation>สิ่งที่แอป Windows ที่เพิ่งติดตั้งเข้าถึงได้ จนกว่าคุณจะเปลี่ยน</translation>
-        </message>
-        <message>
-            <source>Starting permissions</source>
-            <translation>สิทธิ์เริ่มต้น</translation>
-        </message>
-        <message>
-            <source>Documents only, no internet</source>
-            <translation>เฉพาะเอกสาร ไม่มีอินเทอร์เน็ต</translation>
-        </message>
-        <message>
-            <source>Documents and internet</source>
-            <translation>เอกสารและอินเทอร์เน็ต</translation>
-        </message>
-        <message>
-            <source>Its own folder only, no internet</source>
-            <translation>เฉพาะโฟลเดอร์ของแอปเอง ไม่มีอินเทอร์เน็ต</translation>
-        </message>
-        <message>
             <source>Installed Windows apps</source>
             <translation>แอป Windows ที่ติดตั้ง</translation>
         </message>
         <message>
             <source>Uninstall</source>
             <translation>ถอนการติดตั้ง</translation>
-        </message>
-        <message>
-            <source>Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.</source>
-            <translation>ทำงานในโหมด Windows หากต้องการถอนการติดตั้ง ให้เปิดเดสก์ท็อป Windows จากหน้าโหมด Windows</translation>
         </message>
         <message>
             <source>No Windows apps yet</source>
@@ -23438,6 +23438,34 @@
         <message>
             <source>Cancel</source>
             <translation>ยกเลิก</translation>
+        </message>
+        <message>
+            <source>Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.</source>
+            <translation>แอป Windows ทำงานในโหมด Windows ซึ่งเป็น Windows ที่แยกจากส่วนอื่นของพีซีนี้ ทุกแอปใช้โฟลเดอร์และอุปกรณ์ที่คุณอนุญาตไว้ร่วมกัน เลือกแอปเพื่อหยุดไม่ให้ออนไลน์</translation>
+        </message>
+        <message>
+            <source>Opens Windows programs and installers. Apps already in Windows mode still open when this is off.</source>
+            <translation>เปิดโปรแกรมและตัวติดตั้งของ Windows แอปที่อยู่ในโหมด Windows แล้วยังเปิดได้เมื่อปิดตัวเลือกนี้</translation>
+        </message>
+        <message>
+            <source>What a new Windows app can reach</source>
+            <translation>สิ่งที่แอป Windows ใหม่เข้าถึงได้</translation>
+        </message>
+        <message>
+            <source>The internet, and the folders and devices you share with Windows mode</source>
+            <translation>อินเทอร์เน็ต รวมถึงโฟลเดอร์และอุปกรณ์ที่คุณแชร์กับโหมด Windows</translation>
+        </message>
+        <message>
+            <source>From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.</source>
+            <translation>มาจาก Wild OS รุ่นก่อนหน้า เปิดไม่ได้อีกแล้ว แต่ไฟล์จะถูกเก็บไว้จนกว่าคุณจะถอนการติดตั้ง</translation>
+        </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>ทำงานในโหมด Windows</translation>
+        </message>
+        <message>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>ไม่ได้ติดตั้งแล้ว หากติดตั้งอีกครั้งจะยังคงออฟไลน์</translation>
         </message>
     </context>
     <context>
@@ -23621,6 +23649,50 @@
         <message>
             <source>The details couldn't be read.</source>
             <translation>ไม่สามารถอ่านรายละเอียดได้</translation>
+        </message>
+        <message>
+            <source>No internet</source>
+            <translation>ไม่มีอินเทอร์เน็ต</translation>
+        </message>
+        <message>
+            <source>Blocked by the firewall inside Windows.</source>
+            <translation>ถูกบล็อกโดยไฟร์วอลล์ใน Windows</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>กำลังตรวจสอบ</translation>
+        </message>
+        <message>
+            <source>Waiting for Windows to confirm the change.</source>
+            <translation>กำลังรอให้ Windows ยืนยันการเปลี่ยนแปลง</translation>
+        </message>
+        <message>
+            <source>Not blocked</source>
+            <translation>ไม่ได้บล็อก</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The block is made when it starts, before the app opens.</source>
+            <translation>Windows ไม่ได้ทำงานอยู่ การบล็อกจะมีผลเมื่อ Windows เริ่มทำงาน ก่อนที่แอปจะเปิด</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The app can go online again once it starts.</source>
+            <translation>Windows ไม่ได้ทำงานอยู่ แอปจะออนไลน์ได้อีกครั้งเมื่อ Windows เริ่มทำงาน</translation>
+        </message>
+        <message>
+            <source>Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows ยังไม่ได้ยกเลิกการบล็อก Wild OS จะพยายามต่อไปขณะที่ Windows ทำงาน</translation>
+        </message>
+        <message>
+            <source>Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows ไม่ได้ยืนยันการบล็อก แอปนี้จึงอาจยังออนไลน์ได้ Wild OS จะพยายามต่อไปขณะที่ Windows ทำงาน</translation>
+        </message>
+        <message>
+            <source>The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.</source>
+            <translation>ไฟร์วอลล์ใน Windows ปิดอยู่ แอปนี้จึงยังออนไลน์ได้ เปิดไฟร์วอลล์ในเดสก์ท็อป Windows</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>เกิดข้อผิดพลาด ไม่มีการเปลี่ยนแปลงใดๆ</translation>
         </message>
     </context>
     <context>

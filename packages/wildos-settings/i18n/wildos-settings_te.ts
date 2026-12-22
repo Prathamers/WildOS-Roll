@@ -13272,6 +13272,10 @@
             <source>Every update installed, with its version</source>
             <translation>ఇన్‌స్టాల్ అయిన ప్రతి నవీకరణ, దాని వెర్షన్‌తో</translation>
         </message>
+        <message>
+            <source>What it can reach</source>
+            <translation>అది చేరుకోగలవి</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -23327,41 +23331,65 @@
         </message>
     </context>
     <context>
-        <name>WindowsApps</name>
+        <name>WindowsAppPage</name>
         <message>
-            <source>Documents</source>
-            <translation>పత్రాలు</translation>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>ఇప్పుడు ఇన్‌స్టాల్ చేసి లేదు. మళ్లీ ఇన్‌స్టాల్ చేసినా ఇది ఆఫ్‌లైన్‌లోనే ఉంటుంది.</translation>
         </message>
         <message>
-            <source>Its own folder</source>
-            <translation>దాని సొంత ఫోల్డర్</translation>
+            <source>Runs in Windows mode</source>
+            <translation>Windows మోడ్‌లో నడుస్తుంది</translation>
         </message>
         <message>
-            <source>Printer</source>
-            <translation>ప్రింటర్</translation>
+            <source>Uninstall</source>
+            <translation>అన్‌ఇన్‌స్టాల్ చేయి</translation>
         </message>
         <message>
             <source>Internet</source>
             <translation>ఇంటర్నెట్</translation>
         </message>
         <message>
-            <source>No internet</source>
-            <translation>ఇంటర్నెట్ లేదు</translation>
+            <source>On</source>
+            <translation>ఆన్</translation>
+        </message>
+        <message>
+            <source>This also applies to %1, which is the same program.</source>
+            <translation>ఇది %1కు కూడా వర్తిస్తుంది, ఎందుకంటే అది అదే ప్రోగ్రామ్.</translation>
+        </message>
+        <message>
+            <source>This blocks the app's own programs. Parts of Windows it uses, such as web pages inside the app, may still go online, and a program run as administrator in Windows can undo it.</source>
+            <translation>ఇది యాప్ సొంత ప్రోగ్రామ్‌లను బ్లాక్ చేస్తుంది. యాప్‌లోని వెబ్ పేజీల వంటి, అది ఉపయోగించే Windows భాగాలు ఇప్పటికీ ఆన్‌లైన్‌కు వెళ్లవచ్చు, Windowsలో అడ్మినిస్ట్రేటర్‌గా నడిపే ప్రోగ్రామ్ దీన్ని రద్దు చేయగలదు.</translation>
+        </message>
+        <message>
+            <source>Shared by every Windows app</source>
+            <translation>అన్ని Windows యాప్‌లు పంచుకునేవి</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation>ఫైళ్లు మరియు ఫోల్డర్‌లు</translation>
+        </message>
+        <message>
+            <source>Every app in Windows mode can open the folders you share, so this can't be set for one app.</source>
+            <translation>Windows మోడ్‌లోని ప్రతి యాప్ మీరు షేర్ చేసే ఫోల్డర్‌లను తెరవగలదు, కాబట్టి దీన్ని ఒక్క యాప్‌కు సెట్ చేయలేరు.</translation>
+        </message>
+        <message>
+            <source>Camera and microphone</source>
+            <translation>కెమెరా మరియు మైక్రోఫోన్</translation>
+        </message>
+        <message>
+            <source>Chosen for all Windows apps together</source>
+            <translation>అన్ని Windows యాప్‌లకు కలిపి ఎంచుకోబడుతుంది</translation>
+        </message>
+        <message>
+            <source>Printers</source>
+            <translation>ప్రింటర్‌లు</translation>
         </message>
     </context>
     <context>
         <name>WindowsAppsPage</name>
         <message>
-            <source>Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.</source>
-            <translation>Windows యాప్‌లు వాటి సొంత శాండ్‌బాక్స్‌లో నడుస్తాయి. ప్రతి ఒక్కటి మీరు అనుమతించిన వాటిని మాత్రమే చేరుకుంటుంది, మీరు దాన్ని ఎప్పుడైనా మార్చవచ్చు.</translation>
-        </message>
-        <message>
             <source>Windows app support</source>
             <translation>Windows యాప్ మద్దతు</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps in a sandbox. Turn off to block every Windows app.</source>
-            <translation>Windows యాప్‌లను శాండ్‌బాక్స్‌లో నడుపుతుంది. ప్రతి Windows యాప్‌ను నిరోధించడానికి ఆఫ్ చేయండి.</translation>
         </message>
         <message>
             <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
@@ -23376,40 +23404,12 @@
             <translation>ఆఫ్</translation>
         </message>
         <message>
-            <source>Starting permissions for new apps</source>
-            <translation>కొత్త యాప్‌ల కోసం ప్రారంభ అనుమతులు</translation>
-        </message>
-        <message>
-            <source>What a newly installed Windows app can reach until you change it</source>
-            <translation>కొత్తగా ఇన్‌స్టాల్ చేసిన Windows యాప్ మీరు మార్చే వరకు ఏమి చేరుకోగలదు</translation>
-        </message>
-        <message>
-            <source>Starting permissions</source>
-            <translation>ప్రారంభ అనుమతులు</translation>
-        </message>
-        <message>
-            <source>Documents only, no internet</source>
-            <translation>పత్రాలు మాత్రమే, ఇంటర్నెట్ లేదు</translation>
-        </message>
-        <message>
-            <source>Documents and internet</source>
-            <translation>పత్రాలు మరియు ఇంటర్నెట్</translation>
-        </message>
-        <message>
-            <source>Its own folder only, no internet</source>
-            <translation>దాని సొంత ఫోల్డర్ మాత్రమే, ఇంటర్నెట్ లేదు</translation>
-        </message>
-        <message>
             <source>Installed Windows apps</source>
             <translation>ఇన్‌స్టాల్ చేసిన Windows యాప్‌లు</translation>
         </message>
         <message>
             <source>Uninstall</source>
             <translation>అన్‌ఇన్‌స్టాల్ చేయి</translation>
-        </message>
-        <message>
-            <source>Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.</source>
-            <translation>Windows మోడ్‌లో నడుస్తుంది. దీన్ని అన్‌ఇన్‌స్టాల్ చేయడానికి, Windows మోడ్ పేజీ నుండి Windows డెస్క్‌టాప్‌ను తెరవండి.</translation>
         </message>
         <message>
             <source>No Windows apps yet</source>
@@ -23454,6 +23454,34 @@
         <message>
             <source>Cancel</source>
             <translation>రద్దు చేయి</translation>
+        </message>
+        <message>
+            <source>Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.</source>
+            <translation>Windows యాప్‌లు Windows మోడ్‌లో నడుస్తాయి. ఇది ఈ PCలోని మిగతా భాగం నుండి వేరుగా ఉంచిన Windows కాపీ. మీరు అక్కడ అనుమతించే ఫోల్డర్‌లు, పరికరాలను అవన్నీ పంచుకుంటాయి. ఒక యాప్ ఆన్‌లైన్‌కు వెళ్లకుండా ఆపడానికి దాన్ని ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>Opens Windows programs and installers. Apps already in Windows mode still open when this is off.</source>
+            <translation>Windows ప్రోగ్రామ్‌లు, ఇన్‌స్టాలర్‌లను తెరుస్తుంది. ఇది ఆఫ్‌లో ఉన్నా Windows మోడ్‌లో ఇప్పటికే ఉన్న యాప్‌లు తెరుచుకుంటాయి.</translation>
+        </message>
+        <message>
+            <source>What a new Windows app can reach</source>
+            <translation>కొత్త Windows యాప్ వేటిని యాక్సెస్ చేయగలదు</translation>
+        </message>
+        <message>
+            <source>The internet, and the folders and devices you share with Windows mode</source>
+            <translation>ఇంటర్నెట్, అలాగే మీరు Windows మోడ్‌తో షేర్ చేసే ఫోల్డర్‌లు, పరికరాలు</translation>
+        </message>
+        <message>
+            <source>From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.</source>
+            <translation>మునుపటి Wild OS నుండి వచ్చింది. ఇది ఇకపై తెరుచుకోదు, కానీ మీరు అన్‌ఇన్‌స్టాల్ చేసే వరకు దాని ఫైల్‌లు ఉంటాయి.</translation>
+        </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Windows మోడ్‌లో నడుస్తుంది</translation>
+        </message>
+        <message>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>ఇప్పుడు ఇన్‌స్టాల్ చేసి లేదు. మళ్లీ ఇన్‌స్టాల్ చేసినా ఇది ఆఫ్‌లైన్‌లోనే ఉంటుంది.</translation>
         </message>
     </context>
     <context>
@@ -23638,6 +23666,50 @@
         <message>
             <source>The details couldn't be read.</source>
             <translation>వివరాలను చదవలేకపోయాం.</translation>
+        </message>
+        <message>
+            <source>No internet</source>
+            <translation>ఇంటర్నెట్ లేదు</translation>
+        </message>
+        <message>
+            <source>Blocked by the firewall inside Windows.</source>
+            <translation>Windowsలోని ఫైర్‌వాల్ బ్లాక్ చేసింది.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>తనిఖీ చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>Waiting for Windows to confirm the change.</source>
+            <translation>Windows మార్పును నిర్ధారించే వరకు వేచి ఉంది.</translation>
+        </message>
+        <message>
+            <source>Not blocked</source>
+            <translation>బ్లాక్ కాలేదు</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The block is made when it starts, before the app opens.</source>
+            <translation>Windows నడవడం లేదు. అది ప్రారంభమైనప్పుడు, యాప్ తెరుచుకునే ముందు బ్లాక్ చేయబడుతుంది.</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The app can go online again once it starts.</source>
+            <translation>Windows నడవడం లేదు. అది ప్రారంభమైన తర్వాత యాప్ మళ్లీ ఆన్‌లైన్‌కు వెళ్లగలదు.</translation>
+        </message>
+        <message>
+            <source>Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows ఇంకా బ్లాక్‌ను తీసివేయలేదు. Windows నడుస్తున్నంత వరకు Wild OS ప్రయత్నిస్తూ ఉంటుంది.</translation>
+        </message>
+        <message>
+            <source>Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows బ్లాక్‌ను నిర్ధారించలేదు, కాబట్టి ఈ యాప్ ఇప్పటికీ ఆన్‌లైన్‌కు వెళ్లవచ్చు. Windows నడుస్తున్నంత వరకు Wild OS ప్రయత్నిస్తూ ఉంటుంది.</translation>
+        </message>
+        <message>
+            <source>The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.</source>
+            <translation>Windowsలోని ఫైర్‌వాల్ ఆఫ్‌లో ఉంది, కాబట్టి ఈ యాప్ ఇప్పటికీ ఆన్‌లైన్‌కు వెళ్లగలదు. దాన్ని Windows డెస్క్‌టాప్‌లో ఆన్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>ఏదో తప్పు జరిగింది. ఏదీ మార్చబడలేదు.</translation>
         </message>
     </context>
     <context>

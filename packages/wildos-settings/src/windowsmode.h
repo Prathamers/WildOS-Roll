@@ -60,6 +60,13 @@ public:
     // Answers with productKeyDone: "" once activated, or why not.
     Q_INVOKABLE void setProductKey(const QString &key);
     Q_INVOKABLE bool keyShapeValid(const QString &key) const;
+    // Keeps one Windows app off the internet, or lets it back on. Answers
+    // with appInternetDone: "" once the choice is kept, or why not. Whether
+    // Windows holds the block is in the app's entry in status.
+    Q_INVOKABLE void setAppInternet(const QString &app, bool allowed);
+    // An entry of status.apps in words: {wanted: may go online, status,
+    // text, warning}. Only a block Windows has confirmed reads as one.
+    Q_INVOKABLE QVariantMap internetAccess(const QVariantMap &app) const;
     Q_INVOKABLE QString checkUpdates();
     Q_INVOKABLE QString openDesktop();
     // Activating with a licence on the person's Microsoft account: Windows
@@ -101,6 +108,7 @@ Q_SIGNALS:
     void statusChanged();
     void activatingChanged();
     void productKeyDone(const QString &result);
+    void appInternetDone(const QString &app, const QString &result);
     void accountActivationDone(const QString &result);
     void powerActionChanged();
     void powerDone(const QString &result);

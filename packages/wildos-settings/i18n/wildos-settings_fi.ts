@@ -13272,6 +13272,10 @@
             <source>Every update installed, with its version</source>
             <translation>Kaikki asennetut päivitykset versioineen</translation>
         </message>
+        <message>
+            <source>What it can reach</source>
+            <translation>Mihin se pääsee käsiksi</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -23327,41 +23331,65 @@
         </message>
     </context>
     <context>
-        <name>WindowsApps</name>
+        <name>WindowsAppPage</name>
         <message>
-            <source>Documents</source>
-            <translation>Asiakirjat</translation>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Ei enää asennettuna. Se pysyy offline-tilassa, jos asennat sen uudelleen.</translation>
         </message>
         <message>
-            <source>Its own folder</source>
-            <translation>Oma kansio</translation>
+            <source>Runs in Windows mode</source>
+            <translation>Toimii Windows-tilassa</translation>
         </message>
         <message>
-            <source>Printer</source>
-            <translation>Tulostin</translation>
+            <source>Uninstall</source>
+            <translation>Poista asennus</translation>
         </message>
         <message>
             <source>Internet</source>
             <translation>Internet</translation>
         </message>
         <message>
-            <source>No internet</source>
-            <translation>Ei internetyhteyttä</translation>
+            <source>On</source>
+            <translation>Käytössä</translation>
+        </message>
+        <message>
+            <source>This also applies to %1, which is the same program.</source>
+            <translation>Tämä koskee myös sovellusta %1, joka on sama ohjelma.</translation>
+        </message>
+        <message>
+            <source>This blocks the app's own programs. Parts of Windows it uses, such as web pages inside the app, may still go online, and a program run as administrator in Windows can undo it.</source>
+            <translation>Tämä estää sovelluksen omat ohjelmat. Sen käyttämät Windowsin osat, kuten sovelluksen sisäiset verkkosivut, voivat yhä päästä verkkoon, ja järjestelmänvalvojana suoritettu ohjelma voi kumota eston Windowsissa.</translation>
+        </message>
+        <message>
+            <source>Shared by every Windows app</source>
+            <translation>Kaikkien Windows-sovellusten yhteiset</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation>Tiedostot ja kansiot</translation>
+        </message>
+        <message>
+            <source>Every app in Windows mode can open the folders you share, so this can't be set for one app.</source>
+            <translation>Jokainen Windows-tilan sovellus voi avata jakamasi kansiot, joten tätä ei voi määrittää yhdelle sovellukselle.</translation>
+        </message>
+        <message>
+            <source>Camera and microphone</source>
+            <translation>Kamera ja mikrofoni</translation>
+        </message>
+        <message>
+            <source>Chosen for all Windows apps together</source>
+            <translation>Valitaan kaikille Windows-sovelluksille yhdessä</translation>
+        </message>
+        <message>
+            <source>Printers</source>
+            <translation>Tulostimet</translation>
         </message>
     </context>
     <context>
         <name>WindowsAppsPage</name>
         <message>
-            <source>Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.</source>
-            <translation>Windows-sovellukset toimivat omassa hiekkalaatikossaan. Kukin pääsee käsiksi vain siihen, minkä sallit, ja voit muuttaa sitä milloin tahansa.</translation>
-        </message>
-        <message>
             <source>Windows app support</source>
             <translation>Windows-sovellusten tuki</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps in a sandbox. Turn off to block every Windows app.</source>
-            <translation>Ajaa Windows-sovelluksia hiekkalaatikossa. Poista käytöstä estääksesi kaikki Windows-sovellukset.</translation>
         </message>
         <message>
             <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
@@ -23376,40 +23404,12 @@
             <translation>Ei käytössä</translation>
         </message>
         <message>
-            <source>Starting permissions for new apps</source>
-            <translation>Uusien sovellusten alkuoikeudet</translation>
-        </message>
-        <message>
-            <source>What a newly installed Windows app can reach until you change it</source>
-            <translation>Mihin äskettäin asennettu Windows-sovellus pääsee, kunnes muutat sitä</translation>
-        </message>
-        <message>
-            <source>Starting permissions</source>
-            <translation>Alkuoikeudet</translation>
-        </message>
-        <message>
-            <source>Documents only, no internet</source>
-            <translation>Vain Asiakirjat, ei internetiä</translation>
-        </message>
-        <message>
-            <source>Documents and internet</source>
-            <translation>Asiakirjat ja internet</translation>
-        </message>
-        <message>
-            <source>Its own folder only, no internet</source>
-            <translation>Vain oma kansio, ei internetiä</translation>
-        </message>
-        <message>
             <source>Installed Windows apps</source>
             <translation>Asennetut Windows-sovellukset</translation>
         </message>
         <message>
             <source>Uninstall</source>
             <translation>Poista asennus</translation>
-        </message>
-        <message>
-            <source>Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.</source>
-            <translation>Toimii Windows-tilassa. Poista se avaamalla Windows-työpöytä Windows-tila-sivulta.</translation>
         </message>
         <message>
             <source>No Windows apps yet</source>
@@ -23454,6 +23454,34 @@
         <message>
             <source>Cancel</source>
             <translation>Peruuta</translation>
+        </message>
+        <message>
+            <source>Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.</source>
+            <translation>Windows-sovellukset toimivat Windows-tilassa, joka on muusta tietokoneesta erillään oleva Windows. Ne kaikki käyttävät siellä sallimiasi kansioita ja laitteita. Valitse sovellus, jos haluat estää sen pääsyn verkkoon.</translation>
+        </message>
+        <message>
+            <source>Opens Windows programs and installers. Apps already in Windows mode still open when this is off.</source>
+            <translation>Avaa Windows-ohjelmia ja asennusohjelmia. Windows-tilassa jo olevat sovellukset avautuvat, vaikka tämä ei ole käytössä.</translation>
+        </message>
+        <message>
+            <source>What a new Windows app can reach</source>
+            <translation>Mitä uusi Windows-sovellus voi käyttää</translation>
+        </message>
+        <message>
+            <source>The internet, and the folders and devices you share with Windows mode</source>
+            <translation>Internetiä sekä kansioita ja laitteita, jotka jaat Windows-tilan kanssa</translation>
+        </message>
+        <message>
+            <source>From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.</source>
+            <translation>Aiemmasta Wild OS -versiosta. Sitä ei voi enää avata, mutta sen tiedostot säilytetään, kunnes poistat asennuksen.</translation>
+        </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Toimii Windows-tilassa</translation>
+        </message>
+        <message>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Ei enää asennettuna. Se pysyy offline-tilassa, jos asennat sen uudelleen.</translation>
         </message>
     </context>
     <context>
@@ -23638,6 +23666,50 @@
         <message>
             <source>The details couldn't be read.</source>
             <translation>Tietoja ei voitu lukea.</translation>
+        </message>
+        <message>
+            <source>No internet</source>
+            <translation>Ei internetyhteyttä</translation>
+        </message>
+        <message>
+            <source>Blocked by the firewall inside Windows.</source>
+            <translation>Windowsin palomuuri estää.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Tarkistetaan</translation>
+        </message>
+        <message>
+            <source>Waiting for Windows to confirm the change.</source>
+            <translation>Odotetaan, että Windows vahvistaa muutoksen.</translation>
+        </message>
+        <message>
+            <source>Not blocked</source>
+            <translation>Ei estetty</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The block is made when it starts, before the app opens.</source>
+            <translation>Windows ei ole käynnissä. Esto tehdään Windowsin käynnistyessä ennen sovelluksen avautumista.</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The app can go online again once it starts.</source>
+            <translation>Windows ei ole käynnissä. Sovellus pääsee taas verkkoon, kun Windows käynnistyy.</translation>
+        </message>
+        <message>
+            <source>Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows ei ole vielä poistanut estoa. Wild OS yrittää uudelleen niin kauan kuin Windows on käynnissä.</translation>
+        </message>
+        <message>
+            <source>Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows ei vahvistanut estoa, joten tämä sovellus voi yhä päästä verkkoon. Wild OS yrittää uudelleen niin kauan kuin Windows on käynnissä.</translation>
+        </message>
+        <message>
+            <source>The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.</source>
+            <translation>Windowsin palomuuri ei ole käytössä, joten tämä sovellus pääsee yhä verkkoon. Ota se käyttöön Windowsin työpöydällä.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Jokin meni pieleen. Mitään ei muutettu.</translation>
         </message>
     </context>
     <context>

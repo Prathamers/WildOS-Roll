@@ -903,6 +903,7 @@ class WakeStages(unittest.TestCase):
     def test_each_stage_is_said_as_it_begins(self):
         svc = system.Service.__new__(system.Service)
         svc.domain, svc.state, svc.cfg = "w", {}, {"guest_address": "x", "rdp_port": 3389}
+        svc.internet = mock.Mock()
         svc.full_memory = lambda: None
         svc.wait_rdp = lambda s: True
         seen = []
@@ -918,6 +919,7 @@ class WakeStages(unittest.TestCase):
     def test_a_running_windows_only_signs_in(self):
         svc = system.Service.__new__(system.Service)
         svc.domain, svc.state = "w", {}
+        svc.internet = mock.Mock()
         svc.full_memory = lambda: None
         svc.wait_rdp = lambda s: True
         seen = []

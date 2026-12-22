@@ -904,6 +904,10 @@
             <source>Restart this PC to finish.</source>
             <translation>A befejezéshez indítsa újra a számítógépet.</translation>
         </message>
+        <message>
+            <source>%1 may still be able to go online. See Windows apps in Settings.</source>
+            <translation>Előfordulhat, hogy a(z) %1 továbbra is csatlakozhat az internethez. Lásd a Windows-alkalmazások részt a Beállításokban.</translation>
+        </message>
     </context>
     <context>
         <name>SetupApp</name>

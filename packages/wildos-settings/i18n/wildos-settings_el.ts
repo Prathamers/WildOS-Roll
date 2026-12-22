@@ -13272,6 +13272,10 @@
             <source>Every update installed, with its version</source>
             <translation>Κάθε εγκατεστημένη ενημέρωση, με την έκδοσή της</translation>
         </message>
+        <message>
+            <source>What it can reach</source>
+            <translation>Σε τι έχει πρόσβαση</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -23327,41 +23331,65 @@
         </message>
     </context>
     <context>
-        <name>WindowsApps</name>
+        <name>WindowsAppPage</name>
         <message>
-            <source>Documents</source>
-            <translation>Έγγραφα</translation>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Δεν είναι πλέον εγκατεστημένη. Θα παραμείνει εκτός σύνδεσης αν την εγκαταστήσετε ξανά.</translation>
         </message>
         <message>
-            <source>Its own folder</source>
-            <translation>Ο δικός του φάκελος</translation>
+            <source>Runs in Windows mode</source>
+            <translation>Εκτελείται στη λειτουργία Windows</translation>
         </message>
         <message>
-            <source>Printer</source>
-            <translation>Εκτυπωτής</translation>
+            <source>Uninstall</source>
+            <translation>Κατάργηση εγκατάστασης</translation>
         </message>
         <message>
             <source>Internet</source>
             <translation>Διαδίκτυο</translation>
         </message>
         <message>
-            <source>No internet</source>
-            <translation>Χωρίς διαδίκτυο</translation>
+            <source>On</source>
+            <translation>Ενεργό</translation>
+        </message>
+        <message>
+            <source>This also applies to %1, which is the same program.</source>
+            <translation>Αυτό ισχύει και για: %1, επειδή είναι το ίδιο πρόγραμμα.</translation>
+        </message>
+        <message>
+            <source>This blocks the app's own programs. Parts of Windows it uses, such as web pages inside the app, may still go online, and a program run as administrator in Windows can undo it.</source>
+            <translation>Αποκλείονται τα προγράμματα της ίδιας της εφαρμογής. Τμήματα των Windows που χρησιμοποιεί, όπως ιστοσελίδες μέσα στην εφαρμογή, μπορεί να συνδέονται ακόμη, και ένα πρόγραμμα που εκτελείται ως διαχειριστής στα Windows μπορεί να αναιρέσει τον αποκλεισμό.</translation>
+        </message>
+        <message>
+            <source>Shared by every Windows app</source>
+            <translation>Κοινά για όλες τις εφαρμογές Windows</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation>Αρχεία και φάκελοι</translation>
+        </message>
+        <message>
+            <source>Every app in Windows mode can open the folders you share, so this can't be set for one app.</source>
+            <translation>Κάθε εφαρμογή στη λειτουργία Windows μπορεί να ανοίξει τους φακέλους που μοιράζεστε, επομένως αυτό δεν μπορεί να οριστεί για μία εφαρμογή.</translation>
+        </message>
+        <message>
+            <source>Camera and microphone</source>
+            <translation>Κάμερα και μικρόφωνο</translation>
+        </message>
+        <message>
+            <source>Chosen for all Windows apps together</source>
+            <translation>Επιλέγεται για όλες τις εφαρμογές Windows μαζί</translation>
+        </message>
+        <message>
+            <source>Printers</source>
+            <translation>Εκτυπωτές</translation>
         </message>
     </context>
     <context>
         <name>WindowsAppsPage</name>
         <message>
-            <source>Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.</source>
-            <translation>Οι εφαρμογές Windows εκτελούνται στο δικό τους απομονωμένο περιβάλλον. Κάθε μία έχει πρόσβαση μόνο σε όσα επιτρέπετε και μπορείτε να το αλλάξετε ανά πάσα στιγμή.</translation>
-        </message>
-        <message>
             <source>Windows app support</source>
             <translation>Υποστήριξη εφαρμογών Windows</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps in a sandbox. Turn off to block every Windows app.</source>
-            <translation>Εκτελεί εφαρμογές Windows σε απομονωμένο περιβάλλον. Απενεργοποιήστε το για να αποκλείσετε κάθε εφαρμογή Windows.</translation>
         </message>
         <message>
             <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
@@ -23376,40 +23404,12 @@
             <translation>Ανενεργό</translation>
         </message>
         <message>
-            <source>Starting permissions for new apps</source>
-            <translation>Αρχικές άδειες για νέες εφαρμογές</translation>
-        </message>
-        <message>
-            <source>What a newly installed Windows app can reach until you change it</source>
-            <translation>Σε τι έχει πρόσβαση μια νέα εφαρμογή Windows μέχρι να το αλλάξετε</translation>
-        </message>
-        <message>
-            <source>Starting permissions</source>
-            <translation>Αρχικές άδειες</translation>
-        </message>
-        <message>
-            <source>Documents only, no internet</source>
-            <translation>Μόνο έγγραφα, χωρίς Διαδίκτυο</translation>
-        </message>
-        <message>
-            <source>Documents and internet</source>
-            <translation>Έγγραφα και Διαδίκτυο</translation>
-        </message>
-        <message>
-            <source>Its own folder only, no internet</source>
-            <translation>Μόνο ο δικός της φάκελος, χωρίς Διαδίκτυο</translation>
-        </message>
-        <message>
             <source>Installed Windows apps</source>
             <translation>Εγκατεστημένες εφαρμογές Windows</translation>
         </message>
         <message>
             <source>Uninstall</source>
             <translation>Κατάργηση εγκατάστασης</translation>
-        </message>
-        <message>
-            <source>Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.</source>
-            <translation>Εκτελείται στη λειτουργία Windows. Για να την απεγκαταστήσετε, ανοίξτε την επιφάνεια εργασίας των Windows από τη σελίδα Λειτουργία Windows.</translation>
         </message>
         <message>
             <source>No Windows apps yet</source>
@@ -23454,6 +23454,34 @@
         <message>
             <source>Cancel</source>
             <translation>Άκυρο</translation>
+        </message>
+        <message>
+            <source>Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.</source>
+            <translation>Οι εφαρμογές Windows εκτελούνται στη λειτουργία Windows, ένα αντίγραφο των Windows ξεχωριστό από τον υπόλοιπο υπολογιστή. Όλες μοιράζονται τους φακέλους και τις συσκευές που επιτρέπετε εκεί. Επιλέξτε μια εφαρμογή για να μην συνδέεται στο διαδίκτυο.</translation>
+        </message>
+        <message>
+            <source>Opens Windows programs and installers. Apps already in Windows mode still open when this is off.</source>
+            <translation>Ανοίγει προγράμματα και προγράμματα εγκατάστασης των Windows. Οι εφαρμογές που βρίσκονται ήδη στη λειτουργία Windows ανοίγουν ακόμη και όταν αυτό είναι ανενεργό.</translation>
+        </message>
+        <message>
+            <source>What a new Windows app can reach</source>
+            <translation>Σε τι έχει πρόσβαση μια νέα εφαρμογή Windows</translation>
+        </message>
+        <message>
+            <source>The internet, and the folders and devices you share with Windows mode</source>
+            <translation>Στο διαδίκτυο και στους φακέλους και τις συσκευές που μοιράζεστε με τη λειτουργία Windows</translation>
+        </message>
+        <message>
+            <source>From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.</source>
+            <translation>Από παλαιότερο Wild OS. Δεν ανοίγει πλέον, αλλά τα αρχεία της διατηρούνται μέχρι να την απεγκαταστήσετε.</translation>
+        </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Εκτελείται στη λειτουργία Windows</translation>
+        </message>
+        <message>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Δεν είναι πλέον εγκατεστημένη. Θα παραμείνει εκτός σύνδεσης αν την εγκαταστήσετε ξανά.</translation>
         </message>
     </context>
     <context>
@@ -23638,6 +23666,50 @@
         <message>
             <source>The details couldn't be read.</source>
             <translation>Δεν ήταν δυνατή η ανάγνωση των λεπτομερειών.</translation>
+        </message>
+        <message>
+            <source>No internet</source>
+            <translation>Χωρίς διαδίκτυο</translation>
+        </message>
+        <message>
+            <source>Blocked by the firewall inside Windows.</source>
+            <translation>Αποκλείεται από το τείχος προστασίας των Windows.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Έλεγχος</translation>
+        </message>
+        <message>
+            <source>Waiting for Windows to confirm the change.</source>
+            <translation>Αναμονή για επιβεβαίωση της αλλαγής από τα Windows.</translation>
+        </message>
+        <message>
+            <source>Not blocked</source>
+            <translation>Δεν αποκλείεται</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The block is made when it starts, before the app opens.</source>
+            <translation>Τα Windows δεν εκτελούνται. Ο αποκλεισμός θα γίνει κατά την εκκίνησή τους, πριν ανοίξει η εφαρμογή.</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The app can go online again once it starts.</source>
+            <translation>Τα Windows δεν εκτελούνται. Η εφαρμογή θα μπορεί να συνδεθεί ξανά μόλις ξεκινήσουν.</translation>
+        </message>
+        <message>
+            <source>Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs.</source>
+            <translation>Τα Windows δεν έχουν καταργήσει ακόμη τον αποκλεισμό. Το Wild OS συνεχίζει να προσπαθεί όσο εκτελούνται τα Windows.</translation>
+        </message>
+        <message>
+            <source>Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.</source>
+            <translation>Τα Windows δεν επιβεβαίωσαν τον αποκλεισμό, επομένως η εφαρμογή ίσως μπορεί ακόμη να συνδεθεί στο διαδίκτυο. Το Wild OS συνεχίζει να προσπαθεί όσο εκτελούνται τα Windows.</translation>
+        </message>
+        <message>
+            <source>The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.</source>
+            <translation>Το τείχος προστασίας των Windows είναι ανενεργό, επομένως η εφαρμογή μπορεί ακόμη να συνδεθεί στο διαδίκτυο. Ενεργοποιήστε το στην επιφάνεια εργασίας των Windows.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Κάτι πήγε στραβά. Δεν άλλαξε τίποτα.</translation>
         </message>
     </context>
     <context>

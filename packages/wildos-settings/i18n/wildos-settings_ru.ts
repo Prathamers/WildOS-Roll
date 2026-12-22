@@ -13280,6 +13280,10 @@
             <source>Every update installed, with its version</source>
             <translation>Все установленные обновления с версиями</translation>
         </message>
+        <message>
+            <source>What it can reach</source>
+            <translation>К чему оно имеет доступ</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -23343,41 +23347,65 @@
         </message>
     </context>
     <context>
-        <name>WindowsApps</name>
+        <name>WindowsAppPage</name>
         <message>
-            <source>Documents</source>
-            <translation>Документы</translation>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Больше не установлено. Если установить его снова, оно останется без Интернета.</translation>
         </message>
         <message>
-            <source>Its own folder</source>
-            <translation>Своя папка</translation>
+            <source>Runs in Windows mode</source>
+            <translation>Работает в режиме Windows</translation>
         </message>
         <message>
-            <source>Printer</source>
-            <translation>Принтер</translation>
+            <source>Uninstall</source>
+            <translation>Удалить</translation>
         </message>
         <message>
             <source>Internet</source>
             <translation>Интернет</translation>
         </message>
         <message>
-            <source>No internet</source>
-            <translation>Нет Интернета</translation>
+            <source>On</source>
+            <translation>Вкл.</translation>
+        </message>
+        <message>
+            <source>This also applies to %1, which is the same program.</source>
+            <translation>Это относится и к %1, так как это та же программа.</translation>
+        </message>
+        <message>
+            <source>This blocks the app's own programs. Parts of Windows it uses, such as web pages inside the app, may still go online, and a program run as administrator in Windows can undo it.</source>
+            <translation>Блокируются собственные программы приложения. Части Windows, которые оно использует, например веб-страницы внутри приложения, могут по-прежнему выходить в Интернет, а программа, запущенная в Windows от имени администратора, может отменить блокировку.</translation>
+        </message>
+        <message>
+            <source>Shared by every Windows app</source>
+            <translation>Общее для всех приложений Windows</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation>Файлы и папки</translation>
+        </message>
+        <message>
+            <source>Every app in Windows mode can open the folders you share, so this can't be set for one app.</source>
+            <translation>Любое приложение в режиме Windows может открывать общие папки, поэтому настроить это для одного приложения нельзя.</translation>
+        </message>
+        <message>
+            <source>Camera and microphone</source>
+            <translation>Камера и микрофон</translation>
+        </message>
+        <message>
+            <source>Chosen for all Windows apps together</source>
+            <translation>Выбирается сразу для всех приложений Windows</translation>
+        </message>
+        <message>
+            <source>Printers</source>
+            <translation>Принтеры</translation>
         </message>
     </context>
     <context>
         <name>WindowsAppsPage</name>
         <message>
-            <source>Windows apps run in their own sandbox. Each one only reaches what you allow, and you can change that at any time.</source>
-            <translation>Приложения Windows работают в собственной изолированной среде. Каждое из них получает доступ только к тому, что вы разрешите, и вы можете изменить это в любое время.</translation>
-        </message>
-        <message>
             <source>Windows app support</source>
             <translation>Поддержка приложений Windows</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps in a sandbox. Turn off to block every Windows app.</source>
-            <translation>Запускает приложения Windows в изолированной среде. Отключите, чтобы заблокировать все приложения Windows.</translation>
         </message>
         <message>
             <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
@@ -23392,40 +23420,12 @@
             <translation>Откл.</translation>
         </message>
         <message>
-            <source>Starting permissions for new apps</source>
-            <translation>Начальные разрешения для новых приложений</translation>
-        </message>
-        <message>
-            <source>What a newly installed Windows app can reach until you change it</source>
-            <translation>К чему имеет доступ только что установленное приложение Windows, пока вы это не измените</translation>
-        </message>
-        <message>
-            <source>Starting permissions</source>
-            <translation>Начальные разрешения</translation>
-        </message>
-        <message>
-            <source>Documents only, no internet</source>
-            <translation>Только документы, без Интернета</translation>
-        </message>
-        <message>
-            <source>Documents and internet</source>
-            <translation>Документы и Интернет</translation>
-        </message>
-        <message>
-            <source>Its own folder only, no internet</source>
-            <translation>Только своя папка, без Интернета</translation>
-        </message>
-        <message>
             <source>Installed Windows apps</source>
             <translation>Установленные приложения Windows</translation>
         </message>
         <message>
             <source>Uninstall</source>
             <translation>Удалить</translation>
-        </message>
-        <message>
-            <source>Runs in Windows mode. To uninstall it, open the Windows desktop from the Windows mode page.</source>
-            <translation>Работает в режиме Windows. Чтобы удалить его, откройте рабочий стол Windows на странице режима Windows.</translation>
         </message>
         <message>
             <source>No Windows apps yet</source>
@@ -23470,6 +23470,34 @@
         <message>
             <source>Cancel</source>
             <translation>Отмена</translation>
+        </message>
+        <message>
+            <source>Windows apps run in Windows mode, a copy of Windows kept apart from the rest of this PC. They all share the folders and devices you allow there. Choose an app to stop it going online.</source>
+            <translation>Приложения Windows работают в режиме Windows, то есть в копии Windows, отделенной от остальной части этого компьютера. Все они используют папки и устройства, которые вы там разрешили. Выберите приложение, чтобы запретить ему доступ в Интернет.</translation>
+        </message>
+        <message>
+            <source>Opens Windows programs and installers. Apps already in Windows mode still open when this is off.</source>
+            <translation>Открывает программы и установщики Windows. Приложения, которые уже есть в режиме Windows, открываются, даже если этот параметр выключен.</translation>
+        </message>
+        <message>
+            <source>What a new Windows app can reach</source>
+            <translation>К чему есть доступ у нового приложения Windows</translation>
+        </message>
+        <message>
+            <source>The internet, and the folders and devices you share with Windows mode</source>
+            <translation>Интернет, а также папки и устройства, к которым вы открыли доступ режиму Windows</translation>
+        </message>
+        <message>
+            <source>From an earlier Wild OS. It can't open any more, but its files are kept until you uninstall it.</source>
+            <translation>Из более ранней версии Wild OS. Его больше нельзя открыть, но его файлы хранятся, пока вы его не удалите.</translation>
+        </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Работает в режиме Windows</translation>
+        </message>
+        <message>
+            <source>No longer installed. It stays offline if you install it again.</source>
+            <translation>Больше не установлено. Если установить его снова, оно останется без Интернета.</translation>
         </message>
     </context>
     <context>
@@ -23655,6 +23683,50 @@
         <message>
             <source>The details couldn't be read.</source>
             <translation>Не удалось прочитать сведения.</translation>
+        </message>
+        <message>
+            <source>No internet</source>
+            <translation>Нет Интернета</translation>
+        </message>
+        <message>
+            <source>Blocked by the firewall inside Windows.</source>
+            <translation>Заблокировано брандмауэром Windows.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Проверка</translation>
+        </message>
+        <message>
+            <source>Waiting for Windows to confirm the change.</source>
+            <translation>Ожидание, пока Windows подтвердит изменение.</translation>
+        </message>
+        <message>
+            <source>Not blocked</source>
+            <translation>Не заблокировано</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The block is made when it starts, before the app opens.</source>
+            <translation>Windows не запущена. Блокировка будет установлена при ее запуске, до открытия приложения.</translation>
+        </message>
+        <message>
+            <source>Windows isn't running. The app can go online again once it starts.</source>
+            <translation>Windows не запущена. После ее запуска приложение снова сможет выходить в Интернет.</translation>
+        </message>
+        <message>
+            <source>Windows hasn't removed the block yet. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows еще не сняла блокировку. Wild OS продолжает попытки, пока Windows работает.</translation>
+        </message>
+        <message>
+            <source>Windows didn't confirm the block, so this app may still go online. Wild OS keeps trying while Windows runs.</source>
+            <translation>Windows не подтвердила блокировку, поэтому приложение может по-прежнему выходить в Интернет. Wild OS продолжает попытки, пока Windows работает.</translation>
+        </message>
+        <message>
+            <source>The firewall inside Windows is off, so this app can still go online. Turn it on in the Windows desktop.</source>
+            <translation>Брандмауэр Windows выключен, поэтому приложение может по-прежнему выходить в Интернет. Включите его на рабочем столе Windows.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Что-то пошло не так. Ничего не изменено.</translation>
         </message>
     </context>
     <context>

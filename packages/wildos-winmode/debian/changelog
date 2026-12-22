@@ -1,3 +1,11 @@
+wildos-winmode (0.3.78) trixie; urgency=medium
+
+  * One app in Windows mode can be kept off the internet, with Windows' own
+    firewall. The block is confirmed by Windows before it counts, and made
+    again after updates and restarts.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 15:00:00 +0000
+
 wildos-winmode (0.3.77) trixie; urgency=medium
 
   * Clicking a Windows app's tray icon wakes Windows when it is paused

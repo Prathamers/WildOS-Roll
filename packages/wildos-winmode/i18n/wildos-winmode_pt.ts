@@ -904,6 +904,10 @@
             <source>Restart this PC to finish.</source>
             <translation>Reinicie este PC para concluir.</translation>
         </message>
+        <message>
+            <source>%1 may still be able to go online. See Windows apps in Settings.</source>
+            <translation>%1 ainda pode conseguir aceder à Internet. Consulte Aplicações do Windows nas Definições.</translation>
+        </message>
     </context>
     <context>
         <name>SetupApp</name>

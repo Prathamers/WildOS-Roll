@@ -904,6 +904,10 @@
             <source>Restart this PC to finish.</source>
             <translation>Bitirmek için bu bilgisayarı yeniden başlatın.</translation>
         </message>
+        <message>
+            <source>%1 may still be able to go online. See Windows apps in Settings.</source>
+            <translation>%1 hâlâ internete bağlanabiliyor olabilir. Ayarlar'da Windows uygulamaları bölümüne bakın.</translation>
+        </message>
     </context>
     <context>
         <name>SetupApp</name>
