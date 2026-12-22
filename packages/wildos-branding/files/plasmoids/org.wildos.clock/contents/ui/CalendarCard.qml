@@ -242,13 +242,17 @@ ColumnLayout {
     readonly property int rowGap: 2
 
     // Scrolling up goes back and down goes on, a notch at a time; a
-    // touchpad's small movements add up to notches.
+    // touchpad's small movements add up, 40 px of finger to a notch.
     WheelHandler {
         property real travelled: 0
         acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad
         onWheel: event => {
-            travelled += event.angleDelta.y;
-            const notches = travelled > 0 ? Math.floor(travelled / 120) : Math.ceil(travelled / 120);
+            const turn = event.pixelDelta.y * 3 || event.angleDelta.y;
+            if (travelled * turn < 0) {
+                travelled = 0;
+            }
+            travelled += turn;
+            const notches = Math.trunc(travelled / 120);
             if (notches !== 0) {
                 travelled -= notches * 120;
                 card.step(-notches);

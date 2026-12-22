@@ -1,3 +1,10 @@
+wildos-branding (0.1.278) trixie; urgency=medium
+
+  * On a touchpad, the pinned apps in Start and the clock's calendar move
+    one step for every 40 px of finger instead of racing ahead.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 14:00:12 +0000
+
 wildos-branding (0.1.277) trixie; urgency=medium
 
   * Quick settings scrolls with the wheel while you edit it, when it is
