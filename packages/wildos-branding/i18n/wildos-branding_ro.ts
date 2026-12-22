@@ -3038,6 +3038,10 @@
             <source>Start Windows mode</source>
             <translation>Pornire mod Windows</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>Deschidere desktop Windows</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

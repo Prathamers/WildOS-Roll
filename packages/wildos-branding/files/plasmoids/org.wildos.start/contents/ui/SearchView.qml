@@ -277,7 +277,8 @@ FocusScope {
         }
         // KDE's System Settings lists its own modules as shortcuts, which
         // would put KDE names back into results.
-        const ownActions = Helpers.storageId(m.favoriteId) === "systemsettings" ? [] : actions;
+        // Windows mode's are among Start's commands already.
+        const ownActions = ["systemsettings", "org.wildos.winmode"].includes(Helpers.storageId(m.favoriteId)) ? [] : actions;
         for (const action of ownActions) {
             if (action.type === "separator" || action.type === "title" || hiddenActions.includes(action.actionId) || !action.text) {
                 continue;
@@ -307,7 +308,13 @@ FocusScope {
 
     // The design shows a handful of clear actions under Open, not an app's
     // whole jump list. Start's own actions come first, so they survive the cut.
-    readonly property int maxActions: 3
+    // Windows mode has one more, for the Windows desktop it leads with.
+    readonly property int maxActions: {
+        const match = current ? modelOf(current) : null;
+        const shortcuts = match && Helpers.storageId(match.model.favoriteId) === "org.wildos.winmode"
+            ? Array.from(match.model.actionList ?? []).filter(Helpers.isJumpListAction).length : 0;
+        return 3 + shortcuts;
+    }
 
     Instantiator {
         id: matches

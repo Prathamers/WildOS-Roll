@@ -243,6 +243,47 @@ def write_all(guest_apps):
     return registry
 
 
+# Windows mode's own Start entry. Once Windows is set up, a copy of it in the
+# person's own applications folder adds "Open the Windows desktop", which
+# Start, the taskbar and search all read from there. A desktop entry has no
+# way to offer an action only some of the time, so the shipped one has none.
+MODE_ENTRY = "org.wildos.winmode.desktop"
+MODE_ENTRY_MARK = "X-WildOS-WindowsDesktop=true"
+
+
+def offer_desktop(on, shipped=None, action=None):
+    """Puts "Open the Windows desktop" on Windows mode's Start entry, or takes
+    it off again. An entry the person made themselves is left alone. Returns
+    whether anything changed."""
+    path = os.path.join(config.applications_dir(), MODE_ENTRY)
+    try:
+        with open(path, encoding="utf-8") as f:
+            now = f.read()
+    except FileNotFoundError:
+        now = None
+    if now is not None and MODE_ENTRY_MARK not in now.splitlines():
+        return False
+    if on:
+        with open(shipped or os.path.join("/usr/share/applications", MODE_ENTRY), encoding="utf-8") as f:
+            entry = f.read().rstrip("\n")
+        with open(action or os.path.join(config.DATA, "windows-desktop-action.ini"), encoding="utf-8") as f:
+            group = f.read()
+        # TryExec, so removing the package takes this copy out of Start too.
+        wanted = f"{entry}\nTryExec=wildos-winmode\n{MODE_ENTRY_MARK}\nActions=WindowsDesktop;\n\n{group}"
+        if wanted == now:
+            return False
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path + ".new", "w", encoding="utf-8") as f:
+            f.write(wanted)
+        os.replace(path + ".new", path)
+    elif now is None:
+        return False
+    else:
+        os.remove(path)
+    refresh_menus()
+    return True
+
+
 def remove_all():
     write_all([])
     set_defaults({}, False)

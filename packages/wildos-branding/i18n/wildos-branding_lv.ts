@@ -3038,6 +3038,10 @@
             <source>Start Windows mode</source>
             <translation>Startēt Windows režīmu</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>Atvērt Windows darbvirsmu</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

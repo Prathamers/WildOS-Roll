@@ -3037,6 +3037,10 @@
             <source>Start Windows mode</source>
             <translation>Simulan ang Windows mode</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>Buksan ang Windows desktop</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

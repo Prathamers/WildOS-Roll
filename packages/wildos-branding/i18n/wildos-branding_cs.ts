@@ -3038,6 +3038,10 @@
             <source>Start Windows mode</source>
             <translation>Spustit režim Windows</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>Otevřít plochu Windows</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

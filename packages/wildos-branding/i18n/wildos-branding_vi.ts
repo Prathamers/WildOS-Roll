@@ -3036,6 +3036,10 @@
             <source>Start Windows mode</source>
             <translation>Khởi động chế độ Windows</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>Mở màn hình nền Windows</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

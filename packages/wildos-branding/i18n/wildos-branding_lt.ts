@@ -3038,6 +3038,10 @@
             <source>Start Windows mode</source>
             <translation>Paleisti „Windows“ režimą</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>Atidaryti „Windows“ darbalaukį</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

@@ -3036,6 +3036,10 @@
             <source>Start Windows mode</source>
             <translation>Windows-mód indítása</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>A Windows asztal megnyitása</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

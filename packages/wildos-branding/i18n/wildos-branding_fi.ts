@@ -3037,6 +3037,10 @@
             <source>Start Windows mode</source>
             <translation>Käynnistä Windows-tila</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>Avaa Windows-työpöytä</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

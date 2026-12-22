@@ -3037,6 +3037,10 @@
             <source>Start Windows mode</source>
             <translation>Inicia el mode Windows</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>Obre l'escriptori del Windows</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

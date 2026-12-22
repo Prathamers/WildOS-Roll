@@ -3039,6 +3039,10 @@
             <source>Start Windows mode</source>
             <translation>Zaženi način Windows</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>Odpri namizje Windows</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

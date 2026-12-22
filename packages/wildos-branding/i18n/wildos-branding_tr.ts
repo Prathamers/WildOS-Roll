@@ -3036,6 +3036,10 @@
             <source>Start Windows mode</source>
             <translation>Windows modunu başlat</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>Windows masaüstünü aç</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

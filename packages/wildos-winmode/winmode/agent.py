@@ -420,6 +420,8 @@ class Agent:
         self.preparing = None
         self.waking = False
         self.removing = False
+        # Whether Start offers the Windows desktop, once this agent has said.
+        self.desktop_offered = None
         # Launches by id, until a while after their result (new_launch).
         self.pending = {}
         self.stage_timer = None
@@ -722,6 +724,7 @@ class Agent:
                     self.setup_finished()
                 if isinstance(st.get("windows"), list):
                     self.set_windows(st["windows"])
+                self.offer_desktop(st)
                 self.end_connection_if_gone(st)
                 self.send_windows_state()
                 self.preconnect_soon(st.get("last"))
@@ -735,6 +738,22 @@ class Agent:
             if then:
                 then()
         self.call_json("Status", done=got, timeout=10)
+
+    def offer_desktop(self, st):
+        """"Open the Windows desktop" on Windows mode's Start entry, while
+        there is a Windows to open."""
+        setup = st.get("setup") or {}
+        ready = (bool(st.get("vm")) and st.get("state") not in ("NotInstalled", "SettingUp") and not self.removing
+                 and not setup.get("running") and setup.get("stage", "done") == "done")
+        # A Windows that is there but can't be read just now keeps it.
+        gone = st.get("state") == "NotInstalled" or self.removing or bool(setup.get("running"))
+        if ready == gone or self.desktop_offered == ready:
+            return
+        try:
+            launchers.offer_desktop(ready)
+            self.desktop_offered = ready
+        except OSError as e:
+            log("the Windows desktop's Start action:", e)
 
     def wake_stage(self, text):
         """The system service reached a stage of waking Windows: every launch

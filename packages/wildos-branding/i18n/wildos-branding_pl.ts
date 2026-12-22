@@ -3038,6 +3038,10 @@
             <source>Start Windows mode</source>
             <translation>Uruchom tryb Windows</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>Otwórz pulpit systemu Windows</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

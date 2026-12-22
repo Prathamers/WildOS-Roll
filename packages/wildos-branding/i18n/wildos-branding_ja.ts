@@ -3036,6 +3036,10 @@
             <source>Start Windows mode</source>
             <translation>Windows モードを開始</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>Windows デスクトップを開く</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

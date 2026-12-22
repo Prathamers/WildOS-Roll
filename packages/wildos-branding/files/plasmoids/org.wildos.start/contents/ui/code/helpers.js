@@ -280,6 +280,11 @@ function sentenceCase(text) {
     }).join(" ");
 }
 
+// One of the app's own shortcuts, from its desktop file.
+function isJumpListAction(action) {
+    return action.actionId === "_kicker_jumpListAction" && String(action.text ?? "").length > 0;
+}
+
 function actionLabel(action) {
     return action.actionId in actionLabels ? qsTr(actionLabels[action.actionId]) : sentenceCase(action.text);
 }

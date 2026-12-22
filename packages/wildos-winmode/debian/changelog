@@ -1,3 +1,11 @@
+wildos-winmode (0.3.76) trixie; urgency=medium
+
+  * Once Windows is set up, Windows mode in Start has "Open the Windows
+    desktop", and so do its right-click menus in Start and on the taskbar.
+    "wildos-winmode desktop" does the same.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 13:01:16 +0000
+
 wildos-winmode (0.3.75) trixie; urgency=medium
 
   * Windows mode's notifications and messages, and its name in Start, are in

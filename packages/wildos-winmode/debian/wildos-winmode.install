@@ -35,6 +35,7 @@ guest/speed.ps1 usr/share/wildos/winmode/guest
 guest/gpu-driver.ps1 usr/share/wildos/winmode/guest
 guest/guide.ps1 usr/share/wildos/winmode/guest
 data/mimeapps.list usr/share/wildos/winmode
+data/windows-desktop-action.ini usr/share/wildos/winmode
 data/org.wildos.WindowsMode1.conf usr/share/dbus-1/system.d
 data/org.wildos.winmode.policy usr/share/polkit-1/actions
 data/system/org.wildos.WindowsMode1.service usr/share/dbus-1/system-services

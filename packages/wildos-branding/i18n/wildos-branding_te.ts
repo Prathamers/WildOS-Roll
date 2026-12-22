@@ -3037,6 +3037,10 @@
             <source>Start Windows mode</source>
             <translation>Windows మోడ్‌ను ప్రారంభించు</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>Windows డెస్క్‌టాప్‌ను తెరువు</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

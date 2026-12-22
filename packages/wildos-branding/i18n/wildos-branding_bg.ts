@@ -3037,6 +3037,10 @@
             <source>Start Windows mode</source>
             <translation>Стартиране на режим Windows</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>Отваряне на работния плот на Windows</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

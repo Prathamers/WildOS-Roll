@@ -3037,6 +3037,10 @@
             <source>Start Windows mode</source>
             <translation>Windows মোড চালু করুন</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>Windows ডেস্কটপ খুলুন</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

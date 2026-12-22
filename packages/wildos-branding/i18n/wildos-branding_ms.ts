@@ -3036,6 +3036,10 @@
             <source>Start Windows mode</source>
             <translation>Mulakan Mod Windows</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>Buka desktop Windows</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

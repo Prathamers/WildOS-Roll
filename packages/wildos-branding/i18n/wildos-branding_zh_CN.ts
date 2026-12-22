@@ -3036,6 +3036,10 @@
             <source>Start Windows mode</source>
             <translation>启动 Windows 模式</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>打开 Windows 桌面</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

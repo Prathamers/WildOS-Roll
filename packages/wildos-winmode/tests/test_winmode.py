@@ -2102,6 +2102,66 @@ class AccountActivationAgent(unittest.TestCase):
         self.assertEqual(a.asked.count("ActivationEnd"), 1)
 
 
+class WindowsDesktopInStart(unittest.TestCase):
+    """"Open the Windows desktop" on Windows mode's Start entry (D336)."""
+
+    def setUp(self):
+        from unittest import mock
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.entry = os.path.join(self.tmp.name, "applications", launchers.MODE_ENTRY)
+        for patch in (mock.patch.dict(os.environ, {"XDG_DATA_HOME": self.tmp.name}), mock.patch.object(launchers, "refresh_menus")):
+            started = patch.start()
+            self.addCleanup(patch.stop)
+        self.refreshed = started
+
+    def offer(self, on):
+        return launchers.offer_desktop(on, os.path.join(DATA, launchers.MODE_ENTRY), os.path.join(DATA, "windows-desktop-action.ini"))
+
+    def test_the_action_comes_and_goes(self):
+        import configparser
+        self.assertFalse(self.offer(False))
+        self.assertTrue(self.offer(True))
+        self.assertFalse(self.offer(True))
+        c = configparser.RawConfigParser(interpolation=None, strict=True)
+        c.optionxform = str
+        c.read_string(read(self.entry))
+        self.assertEqual(c["Desktop Entry"]["Actions"], "WindowsDesktop;")
+        self.assertEqual(c["Desktop Entry"]["Exec"], "wildos-winmode")
+        self.assertEqual(c["Desktop Entry"]["TryExec"], "wildos-winmode")
+        self.assertEqual(c["Desktop Action WindowsDesktop"]["Exec"], "wildos-winmode desktop")
+        self.assertEqual(c["Desktop Action WindowsDesktop"]["Name[de]"], "Windows-Desktop öffnen")
+        self.assertTrue(self.offer(False))
+        self.assertFalse(os.path.exists(self.entry))
+        self.assertEqual(self.refreshed.call_count, 2)
+
+    def test_an_entry_the_person_made_is_left_alone(self):
+        os.makedirs(os.path.dirname(self.entry))
+        with open(self.entry, "w", encoding="utf-8") as f:
+            f.write("[Desktop Entry]\nName=Mine\n")
+        self.assertFalse(self.offer(True))
+        self.assertFalse(self.offer(False))
+        self.assertIn("Name=Mine", read(self.entry))
+
+    def test_only_offered_once_windows_is_set_up(self):
+        from unittest import mock
+        from winmode import agent
+        a = agent.Agent.__new__(agent.Agent)
+        a.removing, a.desktop_offered = False, None
+        with mock.patch.object(agent.launchers, "offer_desktop") as offer:
+            def said(state):
+                offer.reset_mock()
+                a.offer_desktop(state)
+                return offer.call_args and offer.call_args.args[0]
+            self.assertIs(said({"state": "NotInstalled", "vm": ""}), False)
+            self.assertIsNone(said({"state": "SettingUp", "vm": "running", "setup": {"running": True, "stage": "windows"}}))
+            self.assertIs(said({"state": "Paused", "vm": "paused", "setup": {"running": False, "stage": "done"}}), True)
+            self.assertIsNone(said({"state": "Running", "vm": "running"}))
+            # virsh not answering for a moment is no reason to take it away.
+            self.assertIsNone(said({"state": "Error", "vm": ""}))
+            self.assertIs(said({"state": "NotInstalled", "vm": ""}), False)
+
+
 class AccountActivationService(unittest.TestCase):
     def test_cleanup_resumes_once_windows_runs(self):
         from types import SimpleNamespace

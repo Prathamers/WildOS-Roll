@@ -3037,6 +3037,10 @@
             <source>Start Windows mode</source>
             <translation>Windows பயன்முறையைத் தொடங்கு</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>Windows டெஸ்க்டாப்பைத் திற</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

@@ -520,6 +520,13 @@ PlasmoidItem {
         }
     }
 
+    // The whole Windows desktop in a window, starting Windows if it has to.
+    // The command says so in a notification when it can't.
+    function openDesktop(): void {
+        run("wildos-winmode desktop");
+        expanded = false;
+    }
+
     // Pause and Resume of setup (board 9.12), and its full window.
     function setupControl(action: string): void {
         if (action === "window") {

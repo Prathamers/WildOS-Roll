@@ -1,3 +1,10 @@
+wildos-branding (0.1.274) trixie; urgency=medium
+
+  * Start's search and right-click menu show Windows mode's Open the Windows
+    desktop, and the taskbar's Windows mode panel has it too.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 13:01:16 +0000
+
 wildos-branding (0.1.273) trixie; urgency=medium
 
   * The sign-in screen speaks the language of the account shown, and the

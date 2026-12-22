@@ -7,6 +7,7 @@ agent itself.
   wildos-winmode launch-program <C:\path> [arg...]  open any Windows program (testing)
   wildos-winmode run-installer <file>      run a Windows installer in Windows mode
   wildos-winmode open <file>              open a Windows shortcut (.lnk) in Windows mode
+  wildos-winmode desktop                   the whole Windows desktop in a window
   wildos-winmode agent                     the per-user agent (user unit)
   wildos-winmode status [--if-set-up]      the agent's and the system service's status; with
                                            --if-set-up, starts neither on a PC where this
@@ -501,6 +502,11 @@ def main(argv):
             return 1 if sentence else 0
         if cmd == "run-installer" and len(rest) == 1:
             sentence = agent("RunInstaller", (local_path(rest[0]),), "(s)")
+            if sentence:
+                tell(sentence)
+            return 1 if sentence else 0
+        if cmd == "desktop":
+            sentence = agent("OpenDesktop")
             if sentence:
                 tell(sentence)
             return 1 if sentence else 0

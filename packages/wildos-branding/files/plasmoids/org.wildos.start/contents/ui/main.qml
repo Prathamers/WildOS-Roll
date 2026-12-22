@@ -394,6 +394,16 @@ PlasmoidItem {
     function appCommands(favoriteId: string, actionList: var, trigger: var, pinnedIndex: int): var {
         const favourites = start.rootModel.favoritesModel;
         const commands = [];
+        // Windows mode's own entry leads with the whole Windows desktop,
+        // which it only has once Windows is set up.
+        if (Helpers.storageId(favoriteId) === "org.wildos.winmode") {
+            for (const action of Array.from(actionList ?? []).filter(Helpers.isJumpListAction)) {
+                commands.push({ text: action.text, icon: "menu-windows-mode", run: () => {
+                    trigger(action.actionId, action.actionArgument);
+                    start.close();
+                } });
+            }
+        }
         const taskbar = favoriteId.endsWith(".desktop") ? taskbarApplet() : null;
         if (taskbar) {
             const url = Helpers.taskbarUrl(favoriteId);

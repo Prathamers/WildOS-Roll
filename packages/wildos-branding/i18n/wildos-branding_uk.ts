@@ -3038,6 +3038,10 @@
             <source>Start Windows mode</source>
             <translation>Запустити режим Windows</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>Відкрити робочий стіл Windows</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

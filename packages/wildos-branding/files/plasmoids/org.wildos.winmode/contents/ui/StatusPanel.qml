@@ -101,16 +101,15 @@ FocusScope {
         Layout.preferredHeight: 34
     }
 
-    // "Windows mode settings" and a chevron across the panel's width. Inline
+    // A line of text and a chevron across the panel's width. Inline
     // components can't reach the panel's ids, so each use says what a click
     // does.
-    component SettingsLink: T.AbstractButton {
+    component FootLink: T.AbstractButton {
         id: link
         Layout.fillWidth: true
         implicitHeight: 20
         hoverEnabled: true
         focusPolicy: Qt.StrongFocus
-        text: qsTr("Windows mode settings")
         Accessible.role: Accessible.Link
         Accessible.name: text
 
@@ -458,7 +457,15 @@ FocusScope {
                 onClicked: panel.winmode.power("start")
             }
 
-            SettingsLink {
+            FootLink {
+                visible: ["running", "paused", "saved", "off"].includes(panel.level)
+                enabled: !panel.winmode.busyAction
+                text: qsTr("Open the Windows desktop")
+                onClicked: panel.winmode.openDesktop()
+            }
+
+            FootLink {
+                text: qsTr("Windows mode settings")
                 onClicked: panel.winmode.openSettings()
             }
         }

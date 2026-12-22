@@ -3037,6 +3037,10 @@
             <source>Start Windows mode</source>
             <translation>Windows मोड शुरू करें</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>Windows डेस्कटॉप खोलें</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

@@ -3037,6 +3037,10 @@
             <source>Start Windows mode</source>
             <translation>Starta Windows-läge</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>Öppna Windows-skrivbordet</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

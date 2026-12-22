@@ -3041,6 +3041,10 @@
             <source>Start Windows mode</source>
             <translation>بدء وضع Windows</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>فتح سطح مكتب Windows</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

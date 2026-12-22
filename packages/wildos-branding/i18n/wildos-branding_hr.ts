@@ -3038,6 +3038,10 @@
             <source>Start Windows mode</source>
             <translation>Pokreni Windows način rada</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>Otvori Windows radnu površinu</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

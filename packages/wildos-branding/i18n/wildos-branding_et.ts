@@ -3037,6 +3037,10 @@
             <source>Start Windows mode</source>
             <translation>Käivita Windowsi režiim</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>Ava Windowsi töölaud</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>

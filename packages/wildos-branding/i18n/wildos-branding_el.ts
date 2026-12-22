@@ -3037,6 +3037,10 @@
             <source>Start Windows mode</source>
             <translation>Εκκίνηση της λειτουργίας Windows</translation>
         </message>
+        <message>
+            <source>Open the Windows desktop</source>
+            <translation>Άνοιγμα της επιφάνειας εργασίας των Windows</translation>
+        </message>
     </context>
     <context>
         <name>SwitcherItem</name>
