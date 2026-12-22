@@ -1,7 +1,6 @@
 [Unit]
 Description=Battery level of Bluetooth mice, keyboards, trackpads and game pads
 After=bluetooth.service
-Requisite=bluetooth.service
 
 [Service]
 Type=simple

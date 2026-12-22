@@ -5,7 +5,9 @@
 # device, so every battery readout (quick settings, Settings, Sound, apps)
 # sees it the same way as headphones. Devices with no battery report
 # nothing and are left alone. Started by udev when such a battery appears;
-# exits once none are left.
+# exits once none are left. A device that is there but does not answer, as a
+# Magic Trackpad often does not just after connecting, is asked again and
+# keeps the level it last gave.
 
 import os
 import re
@@ -20,6 +22,9 @@ SUPPLIES = "/sys/class/power_supply"
 ROOT = "/org/wildos/battery"
 PROVIDER = "org.bluez.BatteryProvider1"
 POLL_SECONDS = 60
+# Until a device has first answered, but not for ever: some never do.
+RETRY_SECONDS = 5
+RETRIES = 24
 ADDRESS = re.compile(r"^[0-9a-f]{2}(:[0-9a-f]{2}){5}$", re.I)
 
 # Some drivers give only a rough level, not a percentage.
@@ -62,6 +67,7 @@ def percentage(supply):
 
 
 def kernel_batteries():
+    """The level of each Bluetooth battery there is, None for no answer."""
     found = {}
     try:
         names = os.listdir(SUPPLIES)
@@ -72,7 +78,7 @@ def kernel_batteries():
         if address is None:
             continue
         level = percentage(supply)
-        if level is not None:
+        if level is not None or address not in found:
             found[address] = level
     return found
 
@@ -112,6 +118,7 @@ class Provider(dbus.service.Object):
         self.bus = bus
         self.batteries = {}
         self.registered = set()
+        self.unanswered = False
 
     @dbus.service.method("org.freedesktop.DBus.ObjectManager", out_signature="a{oa{sa{sv}}}")
     def GetManagedObjects(self):
@@ -159,8 +166,10 @@ class Provider(dbus.service.Object):
                 devices[address] = (path, own)
 
         levels = kernel_batteries()
+        self.unanswered = any(level is None and address not in self.batteries
+                              for address, level in levels.items())
         for address, level in levels.items():
-            if address not in devices:
+            if address not in devices or level is None:
                 continue
             device, own = devices[address]
             battery = self.batteries.get(address)
@@ -217,6 +226,17 @@ def main():
     if not tick():
         return
     GLib.timeout_add_seconds(POLL_SECONDS, tick)
+
+    tries = 0
+
+    def retry():
+        nonlocal tries
+        tries += 1
+        if provider.unanswered:
+            provider.refresh()
+        return tries < RETRIES
+
+    GLib.timeout_add_seconds(RETRY_SECONDS, retry)
     loop.run()
 
 
