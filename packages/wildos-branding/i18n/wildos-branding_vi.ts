@@ -4149,6 +4149,26 @@
             <source>Solitaire</source>
             <translation>Solitaire</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Bảng nhớ tạm</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>lịch sử bảng nhớ tạm xóa dán sao chép đang tắt dùng chung</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Lịch sử bảng nhớ tạm</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>dán</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>lịch sử bảng nhớ tạm dán sao chép những gì bạn đã trước đó và xóa chúng</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

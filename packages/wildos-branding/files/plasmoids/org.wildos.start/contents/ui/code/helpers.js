@@ -115,6 +115,8 @@ const wildosPages = [
       keywords: QT_TR_NOOP("history event viewer events event log logs what happened reliability crash crashes closed unexpectedly problems errors sign in sign-ins signed in failed password wrong password fingerprint shut down shutdown restart restarted sleep woke lid start-up startup boot usb drive firewall blocked updates installed restore point backup") },
     { page: "hardware", title: QT_TR_NOOP("Devices"), category: QT_TR_NOOP("System"),
       keywords: QT_TR_NOOP("device manager devices hardware drivers driver missing driver unknown device firmware graphics card gpu wifi adapter network adapter sound card webcam camera fingerprint reader touchpad battery health disk health drive health smart usb device pci") },
+    { page: "clipboard", title: QT_TR_NOOP("Clipboard"), category: QT_TR_NOOP("System"),
+      keywords: QT_TR_NOOP("clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard") },
     { page: "taskbar", title: QT_TR_NOOP("Taskbar"), category: QT_TR_NOOP("Personalisation"),
       keywords: QT_TR_NOOP("taskbar panel auto hide autohide clock seconds full date battery percentage show desktop peek end task kill force close force quit not responding frozen hung windows mode status") },
     { page: "shortcuts", title: QT_TR_NOOP("Keyboard shortcuts"), category: QT_TR_NOOP("Bluetooth and devices"),
@@ -125,12 +127,47 @@ const wildosPages = [
       keywords: QT_TR_NOOP("advanced protection extra protection hardening locked usb devices quiet lock screen fingerprint password restart when locked wi-fi bluetooth switch off encrypted dns dns over tls quad9 mullvad cloudflare vpn only kill switch clipboard passwords presenting mode screen sharing personal details metadata password-locked usb sticks encrypt drive guest session safe box panic key reset to defaults") },
 ];
 
+// Parts of Wild OS that open like an app but have no tile in All apps, being
+// a shortcut away (their desktop entries say NoDisplay, which KRunner leaves
+// out too). `word` is a word that finds the tool as its name does.
+const wildosTools = [
+    { tool: "clipboard", icon: "edit-paste", title: QT_TR_NOOP("Clipboard history"), word: QT_TR_NOOP("paste"),
+      keywords: QT_TR_NOOP("clipboard history paste paste again copy copied copied earlier clipboard manager") },
+];
+
+function queryWords(query) {
+    const words = String(query ?? "").toLowerCase().trim().split(/\s+/).filter(w => w.length > 0);
+    return words.join(" ").length < 2 ? [] : words;
+}
+
+// Tools for a query, matched as the pages below are. One leads the results
+// once its name is clear: a whole word of it, or four letters. Before that,
+// "pas" is more likely the password manager.
+function wildosToolMatches(query) {
+    const words = queryWords(query);
+    if (words.length === 0) {
+        return [];
+    }
+    return wildosTools.map(t => {
+        const names = [t.title, qsTr(t.title), t.word, qsTr(t.word)].join(" ").toLowerCase().split(/\s+/);
+        const titles = [t.title, qsTr(t.title)].join(" ").toLowerCase().split(/\s+/);
+        const all = names.concat([t.keywords, qsTr(t.keywords)].join(" ").toLowerCase().split(/\s+/));
+        return {
+            tool: t.tool,
+            icon: t.icon,
+            title: qsTr(t.title),
+            found: words.every(w => all.some(n => n.startsWith(w))),
+            leads: words.every(w => names.includes(w) || (w.length >= 4 && titles.some(n => n.startsWith(w)))),
+        };
+    }).filter(t => t.found);
+}
+
 // Pages from wildosPages for a query: every word typed starts a word of
 // the page's title or keywords, in English or the display language; named
 // when they all start its title.
 function wildosPageMatches(query) {
-    const words = String(query ?? "").toLowerCase().trim().split(/\s+/).filter(w => w.length > 0);
-    if (words.length === 0 || words.join(" ").length < 2) {
+    const words = queryWords(query);
+    if (words.length === 0) {
         return [];
     }
     const pages = wildosPages.map(p => ({

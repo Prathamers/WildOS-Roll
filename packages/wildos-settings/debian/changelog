@@ -1,3 +1,10 @@
+wildos-settings (0.1.309) trixie; urgency=medium
+
+  * System has a Clipboard page: turn clipboard history on or off, clear it,
+    and see its shortcut.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 14:32:00 +0000
+
 wildos-settings (0.1.308) trixie; urgency=medium
 
   * The choices for the new screen savers, Sunset, Drift, Night sky,

@@ -91,6 +91,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Kliknite stavku da je kopirate, a zatim pritisnite Ctrl+V. Povijest se briše pri ponovnom pokretanju, osim prikvačenih stavki.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Slika</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Pretraži povijest međuspremnika</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Nema rezultata za „%1“</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>Povijest međuspremnika je isključena</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Uključite je da biste zadržali ono što kopirate i kasnije to ponovno zalijepili.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Uključi</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

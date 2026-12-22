@@ -1,4 +1,5 @@
 #include "clipboardcore.h"
+#include "filethumbs.h"
 #include "panelapp.h"
 #include "secretwiper.h"
 
@@ -29,6 +30,8 @@ bool ClipboardCore::load(QQmlEngine *engine)
     // Inside wildos-session, the host shows this part's windows under its
     // own app id by this name.
     m_context->setContextProperty(QStringLiteral("wildosPart"), QStringLiteral("clipboard"));
+    // The engine owns it, and drops the one before when it is given another.
+    engine->addImageProvider(QStringLiteral("clipboardfile"), new FileThumbs);
     QQmlComponent component(engine);
     component.loadFromModule("WildOS.Clipboard", "Main");
     m_root = component.create(m_context);

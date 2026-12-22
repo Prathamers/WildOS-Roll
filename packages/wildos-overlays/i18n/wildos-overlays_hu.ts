@@ -89,6 +89,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Kattintson egy elemre a másolásához, majd nyomja meg a Ctrl+V billentyűt. Az előzmények újraindításkor törlődnek, a rögzített elemek kivételével.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Kép</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Keresés a vágólap-előzményekben</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Nincs találat erre: „%1”</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>A vágólap-előzmények ki vannak kapcsolva</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Kapcsolja be, hogy a másolt tartalom megmaradjon, és később újra beilleszthesse.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Bekapcsolás</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

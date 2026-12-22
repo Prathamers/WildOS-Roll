@@ -166,6 +166,10 @@ void PanelApp::handle(const QStringList &arguments)
         Q_EMIT clearRequested();
         return;
     }
+    if (arguments.contains(QStringLiteral("--clear-history"))) {
+        Q_EMIT clearHistoryRequested();
+        return;
+    }
     if (arguments.contains(QStringLiteral("--daemon"))) {
         return;
     }
@@ -176,6 +180,7 @@ void PanelApp::handle(const QStringList &arguments)
         setShown(false);
         return;
     }
+    m_fromStart = arguments.contains(QStringLiteral("--from-start"));
     setTab(wanted);
     setShown(true);
 }
@@ -194,7 +199,10 @@ void PanelApp::pasteIntoApp(bool terminal)
         return;
     }
     QTimer::singleShot(focusReturnDelay, this, [this, terminal] {
-        m_keyboard->paste(terminal);
+        // On the desktop, Ctrl+V would make a file of what was picked.
+        if (!m_fromStart || m_appInFront) {
+            m_keyboard->paste(terminal);
+        }
     });
 }
 

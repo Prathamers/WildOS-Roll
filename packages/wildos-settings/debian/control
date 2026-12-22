@@ -49,7 +49,7 @@ Depends:
 # 40_wildos.cfg reads the processor choices settings-cpu-threads writes.
  wildos-base (>= 0.1.10),
 # Identify on the Display page puts a number on each screen with it.
- wildos-overlays (>= 0.1.26),
+ wildos-overlays (>= 0.1.27),
 # Accessibility > Voice lists its voices, and it speaks in the one picked.
  wildos-speech (>= 0.1.2),
 # Folder colours on the Colours page are icon themes from it.

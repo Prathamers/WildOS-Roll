@@ -3498,6 +3498,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Povijest međuspremnika</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>Čuva posljednjih 25 kopiranih stavki do ponovnog pokretanja. Isključivanjem se brišu</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Uključeno</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Isključeno</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>Otvori povijest međuspremnika</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>Odaberite nešto da biste to ponovno zalijepili, prikvačite da biste zadržali ili izbrišite</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>Očisti povijest međuspremnika</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>Briše sve što ste kopirali. Prikvačene stavke ostaju</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Očišćeno</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Očisti</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>Povezane postavke</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>Zajednički međuspremnik</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>Kopirajte na jednom uređaju i zalijepite na drugom (Povezani uređaji)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>Međuspremnik zaboravlja zaporke</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>Kopirane zaporke brišu se nakon 60 sekundi (Napredna zaštita)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13346,6 +13409,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>Rasporedi, ponavljanje tipki, Caps Lock i Num Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Međuspremnik</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>Zalijepite ranije kopirane stvari i očistite ih</translation>
         </message>
     </context>
     <context>

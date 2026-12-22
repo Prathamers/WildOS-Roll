@@ -91,6 +91,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Noklikšķiniet uz vienuma, lai to nokopētu, pēc tam nospiediet Ctrl+V. Vēsture tiek notīrīta, restartējot, izņemot piespraustos vienumus.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Attēls</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Meklēt starpliktuves vēsturē</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Nav rezultātu vaicājumam ‘%1’</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>Starpliktuves vēsture ir izslēgta</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Ieslēdziet to, lai kopētais saglabātos un vēlāk to varētu ielīmēt vēlreiz.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Ieslēgt</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

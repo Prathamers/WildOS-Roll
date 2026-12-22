@@ -3492,6 +3492,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Lịch sử bảng nhớ tạm</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>Giữ 25 mục bạn sao chép gần nhất cho đến khi khởi động lại. Tắt đi sẽ xóa các mục đó</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Bật</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Tắt</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>Mở lịch sử bảng nhớ tạm</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>Chọn một mục để dán lại, ghim để giữ lại hoặc xóa</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>Xóa lịch sử bảng nhớ tạm</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>Xóa mọi thứ bạn đã sao chép. Các mục đã ghim vẫn còn</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Đã xóa</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Xóa</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>Cài đặt liên quan</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>Bảng nhớ tạm dùng chung</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>Sao chép trên một thiết bị và dán trên thiết bị khác (Thiết bị đã liên kết)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>Bảng nhớ tạm quên mật khẩu</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>Mật khẩu đã sao chép bị xóa sau 60 giây (Bảo vệ nâng cao)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13330,6 +13393,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>Bố cục, lặp phím, Caps Lock và Num Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Bảng nhớ tạm</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>Dán những gì bạn đã sao chép trước đó và xóa chúng</translation>
         </message>
     </context>
     <context>

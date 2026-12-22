@@ -4151,6 +4151,26 @@
             <source>Solitaire</source>
             <translation>Solitario</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Portapapeles</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>historial del portapapeles borrar pegar copiar el está desactivado compartido</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Historial del portapapeles</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>pegar</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>historial del portapapeles pegar copiar pega cosas que copiaste antes y bórralas</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

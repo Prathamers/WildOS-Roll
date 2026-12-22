@@ -4151,6 +4151,26 @@
             <source>Solitaire</source>
             <translation>சாலிடேர்</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>கிளிப்போர்டு</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>கிளிப்போர்டு வரலாறு அழி ஒட்டு நகலெடு முடக்கத்தில் உள்ளது பகிரப்பட்ட</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>கிளிப்போர்டு வரலாறு</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>ஒட்டு</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>கிளிப்போர்டு வரலாறு ஒட்டு நகலெடு முன்பு நகலெடுத்தவற்றை ஒட்டவும் அவற்றை அழிக்கவும்</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

@@ -3495,6 +3495,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>ক্লিপবোর্ডের ইতিহাস</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>রিস্টার্ট না করা পর্যন্ত আপনার কপি করা শেষ ২৫টি জিনিস রাখে। বন্ধ করলে সেগুলি মুছে যায়</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>চালু</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>বন্ধ</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>ক্লিপবোর্ডের ইতিহাস খুলুন</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>আবার পেস্ট করতে কিছু বেছে নিন, রেখে দিতে পিন করুন, অথবা মুছে ফেলুন</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>ক্লিপবোর্ডের ইতিহাস মুছুন</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>আপনার কপি করা সবকিছু মুছে দেয়। পিন করা আইটেম থেকে যায়</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>মোছা হয়েছে</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>মুছে দিন</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>সম্পর্কিত সেটিংস</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>শেয়ার করা ক্লিপবোর্ড</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>এক ডিভাইসে কপি করে অন্যটিতে পেস্ট করুন (লিঙ্ক করা ডিভাইস)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>ক্লিপবোর্ড পাসওয়ার্ড ভুলে যায়</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>কপি করা পাসওয়ার্ড ৬০ সেকেন্ড পরে মুছে যায় (উন্নত সুরক্ষা)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13338,6 +13401,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>লেআউট, কী পুনরাবৃত্তি, Caps Lock ও Num Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>ক্লিপবোর্ড</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>আগে কপি করা জিনিস পেস্ট করুন ও মুছুন</translation>
         </message>
     </context>
     <context>

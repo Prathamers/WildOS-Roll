@@ -89,6 +89,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>항목을 클릭하여 복사한 다음 Ctrl+V 키를 누르세요. 고정한 항목을 제외하고 다시 시작하면 기록이 지워집니다.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>그림</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>클립보드 기록 검색</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>“%1”에 대한 결과 없음</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>클립보드 기록이 꺼져 있습니다</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>켜면 복사한 내용을 보관했다가 나중에 다시 붙여넣을 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>켜기</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

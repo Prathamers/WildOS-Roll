@@ -4151,6 +4151,26 @@
             <source>Solitaire</source>
             <translation>Patience</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Klembord</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>klembordgeschiedenis wissen klembord plakken kopiëren staat uit gedeeld</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Klembordgeschiedenis</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>plakken</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>klembordgeschiedenis klembord plakken kopiëren plak dingen die je eerder hebt gekopieerd en wis ze</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

@@ -4149,6 +4149,26 @@
             <source>Solitaire</source>
             <translation>纸牌</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>剪贴板</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>剪贴板历史记录 清除 剪贴板 粘贴 复制 剪贴板历史记录已关闭 共享剪贴板</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>剪贴板历史记录</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>粘贴</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>剪贴板历史记录 剪贴板 粘贴 复制 粘贴之前复制的内容，并可将其清除</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

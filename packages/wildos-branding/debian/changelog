@@ -1,3 +1,10 @@
+wildos-branding (0.1.281) trixie; urgency=medium
+
+  * Searching Start for clipboard, history or paste opens clipboard history.
+  * Start's search keeps the best match selected while you type.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 14:32:00 +0000
+
 wildos-branding (0.1.280) trixie; urgency=medium
 
   * The menu on the maximise button shows one kind of layout. On a desktop

@@ -91,6 +91,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Kliknij element, aby go skopiować, a następnie naciśnij Ctrl+V. Historia jest czyszczona po ponownym uruchomieniu, z wyjątkiem przypiętych elementów.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Obraz</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Szukaj w historii schowka</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Brak wyników dla „%1”</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>Historia schowka jest wyłączona</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Włącz ją, aby zachowywać to, co kopiujesz, i wklejać ponownie później.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Włącz</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

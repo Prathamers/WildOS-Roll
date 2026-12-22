@@ -94,6 +94,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>انقر على عنصر لنسخه، ثم اضغط Ctrl+V. يُمسح السجل عند إعادة التشغيل، باستثناء العناصر المثبّتة.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>صورة</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>البحث في سجل الحافظة</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>لا توجد نتائج لـ «%1»</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>سجل الحافظة متوقف</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>شغّله للاحتفاظ بما تنسخه ولصقه مرة أخرى لاحقًا.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>تشغيل</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

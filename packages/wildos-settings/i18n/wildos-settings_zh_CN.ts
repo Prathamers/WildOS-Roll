@@ -3492,6 +3492,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>剪贴板历史记录</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>保留最近复制的 25 项内容，直到重启。关闭后会清除这些内容</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>开</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>关</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>打开剪贴板历史记录</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>选择一项可再次粘贴，也可固定以保留或将其删除</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>清除剪贴板历史记录</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>删除你复制的所有内容。已固定的项目会保留</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>已清除</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>清除</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>相关设置</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>共享剪贴板</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>在一台设备上复制，在另一台设备上粘贴（已关联的设备）</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>剪贴板会忘记密码</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>复制的密码会在 60 秒后清除（高级保护）</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13330,6 +13393,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>布局、按键重复、大写锁定和数字锁定</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>剪贴板</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>粘贴之前复制的内容，并可将其清除</translation>
         </message>
     </context>
     <context>

@@ -90,6 +90,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>ஒரு உருப்படியை நகலெடுக்க அதைக் கிளிக் செய்து, பிறகு Ctrl+V ஐ அழுத்தவும். பின் செய்த உருப்படிகள் தவிர வரலாறு மறுதொடக்கத்தில் அழிக்கப்படும்.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>படம்</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>கிளிப்போர்டு வரலாற்றில் தேடு</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>‘%1’ க்கு முடிவுகள் இல்லை</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>கிளிப்போர்டு வரலாறு முடக்கத்தில் உள்ளது</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>நீங்கள் நகலெடுப்பதை வைத்திருந்து பின்னர் மீண்டும் ஒட்ட இதை இயக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>இயக்கு</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

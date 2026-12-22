@@ -90,6 +90,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Fai clic su un elemento per copiarlo, poi premi Ctrl+V. La cronologia viene cancellata al riavvio, tranne gli elementi fissati.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Immagine</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Cerca nella cronologia degli Appunti</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Nessun risultato per ‘%1’</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>La cronologia degli Appunti è disattivata</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Attivala per conservare ciò che copi e incollarlo di nuovo più tardi.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Attiva</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

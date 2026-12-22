@@ -4155,6 +4155,26 @@
             <source>Solitaire</source>
             <translation>Pasjansa</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Odložišče</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>zgodovina odložišča počisti odložišče prilepi kopiraj je izklopljena skupno</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Zgodovina odložišča</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>prilepi</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>zgodovina odložišča odložišče prilepi kopiraj prilepite prej kopirane stvari in jih počistite</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

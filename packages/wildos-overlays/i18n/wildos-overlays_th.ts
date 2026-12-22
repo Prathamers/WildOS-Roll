@@ -89,6 +89,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>คลิกรายการเพื่อคัดลอก แล้วกด Ctrl+V ประวัติจะถูกล้างเมื่อคุณเริ่มระบบใหม่ ยกเว้นรายการที่ปักหมุดไว้</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>รูปภาพ</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>ค้นหาในประวัติคลิปบอร์ด</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>ไม่พบผลลัพธ์สำหรับ “%1”</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>ประวัติคลิปบอร์ดปิดอยู่</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>เปิดเพื่อเก็บสิ่งที่คุณคัดลอกไว้และวางอีกครั้งในภายหลัง</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>เปิด</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

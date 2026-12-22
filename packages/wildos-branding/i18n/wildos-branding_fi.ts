@@ -4151,6 +4151,26 @@
             <source>Solitaire</source>
             <translation>Pasianssi</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Leikepöytä</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>leikepöydän historia tyhjennä leikepöytä liitä kopioi on pois käytöstä jaettu</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Leikepöydän historia</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>liitä</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>leikepöydän historia leikepöytä liitä kopioi aiemmin kopioimiasi asioita ja tyhjennä ne</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

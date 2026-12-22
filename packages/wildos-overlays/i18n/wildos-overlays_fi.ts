@@ -90,6 +90,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Kopioi kohde napsauttamalla sitä ja paina sitten Ctrl+V. Historia tyhjennetään uudelleenkäynnistyksessä, kiinnitettyjä kohteita lukuun ottamatta.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Kuva</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Hae leikepöydän historiasta</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Ei tuloksia haulle ”%1”</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>Leikepöydän historia on pois käytöstä</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Ota se käyttöön, niin kopioimasi säilyy ja voit liittää sen myöhemmin uudelleen.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Ota käyttöön</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

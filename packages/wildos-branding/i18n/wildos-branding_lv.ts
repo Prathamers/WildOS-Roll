@@ -4153,6 +4153,26 @@
             <source>Solitaire</source>
             <translation>Pasjanss</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Starpliktuve</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>starpliktuves vēsture notīrīt starpliktuve ielīmēt kopēt ir izslēgta kopīga</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Starpliktuves vēsture</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>ielīmēt</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>starpliktuves vēsture starpliktuve ielīmēt kopēt ielīmējiet iepriekš nokopētās lietas un notīriet tās</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

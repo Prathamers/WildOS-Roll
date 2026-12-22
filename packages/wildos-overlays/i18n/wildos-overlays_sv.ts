@@ -90,6 +90,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Klicka på ett objekt för att kopiera det och tryck sedan på Ctrl+V. Historiken rensas när du startar om, utom fästa objekt.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Bild</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Sök i urklippshistoriken</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Inga resultat för ’%1’</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>Urklippshistoriken är av</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Slå på den för att behålla det du kopierar och klistra in det igen senare.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Aktivera</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

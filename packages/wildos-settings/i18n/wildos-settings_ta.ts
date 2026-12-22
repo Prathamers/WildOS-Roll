@@ -3495,6 +3495,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>கிளிப்போர்டு வரலாறு</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>மறுதொடக்கம் செய்யும் வரை நீங்கள் கடைசியாக நகலெடுத்த 25 ஐ வைத்திருக்கும். முடக்கினால் அவை அழிக்கப்படும்</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>இயக்கத்தில்</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>முடக்கத்தில்</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>கிளிப்போர்டு வரலாற்றைத் திற</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>மீண்டும் ஒட்ட ஒன்றைத் தேர்ந்தெடுக்கவும், வைத்திருக்கப் பின் செய்யவும் அல்லது நீக்கவும்</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>கிளிப்போர்டு வரலாற்றை அழி</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>நீங்கள் நகலெடுத்த அனைத்தையும் நீக்கும். பின் செய்த உருப்படிகள் இருக்கும்</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>அழிக்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>அழி</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>தொடர்புடைய அமைப்புகள்</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>பகிரப்பட்ட கிளிப்போர்டு</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>ஒரு சாதனத்தில் நகலெடுத்து மற்றொன்றில் ஒட்டவும் (இணைக்கப்பட்ட சாதனங்கள்)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>கிளிப்போர்டு கடவுச்சொற்களை மறக்கும்</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>நகலெடுத்த கடவுச்சொற்கள் 60 வினாடிகளுக்குப் பிறகு அழிக்கப்படும் (மேம்பட்ட பாதுகாப்பு)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13338,6 +13401,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>அமைப்புகள், விசை மீண்டும் வருதல், Caps Lock மற்றும் Num Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>கிளிப்போர்டு</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>முன்பு நகலெடுத்தவற்றை ஒட்டவும், அவற்றை அழிக்கவும்</translation>
         </message>
     </context>
     <context>

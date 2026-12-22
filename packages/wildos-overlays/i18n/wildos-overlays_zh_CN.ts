@@ -89,6 +89,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>单击某个项目即可复制它，然后按 Ctrl+V。历史记录在重启后会清除，已固定的项目除外。</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>图片</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>搜索剪贴板历史记录</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>没有“%1”的结果</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>剪贴板历史记录已关闭</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>打开后可保留复制的内容，以便稍后再次粘贴。</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>打开</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

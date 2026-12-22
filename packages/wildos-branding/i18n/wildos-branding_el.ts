@@ -4151,6 +4151,26 @@
             <source>Solitaire</source>
             <translation>Πασιέντσα</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Πρόχειρο</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>ιστορικό προχείρου απαλοιφή πρόχειρο επικόλληση αντιγραφή το είναι ανενεργό κοινόχρηστο</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Ιστορικό προχείρου</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>επικόλληση</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>ιστορικό προχείρου πρόχειρο επικόλληση αντιγραφή επικολλήστε όσα αντιγράψατε νωρίτερα και διαγράψτε τα</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

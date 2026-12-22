@@ -3495,6 +3495,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Leikepöydän historia</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>Säilyttää 25 viimeksi kopioitua kohdetta uudelleenkäynnistykseen asti. Käytöstä poistaminen tyhjentää ne</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Käytössä</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ei käytössä</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>Avaa leikepöydän historia</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>Valitse kohde liittääksesi sen uudelleen, säilytä se kiinnittämällä tai poista se</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>Tyhjennä leikepöydän historia</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>Poistaa kaiken kopioimasi. Kiinnitetyt kohteet säilyvät</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Tyhjennetty</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Tyhjennä</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>Liittyvät asetukset</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>Jaettu leikepöytä</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>Kopioi yhdellä laitteella ja liitä toisella (Linkitetyt laitteet)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>Leikepöytä unohtaa salasanat</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>Kopioidut salasanat poistetaan 60 sekunnin kuluttua (Lisäsuojaus)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13338,6 +13401,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>Asettelut, näppäintoisto, Caps Lock ja Num Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Leikepöytä</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>Liitä aiemmin kopioimiasi asioita ja tyhjennä ne</translation>
         </message>
     </context>
     <context>

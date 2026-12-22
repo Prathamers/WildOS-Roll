@@ -3495,6 +3495,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Histórico da área de transferência</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>Guarda as últimas 25 coisas que copia até reiniciar. Desativá-lo limpa-as</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Ativado</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Desativado</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>Abrir o histórico da área de transferência</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>Escolha algo para voltar a colar, afixe para guardar ou elimine</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>Limpar o histórico da área de transferência</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>Elimina tudo o que copiou. Os itens afixados ficam</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Limpo</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Limpar</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>Definições relacionadas</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>Área de transferência partilhada</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>Copie num dispositivo e cole noutro (Dispositivos associados)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>A área de transferência esquece palavras-passe</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>As palavras-passe copiadas são apagadas após 60 segundos (Proteção avançada)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13338,6 +13401,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>Disposições, repetição de teclas, Caps Lock e Num Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Área de transferência</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>Cole coisas que copiou antes e limpe-as</translation>
         </message>
     </context>
     <context>

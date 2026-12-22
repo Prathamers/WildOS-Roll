@@ -3498,6 +3498,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Iškarpinės istorija</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>Saugo paskutinius 25 nukopijuotus dalykus, kol paleisite iš naujo. Išjungus jie išvalomi</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Įjungta</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Išjungta</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>Atidaryti iškarpinės istoriją</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>Pasirinkite elementą, kad vėl jį įklijuotumėte, prisekite, kad išsaugotumėte, arba ištrinkite</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>Išvalyti iškarpinės istoriją</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>Ištrina viską, ką nukopijavote. Prisegti elementai lieka</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Išvalyta</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Išvalyti</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>Susiję nustatymai</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>Bendra iškarpinė</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>Kopijuokite viename įrenginyje ir įklijuokite kitame (Susieti įrenginiai)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>Iškarpinė pamiršta slaptažodžius</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>Nukopijuoti slaptažodžiai ištrinami po 60 sekundžių (Išplėstinė apsauga)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13346,6 +13409,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>Išdėstymai, klavišų kartojimas, Caps Lock ir Num Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Iškarpinė</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>Įklijuokite anksčiau nukopijuotus dalykus ir juos išvalykite</translation>
         </message>
     </context>
     <context>

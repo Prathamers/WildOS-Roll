@@ -3498,6 +3498,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Istoric clipboard</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>Păstrează ultimele 25 de lucruri copiate până la repornire. Dezactivarea le șterge</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Activat</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Dezactivat</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>Deschidere istoric clipboard</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>Alegeți ceva pentru a lipi din nou, fixați pentru a păstra sau ștergeți</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>Golire istoric clipboard</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>Șterge tot ce ați copiat. Elementele fixate rămân</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Golit</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Golire</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>Setări conexe</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>Clipboard partajat</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>Copiați pe un dispozitiv și lipiți pe altul (Dispozitive legate)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>Clipboard-ul uită parolele</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>Parolele copiate sunt șterse după 60 de secunde (Protecție avansată)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13346,6 +13409,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>Aranjamente, repetarea tastelor, Caps Lock și Num Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Clipboard</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>Lipiți lucruri copiate mai devreme și ștergeți-le</translation>
         </message>
     </context>
     <context>

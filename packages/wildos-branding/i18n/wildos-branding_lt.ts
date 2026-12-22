@@ -4153,6 +4153,26 @@
             <source>Solitaire</source>
             <translation>Pasjansas</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Iškarpinė</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>iškarpinės istorija išvalyti iškarpinė įklijuoti kopijuoti išjungta bendra</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Iškarpinės istorija</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>įklijuoti</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>iškarpinės istorija iškarpinė įklijuoti kopijuoti įklijuokite anksčiau nukopijuotus dalykus ir juos išvalykite</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

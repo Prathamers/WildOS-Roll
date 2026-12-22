@@ -4149,6 +4149,26 @@
             <source>Solitaire</source>
             <translation>ソリティア</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>クリップボード</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>クリップボードの履歴 クリア クリップボード 貼り付け コピー クリップボードの履歴はオフです 共有クリップボード</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>クリップボードの履歴</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>貼り付け</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>クリップボードの履歴 クリップボード 貼り付け コピー 以前コピーしたものを貼り付け、クリアします</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

@@ -4153,6 +4153,26 @@
             <source>Solitaire</source>
             <translation>Пасијанс</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Клипборд</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>историја привремене меморије обриши клипборд налепи копирај је искључена дељена привремена меморија</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Историја привремене меморије</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>налепи</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>историја привремене меморије клипборд налепи копирај налепите раније копиране ствари и обришите их</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

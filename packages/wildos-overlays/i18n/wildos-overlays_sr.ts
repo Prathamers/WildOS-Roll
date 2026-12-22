@@ -91,6 +91,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Кликните на ставку да је копирате, па притисните Ctrl+V. Историја се брише при поновном покретању, осим закачених ставки.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Слика</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Претражи историју привремене меморије</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Нема резултата за „%1“</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>Историја привремене меморије је искључена</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Укључите је да бисте задржали оно што копирате и касније поново налепили.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Укључи</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

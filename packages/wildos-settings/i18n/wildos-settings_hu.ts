@@ -3492,6 +3492,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Vágólap-előzmények</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>Újraindításig megőrzi az utolsó 25 másolt elemet. Kikapcsoláskor törlődnek</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Be</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ki</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>Vágólap-előzmények megnyitása</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>Válasszon ki egy elemet az újbóli beillesztéshez, rögzítse a megtartásához, vagy törölje</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>Vágólap-előzmények törlése</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>Mindent töröl, amit másolt. A rögzített elemek megmaradnak</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Törölve</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Törlés</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>Kapcsolódó beállítások</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>Közös vágólap</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>Másoljon az egyik eszközön, és illessze be egy másikon (Társított eszközök)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>A vágólap elfelejti a jelszavakat</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>A másolt jelszavak 60 másodperc után törlődnek (Fokozott védelem)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13330,6 +13393,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>Kiosztások, billentyűismétlés, Caps Lock és Num Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Vágólap</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>Korábban másolt elemek beillesztése és törlése</translation>
         </message>
     </context>
     <context>

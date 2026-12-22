@@ -8,7 +8,7 @@ include(GNUInstallDirs)
 find_package(ECM REQUIRED NO_MODULE)
 list(APPEND CMAKE_MODULE_PATH ${ECM_MODULE_PATH})
 
-find_package(Qt6 6.8 REQUIRED COMPONENTS Core Gui Widgets DBus Qml Quick QuickControls2 WaylandClient)
+find_package(Qt6 6.8 REQUIRED COMPONENTS Core Gui Widgets DBus Qml Quick QuickControls2 Sql WaylandClient)
 find_package(KF6WindowSystem REQUIRED)
 find_package(KF6GuiAddons REQUIRED)
 find_package(KF6DBusAddons REQUIRED)
@@ -91,13 +91,15 @@ qt_add_qml_module(wildos-clipboard-core
         clipboard/panelapp.cpp clipboard/panelapp.h
         clipboard/secretwiper.cpp clipboard/secretwiper.h
         clipboard/pins.cpp clipboard/pins.h
+        clipboard/history.cpp clipboard/history.h
+        clipboard/filethumbs.cpp clipboard/filethumbs.h
         clipboard/emojimodel.cpp clipboard/emojimodel.h
 )
 set_source_files_properties(${CMAKE_CURRENT_BINARY_DIR}/emoji.json PROPERTIES QT_RESOURCE_ALIAS emoji.json)
 qt_add_resources(wildos-clipboard-core emojidata PREFIX /wildos FILES ${CMAKE_CURRENT_BINARY_DIR}/emoji.json)
 target_include_directories(wildos-clipboard-core PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/clipboard)
 target_link_libraries(wildos-clipboard-core PUBLIC
-    Qt6::Widgets Qt6::DBus Qt6::Qml Qt6::Quick Qt6::QuickControls2
+    Qt6::Widgets Qt6::DBus Qt6::Qml Qt6::Quick Qt6::QuickControls2 Qt6::Sql
     KF6::DBusAddons KF6::GuiAddons KF6::ConfigCore KF6::WindowSystem
     wildosoverlays-wayland
 )
@@ -125,6 +127,21 @@ install(FILES data/klipperrc DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/xdg)
 # Plasma reads the on-screen display from its shell package only; this shim
 # there loads the Wild OS one from the look-and-feel package.
 install(FILES shell-osd/Osd.qml DESTINATION ${CMAKE_INSTALL_DATADIR}/plasma/shells/org.kde.plasma.desktop/contents/osd)
+
+# cmake -DWILDOS_OVERLAYS_TESTS=ON, then ctest. The history test loads
+# Klipper's model from plasma-workspace, WildOS.UI and the shell's module, so
+# it runs where Wild OS is installed.
+option(WILDOS_OVERLAYS_TESTS "Build the unit tests" OFF)
+if(WILDOS_OVERLAYS_TESTS)
+    find_package(Qt6 6.8 REQUIRED COMPONENTS Test)
+    enable_testing()
+    foreach(name filethumbs history)
+        qt_add_executable(${name}-test tests/${name}_test.cpp)
+        target_link_libraries(${name}-test PRIVATE wildos-clipboard-core Qt6::Test)
+        add_test(NAME ${name} COMMAND ${name}-test)
+    endforeach()
+    set_tests_properties(history PROPERTIES SKIP_RETURN_CODE 77)
+endif()
 
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by
 # WildOS.UI for the language chosen in Settings.

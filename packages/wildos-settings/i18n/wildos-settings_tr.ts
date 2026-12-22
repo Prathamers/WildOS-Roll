@@ -3492,6 +3492,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Pano geçmişi</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>Yeniden başlatana kadar kopyaladığınız son 25 öğeyi saklar. Kapatmak bunları temizler</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Açık</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Kapalı</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>Pano geçmişini aç</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>Yeniden yapıştırmak için bir öğe seçin, saklamak için sabitleyin veya silin</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>Pano geçmişini temizle</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>Kopyaladığınız her şeyi siler. Sabitlenen öğeler kalır</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Temizlendi</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Temizle</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>İlgili ayarlar</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>Paylaşılan pano</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>Bir cihazda kopyalayıp başka bir cihazda yapıştırın (Bağlantılı cihazlar)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>Pano parolaları unutur</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>Kopyalanan parolalar 60 saniye sonra silinir (Gelişmiş koruma)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13330,6 +13393,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>Düzenler, tuş tekrarı, Caps Lock ve Num Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Pano</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>Daha önce kopyaladıklarınızı yapıştırın ve temizleyin</translation>
         </message>
     </context>
     <context>

@@ -3495,6 +3495,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Klembordgeschiedenis</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>Bewaart de laatste 25 dingen die je kopieert tot je opnieuw opstart. Uitzetten wist ze</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Aan</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Uit</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>Klembordgeschiedenis openen</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>Kies iets om het opnieuw te plakken, maak het vast om het te bewaren of verwijder het</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>Klembordgeschiedenis wissen</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>Verwijdert alles wat je hebt gekopieerd. Vastgemaakte items blijven</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Gewist</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Wissen</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>Verwante instellingen</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>Gedeeld klembord</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>Kopieer op het ene apparaat en plak op het andere (Gekoppelde apparaten)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>Klembord vergeet wachtwoorden</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>Gekopieerde wachtwoorden worden na 60 seconden gewist (Geavanceerde beveiliging)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13338,6 +13401,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>Indelingen, toetsherhaling, Caps Lock en Num Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Klembord</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>Plak dingen die je eerder hebt gekopieerd en wis ze</translation>
         </message>
     </context>
     <context>

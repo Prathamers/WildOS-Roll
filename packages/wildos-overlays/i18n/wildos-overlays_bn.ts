@@ -90,6 +90,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>কপি করতে একটি আইটেমে ক্লিক করুন, তারপর Ctrl+V চাপুন। রিস্টার্টে ইতিহাস মুছে যায়, পিন করা আইটেম ছাড়া।</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>ছবি</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>ক্লিপবোর্ডের ইতিহাসে খুঁজুন</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>‘%1’-এর কোনো ফলাফল নেই</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>ক্লিপবোর্ডের ইতিহাস বন্ধ আছে</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>আপনি যা কপি করেন তা রেখে পরে আবার পেস্ট করতে এটি চালু করুন।</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>চালু করুন</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

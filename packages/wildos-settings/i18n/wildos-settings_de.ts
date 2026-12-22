@@ -3495,6 +3495,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Verlauf der Zwischenablage</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>Behält die letzten 25 kopierten Dinge bis zum Neustart. Beim Ausschalten werden sie gelöscht</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Ein</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Aus</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>Verlauf der Zwischenablage öffnen</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>Wählen Sie etwas aus, um es wieder einzufügen, heften Sie es an, um es zu behalten, oder löschen Sie es</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>Verlauf der Zwischenablage löschen</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>Löscht alles, was Sie kopiert haben. Angeheftete Elemente bleiben</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Gelöscht</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Löschen</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>Verwandte Einstellungen</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>Gemeinsame Zwischenablage</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>Auf einem Gerät kopieren und auf einem anderen einfügen (Verknüpfte Geräte)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>Zwischenablage vergisst Kennwörter</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>Kopierte Kennwörter werden nach 60 Sekunden gelöscht (Erweiterter Schutz)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13338,6 +13401,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>Layouts, Tastenwiederholung, Feststelltaste und Num-Taste</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Zwischenablage</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>Früher Kopiertes einfügen und löschen</translation>
         </message>
     </context>
     <context>

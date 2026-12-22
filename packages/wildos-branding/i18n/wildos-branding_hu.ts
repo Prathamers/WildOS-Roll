@@ -4149,6 +4149,26 @@
             <source>Solitaire</source>
             <translation>Pasziánsz</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Vágólap</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>vágólap-előzmények törlés vágólap beillesztés másolás a ki vannak kapcsolva közös</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Vágólap-előzmények</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>beillesztés</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>vágólap-előzmények vágólap beillesztés másolás korábban másolt elemek beillesztése és törlése</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

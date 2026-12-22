@@ -4151,6 +4151,26 @@
             <source>Solitaire</source>
             <translation>सॉलिटेअर</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>क्लिपबोर्ड</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>क्लिपबोर्ड इतिहास साफ करा पेस्ट कॉपी बंद आहे शेअर केलेला</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>क्लिपबोर्ड इतिहास</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>पेस्ट</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>क्लिपबोर्ड इतिहास पेस्ट कॉपी करा आधी केलेल्या गोष्टी आणि त्या साफ</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

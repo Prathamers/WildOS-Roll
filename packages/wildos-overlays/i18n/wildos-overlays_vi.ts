@@ -89,6 +89,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Nhấp vào một mục để sao chép, rồi nhấn Ctrl+V. Lịch sử bị xóa khi bạn khởi động lại, trừ các mục đã ghim.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Ảnh</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Tìm trong lịch sử bảng nhớ tạm</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Không có kết quả cho “%1”</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>Lịch sử bảng nhớ tạm đang tắt</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Bật để giữ lại những gì bạn sao chép và dán lại sau này.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Bật</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

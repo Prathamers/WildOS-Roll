@@ -3495,6 +3495,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Kasaysayan ng clipboard</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>Pinapanatili ang huling 25 bagay na kinopya mo hanggang mag-restart ka. Maki-clear ang mga ito kapag in-off</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Naka-on</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Naka-off</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>Buksan ang kasaysayan ng clipboard</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>Pumili ng item para i-paste ulit, i-pin para mapanatili, o i-delete</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>I-clear ang kasaysayan ng clipboard</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>Dine-delete ang lahat ng kinopya mo. Mananatili ang mga naka-pin na item</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Na-clear na</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>I-clear</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>Mga kaugnay na setting</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>Shared clipboard</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>Kumopya sa isang device at mag-paste sa iba (Mga naka-link na device)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>Kinakalimutan ng clipboard ang mga password</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>Binubura ang mga kinopyang password pagkalipas ng 60 segundo (Advanced protection)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13338,6 +13401,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>Mga layout, pag-ulit ng key, Caps Lock at Num Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Clipboard</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>I-paste ang mga kinopya mo kanina, at i-clear ang mga ito</translation>
         </message>
     </context>
     <context>

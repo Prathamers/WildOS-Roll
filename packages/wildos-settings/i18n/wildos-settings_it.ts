@@ -3495,6 +3495,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Cronologia degli Appunti</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>Conserva le ultime 25 cose che copi fino al riavvio. Disattivandola vengono cancellate</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Attivato</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Disattivato</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>Apri la cronologia degli Appunti</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>Scegli un elemento per incollarlo di nuovo, fissalo per conservarlo o eliminalo</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>Cancella la cronologia degli Appunti</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>Elimina tutto ciò che hai copiato. Gli elementi fissati restano</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Cancellata</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Cancella</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>Impostazioni correlate</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>Appunti condivisi</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>Copia su un dispositivo e incolla su un altro (Dispositivi collegati)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>Gli Appunti dimenticano le password</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>Le password copiate vengono cancellate dopo 60 secondi (Protezione avanzata)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13338,6 +13401,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>Layout, ripetizione dei tasti, Bloc Maiusc e Bloc Num</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Appunti</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>Incolla ciò che hai copiato prima e cancellalo</translation>
         </message>
     </context>
     <context>

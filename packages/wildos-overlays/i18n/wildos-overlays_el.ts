@@ -90,6 +90,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Κάντε κλικ σε ένα στοιχείο για να το αντιγράψετε και μετά πατήστε Ctrl+V. Το ιστορικό διαγράφεται όταν γίνει επανεκκίνηση, εκτός από τα καρφιτσωμένα στοιχεία.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Εικόνα</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Αναζήτηση στο ιστορικό προχείρου</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Δεν υπάρχουν αποτελέσματα για «%1»</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>Το ιστορικό προχείρου είναι ανενεργό</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Ενεργοποιήστε το για να διατηρείται ό,τι αντιγράφετε και να το επικολλάτε ξανά αργότερα.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Ενεργοποίηση</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

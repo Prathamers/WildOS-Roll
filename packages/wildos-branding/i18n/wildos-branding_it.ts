@@ -4151,6 +4151,26 @@
             <source>Solitaire</source>
             <translation>Solitario</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Appunti</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>cronologia degli appunti cancella incolla copia la è disattivata condivisi</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Cronologia degli Appunti</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>incolla</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>cronologia degli appunti incolla copia ciò che hai copiato prima e cancellalo</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

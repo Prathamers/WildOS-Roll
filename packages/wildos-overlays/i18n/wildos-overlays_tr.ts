@@ -89,6 +89,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Kopyalamak için bir öğeye tıklayın, sonra Ctrl+V'ye basın. Geçmiş, sabitlenen öğeler dışında yeniden başlattığınızda temizlenir.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Resim</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Pano geçmişinde ara</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>“%1” için sonuç yok</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>Pano geçmişi kapalı</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Kopyaladıklarınızı saklamak ve daha sonra yeniden yapıştırmak için açın.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Aç</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

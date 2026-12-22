@@ -4151,6 +4151,26 @@
             <source>Solitaire</source>
             <translation>Solitär</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Zwischenablage</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>verlauf der zwischenablage löschen einfügen kopieren zwischenablageverlauf ist aus gemeinsame</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Verlauf der Zwischenablage</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>einfügen</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>verlauf der zwischenablage einfügen kopieren früher kopiertes und löschen</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

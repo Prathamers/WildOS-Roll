@@ -4149,6 +4149,26 @@
             <source>Solitaire</source>
             <translation>솔리테어</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>클립보드</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>클립보드 기록 지우기 붙여넣기 복사 기록이 꺼져 있습니다 공유</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>클립보드 기록</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>붙여넣기</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>클립보드 기록 붙여넣기 복사 이전에 복사한 내용을 붙여넣고 지웁니다</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

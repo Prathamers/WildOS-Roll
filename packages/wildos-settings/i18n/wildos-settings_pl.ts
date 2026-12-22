@@ -3498,6 +3498,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Historia schowka</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>Przechowuje 25 ostatnio skopiowanych rzeczy do ponownego uruchomienia. Wyłączenie je czyści</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Włączone</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Wyłączone</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>Otwórz historię schowka</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>Wybierz coś, aby wkleić to ponownie, przypnij, aby zachować, lub usuń</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>Wyczyść historię schowka</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>Usuwa wszystko, co zostało skopiowane. Przypięte elementy zostają</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Wyczyszczono</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Wyczyść</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>Powiązane ustawienia</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>Wspólny schowek</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>Kopiuj na jednym urządzeniu i wklejaj na innym (Powiązane urządzenia)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>Schowek zapomina hasła</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>Skopiowane hasła są usuwane po 60 sekundach (Zaawansowana ochrona)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13346,6 +13409,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>Układy, powtarzanie klawiszy, Caps Lock i Num Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Schowek</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>Wklejaj wcześniej skopiowane rzeczy i czyść je</translation>
         </message>
     </context>
     <context>

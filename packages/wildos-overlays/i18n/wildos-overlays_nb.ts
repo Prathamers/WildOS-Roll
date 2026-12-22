@@ -90,6 +90,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Klikk på et element for å kopiere det, og trykk deretter Ctrl+V. Loggen tømmes når du starter på nytt, bortsett fra festede elementer.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Bilde</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Søk i utklippstavleloggen</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Ingen resultater for «%1»</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>Utklippstavleloggen er av</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Slå den på for å beholde det du kopierer og lime det inn igjen senere.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Slå på</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

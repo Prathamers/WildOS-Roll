@@ -90,6 +90,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Щракнете върху елемент, за да го копирате, после натиснете Ctrl+V. Историята се изчиства при рестартиране, освен закачените елементи.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Картина</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Търсене в историята на клипборда</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Няма резултати за „%1“</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>Историята на клипборда е изключена</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Включете я, за да се пази копираното и да го поставите отново по-късно.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Включване</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

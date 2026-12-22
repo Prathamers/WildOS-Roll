@@ -3498,6 +3498,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Журнал буфера обмена</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>Хранит последние 25 скопированных элементов до перезагрузки. При выключении они удаляются</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Вкл.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Откл.</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>Открыть журнал буфера обмена</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>Выберите элемент, чтобы вставить его снова, закрепите, чтобы сохранить, или удалите</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>Очистить журнал буфера обмена</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>Удаляет всё, что вы скопировали. Закреплённые элементы остаются</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Очищено</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Очистить</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>Связанные параметры</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>Общий буфер обмена</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>Копируйте на одном устройстве и вставляйте на другом (Связанные устройства)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>Буфер обмена забывает пароли</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>Скопированные пароли стираются через 60 секунд (Расширенная защита)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13346,6 +13409,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>Раскладки, повтор клавиш, Caps Lock и Num Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Буфер обмена</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>Вставка скопированного ранее и его очистка</translation>
         </message>
     </context>
     <context>

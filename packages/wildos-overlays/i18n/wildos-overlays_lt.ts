@@ -91,6 +91,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Spustelėkite elementą, kad jį nukopijuotumėte, tada paspauskite Ctrl+V. Istorija išvaloma paleidus iš naujo, išskyrus prisegtus elementus.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Paveikslėlis</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Ieškoti iškarpinės istorijoje</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Rezultatų pagal „%1“ nėra</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>Iškarpinės istorija išjungta</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Įjunkite ją, kad tai, ką kopijuojate, būtų išsaugota ir vėliau galėtumėte vėl įklijuoti.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Įjungti</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

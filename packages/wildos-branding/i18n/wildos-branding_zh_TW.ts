@@ -4149,6 +4149,26 @@
             <source>Solitaire</source>
             <translation>接龍</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>剪貼簿</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>剪貼簿歷程記錄 清除 剪貼簿 貼上 複製 剪貼簿歷程記錄已關閉 共用剪貼簿</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>剪貼簿歷程記錄</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>貼上</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>剪貼簿歷程記錄 剪貼簿 貼上 複製 貼上先前複製的內容，並可將其清除</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

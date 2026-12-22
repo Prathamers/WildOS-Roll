@@ -1,3 +1,15 @@
+wildos-overlays (0.1.27) trixie; urgency=medium
+
+  * Clipboard history: type to search it, and delete an item with the button
+    beside its pin. Deleting what is on the clipboard takes it off the
+    clipboard too. It can be turned off in Settings.
+  * Copied picture files show the picture and its name, pictures copied in
+    Firefox show as pictures, and very large pictures paste.
+  * Picking an item while a password is on the clipboard pastes the item,
+    not the password. Deleted items leave nothing behind on disk.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 14:32:00 +0000
+
 wildos-overlays (0.1.26) trixie; urgency=medium
 
   * The Caps Lock and Num Lock message in the middle of the screen can be

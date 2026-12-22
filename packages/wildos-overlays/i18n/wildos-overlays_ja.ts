@@ -89,6 +89,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>項目をクリックしてコピーし、Ctrl+V を押してください。履歴は、ピン留めした項目を除き、再起動するとクリアされます。</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>画像</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>クリップボードの履歴を検索</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>「%1」に一致する結果はありません</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>クリップボードの履歴はオフです</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>オンにすると、コピーしたものが残り、後でもう一度貼り付けられます。</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>オンにする</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

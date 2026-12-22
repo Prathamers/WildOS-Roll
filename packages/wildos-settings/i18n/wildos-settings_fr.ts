@@ -3495,6 +3495,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Historique du Presse-papiers</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>Conserve les 25 derniers éléments copiés jusqu'au redémarrage. Le désactiver les efface</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Activé</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Désactivé</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>Ouvrir l'historique du Presse-papiers</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>Choisissez un élément pour le coller à nouveau, épinglez-le pour le garder ou supprimez-le</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>Effacer l'historique du Presse-papiers</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>Supprime tout ce que vous avez copié. Les éléments épinglés restent</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Effacé</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Effacer</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>Paramètres associés</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>Presse-papiers partagé</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>Copiez sur un appareil et collez sur un autre (Appareils liés)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>Le Presse-papiers oublie les mots de passe</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>Les mots de passe copiés sont effacés au bout de 60 secondes (Protection avancée)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13338,6 +13401,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>Dispositions, répétition des touches, Verr. Maj et Verr. Num</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Presse-papiers</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>Coller ce que vous avez copié plus tôt, et l'effacer</translation>
         </message>
     </context>
     <context>

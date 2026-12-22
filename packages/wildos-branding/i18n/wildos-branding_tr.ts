@@ -4149,6 +4149,26 @@
             <source>Solitaire</source>
             <translation>Solitaire</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Pano</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>pano geçmişi temizle yapıştır kopyala kapalı paylaşılan</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Pano geçmişi</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>yapıştır</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>pano geçmişi yapıştır kopyala daha önce kopyaladıklarınızı yapıştırın ve temizleyin</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

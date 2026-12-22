@@ -4153,6 +4153,26 @@
             <source>Solitaire</source>
             <translation>Pasijans</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Međuspremnik</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>povijest međuspremnika očisti međuspremnik zalijepi kopiraj je isključena zajednički</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Povijest međuspremnika</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>zalijepi</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>povijest međuspremnika međuspremnik zalijepi kopiraj zalijepite ranije kopirane stvari i očistite ih</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

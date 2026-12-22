@@ -89,6 +89,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Klik item untuk menyalinnya, lalu tekan Ctrl+V. Riwayat dihapus saat Anda memulai ulang, kecuali item yang disematkan.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Gambar</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Cari di riwayat papan klip</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Tidak ada hasil untuk ‘%1’</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>Riwayat papan klip nonaktif</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Aktifkan untuk menyimpan yang Anda salin dan menempelkannya lagi nanti.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Aktifkan</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

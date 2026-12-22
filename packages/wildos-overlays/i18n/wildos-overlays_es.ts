@@ -90,6 +90,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Haz clic en un elemento para copiarlo y luego pulsa Ctrl+V. El historial se borra al reiniciar, salvo los elementos anclados.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Imagen</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Buscar en el historial del portapapeles</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Sin resultados para «%1»</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>El historial del portapapeles está desactivado</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Actívalo para guardar lo que copias y volver a pegarlo más tarde.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Activar</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

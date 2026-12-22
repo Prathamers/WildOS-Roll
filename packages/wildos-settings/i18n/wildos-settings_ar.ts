@@ -3507,6 +3507,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>سجل الحافظة</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>يحتفظ بآخر 25 عنصرًا تنسخها حتى تعيد التشغيل. إيقافه يمسحها</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>تشغيل</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>إيقاف</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>فتح سجل الحافظة</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>اختر عنصرًا للصقه مرة أخرى، أو ثبّته للاحتفاظ به، أو احذفه</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>مسح سجل الحافظة</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>يحذف كل ما نسخته. تبقى العناصر المثبّتة</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>تم المسح</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>مسح</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>إعدادات ذات صلة</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>حافظة مشتركة</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>انسخ على جهاز والصق على آخر (الأجهزة المرتبطة)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>الحافظة تنسى كلمات المرور</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>تُمسح كلمات المرور المنسوخة بعد 60 ثانية (الحماية المتقدمة)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13370,6 +13433,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>التخطيطات وتكرار المفاتيح وCaps Lock وNum Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>الحافظة</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>الصق ما نسخته سابقًا، أو امسحه</translation>
         </message>
     </context>
     <context>

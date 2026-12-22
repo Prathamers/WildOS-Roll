@@ -4153,6 +4153,26 @@
             <source>Solitaire</source>
             <translation>Pasjans</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Schowek</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>historia schowka wyczyść schowek wklej kopiuj jest wyłączona wspólny</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Historia schowka</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>wklej</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>historia schowka schowek wklej kopiuj wklejaj wcześniej skopiowane rzeczy i czyść je</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

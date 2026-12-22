@@ -90,6 +90,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Mag-click ng item para kopyahin ito, pagkatapos ay pindutin ang Ctrl+V. Nako-clear ang kasaysayan kapag nag-restart ka, maliban sa mga naka-pin na item.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Larawan</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Maghanap sa kasaysayan ng clipboard</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Walang resulta para sa ‘%1’</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>Naka-off ang kasaysayan ng clipboard</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>I-on ito para mapanatili ang mga kinokopya mo at ma-paste ulit mamaya.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>I-on</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

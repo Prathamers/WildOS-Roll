@@ -3492,6 +3492,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>ประวัติคลิปบอร์ด</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>เก็บ 25 รายการล่าสุดที่คุณคัดลอกไว้จนกว่าจะเริ่มระบบใหม่ การปิดจะล้างรายการเหล่านั้น</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>เปิด</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>ปิด</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>เปิดประวัติคลิปบอร์ด</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>เลือกรายการเพื่อวางอีกครั้ง ปักหมุดเพื่อเก็บไว้ หรือลบออก</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>ล้างประวัติคลิปบอร์ด</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>ลบทุกสิ่งที่คุณคัดลอก รายการที่ปักหมุดไว้จะยังอยู่</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>ล้างแล้ว</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>ล้าง</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>การตั้งค่าที่เกี่ยวข้อง</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>คลิปบอร์ดที่แชร์</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>คัดลอกบนอุปกรณ์หนึ่งแล้ววางบนอีกอุปกรณ์ (อุปกรณ์ที่เชื่อมโยง)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>คลิปบอร์ดลืมรหัสผ่าน</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>รหัสผ่านที่คัดลอกจะถูกลบหลังจาก 60 วินาที (การป้องกันขั้นสูง)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13330,6 +13393,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>เลย์เอาต์ การทำซ้ำปุ่ม Caps Lock และ Num Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>คลิปบอร์ด</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>วางสิ่งที่คุณคัดลอกไว้ก่อนหน้านี้ และล้างรายการ</translation>
         </message>
     </context>
     <context>

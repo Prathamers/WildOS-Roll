@@ -90,6 +90,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Klik på et element for at kopiere det, og tryk derefter på Ctrl+V. Historikken ryddes, når du genstarter, undtagen fastgjorte elementer.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Billede</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Søg i udklipsholderhistorikken</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Ingen resultater for »%1«</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>Udklipsholderhistorik er slået fra</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Slå den til for at beholde det, du kopierer, og sætte det ind igen senere.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Slå til</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

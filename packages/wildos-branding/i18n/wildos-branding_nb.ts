@@ -4151,6 +4151,26 @@
             <source>Solitaire</source>
             <translation>Kabal</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Utklippstavle</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>utklippstavlelogg fjern utklippstavle lim inn kopier utklippstavleloggen er av delt</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Utklippstavlelogg</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>lim inn</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>utklippstavlelogg utklippstavle lim inn kopier ting du har kopiert tidligere og fjern dem</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

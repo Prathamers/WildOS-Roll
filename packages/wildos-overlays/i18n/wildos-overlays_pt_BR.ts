@@ -90,6 +90,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Clique em um item para copiá-lo e pressione Ctrl+V. O histórico é limpo quando você reinicia, exceto os itens fixados.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Imagem</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Pesquisar no histórico da área de transferência</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Nenhum resultado para ‘%1’</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>O histórico da área de transferência está desativado</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Ative para manter o que você copia e colar de novo mais tarde.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Ativar</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

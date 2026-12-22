@@ -3498,6 +3498,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Историја привремене меморије</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>Чува последњих 25 копираних ствари до поновног покретања. Искључивањем се бришу</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Укључено</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Искључено</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>Отвори историју привремене меморије</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>Изаберите нешто да поново налепите, закачите да задржите или избришите</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>Обриши историју привремене меморије</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>Брише све што сте копирали. Закачене ставке остају</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Обрисано</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Обриши</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>Повезана подешавања</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>Дељена привремена меморија</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>Копирајте на једном уређају и налепите на другом (Повезани уређаји)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>Клипборд заборавља лозинке</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>Копиране лозинке се бришу после 60 секунди (Напредна заштита)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13346,6 +13409,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>Распореди, понављање тастера, Caps Lock и Num Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Клипборд</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>Налепите раније копиране ствари и обришите их</translation>
         </message>
     </context>
     <context>

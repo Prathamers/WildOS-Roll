@@ -90,6 +90,7 @@ qt_add_qml_module(wildos-settings
         src/desktops.cpp src/desktops.h
         src/arranging.cpp src/arranging.h
         src/edgewidgets.cpp src/edgewidgets.h
+        src/clipboardhistory.cpp src/clipboardhistory.h
         src/gestures.cpp src/gestures.h
         src/shortcuts.cpp src/shortcuts.h
         src/autoplay.cpp src/autoplay.h

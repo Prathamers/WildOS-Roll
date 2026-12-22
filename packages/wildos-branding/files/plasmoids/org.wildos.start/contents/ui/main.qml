@@ -311,6 +311,15 @@ PlasmoidItem {
         return true;
     }
 
+    // A tool from Helpers.wildosTools. Start goes first, so that the app
+    // that was in front is there again to be pasted into.
+    function openTool(tool: string): void {
+        start.close();
+        if (tool === "clipboard") {
+            executable.connectSource("wildos-clipboard --from-start");
+        }
+    }
+
     function openAccountSettings(): void {
         if (!openSettingsPage("accounts")) {
             settingsMissing();

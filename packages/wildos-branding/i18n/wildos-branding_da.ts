@@ -4151,6 +4151,26 @@
             <source>Solitaire</source>
             <translation>Kabale</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Udklipsholder</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>udklipsholderhistorik ryd udklipsholder sæt ind kopiér er slået fra delt</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Udklipsholderhistorik</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>sæt ind</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>udklipsholderhistorik udklipsholder sæt ind kopiér ting du har kopieret tidligere og ryd dem</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

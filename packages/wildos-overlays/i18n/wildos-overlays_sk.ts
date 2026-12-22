@@ -91,6 +91,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Kliknutím na položku ju skopírujete a potom stlačte Ctrl+V. História sa po reštarte vymaže, okrem pripnutých položiek.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Obrázok</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Hľadať v histórii schránky</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Žiadne výsledky pre „%1“</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>História schránky je vypnutá</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Zapnite ju, aby sa skopírované veci uchovali a dali sa neskôr znova prilepiť.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Zapnúť</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

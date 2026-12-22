@@ -4151,6 +4151,26 @@
             <source>Solitaire</source>
             <translation>Paciência</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Área de transferência</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>histórico da área de transferência limpar colar copiar o está desativado partilhada</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Histórico da área de transferência</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>colar</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>histórico da área de transferência colar copiar cole coisas que copiou antes e limpe-as</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

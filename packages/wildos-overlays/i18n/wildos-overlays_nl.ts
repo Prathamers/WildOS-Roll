@@ -90,6 +90,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Klik op een item om het te kopiëren en druk dan op Ctrl+V. De geschiedenis wordt gewist bij een herstart, behalve vastgemaakte items.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Afbeelding</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Klembordgeschiedenis doorzoeken</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Geen resultaten voor "%1"</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>Klembordgeschiedenis staat uit</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Zet het aan om te bewaren wat je kopieert en het later opnieuw te plakken.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Inschakelen</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

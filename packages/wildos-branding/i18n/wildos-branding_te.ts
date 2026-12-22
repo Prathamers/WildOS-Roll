@@ -4151,6 +4151,26 @@
             <source>Solitaire</source>
             <translation>సాలిటైర్</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>క్లిప్‌బోర్డ్</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>క్లిప్‌బోర్డ్ చరిత్ర క్లియర్ చేయి అతికించు కాపీ ఆఫ్‌లో ఉంది షేర్ చేసిన</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>క్లిప్‌బోర్డ్ చరిత్ర</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>అతికించు</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>క్లిప్‌బోర్డ్ చరిత్ర అతికించు కాపీ చేయి ముందు చేసినవి అతికించండి వాటిని క్లియర్ చేయండి</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

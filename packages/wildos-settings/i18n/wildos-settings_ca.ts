@@ -3495,6 +3495,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Historial del porta-retalls</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>Conserva les últimes 25 coses que copies fins que reiniciïs. Si el desactives, s'esborren</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Activat</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Desactivat</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>Obre l'historial del porta-retalls</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>Tria un element per tornar-lo a enganxar, fixa'l per conservar-lo o suprimeix-lo</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>Esborra l'historial del porta-retalls</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>Suprimeix tot el que has copiat. Els elements fixats es conserven</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Esborrat</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Esborra</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>Configuració relacionada</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>Porta-retalls compartit</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>Copia en un dispositiu i enganxa en un altre (Dispositius vinculats)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>El porta-retalls oblida les contrasenyes</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>Les contrasenyes copiades s'esborren al cap de 60 segons (Protecció avançada)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13338,6 +13401,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>Disposicions, repetició de tecles, Bloq Maj i Bloq Num</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Porta-retalls</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>Enganxa coses que has copiat abans i esborra-les</translation>
         </message>
     </context>
     <context>

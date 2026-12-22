@@ -4149,6 +4149,26 @@
             <source>Solitaire</source>
             <translation>Solitaire</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Papan keratan</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>sejarah papan keratan kosongkan tampal salin dimatikan dikongsi</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Sejarah papan keratan</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>tampal</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>sejarah papan keratan tampal salin perkara yang anda sebelum ini dan kosongkannya</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

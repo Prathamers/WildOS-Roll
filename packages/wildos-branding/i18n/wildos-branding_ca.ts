@@ -4151,6 +4151,26 @@
             <source>Solitaire</source>
             <translation>Solitari</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Porta-retalls</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>historial del porta-retalls esborra enganxa copia l'historial està desactivat compartit</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Historial del porta-retalls</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>enganxa</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>historial del porta-retalls enganxa copia coses que has copiat abans i esborra-les</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

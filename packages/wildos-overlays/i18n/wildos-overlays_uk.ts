@@ -91,6 +91,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Клацніть елемент, щоб скопіювати його, а потім натисніть Ctrl+V. Журнал очищується під час перезавантаження, окрім закріплених елементів.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Зображення</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Пошук у журналі буфера обміну</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Немає результатів за запитом «%1»</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>Журнал буфера обміну вимкнено</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Увімкніть його, щоб зберігати скопійоване й вставляти знову пізніше.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Увімкнути</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

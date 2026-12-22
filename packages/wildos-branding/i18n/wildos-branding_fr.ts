@@ -4151,6 +4151,26 @@
             <source>Solitaire</source>
             <translation>Solitaire</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Presse-papiers</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>historique du presse-papiers effacer coller copier l'historique est désactivé partagé</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Historique du Presse-papiers</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>coller</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>historique du presse-papiers coller copier ce que vous avez copié plus tôt et l'effacer</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

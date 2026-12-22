@@ -4151,6 +4151,26 @@
             <source>Solitaire</source>
             <translation>Pasjanss</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Lõikelaud</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>lõikelaua ajalugu tühjenda lõikelaud kleebi kopeeri on väljas jagatud</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Lõikelaua ajalugu</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>kleebi</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>lõikelaua ajalugu lõikelaud kleebi kopeeri kleepige varem kopeeritud asju ja kustutage neid</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

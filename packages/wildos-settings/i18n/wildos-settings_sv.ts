@@ -3495,6 +3495,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Urklippshistorik</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>Behåller de senaste 25 sakerna du kopierar tills du startar om. De rensas när du stänger av</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>På</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Av</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>Öppna urklippshistoriken</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>Välj något för att klistra in det igen, fäst det för att behålla det eller ta bort det</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>Rensa urklippshistoriken</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>Tar bort allt du har kopierat. Fästa objekt finns kvar</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Rensat</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Rensa</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>Relaterade inställningar</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>Delat Urklipp</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>Kopiera på en enhet och klistra in på en annan (Länkade enheter)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>Urklipp glömmer lösenord</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>Kopierade lösenord raderas efter 60 sekunder (Avancerat skydd)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13338,6 +13401,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>Layouter, tangentupprepning, Caps Lock och Num Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Urklipp</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>Klistra in saker du kopierat tidigare och rensa dem</translation>
         </message>
     </context>
     <context>

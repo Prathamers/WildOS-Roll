@@ -4151,6 +4151,26 @@
             <source>Solitaire</source>
             <translation>Пасианс</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Клипборд</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>история на клипборда изчистване клипборд поставяне копиране историята е изключена споделен</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>История на клипборда</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>поставяне</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>история на клипборда клипборд поставяне копиране поставяйте копирани по-рано неща и ги изчиствайте</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

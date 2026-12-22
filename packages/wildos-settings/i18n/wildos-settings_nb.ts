@@ -3495,6 +3495,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Utklippstavlelogg</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>Beholder de siste 25 tingene du kopierer til du starter på nytt. De fjernes når du slår den av</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>På</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Av</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>Åpne utklippstavleloggen</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>Velg noe for å lime det inn igjen, fest det for å beholde det, eller slett det</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>Tøm utklippstavleloggen</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>Sletter alt du har kopiert. Festede elementer blir værende</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Tømt</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Fjern</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>Relaterte innstillinger</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>Delt utklippstavle</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>Kopier på én enhet og lim inn på en annen (Koblede enheter)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>Utklippstavlen glemmer passord</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>Kopierte passord slettes etter 60 sekunder (Avansert beskyttelse)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13338,6 +13401,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>Oppsett, tastgjentakelse, Caps Lock og Num Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Utklippstavle</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>Lim inn ting du har kopiert tidligere, og fjern dem</translation>
         </message>
     </context>
     <context>

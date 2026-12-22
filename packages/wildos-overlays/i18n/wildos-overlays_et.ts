@@ -90,6 +90,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Klõpsa üksusel, et see kopeerida, ja vajuta siis Ctrl+V. Ajalugu tühjendatakse taaskäivitamisel, välja arvatud kinnitatud üksused.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Pilt</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Otsi lõikelaua ajaloost</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Päringule „%1“ tulemusi pole</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>Lõikelaua ajalugu on väljas</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Lülita see sisse, et kopeeritu alles jääks ja saaksid selle hiljem uuesti kleepida.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Lülita sisse</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

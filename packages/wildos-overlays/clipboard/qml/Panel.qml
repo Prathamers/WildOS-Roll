@@ -39,6 +39,12 @@ Window {
         return id.indexOf("terminal") >= 0 || id.indexOf("konsole") >= 0 || id.indexOf("alacritty") >= 0 || id.indexOf("kitty") >= 0;
     }
 
+    Binding {
+        target: PanelApp
+        property: "appInFront"
+        value: tasks.activeTask.valid
+    }
+
     function sameTask(a: var, b: var): bool {
         return a && b && a.valid && b.valid
             && String(tasks.data(a, TaskManager.AbstractTasksModel.WinIdList)) === String(tasks.data(b, TaskManager.AbstractTasksModel.WinIdList));
@@ -158,7 +164,7 @@ Window {
 
         function focusCurrent(): void {
             if (PanelApp.tab === "clipboard") {
-                clipboardPage.focusList();
+                clipboardPage.start();
             } else if (PanelApp.tab === "emoji") {
                 emojiPage.focusSearch();
             } else {
@@ -210,6 +216,7 @@ Window {
                 visible: PanelApp.tab === "clipboard"
                 activeApp: panel.activeApp
                 terminal: panel.activeIsTerminal
+                pastes: PanelApp.canPaste && (!PanelApp.fromStart || panel.appTask.valid)
             }
 
             // The emoji and symbol pages read the whole emoji list, so each

@@ -4153,6 +4153,26 @@
             <source>Solitaire</source>
             <translation>Пасьянс</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Буфер обміну</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>журнал буфера обміну очистити буфер вставити копіювати вимкнено спільний</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Журнал буфера обміну</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>вставити</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>журнал буфера обміну буфер вставити копіювати вставляйте скопійоване раніше й очищуйте його</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

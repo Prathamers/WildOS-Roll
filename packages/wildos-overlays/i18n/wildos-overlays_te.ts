@@ -90,6 +90,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>అంశాన్ని కాపీ చేయడానికి క్లిక్ చేసి, ఆపై Ctrl+V నొక్కండి. పునఃప్రారంభించినప్పుడు పిన్ చేసిన అంశాలు తప్ప చరిత్ర క్లియర్ అవుతుంది.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>చిత్రం</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>క్లిప్‌బోర్డ్ చరిత్రలో శోధించు</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>‘%1’కి ఫలితాలు లేవు</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>క్లిప్‌బోర్డ్ చరిత్ర ఆఫ్‌లో ఉంది</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>మీరు కాపీ చేసినవి ఉంచి తర్వాత మళ్లీ అతికించడానికి దీన్ని ఆన్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>ఆన్ చేయి</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

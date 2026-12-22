@@ -90,6 +90,30 @@
             <comment>locale for day and month names</comment>
             <translation>fr_FR</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Image</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Rechercher dans l'historique du Presse-papiers</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Aucun résultat pour « %1 »</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>L'historique du Presse-papiers est désactivé</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Activez-le pour conserver ce que vous copiez et le coller à nouveau plus tard.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Activer</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

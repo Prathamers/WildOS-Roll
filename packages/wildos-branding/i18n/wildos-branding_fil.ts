@@ -4151,6 +4151,26 @@
             <source>Solitaire</source>
             <translation>Solitaire</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Clipboard</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>kasaysayan ng clipboard i-clear i-paste kopyahin naka-off ang shared</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Kasaysayan ng clipboard</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>i-paste</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>kasaysayan ng clipboard i-paste kopyahin ang mga kinopya mo kanina at i-clear ito</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

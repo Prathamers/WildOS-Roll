@@ -4159,6 +4159,26 @@
             <source>Solitaire</source>
             <translation>سوليتير</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>الحافظة</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>سجل الحافظة مسح لصق نسخ متوقف حافظة مشتركة</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>سجل الحافظة</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>لصق</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>سجل الحافظة لصق نسخ الصق ما نسخته سابقًا، أو امسحه</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

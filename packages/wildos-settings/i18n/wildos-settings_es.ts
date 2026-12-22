@@ -3495,6 +3495,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Historial del portapapeles</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>Guarda las últimas 25 cosas que copias hasta que reinicies. Al desactivarlo se borran</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Activado</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Desactivado</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>Abrir el historial del portapapeles</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>Elige algo para volver a pegarlo, ánclalo para conservarlo o elimínalo</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>Borrar el historial del portapapeles</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>Elimina todo lo que has copiado. Los elementos anclados se quedan</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Borrado</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Borrar</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>Configuración relacionada</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>Portapapeles compartido</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>Copia en un dispositivo y pega en otro (Dispositivos vinculados)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>El portapapeles olvida las contraseñas</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>Las contraseñas copiadas se borran a los 60 segundos (Protección avanzada)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13338,6 +13401,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>Distribuciones, repetición de teclas, Bloq Mayús y Bloq Num</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Portapapeles</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>Pega cosas que copiaste antes y bórralas</translation>
         </message>
     </context>
     <context>

@@ -25,7 +25,7 @@ QtObject {
             keywords: "start overview recommended welcome control panel all settings" },
 
         "system": { title: QT_TR_NOOP("System"), icon: "system", component: "CategoryPage",
-            children: ["display", "sound", "notifications", "power", "storage", "hardware", "multitasking", "startupdisk", "backuprewind", "recovery", "history", "about"],
+            children: ["display", "sound", "notifications", "power", "storage", "hardware", "multitasking", "clipboard", "startupdisk", "backuprewind", "recovery", "history", "about"],
             keywords: "system computer pc" },
         "display": { title: QT_TR_NOOP("Display"), parent: "system", icon: "display", component: "DisplayPage", fallback: "kcm_kscreen",
             description: QT_TR_NOOP("Monitors, brightness, resolution and scale"),
@@ -71,6 +71,9 @@ QtObject {
         "multitasking": { title: QT_TR_NOOP("Multitasking"), parent: "system", icon: "multitasking", component: "MultitaskingPage",
             description: QT_TR_NOOP("Snap windows, desktops and Alt+Tab"),
             keywords: "snap layouts snap assist snap windows window snapping suggest fill alt tab task switcher windows side by side split screen taskbar all desktops open windows screen corners hot corners corner actions mouse corner hold key modifier quick note keep awake caffeine do not disturb turn screen off app grid title bar double click maximise minimise task view" },
+        "clipboard": { title: QT_TR_NOOP("Clipboard"), parent: "system", icon: "paste", component: "ClipboardPage",
+            description: QT_TR_NOOP("Paste things you copied earlier, and clear them"),
+            keywords: "clipboard history clipboard history clipboard manager copy paste paste again copied items win v windows key v clear clipboard clear clipboard history delete remove copied text pictures pin pinned items turn off clipboard history shared clipboard sync across devices emoji" },
         "appnotifications": { title: QT_TR_NOOP("Notifications from apps"), parent: "notifications", icon: "bell", component: "AppNotificationsPage",
             description: QT_TR_NOOP("Choose which apps can notify you"),
             keywords: "app notifications notify sounds popups pop ups banners history notification list per app senders turn off mute" },

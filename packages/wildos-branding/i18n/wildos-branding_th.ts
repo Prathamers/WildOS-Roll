@@ -4149,6 +4149,26 @@
             <source>Solitaire</source>
             <translation>โซลิแทร์</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>คลิปบอร์ด</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>ประวัติคลิปบอร์ด ล้าง คลิปบอร์ด วาง คัดลอก ประวัติคลิปบอร์ดปิดอยู่ คลิปบอร์ดที่แชร์</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>ประวัติคลิปบอร์ด</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>วาง</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>ประวัติคลิปบอร์ด คลิปบอร์ด วาง คัดลอก วางสิ่งที่คุณคัดลอกไว้ก่อนหน้านี้ และล้างรายการ</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

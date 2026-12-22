@@ -91,6 +91,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Faceți clic pe un element pentru a-l copia, apoi apăsați Ctrl+V. Istoricul este șters la repornire, cu excepția elementelor fixate.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Imagine</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Căutare în istoricul clipboardului</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Niciun rezultat pentru ‘%1’</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>Istoricul clipboardului este dezactivat</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Activați-l pentru a păstra ce copiați și a lipi din nou mai târziu.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Activare</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

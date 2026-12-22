@@ -7,8 +7,10 @@ import WildOS.UI as UI
 
 // One copied thing (ClipboardEmoji.dc): a card, radius 10 on a 0.06 fill,
 // 12px by 14px inside. Text up to three lines, a picture 70px tall, a path
-// in a monospaced face; under it when and from where in 11px. On the right
-// a pin (accent when pinned) above a menu.
+// in a monospaced face, a picture file's picture above its name; under it
+// when and from where in 11px. On the right a pin (accent when pinned)
+// above a menu, and beside the pin, under the pointer or on the item the
+// arrow keys reached, a button that deletes it.
 T.AbstractButton {
     id: card
 
@@ -16,6 +18,8 @@ T.AbstractButton {
     required property bool pinned
     required property string meta
     required property string shownText
+    // The picture to show, if any.
+    required property string thumb
     property bool current: false
 
     signal pasteRequested()
@@ -43,8 +47,10 @@ T.AbstractButton {
         color: card.down ? UI.Style.surfacePressed : card.hovered || card.current ? UI.Style.surfaceHover : UI.Style.surfaceControl
 
         UI.FocusRing {
+            // Inside the card: the list's edges would cut off one round it.
+            anchors.margins: 0
+            targetRadius: 7
             visible: card.current
-            targetRadius: 10
         }
     }
 
@@ -52,8 +58,29 @@ T.AbstractButton {
         id: content
         x: 14
         y: 12
-        width: card.width - 28 - side.width - 10
+        width: card.width - 28 - side.width - 24 - 10
         spacing: 6
+
+        // Gone when there is no picture after all: a file that was deleted,
+        // is too large or is on a network drive.
+        Rectangle {
+            Layout.fillWidth: true
+            Layout.preferredHeight: 70
+            visible: card.item.kind === "image" || (card.thumb.length > 0 && picture.status !== Image.Error)
+            radius: 6
+            color: UI.Style.surfaceSunken
+            clip: true
+
+            Image {
+                id: picture
+                anchors.fill: parent
+                source: card.thumb
+                fillMode: Image.PreserveAspectCrop
+                sourceSize.width: 720
+                asynchronous: true
+                smooth: true
+            }
+        }
 
         UI.Label {
             Layout.fillWidth: true
@@ -67,30 +94,27 @@ T.AbstractButton {
             font.family: card.item.kind === "url" ? "monospace" : UI.Style.fontFamily
         }
 
-        Rectangle {
-            Layout.fillWidth: true
-            Layout.preferredHeight: 70
-            visible: card.item.kind === "image"
-            radius: 6
-            color: UI.Style.surfaceSunken
-            clip: true
-
-            Image {
-                anchors.fill: parent
-                source: card.item.kind === "image" ? card.item.image : ""
-                fillMode: Image.PreserveAspectCrop
-                sourceSize.width: 720
-                asynchronous: true
-                smooth: true
-            }
-        }
-
         UI.Label {
             Layout.fillWidth: true
             text: card.meta
             size: 11
             color: UI.Style.inkPlaceholder
         }
+    }
+
+    UI.IconButton {
+        x: side.x - width
+        y: side.y
+        width: 24
+        height: 24
+        radius: UI.Style.radiusXs
+        visible: card.hovered || card.current
+        iconName: "delete"
+        iconSize: 14
+        iconColor: UI.Style.inkAlpha(0.7, 0.66)
+        tip: qsTr("Delete")
+        focusPolicy: Qt.NoFocus
+        onClicked: card.removeRequested()
     }
 
     Column {

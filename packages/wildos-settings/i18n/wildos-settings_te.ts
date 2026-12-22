@@ -3495,6 +3495,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>క్లిప్‌బోర్డ్ చరిత్ర</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>మీరు పునఃప్రారంభించే వరకు చివరిగా కాపీ చేసిన 25 అంశాలను ఉంచుతుంది. ఆఫ్ చేస్తే అవి క్లియర్ అవుతాయి</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>ఆన్</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>ఆఫ్</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>క్లిప్‌బోర్డ్ చరిత్రను తెరువు</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>మళ్లీ అతికించడానికి ఒకదాన్ని ఎంచుకోండి, ఉంచడానికి పిన్ చేయండి లేదా తొలగించండి</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>క్లిప్‌బోర్డ్ చరిత్రను క్లియర్ చేయి</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>మీరు కాపీ చేసిన అన్నింటినీ తొలగిస్తుంది. పిన్ చేసిన అంశాలు అలాగే ఉంటాయి</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>క్లియర్ చేయబడింది</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>క్లియర్ చేయి</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>సంబంధిత సెట్టింగ్‌లు</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>షేర్ చేసిన క్లిప్‌బోర్డ్</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>ఒక పరికరంలో కాపీ చేసి మరొకదానిలో అతికించండి (లింక్ చేసిన పరికరాలు)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>క్లిప్‌బోర్డ్ పాస్‌వర్డ్‌లను మర్చిపోతుంది</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>కాపీ చేసిన పాస్‌వర్డ్‌లు 60 సెకన్ల తర్వాత తుడిచివేయబడతాయి (అధునాతన రక్షణ)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13338,6 +13401,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>లేఅవుట్‌లు, కీ రిపీట్, Caps Lock మరియు Num Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>క్లిప్‌బోర్డ్</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>ముందు కాపీ చేసినవి అతికించండి, వాటిని క్లియర్ చేయండి</translation>
         </message>
     </context>
     <context>

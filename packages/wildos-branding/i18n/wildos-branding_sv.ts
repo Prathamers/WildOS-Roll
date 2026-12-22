@@ -4151,6 +4151,26 @@
             <source>Solitaire</source>
             <translation>Patiens</translation>
         </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Urklipp</translation>
+        </message>
+        <message>
+            <source>clipboard history clear clipboard paste copy copied turn off clipboard history shared clipboard</source>
+            <translation>urklippshistorik rensa urklipp klistra in kopiera urklippshistoriken är av delat</translation>
+        </message>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Urklippshistorik</translation>
+        </message>
+        <message>
+            <source>paste</source>
+            <translation>klistra in</translation>
+        </message>
+        <message>
+            <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
+            <translation>urklippshistorik urklipp klistra in kopiera saker du kopierat tidigare och rensa dem</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

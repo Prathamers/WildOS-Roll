@@ -90,6 +90,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Fes clic en un element per copiar-lo i prem Ctrl+V. L'historial s'esborra en reiniciar, excepte els elements fixats.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Imatge</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Cerca a l'historial del porta-retalls</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>No hi ha resultats per a «%1»</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>L'historial del porta-retalls està desactivat</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Activa'l per conservar el que copies i tornar-ho a enganxar més tard.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Activa</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

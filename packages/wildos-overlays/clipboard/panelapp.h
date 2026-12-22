@@ -32,6 +32,11 @@ class PanelApp : public QObject
     Q_PROPERTY(QString home READ home CONSTANT)
     // The panel has lent the keyboard to the app for a moment.
     Q_PROPERTY(bool typing READ typing NOTIFY typingChanged)
+    // Opened from Start's search, where there may be no app to paste into;
+    // then a pick is pasted only if an app window is in front by the time
+    // the panel has gone (appInFront, kept by the panel's window).
+    Q_PROPERTY(bool fromStart READ fromStart NOTIFY shownChanged)
+    Q_PROPERTY(bool appInFront MEMBER m_appInFront)
 
 public:
     explicit PanelApp(QObject *parent = nullptr);
@@ -50,11 +55,14 @@ public:
     int opened() const { return m_opened; }
     QString home() const;
     bool typing() const { return m_typing; }
+    bool fromStart() const { return m_fromStart; }
 
     // --emoji opens on the emoji tab, nothing (or --clipboard) on the
     // clipboard; the same shortcut again hides it. --daemon starts hidden.
     // --clear empties the history, the pins and the clipboard itself,
-    // without showing anything (the panic key).
+    // without showing anything (the panic key). --clear-history is the
+    // panel's own Clear all, for Settings: pinned items stay.
+    // --from-start is Start's search.
     void handle(const QStringList &arguments);
 
     // After the clipboard has been set: hide, then paste into the app.
@@ -76,6 +84,7 @@ Q_SIGNALS:
     void recentEmojiChanged();
     void skinToneChanged();
     void clearRequested();
+    void clearHistoryRequested();
     void typingChanged();
 
 private:
@@ -102,6 +111,8 @@ private:
     QTimer *m_takeBack = nullptr;
     QTimer *m_noApp = nullptr;
     bool m_shown = false;
+    bool m_fromStart = false;
+    bool m_appInFront = false;
     QString m_tab = QStringLiteral("clipboard");
     QStringList m_recent;
     int m_tone = 0;

@@ -3495,6 +3495,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>История на клипборда</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>Пази последните 25 копирани неща до рестартиране. Изключването ги изчиства</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Вкл.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Изкл.</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>Отваряне на историята на клипборда</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>Изберете нещо, за да го поставите отново, закачете го, за да го запазите, или го изтрийте</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>Изчистване на историята на клипборда</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>Изтрива всичко, което сте копирали. Закачените елементи остават</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Изчистено</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Изчистване</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>Свързани настройки</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>Споделен клипборд</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>Копирайте на едно устройство и поставете на друго (Свързани устройства)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>Клипбордът забравя паролите</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>Копираните пароли се изтриват след 60 секунди (Разширена защита)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13338,6 +13401,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>Подредби, повтаряне на клавиш, Caps Lock и Num Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Клипборд</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>Поставяйте копирани по-рано неща и ги изчиствайте</translation>
         </message>
     </context>
     <context>

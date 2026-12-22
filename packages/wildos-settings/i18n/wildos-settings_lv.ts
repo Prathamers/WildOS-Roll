@@ -3498,6 +3498,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Starpliktuves vēsture</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>Glabā pēdējās 25 nokopētās lietas līdz restartēšanai. Izslēdzot tās tiek notīrītas</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Ieslēgts</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Izslēgts</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>Atvērt starpliktuves vēsturi</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>Izvēlieties vienumu, lai to ielīmētu vēlreiz, piespraudiet, lai paturētu, vai izdzēsiet</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>Notīrīt starpliktuves vēsturi</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>Izdzēš visu, ko esat nokopējis. Piespraustie vienumi paliek</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Notīrīts</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Notīrīt</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>Saistītie iestatījumi</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>Kopīga starpliktuve</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>Kopējiet vienā ierīcē un ielīmējiet citā (Saistītās ierīces)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>Starpliktuve aizmirst paroles</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>Nokopētās paroles tiek izdzēstas pēc 60 sekundēm (Papildu aizsardzība)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13346,6 +13409,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>Izkārtojumi, taustiņu atkārtošana, Caps Lock un Num Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Starpliktuve</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>Ielīmējiet iepriekš nokopētās lietas un notīriet tās</translation>
         </message>
     </context>
     <context>

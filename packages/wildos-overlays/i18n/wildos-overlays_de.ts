@@ -90,6 +90,30 @@
             <source>Click an item to copy it, then press Ctrl+V. History is cleared when you restart, except pinned items.</source>
             <translation>Klicken Sie auf ein Element, um es zu kopieren, und drücken Sie dann Strg+V. Der Verlauf wird beim Neustart gelöscht, außer angeheftete Elemente.</translation>
         </message>
+        <message>
+            <source>Picture</source>
+            <translation>Bild</translation>
+        </message>
+        <message>
+            <source>Search clipboard history</source>
+            <translation>Verlauf der Zwischenablage durchsuchen</translation>
+        </message>
+        <message>
+            <source>No results for ‘%1’</source>
+            <translation>Keine Ergebnisse für „%1“</translation>
+        </message>
+        <message>
+            <source>Clipboard history is off</source>
+            <translation>Der Verlauf der Zwischenablage ist aus</translation>
+        </message>
+        <message>
+            <source>Turn it on to keep what you copy and paste it again later.</source>
+            <translation>Schalten Sie ihn ein, um Kopiertes zu behalten und später wieder einzufügen.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Einschalten</translation>
+        </message>
     </context>
     <context>
         <name>GridPage</name>

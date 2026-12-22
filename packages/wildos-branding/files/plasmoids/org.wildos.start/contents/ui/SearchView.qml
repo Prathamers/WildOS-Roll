@@ -15,6 +15,9 @@ FocusScope {
     property string filter: "all"
     property var rows: []
     property int selected: -1
+    // Whether the selection was moved by hand. Until then it stays on the
+    // best match, which changes as more is typed.
+    property bool chosen: false
     property bool finished: false
     property int favouritesRevision: 0
 
@@ -71,6 +74,7 @@ FocusScope {
     function reset(): void {
         filter = "all";
         selected = -1;
+        chosen = false;
         rows = [];
     }
 
@@ -155,6 +159,12 @@ FocusScope {
         if (calc) {
             items.push({ header: false, kind: "calc", src: -1, title: calc.value, subtitle: calc.expression, detail: calc.expression + " =", icon: "accessories-calculator", plain: calc.plain });
         }
+        const tools = (filter === "all" || filter === "apps" ? Helpers.wildosToolMatches(launcher.query) : [])
+            .map(t => ({ header: false, kind: "apps", src: -1, tool: t.tool, title: t.title, subtitle: qsTr("App"), detail: qsTr("App"),
+                         source: "", icon: t.icon, plain: "", leads: t.leads }));
+        for (const t of tools.filter(t => t.leads)) {
+            items.push(t);
+        }
         // Wild OS's own Settings pages, which KRunner doesn't know: first
         // when the name was typed, after the rest when only a keyword was.
         const pages = (filter === "all" || filter === "settings" ? Helpers.wildosPageMatches(launcher.query) : [])
@@ -179,6 +189,9 @@ FocusScope {
             // back to the generic app icon.
             const icon = entry.model.decoration || (kind === "folders" ? "folder" : "unknown");
             items.push({ header: false, kind: kind, src: i, title: text.title, subtitle: text.subtitle, detail: text.detail, source: text.source ?? "", icon: icon, plain: "" });
+        }
+        for (const t of tools.filter(t => !t.leads)) {
+            items.push(t);
         }
         for (const p of pages.filter(p => !p.named)) {
             items.push(p);
@@ -209,9 +222,10 @@ FocusScope {
         const previous = current;
         rows = out;
         let keep = -1;
-        if (previous) {
+        if (previous && chosen) {
             keep = out.findIndex(r => !r.header && r.src === previous.src && r.kind === previous.kind && r.title === previous.title);
         }
+        chosen = keep >= 0;
         selected = keep >= 0 ? keep : (out.length > 1 ? 1 : -1);
     }
 
@@ -222,6 +236,7 @@ FocusScope {
         } while (index >= 0 && index < rows.length && rows[index].header);
         if (index >= 0 && index < rows.length) {
             selected = index;
+            chosen = true;
             list.positionViewAtIndex(index, ListView.Contain);
             if (index === 1) {
                 list.positionViewAtBeginning();
@@ -242,6 +257,10 @@ FocusScope {
             clipboard.selectAll();
             clipboard.copy();
             launcher.close();
+            return;
+        }
+        if (entry.tool) {
+            launcher.openTool(entry.tool);
             return;
         }
         if (entry.kind === "settings") {
@@ -618,6 +637,7 @@ FocusScope {
                     acceptedButtons: Qt.LeftButton | Qt.RightButton
                     onClicked: event => {
                         search.selected = entry.index;
+                        search.chosen = true;
                         if (event.button === Qt.LeftButton) {
                             search.open(entry.modelData);
                         } else {

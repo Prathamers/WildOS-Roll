@@ -3492,6 +3492,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>클립보드 기록</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>다시 시작할 때까지 최근에 복사한 25개를 보관합니다. 끄면 지워집니다</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>켬</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>꺼짐</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>클립보드 기록 열기</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>항목을 선택해 다시 붙여넣거나, 고정해 보관하거나, 삭제하세요</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>클립보드 기록 지우기</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>복사한 모든 내용을 삭제합니다. 고정한 항목은 남습니다</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>지웠습니다</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>지우기</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>관련 설정</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>공유 클립보드</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>한 장치에서 복사하고 다른 장치에서 붙여넣기 (연결된 장치)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>클립보드에서 암호 삭제</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>복사한 암호는 60초 후에 지워집니다 (고급 보호)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13330,6 +13393,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>레이아웃, 키 반복, Caps Lock 및 Num Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>클립보드</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>이전에 복사한 내용을 붙여넣고 지웁니다</translation>
         </message>
     </context>
     <context>

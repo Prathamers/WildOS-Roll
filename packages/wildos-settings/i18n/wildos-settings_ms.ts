@@ -3492,6 +3492,69 @@
         </message>
     </context>
     <context>
+        <name>ClipboardPage</name>
+        <message>
+            <source>Clipboard history</source>
+            <translation>Sejarah papan keratan</translation>
+        </message>
+        <message>
+            <source>Keeps the last 25 things you copy until you restart. Turning it off clears them</source>
+            <translation>Menyimpan 25 perkara terakhir yang anda salin sehingga anda memulakan semula. Mematikannya akan mengosongkannya</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Hidup</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Mati</translation>
+        </message>
+        <message>
+            <source>Open clipboard history</source>
+            <translation>Buka sejarah papan keratan</translation>
+        </message>
+        <message>
+            <source>Pick something to paste it again, pin it to keep it, or delete it</source>
+            <translation>Pilih sesuatu untuk menampalnya semula, sematkan untuk menyimpannya, atau padamkannya</translation>
+        </message>
+        <message>
+            <source>Clear clipboard history</source>
+            <translation>Kosongkan sejarah papan keratan</translation>
+        </message>
+        <message>
+            <source>Deletes everything you have copied. Pinned items stay</source>
+            <translation>Memadamkan semua yang telah anda salin. Item yang disematkan kekal</translation>
+        </message>
+        <message>
+            <source>Cleared</source>
+            <translation>Dikosongkan</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Kosongkan</translation>
+        </message>
+        <message>
+            <source>Related settings</source>
+            <translation>Tetapan berkaitan</translation>
+        </message>
+        <message>
+            <source>Shared clipboard</source>
+            <translation>Papan keratan dikongsi</translation>
+        </message>
+        <message>
+            <source>Copy on one device and paste on another, in Linked devices</source>
+            <translation>Salin pada satu peranti dan tampal pada peranti lain (Peranti dipautkan)</translation>
+        </message>
+        <message>
+            <source>Clipboard forgets passwords</source>
+            <translation>Papan keratan melupakan kata laluan</translation>
+        </message>
+        <message>
+            <source>Copied passwords are wiped after 60 seconds, in Advanced protection</source>
+            <translation>Kata laluan yang disalin dipadamkan selepas 60 saat (Perlindungan lanjutan)</translation>
+        </message>
+    </context>
+    <context>
         <name>Clock</name>
         <message>
             <source>Nothing was changed. An administrator password is needed for this.</source>
@@ -13330,6 +13393,14 @@
         <message>
             <source>Layouts, key repeat, Caps Lock and Num Lock</source>
             <translation>Susun atur, ulangan kekunci, Caps Lock dan Num Lock</translation>
+        </message>
+        <message>
+            <source>Clipboard</source>
+            <translation>Papan keratan</translation>
+        </message>
+        <message>
+            <source>Paste things you copied earlier, and clear them</source>
+            <translation>Tampal perkara yang anda salin sebelum ini, dan kosongkannya</translation>
         </message>
     </context>
     <context>
