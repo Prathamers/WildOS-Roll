@@ -1,3 +1,10 @@
+wildos-settings (0.1.311) trixie; urgency=medium
+
+  * Personalisation's Transparency effects switch shows whether they are
+    really on, now that they start off on a PC without a graphics card.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 19:40:00 +0000
+
 wildos-settings (0.1.310) trixie; urgency=medium
 
   * Personalisation > Lock screen chooses what the lock screen shows: the

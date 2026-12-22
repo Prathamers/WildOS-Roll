@@ -14,9 +14,11 @@ ButtonsOnRight=IAX
 # that appears when hovering the maximise button.
 ShowToolTips=false
 
+# Blur and contrast have no line here on purpose. KWin turns both on by itself,
+# except where the processor draws the desktop (a virtual machine, a PC without
+# a working graphics driver) or the graphics are too old to keep up. A line
+# here would force them on there too. Settings' switch writes the person's own.
 [Plugins]
-blurEnabled=true
-contrastEnabled=true
 org.wildos.snapEnabled=true
 org.wildos.launchEnabled=true
 # Picture-in-picture videos from browsers stay on top (org.wildos.pip).
@@ -52,7 +54,7 @@ shakecursorEnabled=false
 
 # Mica, as on Windows 11: the wallpaper behind glass is blurred until no shapes
 # show, only a soft gradient of its colours, under a mostly opaque tint
-# (WildOS.UI's Style). The contrast effect above adds Mica's slight lift in
+# (WildOS.UI's Style). KWin's contrast effect adds Mica's slight lift in
 # saturation. KWin's noise would show as grain on the smooth gradient.
 [Effect-blur]
 BlurStrength=12

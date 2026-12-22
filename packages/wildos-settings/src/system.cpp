@@ -13,6 +13,7 @@
 #include <QDBusMessage>
 #include <QDBusPendingCallWatcher>
 #include <QDBusPendingReply>
+#include <QDBusReply>
 #include <QDir>
 #include <QDirIterator>
 #include <QFile>
@@ -1844,7 +1845,16 @@ void System::setSlideshow(bool on, const QString &folder)
 
 bool System::transparency() const
 {
-    return KSharedConfig::openConfig(QStringLiteral("kwinrc"))->group(QStringLiteral("Plugins")).readEntry("blurEnabled", true);
+    const KConfigGroup plugins = KSharedConfig::openConfig(QStringLiteral("kwinrc"))->group(QStringLiteral("Plugins"));
+    // Until someone chooses, KWin decides by what draws the desktop.
+    if (!plugins.hasKey("blurEnabled")) {
+        auto message = QDBusMessage::createMethodCall(QStringLiteral("org.kde.KWin"), QStringLiteral("/Effects"),
+                                                      QStringLiteral("org.kde.kwin.Effects"), QStringLiteral("isEffectLoaded"));
+        message << QStringLiteral("blur");
+        const QDBusReply<bool> loaded = QDBusConnection::sessionBus().call(message, QDBus::Block, 500);
+        return !loaded.isValid() || loaded.value();
+    }
+    return plugins.readEntry("blurEnabled", true);
 }
 
 // The frosted glass is KWin's blur, with its contrast effect keeping text on

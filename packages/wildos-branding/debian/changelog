@@ -1,3 +1,11 @@
+wildos-branding (0.1.283) trixie; urgency=medium
+
+  * Blur is off to begin with where the processor draws the desktop, such as
+    in a virtual machine, and on graphics too old for it. It can be turned
+    on in Settings > Personalisation.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 19:40:00 +0000
+
 wildos-branding (0.1.282) trixie; urgency=medium
 
   * The lock screen shows only what is chosen in Settings, and can show the
