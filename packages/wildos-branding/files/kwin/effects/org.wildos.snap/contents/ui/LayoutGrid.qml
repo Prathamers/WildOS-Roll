@@ -90,6 +90,28 @@ Item {
         select(-1, -1);
     }
 
+    readonly property int layoutCount: Layouts.layouts.length
+
+    function zoneCount(layoutIndex: int): int {
+        return Layouts.layouts[layoutIndex].zones.length;
+    }
+
+    function selectLast(): void {
+        select(layoutCount - 1, zoneCount(layoutCount - 1) - 1);
+    }
+
+    // Whether there is no row above (-1) or below (1) the active zone's.
+    function atEdge(dy: int): bool {
+        const layout = activeLayout + dy * Layouts.columns;
+        return activeLayout >= 0 && (layout < 0 || layout >= layoutCount);
+    }
+
+    // Whether the active zone is the first (-1) or the last (1) of them all.
+    function atEnd(dx: int): bool {
+        return dx < 0 ? activeLayout === 0 && activeZone === 0
+            : activeLayout === layoutCount - 1 && activeZone === zoneCount(activeLayout) - 1;
+    }
+
     // Arrow keys: left and right walk zone by zone through every layout,
     // up and down move to the layout above or below.
     function moveBy(dx: int, dy: int): void {
@@ -161,6 +183,7 @@ Item {
                     Accessible.role: Accessible.Button
                     Accessible.name: tile.layout.labels[index]
                     Accessible.selected: active
+                    Accessible.onPressAction: picker.zoneChosen(tile.index, zoneItem.index)
 
                     Behavior on color {
                         ColorAnimation { duration: UI.Style.quickDuration }

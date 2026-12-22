@@ -282,10 +282,6 @@
             <translation>Ruudustik</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Korralda kogu see töölaud</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Keritav riba</translation>
         </message>
@@ -2462,6 +2458,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>Sellel töölaual kasutusel</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2818,6 +2821,50 @@
         <message>
             <source>Snap this window</source>
             <translation>Kinnita see aken</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Tagasi</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Aknad sellel töölaual</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Korralda kogu see töölaud</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>Veel valikuid</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>Akende kinnitamine</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Paigutad iga akna ise ja see jääb sinna, kuhu selle paned.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Korralda aknad automaatselt</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Kõik siinsed aknad liiguvad nii, et täidavad ekraani ega kattu.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>Kinnita ainult see aken</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Võta aken paigutusest välja või pane see tagasi</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Mitmikülesandluse sätted</translation>
         </message>
     </context>
     <context>

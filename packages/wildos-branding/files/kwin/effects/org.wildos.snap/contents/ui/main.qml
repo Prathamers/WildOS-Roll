@@ -21,6 +21,10 @@ import "layouts.js" as Layouts
 // or by KWin's own quick tiling (edge drag, Meta+arrow, the window menu), the
 // other zones of its layout offer the remaining windows, one zone at a time.
 // It shares the scene with Meta+Z; `mode` says which one the scene shows.
+//
+// On a desktop whose windows are arranged automatically, all three pickers
+// show the arrange layouts instead, and the cog in the picker leads to the
+// other way (SnapPanel).
 KWin.SceneEffect {
     id: effect
 
@@ -96,20 +100,16 @@ KWin.SceneEffect {
         return Layouts.maximiseButtonRect(frame, titleHeight, window.maximizeMode, effect.configuration);
     }
 
-    // Arranged windows (wildos-shell's wildos_tiling plugin, org.kde.KWin
-    // /Tiling). One D-Bus call; done gets its reply, failed runs when the
-    // plugin is not there.
     Component {
-        id: tilingCall
-        KWin.DBusCall {
-            service: "org.kde.KWin"
-            path: "/Tiling"
-            dbusInterface: "org.kde.KWin.Tiling"
-        }
+        id: busCall
+        KWin.DBusCall {}
     }
 
-    function tiling(method: string, args: var, done: var, failed: var): void {
-        const call = tilingCall.createObject(effect, { method: method, arguments: args });
+    // One D-Bus call; done gets its reply, failed runs when nothing answers.
+    function call(service: string, path: string, dbusInterface: string, method: string, args: var, done: var, failed: var): void {
+        const call = busCall.createObject(effect, {
+            service: service, path: path, dbusInterface: dbusInterface, method: method, arguments: args
+        });
         call.finished.connect(reply => {
             if (done) {
                 done(reply && reply.length > 0 ? reply[0] : undefined);
@@ -125,20 +125,114 @@ KWin.SceneEffect {
         call.call();
     }
 
-    // The desktop's layout for the picker's arrange row, asked as it opens.
-    function readArrangeLayout(window: var, output: var): void {
-        flyout.showArrange = false;
-        flyout.arrangeLayout = "Off";
-        flyout.arrangeActive = "";
-        if (!window || !output || window.desktops.length !== 1) {
+    // Arranged windows: wildos-shell's wildos_tiling plugin.
+    function tiling(method: string, args: var, done: var, failed: var): void {
+        call("org.kde.KWin", "/Tiling", "org.kde.KWin.Tiling", method, args, done, failed);
+    }
+
+    function effectLoaded(name: string, done: var): void {
+        call("org.kde.KWin", "/Effects", "org.kde.kwin.Effects", "isEffectLoaded", [name], done, () => done(false));
+    }
+
+    // Whether the picker's desktop is snapped or arranged. One picker is up
+    // at a time, for this window on this screen, and it follows the desktop
+    // while it is up.
+    property var arrangeWindow: null
+    property var arrangeOutput: null
+    property bool canArrange: false
+    property string arrangeLayout: "Off"
+    property int arrangeAsked: 0
+
+    // The desktop a window's picker is about: its own, or the one in use for
+    // a window on every desktop.
+    function desktopOf(window: var): var {
+        return window.desktops.length === 1 ? window.desktops[0] : KWin.Workspace.currentDesktop;
+    }
+
+    // Asked before the picker shows, so it opens with the right layouts.
+    // done runs once it is known, or known that there is no plugin.
+    function readArrange(window: var, output: var, done: var): void {
+        const asked = ++arrangeAsked;
+        if (window !== arrangeWindow || output !== arrangeOutput) {
+            arrangeWindow = window;
+            arrangeOutput = output;
+            canArrange = false;
+            arrangeLayout = "Off";
+        }
+        const answer = (can, layout) => {
+            if (asked !== arrangeAsked) {
+                return;
+            }
+            arrangeLayout = layout;
+            canArrange = can;
+            if (done) {
+                done();
+            }
+        };
+        if (!window || !output) {
+            answer(false, "Off");
             return;
         }
-        tiling("layoutFor", [window.desktops[0].id, output.name], layout => {
-            if (flyout.target === window) {
-                flyout.arrangeLayout = String(layout || "Off");
-                flyout.showArrange = true;
-            }
-        }, null);
+        tiling("layoutFor", [desktopOf(window).id, output.name], layout => {
+            // Docked windows fill the screen their own way, and the plugin
+            // arranges nothing while they are on.
+            effectLoaded("wildos_docked", docked => answer(!docked, String(layout || "Off")));
+        }, () => answer(false, "Off"));
+    }
+
+    function rereadArrange(): void {
+        if (visible || flyout.visible || dwellTimer.running || dragWindow !== null) {
+            readArrange(arrangeWindow, arrangeOutput, null);
+        }
+    }
+
+    Loader {
+        id: arrangeWatch
+        source: "ArrangeWatch.qml"
+    }
+
+    Connections {
+        target: arrangeWatch.item
+
+        function onChanged(): void {
+            effect.rereadArrange();
+        }
+    }
+
+    Connections {
+        target: effect.arrangeWindow
+
+        function onDesktopsChanged(): void {
+            effect.rereadArrange();
+        }
+    }
+
+    // Turns arranging on, in the layout the desktop had last, or off, which
+    // puts its windows back where they were.
+    function setArranged(window: var, output: var, on: bool): void {
+        if (!window || !output) {
+            return;
+        }
+        if (on) {
+            arrangeWith(window, output, "Resume");
+        } else {
+            tiling("setLayoutFor", [desktopOf(window).id, output.name, "Off"], null, null);
+        }
+    }
+
+    // Takes the window out of the layout at its own size, or puts it back.
+    function toggleFloat(window: var): void {
+        if (window) {
+            KWin.Workspace.activeWindow = window;
+            tiling("toggleFloat", [], null, null);
+        }
+    }
+
+    // plasmashell opens it, as KWin has no way to start an app in front.
+    function openSettings(): void {
+        const screen = KWin.Workspace.activeScreen;
+        call("org.kde.plasmashell", "/org/wildos/Shell", "org.wildos.Shell", "Open",
+             ["multitasking", screen ? screen.name : ""], null, null);
     }
 
     // A snap zone chosen for a window on an arranged desktop takes it out of
@@ -203,7 +297,11 @@ KWin.SceneEffect {
         // Clears an assist waiting between zones.
         close();
         target = window;
-        visible = true;
+        readArrange(window, window.output, () => {
+            if (target === window && mode === "layouts") {
+                visible = true;
+            }
+        });
     }
 
     function close(): void {
@@ -228,6 +326,24 @@ KWin.SceneEffect {
         const window = target;
         close();
         snap(window, layoutIndex, zoneIndex, window ? window.output : null);
+    }
+
+    function chooseArrange(kind: string): void {
+        const window = target;
+        close();
+        arrangeWith(window, window ? window.output : null, kind);
+    }
+
+    function chooseMode(arrange: bool): void {
+        const window = target;
+        close();
+        setArranged(window, window ? window.output : null, arrange);
+    }
+
+    function chooseFloat(): void {
+        const window = target;
+        close();
+        toggleFloat(window);
     }
 
     KWin.ShortcutHandler {
@@ -424,6 +540,7 @@ KWin.SceneEffect {
     // Hover and drag
 
     property var dragWindow: null
+    // What a drag is over in the picker (SnapPanel.hitAt), or null.
     property var dragHit: null
     property var hoverWindow: null
     property rect hoverButton: Qt.rect(0, 0, 0, 0)
@@ -436,36 +553,43 @@ KWin.SceneEffect {
     function hideFlyout(): void {
         dwellTimer.stop();
         leaveTimer.stop();
+        turnTimer.stop();
         zonePreview.hide();
         flyout.visible = false;
         flyout.grid.clear();
         flyout.target = null;
-        dragHit = null;
-        dragArrange = "";
-        flyout.arrangeActive = "";
+        flyout.options = false;
+        lightDrag(null);
     }
 
-    // The arrange tile a drag is over, or "".
-    property string dragArrange: ""
-
-    // Arranges the window's desktop, with it as the main window.
-    function arrangeWith(window: var, kind: string): void {
-        if (window) {
-            tiling("arrangeWith", [String(window.internalId), kind], null, null);
+    // Arranges the window's desktop, with it as the main window. A window on
+    // every desktop is in no layout, so only the desktop is arranged.
+    function arrangeWith(window: var, output: var, kind: string): void {
+        if (!window || !output) {
+            return;
         }
+        if (window.desktops.length === 1) {
+            tiling("arrangeWith", [String(window.internalId), kind], null, null);
+        } else {
+            tiling("setLayoutFor", [desktopOf(window).id, output.name, kind], null, null);
+        }
+    }
+
+    // Under the maximise button, kept on the screen.
+    function placeHover(): void {
+        const button = hoverButton;
+        const area = KWin.Workspace.clientArea(maximizeArea, flyout.target);
+        flyout.place(Math.max(area.x + 8, Math.min(button.x + button.width / 2 - flyout.panelWidth / 2, area.x + area.width - flyout.panelWidth - 8)),
+                     Math.max(area.y + 8, Math.min(button.y + button.height + 6, area.y + area.height - flyout.panelHeight - 8)));
     }
 
     function showHoverFlyout(): void {
         const window = hoverWindow;
-        const button = hoverButton;
-        const area = KWin.Workspace.clientArea(maximizeArea, window);
         flyout.mode = "hover";
         flyout.target = window;
         flyout.output = window.output;
         flyout.grid.clear();
-        readArrangeLayout(window, window.output);
-        flyout.place(Math.max(area.x + 8, Math.min(button.x + button.width / 2 - flyout.panelWidth / 2, area.x + area.width - flyout.panelWidth - 8)),
-                     Math.max(area.y + 8, Math.min(button.y + button.height + 6, area.y + area.height - flyout.panelHeight - 8)));
+        placeHover();
         flyout.visible = true;
     }
 
@@ -475,7 +599,11 @@ KWin.SceneEffect {
         flyout.target = dragWindow;
         flyout.output = output;
         flyout.grid.clear();
-        readArrangeLayout(dragWindow, output);
+        flyout.options = false;
+        // Another screen than the one asked about as the drag began.
+        if (arrangeWindow !== dragWindow || arrangeOutput !== output) {
+            readArrange(dragWindow, output, null);
+        }
         flyout.place(area.x + (area.width - flyout.panelWidth) / 2, area.y + 12);
         flyout.visible = true;
     }
@@ -499,38 +627,47 @@ KWin.SceneEffect {
             hideFlyout();
             return;
         }
-        // Over the arrange row: that layout, for the whole desktop.
-        const kind = flyout.arrangeAtGlobal(p.x, p.y);
-        if (kind !== dragArrange) {
-            dragArrange = kind;
-            flyout.arrangeActive = kind;
-        }
-        if (kind.length > 0) {
-            if (dragHit !== null) {
-                dragHit = null;
-                flyout.grid.clear();
-                zonePreview.hide();
-            }
+        lightDrag(flyout.hitAtGlobal(p.x, p.y));
+    }
+
+    // Lights what a drag is over and remembers it for the drop. The cog and
+    // the back arrow cannot be dropped on, so resting on one turns the panel
+    // over.
+    function lightDrag(hit: var): void {
+        if (JSON.stringify(hit) === JSON.stringify(dragHit)) {
             return;
         }
-        const hit = flyout.zoneAtGlobal(p.x, p.y);
-        if (hit === null) {
-            if (dragHit !== null) {
-                dragHit = null;
-                flyout.grid.clear();
-                zonePreview.hide();
-            }
+        dragHit = hit;
+        flyout.active = hit?.name ?? "";
+        flyout.arrangeActive = hit?.kind ?? "";
+        if (flyout.active === "cog" || flyout.active === "back") {
+            turnTimer.restart();
+        } else {
+            turnTimer.stop();
+        }
+        if (hit?.zone === undefined) {
+            flyout.grid.clear();
+            zonePreview.hide();
             return;
         }
-        if (dragHit === null || dragHit.layout !== hit.layout || dragHit.zone !== hit.zone) {
-            dragHit = hit;
-            flyout.grid.select(hit.layout, hit.zone);
-            const appearing = !zonePreview.visible;
-            zonePreview.showAt(previewRect(Layouts.layouts[hit.layout].zones[hit.zone], area), area);
-            // The preview spans the work area, so the picker the pointer is
-            // on stays above it.
-            if (appearing) {
-                flyout.raise();
+        flyout.grid.select(hit.layout, hit.zone);
+        const area = areaFor(flyout.output);
+        const appearing = !zonePreview.visible;
+        zonePreview.showAt(previewRect(Layouts.layouts[hit.layout].zones[hit.zone], area), area);
+        // The preview spans the work area, so the picker the pointer is on
+        // stays above it.
+        if (appearing) {
+            flyout.raise();
+        }
+    }
+
+    Timer {
+        id: turnTimer
+        interval: 450
+        onTriggered: {
+            if (flyout.visible && flyout.mode === "drag" && effect.dragHit !== null) {
+                flyout.options = effect.dragHit.name === "cog";
+                effect.lightDrag(null);
             }
         }
     }
@@ -566,6 +703,7 @@ KWin.SceneEffect {
                 hoverWindow = window;
                 hoverButton = button;
                 dwellTimer.restart();
+                readArrange(window, window.output, null);
             }
         } else if (dwellTimer.running) {
             dwellTimer.stop();
@@ -592,11 +730,34 @@ KWin.SceneEffect {
 
     Flyout {
         id: flyout
+        canArrange: effect.canArrange
+        arrangeLayout: effect.arrangeLayout
+        canFloat: target !== null && target.desktops.length === 1
         onDismissed: effect.hideFlyout()
         onArrangeChosen: kind => {
             const window = flyout.target;
             effect.hideFlyout();
-            effect.arrangeWith(window, kind);
+            effect.arrangeWith(window, window ? window.output : null, kind);
+        }
+        onModeChosen: arrange => {
+            const window = flyout.target;
+            effect.hideFlyout();
+            effect.setArranged(window, window ? window.output : null, arrange);
+        }
+        onFloatChosen: {
+            const window = flyout.target;
+            effect.hideFlyout();
+            effect.toggleFloat(window);
+        }
+        onSettingsChosen: {
+            effect.hideFlyout();
+            effect.openSettings();
+        }
+        // The cog's side is taller, and so may be the other layouts.
+        onPanelHeightChanged: {
+            if (visible && mode === "hover") {
+                effect.placeHover();
+            }
         }
         onZoneChosen: (layoutIndex, zoneIndex) => {
             const window = flyout.target;
@@ -618,6 +779,7 @@ KWin.SceneEffect {
                 if (effect.dragWindow !== active) {
                     effect.hideFlyout();
                     effect.dragWindow = active;
+                    effect.readArrange(active, KWin.Workspace.screenAt(p), null);
                 }
                 effect.trackDrag(p);
                 return;
@@ -632,6 +794,9 @@ KWin.SceneEffect {
         }
 
         function onWindowRemoved(window: var): void {
+            if (window === effect.arrangeWindow) {
+                effect.arrangeWindow = null;
+            }
             if (window === flyout.target || window === effect.hoverWindow) {
                 effect.hideFlyout();
                 effect.hoverWindow = null;
@@ -654,11 +819,16 @@ KWin.SceneEffect {
             }
         }
 
-        // Assist offers the windows of one desktop; another desktop has others.
+        // Assist offers the windows of one desktop; another desktop has
+        // others, and a picker belongs to a window that has gone from view.
         function onCurrentDesktopChanged(): void {
-            if (effect.mode === "assist") {
+            if (effect.mode === "assist" || (effect.target && !effect.onCurrentDesktop(effect.target))) {
                 effect.close();
             }
+            if (flyout.visible && flyout.mode === "hover") {
+                effect.hideFlyout();
+            }
+            effect.rereadArrange();
         }
 
         function onScreensChanged(): void {
@@ -682,14 +852,19 @@ KWin.SceneEffect {
         function onInteractiveMoveResizeFinished(): void {
             const window = effect.dragWindow;
             const hit = effect.dragHit;
-            const kind = effect.dragArrange;
             const output = flyout.output;
+            const arranged = effect.canArrange && effect.arrangeLayout !== "Off";
             effect.dragWindow = null;
             effect.hideFlyout();
-            if (kind.length > 0) {
-                effect.arrangeWith(window, kind);
-            } else if (hit !== null) {
+            if (hit === null) {
+                return;
+            }
+            if (hit.kind !== undefined) {
+                effect.arrangeWith(window, output, hit.kind);
+            } else if (hit.zone !== undefined) {
                 effect.snap(window, hit.layout, hit.zone, output);
+            } else if (hit.name === (arranged ? "snap" : "arrange")) {
+                effect.setArranged(window, output, !arranged);
             }
         }
     }

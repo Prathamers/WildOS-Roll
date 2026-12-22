@@ -282,10 +282,6 @@
             <translation>Tinklelis</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Išdėstyti visą šį darbalaukį</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Slenkanti juosta</translation>
         </message>
@@ -2463,6 +2459,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>Naudojama šiame darbalaukyje</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2819,6 +2822,50 @@
         <message>
             <source>Snap this window</source>
             <translation>Fiksuoti šį langą</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Atgal</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Šio darbalaukio langai</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Išdėstyti visą šį darbalaukį</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>Daugiau parinkčių</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>Fiksuoti langus</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Kiekvieną langą padedate patys ir jis lieka ten, kur padėjote.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Automatiškai išdėstyti langus</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Visi čia esantys langai pasislenka, kad užpildytų ekraną nepersidengdami.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>Fiksuoti tik šį langą</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Išimti langą iš maketo arba grąžinti jį</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Daugiafunkcio darbo nustatymai</translation>
         </message>
     </context>
     <context>

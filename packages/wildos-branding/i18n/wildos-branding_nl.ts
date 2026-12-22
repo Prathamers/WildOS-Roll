@@ -282,10 +282,6 @@
             <translation>Raster</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Het hele bureaublad rangschikken</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Schuivende strook</translation>
         </message>
@@ -2462,6 +2458,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>In gebruik op dit bureaublad</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2818,6 +2821,50 @@
         <message>
             <source>Snap this window</source>
             <translation>Dit venster uitlijnen</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Terug</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Vensters op dit bureaublad</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Het hele bureaublad rangschikken</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>Meer opties</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>Vensters uitlijnen</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Je plaatst elk venster zelf en het blijft staan waar je het neerzet.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Vensters automatisch rangschikken</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Alle vensters hier worden verplaatst om het scherm te vullen zonder te overlappen.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>Alleen dit venster uitlijnen</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Venster uit de indeling halen of terugzetten</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Instellingen voor multitasking</translation>
         </message>
     </context>
     <context>

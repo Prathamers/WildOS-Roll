@@ -282,10 +282,6 @@
             <translation>Režģis</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Sakārtot visu šo darbvirsmu</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Ritināma josla</translation>
         </message>
@@ -2463,6 +2459,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>Tiek izmantots šajā darbvirsmā</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2819,6 +2822,50 @@
         <message>
             <source>Snap this window</source>
             <translation>Piesaistīt šo logu</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Atpakaļ</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Logi šajā darbvirsmā</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Sakārtot visu šo darbvirsmu</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>Citas opcijas</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>Piesaistīt logus</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Katru logu novietojat pats, un tas paliek tur, kur to noliekat.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Automātiski kārtot logus</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Visi šeit esošie logi pārvietojas, lai aizpildītu ekrānu nepārklājoties.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>Piesaistīt tikai šo logu</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Izņemt logu no izkārtojuma vai ievietot to atpakaļ</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Vairākuzdevumu iestatījumi</translation>
         </message>
     </context>
     <context>

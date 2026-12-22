@@ -2,8 +2,6 @@ import QtQuick
 import org.kde.kwin as KWin
 import WildOS.UI as UI
 
-import "layouts.js" as Layouts
-
 // What one screen shows while Meta+Z or snap assist is open. A KWin scene
 // effect draws instead of the desktop, so the desktop is redrawn here from
 // live window previews (the way KWin's own tile editor does it), lightly
@@ -61,61 +59,19 @@ FocusScope {
             }
             return;
         }
-        switch (event.key) {
-        case Qt.Key_Escape:
+        if (panel.handleKey(event)) {
+            event.accepted = true;
+        } else if (event.key === Qt.Key_Escape) {
             scene.owner.close();
-            break;
-        case Qt.Key_Left:
-            panel.grid.moveBy(-1, 0);
-            break;
-        case Qt.Key_Right:
-        case Qt.Key_Tab:
-            panel.grid.moveBy(1, 0);
-            break;
-        case Qt.Key_Backtab:
-            panel.grid.moveBy(-1, 0);
-            break;
-        case Qt.Key_Up:
-            panel.grid.moveBy(0, -1);
-            break;
-        case Qt.Key_Down:
-            panel.grid.moveBy(0, 1);
-            break;
-        case Qt.Key_Return:
-        case Qt.Key_Enter:
-        case Qt.Key_Space:
-            if (panel.grid.activeLayout >= 0) {
-                scene.owner.choose(panel.grid.activeLayout, panel.grid.activeZone);
-            }
-            break;
-        default: {
-            // Number keys work as in Windows: the first picks a layout,
-            // the second picks a zone in it and snaps.
-            const n = event.key - Qt.Key_1;
-            if (n < 0 || n > 8) {
-                return;
-            }
-            if (scene.layoutPicked) {
-                if (n < Layouts.layouts[panel.grid.activeLayout].zones.length) {
-                    scene.owner.choose(panel.grid.activeLayout, n);
-                }
-            } else if (n < Layouts.layouts.length) {
-                panel.grid.select(n, 0);
-                scene.layoutPicked = true;
-            }
-            break;
+            event.accepted = true;
         }
-        }
-        event.accepted = true;
     }
-
-    property bool layoutPicked: false
 
     Component.onCompleted: {
         if (owner && owner.target) {
             anchorRect = owner.anchorRectFor(owner.target);
         }
-        panel.grid.select(0, 0);
+        panel.resetKeys();
     }
 
     Item {
@@ -166,6 +122,18 @@ FocusScope {
         readonly property rect area: scene.owner.areaFor(scene.screen)
 
         visible: scene.hasTarget && !scene.assisting
+        keyed: true
+        canArrange: scene.owner.canArrange
+        arrangeLayout: scene.owner.arrangeLayout
+        canFloat: scene.target !== null && scene.target.desktops.length === 1
+        onZoneChosen: (layoutIndex, zoneIndex) => scene.owner.choose(layoutIndex, zoneIndex)
+        onArrangeChosen: kind => scene.owner.chooseArrange(kind)
+        onModeChosen: arrange => scene.owner.chooseMode(arrange)
+        onFloatChosen: scene.owner.chooseFloat()
+        onSettingsChosen: {
+            scene.owner.close();
+            scene.owner.openSettings();
+        }
         hint: qsTr("Use the arrow keys to pick a zone, then press Enter.")
 
         // Centred under the maximise button when there is one, otherwise
@@ -206,12 +174,5 @@ FocusScope {
         visible: scene.assisting && scene.owner.assistOutput === scene.screen
         owner: scene.owner
         screen: scene.screen
-    }
-
-    Connections {
-        target: panel.grid
-        function onZoneChosen(layoutIndex: int, zoneIndex: int): void {
-            scene.owner.choose(layoutIndex, zoneIndex);
-        }
     }
 }

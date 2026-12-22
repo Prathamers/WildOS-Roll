@@ -282,10 +282,6 @@
             <translation>Lưới</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Sắp xếp toàn bộ màn hình nền này</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Dải cuộn</translation>
         </message>
@@ -2461,6 +2457,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>Đang dùng trên màn hình nền này</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2817,6 +2820,50 @@
         <message>
             <source>Snap this window</source>
             <translation>Gắn cửa sổ này</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Quay lại</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Cửa sổ trên màn hình nền này</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Sắp xếp toàn bộ màn hình nền này</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>Tùy chọn khác</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>Gắn cửa sổ</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Bạn tự đặt từng cửa sổ và cửa sổ nằm yên ở nơi bạn đặt.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Tự động sắp xếp cửa sổ</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Mọi cửa sổ ở đây di chuyển để lấp đầy màn hình mà không chồng lên nhau.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>Chỉ gắn cửa sổ này</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Đưa cửa sổ ra khỏi bố cục hoặc đưa lại vào</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Cài đặt đa nhiệm</translation>
         </message>
     </context>
     <context>

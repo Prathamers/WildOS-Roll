@@ -282,10 +282,6 @@
             <translation>Grille</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Organiser tout ce bureau</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Bande défilante</translation>
         </message>
@@ -2462,6 +2458,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>Utilisé sur ce bureau</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2818,6 +2821,50 @@
         <message>
             <source>Snap this window</source>
             <translation>Ancrer cette fenêtre</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Retour</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Fenêtres sur ce bureau</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Organiser tout ce bureau</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>Plus d'options</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>Ancrer les fenêtres</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Vous placez chaque fenêtre vous-même, et elle reste où vous la mettez.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Organiser les fenêtres automatiquement</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Toutes les fenêtres de ce bureau se déplacent pour remplir l'écran sans se chevaucher.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>Ancrer uniquement cette fenêtre</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Retirer la fenêtre de la disposition ou l'y remettre</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Paramètres du multitâche</translation>
         </message>
     </context>
     <context>

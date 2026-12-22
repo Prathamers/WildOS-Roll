@@ -282,10 +282,6 @@
             <translation>Grid</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Susun seluruh desktop ini</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Jalur tatal</translation>
         </message>
@@ -2461,6 +2457,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>Digunakan pada desktop ini</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2817,6 +2820,50 @@
         <message>
             <source>Snap this window</source>
             <translation>Lekapkan tetingkap ini</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Kembali</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Tetingkap pada desktop ini</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Susun seluruh desktop ini</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>Lagi pilihan</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>Lekapkan tetingkap</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Anda meletakkan setiap tetingkap sendiri dan ia kekal di situ.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Susun tetingkap secara automatik</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Semua tetingkap di sini bergerak untuk memenuhi skrin tanpa bertindih.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>Lekapkan tetingkap ini sahaja</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Keluarkan tetingkap daripada susun atur, atau letakkan semula</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Tetapan berbilang tugas</translation>
         </message>
     </context>
     <context>

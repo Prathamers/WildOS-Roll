@@ -282,10 +282,6 @@
             <translation>그리드</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>이 바탕 화면 전체 정렬</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>스크롤 스트립</translation>
         </message>
@@ -2461,6 +2457,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>이 바탕 화면에서 사용 중</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2817,6 +2820,50 @@
         <message>
             <source>Snap this window</source>
             <translation>이 창 맞추기</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>뒤로</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>이 바탕 화면의 창</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>이 바탕 화면 전체 정렬</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>옵션 더 보기</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>창 맞추기</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>각 창을 직접 배치하며, 창은 놓은 자리에 그대로 있습니다.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>창 자동 정렬</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>여기 있는 모든 창이 겹치지 않고 화면을 채우도록 이동합니다.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>이 창만 맞추기</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>레이아웃에서 창 빼기 또는 다시 넣기</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>멀티태스킹 설정</translation>
         </message>
     </context>
     <context>

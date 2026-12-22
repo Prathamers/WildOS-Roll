@@ -282,10 +282,6 @@
             <translation>格線</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>排列整個桌面</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>捲動長條</translation>
         </message>
@@ -2461,6 +2457,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>此桌面正在使用</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2817,6 +2820,50 @@
         <message>
             <source>Snap this window</source>
             <translation>貼齊此視窗</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>返回</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>此桌面上的視窗</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>排列整個桌面</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>更多選項</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>貼齊視窗</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>由您自行放置每個視窗，視窗會留在您放置的位置。</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>自動排列視窗</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>這裡的所有視窗都會移動，填滿螢幕且互不重疊。</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>僅貼齊此視窗</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>將視窗移出版面配置或放回</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>多工設定</translation>
         </message>
     </context>
     <context>

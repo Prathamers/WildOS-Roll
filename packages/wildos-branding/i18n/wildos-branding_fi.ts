@@ -282,10 +282,6 @@
             <translation>Ruudukko</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Järjestä koko tämä työpöytä</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Vierivä nauha</translation>
         </message>
@@ -2462,6 +2458,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>Käytössä tällä työpöydällä</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2818,6 +2821,50 @@
         <message>
             <source>Snap this window</source>
             <translation>Kiinnitä tämä ikkuna</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Takaisin</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Tämän työpöydän ikkunat</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Järjestä koko tämä työpöytä</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>Lisää asetuksia</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>Kiinnitä ikkunat</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Sijoitat jokaisen ikkunan itse, ja se pysyy siinä, mihin sen laitat.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Järjestä ikkunat automaattisesti</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Kaikki tämän työpöydän ikkunat siirtyvät täyttämään näytön menemättä päällekkäin.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>Kiinnitä vain tämä ikkuna</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Ota ikkuna pois asettelusta tai palauta se</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Monitehtävyysasetukset</translation>
         </message>
     </context>
     <context>

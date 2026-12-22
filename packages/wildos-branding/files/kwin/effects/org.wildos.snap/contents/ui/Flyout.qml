@@ -21,14 +21,19 @@ Window {
     readonly property int panelWidth: panel.width
     readonly property int panelHeight: panel.height
 
-    // Arranged windows: the desktop's layout ("Off" by hand), set before the
-    // picker shows; showArrange is false while the plugin is not running.
-    property bool showArrange: false
-    property string arrangeLayout: "Off"
-    property string arrangeActive: ""
+    // Arranged windows, see SnapPanel.
+    property alias canArrange: panel.canArrange
+    property alias arrangeLayout: panel.arrangeLayout
+    property alias canFloat: panel.canFloat
+    property alias arrangeActive: panel.arrangeActive
+    property alias active: panel.active
+    property alias options: panel.options
 
     signal zoneChosen(int layoutIndex, int zoneIndex)
     signal arrangeChosen(string kind)
+    signal modeChosen(bool arrange)
+    signal floatChosen()
+    signal settingsChosen()
     // A press in the shadow around the panel, which closes it as a press
     // outside any popup does.
     signal dismissed()
@@ -49,21 +54,9 @@ Window {
         flyout.y = Math.round(py) - topMargin;
     }
 
-    // A global point inside the picker, for hit-testing while a drag holds
-    // the pointer.
-    function zoneAtGlobal(gx: real, gy: real): var {
-        const origin = panel.grid.mapToItem(null, 0, 0);
-        return panel.grid.zoneAt(gx - flyout.x - origin.x, gy - flyout.y - origin.y);
-    }
-
-    // The arrange tile under a global point, or "", for a drag.
-    function arrangeAtGlobal(gx: real, gy: real): string {
-        const row = panel.arrangeRow;
-        if (!row) {
-            return "";
-        }
-        const origin = row.mapToItem(null, 0, 0);
-        return row.kindAt(gx - flyout.x - origin.x, gy - flyout.y - origin.y);
+    // What is under a global point (SnapPanel.hitAt), for a drag.
+    function hitAtGlobal(gx: real, gy: real): var {
+        return panel.hitAt(gx - flyout.x - panel.x, gy - flyout.y - panel.y);
     }
 
     // The panel itself, without the shadow room around it.
@@ -81,18 +74,11 @@ Window {
         x: flyout.sideMargin
         y: flyout.topMargin
         hint: flyout.mode === "hover" ? qsTr("Or drag a window to a screen edge.") : ""
-        grid.interactive: flyout.mode === "hover"
-        showArrange: flyout.showArrange
-        arrangeLayout: flyout.arrangeLayout
-        arrangeActive: flyout.arrangeActive
-        arrangeInteractive: flyout.mode === "hover"
+        interactive: flyout.mode === "hover"
+        onZoneChosen: (layoutIndex, zoneIndex) => flyout.zoneChosen(layoutIndex, zoneIndex)
         onArrangeChosen: kind => flyout.arrangeChosen(kind)
-    }
-
-    Connections {
-        target: panel.grid
-        function onZoneChosen(layoutIndex: int, zoneIndex: int): void {
-            flyout.zoneChosen(layoutIndex, zoneIndex);
-        }
+        onModeChosen: arrange => flyout.modeChosen(arrange)
+        onFloatChosen: flyout.floatChosen()
+        onSettingsChosen: flyout.settingsChosen()
     }
 }

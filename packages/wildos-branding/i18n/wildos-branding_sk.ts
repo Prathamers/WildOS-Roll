@@ -282,10 +282,6 @@
             <translation>Mriežka</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Usporiadať celú túto plochu</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Posuvný pás</translation>
         </message>
@@ -2463,6 +2459,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>Používa sa na tejto ploche</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2819,6 +2822,50 @@
         <message>
             <source>Snap this window</source>
             <translation>Prichytiť toto okno</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Späť</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Okná na tejto ploche</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Usporiadať celú túto plochu</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>Ďalšie možnosti</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>Prichytávať okná</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Každé okno umiestnite sami a zostane tam, kam ho dáte.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Usporiadať okná automaticky</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Všetky okná na tejto ploche sa presunú tak, aby vyplnili obrazovku bez prekrývania.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>Prichytiť iba toto okno</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Vybrať okno z rozloženia alebo ho vrátiť späť</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Nastavenia multitaskingu</translation>
         </message>
     </context>
     <context>

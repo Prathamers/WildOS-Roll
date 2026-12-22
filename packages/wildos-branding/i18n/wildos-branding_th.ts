@@ -282,10 +282,6 @@
             <translation>ตาราง</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>จัดเรียงเดสก์ท็อปนี้ทั้งหมด</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>แถบหน้าต่างแบบเลื่อน</translation>
         </message>
@@ -2461,6 +2457,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>ใช้อยู่บนเดสก์ท็อปนี้</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2817,6 +2820,50 @@
         <message>
             <source>Snap this window</source>
             <translation>สแนปหน้าต่างนี้</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>ย้อนกลับ</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>หน้าต่างบนเดสก์ท็อปนี้</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>จัดเรียงเดสก์ท็อปนี้ทั้งหมด</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>ตัวเลือกเพิ่มเติม</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>สแนปหน้าต่าง</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>คุณวางหน้าต่างแต่ละบานเอง และหน้าต่างจะอยู่ตรงที่คุณวางไว้</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>จัดเรียงหน้าต่างอัตโนมัติ</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>หน้าต่างทั้งหมดที่นี่จะย้ายเพื่อให้เต็มหน้าจอโดยไม่ทับกัน</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>สแนปเฉพาะหน้าต่างนี้</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>นำหน้าต่างออกจากเลย์เอาต์ หรือใส่กลับเข้าไป</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>การตั้งค่าการทำงานหลายอย่างพร้อมกัน</translation>
         </message>
     </context>
     <context>

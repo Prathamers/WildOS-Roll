@@ -282,10 +282,6 @@
             <translation>Сітка</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Упорядкувати весь робочий стіл</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Прокручувана стрічка</translation>
         </message>
@@ -2463,6 +2459,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>Використовується на цьому робочому столі</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2819,6 +2822,50 @@
         <message>
             <source>Snap this window</source>
             <translation>Прикріпити це вікно</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Назад</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Вікна на цьому робочому столі</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Упорядкувати весь робочий стіл</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>Інші параметри</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>Прикріплення вікон</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Ви самі розміщуєте кожне вікно, і воно залишається там, де ви його поставили.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Упорядковувати вікна автоматично</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Усі вікна тут переміщуються, щоб заповнити екран без перекриття.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>Прикріпити лише це вікно</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Вийняти вікно з макета або повернути його</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Параметри багатозадачності</translation>
         </message>
     </context>
     <context>

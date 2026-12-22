@@ -282,10 +282,6 @@
             <translation>Quadrícula</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Organitza tot aquest escriptori</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Tira desplaçable</translation>
         </message>
@@ -2462,6 +2458,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>En ús en aquest escriptori</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2818,6 +2821,50 @@
         <message>
             <source>Snap this window</source>
             <translation>Ajusta aquesta finestra</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Enrere</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Finestres d'aquest escriptori</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Organitza tot aquest escriptori</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>Més opcions</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>Ajusta finestres</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Col·loques cada finestra tu mateix i es queda on la deixes.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Organitza les finestres automàticament</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Totes les finestres d'aquí es mouen per omplir la pantalla sense superposar-se.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>Ajusta només aquesta finestra</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Treu la finestra de la disposició o torna-la a posar</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Configuració de multitasca</translation>
         </message>
     </context>
     <context>

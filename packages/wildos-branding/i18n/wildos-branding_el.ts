@@ -282,10 +282,6 @@
             <translation>Πλέγμα</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Τακτοποίηση ολόκληρης της επιφάνειας εργασίας</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Κυλιόμενη λωρίδα</translation>
         </message>
@@ -2462,6 +2458,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>Σε χρήση σε αυτήν την επιφάνεια εργασίας</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2818,6 +2821,50 @@
         <message>
             <source>Snap this window</source>
             <translation>Κούμπωμα αυτού του παραθύρου</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Πίσω</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Παράθυρα σε αυτήν την επιφάνεια εργασίας</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Τακτοποίηση ολόκληρης της επιφάνειας εργασίας</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>Περισσότερες επιλογές</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>Κούμπωμα παραθύρων</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Τοποθετείτε εσείς κάθε παράθυρο και μένει εκεί που το βάζετε.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Αυτόματη τακτοποίηση παραθύρων</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Όλα τα παράθυρα εδώ μετακινούνται ώστε να γεμίσουν την οθόνη χωρίς επικάλυψη.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>Κούμπωμα μόνο αυτού του παραθύρου</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Αφαίρεση του παραθύρου από τη διάταξη ή επαναφορά του</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Ρυθμίσεις πολυδιεργασίας</translation>
         </message>
     </context>
     <context>

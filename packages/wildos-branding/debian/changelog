@@ -1,3 +1,15 @@
+wildos-branding (0.1.280) trixie; urgency=medium
+
+  * The menu on the maximise button shows one kind of layout. On a desktop
+    with snapping it shows the snap layouts, and on one whose windows are
+    arranged automatically it shows the arrange layouts. Windows key + Z
+    and dragging a window to the top of the screen do the same.
+  * A cog in that menu switches the desktop between the two, snaps or
+    floats one window of an arranged desktop, and opens the Multitasking
+    settings.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 16:30:00 +0000
+
 wildos-branding (0.1.279) trixie; urgency=medium
 
   * Quick settings lists the Ethernet ports above the Wi-Fi networks and on

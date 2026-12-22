@@ -282,10 +282,6 @@
             <translation>شبكة</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>ترتيب سطح المكتب هذا بالكامل</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>شريط متمرر</translation>
         </message>
@@ -2466,6 +2462,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>قيد الاستخدام على سطح المكتب هذا</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2822,6 +2825,50 @@
         <message>
             <source>Snap this window</source>
             <translation>تثبيت هذه النافذة</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>رجوع</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>النوافذ على سطح المكتب هذا</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>ترتيب سطح المكتب هذا بالكامل</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>خيارات أخرى</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>تثبيت النوافذ</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>تضع كل نافذة بنفسك، وتبقى حيث وضعتها.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>ترتيب النوافذ تلقائيًا</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>تتحرك كل النوافذ هنا لتملأ الشاشة دون تداخل.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>تثبيت هذه النافذة فقط</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>إخراج النافذة من التخطيط أو إعادتها إليه</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>إعدادات تعدد المهام</translation>
         </message>
     </context>
     <context>

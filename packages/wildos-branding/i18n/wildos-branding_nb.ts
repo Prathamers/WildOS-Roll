@@ -282,10 +282,6 @@
             <translation>Rutenett</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Ordne hele skrivebordet</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Rullende stripe</translation>
         </message>
@@ -2462,6 +2458,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>I bruk på dette skrivebordet</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2818,6 +2821,50 @@
         <message>
             <source>Snap this window</source>
             <translation>Fest dette vinduet</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Tilbake</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Vinduer på dette skrivebordet</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Ordne hele skrivebordet</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>Flere alternativer</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>Fest vinduer</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Du plasserer hvert vindu selv, og det blir der du setter det.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Ordne vinduer automatisk</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Alle vinduene her flyttes slik at de fyller skjermen uten å overlappe.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>Fest bare dette vinduet</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Ta vinduet ut av oppsettet, eller sett det tilbake</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Innstillinger for multitasking</translation>
         </message>
     </context>
     <context>

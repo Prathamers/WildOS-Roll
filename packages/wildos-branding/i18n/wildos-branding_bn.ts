@@ -282,10 +282,6 @@
             <translation>গ্রিড</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>পুরো ডেস্কটপ সাজান</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>স্ক্রোলিং স্ট্রিপ</translation>
         </message>
@@ -2462,6 +2458,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>এই ডেস্কটপে ব্যবহার হচ্ছে</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2818,6 +2821,50 @@
         <message>
             <source>Snap this window</source>
             <translation>এই উইন্ডো স্ন্যাপ করুন</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>পিছনে</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>এই ডেস্কটপের উইন্ডো</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>পুরো ডেস্কটপ সাজান</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>আরও বিকল্প</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>উইন্ডো স্ন্যাপ করুন</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>আপনি নিজে প্রতিটি উইন্ডো বসান, আর সেটি সেখানেই থাকে।</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>স্বয়ংক্রিয়ভাবে উইন্ডো সাজান</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>এখানকার সব উইন্ডো সরে গিয়ে স্ক্রিন ভরায়, একটির ওপর আরেকটি না পড়ে।</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>শুধু এই উইন্ডো স্ন্যাপ করুন</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>উইন্ডোটি লেআউট থেকে বের করুন বা ফিরিয়ে আনুন</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>মাল্টিটাস্কিং সেটিংস</translation>
         </message>
     </context>
     <context>

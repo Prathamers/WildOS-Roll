@@ -282,10 +282,6 @@
             <translation>Мрежа</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Распореди целу радну површину</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Клизна трака</translation>
         </message>
@@ -2463,6 +2459,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>Користи се на овој радној површини</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2819,6 +2822,50 @@
         <message>
             <source>Snap this window</source>
             <translation>Прилепи овај прозор</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Назад</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Прозори на овој радној површини</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Распореди целу радну површину</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>Још опција</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>Прилепи прозоре</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Сваки прозор постављате сами и он остаје тамо где га ставите.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Аутоматски распореди прозоре</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Сви прозори овде се померају да попуне екран без преклапања.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>Прилепи само овај прозор</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Извади прозор из распореда или га врати</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Подешавања мултитаскинга</translation>
         </message>
     </context>
     <context>

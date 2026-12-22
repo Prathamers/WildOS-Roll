@@ -282,10 +282,6 @@
             <translation>கட்டம்</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>இந்த முழு டெஸ்க்டாப்பையும் அமை</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>உருளும் பட்டை</translation>
         </message>
@@ -2462,6 +2458,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>இந்த டெஸ்க்டாப்பில் பயன்பாட்டில் உள்ளது</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2818,6 +2821,50 @@
         <message>
             <source>Snap this window</source>
             <translation>இந்தச் சாளரத்தை ஸ்னாப் செய்</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>பின்</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>இந்த டெஸ்க்டாப்பில் உள்ள சாளரங்கள்</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>இந்த முழு டெஸ்க்டாப்பையும் அமை</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>மேலும் விருப்பங்கள்</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>சாளரங்களை ஸ்னாப் செய்</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>ஒவ்வொரு சாளரத்தையும் நீங்களே வைக்கிறீர்கள், அது வைத்த இடத்திலேயே இருக்கும்.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>சாளரங்களைத் தானாக அமை</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>இங்குள்ள எல்லாச் சாளரங்களும் ஒன்றின் மேல் ஒன்று விழாமல் திரையை நிரப்ப நகரும்.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>இந்தச் சாளரத்தை மட்டும் ஸ்னாப் செய்</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>சாளரத்தைத் தளவமைப்பிலிருந்து வெளியே எடு அல்லது திரும்ப வை</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>பல்பணி அமைப்புகள்</translation>
         </message>
     </context>
     <context>

@@ -282,10 +282,6 @@
             <translation>Grid</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Ayusin ang buong desktop na ito</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Scrolling strip</translation>
         </message>
@@ -2462,6 +2458,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>Ginagamit sa desktop na ito</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2818,6 +2821,50 @@
         <message>
             <source>Snap this window</source>
             <translation>I-snap ang window na ito</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Bumalik</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Mga window sa desktop na ito</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Ayusin ang buong desktop na ito</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>Higit pang mga opsyon</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>I-snap ang mga window</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Ikaw ang naglalagay ng bawat window, at mananatili ito kung saan mo inilagay.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Awtomatikong ayusin ang mga window</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Gagalaw ang lahat ng window dito para punuin ang screen nang hindi nagpapatong.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>I-snap ang window na ito lang</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Alisin ang window sa layout, o ibalik ito</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Mga setting ng multitasking</translation>
         </message>
     </context>
     <context>

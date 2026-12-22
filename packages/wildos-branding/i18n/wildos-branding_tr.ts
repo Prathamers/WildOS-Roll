@@ -282,10 +282,6 @@
             <translation>Izgara</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Tüm masaüstünü yerleştir</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Kayan şerit</translation>
         </message>
@@ -2461,6 +2457,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>Bu masaüstünde kullanılıyor</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2817,6 +2820,50 @@
         <message>
             <source>Snap this window</source>
             <translation>Bu pencereyi yasla</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Geri</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Bu masaüstündeki pencereler</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Tüm masaüstünü yerleştir</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>Diğer seçenekler</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>Pencereleri yasla</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Her pencereyi kendiniz yerleştirirsiniz ve pencere koyduğunuz yerde kalır.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Pencereleri otomatik yerleştir</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Buradaki tüm pencereler, üst üste binmeden ekranı dolduracak şekilde taşınır.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>Yalnızca bu pencereyi yasla</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Pencereyi düzenden çıkar veya geri koy</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Çoklu görev ayarları</translation>
         </message>
     </context>
     <context>

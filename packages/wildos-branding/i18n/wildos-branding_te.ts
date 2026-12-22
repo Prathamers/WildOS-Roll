@@ -282,10 +282,6 @@
             <translation>గ్రిడ్</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>ఈ డెస్క్‌టాప్ మొత్తాన్ని అమర్చు</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>స్క్రోలింగ్ స్ట్రిప్</translation>
         </message>
@@ -2462,6 +2458,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>ఈ డెస్క్‌టాప్‌లో వాడుకలో ఉంది</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2818,6 +2821,50 @@
         <message>
             <source>Snap this window</source>
             <translation>ఈ విండోను స్నాప్ చేయి</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>వెనుకకు</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>ఈ డెస్క్‌టాప్‌లోని విండోలు</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>ఈ డెస్క్‌టాప్ మొత్తాన్ని అమర్చు</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>మరిన్ని ఎంపికలు</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>విండోలను స్నాప్ చేయి</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>ప్రతి విండోను మీరే ఉంచుతారు, అది మీరు ఉంచిన చోటే ఉంటుంది.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>విండోలను స్వయంచాలకంగా అమర్చు</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>ఇక్కడి విండోలన్నీ ఒకదానిపై ఒకటి పడకుండా స్క్రీన్‌ను నింపేలా కదులుతాయి.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>ఈ విండోను మాత్రమే స్నాప్ చేయి</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>విండోను లేఅవుట్ నుండి తీసివేయి లేదా తిరిగి ఉంచు</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>మల్టీ‌టాస్కింగ్ సెట్టింగ్‌లు</translation>
         </message>
     </context>
     <context>

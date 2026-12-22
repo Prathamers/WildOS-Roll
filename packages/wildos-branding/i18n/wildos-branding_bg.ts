@@ -282,10 +282,6 @@
             <translation>Решетка</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Подреждане на целия работен плот</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Плъзгаща се лента</translation>
         </message>
@@ -2462,6 +2458,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>Използва се на този работен плот</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2818,6 +2821,50 @@
         <message>
             <source>Snap this window</source>
             <translation>Прикрепване на този прозорец</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Назад</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Прозорци на този работен плот</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Подреждане на целия работен плот</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>Още опции</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>Прикрепване на прозорците</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Вие поставяте всеки прозорец и той остава там, където сте го сложили.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Автоматично подреждане на прозорците</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Всички прозорци тук се преместват, за да запълнят екрана, без да се припокриват.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>Прикрепване само на този прозорец</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Изваждане на прозореца от оформлението или връщането му</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Настройки за многозадачност</translation>
         </message>
     </context>
     <context>

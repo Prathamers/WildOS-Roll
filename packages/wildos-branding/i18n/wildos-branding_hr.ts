@@ -282,10 +282,6 @@
             <translation>Rešetka</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Rasporedi cijelu ovu radnu površinu</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Klizna traka</translation>
         </message>
@@ -2463,6 +2459,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>U upotrebi na ovoj radnoj površini</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2819,6 +2822,50 @@
         <message>
             <source>Snap this window</source>
             <translation>Prianjaj ovaj prozor</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Natrag</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Prozori na ovoj radnoj površini</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Rasporedi cijelu ovu radnu površinu</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>Više mogućnosti</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>Prianjanje prozora</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Svaki prozor postavljate sami i ostaje tamo gdje ga stavite.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Automatski rasporedi prozore</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Svi prozori ovdje pomiču se kako bi ispunili zaslon bez preklapanja.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>Prianjaj samo ovaj prozor</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Izvadi prozor iz rasporeda ili ga vrati</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Postavke višezadaćnosti</translation>
         </message>
     </context>
     <context>

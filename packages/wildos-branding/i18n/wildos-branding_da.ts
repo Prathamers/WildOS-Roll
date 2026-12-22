@@ -282,10 +282,6 @@
             <translation>Gitter</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Arranger hele dette skrivebord</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Rullende strimmel</translation>
         </message>
@@ -2462,6 +2458,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>I brug på dette skrivebord</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2818,6 +2821,50 @@
         <message>
             <source>Snap this window</source>
             <translation>Fastgør dette vindue</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Tilbage</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Vinduer på dette skrivebord</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Arranger hele dette skrivebord</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>Flere indstillinger</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>Fastgør vinduer</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Du placerer selv hvert vindue, og det bliver, hvor du sætter det.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Arranger vinduer automatisk</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Alle vinduerne her flyttes, så de fylder skærmen uden at overlappe.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>Fastgør kun dette vindue</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Tag vinduet ud af layoutet, eller sæt det tilbage</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Indstillinger for multitasking</translation>
         </message>
     </context>
     <context>

@@ -282,10 +282,6 @@
             <translation>グリッド</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>このデスクトップ全体を配置</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>スクロール ストリップ</translation>
         </message>
@@ -2461,6 +2457,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>このデスクトップで使用中</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2817,6 +2820,50 @@
         <message>
             <source>Snap this window</source>
             <translation>このウィンドウをスナップ</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>戻る</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>このデスクトップのウィンドウ</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>このデスクトップ全体を配置</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>その他のオプション</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>ウィンドウのスナップ</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>ウィンドウを自分で配置します。置いた場所から動きません。</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>ウィンドウを自動的に配置</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>ここにあるすべてのウィンドウが、重ならずに画面を埋めるように移動します。</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>このウィンドウだけをスナップ</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>ウィンドウをレイアウトから外す、または戻す</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>マルチタスクの設定</translation>
         </message>
     </context>
     <context>

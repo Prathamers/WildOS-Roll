@@ -282,10 +282,6 @@
             <translation>Siatka</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Rozmieść cały ten pulpit</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Przewijany pas</translation>
         </message>
@@ -2463,6 +2459,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>Używane na tym pulpicie</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2819,6 +2822,50 @@
         <message>
             <source>Snap this window</source>
             <translation>Przyciągnij to okno</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Wstecz</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Okna na tym pulpicie</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Rozmieść cały ten pulpit</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>Więcej opcji</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>Przyciąganie okien</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Każde okno umieszczasz samodzielnie i zostaje tam, gdzie je położysz.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Rozmieszczaj okna automatycznie</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Wszystkie okna na tym pulpicie przesuwają się, aby wypełnić ekran bez nakładania się.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>Przyciągnij tylko to okno</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Wyjmij okno z układu lub przywróć je</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Ustawienia wielozadaniowości</translation>
         </message>
     </context>
     <context>

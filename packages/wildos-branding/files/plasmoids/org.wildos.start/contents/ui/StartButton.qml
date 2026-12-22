@@ -47,13 +47,14 @@ MouseArea {
 
     // Win+X (KWin's org.wildos.windowkeys) opens the menu here, on the
     // taskbar of the screen in use, or the main screen's when that one has
-    // none.
+    // none. The cog in KWin's snap layouts asks for the Multitasking page of
+    // Settings, which has to be started from here to open in front.
     readonly property string screenName: Screen.name
 
     Connections {
         target: WildOS.ShellRequests
         function onOpenRequested(what: string, screen: string): void {
-            if (what !== "startmenu") {
+            if (what !== "startmenu" && what !== "multitasking") {
                 return;
             }
             const containment = Plasmoid.containment;
@@ -61,6 +62,16 @@ MouseArea {
                 return;
             }
             WildOS.ShellRequests.answer();
+            if (what === "multitasking") {
+                // From the button, whose window is up: KWin gives no
+                // activation token to Start's while it is closed.
+                if (button.launcher.hasWildSettings) {
+                    WildOS.AppLauncher.start(button, "org.wildos.settings", ["wildos-settings", "--page", what]);
+                } else {
+                    button.launcher.settingsMissing();
+                }
+                return;
+            }
             if (shortcutMenu.visible) {
                 shortcutMenu.close();
             } else {

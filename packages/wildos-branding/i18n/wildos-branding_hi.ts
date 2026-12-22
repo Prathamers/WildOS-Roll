@@ -282,10 +282,6 @@
             <translation>ग्रिड</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>पूरे डेस्कटॉप को व्यवस्थित करें</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>स्क्रॉलिंग स्ट्रिप</translation>
         </message>
@@ -2462,6 +2458,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>इस डेस्कटॉप पर इस्तेमाल में</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2818,6 +2821,50 @@
         <message>
             <source>Snap this window</source>
             <translation>इस विंडो को स्नैप करें</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>वापस</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>इस डेस्कटॉप की विंडो</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>पूरे डेस्कटॉप को व्यवस्थित करें</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>और विकल्प</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>विंडो स्नैप करें</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>हर विंडो आप खुद रखते हैं, और वह वहीं रहती है जहाँ आप उसे रखते हैं।</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>विंडो को अपने आप व्यवस्थित करें</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>यहाँ की सभी विंडो एक दूसरे पर चढ़े बिना स्क्रीन भरने के लिए खिसकती हैं।</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>सिर्फ़ इस विंडो को स्नैप करें</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>विंडो को लेआउट से बाहर निकालें या वापस रखें</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>मल्टीटास्किंग सेटिंग</translation>
         </message>
     </context>
     <context>

@@ -282,10 +282,6 @@
             <translation>Grilă</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Aranjarea întregului desktop</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Bandă derulantă</translation>
         </message>
@@ -2463,6 +2459,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>Folosit pe acest desktop</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2819,6 +2822,50 @@
         <message>
             <source>Snap this window</source>
             <translation>Ancorare fereastră</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Înapoi</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Ferestre pe acest desktop</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Aranjarea întregului desktop</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>Mai multe opțiuni</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>Ancorare ferestre</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Așezați fiecare fereastră, iar ea rămâne unde o puneți.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Aranjare automată a ferestrelor</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Toate ferestrele de aici se mută pentru a umple ecranul fără să se suprapună.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>Ancorare doar pentru această fereastră</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Scoatere fereastră din aranjament sau readucere în el</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Setări multitasking</translation>
         </message>
     </context>
     <context>

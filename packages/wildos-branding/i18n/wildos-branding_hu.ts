@@ -282,10 +282,6 @@
             <translation>Rács</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Az egész asztal elrendezése</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Görgethető sáv</translation>
         </message>
@@ -2461,6 +2457,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>Ezen az asztalon használatban</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2817,6 +2820,50 @@
         <message>
             <source>Snap this window</source>
             <translation>Ablak igazítása</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Vissza</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Ablakok ezen az asztalon</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Az egész asztal elrendezése</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>További beállítások</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>Ablakok igazítása</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Minden ablakot Ön helyez el, és ott marad, ahová teszi.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Ablakok automatikus elrendezése</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Az itt lévő összes ablak úgy mozdul el, hogy átfedés nélkül kitöltse a képernyőt.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>Csak ennek az ablaknak az igazítása</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Az ablak kivétele az elrendezésből vagy visszahelyezése</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Többfeladatos működés beállításai</translation>
         </message>
     </context>
     <context>

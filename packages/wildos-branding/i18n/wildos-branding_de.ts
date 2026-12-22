@@ -282,10 +282,6 @@
             <translation>Raster</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Den ganzen Desktop anordnen</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Scrollband</translation>
         </message>
@@ -2462,6 +2458,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>Auf diesem Desktop aktiv</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2818,6 +2821,50 @@
         <message>
             <source>Snap this window</source>
             <translation>Dieses Fenster andocken</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Zurück</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Fenster auf diesem Desktop</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Den ganzen Desktop anordnen</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>Weitere Optionen</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>Fenster andocken</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Sie platzieren jedes Fenster selbst, und es bleibt, wo Sie es ablegen.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Fenster automatisch anordnen</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Alle Fenster hier werden so verschoben, dass sie den Bildschirm ohne Überlappung füllen.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>Nur dieses Fenster andocken</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Fenster aus dem Layout nehmen oder wieder einfügen</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Multitasking-Einstellungen</translation>
         </message>
     </context>
     <context>

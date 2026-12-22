@@ -282,10 +282,6 @@
             <translation>Grelha</translation>
         </message>
         <message>
-            <source>Arrange this whole desktop</source>
-            <translation>Organizar todo este ambiente de trabalho</translation>
-        </message>
-        <message>
             <source>Scrolling strip</source>
             <translation>Faixa deslizante</translation>
         </message>
@@ -2462,6 +2458,13 @@
         </message>
     </context>
     <context>
+        <name>PanelRow</name>
+        <message>
+            <source>In use on this desktop</source>
+            <translation>Em utilização neste ambiente de trabalho</translation>
+        </message>
+    </context>
+    <context>
         <name>PasswordPill</name>
         <message>
             <source>Password</source>
@@ -2818,6 +2821,50 @@
         <message>
             <source>Snap this window</source>
             <translation>Ajustar esta janela</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Voltar</translation>
+        </message>
+        <message>
+            <source>Windows on this desktop</source>
+            <translation>Janelas neste ambiente de trabalho</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Organizar todo este ambiente de trabalho</translation>
+        </message>
+        <message>
+            <source>More options</source>
+            <translation>Mais opções</translation>
+        </message>
+        <message>
+            <source>Snap windows</source>
+            <translation>Ajustar janelas</translation>
+        </message>
+        <message>
+            <source>You place each window yourself, and it stays where you put it.</source>
+            <translation>Coloca cada janela onde quiser e ela fica aí.</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Organizar janelas automaticamente</translation>
+        </message>
+        <message>
+            <source>All the windows here move to fill the screen without overlapping.</source>
+            <translation>Todas as janelas daqui movem-se para preencher o ecrã sem se sobreporem.</translation>
+        </message>
+        <message>
+            <source>Snap only this window</source>
+            <translation>Ajustar apenas esta janela</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Retirar a janela do esquema ou voltar a colocá-la</translation>
+        </message>
+        <message>
+            <source>Multitasking settings</source>
+            <translation>Definições de multitarefa</translation>
         </message>
     </context>
     <context>
