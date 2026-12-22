@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Wild OS bu parolayı denetleyemedi, bu yüzden yanlış sayılmadı. Yeniden deneyin.</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>Bu hesabın artık bir parolası var. Devam etmek için yazın.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -759,6 +763,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>Ya da güvenlik anahtarınızı takın, burayı boş bırakın ve Evet'i seçin.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>Hesabınızın parolası yok, bu yüzden Evet seçeneğini seçmeniz yeterli.</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>%1 için parola yok, bu yüzden Evet seçeneğini seçmeniz yeterli.</translation>
         </message>
     </context>
     <context>

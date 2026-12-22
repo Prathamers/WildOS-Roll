@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Wild OS не можа да провери тази парола, затова тя не е отчетена като грешна. Опитайте отново.</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>Този акаунт вече има парола. Въведете я, за да продължите.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -760,6 +764,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>Или включете ключа си за защита, оставете това празно и изберете Да.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>Вашият акаунт няма парола, затова е достатъчно да изберете Да.</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>%1 няма парола, затова е достатъчно да изберете Да.</translation>
         </message>
     </context>
     <context>

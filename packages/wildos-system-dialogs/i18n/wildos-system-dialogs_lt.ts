@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Wild OS nepavyko patikrinti šio slaptažodžio, todėl jis nebuvo laikomas neteisingu. Bandykite dar kartą.</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>Dabar ši paskyra turi slaptažodį. Įveskite jį, kad tęstumėte.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -761,6 +765,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>Arba prijunkite saugos raktą, palikite šį lauką tuščią ir pasirinkite Taip.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>Jūsų paskyra neturi slaptažodžio, todėl užtenka pasirinkti Taip.</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>%1 neturi slaptažodžio, todėl užtenka pasirinkti Taip.</translation>
         </message>
     </context>
     <context>

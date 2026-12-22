@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Wild OS no pudo comprobar esa contraseña, así que no se contó como incorrecta. Vuelve a intentarlo.</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>Esta cuenta ahora tiene contraseña. Escríbela para continuar.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -760,6 +764,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>O conecta tu llave de seguridad, deja esto vacío y elige Sí.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>Tu cuenta no tiene contraseña, así que basta con seleccionar Sí.</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>%1 no tiene contraseña, así que basta con seleccionar Sí.</translation>
         </message>
     </context>
     <context>

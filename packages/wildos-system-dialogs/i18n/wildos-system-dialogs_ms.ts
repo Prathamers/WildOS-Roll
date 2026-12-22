@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Wild OS tidak dapat menyemak kata laluan itu, jadi ia tidak dikira sebagai salah. Cuba lagi.</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>Akaun ini kini mempunyai kata laluan. Taipkannya untuk meneruskan.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -759,6 +763,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>Atau palamkan kunci keselamatan anda, biarkan ini kosong dan pilih Ya.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>Akaun anda tiada kata laluan, jadi memilih Ya sudah memadai.</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>%1 tiada kata laluan, jadi memilih Ya sudah memadai.</translation>
         </message>
     </context>
     <context>

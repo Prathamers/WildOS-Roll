@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Wild OS ஆல் அந்தக் கடவுச்சொல்லைச் சரிபார்க்க முடியவில்லை, எனவே அது தவறானதாகக் கணக்கிடப்படவில்லை. மீண்டும் முயலவும்.</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>இந்தக் கணக்கிற்கு இப்போது கடவுச்சொல் உள்ளது. தொடர அதை உள்ளிடவும்.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -760,6 +764,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>அல்லது உங்கள் பாதுகாப்புச் சாவியைச் செருகி, இதைக் காலியாக விட்டு, ஆம் என்பதைத் தேர்ந்தெடுக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>உங்கள் கணக்கிற்குக் கடவுச்சொல் இல்லை, எனவே ஆம் என்பதைத் தேர்ந்தெடுத்தால் போதும்.</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>%1 கணக்கிற்குக் கடவுச்சொல் இல்லை, எனவே ஆம் என்பதைத் தேர்ந்தெடுத்தால் போதும்.</translation>
         </message>
     </context>
     <context>

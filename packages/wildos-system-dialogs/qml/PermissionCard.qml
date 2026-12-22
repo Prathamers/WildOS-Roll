@@ -8,6 +8,11 @@ import WildOS.SystemDialogs.Backend
 // in one line, the password, "Show more details", and Yes and No side by
 // side with Yes first, as Windows' prompt has them. 500 wide, radius 16,
 // 22 / 24 padding, 16 apart; the footer 14 / 24 with a hairline above.
+//
+// For a person without a password there is no box, and Yes alone approves.
+// So the keyboard starts on No, as in Windows' prompt, Enter there means No,
+// and Yes takes nothing for a moment after the prompt or the person changes:
+// a key or a click meant for the window underneath must not approve anything.
 Item {
     id: card
 
@@ -17,22 +22,54 @@ Item {
     readonly property bool waiting: Agent.waitSeconds > 0
 
     function takeFocus() {
-        password.forceActiveFocus();
+        if (Agent.withoutPassword) {
+            // As Tab does, so the ring shows where the keyboard is.
+            no.forceActiveFocus(Qt.TabFocusReason);
+        } else {
+            password.forceActiveFocus();
+        }
+    }
+
+    // Known a moment after the prompt opens, or after another person is
+    // picked.
+    readonly property bool withoutPassword: Agent.withoutPassword
+    onWithoutPasswordChanged: {
+        password.text = "";
+        settle();
+        takeFocus();
+    }
+
+    // Yes without a password works only once this is true.
+    property bool settled: false
+    function settle() {
+        settled = false;
+        settleTimer.restart();
+    }
+
+    Timer {
+        id: settleTimer
+        interval: 800
+        running: true
+        onTriggered: card.settled = true
     }
 
     // An empty password is a fingerprint, for a person with one enrolled
     // (see Agent::fingerprint), unless the reader is already listening, or
     // a security key for a person who added one.
-    readonly property bool canSubmit: (password.text.length > 0 || (Agent.fingerprint && !Agent.listening) || Agent.securityKey) && !card.waiting
+    readonly property bool canSubmit: Agent.withoutPassword ? card.settled
+        : (password.text.length > 0 || Agent.passwordUnknown || (Agent.fingerprint && !Agent.listening) || Agent.securityKey) && !card.waiting
 
     function submit() {
         if (card.canSubmit && !Agent.busy) {
-            Agent.submit(password.text);
+            Agent.submit(Agent.withoutPassword ? "" : password.text);
         }
     }
 
     width: 500
     implicitHeight: column.implicitHeight
+
+    // From the password box too, which handles it itself.
+    Keys.onEscapePressed: Agent.cancel()
 
     Connections {
         target: Agent
@@ -41,11 +78,12 @@ Item {
         function onSerialChanged() {
             password.text = "";
             card.detailsShown = false;
+            card.settle();
         }
         function onStateChanged() {
             if (!Agent.busy && Agent.error.length > 0) {
                 password.selectAll();
-                password.forceActiveFocus();
+                card.takeFocus();
             }
         }
     }
@@ -200,7 +238,19 @@ Item {
                 spacing: 6
 
                 UI.Label {
+                    Layout.fillWidth: true
+                    visible: Agent.withoutPassword
+                    text: Agent.forSelf ? qsTr("Your account has no password, so selecting Yes is all it takes.")
+                        : qsTr("%1 has no password, so selecting Yes is all it takes.").arg(card.who.text)
+                    size: 13
+                    color: UI.Style.inkStatus
+                    wrapMode: Text.Wrap
+                    elide: Text.ElideNone
+                }
+
+                UI.Label {
                     id: passwordLabel
+                    visible: !Agent.withoutPassword
                     text: Agent.pin
                         ? (Agent.forSelf ? qsTr("Your password or PIN (%1)").arg(card.who.text)
                            : Agent.people.length > 1 ? qsTr("Password or PIN for %1").arg(card.who.text)
@@ -216,6 +266,7 @@ Item {
                     id: password
                     UI.NoPaste {}
                     Layout.fillWidth: true
+                    visible: !Agent.withoutPassword
                     implicitHeight: 40
                     // Readable only while the eye is held down, as on
                     // Windows. Meanwhile it cannot be copied, by key or
@@ -237,7 +288,14 @@ Item {
                     readOnly: Agent.busy
                     error: Agent.error.length > 0
                     Accessible.name: passwordLabel.text
-                    onAccepted: card.submit()
+                    // An empty box and Enter could be a key meant for
+                    // another window; with nobody to say whether there is a
+                    // password, only Yes itself sends one.
+                    onAccepted: {
+                        if (text.length > 0 || !Agent.passwordUnknown) {
+                            card.submit();
+                        }
+                    }
                     onTextChanged: {
                         if (text.length > 0) {
                             Agent.typing();
@@ -380,10 +438,13 @@ Item {
             }
 
             UI.Button {
+                id: no
                 Layout.fillWidth: true
                 implicitHeight: 40
                 text: qsTr("No")
                 onClicked: Agent.cancel()
+                Keys.onReturnPressed: clicked()
+                Keys.onEnterPressed: clicked()
             }
         }
     }

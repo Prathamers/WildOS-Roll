@@ -9,6 +9,7 @@
 #include <QDBusObjectPath>
 #include <QDBusPendingCallWatcher>
 #include <QDBusPendingReply>
+#include <QDBusVariant>
 #include <QDir>
 #include <QFile>
 #include <QJsonArray>
@@ -297,8 +298,49 @@ void Agent::begin(const Request &request)
     m_info.clear();
     m_autoFinger = true;
     checkFingerprint();
-    startSession();
-    startPhoneSession();
+    checkPassword();
+}
+
+// Whether the person chosen has a password, and only then the sessions that
+// need no Yes of their own (see agent.h).
+void Agent::checkPassword()
+{
+    dropSession();
+    dropPhoneSession();
+    m_password = Password::Checking;
+    Q_EMIT personChanged();
+    if (m_people.isEmpty()) {
+        startSession();
+        return;
+    }
+    const uint uid = m_people.at(m_person).uid;
+    QDBusMessage get = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.Accounts"), QStringLiteral("/org/freedesktop/Accounts/User%1").arg(uid),
+                                                      QStringLiteral("org.freedesktop.DBus.Properties"), QStringLiteral("Get"));
+    get << QStringLiteral("org.freedesktop.Accounts.User") << QStringLiteral("PasswordMode");
+    auto watcher = new QDBusPendingCallWatcher(QDBusConnection::systemBus().asyncCall(get, 5000), this);
+    const int serial = m_serial;
+    connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, watcher, serial, uid] {
+        watcher->deleteLater();
+        if (!m_active || serial != m_serial || m_person >= m_people.size() || m_people.at(m_person).uid != uid) {
+            return;
+        }
+        const QDBusPendingReply<QDBusVariant> mode = *watcher;
+        // act_user_get_password_mode: 0 a password, 1 one chosen at the next
+        // sign-in, 2 none.
+        m_password = mode.isError() ? Password::Unknown : mode.value().variant().toInt() == 2 ? Password::None : Password::Set;
+        if (m_password == Password::None) {
+            m_hasPending = false;
+            m_pending.clear();
+            m_busy = false;
+            Q_EMIT stateChanged();
+        }
+        Q_EMIT personChanged();
+        // Holds back by itself unless there is a password, or one was typed.
+        startSession();
+        if (m_password == Password::Set) {
+            startPhoneSession();
+        }
+    });
 }
 
 namespace
@@ -322,6 +364,11 @@ bool phoneApproves(uint uid)
 void Agent::startSession()
 {
     dropSession();
+    // Yes sets m_hasPending first, so without it this is a session starting
+    // by itself, which only a person with a password may have.
+    if (!m_people.isEmpty() && m_password != Password::Set && !m_hasPending) {
+        return;
+    }
     m_prompted = false;
     m_listening = false;
     m_answered = false;
@@ -481,7 +528,7 @@ void Agent::setError(const QString &text)
 // pam_u2f reads.
 bool Agent::securityKey() const
 {
-    if (m_person < 0 || m_person >= m_people.size()) {
+    if (withoutPassword() || m_person < 0 || m_person >= m_people.size()) {
         return false;
     }
     QFile file(QStringLiteral("/etc/wildos/security-keys/keys.json"));
@@ -503,7 +550,7 @@ bool Agent::securityKey() const
 // knows there is one.
 bool Agent::pin() const
 {
-    if (m_person < 0 || m_person >= m_people.size()) {
+    if (withoutPassword() || m_person < 0 || m_person >= m_people.size()) {
         return false;
     }
     const QString login = m_people.at(m_person).login;
@@ -699,6 +746,15 @@ void Agent::onCompleted(bool gained)
         return;
     }
     m_quickFailures = 0;
+    if (m_password == Password::None) {
+        // Turned down without a password, so there is one after all: added
+        // or locked since the prompt opened. Asked for from here on.
+        m_password = Password::Set;
+        Q_EMIT personChanged();
+        setError(!m_sessionMessage.isEmpty() ? m_sessionMessage : tr("This account has a password now. Type it to go on."));
+        startSession();
+        return;
+    }
     ++m_failures;
     if (m_failures >= triesBeforeNo) {
         if (m_request.result) {
@@ -754,19 +810,26 @@ void Agent::choose(int index)
     }
     m_person = index;
     m_failures = 0;
+    m_busy = false;
+    m_hasPending = false;
+    m_pending.clear();
     m_error.clear();
     m_info.clear();
     Q_EMIT personChanged();
     Q_EMIT stateChanged();
     if (!m_demo) {
-        startSession();
-        startPhoneSession();
+        checkPassword();
     }
 }
 
 void Agent::submit(const QString &password)
 {
     if (!m_active || m_waitSeconds > 0 || m_busy) {
+        return;
+    }
+    // Yes for a person without a password sends nothing. Text means it was
+    // typed for something else.
+    if (withoutPassword() && !password.isEmpty()) {
         return;
     }
     if (m_demo) {
@@ -792,6 +855,13 @@ void Agent::submit(const QString &password)
     m_error.clear();
     m_info.clear();
     Q_EMIT stateChanged();
+    if (m_password == Password::Checking) {
+        // Text typed before it is known that there is a password to check:
+        // for a person without one it would approve, so it waits.
+        m_pending = password;
+        m_hasPending = true;
+        return;
+    }
     if (m_session && m_prompted) {
         answer(password);
     } else {
@@ -906,6 +976,7 @@ void Agent::demo(const QString &kind)
         m_people = {{60001, QStringLiteral("sam"), QStringLiteral("Sam Carter")}, {60002, QStringLiteral("jo"), QStringLiteral("Jo Carter")}};
     }
     m_person = 0;
+    m_password = kind == QLatin1String("nopassword") ? Password::None : Password::Set;
     m_error = kind == QLatin1String("wrong") ? tr("That password isn't right. Try again.") : QString();
     m_waitSeconds = 0;
     m_active = true;

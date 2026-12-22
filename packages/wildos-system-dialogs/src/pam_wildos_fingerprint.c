@@ -183,14 +183,15 @@ static int enrolled(const char *user)
 }
 
 // A locked password (passwd -l) locks the account; a finger must not get
-// round it.
-static int locked(const char *user)
+// round it. An account without a password has nothing for a finger or a
+// phone to stand in for.
+static int locked_or_blank(const char *user)
 {
     struct spwd *sp = getspnam(user);
 
     if (!sp || !sp->sp_pwdp)
         return 1;
-    return sp->sp_pwdp[0] == '!' || sp->sp_pwdp[0] == '*';
+    return !sp->sp_pwdp[0] || sp->sp_pwdp[0] == '!' || sp->sp_pwdp[0] == '*';
 }
 
 // Only an ordinary interactive sudo: not -n (nothing may be asked), -S (the
@@ -485,7 +486,7 @@ PAM_EXTERN int pam_sm_authenticate(pam_handle_t *pamh, int flags, int argc, cons
         return PAM_IGNORE;
     if (pam_get_item(pamh, PAM_USER, (const void **)&user) != PAM_SUCCESS || !name_ok(user))
         return PAM_IGNORE;
-    if (locked(user) || !password_recent(user) || !ordinary_sudo())
+    if (locked_or_blank(user) || !password_recent(user) || !ordinary_sudo())
         return PAM_IGNORE;
     finger = switch_on() && enrolled(user) && access(FPRINTD_VERIFY, X_OK) == 0;
     phone = phone_set_up(user);

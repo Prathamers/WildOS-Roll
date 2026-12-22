@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>A Wild OS nem tudta ellenőrizni ezt a jelszót, ezért nem számít hibásnak. Próbálja újra.</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>Ennek a fióknak most már van jelszava. A folytatáshoz írja be.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -759,6 +763,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>Vagy csatlakoztassa a biztonsági kulcsot, hagyja ezt üresen, és válassza az Igen lehetőséget.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>A fióknak nincs jelszava, ezért elég az Igen gombot választani.</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>%1 fiókjának nincs jelszava, ezért elég az Igen gombot választani.</translation>
         </message>
     </context>
     <context>

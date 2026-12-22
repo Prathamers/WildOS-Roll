@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Hindi ma-check ng Wild OS ang password na iyon, kaya hindi ito binilang na mali. Subukan ulit.</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>May password na ang account na ito. I-type ito para magpatuloy.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -760,6 +764,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>O isaksak ang iyong security key, iwanang blangko ito at piliin ang Oo.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>Walang password ang account mo, kaya sapat na ang piliin ang Oo.</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>Walang password si %1, kaya sapat na ang piliin ang Oo.</translation>
         </message>
     </context>
     <context>

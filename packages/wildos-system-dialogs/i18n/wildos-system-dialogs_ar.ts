@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>تعذر على Wild OS التحقق من كلمة المرور هذه، لذا لم تُحتسب خاطئة. حاول مرة أخرى.</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>أصبح لهذا الحساب كلمة مرور الآن. اكتبها للمتابعة.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -764,6 +768,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>أو صِل مفتاح الأمان، واترك هذا الحقل فارغًا واختر نعم.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>حسابك ليس له كلمة مرور، لذا يكفي تحديد "نعم".</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>ليس لدى %1 كلمة مرور، لذا يكفي تحديد "نعم".</translation>
         </message>
     </context>
     <context>

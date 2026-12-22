@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Wild OS ওই পাসওয়ার্ড যাচাই করতে পারেনি, তাই এটি ভুল হিসেবে গোনা হয়নি। আবার চেষ্টা করুন।</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>এই অ্যাকাউন্টে এখন পাসওয়ার্ড আছে। এগিয়ে যেতে সেটি লিখুন।</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -760,6 +764,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>অথবা আপনার সিকিউরিটি কী লাগান, এটি খালি রেখে হ্যাঁ বেছে নিন।</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>আপনার অ্যাকাউন্টে পাসওয়ার্ড নেই, তাই শুধু হ্যাঁ বেছে নিলেই হবে।</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>%1-এর পাসওয়ার্ড নেই, তাই শুধু হ্যাঁ বেছে নিলেই হবে।</translation>
         </message>
     </context>
     <context>

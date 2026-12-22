@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Wild OS nemohol overiť toto heslo, takže sa nepočíta ako nesprávne. Skúste to znova.</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>Toto konto má teraz heslo. Pokračujte jeho zadaním.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -761,6 +765,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>Alebo zapojte bezpečnostný kľúč, nechajte toto pole prázdne a vyberte Áno.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>Vaše konto nemá heslo, takže stačí vybrať Áno.</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>%1 nemá heslo, takže stačí vybrať Áno.</translation>
         </message>
     </context>
     <context>

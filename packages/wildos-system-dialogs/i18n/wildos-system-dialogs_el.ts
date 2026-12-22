@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Το Wild OS δεν μπόρεσε να ελέγξει αυτόν τον κωδικό πρόσβασης, επομένως δεν μετρήθηκε ως λανθασμένος. Δοκιμάστε ξανά.</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>Αυτός ο λογαριασμός έχει πλέον κωδικό πρόσβασης. Πληκτρολογήστε τον για να συνεχίσετε.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -760,6 +764,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>Ή συνδέστε το κλειδί ασφαλείας σας, αφήστε αυτό το πεδίο κενό και επιλέξτε Ναι.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>Ο λογαριασμός σας δεν έχει κωδικό πρόσβασης, οπότε αρκεί να επιλέξετε Ναι.</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>Για %1 δεν υπάρχει κωδικός πρόσβασης, οπότε αρκεί να επιλέξετε Ναι.</translation>
         </message>
     </context>
     <context>

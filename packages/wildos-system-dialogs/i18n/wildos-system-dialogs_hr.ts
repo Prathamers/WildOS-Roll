@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Wild OS nije mogao provjeriti tu zaporku, pa se nije računala kao pogrešna. Pokušajte ponovno.</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>Ovaj račun sada ima zaporku. Upišite je za nastavak.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -761,6 +765,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>Ili priključite sigurnosni ključ, ostavite ovo prazno i odaberite Da.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>Vaš račun nema zaporku, pa je dovoljno odabrati Da.</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>%1 nema zaporku, pa je dovoljno odabrati Da.</translation>
         </message>
     </context>
     <context>

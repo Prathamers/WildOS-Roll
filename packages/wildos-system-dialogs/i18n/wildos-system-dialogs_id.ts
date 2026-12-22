@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Wild OS tidak dapat memeriksa kata sandi itu, jadi tidak dihitung sebagai salah. Coba lagi.</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>Akun ini kini memiliki kata sandi. Ketik untuk melanjutkan.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -759,6 +763,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>Atau colokkan kunci keamanan Anda, biarkan ini kosong, lalu pilih Ya.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>Akun Anda tidak memiliki kata sandi, jadi cukup pilih Ya.</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>%1 tidak memiliki kata sandi, jadi cukup pilih Ya.</translation>
         </message>
     </context>
     <context>

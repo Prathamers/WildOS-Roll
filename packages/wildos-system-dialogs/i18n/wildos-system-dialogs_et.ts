@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Wild OS ei saanud seda parooli kontrollida, seega seda ei loetud valeks. Proovi uuesti.</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>Sellel kontol on nüüd parool. Jätkamiseks sisestage see.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -760,6 +764,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>Või ühenda oma turvavõti, jäta see tühjaks ja vali Jah.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>Teie kontol pole parooli, seega piisab, kui valite Jah.</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>Kasutajal %1 pole parooli, seega piisab, kui valite Jah.</translation>
         </message>
     </context>
     <context>

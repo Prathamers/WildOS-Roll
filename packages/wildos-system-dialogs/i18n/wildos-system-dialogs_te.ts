@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Wild OS ఆ పాస్‌వర్డ్‌ను తనిఖీ చేయలేకపోయింది, కాబట్టి అది తప్పుగా లెక్కించబడలేదు. మళ్లీ ప్రయత్నించండి.</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>ఈ ఖాతాకు ఇప్పుడు పాస్‌వర్డ్ ఉంది. కొనసాగడానికి దాన్ని టైప్ చేయండి.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -760,6 +764,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>లేదా మీ సెక్యూరిటీ కీని ప్లగ్ ఇన్ చేసి, దీన్ని ఖాళీగా వదిలి అవును ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>మీ ఖాతాకు పాస్‌వర్డ్ లేదు, కాబట్టి అవును ఎంచుకుంటే సరిపోతుంది.</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>%1కు పాస్‌వర్డ్ లేదు, కాబట్టి అవును ఎంచుకుంటే సరిపోతుంది.</translation>
         </message>
     </context>
     <context>

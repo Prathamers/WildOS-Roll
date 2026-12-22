@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Wild OS nevarēja pārbaudīt šo paroli, tāpēc tā netika uzskatīta par nepareizu. Mēģiniet vēlreiz.</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>Šim kontam tagad ir parole. Ievadiet to, lai turpinātu.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -761,6 +765,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>Vai arī pievienojiet savu drošības atslēgu, atstājiet šo lauku tukšu un atlasiet Jā.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>Jūsu kontam nav paroles, tāpēc pietiek izvēlēties Jā.</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>Lietotājam %1 nav paroles, tāpēc pietiek izvēlēties Jā.</translation>
         </message>
     </context>
     <context>

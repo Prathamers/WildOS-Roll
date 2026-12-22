@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Wild OS 無法檢查該密碼，因此不會將其計為錯誤。請再試一次。</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>此帳戶現在有密碼了。請輸入密碼以繼續。</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -759,6 +763,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>或插入您的安全性金鑰，將此欄留空並選取「是」。</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>您的帳戶沒有密碼，因此只需選取「是」即可。</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>%1 沒有密碼，因此只需選取「是」即可。</translation>
         </message>
     </context>
     <context>

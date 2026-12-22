@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Wild OS ei voinut tarkistaa salasanaa, joten sitä ei laskettu vääräksi. Yritä uudelleen.</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>Tällä tilillä on nyt salasana. Jatka kirjoittamalla se.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -760,6 +764,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>Tai liitä suojausavaimesi, jätä tämä tyhjäksi ja valitse Kyllä.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>Tililläsi ei ole salasanaa, joten riittää, että valitset Kyllä.</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>Käyttäjällä %1 ei ole salasanaa, joten riittää, että valitset Kyllä.</translation>
         </message>
     </context>
     <context>

@@ -58,6 +58,14 @@
 // session succeeds first completes the request. The password session
 // answers that question with nothing, so it never shows. A phone that says
 // no only says so; the password still works.
+//
+// Accounts without a password (Settings > Accounts > Sign-in options): PAM
+// lets such an account through whatever it is given, so a session started
+// for one approves the request by itself. Nothing is started for the person
+// chosen, not even the phone's, until AccountsService has said they have a
+// password. For one who has none the prompt shows Yes and No and no box, and
+// Yes is what starts the session. When nobody can say, the box is there and
+// the session still waits for Yes.
 class Agent : public PolkitQt1::Agent::Listener
 {
     Q_OBJECT
@@ -84,6 +92,10 @@ class Agent : public PolkitQt1::Agent::Listener
     Q_PROPERTY(bool securityKey READ securityKey NOTIFY personChanged)
     // The chosen person has a PIN, which the prompt takes as well.
     Q_PROPERTY(bool pin READ pin NOTIFY personChanged)
+    // The chosen person has no password: Yes alone approves.
+    Q_PROPERTY(bool withoutPassword READ withoutPassword NOTIFY personChanged)
+    // Nobody can say whether they have one, so Yes works with an empty box.
+    Q_PROPERTY(bool passwordUnknown READ passwordUnknown NOTIFY personChanged)
     // A touch on the reader would approve the request now.
     Q_PROPERTY(bool listening READ listening NOTIFY stateChanged)
     Q_PROPERTY(bool busy READ busy NOTIFY stateChanged)
@@ -112,9 +124,11 @@ public:
     bool forSelf() const;
     QString error() const { return m_error; }
     QString info() const { return m_info; }
-    bool fingerprint() const { return m_fingerprint && forSelf(); }
+    bool fingerprint() const { return m_fingerprint && forSelf() && !withoutPassword(); }
     bool securityKey() const;
     bool pin() const;
+    bool withoutPassword() const { return m_password == Password::None; }
+    bool passwordUnknown() const { return m_password == Password::Unknown; }
     bool listening() const { return m_listening; }
     bool busy() const { return m_busy; }
     int waitSeconds() const { return m_waitSeconds; }
@@ -157,6 +171,7 @@ private:
     };
 
     void begin(const Request &request);
+    void checkPassword();
     void startSession();
     void dropSession();
     void startPhoneSession();
@@ -177,6 +192,8 @@ private:
     Request m_request;
     QList<Person> m_people;
     int m_person = 0;
+    enum class Password { Checking, Set, None, Unknown };
+    Password m_password = Password::Checking;
     QPointer<PolkitQt1::Agent::Session> m_session;
     QPointer<PolkitQt1::Agent::Session> m_phoneSession;
     bool m_phoneWaiting = false;

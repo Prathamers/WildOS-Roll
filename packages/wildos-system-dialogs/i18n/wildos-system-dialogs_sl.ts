@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Wild OS tega gesla ni mogel preveriti, zato ni štelo kot napačno. Poskusite znova.</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>Ta račun ima zdaj geslo. Vnesite ga za nadaljevanje.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -762,6 +766,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>Ali pa priključite varnostni ključ, pustite to prazno in izberite Da.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>Vaš račun nima gesla, zato je dovolj, da izberete Da.</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>%1 nima gesla, zato je dovolj, da izberete Da.</translation>
         </message>
     </context>
     <context>

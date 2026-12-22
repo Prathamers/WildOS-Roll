@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Wild OS에서 그 암호를 확인할 수 없어서 틀린 것으로 처리하지 않았습니다. 다시 시도하세요.</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>이제 이 계정에 암호가 있습니다. 계속하려면 입력하세요.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -759,6 +763,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>또는 보안 키를 꽂고 이 칸을 비워 둔 채 예를 선택하세요.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>계정에 암호가 없습니다. "예"를 선택하기만 하면 됩니다.</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>%1 계정에 암호가 없습니다. "예"를 선택하기만 하면 됩니다.</translation>
         </message>
     </context>
     <context>

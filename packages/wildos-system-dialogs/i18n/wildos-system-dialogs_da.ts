@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Wild OS kunne ikke kontrollere den adgangskode, så den blev ikke talt som forkert. Prøv igen.</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>Denne konto har nu en adgangskode. Skriv den for at fortsætte.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -760,6 +764,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>Eller sæt din sikkerhedsnøgle i, lad feltet være tomt, og vælg Ja.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>Din konto har ingen adgangskode, så du skal blot vælge Ja.</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>%1 har ingen adgangskode, så du skal blot vælge Ja.</translation>
         </message>
     </context>
     <context>

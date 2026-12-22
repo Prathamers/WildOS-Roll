@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Wild OS उस पासवर्ड की जाँच नहीं कर सका, इसलिए उसे गलत नहीं गिना गया। फिर कोशिश करें।</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>इस खाते में अब पासवर्ड है। आगे बढ़ने के लिए उसे लिखें।</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -760,6 +764,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>या अपनी सिक्योरिटी की प्लग इन करें, इसे खाली छोड़ें और हाँ चुनें।</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>आपके खाते में पासवर्ड नहीं है, इसलिए बस हाँ चुनना काफ़ी है।</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>%1 का पासवर्ड नहीं है, इसलिए बस हाँ चुनना काफ़ी है।</translation>
         </message>
     </context>
     <context>

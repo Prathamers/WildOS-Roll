@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Wild OS không thể kiểm tra mật khẩu đó, nên mật khẩu không bị tính là sai. Hãy thử lại.</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>Tài khoản này hiện đã có mật khẩu. Nhập mật khẩu để tiếp tục.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -759,6 +763,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>Hoặc cắm khóa bảo mật, để trống ô này và chọn Có.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>Tài khoản của bạn không có mật khẩu nên chỉ cần chọn Có.</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>%1 không có mật khẩu nên chỉ cần chọn Có.</translation>
         </message>
     </context>
     <context>

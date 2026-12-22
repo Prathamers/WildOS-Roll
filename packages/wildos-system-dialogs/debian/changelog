@@ -1,3 +1,11 @@
+wildos-system-dialogs (0.1.55) trixie; urgency=medium
+
+  * An administrator without a password gets the same prompt with Yes
+    and No and no password box. Nothing is approved until Yes is
+    selected, and the keyboard starts on No.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 15:00:00 +0000
+
 wildos-system-dialogs (0.1.54) trixie; urgency=medium
 
   * Password prompts say what they are for in your language.

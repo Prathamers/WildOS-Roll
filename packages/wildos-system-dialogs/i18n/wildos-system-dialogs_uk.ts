@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Wild OS не вдалося перевірити цей пароль, тому його не зараховано як неправильний. Повторіть спробу.</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>Тепер цей обліковий запис має пароль. Введіть його, щоб продовжити.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -761,6 +765,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>Або підключіть ключ безпеки, залиште це поле порожнім і виберіть «Так».</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>Ваш обліковий запис не має пароля, тому достатньо вибрати «Так».</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>%1 не має пароля, тому достатньо вибрати «Так».</translation>
         </message>
     </context>
     <context>

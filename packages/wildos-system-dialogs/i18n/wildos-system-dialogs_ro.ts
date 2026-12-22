@@ -107,6 +107,10 @@
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
             <translation>Wild OS nu a putut verifica această parolă, deci nu a fost considerată greșită. Încercați din nou.</translation>
         </message>
+        <message>
+            <source>This account has a password now. Type it to go on.</source>
+            <translation>Acest cont are acum o parolă. Tastați-o pentru a continua.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -761,6 +765,14 @@
         <message>
             <source>Or plug in your security key, leave this empty and select Yes.</source>
             <translation>Sau conectați cheia de securitate, lăsați acest câmp gol și selectați Da.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so selecting Yes is all it takes.</source>
+            <translation>Contul dvs. nu are parolă, așa că este suficient să selectați Da.</translation>
+        </message>
+        <message>
+            <source>%1 has no password, so selecting Yes is all it takes.</source>
+            <translation>%1 nu are parolă, așa că este suficient să selectați Da.</translation>
         </message>
     </context>
     <context>
