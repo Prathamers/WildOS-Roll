@@ -926,6 +926,48 @@ COPYRIGHT
     fi
     cp "$cached"/*.deb "$WORK/repo/"
 )
+# Flatpak with the patch from build/patches/flatpak: apps that start at
+# sign-in no longer fail when other programs rename files at that moment
+# (#444). Flatpak's fixes are mostly security ones, so wildos.pref lets a
+# newer Debian version replace this one until the next build has it patched.
+(
+    cd "$WORK"
+    version=$(apt-cache policy flatpak | sed -n 's/^  Candidate: //p')
+    if [ -z "$version" ] || [ "$version" = "(none)" ]; then
+        apt-get update -qq
+        version=$(apt-cache policy flatpak | sed -n 's/^  Candidate: //p')
+    fi
+    stamp=$(cat "$SRC"/build/patches/flatpak/*.patch | sha256sum | cut -c1-12)
+    cached="$REBUILDS/flatpak/$version$(wildos_suffix flatpak)-$stamp"
+    if [ ! -d "$cached" ]; then
+        log "Building patched Flatpak $version"
+        printf 'deb-src http://deb.debian.org/debian %s main\ndeb-src http://deb.debian.org/debian-security %s-security main\n' "$SUITE" "$SUITE" > /etc/apt/sources.list.d/wildos-src.list
+        apt-get update -qq
+        DEBIAN_FRONTEND=noninteractive apt-get build-dep -y -qq -P nocheck,nodoc,noinsttest --only-source "flatpak=$version" >/dev/null
+        rm -rf flatpak-src && mkdir flatpak-src && cd flatpak-src
+        apt-get source -qq --only-source "flatpak=$version" >/dev/null
+        cd flatpak-*/
+        mkdir -p debian/patches
+        for patch in "$SRC"/build/patches/flatpak/*.patch; do
+            cp "$patch" debian/patches/
+            basename "$patch" >> debian/patches/series
+        done
+        {
+            printf 'flatpak (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix flatpak)" "$SUITE"
+            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/flatpak" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            cat debian/changelog
+        } > debian/changelog.new
+        mv debian/changelog.new debian/changelog
+        DEB_BUILD_PROFILES="nocheck nodoc noinsttest" DEB_BUILD_OPTIONS="nocheck nodoc parallel=$BUILD_THREADS" dpkg-buildpackage -us -uc -B >/dev/null
+        fill="$cached.part.$BASHPID"
+        rm -rf "$fill" && mkdir -p "$fill"
+        cp ../flatpak_*+wildos[0-9]*_*.deb ../libflatpak0_*+wildos[0-9]*_*.deb ../gir1.2-flatpak-1.0_*+wildos[0-9]*_*.deb "$fill/"
+        cd "$WORK" && rm -rf flatpak-src
+        mv -T "$fill" "$cached" 2>/dev/null || rm -rf "$fill"
+    fi
+    cp "$cached"/*.deb "$WORK/repo/"
+)
 # FreeRDP, which Windows mode's own client (wildos-rdp) is built on, from
 # trixie-backports with the patches from build/patches/freerdp3: the shared
 # drive (Z:) hides Linux-only files from Windows and refuses the named

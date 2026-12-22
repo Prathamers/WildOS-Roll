@@ -7,3 +7,11 @@
 Package: *
 Pin: origin deb.wildos.io
 Pin-Priority: 1001
+
+# Flatpak keeps apps apart from the PC and its fixes are mostly security
+# ones, so there the newest version wins: Wild OS's over the same Debian
+# version, and Debian's next one over Wild OS's. What Wild OS changed (#444)
+# can wait for its next build.
+Package: flatpak libflatpak0 gir1.2-flatpak-1.0
+Pin: origin deb.wildos.io
+Pin-Priority: 500
