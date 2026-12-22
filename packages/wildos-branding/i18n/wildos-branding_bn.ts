@@ -2186,6 +2186,10 @@
             <source>Open</source>
             <translation>খুলুন</translation>
         </message>
+        <message>
+            <source>Minimise</source>
+            <translation>ছোট করুন</translation>
+        </message>
     </context>
     <context>
         <name>NotificationsCard</name>

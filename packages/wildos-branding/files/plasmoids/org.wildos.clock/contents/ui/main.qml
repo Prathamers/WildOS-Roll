@@ -7,6 +7,7 @@ import org.kde.plasma.plasma5support as P5Support
 import org.kde.notificationmanager as NotificationManager
 import org.kde.taskmanager as TaskManager
 import org.wildos.shell as WildOS
+import org.wildos.overlays
 import WildOS.UI as UI
 import "Formats.js" as Formats
 
@@ -222,6 +223,11 @@ PlasmoidItem {
         const entry = desktopEntry.replace(/\.desktop$/, "");
         for (let row = 0; row < appWindows.count; row++) {
             const index = appWindows.index(row, 0);
+            // A minimised copy (CopyWindows) goes by the app's name but is
+            // not the app.
+            if (appWindows.data(index, TaskManager.AbstractTasksModel.AppPid) === ShellWindow.pid) {
+                continue;
+            }
             const appId = String(appWindows.data(index, TaskManager.AbstractTasksModel.AppId) || "").replace(/\.desktop$/, "");
             if (appId.toLowerCase() === entry.toLowerCase()) {
                 appWindows.requestActivate(index);

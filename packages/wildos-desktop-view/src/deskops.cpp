@@ -498,11 +498,21 @@ void DeskOps::answer(const QString &choice, bool applyToAll)
     reply(choice, applyToAll);
 }
 
-void DeskOps::watchJob(KJob *job, const QString &verb)
+// The desktop's copies count as Files', as Explorer's do: their progress goes
+// on its taskbar button, and Plasma has none. The tracker reads the name as it
+// takes the job, so the jobs are made with HideProgressInfo, which leaves
+// handing them over to this.
+static void showProgress(KJob *job)
 {
+    job->setProperty("desktopFileName", QStringLiteral("org.wildos.files"));
     if (auto tracker = KIO::getJobTracker()) {
         tracker->registerJob(job);
     }
+}
+
+void DeskOps::watchJob(KJob *job, const QString &verb)
+{
+    showProgress(job);
     connect(job, &KJob::result, this, [this, job, verb] {
         if (!job->error() || job->error() == KIO::ERR_USER_CANCELED || job->error() == KJob::KilledJobError) {
             return;
@@ -983,7 +993,7 @@ void DeskOps::transfer(const QList<QUrl> &urls, const QUrl &folder, bool move)
     if (urls.isEmpty()) {
         return;
     }
-    KIO::CopyJob *job = move ? KIO::move(urls, folder) : KIO::copy(urls, folder);
+    KIO::CopyJob *job = move ? KIO::move(urls, folder, KIO::HideProgressInfo) : KIO::copy(urls, folder, KIO::HideProgressInfo);
     job->setUiDelegate(delegate());
     bool sameFolder = !move;
     for (const QUrl &url : urls) {
@@ -1039,14 +1049,12 @@ void DeskOps::bin(const QList<QUrl> &urls, bool undoable)
         (url.isLocalFile() ? local : other).append(url);
     }
     if (!local.isEmpty()) {
-        auto job = KIO::trash(local);
+        auto job = KIO::trash(local, KIO::HideProgressInfo);
         job->setUiDelegate(delegate());
         if (!undoable) {
             watchUndo(job);
         }
-        if (auto tracker = KIO::getJobTracker()) {
-            tracker->registerJob(job);
-        }
+        showProgress(job);
         // The job says where in the Recycle Bin each item went, which is
         // what putting it back needs.
         auto binned = std::make_shared<QList<std::pair<QUrl, QUrl>>>();
@@ -1072,7 +1080,7 @@ void DeskOps::bin(const QList<QUrl> &urls, bool undoable)
             prompt[QStringLiteral("primary")] = QCoreApplication::translate("DeskOps", "Delete for good");
             ask(prompt, [this, local](const QString &choice, bool) {
                 if (choice == QStringLiteral("primary")) {
-                    auto del = KIO::del(local);
+                    auto del = KIO::del(local, KIO::HideProgressInfo);
                     watchJob(del, QCoreApplication::translate("DeskOps", "delete files"));
                 }
             });
@@ -1096,7 +1104,7 @@ void DeskOps::deleteForGood(const QList<QUrl> &urls)
     ask(prompt, [this, urls](const QString &choice, bool) {
         if (choice == QStringLiteral("primary")) {
             clearUndo();
-            auto job = KIO::del(urls);
+            auto job = KIO::del(urls, KIO::HideProgressInfo);
             watchJob(job, QCoreApplication::translate("DeskOps", "delete files"));
         }
     });

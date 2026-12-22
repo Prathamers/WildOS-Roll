@@ -2185,6 +2185,10 @@
             <source>Open</source>
             <translation>열기</translation>
         </message>
+        <message>
+            <source>Minimise</source>
+            <translation>최소화</translation>
+        </message>
     </context>
     <context>
         <name>NotificationsCard</name>

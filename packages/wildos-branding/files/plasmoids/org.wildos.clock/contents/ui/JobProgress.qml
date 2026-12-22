@@ -3,17 +3,20 @@ pragma ComponentBehavior: Bound
 import QtCore
 import QtQuick
 import QtQuick.Layouts
+import org.kde.plasma.plasmoid
 import org.kde.notificationmanager as NotificationManager
 import WildOS.UI as UI
 
 // A copy, move or download in progress, as DialogCopy.dc (8.2) draws it:
 // "Copying 214 items", where from and where to, "64% complete" with the time
-// left, a live speed graph under the part already done, the speed and the
-// items left, the file being copied now, then Fewer details, Pause and
-// Cancel. Every KIO app reports its jobs here (Files, Dolphin, the desktop,
+// left, a bar, then More details, Pause and Cancel. More details swaps the
+// bar for a live speed graph and adds the full path, the speed, the items
+// left and the file being copied now; the choice is kept for the next copy.
+// Every KIO app reports its jobs here (Files, Dolphin, the desktop,
 // downloads in KDE apps), so this is the one copy window of Wild OS. In a
-// pop-up it has a title bar; the notification's cross over it hides the
-// pop-up while the copy carries on in the notification list.
+// pop-up it has a title bar, with the notification's Minimise and cross
+// over it; the cross hides the pop-up while the copy carries on in the
+// notification list.
 ColumnLayout {
     id: job
 
@@ -64,7 +67,11 @@ ColumnLayout {
     readonly property int totalItems: details ? Math.max(details.totalFiles, details.totalItems) : 0
     readonly property int processedItems: details ? Math.max(details.processedFiles, details.processedItems) : 0
     readonly property string home: StandardPaths.writableLocation(StandardPaths.HomeLocation).toString().replace(/^file:\/\//, "")
-    property bool expanded: true
+    property bool expanded: false
+    // Room for the buttons over the title bar.
+    property int titleRoom: 28
+    // The narrowest this can be with its buttons' words whole.
+    readonly property real leastWidth: detailsLink.implicitWidth + buttons.implicitWidth + 10
     // The folder the copy started in: the source of the first file, kept
     // while later files come from folders inside it.
     property string fromFolder: ""
@@ -101,6 +108,35 @@ ColumnLayout {
     }
 
     signal killRequested()
+
+    // What the graph and the bar have gathered, for the same copy drawn
+    // again in another window.
+    function snapshot(): var {
+        return { expanded, fromFolder, samples, progress, points, speedSum, speedCount, bytesPerFile, bytesSeen };
+    }
+
+    function restore(was: var): void {
+        for (const key in was) {
+            job[key] = was[key];
+        }
+    }
+
+    // Only the folders' own names go in the small window, as on Windows, and
+    // a long one loses its middle so the other still shows.
+    function shortened(name: string): string {
+        const letters = Array.from(name);
+        return letters.length > 32 ? letters.slice(0, 20).join("") + "…" + letters.slice(-10).join("") : name;
+    }
+
+    // Where from and where to, with the folders in bold when marked up.
+    function route(from: string, to: string, marked: bool): string {
+        const name = text => marked ? text.replace(/&/g, "&amp;").replace(/</g, "&lt;") : text;
+        const sentence = fromFolder.length > 0 && toFolder.length > 0 ? qsTr("From <b>%1</b> to <b>%2</b>")
+            : fromFolder.length > 0 ? qsTr("From <b>%1</b>")
+            : toFolder.length > 0 ? qsTr("to <b>%1</b>").replace("%1", "%2") : "";
+        const frame = marked ? sentence : sentence.replace(/<\/?b>/g, "");
+        return frame.replace(/%([12])/g, (all, which) => name(which === "1" ? from : to));
+    }
 
     function stops(): var {
         return [pauseButton, cancelButton].filter(b => b.visible);
@@ -218,6 +254,7 @@ ColumnLayout {
         }
     }
     Component.onCompleted: {
+        expanded = Plasmoid.configuration.copyDetails === true;
         if (details && details.descriptionValue1) {
             fromFolder = folderOf(details.descriptionValue1);
         }
@@ -246,7 +283,7 @@ ColumnLayout {
     RowLayout {
         Layout.fillWidth: true
         Layout.preferredHeight: 28
-        Layout.bottomMargin: 12
+        Layout.bottomMargin: job.expanded ? 12 : 2
         visible: job.toast
         spacing: 10
 
@@ -258,8 +295,7 @@ ColumnLayout {
 
         UI.Label {
             Layout.fillWidth: true
-            // Room for the notification's own cross, which hides the pop-up.
-            Layout.rightMargin: 28
+            Layout.rightMargin: job.titleRoom
             text: job.heading
             font.weight: UI.Style.weightMedium
         }
@@ -276,32 +312,31 @@ ColumnLayout {
         Layout.fillWidth: true
         Layout.topMargin: job.toast ? 0 : 6
         visible: job.fromFolder.length > 0 || job.toFolder.length > 0
-        text: job.fromFolder.length > 0 && job.toFolder.length > 0
-            ? qsTr("From <b>%1</b> to <b>%2</b>").arg(job.friendly(job.fromFolder)).arg(job.lastName(job.toFolder))
-            : job.fromFolder.length > 0 ? qsTr("From <b>%1</b>").arg(job.friendly(job.fromFolder))
-            : job.toFolder.length > 0 ? qsTr("to <b>%1</b>").arg(job.lastName(job.toFolder)) : ""
+        text: job.expanded ? job.route(job.friendly(job.fromFolder), job.lastName(job.toFolder), true)
+            : job.route(job.shortened(job.lastName(job.fromFolder)), job.shortened(job.lastName(job.toFolder)), true)
+        tipText: job.route(job.friendly(job.fromFolder), job.friendly(job.toFolder), false)
         textFormat: Text.StyledText
         wrapMode: Text.Wrap
-        elide: Text.ElideNone
-        lineHeight: 1.5
+        maximumLineCount: job.expanded ? 4 : 2
+        elide: Text.ElideRight
+        lineHeight: job.expanded ? 1.5 : 1.2
     }
 
     RowLayout {
         Layout.fillWidth: true
-        Layout.topMargin: 12
+        Layout.topMargin: job.expanded ? 12 : 8
+        spacing: 12
 
         UI.Label {
             text: job.suspended ? qsTr("Paused at %1%").arg(Math.round(job.progress)) : qsTr("%1% complete").arg(Math.round(job.progress))
-            size: job.toast ? 22 : 18
+            size: !job.expanded ? 15 : job.toast ? 22 : 18
             font.weight: UI.Style.weightSemiBold
         }
 
-        Item {
-            Layout.fillWidth: true
-        }
-
         UI.Label {
+            Layout.fillWidth: true
             Layout.alignment: Qt.AlignBaseline
+            horizontalAlignment: Text.AlignRight
             text: job.timeLeft()
             size: 12
             color: UI.Style.inkMuted
@@ -312,7 +347,7 @@ ColumnLayout {
         id: graph
         Layout.fillWidth: true
         Layout.preferredHeight: job.expanded ? 64 : 6
-        Layout.topMargin: 12
+        Layout.topMargin: job.expanded ? 12 : 8
         radius: job.expanded ? 6 : 3
         color: UI.Style.tone(0.04)
         clip: true
@@ -380,23 +415,27 @@ ColumnLayout {
         }
     }
 
-    RowLayout {
+    // One under the other where the notification list is too narrow for both.
+    GridLayout {
         Layout.fillWidth: true
         Layout.topMargin: 12
+        columns: job.width >= speedLabel.implicitWidth + leftLabel.implicitWidth + 16 ? 2 : 1
+        columnSpacing: 16
+        rowSpacing: 4
         visible: job.expanded && (job.speed > 0 || job.totalItems > 0)
 
         UI.Label {
+            id: speedLabel
             visible: job.speed > 0 && !job.suspended
             text: qsTr("Speed: %1/s").arg(job.size(job.speed))
             size: 12
             color: UI.Style.inkStatus
         }
 
-        Item {
-            Layout.fillWidth: true
-        }
-
         UI.Label {
+            id: leftLabel
+            Layout.fillWidth: true
+            horizontalAlignment: parent.columns === 2 ? Text.AlignRight : Text.AlignLeft
             visible: job.totalItems > 0
             text: job.bytesKnown
                 ? qsTr("Items left: %1 (%2)").arg(Math.max(0, job.totalItems - job.processedItems).toLocaleString(Qt.locale(UI.RegionFormat.numeric), "f", 0))
@@ -420,38 +459,50 @@ ColumnLayout {
         Layout.fillWidth: true
         Layout.preferredHeight: 1
         Layout.topMargin: 18
-        visible: job.toast
+        visible: job.toast && job.expanded
         color: UI.Style.divider
     }
 
-    RowLayout {
+    GridLayout {
         Layout.fillWidth: true
-        Layout.topMargin: job.toast ? 10 : 12
-        spacing: 10
+        Layout.topMargin: job.toast && job.expanded ? 10 : 12
+        columns: job.width >= job.leastWidth ? 2 : 1
+        columnSpacing: 10
+        rowSpacing: 6
 
         UI.LinkButton {
+            id: detailsLink
             text: job.expanded ? qsTr("Fewer details") : qsTr("More details")
-            onClicked: job.expanded = !job.expanded
+            onClicked: {
+                job.expanded = !job.expanded;
+                Plasmoid.configuration.copyDetails = job.expanded;
+            }
         }
 
-        Item {
+        RowLayout {
+            id: buttons
             Layout.fillWidth: true
-        }
+            spacing: 10
 
-        UI.Button {
-            id: pauseButton
-            visible: !!job.n?.suspendable && !!job.details
-            size: job.toast ? "medium" : "small"
-            text: job.suspended ? qsTr("Resume") : qsTr("Pause")
-            onClicked: job.suspended ? job.details.resume() : job.details.suspend()
-        }
+            Item {
+                Layout.fillWidth: true
+            }
 
-        UI.Button {
-            id: cancelButton
-            visible: !!job.n?.killable
-            size: job.toast ? "medium" : "small"
-            text: qsTr("Cancel")
-            onClicked: job.killRequested()
+            UI.Button {
+                id: pauseButton
+                visible: !!job.n?.suspendable && !!job.details
+                size: job.toast && job.expanded ? "medium" : "small"
+                text: job.suspended ? qsTr("Resume") : qsTr("Pause")
+                onClicked: job.suspended ? job.details.resume() : job.details.suspend()
+            }
+
+            UI.Button {
+                id: cancelButton
+                visible: !!job.n?.killable
+                size: job.toast && job.expanded ? "medium" : "small"
+                text: qsTr("Cancel")
+                onClicked: job.killRequested()
+            }
         }
     }
 }

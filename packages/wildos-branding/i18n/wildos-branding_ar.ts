@@ -2190,6 +2190,10 @@
             <source>Open</source>
             <translation>فتح</translation>
         </message>
+        <message>
+            <source>Minimise</source>
+            <translation>تصغير</translation>
+        </message>
     </context>
     <context>
         <name>NotificationsCard</name>

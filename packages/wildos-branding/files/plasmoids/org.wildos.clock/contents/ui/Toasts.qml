@@ -161,6 +161,11 @@ Item {
         }
     }
 
+    CopyWindows {
+        id: copies
+        screenInfo: toasts.screenInfo
+    }
+
     Instantiator {
         id: windows
         model: popups
@@ -201,8 +206,10 @@ Item {
             }
 
             screen: toasts.screenInfo
-            // DialogCopy.dc draws the copy window 520 wide.
-            width: content.runningJob ? 520 : 380
+            // DialogCopy.dc draws the copy window 520 wide; with fewer
+            // details it is little more than a toast. Longer words on its
+            // buttons widen it.
+            width: content.runningJob ? Math.max(content.jobExpanded ? 520 : 400, content.leastWidth + 32) : 380
             height: content.implicitHeight + 28
             color: "transparent"
             flags: Qt.FramelessWindowHint | Qt.WindowStaysOnTopHint | Qt.WindowDoesNotAcceptFocus
@@ -345,6 +352,7 @@ Item {
                     onActionInvoked: name => toasts.clock.invokeAction(popups, popups.index(toast.index, 0), name, !!toast.model.resident)
                     onCloseRequested: toasts.clock.closeNotification(popups, popups.index(toast.index, 0))
                     onKillJobRequested: popups.killJob(popups.index(toast.index, 0))
+                    onMinimiseRequested: copies.minimise(toast.model, content.jobSnapshot())
                     onLinkActivated: link => {
                         Qt.openUrlExternally(link);
                         toasts.clock.closeNotification(popups, popups.index(toast.index, 0));

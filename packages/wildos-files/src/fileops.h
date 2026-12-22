@@ -102,6 +102,9 @@ public:
     QVariantMap prompt() const { return m_prompts.isEmpty() ? QVariantMap() : m_prompts.constFirst(); }
     QObject *activeWindow() const { return m_activeWindow; }
     void setActiveWindow(QObject *window);
+    // For a question in that window: minimised or behind others nobody would
+    // see it, and the copy would wait for ever.
+    Q_INVOKABLE void callAttention();
     bool canUndo() const { return !m_undo.isEmpty(); }
     // "Undo move", "Undo delete": names the last thing done, as on Windows.
     QString undoText() const;

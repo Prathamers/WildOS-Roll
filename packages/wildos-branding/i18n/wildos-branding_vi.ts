@@ -2185,6 +2185,10 @@
             <source>Open</source>
             <translation>Mở</translation>
         </message>
+        <message>
+            <source>Minimise</source>
+            <translation>Thu nhỏ</translation>
+        </message>
     </context>
     <context>
         <name>NotificationsCard</name>

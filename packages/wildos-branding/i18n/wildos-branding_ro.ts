@@ -2187,6 +2187,10 @@
             <source>Open</source>
             <translation>Deschide</translation>
         </message>
+        <message>
+            <source>Minimise</source>
+            <translation>Minimizare</translation>
+        </message>
     </context>
     <context>
         <name>NotificationsCard</name>

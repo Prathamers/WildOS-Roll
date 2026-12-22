@@ -2185,6 +2185,10 @@
             <source>Open</source>
             <translation>Megnyitás</translation>
         </message>
+        <message>
+            <source>Minimise</source>
+            <translation>Kis méret</translation>
+        </message>
     </context>
     <context>
         <name>NotificationsCard</name>

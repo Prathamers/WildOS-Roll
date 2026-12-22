@@ -2188,6 +2188,10 @@
             <source>Open</source>
             <translation>Odpri</translation>
         </message>
+        <message>
+            <source>Minimise</source>
+            <translation>Minimiraj</translation>
+        </message>
     </context>
     <context>
         <name>NotificationsCard</name>

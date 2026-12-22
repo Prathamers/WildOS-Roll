@@ -1,3 +1,13 @@
+wildos-branding (0.1.276) trixie; urgency=medium
+
+  * The copy window is small, as Windows 11's is with fewer details. More
+    details opens the speed graph and the rest, and the choice is kept.
+  * A copy can be minimised. It goes under its app's taskbar button, which
+    shows how far along it is, and a click brings it back.
+  * A copy fits the notification list in every language.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 18:00:00 +0000
+
 wildos-branding (0.1.275) trixie; urgency=medium
 
   * The sign-in screen has just a Sign in button for an account without

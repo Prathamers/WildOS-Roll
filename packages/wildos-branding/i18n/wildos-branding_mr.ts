@@ -2186,6 +2186,10 @@
             <source>Open</source>
             <translation>उघडा</translation>
         </message>
+        <message>
+            <source>Minimise</source>
+            <translation>लहान करा</translation>
+        </message>
     </context>
     <context>
         <name>NotificationsCard</name>

@@ -2185,6 +2185,10 @@
             <source>Open</source>
             <translation>Buka</translation>
         </message>
+        <message>
+            <source>Minimise</source>
+            <translation>Minimumkan</translation>
+        </message>
     </context>
     <context>
         <name>NotificationsCard</name>

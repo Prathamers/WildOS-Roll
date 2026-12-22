@@ -16,7 +16,7 @@ Depends:
  wildos-shell (>= 0.1.115),
 # camera-mic and shutdown-guard, which its services and the lights run.
  wildos-helpers (>= 0.1.0),
- wildos-overlays (>= 0.1.22),
+ wildos-overlays (>= 0.1.25),
  wildos-desktop-view,
 # The clock's calendar lists the day's events with its events reader.
  wildos-edgewidgets (>= 0.1.22),

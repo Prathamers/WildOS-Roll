@@ -27,6 +27,11 @@ Item {
         if (!window || window.deleted) {
             return false;
         }
+        // A minimised file copy goes under its app's name but is
+        // plasmashell's.
+        if (window.resourceName === "plasmashell") {
+            return false;
+        }
         if (window.splash) {
             return true;
         }

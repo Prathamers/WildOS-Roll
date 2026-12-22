@@ -2186,6 +2186,10 @@
             <source>Open</source>
             <translation>Отваряне</translation>
         </message>
+        <message>
+            <source>Minimise</source>
+            <translation>Минимизиране</translation>
+        </message>
     </context>
     <context>
         <name>NotificationsCard</name>

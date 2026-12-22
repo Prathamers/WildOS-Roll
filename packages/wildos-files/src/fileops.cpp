@@ -415,6 +415,18 @@ void FileOps::setActiveWindow(QObject *window)
     }
 }
 
+void FileOps::callAttention()
+{
+    auto window = qobject_cast<QWindow *>(m_activeWindow);
+    if (!window || window->isActive()) {
+        return;
+    }
+    // KWin doesn't let a window in the background come forward by itself; it
+    // marks the taskbar button instead. QWindow::requestActivate sends nothing
+    // while another app has the keyboard.
+    KWindowSystem::activateWindow(window);
+}
+
 void FileOps::ask(const QVariantMap &prompt, std::function<void(const QString &, bool)> reply)
 {
     m_prompts.append(prompt);

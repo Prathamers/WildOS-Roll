@@ -2186,6 +2186,10 @@
             <source>Open</source>
             <translation>తెరువు</translation>
         </message>
+        <message>
+            <source>Minimise</source>
+            <translation>కుదించు</translation>
+        </message>
     </context>
     <context>
         <name>NotificationsCard</name>

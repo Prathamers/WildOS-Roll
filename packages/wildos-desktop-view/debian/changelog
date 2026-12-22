@@ -1,3 +1,10 @@
+wildos-desktop-view (0.1.42) trixie; urgency=medium
+
+  * Copies started on the desktop show their progress on the Files taskbar
+    button.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 18:00:00 +0000
+
 wildos-desktop-view (0.1.41) trixie; urgency=medium
 
   * Ctrl+Z and Undo on the desktop take back new folders, files and

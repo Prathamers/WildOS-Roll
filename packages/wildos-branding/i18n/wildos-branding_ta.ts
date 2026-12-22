@@ -2186,6 +2186,10 @@
             <source>Open</source>
             <translation>திற</translation>
         </message>
+        <message>
+            <source>Minimise</source>
+            <translation>சிறிதாக்கு</translation>
+        </message>
     </context>
     <context>
         <name>NotificationsCard</name>

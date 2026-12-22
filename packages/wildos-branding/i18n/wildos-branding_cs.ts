@@ -2187,6 +2187,10 @@
             <source>Open</source>
             <translation>Otevřít</translation>
         </message>
+        <message>
+            <source>Minimise</source>
+            <translation>Minimalizovat</translation>
+        </message>
     </context>
     <context>
         <name>NotificationsCard</name>

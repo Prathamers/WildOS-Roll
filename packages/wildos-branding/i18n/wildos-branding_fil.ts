@@ -2186,6 +2186,10 @@
             <source>Open</source>
             <translation>Buksan</translation>
         </message>
+        <message>
+            <source>Minimise</source>
+            <translation>I-minimize</translation>
+        </message>
     </context>
     <context>
         <name>NotificationsCard</name>

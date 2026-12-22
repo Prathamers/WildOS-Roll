@@ -2185,6 +2185,10 @@
             <source>Open</source>
             <translation>Aç</translation>
         </message>
+        <message>
+            <source>Minimise</source>
+            <translation>Simge durumuna küçült</translation>
+        </message>
     </context>
     <context>
         <name>NotificationsCard</name>

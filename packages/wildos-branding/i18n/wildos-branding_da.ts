@@ -2186,6 +2186,10 @@
             <source>Open</source>
             <translation>Åbn</translation>
         </message>
+        <message>
+            <source>Minimise</source>
+            <translation>Minimér</translation>
+        </message>
     </context>
     <context>
         <name>NotificationsCard</name>

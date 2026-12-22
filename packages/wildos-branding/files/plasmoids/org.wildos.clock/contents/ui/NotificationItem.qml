@@ -51,7 +51,7 @@ CardButton {
     readonly property bool canClose: runningJob ? toast : n?.closable !== false
     // The keyboard is on this notification or one of its buttons.
     readonly property bool keyboardInside: Nav.keyboard && Nav.current !== null
-        && (Nav.current === item || Nav.current === closeButton || Nav.current === cancelJob
+        && (Nav.current === item || Nav.current === closeButton || Nav.current === minimiseButton || Nav.current === cancelJob
             || Nav.current === expandButton || Nav.current.parent === actionsGrid)
     readonly property var iconSource: n?.image || n?.iconName || n?.applicationIconName || ""
     // A notification about one picture (Capture's "Screenshot copied")
@@ -69,6 +69,22 @@ CardButton {
         const summary = String(n?.summary || "").trim();
         return summary.length > 0 ? summary : appName;
     }
+    // A copy still going: its heading, the narrowest it can be, and what it
+    // has gathered so far, to carry over to its own window.
+    readonly property string jobHeading: jobProgress.item?.heading ?? ""
+    readonly property real leastWidth: jobProgress.item?.leastWidth ?? 0
+    readonly property bool jobExpanded: jobProgress.item?.expanded ?? false
+
+    function jobSnapshot(): var {
+        return jobProgress.item ? jobProgress.item.snapshot() : ({});
+    }
+
+    function restoreJob(was: var): void {
+        if (jobProgress.item) {
+            jobProgress.item.restore(was);
+        }
+    }
+
     // The whole body instead of its first few lines.
     property bool expanded: false
 
@@ -76,7 +92,7 @@ CardButton {
     function stops(): var {
         if (runningJob) {
             const stops = jobProgress.item ? jobProgress.item.stops() : [];
-            return canClose ? stops.concat([closeButton]) : stops;
+            return canClose ? stops.concat([minimiseButton, closeButton]) : stops;
         }
         const list = [];
         if (opensSomething) {
@@ -107,6 +123,9 @@ CardButton {
     signal actionInvoked(string name)
     signal closeRequested()
     signal killJobRequested()
+    signal minimiseRequested()
+    // The cross on a copy still going.
+    signal hideRequested()
     signal linkActivated(string link)
     // A right click, or the Menu key, at this point on the item.
     signal menuRequested(real x, real y)
@@ -164,16 +183,18 @@ CardButton {
     function close(): void {
         if (runningJob) {
             n.dismissed = true;
+            hideRequested();
         } else {
             closeRequested();
         }
     }
 
     // On the card's first line, in its top right corner, while the pointer
-    // or the keyboard is on the card. A copy's pop-up has it in its title bar.
+    // or the keyboard is on the card. A copy's pop-up has it in its title
+    // bar, always there, beside Minimise.
     CardButton {
         id: closeButton
-        visible: item.canClose && (hover.hovered || item.cardHovered || item.keyboardInside)
+        visible: item.canClose && (item.runningJob || hover.hovered || item.cardHovered || item.keyboardInside)
         x: item.width - width - (item.toast ? 0 : 14)
         y: item.toast ? (item.runningJob ? 6 : 0) : 15
         z: 1
@@ -197,9 +218,42 @@ CardButton {
         // A finger-sized target around the small cross.
         MouseArea {
             anchors.centerIn: parent
-            width: 44
+            width: item.runningJob ? 32 : 44
             height: 44
             onClicked: item.close()
+        }
+    }
+
+    CardButton {
+        id: minimiseButton
+        visible: item.runningJob && item.toast
+        x: closeButton.x - width - 12
+        y: closeButton.y
+        z: 1
+        width: 20
+        height: 16
+        fillWidth: 22
+        fillHeight: 22
+        radius: 6
+        accessibleName: qsTr("Minimise")
+        onClicked: item.minimiseRequested()
+
+        UI.Glyph {
+            anchors.centerIn: parent
+            width: 12
+            height: 12
+            path: "M5 12h14"
+            strokeWidth: 2.4
+            color: UI.Style.inkMuted
+        }
+
+        // Finger sized too, but stopping halfway to the cross.
+        MouseArea {
+            anchors.verticalCenter: parent.verticalCenter
+            x: -18
+            width: 44
+            height: 44
+            onClicked: item.minimiseRequested()
         }
     }
 
@@ -213,6 +267,7 @@ CardButton {
         sourceComponent: JobProgress {
             n: item.n
             toast: item.toast
+            titleRoom: 60
             onKillRequested: item.killJobRequested()
         }
     }

@@ -35,6 +35,7 @@ qt_add_qml_module(wildosoverlays
         plugin/maindisplay.cpp plugin/maindisplay.h
         plugin/keystate.cpp plugin/keystate.h
         plugin/mediakeys.cpp plugin/mediakeys.h
+        plugin/shellwindow.cpp plugin/shellwindow.h
 )
 qt6_generate_wayland_protocol_client_sources(wildosoverlays FILES
     ${PLASMA_WAYLAND_PROTOCOLS_DIR}/kde-output-order-v1.xml

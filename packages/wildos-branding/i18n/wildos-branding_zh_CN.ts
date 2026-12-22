@@ -2185,6 +2185,10 @@
             <source>Open</source>
             <translation>打开</translation>
         </message>
+        <message>
+            <source>Minimise</source>
+            <translation>最小化</translation>
+        </message>
     </context>
     <context>
         <name>NotificationsCard</name>

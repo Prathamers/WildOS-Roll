@@ -2187,6 +2187,10 @@
             <source>Open</source>
             <translation>Atvērt</translation>
         </message>
+        <message>
+            <source>Minimise</source>
+            <translation>Minimizēt</translation>
+        </message>
     </context>
     <context>
         <name>NotificationsCard</name>

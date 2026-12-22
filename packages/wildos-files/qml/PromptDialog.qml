@@ -33,6 +33,7 @@ UI.Dialog {
                 prompt.p = next;
                 if (prompt.mine) {
                     prompt.open();
+                    FileOps.callAttention();
                 }
             } else {
                 prompt.close();

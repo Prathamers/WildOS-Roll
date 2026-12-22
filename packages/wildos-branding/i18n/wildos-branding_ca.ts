@@ -2186,6 +2186,10 @@
             <source>Open</source>
             <translation>Obre</translation>
         </message>
+        <message>
+            <source>Minimise</source>
+            <translation>Minimitza</translation>
+        </message>
     </context>
     <context>
         <name>NotificationsCard</name>

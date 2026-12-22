@@ -46,3 +46,32 @@ function fit(window) {
 }
 
 workspace.windowAdded.connect(fit);
+
+// Minimised file copies are plasmashell's windows, and KWin puts each in the
+// middle of the screen: brought back, two copies would sit one exactly on
+// top of the other. Each goes a step down and right of the one before.
+const step = 32;
+
+function stagger(window) {
+    const copy = w => w && !w.deleted && w.normalWindow && w.moveable && !w.skipTaskbar && w.resourceName === "plasmashell";
+    if (!copy(window)) {
+        return;
+    }
+    const others = workspace.stackingOrder.filter(w => w !== window && copy(w));
+    const frame = window.frameGeometry;
+    let x = frame.x;
+    let y = frame.y;
+    for (let i = 0; i < others.length; i++) {
+        if (!others.some(w => Math.abs(w.x - x) < step / 2 && Math.abs(w.y - y) < step / 2)) {
+            break;
+        }
+        x += step;
+        y += step;
+    }
+    if (x !== frame.x) {
+        window.frameGeometry = { x: x, y: y, width: frame.width, height: frame.height };
+        fit(window);
+    }
+}
+
+workspace.windowAdded.connect(stagger);

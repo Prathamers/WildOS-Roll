@@ -2186,6 +2186,10 @@
             <source>Open</source>
             <translation>Άνοιγμα</translation>
         </message>
+        <message>
+            <source>Minimise</source>
+            <translation>Ελαχιστοποίηση</translation>
+        </message>
     </context>
     <context>
         <name>NotificationsCard</name>

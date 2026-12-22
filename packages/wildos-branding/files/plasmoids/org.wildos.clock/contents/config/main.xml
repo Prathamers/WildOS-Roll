@@ -9,5 +9,9 @@
             <label>Show new notifications as pop-up cards in the corner of the screen. Leave on only when Plasma's own notifications widget is not loaded, or every notification pops up twice.</label>
             <default>true</default>
         </entry>
+        <entry name="copyDetails" type="Bool">
+            <label>File copies open with the speed graph and the items left, as More details last left them.</label>
+            <default>false</default>
+        </entry>
     </group>
 </kcfg>

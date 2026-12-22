@@ -2186,6 +2186,10 @@
             <source>Open</source>
             <translation>Avaa</translation>
         </message>
+        <message>
+            <source>Minimise</source>
+            <translation>Pienennä</translation>
+        </message>
     </context>
     <context>
         <name>NotificationsCard</name>

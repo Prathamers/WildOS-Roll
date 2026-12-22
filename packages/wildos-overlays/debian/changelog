@@ -1,3 +1,10 @@
+wildos-overlays (0.1.25) trixie; urgency=medium
+
+  * The shell can open a window under an app's own taskbar button, for
+    minimised file copies.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 18:00:00 +0000
+
 wildos-overlays (0.1.24) trixie; urgency=medium
 
   * Dates in the clipboard window read properly in every language.
