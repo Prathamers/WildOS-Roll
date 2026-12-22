@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>Una pantalla negra.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>Atardecer</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>Un viaje lento hacia el sol poniente, sobre una cuadrícula que llega hasta el horizonte.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>Deriva</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>Finos hilos de luz que siguen una corriente lenta.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>Cielo nocturno</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>La Vía Láctea sobre un lago de montaña, girando despacio, con alguna que otra estrella fugaz.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>Curvas de nivel</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>Curvas de nivel de un mapa que se mueven despacio sobre una pantalla clara.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>Marea</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>Mar abierto bajo una luna baja, con su luz quebrada sobre el agua.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

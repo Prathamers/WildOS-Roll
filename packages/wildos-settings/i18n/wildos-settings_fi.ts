@@ -18588,6 +18588,50 @@
             <source>Choose a folder of pictures</source>
             <translation>Valitse kuvakansio</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>Klassinen</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>Kukkulat</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>Tähdenlennot</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>Järvi</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>Vaaleat</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Tummat</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>Muutamasta viivasta moniin</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>Meri</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>Tyyni</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>Myrskyisä</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Pilvet</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

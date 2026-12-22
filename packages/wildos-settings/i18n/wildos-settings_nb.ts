@@ -18588,6 +18588,50 @@
             <source>Choose a folder of pictures</source>
             <translation>Velg en mappe med bilder</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>Klassisk</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>Åser</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>Stjerneskudd</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>Innsjø</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>Lyse</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Mørke</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>Fra få linjer til mange</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>Hav</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>Rolig</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>Opprørt</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Skyer</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

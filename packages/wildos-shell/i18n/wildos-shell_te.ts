@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>నల్లని స్క్రీన్.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>సూర్యాస్తమయం</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>దిగంతం వరకు సాగే గ్రిడ్ మీదుగా, అస్తమిస్తున్న సూర్యుని వైపు నెమ్మదైన ప్రయాణం.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>ప్రవాహం</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>నెమ్మదైన ప్రవాహాన్ని అనుసరించే సన్నని కాంతి పోగులు.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>రాత్రి ఆకాశం</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>పర్వత సరస్సుపై నెమ్మదిగా తిరిగే పాలపుంత, అప్పుడప్పుడు ఒక ఉల్కతో.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>కాంటూర్ రేఖలు</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>లేత స్క్రీన్‌పై నెమ్మదిగా కదిలే మ్యాప్ కాంటూర్ రేఖలు.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>ఆటుపోటు</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>కిందికి వాలిన చంద్రుని కింద విశాలమైన సముద్రం, నీటిపై దాని కాంతి చెదిరిపోతూ ఉంటుంది.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

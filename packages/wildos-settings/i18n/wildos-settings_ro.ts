@@ -18603,6 +18603,50 @@
             <source>Choose a folder of pictures</source>
             <translation>Alegeți un folder cu imagini</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>Clasic</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>Dealuri</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>Stele căzătoare</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>Lac</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>Deschise</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Întunecate</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>De la puține linii la multe</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>Mare</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>Calmă</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>Agitată</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Nori</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

@@ -18588,6 +18588,50 @@
             <source>Choose a folder of pictures</source>
             <translation>चित्रांचा फोल्डर निवडा</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>क्लासिक</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>टेकड्या</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>उल्का</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>तलाव</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>फिकट</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>गडद</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>कमी ते जास्त रेषा</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>समुद्र</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>शांत</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>खवळलेला</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>ढग</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

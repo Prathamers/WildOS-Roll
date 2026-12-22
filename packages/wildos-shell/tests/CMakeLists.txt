@@ -23,6 +23,12 @@ target_include_directories(launchtimestest PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/.
 target_link_libraries(launchtimestest PRIVATE Qt6::Core Qt6::Qml Qt6::Test)
 add_test(NAME launchtimes COMMAND launchtimestest)
 
+add_executable(strandfieldtest strandfieldtest.cpp ../screensaver/module/strandfield.cpp)
+set_target_properties(strandfieldtest PROPERTIES AUTOMOC ON)
+target_include_directories(strandfieldtest PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/../screensaver/module)
+target_link_libraries(strandfieldtest PRIVATE Qt6::Core Qt6::Test)
+add_test(NAME strandfield COMMAND strandfieldtest)
+
 add_executable(tilingarrangetest tilingarrangetest.cpp ../tiling/arrange.cpp ../tiling/arrange.h)
 set_target_properties(tilingarrangetest PROPERTIES AUTOMOC ON)
 target_include_directories(tilingarrangetest PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/../tiling)

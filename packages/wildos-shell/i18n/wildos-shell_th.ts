@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>หน้าจอสีดำ</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>พระอาทิตย์ตก</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>การเดินทางช้าๆ สู่ดวงอาทิตย์ที่กำลังตก เหนือตารางที่ทอดยาวไปถึงขอบฟ้า</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>กระแส</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>เส้นแสงบางๆ ที่ไหลไปตามกระแสอันเชื่องช้า</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>ท้องฟ้ายามค่ำคืน</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>ทางช้างเผือกเหนือทะเลสาบบนภูเขา หมุนไปช้าๆ มีดาวตกผ่านมาเป็นครั้งคราว</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>เส้นชั้นความสูง</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>เส้นชั้นความสูงแบบบนแผนที่ที่เลื่อนไปช้าๆ บนหน้าจอสีอ่อน</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>น้ำขึ้น</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>ทะเลเปิดใต้ดวงจันทร์ที่ลอยต่ำ แสงจันทร์แตกกระจายบนผิวน้ำ</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

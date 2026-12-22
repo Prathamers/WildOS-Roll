@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>Skrin hitam.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>Matahari terbenam</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>Perjalanan perlahan ke arah matahari terbenam, di atas grid yang terbentang hingga ke ufuk.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>Arus</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>Helaian cahaya halus yang mengikut arus perlahan.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>Langit malam</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>Bima Sakti di atas tasik gunung, berputar perlahan, dengan tahi bintang sekali-sekala.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>Garis kontur</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>Garis kontur peta yang beralih perlahan pada skrin pucat.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>Air pasang</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>Laut terbuka di bawah bulan rendah, dengan cahayanya berpecah di permukaan air.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

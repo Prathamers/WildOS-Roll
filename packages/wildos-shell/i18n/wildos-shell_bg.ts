@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>Черен екран.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>Залез</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>Бавно пътуване към залязващото слънце над мрежа, която стига до хоризонта.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>Течение</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>Фини нишки светлина, които следват бавно течение.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>Нощно небе</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>Млечният път над планинско езеро, който бавно се върти, с по някоя падаща звезда.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>Контури</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>Контурни линии като на карта, които бавно се местят по светъл екран.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>Прилив</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>Открито море под ниска луна, чиято светлина се разбива по водата.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

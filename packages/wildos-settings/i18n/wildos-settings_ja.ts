@@ -18573,6 +18573,50 @@
             <source>Choose a folder of pictures</source>
             <translation>画像のフォルダーを選ぶ</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>クラシック</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>丘</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>流れ星</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>湖</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>ライト</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>ダーク</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>線の少なさから多さまで</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>海</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>穏やか</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>荒れ模様</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>雲</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

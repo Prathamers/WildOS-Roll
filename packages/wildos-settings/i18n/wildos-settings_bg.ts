@@ -18588,6 +18588,50 @@
             <source>Choose a folder of pictures</source>
             <translation>Изберете папка със снимки</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>Класически</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>Хълмове</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>Падащи звезди</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>Езеро</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>Светли</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Тъмни</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>От малко до много линии</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>Море</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>Спокойно</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>Бурно</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Облаци</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

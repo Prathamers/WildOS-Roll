@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>Uno schermo nero.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>Tramonto</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>Un lento viaggio verso il sole che tramonta, sopra una griglia che arriva fino all'orizzonte.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>Deriva</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>Sottili fili di luce che seguono una corrente lenta.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>Cielo notturno</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>La Via Lattea sopra un lago di montagna, che gira lentamente, con qualche stella cadente.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>Curve di livello</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>Curve di livello di una mappa che si spostano lentamente su uno schermo chiaro.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>Marea</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>Mare aperto sotto una luna bassa, con la luce che si frange sull'acqua.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

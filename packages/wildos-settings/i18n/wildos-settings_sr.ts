@@ -18603,6 +18603,50 @@
             <source>Choose a folder of pictures</source>
             <translation>Изаберите фасциклу са сликама</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>Класично</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>Брда</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>Звезде падалице</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>Језеро</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>Светле</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Тамне</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>Од мало до много линија</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>Море</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>Мирно</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>Узбуркано</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Облаци</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

@@ -18588,6 +18588,50 @@
             <source>Choose a folder of pictures</source>
             <translation>Pumili ng folder ng mga larawan</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>Klasiko</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>Mga burol</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>Mga bulalakaw</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>Lawa</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>Maliwanag</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Madilim</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>Kaunti hanggang maraming linya</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>Dagat</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>Kalmado</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>Maalon</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Mga ulap</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

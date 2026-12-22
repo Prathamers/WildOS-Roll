@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>Màn hình đen.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>Hoàng hôn</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>Chuyến đi chậm rãi về phía mặt trời lặn, trên một tấm lưới trải dài đến chân trời.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>Dòng trôi</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>Những sợi sáng mảnh trôi theo một dòng chảy chậm.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>Bầu trời đêm</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>Dải Ngân Hà xoay chậm trên một hồ núi, thỉnh thoảng có một ngôi sao băng.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>Đường đồng mức</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>Các đường đồng mức trên bản đồ dịch chuyển chậm trên màn hình sáng màu.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>Thủy triều</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>Biển khơi dưới vầng trăng thấp, ánh trăng vỡ ra trên mặt nước.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

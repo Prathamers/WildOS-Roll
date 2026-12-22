@@ -18573,6 +18573,50 @@
             <source>Choose a folder of pictures</source>
             <translation>Pilih folder gambar</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>Klasik</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>Bukit</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>Tahi bintang</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>Tasik</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>Cerah</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Gelap</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>Daripada sedikit garisan hingga banyak</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>Laut</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>Tenang</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>Bergelora</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Awan</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>கருப்புத் திரை.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>சூரிய அஸ்தமனம்</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>அடிவானம் வரை நீளும் கட்டத்தின் மேல், மறையும் சூரியனை நோக்கி ஒரு மெதுவான பயணம்.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>ஓட்டம்</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>மெதுவான நீரோட்டத்தைப் பின்தொடரும் மெல்லிய ஒளி இழைகள்.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>இரவு வானம்</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>மலை ஏரியின் மேல் மெதுவாகச் சுழலும் பால்வெளி, அவ்வப்போது ஓர் எரி நட்சத்திரத்துடன்.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>சம உயரக் கோடுகள்</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>வெளிர் திரையில் மெதுவாக நகரும் வரைபடத்தின் சம உயரக் கோடுகள்.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>ஓதம்</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>தாழ்ந்த நிலவின் கீழ் திறந்த கடல், அதன் ஒளி நீரில் சிதறுகிறது.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>काली स्क्रीन।</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>सूर्यास्त</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>क्षितिज तक फैले ग्रिड के ऊपर, डूबते सूरज की ओर एक धीमा सफ़र।</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>बहाव</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>रोशनी के महीन धागे जो एक धीमी धारा के साथ बहते हैं।</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>रात का आसमान</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>पहाड़ी झील के ऊपर धीरे-धीरे घूमती आकाशगंगा, कभी-कभार एक टूटते तारे के साथ।</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>कंटूर रेखाएँ</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>हल्के रंग की स्क्रीन पर धीरे-धीरे खिसकती नक्शे की कंटूर रेखाएँ।</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>ज्वार</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>नीचे झुके चाँद के तले खुला समुद्र, जिसकी रोशनी पानी पर बिखरती है।</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

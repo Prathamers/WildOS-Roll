@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>شاشة سوداء.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>الغروب</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>رحلة هادئة نحو شمس تغرب، فوق شبكة تمتد حتى الأفق.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>انسياب</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>خيوط دقيقة من الضوء تتبع تيارًا بطيئًا.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>سماء الليل</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>درب التبانة فوق بحيرة جبلية، تدور ببطء، مع شهاب يمر من حين إلى آخر.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>خطوط الكنتور</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>خطوط كنتور كما في الخرائط تتحرك ببطء على شاشة فاتحة.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>المد</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>بحر مفتوح تحت قمر منخفض، يتكسر ضوؤه على الماء.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

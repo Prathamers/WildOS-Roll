@@ -17,11 +17,15 @@ qt_add_qml_module(wildosscreensavers
         settings.cpp settings.h
         temperatures.cpp temperatures.h
         pictures.cpp pictures.h
+        devicescale.cpp devicescale.h
+        strandfield.cpp strandfield.h
+        strands.cpp strands.h
     QML_FILES
         Savers.qml
         Saver.qml
         SaverBase.qml
         SaverClock.qml
+        HeavyEffect.qml
         Palettes.js
         BlobsSaver.qml
         AuroraSaver.qml
@@ -29,6 +33,11 @@ qt_add_qml_module(wildosscreensavers
         HiveSaver.qml
         WarpSaver.qml
         MatrixSaver.qml
+        SunsetSaver.qml
+        DriftSaver.qml
+        NightSkySaver.qml
+        ContoursSaver.qml
+        TideSaver.qml
         WildSaver.qml
         PhotoSaver.qml
         WallpapersSaver.qml
@@ -53,6 +62,12 @@ qt_add_shaders(wildosscreensavers "wildosscreensavers-shaders"
         shaders/matrix.frag
         shaders/mark.frag
         shaders/floor.frag
+        shaders/sunset.frag
+        shaders/nightsky.frag
+        shaders/contours.frag
+        shaders/tide.frag
+        shaders/strands.vert
+        shaders/strands.frag
 )
 
 target_link_libraries(wildosscreensavers PRIVATE Qt6::Core Qt6::Gui Qt6::Qml Qt6::Quick Qt6::DBus KF6::ConfigCore)

@@ -1,3 +1,10 @@
+wildos-settings (0.1.308) trixie; urgency=medium
+
+  * The choices for the new screen savers, Sunset, Drift, Night sky,
+    Contours and Tide.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 18:40:00 +0000
+
 wildos-settings (0.1.307) trixie; urgency=medium
 
   * Keyboard has a switch for the message in the middle of the screen when

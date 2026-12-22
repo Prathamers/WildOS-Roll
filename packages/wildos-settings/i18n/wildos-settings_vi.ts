@@ -18573,6 +18573,50 @@
             <source>Choose a folder of pictures</source>
             <translation>Chọn một thư mục ảnh</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>Cổ điển</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>Đồi</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>Sao băng</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>Hồ</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>Sáng</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Tối</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>Từ ít đường đến nhiều đường</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>Biển</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>Lặng</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>Động</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Mây</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

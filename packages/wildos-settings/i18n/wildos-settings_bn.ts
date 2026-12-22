@@ -18588,6 +18588,50 @@
             <source>Choose a folder of pictures</source>
             <translation>ছবির একটি ফোল্ডার বেছে নিন</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>ক্লাসিক</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>পাহাড়</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>উল্কা</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>হ্রদ</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>হালকা</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>গাঢ়</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>অল্প থেকে অনেক রেখা</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>সমুদ্র</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>শান্ত</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>উত্তাল</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>মেঘ</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

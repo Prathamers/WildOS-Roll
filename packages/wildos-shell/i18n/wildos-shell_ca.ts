@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>Una pantalla negra.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>Posta de sol</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>Un viatge lent cap a un sol que es pon, sobre una graella que arriba fins a l'horitzó.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>Deriva</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>Fils fins de llum que segueixen un corrent lent.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>Cel nocturn</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>La Via Làctia sobre un llac de muntanya, girant a poc a poc, amb algun estel fugaç.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>Corbes de nivell</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>Corbes de nivell de mapa que es mouen a poc a poc en una pantalla clara.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>Marea</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>Mar oberta sota una lluna baixa, amb la llum trencada sobre l'aigua.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

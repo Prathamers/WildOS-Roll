@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>Musta näyttö.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>Auringonlasku</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>Hidas ajomatka kohti laskevaa aurinkoa, ruudukon yllä, joka jatkuu horisonttiin asti.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>Virta</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>Ohuita valosäikeitä, jotka seuraavat hidasta virtaa.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>Yötaivas</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>Linnunrata vuoristojärven yllä kääntyy hitaasti, ja silloin tällöin näkyy tähdenlento.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>Korkeuskäyrät</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>Kartan korkeuskäyriä, jotka siirtyvät hitaasti vaalealla näytöllä.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>Vuorovesi</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>Avomeri matalalla olevan kuun alla, jonka valo hajoaa veden pintaan.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

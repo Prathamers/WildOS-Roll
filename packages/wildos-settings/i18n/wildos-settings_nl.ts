@@ -18588,6 +18588,50 @@
             <source>Choose a folder of pictures</source>
             <translation>Kies een map met afbeeldingen</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>Klassiek</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>Heuvels</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>Vallende sterren</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>Meer</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>Licht</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Donker</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>Van weinig lijnen tot veel</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>Zee</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>Kalm</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>Ruw</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Wolken</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

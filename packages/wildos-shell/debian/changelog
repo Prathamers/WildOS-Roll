@@ -1,3 +1,10 @@
+wildos-shell (0.1.121) trixie; urgency=medium
+
+  * Five more screen savers, beside the ones there are: Sunset, Drift, Night
+    sky, Contours and Tide.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 18:40:00 +0000
+
 wildos-shell (0.1.120) trixie; urgency=medium
 
   * Middle clicks reach tabs, folders and anything else that takes them in

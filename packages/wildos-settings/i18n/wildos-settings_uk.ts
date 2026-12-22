@@ -18603,6 +18603,50 @@
             <source>Choose a folder of pictures</source>
             <translation>Виберіть папку із зображеннями</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>Класичні</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>Пагорби</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>Падаючі зорі</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>Озеро</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>Світлі</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Темні</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>Від кількох ліній до багатьох</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>Море</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>Спокійне</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>Бурхливе</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Хмари</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

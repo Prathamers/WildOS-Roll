@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>En sort skærm.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>Solnedgang</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>En langsom køretur mod en solnedgang over et gitter, der når helt ud til horisonten.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>Strøm</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>Fine tråde af lys, der følger en langsom strøm.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>Nattehimmel</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>Mælkevejen over en bjergsø, der langsomt drejer, med et stjerneskud i ny og næ.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>Højdekurver</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>Højdekurver som på et kort, der langsomt flytter sig på en lys skærm.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>Tidevand</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>Åbent hav under en lav måne, hvis lys brydes på vandet.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

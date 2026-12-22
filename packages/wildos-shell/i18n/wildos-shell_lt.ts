@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>Juodas ekranas.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>Saulėlydis</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>Lėta kelionė link besileidžiančios saulės virš tinklelio, nusidriekiančio iki horizonto.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>Tėkmė</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>Plonos šviesos gijos, sekančios lėtą srovę.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>Nakties dangus</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>Paukščių Takas virš kalnų ežero, lėtai besisukantis, su viena kita krintančia žvaigžde.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>Horizontalės</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>Žemėlapio horizontalės, lėtai slenkančios šviesiame ekrane.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>Potvynis</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>Atvira jūra po žemai kabančiu mėnuliu, kurio šviesa dūžta vandenyje.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

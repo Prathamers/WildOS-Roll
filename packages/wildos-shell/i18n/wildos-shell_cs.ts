@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>Černá obrazovka.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>Západ slunce</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>Pomalá jízda k zapadajícímu slunci po mřížce, která sahá až k obzoru.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>Proudění</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>Jemná vlákna světla unášená pomalým proudem.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>Noční obloha</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>Mléčná dráha nad horským jezerem, která se pomalu otáčí, a občas padající hvězda.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>Vrstevnice</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>Mapové vrstevnice, které se pomalu posouvají po světlé obrazovce.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>Příliv</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>Otevřené moře pod nízkým měsícem, jehož světlo se tříští na hladině.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

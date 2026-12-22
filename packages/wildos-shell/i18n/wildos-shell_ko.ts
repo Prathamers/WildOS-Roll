@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>검은 화면.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>석양</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>지평선까지 이어지는 격자 위로 지는 해를 향해 천천히 달립니다.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>흐름</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>느린 물결을 따라 흐르는 가느다란 빛줄기입니다.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>밤하늘</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>산속 호수 위에서 천천히 도는 은하수와 가끔 떨어지는 별똥별입니다.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>등고선</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>밝은 화면 위에서 천천히 움직이는 지도의 등고선입니다.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>밀물</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>낮게 뜬 달 아래 펼쳐진 바다, 물 위에서 달빛이 부서집니다.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

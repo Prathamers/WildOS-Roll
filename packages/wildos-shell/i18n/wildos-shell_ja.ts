@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>黒い画面。</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>サンセット</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>地平線まで続くグリッドの上を、沈む夕日に向かってゆっくり進みます。</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>漂流</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>ゆるやかな流れに乗る、細い光の筋。</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>夜空</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>山の湖の上でゆっくり回る天の川。ときどき流れ星が横切ります。</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>等高線</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>淡い画面の上をゆっくり動く、地図の等高線。</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>潮</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>低い月の下に広がる海。月明かりが水面で砕けます。</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

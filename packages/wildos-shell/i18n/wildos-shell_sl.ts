@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>Črn zaslon.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>Sončni zahod</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>Počasna vožnja proti zahajajočemu soncu, nad mrežo, ki sega do obzorja.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>Tok</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>Tanke niti svetlobe, ki sledijo počasnemu toku.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>Nočno nebo</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>Rimska cesta nad gorskim jezerom, ki se počasi vrti, in tu in tam kakšen utrinek.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>Plastnice</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>Plastnice kot na zemljevidu, ki se počasi premikajo po svetlem zaslonu.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>Plima</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>Odprto morje pod nizko luno, katere svetloba se lomi na vodi.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

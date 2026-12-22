@@ -18573,6 +18573,50 @@
             <source>Choose a folder of pictures</source>
             <translation>사진 폴더 선택</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>클래식</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>언덕</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>별똥별</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>호수</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>밝음</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>어두움</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>적은 선에서 많은 선까지</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>바다</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>잔잔함</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>거침</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>구름</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

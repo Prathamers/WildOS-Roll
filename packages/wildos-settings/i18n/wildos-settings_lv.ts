@@ -18603,6 +18603,50 @@
             <source>Choose a folder of pictures</source>
             <translation>Izvēlieties attēlu mapi</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>Klasiskā</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>Pakalni</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>Krītošas zvaigznes</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>Ezers</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>Gaišas</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Tumšas</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>No dažām līnijām līdz daudzām</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>Jūra</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>Mierīga</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>Vētraina</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Mākoņi</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

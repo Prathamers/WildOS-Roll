@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>Чорний екран.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>Захід сонця</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>Неквапна поїздка назустріч сонцю, що заходить, над сіткою, яка тягнеться до обрію.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>Течія</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>Тонкі нитки світла, що пливуть за повільною течією.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>Нічне небо</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>Чумацький Шлях повільно обертається над гірським озером, часом пролітає падаюча зоря.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>Горизонталі</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>Горизонталі, як на мапі, повільно зсуваються на світлому екрані.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>Приплив</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>Відкрите море під низьким місяцем, світло якого дробиться на воді.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

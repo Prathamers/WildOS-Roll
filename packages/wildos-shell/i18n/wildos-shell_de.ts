@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>Ein schwarzer Bildschirm.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>Sonnenuntergang</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>Eine langsame Fahrt der untergehenden Sonne entgegen, über ein Raster, das bis zum Horizont reicht.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>Strömung</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>Feine Lichtfäden, die einer langsamen Strömung folgen.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>Nachthimmel</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>Die Milchstraße über einem Bergsee, die sich langsam dreht, mit gelegentlichen Sternschnuppen.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>Höhenlinien</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>Höhenlinien wie auf einer Landkarte, die sich langsam über einen hellen Bildschirm bewegen.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>Gezeiten</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>Offenes Meer unter einem tief stehenden Mond, dessen Licht sich auf dem Wasser bricht.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>একটি কালো স্ক্রিন।</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>সূর্যাস্ত</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>দিগন্ত পর্যন্ত ছড়ানো গ্রিডের উপর দিয়ে অস্তগামী সূর্যের দিকে ধীর যাত্রা।</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>স্রোত</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>আলোর সূক্ষ্ম সুতো একটি ধীর স্রোত ধরে ভেসে চলে।</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>রাতের আকাশ</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>পাহাড়ি হ্রদের উপর ছায়াপথ ধীরে ধীরে ঘোরে, মাঝে মাঝে একটি উল্কা দেখা যায়।</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>কন্টুর রেখা</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>হালকা রঙের স্ক্রিনে মানচিত্রের কন্টুর রেখা ধীরে ধীরে সরে।</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>জোয়ার</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>নিচু চাঁদের নিচে খোলা সমুদ্র, জলে তার আলো ভেঙে ছড়িয়ে পড়ে।</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

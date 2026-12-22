@@ -18588,6 +18588,50 @@
             <source>Choose a folder of pictures</source>
             <translation>Ordner mit Bildern auswählen</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>Klassisch</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>Hügel</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>Sternschnuppen</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>See</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>Hell</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Dunkel</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>Wenige bis viele Linien</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>Meer</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>Ruhig</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>Rau</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Wolken</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

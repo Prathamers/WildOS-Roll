@@ -177,7 +177,7 @@ QtObject {
             keywords: "lock screen picture wallpaper background login screen sign in screen" },
         "screensaver": { title: QT_TR_NOOP("Screen saver"), parent: "personalisation", icon: "monitor", component: "ScreenSaverPage",
             description: QT_TR_NOOP("Wallpapers, Aurora, Matrix and more after a while without use"),
-            keywords: "screen saver screensaver idle wallpapers photos pictures slideshow aurora mist matrix hive warp wild os blank black screen oled burn in password lock come back preview" },
+            keywords: "screen saver screensaver idle wallpapers photos pictures slideshow aurora mist matrix hive warp sunset drift night sky contours tide wild os blank black screen oled burn in password lock come back preview" },
         "taskbar": { title: QT_TR_NOOP("Taskbar"), parent: "personalisation", icon: "taskbar", component: "TaskbarPage",
             description: QT_TR_NOOP("Hiding the taskbar, End task, Windows mode status"),
             keywords: "taskbar panel auto hide autohide hide taskbar clock seconds full date battery percentage show desktop peek end task kill force close force quit not responding frozen hung windows mode status virtual machine widget widgets network speed traffic monitor plasmoid unlock taskbar taskbar size small taskbar large taskbar bigger taskbar smaller taskbar resize taskbar taller shorter height dock size small icons big icons task view button hide task view divider separator line taskbar items taskbar corner icons system tray icons tray icons notification area hide icons show icons security icon shield icon updates icon update icon phone icon arranged windows icon hidden icons overflow transparency transparent taskbar see through clear glass opacity opaque solid" },

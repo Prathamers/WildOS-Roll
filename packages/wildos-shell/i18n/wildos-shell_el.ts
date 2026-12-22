@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>Μια μαύρη οθόνη.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>Ηλιοβασίλεμα</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>Μια αργή διαδρομή προς τον ήλιο που δύει, πάνω από ένα πλέγμα που φτάνει ως τον ορίζοντα.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>Ροή</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>Λεπτά νήματα φωτός που ακολουθούν ένα αργό ρεύμα.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>Νυχτερινός ουρανός</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>Ο Γαλαξίας πάνω από μια ορεινή λίμνη, που γυρίζει αργά, με κάποιο πεφταστέρι πού και πού.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>Ισοϋψείς</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>Ισοϋψείς γραμμές χάρτη που μετακινούνται αργά σε ανοιχτόχρωμη οθόνη.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>Παλίρροια</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>Ανοιχτή θάλασσα κάτω από ένα χαμηλό φεγγάρι, με το φως του να σπάει πάνω στο νερό.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

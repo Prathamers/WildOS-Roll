@@ -18588,6 +18588,50 @@
             <source>Choose a folder of pictures</source>
             <translation>చిత్రాల ఫోల్డర్‌ను ఎంచుకోండి</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>క్లాసిక్</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>కొండలు</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>ఉల్కలు</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>సరస్సు</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>లేత</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>ముదురు</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>కొన్ని గీతల నుండి ఎక్కువ వరకు</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>సముద్రం</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>ప్రశాంతం</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>అల్లకల్లోలం</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>మేఘాలు</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

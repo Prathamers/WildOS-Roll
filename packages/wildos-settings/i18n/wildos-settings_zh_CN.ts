@@ -18573,6 +18573,50 @@
             <source>Choose a folder of pictures</source>
             <translation>选择图片文件夹</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>经典</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>山丘</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>流星</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>湖泊</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>浅色</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>深色</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>线条由少到多</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>海面</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>平静</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>汹涌</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>云</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

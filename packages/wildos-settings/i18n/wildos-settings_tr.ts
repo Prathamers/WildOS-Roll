@@ -18573,6 +18573,50 @@
             <source>Choose a folder of pictures</source>
             <translation>Bir resim klasörü seçin</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>Klasik</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>Tepeler</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>Kayan yıldızlar</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>Göl</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>Açık</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Koyu</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>Az çizgiden çoğa</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>Deniz</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>Sakin</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>Dalgalı</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Bulut</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

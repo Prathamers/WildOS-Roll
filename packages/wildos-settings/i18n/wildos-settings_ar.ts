@@ -18648,6 +18648,50 @@
             <source>Choose a folder of pictures</source>
             <translation>اختر مجلد صور</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>كلاسيكي</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>التلال</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>الشهب</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>البحيرة</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>فاتح</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>داكن</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>من خطوط قليلة إلى كثيرة</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>البحر</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>هادئ</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>هائج</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>السحب</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

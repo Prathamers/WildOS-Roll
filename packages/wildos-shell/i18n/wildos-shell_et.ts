@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>Must ekraan.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>Päikeseloojang</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>Aeglane sõit loojuva päikese poole üle ruudustiku, mis ulatub silmapiirini.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>Hoovus</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>Peened valguskiud, mis järgivad aeglast hoovust.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>Öötaevas</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>Linnutee mägijärve kohal, mis pöörleb aeglaselt, ja vahel mõni langev täht.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>Samakõrgusjooned</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>Kaardi samakõrgusjooned, mis liiguvad aeglaselt heledal ekraanil.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>Tõusuvesi</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>Avameri madala kuu all, mille valgus murdub veepinnal.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

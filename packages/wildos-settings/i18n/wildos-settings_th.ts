@@ -18573,6 +18573,50 @@
             <source>Choose a folder of pictures</source>
             <translation>เลือกโฟลเดอร์รูปภาพ</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>คลาสสิก</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>เนินเขา</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>ดาวตก</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>ทะเลสาบ</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>สว่าง</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>มืด</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>จากเส้นน้อยไปมาก</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>ทะเล</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>สงบ</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>คลื่นแรง</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>เมฆ</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

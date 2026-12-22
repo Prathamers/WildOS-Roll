@@ -18573,6 +18573,50 @@
             <source>Choose a folder of pictures</source>
             <translation>Válasszon egy képeket tartalmazó mappát</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>Klasszikus</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>Dombok</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>Hullócsillagok</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>Tó</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>Világos</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Sötét</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>Kevés vonaltól a sokig</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>Tenger</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>Nyugodt</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>Viharos</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Felhők</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

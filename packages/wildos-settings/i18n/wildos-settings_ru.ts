@@ -18603,6 +18603,50 @@
             <source>Choose a folder of pictures</source>
             <translation>Выберите папку с изображениями</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>Классический</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>Холмы</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>Падающие звёзды</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>Озеро</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>Светлые</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Тёмные</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>От немногих линий до множества</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>Море</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>Спокойное</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>Бурное</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Облака</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

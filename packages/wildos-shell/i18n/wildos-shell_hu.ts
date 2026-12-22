@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>Fekete képernyő.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>Naplemente</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>Lassú utazás a lenyugvó nap felé, egy horizontig futó rács fölött.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>Sodrás</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>Finom fényszálak, amelyek egy lassú áramlatot követnek.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>Éjszakai égbolt</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>A Tejút egy hegyi tó fölött, lassan forogva, olykor egy hullócsillaggal.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>Szintvonalak</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>Térképek szintvonalai, amelyek lassan mozognak egy világos képernyőn.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>Dagály</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>Nyílt tenger az alacsonyan álló hold alatt, amelynek fénye megtörik a vízen.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

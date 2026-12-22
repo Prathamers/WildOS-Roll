@@ -18588,6 +18588,50 @@
             <source>Choose a folder of pictures</source>
             <translation>Επιλέξτε έναν φάκελο με εικόνες</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>Κλασικό</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>Λόφοι</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>Πεφταστέρια</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>Λίμνη</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>Ανοιχτά</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Σκούρα</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>Από λίγες γραμμές σε πολλές</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>Θάλασσα</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>Ήρεμη</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>Ταραγμένη</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Σύννεφα</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>Siyah bir ekran.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>Gün batımı</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>Ufka kadar uzanan bir ızgaranın üzerinde, batan güneşe doğru yavaş bir yolculuk.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>Akıntı</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>Yavaş bir akıntıyı izleyen ince ışık telleri.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>Gece göğü</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>Bir dağ gölünün üzerinde yavaşça dönen Samanyolu ve ara sıra bir kayan yıldız.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>Eş yükselti eğrileri</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>Açık renkli bir ekranda yavaşça yer değiştiren harita eğrileri.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>Gelgit</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>Alçak bir ayın altında açık deniz, ışığı suyun üzerinde kırılıyor.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

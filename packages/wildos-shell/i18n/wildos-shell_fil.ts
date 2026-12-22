@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>Isang itim na screen.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>Paglubog ng araw</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>Mabagal na biyahe patungo sa papalubog na araw, sa ibabaw ng grid na umaabot sa abot-tanaw.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>Agos</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>Mga pinong hibla ng liwanag na sumusunod sa mabagal na agos.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>Langit sa gabi</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>Ang Milky Way sa ibabaw ng lawa sa bundok, dahan-dahang umiikot, na may paminsan-minsang bulalakaw.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>Mga contour</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>Mga contour line ng mapa na dahan-dahang gumagalaw sa maputlang screen.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>Pagtaas ng tubig</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>Malawak na dagat sa ilalim ng mababang buwan, na nagkakapira-piraso ang liwanag sa tubig.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

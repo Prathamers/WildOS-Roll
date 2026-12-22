@@ -18603,6 +18603,50 @@
             <source>Choose a folder of pictures</source>
             <translation>Vyberte složku s obrázky</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>Klasické</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>Kopce</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>Padající hvězdy</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>Jezero</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>Světlé</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Tmavé</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>Od několika čar po mnoho</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>Moře</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>Klidné</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>Rozbouřené</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Oblačnost</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>Uma tela preta.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>Pôr do sol</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>Uma viagem lenta em direção ao sol poente, sobre uma grade que vai até o horizonte.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>Deriva</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>Finos fios de luz que seguem uma corrente lenta.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>Céu noturno</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>A Via Láctea sobre um lago de montanha, girando devagar, com uma ou outra estrela cadente.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>Curvas de nível</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>Curvas de nível de um mapa que se movem devagar em uma tela clara.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>Maré</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>Mar aberto sob uma lua baixa, com a luz quebrada sobre a água.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

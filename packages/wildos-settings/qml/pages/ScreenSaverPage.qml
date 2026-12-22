@@ -80,6 +80,33 @@ PageScroll {
               choices: [{ value: "rainbow", text: qsTr("Rainbow") }, { value: "theme", text: qsTr("Theme colour") }] },
             { key: "speed", type: "segments", fallback: "normal", title: qsTr("Speed"), choices: speeds }
         ],
+        sunset: [
+            { key: "speed", type: "segments", fallback: "normal", title: qsTr("Speed"), choices: speeds },
+            { key: "colour", type: "choice", fallback: "classic", title: qsTr("Colour"),
+              choices: [{ value: "classic", text: qsTr("Classic") }, { value: "theme", text: qsTr("Theme colour") }] },
+            { key: "hills", type: "toggle", fallback: true, title: qsTr("Hills") }
+        ],
+        drift: [
+            { key: "colours", type: "choice", fallback: "theme", title: qsTr("Colours"), choices: colourSets },
+            { key: "speed", type: "segments", fallback: "normal", title: qsTr("Speed"), choices: speeds },
+            { key: "amount", type: "slider", fallback: 50, title: qsTr("Amount"), description: qsTr("Sparse to dense") }
+        ],
+        nightsky: [
+            { key: "speed", type: "segments", fallback: "normal", title: qsTr("Speed"), choices: speeds },
+            { key: "shootingStars", type: "toggle", fallback: true, title: qsTr("Shooting stars") },
+            { key: "lake", type: "toggle", fallback: true, title: qsTr("Lake") }
+        ],
+        contours: [
+            { key: "colours", type: "choice", fallback: "light", title: qsTr("Colours"),
+              choices: [{ value: "light", text: qsTr("Light") }, { value: "dark", text: qsTr("Dark") }] },
+            { key: "speed", type: "segments", fallback: "normal", title: qsTr("Speed"), choices: speeds },
+            { key: "amount", type: "slider", fallback: 50, title: qsTr("Amount"), description: qsTr("Few lines to many") }
+        ],
+        tide: [
+            { key: "sea", type: "choice", fallback: "normal", title: qsTr("Sea"),
+              choices: [{ value: "calm", text: qsTr("Calm") }, { value: "normal", text: qsTr("Normal") }, { value: "rough", text: qsTr("Rough") }] },
+            { key: "cloud", type: "toggle", fallback: true, title: qsTr("Cloud") }
+        ],
         blank: []
     })
 

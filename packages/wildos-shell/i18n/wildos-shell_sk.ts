@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>Čierna obrazovka.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>Západ slnka</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>Pomalá jazda k zapadajúcemu slnku ponad mriežku, ktorá siaha až po obzor.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>Prúdenie</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>Jemné vlákna svetla unášané pomalým prúdom.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>Nočná obloha</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>Mliečna cesta nad horským jazerom, ktorá sa pomaly otáča, a občas padajúca hviezda.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>Vrstevnice</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>Mapové vrstevnice, ktoré sa pomaly posúvajú po svetlej obrazovke.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>Príliv</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>Otvorené more pod nízkym mesiacom, ktorého svetlo sa láme na hladine.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

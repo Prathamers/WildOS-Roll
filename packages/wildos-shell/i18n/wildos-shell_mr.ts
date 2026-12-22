@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>काळी स्क्रीन.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>सूर्यास्त</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>क्षितिजापर्यंत पसरलेल्या ग्रिडवरून मावळत्या सूर्याकडे एक संथ प्रवास.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>प्रवाह</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>संथ प्रवाहाबरोबर वाहणारे प्रकाशाचे बारीक धागे.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>रात्रीचे आकाश</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>डोंगरातील तलावावर हळूहळू फिरणारी आकाशगंगा, अधूनमधून एखाद्या उल्केसह.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>समोच्च रेषा</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>फिकट स्क्रीनवर हळूहळू सरकणाऱ्या नकाशाच्या समोच्च रेषा.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>भरती</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>खाली आलेल्या चंद्राखाली खुला समुद्र, पाण्यावर त्याचा प्रकाश विखुरलेला.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

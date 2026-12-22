@@ -18603,6 +18603,50 @@
             <source>Choose a folder of pictures</source>
             <translation>Odaberite mapu sa slikama</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>Klasično</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>Brda</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>Zvijezde padalice</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>Jezero</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>Svijetle</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Tamne</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>Od malo do mnogo linija</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>More</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>Mirno</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>Uzburkano</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Oblaci</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>

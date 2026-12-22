@@ -237,6 +237,46 @@
             <source>A black screen.</source>
             <translation>Layar hitam.</translation>
         </message>
+        <message>
+            <source>Sunset</source>
+            <translation>Matahari terbenam</translation>
+        </message>
+        <message>
+            <source>A slow drive towards a setting sun, over a grid that runs to the horizon.</source>
+            <translation>Perjalanan pelan menuju matahari terbenam, di atas kisi yang membentang hingga cakrawala.</translation>
+        </message>
+        <message>
+            <source>Drift</source>
+            <translation>Arus</translation>
+        </message>
+        <message>
+            <source>Fine strands of light following a slow current.</source>
+            <translation>Helai cahaya halus yang mengikuti arus pelan.</translation>
+        </message>
+        <message>
+            <source>Night sky</source>
+            <translation>Langit malam</translation>
+        </message>
+        <message>
+            <source>The Milky Way over a mountain lake, turning slowly, with the odd shooting star.</source>
+            <translation>Bima Sakti di atas danau pegunungan, berputar pelan, dengan sesekali bintang jatuh.</translation>
+        </message>
+        <message>
+            <source>Contours</source>
+            <translation>Garis kontur</translation>
+        </message>
+        <message>
+            <source>Map contour lines shifting slowly on a pale screen.</source>
+            <translation>Garis kontur peta yang bergeser pelan di layar terang.</translation>
+        </message>
+        <message>
+            <source>Tide</source>
+            <translation>Pasang</translation>
+        </message>
+        <message>
+            <source>Open sea under a low moon, with its light broken up on the water.</source>
+            <translation>Laut lepas di bawah bulan yang rendah, dengan cahayanya terpecah di permukaan air.</translation>
+        </message>
     </context>
     <context>
         <name>TabRow</name>

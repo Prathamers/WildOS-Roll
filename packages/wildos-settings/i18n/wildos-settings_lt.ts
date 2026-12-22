@@ -18603,6 +18603,50 @@
             <source>Choose a folder of pictures</source>
             <translation>Pasirinkite paveikslėlių aplanką</translation>
         </message>
+        <message>
+            <source>Classic</source>
+            <translation>Klasikinė</translation>
+        </message>
+        <message>
+            <source>Hills</source>
+            <translation>Kalvos</translation>
+        </message>
+        <message>
+            <source>Shooting stars</source>
+            <translation>Krintančios žvaigždės</translation>
+        </message>
+        <message>
+            <source>Lake</source>
+            <translation>Ežeras</translation>
+        </message>
+        <message>
+            <source>Light</source>
+            <translation>Šviesios</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Tamsios</translation>
+        </message>
+        <message>
+            <source>Few lines to many</source>
+            <translation>Nuo kelių linijų iki daugelio</translation>
+        </message>
+        <message>
+            <source>Sea</source>
+            <translation>Jūra</translation>
+        </message>
+        <message>
+            <source>Calm</source>
+            <translation>Rami</translation>
+        </message>
+        <message>
+            <source>Rough</source>
+            <translation>Audringa</translation>
+        </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Debesys</translation>
+        </message>
     </context>
     <context>
         <name>Scripts</name>
