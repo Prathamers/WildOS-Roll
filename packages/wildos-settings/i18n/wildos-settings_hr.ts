@@ -21448,6 +21448,26 @@
             <source>Taskbar corner icons</source>
             <translation>Ikone u kutu programske trake</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Prozirnost</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>Uz visoki kontrast programska traka ostaje neprozirna</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Koliko se radne površine vidi kroz programsku traku</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Uključite efekte prozirnosti u Postavke, Personalizacija da biste ovo koristili.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

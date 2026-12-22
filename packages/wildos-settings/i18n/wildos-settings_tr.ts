@@ -21418,6 +21418,26 @@
             <source>Taskbar corner icons</source>
             <translation>Görev çubuğu köşe simgeleri</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Saydamlık</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>Yüksek karşıtlık görev çubuğunu opak tutar</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Masaüstünün görev çubuğunun ne kadar arkasından göründüğü</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Bunu kullanmak için Ayarlar, Kişiselleştirme bölümünde Saydamlık efektlerini açın.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%%1</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

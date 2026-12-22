@@ -21448,6 +21448,26 @@
             <source>Taskbar corner icons</source>
             <translation>Иконе у углу траке задатака</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Провидност</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>Уз висок контраст трака задатака остаје непрозирна</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Колико се радне површине види кроз траку задатака</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Укључите Ефекте провидности у Подешавања, Персонализација да бисте ово користили.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

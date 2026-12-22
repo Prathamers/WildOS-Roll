@@ -21418,6 +21418,26 @@
             <source>Taskbar corner icons</source>
             <translation>工作列角落圖示</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>透明度</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>高對比會讓工作列保持不透明</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>工作列能透出多少桌面畫面</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>若要使用，請在「設定」的「個人化」中開啟「透明效果」。</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

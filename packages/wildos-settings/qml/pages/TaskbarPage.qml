@@ -323,6 +323,31 @@ PageScroll {
                     }
                 }
 
+                // Without the blur a clearer taskbar would show every shape
+                // behind it, so the theme's glass is as clear as it gets.
+                UI.SettingRow {
+                    title: qsTr("Transparency")
+                    description: UI.Style.contrast ? qsTr("High contrast keeps the taskbar solid")
+                        : System.transparency ? qsTr("How much of the desktop shows through the taskbar")
+                        : qsTr("Turn on Transparency effects in Settings, Personalisation to use this.")
+                    status: qsTr("%1%").arg(System.taskbarTransparency)
+
+                    UI.Slider {
+                        anchors.verticalCenter: parent.verticalCenter
+                        width: 170
+                        accessibleName: qsTr("Transparency")
+                        enabled: System.transparency && !UI.Style.contrast
+                        from: 0
+                        to: 100
+                        stepSize: 5
+                        value: System.taskbarTransparency
+                        onMoved: {
+                            System.taskbarTransparency = Math.round(value);
+                            value = Qt.binding(() => System.taskbarTransparency);
+                        }
+                    }
+                }
+
                 UI.SettingRow {
                     title: page.upright ? qsTr("Resize by dragging its inner edge") : qsTr("Resize by dragging its top edge")
                     description: page.upright ? qsTr("Drag the taskbar's edge left or right to any width and it stays there")

@@ -21433,6 +21433,26 @@
             <source>Taskbar corner icons</source>
             <translation>Icones de la cantonada de la barra de tasques</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Transparència</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>El contrast alt manté opaca la barra de tasques</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Quant de l'escriptori es veu a través de la barra de tasques</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Activa els efectes de transparència a Configuració, Personalització per utilitzar-ho.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

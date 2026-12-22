@@ -21418,6 +21418,26 @@
             <source>Taskbar corner icons</source>
             <translation>작업 표시줄 모퉁이 아이콘</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>투명도</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>고대비에서는 작업 표시줄이 불투명하게 유지됩니다</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>작업 표시줄 뒤로 바탕 화면이 비치는 정도</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>이 기능을 사용하려면 설정, 개인 설정에서 투명 효과를 켜세요.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

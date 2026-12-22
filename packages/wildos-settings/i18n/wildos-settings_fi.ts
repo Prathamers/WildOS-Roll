@@ -21433,6 +21433,26 @@
             <source>Taskbar corner icons</source>
             <translation>Tehtäväpalkin kulmakuvakkeet</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Läpinäkyvyys</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>Suuri kontrasti pitää tehtäväpalkin läpinäkymättömänä</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Kuinka paljon työpöydästä näkyy tehtäväpalkin läpi</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Ota käyttöön Läpinäkyvyystehosteet kohdassa Asetukset, Mukauttaminen, jotta voit käyttää tätä.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1 %</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

@@ -21448,6 +21448,26 @@
             <source>Taskbar corner icons</source>
             <translation>Užduočių juostos kampo piktogramos</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Skaidrumas</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>Esant dideliam kontrastui užduočių juosta lieka nepermatoma</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Kiek darbalaukio matosi pro užduočių juostą</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Kad tai naudotumėte, skiltyje Parametrai, Suasmeninimas įjunkite Skaidrumo efektus.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

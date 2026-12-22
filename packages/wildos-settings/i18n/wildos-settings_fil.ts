@@ -21433,6 +21433,26 @@
             <source>Taskbar corner icons</source>
             <translation>Mga icon sa sulok ng taskbar</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Transparency</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>Pinananatili ng high contrast na hindi naaaninag ang taskbar</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Gaano karami ng desktop ang nakikita sa likod ng taskbar</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>I-on ang Mga epekto ng transparency sa Mga Setting, Pag-personalize para magamit ito.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

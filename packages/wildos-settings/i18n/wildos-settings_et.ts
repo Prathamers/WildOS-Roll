@@ -21433,6 +21433,26 @@
             <source>Taskbar corner icons</source>
             <translation>Tegumiriba nurgaikoonid</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Läbipaistvus</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>Kõrge kontrastsus hoiab tegumiriba läbipaistmatuna</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Kui palju töölauda tegumiribast läbi paistab</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Selle kasutamiseks lülita Sätetes, Isikupärastamine sisse Läbipaistvusefektid.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

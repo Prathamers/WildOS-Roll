@@ -21448,6 +21448,26 @@
             <source>Taskbar corner icons</source>
             <translation>Uzdevumjoslas stūra ikonas</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Caurspīdīgums</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>Augsta kontrasta režīmā uzdevumjosla paliek necaurspīdīga</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Cik daudz darbvirsmas redzams caur uzdevumjoslu</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Lai to izmantotu, ieslēdziet Caurspīdīguma efektus sadaļā Iestatījumi, Personalizēšana.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

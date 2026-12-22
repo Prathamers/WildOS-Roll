@@ -21433,6 +21433,26 @@
             <source>Taskbar corner icons</source>
             <translation>টাস্কবারের কোণার আইকন</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>স্বচ্ছতা</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>হাই কনট্রাস্টে টাস্কবার অস্বচ্ছ থাকে</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>টাস্কবারের মধ্য দিয়ে ডেস্কটপের কতটা দেখা যায়</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>এটি ব্যবহার করতে সেটিংসে ব্যক্তিগতকরণের স্বচ্ছতার ইফেক্ট চালু করুন।</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

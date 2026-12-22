@@ -21433,6 +21433,26 @@
             <source>Taskbar corner icons</source>
             <translation>பணிப்பட்டி மூலை ஐகான்கள்</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>ஒளிஊடுருவல்</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>உயர் மாறுபாட்டில் பணிப்பட்டி ஒளிபுகாததாகவே இருக்கும்</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>பணிப்பட்டியின் வழியே டெஸ்க்டாப் எவ்வளவு தெரியும்</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>இதைப் பயன்படுத்த அமைப்புகள், தனிப்பயனாக்கத்தில் ஒளிஊடுருவல் விளைவுகளை இயக்கவும்.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

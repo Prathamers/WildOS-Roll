@@ -21433,6 +21433,26 @@
             <source>Taskbar corner icons</source>
             <translation>Hoekpictogrammen van de taakbalk</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Transparantie</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>Bij hoog contrast blijft de taakbalk ondoorzichtig</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Hoeveel van het bureaublad door de taakbalk heen zichtbaar is</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Schakel Transparantie-effecten in via Instellingen, Persoonlijke instellingen om dit te gebruiken.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

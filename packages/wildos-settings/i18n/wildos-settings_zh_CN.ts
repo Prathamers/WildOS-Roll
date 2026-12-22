@@ -21418,6 +21418,26 @@
             <source>Taskbar corner icons</source>
             <translation>任务栏角图标</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>透明度</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>高对比度会让任务栏保持不透明</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>任务栏中可以透出多少桌面画面</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>请在“设置 &gt; 个性化”中开启“透明效果”以使用此功能。</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

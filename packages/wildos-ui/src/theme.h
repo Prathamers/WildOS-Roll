@@ -64,6 +64,11 @@ class Theme : public QObject
     // A taskbar glass of its own (Overclock's is darker than its windows).
     Q_PROPERTY(bool hasTaskbarTint READ hasTaskbarTint NOTIFY themeChanged)
     Q_PROPERTY(QColor taskbarTint READ taskbarTint NOTIFY themeChanged)
+    // Settings > Personalisation > Taskbar > Transparency (wildosrc
+    // [Taskbar] Transparency): 0 is solid, 100 the clearest, and 25 the
+    // glass as the theme gives it. With Transparency effects off nothing
+    // blurs what is behind the bar, so it never goes past 25.
+    Q_PROPERTY(int taskbarTransparency READ taskbarTransparency NOTIFY taskbarTransparencyChanged)
     // A glass of its own for Start, the flyouts and menus. Mica's tints are
     // near neutral, so one tint cannot scale Dawn's blue panel glass to a
     // theme's window glass and its panel glass at once.
@@ -95,6 +100,7 @@ public:
     QColor glassTint() const;
     bool hasTaskbarTint() const { return themeMode() && m_taskbarTint.isValid(); }
     QColor taskbarTint() const { return m_taskbarTint; }
+    int taskbarTransparency() const { return m_taskbarTransparency; }
     bool hasPanelTint() const { return themeMode() && m_panelTint.isValid(); }
     QColor panelTint() const { return m_panelTint; }
     bool themeAccent() const;
@@ -112,16 +118,19 @@ Q_SIGNALS:
     void reducedMotionChanged();
     void strongerTextChanged();
     void themeChanged();
+    void taskbarTransparencyChanged();
 
 private:
     void read();
     void readTheme();
     void readAccessibility();
+    void readTaskbar();
     // The session is in the mode the theme was made for.
     bool themeMode() const;
 
     KConfigWatcher::Ptr m_watcher;
     KConfigWatcher::Ptr m_wildosWatcher;
+    KConfigWatcher::Ptr m_effectsWatcher;
     QTimer m_settle;
     QColor m_accent;
     bool m_dark = true;
@@ -137,6 +146,7 @@ private:
     QColor m_themeAccent;
     QColor m_glass;
     QColor m_taskbarTint;
+    int m_taskbarTransparency = 25;
     QColor m_panelTint;
     QColor m_textOnAccent;
     QColor m_accentText;

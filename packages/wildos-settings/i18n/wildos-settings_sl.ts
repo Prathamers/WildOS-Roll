@@ -21463,6 +21463,26 @@
             <source>Taskbar corner icons</source>
             <translation>Ikone v kotu opravilne vrstice</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Prosojnost</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>Pri visokem kontrastu opravilna vrstica ostane neprosojna</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Koliko namizja se vidi skozi opravilno vrstico</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Za uporabo vklopite učinke prosojnosti v Nastavitve, Prilagajanje.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1 %</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

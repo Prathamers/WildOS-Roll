@@ -21433,6 +21433,26 @@
             <source>Taskbar corner icons</source>
             <translation>టాస్క్‌బార్ మూల చిహ్నాలు</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>పారదర్శకత</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>హై కాంట్రాస్ట్‌లో టాస్క్‌బార్ అపారదర్శకంగానే ఉంటుంది</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>టాస్క్‌బార్ గుండా డెస్క్‌టాప్ ఎంత కనిపిస్తుంది</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>దీన్ని ఉపయోగించడానికి సెట్టింగ్‌లు, వ్యక్తిగతీకరణలో పారదర్శకత ప్రభావాలను ఆన్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

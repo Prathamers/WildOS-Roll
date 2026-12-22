@@ -21433,6 +21433,26 @@
             <source>Taskbar corner icons</source>
             <translation>टास्कबार कोपऱ्यातील आयकॉन</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>पारदर्शकता</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>हाय कॉन्ट्रास्टमध्ये टास्कबार अपारदर्शक राहतो</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>टास्कबारमधून डेस्कटॉप किती दिसतो</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>हे वापरण्यासाठी सेटिंग्ज, वैयक्तिकरण मध्ये पारदर्शकता प्रभाव चालू करा.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

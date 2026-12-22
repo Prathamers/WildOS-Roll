@@ -21493,6 +21493,26 @@
             <source>Taskbar corner icons</source>
             <translation>أيقونات زاوية شريط المهام</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>الشفافية</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>يُبقي التباين العالي شريط المهام غير شفاف</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>مقدار ما يظهر من سطح المكتب عبر شريط المهام</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>شغّل «تأثيرات الشفافية» في الإعدادات، التخصيص لاستخدام ذلك.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

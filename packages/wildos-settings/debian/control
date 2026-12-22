@@ -99,7 +99,7 @@ Depends:
 # Games that ask for it get the processor's full speed while they run; its
 # rule follows the Steam and 32-bit apps switch (settings-32bit).
  gamemode,
- wildos-ui (>= 0.1.86),
+ wildos-ui (>= 0.1.87),
 # Shift pressed five times is counted by its KWin plugin, which follows
 # the Accessibility switch for it. The border round Windows apps is one of
 # its KWin effects.

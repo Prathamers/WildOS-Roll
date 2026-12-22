@@ -21433,6 +21433,26 @@
             <source>Taskbar corner icons</source>
             <translation>Icônes du coin de la barre des tâches</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Transparence</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>Le contraste élevé garde la barre des tâches opaque</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>La part du bureau visible à travers la barre des tâches</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Activez Effets de transparence dans Paramètres, Personnalisation pour utiliser cette option.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1 %</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

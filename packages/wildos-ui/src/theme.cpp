@@ -70,6 +70,7 @@ Theme::Theme(QObject *parent)
     connect(this, &Theme::accentChanged, this, &Theme::themeChanged);
     readTheme();
     readAccessibility();
+    readTaskbar();
     m_wildosWatcher = KConfigWatcher::create(KSharedConfig::openConfig(QStringLiteral("wildosrc")));
     if (m_wildosWatcher) {
         connect(m_wildosWatcher.data(), &KConfigWatcher::configChanged, this, [this](const KConfigGroup &group) {
@@ -77,6 +78,8 @@ Theme::Theme(QObject *parent)
                 readTheme();
             } else if (group.name() == QLatin1String("Accessibility")) {
                 readAccessibility();
+            } else if (group.name() == QLatin1String("Taskbar")) {
+                readTaskbar();
             }
         });
     }
@@ -195,6 +198,35 @@ void Theme::readAccessibility()
     if (stronger != m_strongerText) {
         m_strongerText = stronger;
         Q_EMIT strongerTextChanged();
+    }
+}
+
+void Theme::readTaskbar()
+{
+    constexpr int standard = 25;
+    KSharedConfigPtr config = KSharedConfig::openConfig(QStringLiteral("wildosrc"));
+    config->reparseConfiguration();
+    int transparency = std::clamp(config->group(QStringLiteral("Taskbar")).readEntry("Transparency", standard), 0, 100);
+    // Only a bar clearer than standard depends on the blur, so nobody else
+    // pays for reading and watching KWin's settings.
+    if (transparency > standard) {
+        KSharedConfigPtr kwin = KSharedConfig::openConfig(QStringLiteral("kwinrc"));
+        if (!m_effectsWatcher) {
+            m_effectsWatcher = KConfigWatcher::create(kwin);
+            connect(m_effectsWatcher.data(), &KConfigWatcher::configChanged, this, [this](const KConfigGroup &group) {
+                if (group.name() == QLatin1String("Plugins")) {
+                    readTaskbar();
+                }
+            });
+        }
+        kwin->reparseConfiguration();
+        if (!kwin->group(QStringLiteral("Plugins")).readEntry("blurEnabled", true)) {
+            transparency = standard;
+        }
+    }
+    if (transparency != m_taskbarTransparency) {
+        m_taskbarTransparency = transparency;
+        Q_EMIT taskbarTransparencyChanged();
     }
 }
 

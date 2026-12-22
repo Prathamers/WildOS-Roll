@@ -21418,6 +21418,26 @@
             <source>Taskbar corner icons</source>
             <translation>Ikon sudut bar tugas</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Kelutsinaran</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>Kontras tinggi mengekalkan bar tugas legap</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Berapa banyak desktop kelihatan menembusi bar tugas</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Hidupkan Kesan ketelusan dalam Tetapan, Pemperibadian untuk menggunakan ini.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

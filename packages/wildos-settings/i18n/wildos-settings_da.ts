@@ -21433,6 +21433,26 @@
             <source>Taskbar corner icons</source>
             <translation>Ikoner i hjørnet af proceslinjen</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Gennemsigtighed</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>Høj kontrast holder proceslinjen ugennemsigtig</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Hvor meget af skrivebordet der skinner igennem proceslinjen</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Slå Gennemsigtighedseffekter til under Indstillinger, Tilpasning for at bruge dette.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

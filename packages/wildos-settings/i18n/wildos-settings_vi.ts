@@ -21418,6 +21418,26 @@
             <source>Taskbar corner icons</source>
             <translation>Biểu tượng góc thanh tác vụ</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Độ trong suốt</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>Độ tương phản cao giữ thanh tác vụ không trong suốt</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Mức màn hình nền hiện xuyên qua thanh tác vụ</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Hãy bật Hiệu ứng trong suốt trong Cài đặt, Cá nhân hóa để dùng tính năng này.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

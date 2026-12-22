@@ -200,6 +200,7 @@ System::System(QObject *parent)
             }
             if (group.name() == QLatin1String("Taskbar")) {
                 Q_EMIT taskbarSizeChanged();
+                Q_EMIT taskbarTransparencyChanged();
                 // The taskbar's own menu moves it too.
                 QString position = group.readEntry("Position", QStringLiteral("bottom"));
                 if (!QStringList{QStringLiteral("top"), QStringLiteral("left"), QStringLiteral("right")}.contains(position)) {
@@ -1489,6 +1490,20 @@ void System::setTaskbarShrinkWhenFull(bool on)
     Q_EMIT taskbarSizeChanged();
 }
 
+int System::taskbarTransparency() const
+{
+    return std::clamp(taskbarGroup().readEntry("Transparency", 25), 0, 100);
+}
+
+void System::setTaskbarTransparency(int percent)
+{
+    if (percent == taskbarTransparency()) {
+        return;
+    }
+    writeTaskbar("Transparency", std::clamp(percent, 0, 100));
+    Q_EMIT taskbarTransparencyChanged();
+}
+
 void System::reconfigureKWin()
 {
     auto message = QDBusMessage::createMethodCall(QStringLiteral("org.kde.KWin"), QStringLiteral("/KWin"), QStringLiteral("org.kde.KWin"),
@@ -1839,8 +1854,9 @@ void System::setTransparency(bool on)
 {
     KSharedConfigPtr config = KSharedConfig::openConfig(QStringLiteral("kwinrc"));
     KConfigGroup plugins = config->group(QStringLiteral("Plugins"));
-    plugins.writeEntry("blurEnabled", on);
-    plugins.writeEntry("contrastEnabled", on);
+    // Notified, as a taskbar made clearer than standard follows it.
+    plugins.writeEntry("blurEnabled", on, KConfig::Notify);
+    plugins.writeEntry("contrastEnabled", on, KConfig::Notify);
     config->sync();
     for (const QString &effect : {QStringLiteral("blur"), QStringLiteral("contrast")}) {
         auto message = QDBusMessage::createMethodCall(QStringLiteral("org.kde.KWin"), QStringLiteral("/Effects"), QStringLiteral("org.kde.kwin.Effects"),

@@ -21418,6 +21418,26 @@
             <source>Taskbar corner icons</source>
             <translation>ไอคอนมุมแถบงาน</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>ความโปร่งใส</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>คอนทราสต์สูงทำให้แถบงานทึบอยู่เสมอ</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>มองเห็นเดสก์ท็อปผ่านแถบงานได้มากแค่ไหน</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>เปิดเอฟเฟกต์ความโปร่งใสใน การตั้งค่า การปรับแต่งในแบบของคุณ เพื่อใช้ตัวเลือกนี้</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

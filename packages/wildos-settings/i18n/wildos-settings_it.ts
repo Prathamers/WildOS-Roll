@@ -21433,6 +21433,26 @@
             <source>Taskbar corner icons</source>
             <translation>Icone nell'angolo della barra delle applicazioni</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Trasparenza</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>Il contrasto elevato mantiene opaca la barra delle applicazioni</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Quanto del desktop si vede attraverso la barra delle applicazioni</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Attiva gli effetti di trasparenza in Impostazioni, Personalizzazione per usarlo.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

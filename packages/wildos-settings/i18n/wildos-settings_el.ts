@@ -21433,6 +21433,26 @@
             <source>Taskbar corner icons</source>
             <translation>Εικονίδια γωνίας γραμμής εργασιών</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Διαφάνεια</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>Η υψηλή αντίθεση διατηρεί τη γραμμή εργασιών αδιαφανή</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Πόσο από την επιφάνεια εργασίας φαίνεται μέσα από τη γραμμή εργασιών</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Ενεργοποιήστε τα εφέ διαφάνειας στις Ρυθμίσεις, Εξατομίκευση για να το χρησιμοποιήσετε.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

@@ -21433,6 +21433,26 @@
             <source>Taskbar corner icons</source>
             <translation>Ícones de canto da barra de tarefas</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Transparência</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>O contraste elevado mantém a barra de tarefas opaca</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Quanto do ambiente de trabalho se vê através da barra de tarefas</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Ative os Efeitos de transparência em Definições, Personalização para utilizar isto.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

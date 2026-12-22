@@ -21418,6 +21418,26 @@
             <source>Taskbar corner icons</source>
             <translation>Tálca sarokikonjai</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Átlátszóság</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>Nagy kontraszt mellett a tálca átlátszatlan marad</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Mennyire látszik át az asztal a tálcán</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>A használatához kapcsolja be az Átlátszósági effektusokat a Beállítások, Testreszabás alatt.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

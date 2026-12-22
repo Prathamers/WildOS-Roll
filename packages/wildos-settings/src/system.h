@@ -96,6 +96,9 @@ class System : public QObject
     Q_PROPERTY(int taskbarSize READ taskbarSize WRITE setTaskbarSize NOTIFY taskbarSizeChanged)
     Q_PROPERTY(bool taskbarEdgeResize READ taskbarEdgeResize WRITE setTaskbarEdgeResize NOTIFY taskbarSizeChanged)
     Q_PROPERTY(bool taskbarShrinkWhenFull READ taskbarShrinkWhenFull WRITE setTaskbarShrinkWhenFull NOTIFY taskbarSizeChanged)
+    // How clear the taskbar's glass is, 0 to 100, 25 being the theme's own
+    // glass (wildosrc [Taskbar] Transparency, which WildOS.UI's Style draws).
+    Q_PROPERTY(int taskbarTransparency READ taskbarTransparency WRITE setTaskbarTransparency NOTIFY taskbarTransparencyChanged)
     Q_PROPERTY(QString wallpaperName READ wallpaperName NOTIFY wallpaperChanged)
     Q_PROPERTY(bool slideshow READ slideshow NOTIFY wallpaperChanged)
     Q_PROPERTY(QString slideshowFolder READ slideshowFolder NOTIFY wallpaperChanged)
@@ -197,6 +200,8 @@ public:
     void setTaskbarEdgeResize(bool on);
     bool taskbarShrinkWhenFull() const;
     void setTaskbarShrinkWhenFull(bool on);
+    int taskbarTransparency() const;
+    void setTaskbarTransparency(int percent);
     QString wallpaperName() const;
     bool slideshow() const { return m_slideshow; }
     bool modeWallpapers() const { return m_wallpaperPair.on; }
@@ -339,6 +344,7 @@ Q_SIGNALS:
     void taskbarWinModeStatusChanged();
     void taskbarShowDesktopChanged();
     void taskbarSizeChanged();
+    void taskbarTransparencyChanged();
     void transparencyChanged();
     void textScaleChanged();
     void updatePolicyChanged();

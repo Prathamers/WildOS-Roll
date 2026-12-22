@@ -21433,6 +21433,26 @@
             <source>Taskbar corner icons</source>
             <translation>Ikoner i hjørnet av oppgavelinjen</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Gjennomsiktighet</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>Høy kontrast holder oppgavelinjen ugjennomsiktig</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Hvor mye av skrivebordet som vises gjennom oppgavelinjen</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Slå på gjennomsiktighetseffekter i Innstillinger, Tilpasning for å bruke dette.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

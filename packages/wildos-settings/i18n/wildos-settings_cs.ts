@@ -21448,6 +21448,26 @@
             <source>Taskbar corner icons</source>
             <translation>Ikony v rohu hlavního panelu</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Průhlednost</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>Vysoký kontrast ponechává hlavní panel neprůhledný</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Kolik z plochy je přes hlavní panel vidět</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Chcete-li to použít, zapněte efekty průhlednosti v části Nastavení, Přizpůsobení.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1 %</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

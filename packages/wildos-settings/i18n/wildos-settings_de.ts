@@ -21433,6 +21433,26 @@
             <source>Taskbar corner icons</source>
             <translation>Symbole in der Taskleistenecke</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Transparenz</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>Bei hohem Kontrast bleibt die Taskleiste undurchsichtig</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Wie viel vom Desktop durch die Taskleiste hindurchscheint</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Schalten Sie dafür unter Einstellungen, Personalisierung die Transparenzeffekte ein.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1 %</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

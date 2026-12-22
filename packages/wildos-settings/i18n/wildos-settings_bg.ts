@@ -21433,6 +21433,26 @@
             <source>Taskbar corner icons</source>
             <translation>Икони в ъгъла на лентата на задачите</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Прозрачност</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>При висок контраст лентата на задачите остава плътна</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Колко от работния плот се вижда през лентата на задачите</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Включете „Ефекти на прозрачност“ в Настройки, Персонализиране, за да използвате това.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

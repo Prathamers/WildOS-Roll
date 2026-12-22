@@ -276,11 +276,41 @@ QtObject {
     // The taskbar (wildos-shell): docked along the bottom, or the floating
     // pills. A theme can give the docked bar a glass of its own; the pills
     // then take the same colour, as much lighter as the stock pills are.
-    readonly property color taskbarDocked: contrast ? "#000000" : solidified(Theme.hasTaskbarTint ? Theme.taskbarTint
-        : dark ? tinted(18, 20, 28, 0.92) : tinted(238, 238, 238, 0.94))
+    readonly property color taskbarDocked: contrast ? "#000000" : solidified(seeThrough(Theme.hasTaskbarTint ? Theme.taskbarTint
+        : dark ? tinted(18, 20, 28, 0.92) : tinted(238, 238, 238, 0.94)))
     // The pills are the floating Mica: the window colour at the taskbar's
     // opacity, so they stay as much lighter than the docked bar as before.
-    readonly property color taskbarFloating: glassFloat
+    readonly property color taskbarFloating: contrast ? "#000000"
+        : solidified(seeThrough(dark ? tinted(24, 26, 34, 0.92) : tinted(243, 243, 243, 0.94)))
+    // The taskbar's glass at the transparency chosen for it: solid at 0, as
+    // designed at 25 and at 100 as clear as it can be and still be read.
+    function seeThrough(c) {
+        const t = Theme.taskbarTransparency;
+        if (t === 25) {
+            return c;
+        }
+        const a = t < 25 ? 1 - (1 - c.a) * t / 25 : c.a - (c.a - clearestAlpha(c)) * (t - 25) / 75;
+        return Qt.rgba(c.r, c.g, c.b, a);
+    }
+    // The least alpha at which the clock's muted ink still has WCAG AA's
+    // 4.5:1 on this glass over the worst wallpaper for it, white behind dark
+    // glass or black behind light. Everything else on the bar is stronger.
+    function clearestAlpha(c) {
+        const behind = dark ? 1 : 0;
+        const ink = dark ? 0.786 : 0.606;
+        const reads = a => {
+            const bar = Qt.rgba(c.r * a + behind * (1 - a), c.g * a + behind * (1 - a), c.b * a + behind * (1 - a), 1);
+            const text = Qt.rgba(bar.r * (1 - ink) + behind * ink, bar.g * (1 - ink) + behind * ink, bar.b * (1 - ink) + behind * ink, 1);
+            const one = luminance(bar) + 0.05;
+            const other = luminance(text) + 0.05;
+            return Math.max(one, other) / Math.min(one, other) >= 4.5;
+        };
+        let a = c.a;
+        while (a > 0.5 && reads(a - 0.01)) {
+            a -= 0.01;
+        }
+        return a;
+    }
     function solidified(c) {
         return Qt.rgba(c.r, c.g, c.b, solid(c.a));
     }

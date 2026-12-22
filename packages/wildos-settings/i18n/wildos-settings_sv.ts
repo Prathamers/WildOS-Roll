@@ -21433,6 +21433,26 @@
             <source>Taskbar corner icons</source>
             <translation>Ikoner i aktivitetsfältets hörn</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Genomskinlighet</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>Hög kontrast håller aktivitetsfältet ogenomskinligt</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Hur mycket av skrivbordet som syns genom aktivitetsfältet</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Aktivera Transparenseffekter i Inställningar, Anpassning för att använda detta.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1 %</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

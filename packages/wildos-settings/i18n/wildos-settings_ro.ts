@@ -21448,6 +21448,26 @@
             <source>Taskbar corner icons</source>
             <translation>Pictograme din colțul barei de activități</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Transparență</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>Contrastul ridicat păstrează bara de activități opacă</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Cât din desktop se vede prin bara de activități</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Activați Efectele de transparență în Setări, Personalizare pentru a folosi aceasta.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

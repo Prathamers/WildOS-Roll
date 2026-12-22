@@ -21418,6 +21418,26 @@
             <source>Taskbar corner icons</source>
             <translation>タスクバーのコーナー アイコン</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>透明度</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>ハイ コントラストではタスクバーは不透明のままです</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>タスクバー越しにデスクトップが透けて見える度合い</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>これを使うには、[設定]、[個人用設定] で透明効果をオンにしてください。</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

@@ -21448,6 +21448,26 @@
             <source>Taskbar corner icons</source>
             <translation>Ikony w rogu paska zadań</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Przezroczystość</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>Przy dużym kontraście pasek zadań pozostaje nieprzezroczysty</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Jak bardzo pulpit prześwituje przez pasek zadań</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Włącz Efekty przezroczystości w obszarze Ustawienia, Personalizacja, aby z tego korzystać.</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

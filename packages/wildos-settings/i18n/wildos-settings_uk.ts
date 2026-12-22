@@ -21448,6 +21448,26 @@
             <source>Taskbar corner icons</source>
             <translation>Значки в кутку панелі завдань</translation>
         </message>
+        <message>
+            <source>Transparency</source>
+            <translation>Прозорість</translation>
+        </message>
+        <message>
+            <source>High contrast keeps the taskbar solid</source>
+            <translation>За високої контрастності панель завдань залишається непрозорою</translation>
+        </message>
+        <message>
+            <source>How much of the desktop shows through the taskbar</source>
+            <translation>Наскільки робочий стіл видно крізь панель завдань</translation>
+        </message>
+        <message>
+            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
+            <translation>Щоб це використовувати, увімкніть «Ефекти прозорості» в розділі «Параметри &gt; Персоналізація».</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>
