@@ -21,3 +21,6 @@ StandardOutput=journal
 StandardError=journal
 # A person may sit at the manager as long as they like.
 TimeoutStartSec=infinity
+# A keyboard that never answers leaves a process waiting on it for up to
+# five seconds a question (keys.c). Start-up does not wait for that.
+KillMode=process

@@ -9,6 +9,7 @@
 #include "sm.h"
 
 #include <dirent.h>
+#include <errno.h>
 #include <fcntl.h>
 #include <linux/hidraw.h>
 #include <linux/input.h>
@@ -19,6 +20,9 @@
 #include <sys/ioctl.h>
 #include <termios.h>
 #include <unistd.h>
+
+/* A keyboard that answers does so in a few milliseconds. */
+#define ANSWER_MS 400
 
 struct sm_keys {
     int fd;
@@ -58,7 +62,7 @@ static bool held_seen(int code, int *keyboards)
  * that went down before the kernel was listening is never mentioned; asked
  * outright for its state, it lists the keys held now. `usage` is the key's
  * number in the USB keyboard table. */
-static bool held_asked(int usage)
+static bool ask_keyboards(int usage)
 {
     DIR *d = opendir("/sys/class/hidraw");
     if (!d)
@@ -100,12 +104,41 @@ static bool held_asked(int usage)
         for (int id = 0; id < 3 && !held; id++) {
             unsigned char report[64] = { (unsigned char)id };
             int got = ioctl(fd, HIDIOCGINPUT(sizeof report), report);
+            if (got < 0 && errno == ETIMEDOUT)
+                break;
             for (int i = 2; i < got && i < 10; i++)
                 held = held || report[i] == usage;
         }
         close(fd);
     }
     closedir(d);
+    return held;
+}
+
+/* Some keyboards never answer, and the kernel then waits five seconds for
+ * each question, in a way nothing can interrupt: one held up every start by
+ * half a minute (#443). So another process asks, and is left behind if it
+ * takes too long. Nothing is asked again after that. */
+static bool held_asked(int usage)
+{
+    static bool silent;
+    int answer[2];
+    if (silent || pipe2(answer, O_CLOEXEC))
+        return false;
+    pid_t pid = fork();
+    if (pid == 0) {
+        char held = ask_keyboards(usage);
+        _exit(write(answer[1], &held, 1) != 1);
+    }
+    close(answer[1]);
+    char held = 0;
+    struct pollfd p = { .fd = answer[0], .events = POLLIN };
+    if (pid > 0) {
+        silent = poll(&p, 1, ANSWER_MS) == 0;
+        if (!silent && read(answer[0], &held, 1) != 1)
+            held = 0;
+    }
+    close(answer[0]);
     return held;
 }
 
