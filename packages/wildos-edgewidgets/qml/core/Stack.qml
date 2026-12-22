@@ -56,6 +56,44 @@ Item {
         }
         return index;
     }
+    // How far the widgets can scroll, and where edit mode has them. Taking
+    // a widget out or putting one in builds the others again, which sends
+    // the list back to its start; it then returns to here. At the end it is
+    // Infinity, so that a widget added there shows.
+    readonly property real furthest: Math.max(0, vertical ? flick.contentHeight - flick.height : flick.contentWidth - flick.width)
+    property real offset: 0
+    onFurthestChanged: if (editing) Qt.callLater(show)
+
+    signal scrolled()
+
+    function show() {
+        const at = Math.max(0, Math.min(furthest, offset));
+        if (vertical) {
+            flick.contentY = at;
+        } else {
+            flick.contentX = at;
+        }
+    }
+    function scrollBy(distance) {
+        const from = vertical ? flick.contentY : flick.contentX;
+        offset = from + distance >= furthest ? Infinity : Math.max(0, from + distance);
+        show();
+    }
+
+    // A widget held near either end of a full edge scrolls it that way,
+    // faster the nearer the end.
+    property real pull: 0
+    function pullFrom(point) {
+        const zone = 48;
+        const at = vertical ? point.y - frame.y : point.x - frame.x;
+        const length = vertical ? frame.height : frame.width;
+        pull = at < zone ? at / zone - 1 : at > length - zone ? 1 - (length - at) / zone : 0;
+    }
+    FrameAnimation {
+        running: stack.pull !== 0 && stack.hot
+        onTriggered: stack.scrollBy(stack.pull * 700 * Math.min(frameTime, 0.05))
+    }
+
     function frameContains(point) {
         return point.x >= frame.x && point.x <= frame.x + frame.width && point.y >= frame.y && point.y <= frame.y + frame.height;
     }
@@ -106,27 +144,26 @@ Item {
         interactive: !stack.editing && (stack.vertical ? contentHeight > height : contentWidth > width)
         contentWidth: stack.vertical ? width : line.width + 2 * stack.pad
         contentHeight: stack.vertical ? line.height + 2 * stack.pad : height
+        onContentXChanged: stack.scrolled()
+        onContentYChanged: stack.scrolled()
 
-        WheelHandler {
-            enabled: stack.editing
-            onWheel: (event) => {
-                const delta = event.angleDelta.y !== 0 ? event.angleDelta.y : event.angleDelta.x;
-                if (stack.vertical) {
-                    flick.contentY = Math.max(0, Math.min(flick.contentHeight - flick.height, flick.contentY - delta));
-                } else {
-                    flick.contentX = Math.max(0, Math.min(flick.contentWidth - flick.width, flick.contentX - delta));
-                }
-            }
-        }
-
-        // A wheel over a strip scrolls it sideways, as a mouse has no
+        // On Wayland Qt calls every wheel a touchpad, a mouse's too, and a
+        // handler left at its default takes only a mouse's (#436).
+        //
+        // In edit mode, and over a strip at any time, as a mouse has no
         // sideways wheel.
         WheelHandler {
-            enabled: !stack.editing && !stack.vertical
-            acceptedDevices: PointerDevice.Mouse
-            onWheel: (event) => {
-                flick.contentX = Math.max(0, Math.min(flick.contentWidth - flick.width, flick.contentX - event.angleDelta.y));
-            }
+            enabled: stack.editing || !stack.vertical
+            acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad
+            onWheel: event => stack.scrollBy(-(event.pixelDelta.y || event.angleDelta.y))
+        }
+        // Fingers moving sideways, which the strip takes itself outside edit
+        // mode.
+        WheelHandler {
+            enabled: stack.editing && !stack.vertical
+            orientation: Qt.Horizontal
+            acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad
+            onWheel: event => stack.scrollBy(-(event.pixelDelta.x || event.angleDelta.x))
         }
 
         // Each slot carries the gap before it, so the slot of a widget

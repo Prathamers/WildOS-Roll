@@ -36,6 +36,7 @@ Window {
 
     // The drag in progress: { id, from, title, offset }.
     property var drag: null
+    property point dragPoint
     property string dropEdge: ""
     property int dropIndex: -1
     readonly property bool animate: !UI.Style.reducedMotion && !EdgeApp.locked && !EdgeApp.gaming
@@ -50,6 +51,8 @@ Window {
         draggedId: overlay.drag && overlay.drag.from === edge ? overlay.drag.id : ""
         dropIndex: overlay.dropEdge === edge ? overlay.dropIndex : -1
         hot: overlay.dropEdge === edge
+        // The widgets move under a pointer that stays where it is.
+        onScrolled: if (hot) overlay.moveDrag(overlay.dragPoint)
     }
 
     function stackFor(edge) {
@@ -73,6 +76,7 @@ Window {
         if (!drag) {
             return;
         }
+        dragPoint = point;
         ghost.x = point.x - Math.min(drag.offset.x, ghost.width - 12);
         ghost.y = point.y - Math.min(drag.offset.y, ghost.height - 12);
         let edge = "";
@@ -84,7 +88,14 @@ Window {
             }
         }
         dropEdge = edge;
-        dropIndex = edge.length > 0 ? stackFor(edge).indexAt(stackFor(edge).mapFromItem(null, point.x, point.y)) : -1;
+        if (edge.length === 0) {
+            dropIndex = -1;
+            return;
+        }
+        const stack = stackFor(edge);
+        const at = stack.mapFromItem(null, point.x, point.y);
+        dropIndex = stack.indexAt(at);
+        stack.pullFrom(at);
     }
 
     function endDrag() {

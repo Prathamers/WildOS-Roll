@@ -110,6 +110,14 @@ set(EVENTS_QML_DIR ${QT6_INSTALL_QML}/org/wildos/calendarevents)
 install(TARGETS wildos-calendarevents LIBRARY DESTINATION ${EVENTS_QML_DIR})
 install(FILES ${CMAKE_CURRENT_BINARY_DIR}/org/wildos/calendarevents/qmldir DESTINATION ${EVENTS_QML_DIR})
 
+# cmake -DWILDOS_EDGEWIDGETS_TESTS=ON, then ctest. Needs an installed
+# wildos-ui.
+option(WILDOS_EDGEWIDGETS_TESTS "Build the tests" OFF)
+if(WILDOS_EDGEWIDGETS_TESTS)
+    enable_testing()
+    add_test(NAME qml COMMAND ${CMAKE_CURRENT_SOURCE_DIR}/tests/qml/run.sh)
+endif()
+
 # Settings starts and stops this unit when widgets are switched, and the
 # D-Bus activation file names it; both now ask wildos-session's part.
 # Under /usr/lib whatever the library layout: systemd only looks there.
