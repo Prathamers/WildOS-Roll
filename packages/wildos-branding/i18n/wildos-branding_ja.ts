@@ -907,10 +907,6 @@
             <translation>Wi-Fi、%1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>イーサネット、%1。ネットワークの設定を開きます</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>Bluetooth デバイスを表示</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>接続しています</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>Ethernet 接続を表示</translation>
         </message>
     </context>
     <context>
@@ -3728,6 +3728,36 @@
         <message>
             <source>Getting ready</source>
             <translation>準備しています</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>ネットワークの設定</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>接続済み、インターネットなし</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>接続</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>キャンセル</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>切断</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>未接続</translation>
         </message>
     </context>
     <context>

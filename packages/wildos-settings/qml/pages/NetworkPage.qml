@@ -5,9 +5,10 @@ import WildOS.Settings
 import WildOS.UI as UI
 
 // Network and internet: Wi-Fi on or off, flight mode, nearby networks with
-// connecting and password entry, and Ethernet. Everything goes through
-// plasma-nm, the same code as the network icon in the tray; the rarer
-// settings (VPN, proxy, IP addresses) are on Advanced network settings.
+// connecting and password entry, and each Ethernet port. Wi-Fi goes through
+// plasma-nm and Ethernet through WildOS.UI's WiredPorts, the same code as the
+// network icon in the tray; the rarer settings (VPN, proxy, IP addresses) are
+// on Advanced network settings.
 PageScroll {
     id: page
 
@@ -19,6 +20,10 @@ PageScroll {
 
     PlasmaNM.Handler {
         id: handler
+    }
+
+    UI.WiredPorts {
+        id: ports
     }
 
     PlasmaNM.AvailableDevices {
@@ -49,7 +54,8 @@ PageScroll {
         description: summary.address.missing ? summary.address.text : summary.connected
             ? (summary.online ? qsTr("You are online.") : qsTr("This network is not giving internet access. You might need to sign in to it in your browser."))
             : PlasmaNM.Configuration.airplaneModeEnabled ? qsTr("Flight mode is on, so wireless connections are off.")
-            : summary.enabledConnections.wirelessEnabled ? qsTr("Pick a network below to connect.")
+            : summary.enabledConnections.wirelessEnabled || !devices.wirelessDeviceAvailable && ports.ports.some(port => port.canConnect)
+                ? qsTr("Pick a network below to connect.")
             : qsTr("Turn on Wi-Fi to see networks nearby.")
 
         UI.Button {
@@ -65,6 +71,17 @@ PageScroll {
         Layout.fillWidth: true
         launches: false
         onChangeAsked: Navigator.open("firewall")
+    }
+
+    Connections {
+        target: ports
+        function onFailed(title, reason) {
+            notice.show(title, reason, true);
+        }
+    }
+
+    Notice {
+        id: notice
     }
 
     WifiDriverCard {}
@@ -215,21 +232,61 @@ PageScroll {
         }
     }
 
+    ColumnLayout {
+        Layout.fillWidth: true
+        visible: ports.count > 0
+        spacing: 10
+
+        SectionTitle {
+            text: "Ethernet"
+        }
+
+        // By number, so a port changing its state keeps its card, and the
+        // button just pressed keeps the keyboard.
+        Repeater {
+            model: ports.count
+
+            UI.Card {
+                id: card
+                required property int index
+                readonly property var port: ports.ports[index] || ({})
+                readonly property bool noInternet: port.state === "connected" && summary.address.missing
+                    && summary.address.problem.device === port.interface
+                readonly property string words: noInternet ? qsTr("Connected, no internet") : port.text || ""
+
+                Layout.fillWidth: true
+
+                UI.SettingRow {
+                    width: parent.width
+                    iconName: "ethernet"
+                    title: card.port.title || ""
+                    description: card.port.model ? card.port.model + ". " + card.words : card.words
+
+                    UI.Button {
+                        anchors.verticalCenter: parent.verticalCenter
+                        visible: card.port.canPrefer === true
+                        enabled: ports.busy.length === 0
+                        text: qsTr("Use this one first")
+                        onClicked: ports.useFirst(card.port.interface)
+                    }
+
+                    UI.Button {
+                        anchors.verticalCenter: parent.verticalCenter
+                        visible: card.port.canConnect === true || card.port.canDisconnect === true
+                        enabled: ports.busy.length === 0
+                        text: card.port.canConnect ? qsTr("Connect") : qsTr("Disconnect")
+                        onClicked: card.port.canConnect ? ports.connectPort(card.port.interface) : ports.disconnectPort(card.port.interface)
+                    }
+                }
+            }
+        }
+    }
+
     UI.Card {
         Layout.fillWidth: true
 
         Column {
             width: parent.width
-
-            UI.SettingRow {
-                visible: devices.wiredDeviceAvailable
-                iconName: "ethernet"
-                title: "Ethernet"
-                description: summary.connected && !summary.wifi && summary.address.missing ? qsTr("Connected, no internet")
-                    : summary.connected && !summary.wifi ? qsTr("Connected. Addresses and other details are in the advanced settings.") : qsTr("Not connected. Plug in a network cable to use it.")
-                chevron: true
-                onClicked: Navigator.open("networkadvanced")
-            }
 
             UI.SettingRow {
                 iconName: "globe"

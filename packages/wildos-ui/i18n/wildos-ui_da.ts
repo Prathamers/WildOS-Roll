@@ -493,4 +493,59 @@
             <translation>Luk</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>Ethernet på en dockingstation eller hub</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>USB-Ethernet</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>Indbygget Ethernet</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>Tilsluttet, bruges først til internettet</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Forbundet</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Opretter forbindelse</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>Afbrudt, indtil du opretter forbindelse igen, også efter en genstart</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>Intet kabel sat i</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Ikke forbundet</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>%1 blev ikke ændret</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Wild OS kunne ikke ændre det. Prøv igen.</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>%1 oprettede ikke forbindelse</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>Kontrollér kablet, og prøv igen.</translation>
+        </message>
+    </context>
 </TS>

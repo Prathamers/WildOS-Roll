@@ -11871,14 +11871,6 @@
             <translation>Odustani</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Povezano. Adrese i ostale pojedinosti nalaze se u naprednim postavkama.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Nije povezano. Priključite mrežni kabel da je koristite.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Napredne mrežne postavke</translation>
         </message>
@@ -11889,6 +11881,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Povezano, bez interneta</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Koristi prvo ovaj</translation>
         </message>
     </context>
     <context>

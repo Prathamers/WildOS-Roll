@@ -907,10 +907,6 @@
             <translation>Wi-Fi, %1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>Ethernet, %1. Otvara postavke mreže</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>Prikaži Bluetooth uređaje</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>Povezivanje</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>Prikaži Ethernet veze</translation>
         </message>
     </context>
     <context>
@@ -3732,6 +3732,36 @@
         <message>
             <source>Getting ready</source>
             <translation>Priprema</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>Postavke mreže</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>Povezano, bez interneta</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Poveži</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Odustani</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Prekini vezu</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Nije povezano</translation>
         </message>
     </context>
     <context>

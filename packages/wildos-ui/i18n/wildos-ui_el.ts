@@ -493,4 +493,59 @@
             <translation>Κλείσιμο</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>Ethernet σε βάση σύνδεσης ή διανομέα</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>Ethernet USB</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>Ενσωματωμένο Ethernet</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>Συνδεδεμένο, χρησιμοποιείται πρώτο για το Διαδίκτυο</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Συνδεδεμένο</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Σύνδεση</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>Αποσυνδεδεμένο μέχρι να το συνδέσετε ξανά, ακόμη και μετά από επανεκκίνηση</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>Δεν έχει συνδεθεί καλώδιο</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Χωρίς σύνδεση</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>Το %1 δεν άλλαξε</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Το Wild OS δεν μπόρεσε να το αλλάξει. Δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>Το %1 δεν συνδέθηκε</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>Ελέγξτε το καλώδιο και δοκιμάστε ξανά.</translation>
+        </message>
+    </context>
 </TS>

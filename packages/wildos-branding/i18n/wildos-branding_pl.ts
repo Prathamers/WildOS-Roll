@@ -907,10 +907,6 @@
             <translation>Wi-Fi, %1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>Ethernet, %1. Otwiera ustawienia sieci</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>Pokaż urządzenia Bluetooth</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>Łączenie</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>Pokaż połączenia Ethernet</translation>
         </message>
     </context>
     <context>
@@ -3732,6 +3732,36 @@
         <message>
             <source>Getting ready</source>
             <translation>Przygotowywanie</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>Ustawienia sieci</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>Połączono, brak internetu</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Połącz</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anuluj</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Rozłącz</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Brak połączenia</translation>
         </message>
     </context>
     <context>

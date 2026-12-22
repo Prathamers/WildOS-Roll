@@ -907,10 +907,6 @@
             <translation>Wi-Fi, %1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>Ethernet, %1. Avaa verkkoasetukset</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>Näytä Bluetooth-laitteet</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>Yhdistetään</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>Näytä Ethernet-yhteydet</translation>
         </message>
     </context>
     <context>
@@ -3730,6 +3730,36 @@
         <message>
             <source>Getting ready</source>
             <translation>Valmistellaan</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>Verkkoasetukset</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>Yhdistetty, ei internetyhteyttä</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Yhdistä</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Peruuta</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Katkaise yhteys</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Ei yhteyttä</translation>
         </message>
     </context>
     <context>

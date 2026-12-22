@@ -907,10 +907,6 @@
             <translation>Wi-Fi, %1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>Ethernet, %1. Открывает параметры сети</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>Показать устройства Bluetooth</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>Подключение</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>Показать подключения Ethernet</translation>
         </message>
     </context>
     <context>
@@ -3732,6 +3732,36 @@
         <message>
             <source>Getting ready</source>
             <translation>Подготовка</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>Параметры сети</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>Подключено, без интернета</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Подключиться</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отмена</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Отключиться</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Нет подключения</translation>
         </message>
     </context>
     <context>

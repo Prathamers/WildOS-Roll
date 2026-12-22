@@ -11863,14 +11863,6 @@
             <translation>Avbryt</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Tilkoblet. Adresser og andre detaljer finner du i de avanserte innstillingene.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Ikke tilkoblet. Koble til en nettverkskabel for å bruke det.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Avanserte nettverksinnstillinger</translation>
         </message>
@@ -11881,6 +11873,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Tilkoblet, ingen Internett-tilgang</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Bruk denne først</translation>
         </message>
     </context>
     <context>

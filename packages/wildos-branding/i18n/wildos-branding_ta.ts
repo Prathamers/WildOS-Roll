@@ -907,10 +907,6 @@
             <translation>Wi-Fi, %1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>ஈதர்நெட், %1. நெட்வொர்க் அமைப்புகளைத் திறக்கும்</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>புளூடூத் சாதனங்களைக் காட்டு</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>இணைக்கிறது</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>Ethernet இணைப்புகளைக் காட்டு</translation>
         </message>
     </context>
     <context>
@@ -3730,6 +3730,36 @@
         <message>
             <source>Getting ready</source>
             <translation>தயாராகிறது</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>நெட்வொர்க் அமைப்புகள்</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>இணைக்கப்பட்டது, இணையம் இல்லை</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>இணை</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ரத்துசெய்</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>துண்டி</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>இணைக்கப்படவில்லை</translation>
         </message>
     </context>
     <context>

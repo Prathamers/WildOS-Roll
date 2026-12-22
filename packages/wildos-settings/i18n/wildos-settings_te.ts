@@ -11863,14 +11863,6 @@
             <translation>రద్దు చేయి</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>కనెక్ట్ అయింది. చిరునామాలు మరియు ఇతర వివరాలు అధునాతన సెట్టింగ్‌లలో ఉన్నాయి.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>కనెక్ట్ కాలేదు. దీన్ని ఉపయోగించడానికి నెట్‌వర్క్ కేబుల్‌ను ప్లగ్ చేయండి.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>అధునాతన నెట్‌వర్క్ సెట్టింగ్‌లు</translation>
         </message>
@@ -11881,6 +11873,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>కనెక్ట్ అయింది, ఇంటర్నెట్ లేదు</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>దీన్ని ముందుగా ఉపయోగించు</translation>
         </message>
     </context>
     <context>

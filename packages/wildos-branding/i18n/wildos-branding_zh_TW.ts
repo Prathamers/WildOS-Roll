@@ -907,10 +907,6 @@
             <translation>Wi-Fi，%1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>乙太網路，%1。開啟網路設定</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>顯示 Bluetooth 裝置</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>正在連線</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>顯示 Ethernet 連線</translation>
         </message>
     </context>
     <context>
@@ -3728,6 +3728,36 @@
         <message>
             <source>Getting ready</source>
             <translation>正在準備</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>網路設定</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>已連線，無法連上網際網路</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>連線</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>中斷連線</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>未連線</translation>
         </message>
     </context>
     <context>

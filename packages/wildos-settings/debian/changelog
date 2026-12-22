@@ -1,3 +1,11 @@
+wildos-settings (0.1.305) trixie; urgency=medium
+
+  * Network and internet shows each Ethernet port on its own card, with
+    Disconnect or Connect, and "Use this one first" when two are connected.
+  * Turning a port off never leaves a notice about it giving no address.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 18:10:00 +0000
+
 wildos-settings (0.1.304) trixie; urgency=medium
 
   * The wheel zooms the photo again when you choose your picture.

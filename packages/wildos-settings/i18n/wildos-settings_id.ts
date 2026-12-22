@@ -11855,14 +11855,6 @@
             <translation>Batal</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Tersambung. Alamat dan detail lainnya ada di pengaturan lanjutan.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Tidak tersambung. Colokkan kabel jaringan untuk menggunakannya.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Pengaturan jaringan lanjutan</translation>
         </message>
@@ -11873,6 +11865,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Tersambung, tanpa internet</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Gunakan ini lebih dulu</translation>
         </message>
     </context>
     <context>

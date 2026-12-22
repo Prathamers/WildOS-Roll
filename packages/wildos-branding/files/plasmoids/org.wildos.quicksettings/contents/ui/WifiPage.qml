@@ -8,8 +8,9 @@ import org.kde.plasma.networkmanagement as PlasmaNM
 import org.kde.plasma.plasma5support as P5Support
 import org.wildos.shell as WildOS
 
-// Wi-Fi networks, opened from the Wi-Fi tile's chevron. The design has no
-// other Wi-Fi screen, so this is where people choose and join a network.
+// Wi-Fi networks, with the cable ports above them, opened from the Wi-Fi
+// tile's chevron. The design has no other Wi-Fi screen, so this is where
+// people choose and join a network.
 FocusScope {
     id: page
 
@@ -17,6 +18,11 @@ FocusScope {
     readonly property var network: quick.network
 
     property int openRow: -1
+    onOpenRowChanged: {
+        if (openRow >= 0) {
+            wiredRows.close();
+        }
+    }
     property string failure: ""
     // "Join a hidden network": a network that does not announce its name.
     property bool joiningHidden: false
@@ -81,6 +87,10 @@ FocusScope {
             page.failure = qsTr("That did not work. Check the password and try again.");
             failureTimer.restart();
         }
+        function onWiredFailed(title) {
+            page.failure = title;
+            failureTimer.restart();
+        }
     }
 
     ColumnLayout {
@@ -119,6 +129,14 @@ FocusScope {
             visible: page.failure.length > 0
             warning: true
             text: page.failure
+        }
+
+        WiredRows {
+            id: wiredRows
+            Layout.fillWidth: true
+            visible: page.network !== null && page.network.wired.count > 0 && !page.joiningHidden
+            network: page.network
+            onOpened: page.openRow = -1
         }
 
         // A linked phone's instant hotspot, above the networks nearby: one

@@ -17,7 +17,9 @@ Item {
     readonly property bool flightMode: PlasmaNM.Configuration.airplaneModeEnabled
     readonly property string iconName: connectionIcon.connectionIcon
     readonly property bool connecting: connectionIcon.connecting
-    readonly property bool wiredAvailable: availableDevices.wiredDeviceAvailable
+    // Every cable port, with a cable in or not.
+    readonly property alias wired: wiredPorts
+    readonly property bool wiredAvailable: availableDevices.wiredDeviceAvailable || wiredPorts.count > 0
     readonly property bool wiredConnected: activeWired.count > 0
     readonly property bool wifiConnected: activeWifi.count > 0
     readonly property bool portal: networkStatus.connectivity === NMQt.NetworkManager.Portal
@@ -52,6 +54,7 @@ Item {
     readonly property string activeWifiName: revision >= 0 && activeWifi.count > 0 ? rowValue(activeWifi, 0, "ItemUniqueName") : ""
 
     signal activationFailed(string message)
+    signal wiredFailed(string title)
 
     PlasmaNM.Handler {
         id: handler
@@ -61,6 +64,10 @@ Item {
     PlasmaNM.AvailableDevices { id: availableDevices }
     PlasmaNM.NetworkStatus { id: networkStatus }
     UI.NetworkAddress { id: networkAddress }
+    UI.WiredPorts {
+        id: wiredPorts
+        onFailed: title => network.wiredFailed(title)
+    }
     PlasmaNM.ConnectionIcon {
         id: connectionIcon
         connectivity: networkStatus.connectivity

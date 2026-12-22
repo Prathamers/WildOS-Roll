@@ -11863,14 +11863,6 @@
             <translation>Cancelar</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Conectado. Las direcciones y otros detalles están en la configuración avanzada.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Sin conexión. Conecta un cable de red para usarla.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Configuración de red avanzada</translation>
         </message>
@@ -11881,6 +11873,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Conectado, sin Internet</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Usar este primero</translation>
         </message>
     </context>
     <context>

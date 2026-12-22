@@ -907,10 +907,6 @@
             <translation>Wi-Fi, %1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>Ethernet, %1. Ağ ayarlarını açar</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>Bluetooth cihazlarını göster</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>Bağlanıyor</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>Ethernet bağlantılarını göster</translation>
         </message>
     </context>
     <context>
@@ -3728,6 +3728,36 @@
         <message>
             <source>Getting ready</source>
             <translation>Hazırlanıyor</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>Ağ ayarları</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>Bağlı, internet yok</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Bağlan</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>İptal</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Bağlantıyı kes</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Bağlı değil</translation>
         </message>
     </context>
     <context>

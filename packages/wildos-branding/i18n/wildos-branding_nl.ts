@@ -907,10 +907,6 @@
             <translation>Wi-Fi, %1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>Ethernet, %1. Opent netwerkinstellingen</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>Bluetooth-apparaten weergeven</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>Verbinding maken</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>Ethernet-verbindingen weergeven</translation>
         </message>
     </context>
     <context>
@@ -3730,6 +3730,36 @@
         <message>
             <source>Getting ready</source>
             <translation>Wordt voorbereid</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>Netwerkinstellingen</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>Verbonden, geen internet</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Verbinden</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuleren</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Verbinding verbreken</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Niet verbonden</translation>
         </message>
     </context>
     <context>

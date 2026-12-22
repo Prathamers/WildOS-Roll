@@ -11863,14 +11863,6 @@
             <translation>रद्द करें</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>कनेक्ट है। पते और अन्य ब्योरे उन्नत सेटिंग में हैं।</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>कनेक्ट नहीं है। इसे उपयोग करने के लिए नेटवर्क केबल लगाएँ।</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>उन्नत नेटवर्क सेटिंग</translation>
         </message>
@@ -11881,6 +11873,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>कनेक्ट है, इंटरनेट नहीं</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>पहले इसका इस्तेमाल करें</translation>
         </message>
     </context>
     <context>

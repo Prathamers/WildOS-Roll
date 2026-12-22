@@ -11863,14 +11863,6 @@
             <translation>Annuleren</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Verbonden. Adressen en andere details staan in de geavanceerde instellingen.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Niet verbonden. Sluit een netwerkkabel aan om het te gebruiken.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Geavanceerde netwerkinstellingen</translation>
         </message>
@@ -11881,6 +11873,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Verbonden, geen internet</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Deze eerst gebruiken</translation>
         </message>
     </context>
     <context>

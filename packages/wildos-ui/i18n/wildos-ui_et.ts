@@ -493,4 +493,59 @@
             <translation>Sule</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>Etherneti port dokis või jaoturis</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>USB-Ethernet</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>Sisseehitatud Ethernet</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>Ühendatud, kasutatakse interneti jaoks esimesena</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Ühendatud</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Ühendamine</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>Lahti ühendatud, kuni selle uuesti ühendad, ka pärast taaskäivitamist</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>Kaablit pole ühendatud</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Ühendamata</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>%1: ei muudetud</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Wild OS ei saanud seda muuta. Proovi uuesti.</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>%1 ei ühendunud</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>Kontrolli kaablit ja proovi uuesti.</translation>
+        </message>
+    </context>
 </TS>

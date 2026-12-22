@@ -1,3 +1,10 @@
+wildos-ui (0.1.90) trixie; urgency=medium
+
+  * WiredPorts tells the PC's Ethernet ports apart, turns each off for good
+    or on again, and puts one of them first for the internet.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 18:10:00 +0000
+
 wildos-ui (0.1.89) trixie; urgency=medium
 
   * An app says what a middle click in it is for, so autoscroll leaves it to

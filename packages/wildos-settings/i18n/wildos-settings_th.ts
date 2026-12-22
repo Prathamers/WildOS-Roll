@@ -11855,14 +11855,6 @@
             <translation>ยกเลิก</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>เชื่อมต่อแล้ว ที่อยู่และรายละเอียดอื่นอยู่ในการตั้งค่าขั้นสูง</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>ไม่ได้เชื่อมต่อ เสียบสายเครือข่ายเพื่อใช้งาน</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>การตั้งค่าเครือข่ายขั้นสูง</translation>
         </message>
@@ -11873,6 +11865,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>เชื่อมต่อแล้ว ไม่มีอินเทอร์เน็ต</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>ใช้อันนี้ก่อน</translation>
         </message>
     </context>
     <context>

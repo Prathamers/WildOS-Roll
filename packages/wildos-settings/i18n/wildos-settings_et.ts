@@ -11863,14 +11863,6 @@
             <translation>Loobu</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Ühendatud. Aadressid ja muud andmed on täpsemates sätetes.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Pole ühendatud. Selle kasutamiseks ühenda võrgukaabel.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Võrgu lisasätted</translation>
         </message>
@@ -11881,6 +11873,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Ühendatud, internetita</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Kasuta seda esimesena</translation>
         </message>
     </context>
     <context>

@@ -495,4 +495,59 @@
             <translation>Închidere</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>Ethernet pe un dock sau hub</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>Ethernet USB</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>Ethernet încorporat</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>Conectat, folosit primul pentru internet</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Conectat</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Se conectează</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>Deconectat până îl conectați din nou, chiar și după repornire</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>Niciun cablu conectat</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Neconectat</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>%1 nu a fost modificat</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Wild OS nu a putut face modificarea. Încercați din nou.</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>%1 nu s-a conectat</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>Verificați cablul, apoi încercați din nou.</translation>
+        </message>
+    </context>
 </TS>

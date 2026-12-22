@@ -11863,14 +11863,6 @@
             <translation>বাতিল</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>সংযুক্ত। ঠিকানা ও অন্যান্য বিবরণ উন্নত সেটিংসে আছে।</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>সংযুক্ত নয়। এটি ব্যবহার করতে একটি নেটওয়ার্ক কেবল লাগান।</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>উন্নত নেটওয়ার্ক সেটিংস</translation>
         </message>
@@ -11881,6 +11873,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>সংযুক্ত, ইন্টারনেট নেই</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>এটি আগে ব্যবহার করুন</translation>
         </message>
     </context>
     <context>

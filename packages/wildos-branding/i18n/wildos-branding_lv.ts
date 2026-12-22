@@ -907,10 +907,6 @@
             <translation>Wi-Fi, %1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>Ethernet, %1. Atver tīkla iestatījumus</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>Rādīt Bluetooth ierīces</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>Notiek savienojuma izveide</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>Rādīt Ethernet savienojumus</translation>
         </message>
     </context>
     <context>
@@ -3732,6 +3732,36 @@
         <message>
             <source>Getting ready</source>
             <translation>Notiek sagatavošana</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>Tīkla iestatījumi</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>Savienots, bez interneta</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Savienot</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atcelt</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Atvienot</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Nav savienots</translation>
         </message>
     </context>
     <context>

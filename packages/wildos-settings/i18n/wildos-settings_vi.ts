@@ -11855,14 +11855,6 @@
             <translation>Hủy</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Đã kết nối. Địa chỉ và các chi tiết khác nằm trong cài đặt nâng cao.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Chưa kết nối. Hãy cắm cáp mạng để dùng.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Cài đặt mạng nâng cao</translation>
         </message>
@@ -11873,6 +11865,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Đã kết nối, không có internet</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Dùng cổng này trước</translation>
         </message>
     </context>
     <context>

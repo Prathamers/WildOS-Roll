@@ -491,4 +491,59 @@
             <translation>Tutup</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>Ethernet pada dok atau hab</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>Ethernet USB</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>Ethernet terbina dalam</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>Disambungkan, digunakan dahulu untuk internet</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Disambungkan</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Menyambung</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>Terputus sehingga anda menyambungkannya semula, walaupun selepas mula semula</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>Tiada kabel dicucuk</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Tidak disambungkan</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>%1 tidak diubah</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Wild OS tidak dapat mengubahnya. Cuba lagi.</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>%1 tidak bersambung</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>Semak kabel, kemudian cuba lagi.</translation>
+        </message>
+    </context>
 </TS>

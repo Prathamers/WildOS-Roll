@@ -11871,14 +11871,6 @@
             <translation>Zrušiť</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Pripojené. Adresy a ďalšie podrobnosti sú v rozšírených nastaveniach.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Nepripojené. Ak ho chcete použiť, pripojte sieťový kábel.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Rozšírené nastavenia siete</translation>
         </message>
@@ -11889,6 +11881,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Pripojené, bez internetu</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Používať ako prvé</translation>
         </message>
     </context>
     <context>

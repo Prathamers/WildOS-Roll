@@ -491,4 +491,59 @@
             <translation>ปิด</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>อีเทอร์เน็ตบนด็อกหรือฮับ</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>อีเทอร์เน็ต USB</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>อีเทอร์เน็ตในตัว</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>เชื่อมต่อแล้ว ใช้กับอินเทอร์เน็ตก่อน</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>เชื่อมต่อแล้ว</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>กำลังเชื่อมต่อ</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>ยกเลิกการเชื่อมต่อไว้จนกว่าคุณจะเชื่อมต่ออีกครั้ง แม้หลังรีสตาร์ต</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>ไม่ได้เสียบสาย</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>ไม่ได้เชื่อมต่อ</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>ไม่ได้เปลี่ยน %1</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Wild OS เปลี่ยนแปลงไม่ได้ ลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>%1 ไม่ได้เชื่อมต่อ</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>ตรวจสอบสาย แล้วลองอีกครั้ง</translation>
+        </message>
+    </context>
 </TS>

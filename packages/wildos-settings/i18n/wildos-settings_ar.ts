@@ -11895,14 +11895,6 @@
             <translation>إلغاء الأمر</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>متصل. العناوين والتفاصيل الأخرى في الإعدادات المتقدمة.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>غير متصل. وصّل كبل شبكة لاستخدامه.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>إعدادات الشبكة المتقدمة</translation>
         </message>
@@ -11913,6 +11905,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>متصل، بلا إنترنت</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>استخدام هذا أولاً</translation>
         </message>
     </context>
     <context>

@@ -907,10 +907,6 @@
             <translation>Wi-Fi, %1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>อีเทอร์เน็ต, %1 เปิดการตั้งค่าเครือข่าย</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>แสดงอุปกรณ์ Bluetooth</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>กำลังเชื่อมต่อ</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>แสดงการเชื่อมต่อ Ethernet</translation>
         </message>
     </context>
     <context>
@@ -3728,6 +3728,36 @@
         <message>
             <source>Getting ready</source>
             <translation>กำลังเตรียม</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>การตั้งค่าเครือข่าย</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>เชื่อมต่อแล้ว ไม่มีอินเทอร์เน็ต</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>เชื่อมต่อ</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ยกเลิก</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>ยกเลิกการเชื่อมต่อ</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>ไม่ได้เชื่อมต่อ</translation>
         </message>
     </context>
     <context>

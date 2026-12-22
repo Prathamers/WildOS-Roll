@@ -31,6 +31,8 @@ private:
     AddressWatch m_watch;
     // Device path to interface name.
     QHash<QString, QString> m_names;
+    // Interface name to whether its last attempt was NetworkManager's own.
+    QHash<QString, bool> m_alone;
     QElapsedTimer m_clock;
     QTimer m_soon;
     QTimer m_timer;

@@ -11879,14 +11879,6 @@
             <translation>Prekliči</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Povezano. Naslovi in druge podrobnosti so v naprednih nastavitvah.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Ni povezano. Priključite omrežni kabel, da ga uporabite.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Napredne omrežne nastavitve</translation>
         </message>
@@ -11897,6 +11889,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Povezano, brez interneta</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Najprej uporabi to</translation>
         </message>
     </context>
     <context>

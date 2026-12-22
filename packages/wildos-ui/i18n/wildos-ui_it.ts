@@ -493,4 +493,59 @@
             <translation>Chiudi</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>Ethernet su docking station o hub</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>Ethernet USB</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>Ethernet integrata</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>Connesso, usato per primo per Internet</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Connesso</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Connessione in corso</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>Disconnesso finché non lo riconnetti, anche dopo un riavvio</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>Nessun cavo collegato</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Non connesso</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>%1: nessuna modifica</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Wild OS non è riuscito a modificarlo. Riprova.</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>%1 non si è connesso</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>Controlla il cavo, poi riprova.</translation>
+        </message>
+    </context>
 </TS>

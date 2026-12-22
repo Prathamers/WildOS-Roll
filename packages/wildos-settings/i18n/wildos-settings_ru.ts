@@ -11871,14 +11871,6 @@
             <translation>Отмена</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Подключено. Адреса и другие сведения находятся в дополнительных параметрах.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Не подключено. Подключите сетевой кабель, чтобы использовать её.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Дополнительные параметры сети</translation>
         </message>
@@ -11889,6 +11881,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Подключено, без интернета</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Использовать первым</translation>
         </message>
     </context>
     <context>

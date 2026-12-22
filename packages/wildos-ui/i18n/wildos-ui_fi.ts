@@ -493,4 +493,59 @@
             <translation>Sulje</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>Ethernet telakassa tai keskittimessä</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>USB-Ethernet</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>Sisäinen Ethernet</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>Yhdistetty, käytetään ensin internetiin</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Yhdistetty</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Yhdistetään</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>Yhteys katkaistu, kunnes yhdistät sen uudelleen, myös uudelleenkäynnistyksen jälkeen</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>Kaapelia ei ole kytketty</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Ei yhteyttä</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>%1: ei muutettu</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Wild OS ei voinut muuttaa sitä. Yritä uudelleen.</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>%1 ei yhdistynyt</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>Tarkista kaapeli ja yritä sitten uudelleen.</translation>
+        </message>
+    </context>
 </TS>

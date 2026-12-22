@@ -11871,14 +11871,6 @@
             <translation>Anulare</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Conectat. Adresele și alte detalii se află în setările avansate.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Neconectat. Conectați un cablu de rețea pentru a-l folosi.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Setări avansate de rețea</translation>
         </message>
@@ -11889,6 +11881,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Conectat, fără internet</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Se folosește primul</translation>
         </message>
     </context>
     <context>

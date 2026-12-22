@@ -11855,14 +11855,6 @@
             <translation>Mégse</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Csatlakoztatva. A címek és egyéb részletek a speciális beállításokban találhatók.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Nincs csatlakoztatva. A használatához csatlakoztasson hálózati kábelt.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Speciális hálózati beállítások</translation>
         </message>
@@ -11873,6 +11865,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Csatlakoztatva, nincs internet</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Ezt használja elsőként</translation>
         </message>
     </context>
     <context>

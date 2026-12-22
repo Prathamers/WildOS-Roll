@@ -907,10 +907,6 @@
             <translation>Wi-Fi, %1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>ইথারনেট, %1। নেটওয়ার্ক সেটিংস খোলে</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>ব্লুটুথ ডিভাইস দেখান</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>সংযুক্ত হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>Ethernet সংযোগ দেখান</translation>
         </message>
     </context>
     <context>
@@ -3730,6 +3730,36 @@
         <message>
             <source>Getting ready</source>
             <translation>প্রস্তুত হচ্ছে</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>নেটওয়ার্ক সেটিংস</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>সংযুক্ত, ইন্টারনেট নেই</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>সংযুক্ত করুন</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>বাতিল</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>সংযোগ বিচ্ছিন্ন করুন</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>সংযুক্ত নেই</translation>
         </message>
     </context>
     <context>

@@ -11863,14 +11863,6 @@
             <translation>Annulla</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Connesso. Indirizzi e altri dettagli sono nelle impostazioni avanzate.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Non connesso. Collega un cavo di rete per usarlo.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Impostazioni di rete avanzate</translation>
         </message>
@@ -11881,6 +11873,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Connesso, senza Internet</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Usa questo per primo</translation>
         </message>
     </context>
     <context>

@@ -907,10 +907,6 @@
             <translation>Wi-Fi, %1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>Ethernet, %1. Ανοίγει τις ρυθμίσεις δικτύου</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>Εμφάνιση συσκευών Bluetooth</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>Σύνδεση</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>Εμφάνιση συνδέσεων Ethernet</translation>
         </message>
     </context>
     <context>
@@ -3730,6 +3730,36 @@
         <message>
             <source>Getting ready</source>
             <translation>Γίνεται προετοιμασία</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>Ρυθμίσεις δικτύου</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>Συνδεδεμένο, χωρίς Διαδίκτυο</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Σύνδεση</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Άκυρο</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Αποσύνδεση</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Χωρίς σύνδεση</translation>
         </message>
     </context>
     <context>

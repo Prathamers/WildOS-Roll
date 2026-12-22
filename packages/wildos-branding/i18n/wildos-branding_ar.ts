@@ -907,10 +907,6 @@
             <translation>Wi-Fi، %1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>Ethernet، %1. يفتح إعدادات الشبكة</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>إظهار أجهزة Bluetooth</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>جارٍ الاتصال</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>إظهار اتصالات Ethernet</translation>
         </message>
     </context>
     <context>
@@ -3738,6 +3738,36 @@
         <message>
             <source>Getting ready</source>
             <translation>جارٍ التجهيز</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>إعدادات الشبكة</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>متصل، بلا إنترنت</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>اتصال</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>إلغاء الأمر</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>قطع الاتصال</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>غير متصل</translation>
         </message>
     </context>
     <context>

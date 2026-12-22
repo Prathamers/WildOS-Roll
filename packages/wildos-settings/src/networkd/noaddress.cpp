@@ -91,6 +91,17 @@ bool asksForAddress(const QString &profilePath)
     return ipv4.value(QStringLiteral("method")).toString() == QLatin1String("auto") && linkLocal != 3 && linkLocal != 4
         && (mode.isEmpty() || mode == QLatin1String("infrastructure"));
 }
+
+// Whether NetworkManager would connect with this saved connection by itself.
+bool connectsAlone(const QString &uuid)
+{
+    QDBusMessage call = QDBusMessage::createMethodCall(NetShared::nmService, managerPath + QStringLiteral("/Settings"),
+                                                       QStringLiteral("org.freedesktop.NetworkManager.Settings"), QStringLiteral("GetConnectionByUuid"));
+    call << uuid;
+    const QDBusReply<QDBusObjectPath> reply = QDBusConnection::systemBus().call(call, QDBus::Block, 3000);
+    return !reply.isValid()
+        || NetShared::profile(reply.value().path()).value(QStringLiteral("connection")).value(QStringLiteral("autoconnect"), true).toBool();
+}
 }
 
 NoAddress::NoAddress(QObject *parent)
@@ -164,12 +175,21 @@ void NoAddress::look()
             // The profile is read only while it matters.
             seen.expected = !seen.uuid.isEmpty() && !(online && primary != activePath && primary != QLatin1String("/"))
                 && asksForAddress(pathOf(active, QStringLiteral("Connection")));
+            if (seen.expected) {
+                m_alone[name] = connectsAlone(seen.uuid);
+            }
         }
         const qint64 since = m_watch.waitingSince(name);
         if (since > 0 && now - since >= AddressWatch::refusedWait) {
             m_watch.setRefused(name, refused(name, now - since));
         }
         m_watch.see(name, seen, now);
+        // Turned off between two attempts, which NetworkManager has nothing
+        // to say about: no further attempt is coming. One the person starts
+        // by hand each time still has its problem said for a while.
+        if (seen.state <= 30 && m_alone.value(name) && m_watch.devices().contains(name) && !connectsAlone(m_watch.connection(name))) {
+            m_watch.stopped(name);
+        }
     }
     for (const QString &name : m_watch.devices()) {
         if (!present.contains(name)) {

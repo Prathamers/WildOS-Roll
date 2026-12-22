@@ -493,4 +493,59 @@
             <translation>Tanca</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>Ethernet en una base o un concentrador</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>Ethernet USB</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>Ethernet integrada</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>Connectada, s'utilitza primer per a Internet</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Connectat</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>S'està connectant</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>Desconnectada fins que la tornis a connectar, fins i tot després de reiniciar</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>Cap cable connectat</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>No connectat</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>No s'ha canviat %1</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Wild OS no ho ha pogut canviar. Torna-ho a provar.</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>%1 no s'ha connectat</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>Comprova el cable i torna-ho a provar.</translation>
+        </message>
+    </context>
 </TS>

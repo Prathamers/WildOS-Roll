@@ -61,6 +61,8 @@ public:
     // Since when this device waits without having been said to have a
     // problem, or 0: the moment to look for a refusal in the log.
     qint64 waitingSince(const QString &device) const;
+    // The connection a device last tried, or empty.
+    QString connection(const QString &device) const { return m_entries.value(device).problem.uuid; }
     void setRefused(const QString &device, bool refused);
     // Anything to look at again soon.
     bool open() const { return !m_entries.isEmpty(); }

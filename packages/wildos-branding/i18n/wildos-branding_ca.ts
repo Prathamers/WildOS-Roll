@@ -907,10 +907,6 @@
             <translation>Wi-Fi, %1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>Ethernet, %1. Obre la configuració de la xarxa</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>Mostra els dispositius Bluetooth</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>S'està connectant</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>Mostra les connexions Ethernet</translation>
         </message>
     </context>
     <context>
@@ -3730,6 +3730,36 @@
         <message>
             <source>Getting ready</source>
             <translation>S'està preparant</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>Configuració de la xarxa</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>Connectada, sense Internet</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Connecta</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancel·la</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Desconnecta</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>No connectat</translation>
         </message>
     </context>
     <context>

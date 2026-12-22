@@ -907,10 +907,6 @@
             <translation>Wi-Fi, %1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>Ethernet, %1. Mở cài đặt mạng</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>Hiện thiết bị Bluetooth</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>Đang kết nối</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>Hiện kết nối Ethernet</translation>
         </message>
     </context>
     <context>
@@ -3728,6 +3728,36 @@
         <message>
             <source>Getting ready</source>
             <translation>Đang chuẩn bị</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>Cài đặt mạng</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>Đã kết nối, không có internet</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Kết nối</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hủy</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Ngắt kết nối</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Chưa kết nối</translation>
         </message>
     </context>
     <context>

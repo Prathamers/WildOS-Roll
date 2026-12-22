@@ -11871,14 +11871,6 @@
             <translation>Atšaukti</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Prisijungta. Adresai ir kita informacija yra išplėstiniuose nustatymuose.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Neprisijungta. Prijunkite tinklo laidą, kad galėtumėte naudoti.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Išplėstiniai tinklo nustatymai</translation>
         </message>
@@ -11889,6 +11881,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Prisijungta, be interneto</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Pirmiausia naudoti šį</translation>
         </message>
     </context>
     <context>

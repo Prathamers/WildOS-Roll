@@ -907,10 +907,6 @@
             <translation>Wi-Fi, %1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>Ethernet, %1. Відкриває параметри мережі</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>Показати пристрої Bluetooth</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>Підключення</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>Показати підключення Ethernet</translation>
         </message>
     </context>
     <context>
@@ -3732,6 +3732,36 @@
         <message>
             <source>Getting ready</source>
             <translation>Підготовка</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>Параметри мережі</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>Підключено, без інтернету</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Підключитися</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Скасувати</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Відключитися</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Не підключено</translation>
         </message>
     </context>
     <context>

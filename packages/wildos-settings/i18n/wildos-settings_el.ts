@@ -11863,14 +11863,6 @@
             <translation>Άκυρο</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Συνδεδεμένο. Οι διευθύνσεις και άλλες λεπτομέρειες βρίσκονται στις σύνθετες ρυθμίσεις.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Χωρίς σύνδεση. Συνδέστε ένα καλώδιο δικτύου για να το χρησιμοποιήσετε.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Σύνθετες ρυθμίσεις δικτύου</translation>
         </message>
@@ -11881,6 +11873,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Συνδεδεμένο, χωρίς Διαδίκτυο</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Χρήση αυτού πρώτα</translation>
         </message>
     </context>
     <context>

@@ -501,4 +501,59 @@
             <translation>إغلاق</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>إيثرنت على قاعدة إرساء أو موزّع</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>إيثرنت عبر USB</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>إيثرنت المدمج</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>متصل، ويُستخدم أولاً للإنترنت</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>متصل</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>جارٍ الاتصال</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>غير متصل حتى تعيد توصيله، حتى بعد إعادة التشغيل</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>لا يوجد كبل متصل</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>غير متصل</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>لم يتغير %1</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>تعذر على Wild OS تغييره. حاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>لم يتصل %1</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>تحقق من الكبل، ثم حاول مرة أخرى.</translation>
+        </message>
+    </context>
 </TS>

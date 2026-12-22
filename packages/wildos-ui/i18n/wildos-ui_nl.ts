@@ -493,4 +493,59 @@
             <translation>Sluiten</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>Ethernet op een dockingstation of hub</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>USB-ethernet</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>Ingebouwde ethernet</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>Verbonden, wordt als eerste gebruikt voor internet</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Verbonden</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Verbinding maken</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>Verbroken totdat u weer verbinding maakt, ook na opnieuw opstarten</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>Geen kabel aangesloten</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Niet verbonden</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>%1 is niet gewijzigd</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Wild OS kan het niet wijzigen. Probeer het opnieuw.</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>%1 heeft geen verbinding gemaakt</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>Controleer de kabel en probeer het nog eens.</translation>
+        </message>
+    </context>
 </TS>

@@ -11871,14 +11871,6 @@
             <translation>Откажи</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Повезано. Адресе и остали детаљи су у напредним подешавањима.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Није повезано. Прикључите мрежни кабл да га користите.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Напредна мрежна подешавања</translation>
         </message>
@@ -11889,6 +11881,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Повезано, без интернета</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Прво користи овај</translation>
         </message>
     </context>
     <context>

@@ -11871,14 +11871,6 @@
             <translation>Atcelt</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Savienots. Adreses un cita informācija ir papildu iestatījumos.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Nav savienots. Pievienojiet tīkla kabeli, lai to izmantotu.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Papildu tīkla iestatījumi</translation>
         </message>
@@ -11889,6 +11881,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Savienots, bez interneta</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Izmantot šo vispirms</translation>
         </message>
     </context>
     <context>

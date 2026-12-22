@@ -907,10 +907,6 @@
             <translation>Wi-Fi, %1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>इथरनेट, %1. नेटवर्क सेटिंग्ज उघडते</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>ब्लूटूथ डिव्हाइसेस दाखवा</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>कनेक्ट होत आहे</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>Ethernet कनेक्शन्स दाखवा</translation>
         </message>
     </context>
     <context>
@@ -3730,6 +3730,36 @@
         <message>
             <source>Getting ready</source>
             <translation>तयारी सुरू आहे</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>नेटवर्क सेटिंग्ज</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>कनेक्ट केले, इंटरनेट नाही</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>कनेक्ट करा</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करा</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>डिस्कनेक्ट करा</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>कनेक्ट केलेले नाही</translation>
         </message>
     </context>
     <context>

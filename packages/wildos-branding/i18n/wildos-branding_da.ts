@@ -907,10 +907,6 @@
             <translation>Wi-Fi, %1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>Ethernet, %1. Åbner netværksindstillinger</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>Vis Bluetooth-enheder</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>Opretter forbindelse</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>Vis Ethernet-forbindelser</translation>
         </message>
     </context>
     <context>
@@ -3730,6 +3730,36 @@
         <message>
             <source>Getting ready</source>
             <translation>Gør klar</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>Netværksindstillinger</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>Tilsluttet, intet internet</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Opret forbindelse</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuller</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Afbryd forbindelsen</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Ikke forbundet</translation>
         </message>
     </context>
     <context>

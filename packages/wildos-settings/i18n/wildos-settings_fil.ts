@@ -11863,14 +11863,6 @@
             <translation>Kanselahin</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Nakakonekta. Nasa mga advanced na setting ang mga address at iba pang detalye.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Hindi nakakonekta. Magsaksak ng network cable para magamit ito.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Mga advanced na setting ng network</translation>
         </message>
@@ -11881,6 +11873,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Nakakonekta, walang internet</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Unahin itong gamitin</translation>
         </message>
     </context>
     <context>

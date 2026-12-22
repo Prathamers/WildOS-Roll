@@ -11855,14 +11855,6 @@
             <translation>취소</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>연결되었습니다. 주소와 기타 세부 정보는 고급 설정에 있습니다.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>연결되지 않았습니다. 사용하려면 네트워크 케이블을 연결하세요.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>고급 네트워크 설정</translation>
         </message>
@@ -11873,6 +11865,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>연결됨, 인터넷 없음</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>이것을 먼저 사용</translation>
         </message>
     </context>
     <context>

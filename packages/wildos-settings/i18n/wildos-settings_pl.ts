@@ -11871,14 +11871,6 @@
             <translation>Anuluj</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Połączono. Adresy i inne szczegóły znajdziesz w ustawieniach zaawansowanych.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Brak połączenia. Podłącz kabel sieciowy, aby z niego korzystać.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Zaawansowane ustawienia sieci</translation>
         </message>
@@ -11889,6 +11881,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Połączono, brak internetu</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Używaj najpierw tego</translation>
         </message>
     </context>
     <context>

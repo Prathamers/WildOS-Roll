@@ -11855,14 +11855,6 @@
             <translation>İptal</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Bağlı. Adresler ve diğer ayrıntılar gelişmiş ayarlardadır.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Bağlı değil. Kullanmak için bir ağ kablosu takın.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Gelişmiş ağ ayarları</translation>
         </message>
@@ -11873,6 +11865,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Bağlı, internet yok</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Önce bunu kullan</translation>
         </message>
     </context>
     <context>

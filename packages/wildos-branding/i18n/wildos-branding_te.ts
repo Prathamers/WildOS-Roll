@@ -907,10 +907,6 @@
             <translation>Wi-Fi, %1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>ఈథర్‌నెట్, %1. నెట్‌వర్క్ సెట్టింగ్‌లను తెరుస్తుంది</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>బ్లూటూత్ పరికరాలను చూపించు</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>కనెక్ట్ అవుతోంది</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>Ethernet కనెక్షన్‌లను చూపించు</translation>
         </message>
     </context>
     <context>
@@ -3730,6 +3730,36 @@
         <message>
             <source>Getting ready</source>
             <translation>సిద్ధం అవుతోంది</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>నెట్‌వర్క్ సెట్టింగ్‌లు</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>కనెక్ట్ అయింది, ఇంటర్నెట్ లేదు</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>కనెక్ట్ చేయి</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>రద్దు చేయి</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>డిస్‌కనెక్ట్ చేయి</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>కనెక్ట్ కాలేదు</translation>
         </message>
     </context>
     <context>

@@ -49,6 +49,7 @@ qt_add_qml_module(wildosui
         src/regionformat.cpp src/regionformat.h src/regionlocale.h
         src/networkaddress.cpp src/networkaddress.h
         src/networktrust.cpp src/networktrust.h
+        src/wiredports.cpp src/wiredports.h
         src/translations.cpp src/translations.h
         src/crashtrace.cpp
         src/smoothwheel.cpp src/itemsunder.h
@@ -142,6 +143,13 @@ if(WILDOS_UI_TESTS)
     target_include_directories(networkaddress-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
     target_link_libraries(networkaddress-test PRIVATE Qt6::Qml Qt6::Test)
     add_test(NAME networkaddress COMMAND networkaddress-test)
+
+    add_executable(wiredports-test tests/wiredports_test.cpp src/wiredports.cpp)
+    set_target_properties(wiredports-test PROPERTIES AUTOMOC ON)
+    target_include_directories(wiredports-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+    target_compile_definitions(wiredports-test PRIVATE MOCK_NM="${CMAKE_CURRENT_SOURCE_DIR}/tests/mock_networkmanager.py")
+    target_link_libraries(wiredports-test PRIVATE Qt6::Qml Qt6::DBus Qt6::Test)
+    add_test(NAME wiredports COMMAND wiredports-test)
 endif()
 
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by

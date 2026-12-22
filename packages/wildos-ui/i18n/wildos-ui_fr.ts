@@ -493,4 +493,59 @@
             <translation>Fermer</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>Ethernet sur une station d'accueil ou un hub</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>Ethernet USB</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>Ethernet intégré</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>Connecté, utilisé en premier pour Internet</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Connecté</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Connexion en cours</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>Déconnecté jusqu'à ce que vous le reconnectiez, même après un redémarrage</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>Aucun câble branché</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Non connecté</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>%1 n'a pas été modifié</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Wild OS n'a pas pu le modifier. Réessayez.</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>%1 ne s'est pas connecté</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>Vérifiez le câble, puis réessayez.</translation>
+        </message>
+    </context>
 </TS>

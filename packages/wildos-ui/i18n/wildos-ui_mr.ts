@@ -493,4 +493,59 @@
             <translation>बंद करा</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>डॉक किंवा हबवरील इथरनेट</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>USB इथरनेट</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>अंगभूत इथरनेट</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>कनेक्ट केले, इंटरनेटसाठी आधी वापरले जाते</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>कनेक्ट केले</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>कनेक्ट होत आहे</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>तुम्ही पुन्हा कनेक्ट करेपर्यंत डिस्कनेक्ट केलेले, रीस्टार्टनंतरही</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>कोणतीही केबल लावलेली नाही</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>कनेक्ट केलेले नाही</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>%1 बदलले गेले नाही</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Wild OS ला ते बदलता आले नाही. पुन्हा प्रयत्न करा.</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>%1 कनेक्ट झाले नाही</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>केबल तपासा, मग पुन्हा प्रयत्न करा.</translation>
+        </message>
+    </context>
 </TS>

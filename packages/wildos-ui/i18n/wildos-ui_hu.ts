@@ -491,4 +491,59 @@
             <translation>Bezárás</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>Ethernet dokkolón vagy elosztón</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>USB-s Ethernet</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>Beépített Ethernet</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>Csatlakoztatva, elsőként ezt használja az internethez</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Csatlakoztatva</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Csatlakozás</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>Leválasztva, amíg újra nem csatlakoztatja, újraindítás után is</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>Nincs kábel csatlakoztatva</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Nincs csatlakoztatva</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>A(z) %1 nem változott</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>A Wild OS nem tudta módosítani. Próbálja újra.</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>A(z) %1 nem csatlakozott</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>Ellenőrizze a kábelt, majd próbálja újra.</translation>
+        </message>
+    </context>
 </TS>

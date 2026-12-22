@@ -11855,14 +11855,6 @@
             <translation>取消</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>已連線。位址和其他詳細資料在進階設定中。</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>未連線。請插入網路線以使用。</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>進階網路設定</translation>
         </message>
@@ -11873,6 +11865,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>已連線，無法連上網際網路</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>優先使用這個</translation>
         </message>
     </context>
     <context>

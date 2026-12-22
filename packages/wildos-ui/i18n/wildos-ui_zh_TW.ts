@@ -491,4 +491,59 @@
             <translation>關閉</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>擴充座或集線器上的乙太網路</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>USB 乙太網路</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>內建乙太網路</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>已連線，優先用於網際網路</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>已連線</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>正在連線</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>在您重新連線之前會保持中斷，重新啟動後也一樣</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>沒有插入纜線</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>未連線</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>%1 未變更</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Wild OS 無法變更它。請再試一次。</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>%1 未連線</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>請檢查網路線，然後再試一次。</translation>
+        </message>
+    </context>
 </TS>

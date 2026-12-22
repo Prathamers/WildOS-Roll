@@ -493,4 +493,59 @@
             <translation>మూసివేయి</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>డాక్ లేదా హబ్‌లోని ఈథర్‌నెట్</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>USB ఈథర్‌నెట్</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>అంతర్నిర్మిత ఈథర్‌నెట్</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>కనెక్ట్ అయింది, ఇంటర్నెట్ కోసం ముందుగా ఉపయోగించబడుతుంది</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>కనెక్ట్ చేయబడింది</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>కనెక్ట్ అవుతోంది</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>మీరు మళ్లీ కనెక్ట్ చేసే వరకు డిస్‌కనెక్ట్ అయి ఉంటుంది, పునఃప్రారంభం తర్వాత కూడా</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>కేబుల్ ప్లగ్ చేయలేదు</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>కనెక్ట్ కాలేదు</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>%1 మార్చబడలేదు</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Wild OS దాన్ని మార్చలేకపోయింది. మళ్ళీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>%1 కనెక్ట్ కాలేదు</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>కేబుల్‌ను తనిఖీ చేసి, మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+    </context>
 </TS>

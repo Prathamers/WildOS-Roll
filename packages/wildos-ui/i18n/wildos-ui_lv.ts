@@ -495,4 +495,59 @@
             <translation>Aizvērt</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>Ethernet dokstacijā vai centrmezglā</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>USB Ethernet</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>Iebūvētais Ethernet</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>Savienots, internetam tiek izmantots pirmais</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Savienots</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Notiek savienojuma izveide</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>Atvienots, līdz to atkal savienosiet, arī pēc restartēšanas</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>Nav pievienots kabelis</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Nav savienots</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>%1 netika mainīts</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Wild OS to nevarēja mainīt. Mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>%1 nesavienojās</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>Pārbaudiet kabeli un mēģiniet vēlreiz.</translation>
+        </message>
+    </context>
 </TS>

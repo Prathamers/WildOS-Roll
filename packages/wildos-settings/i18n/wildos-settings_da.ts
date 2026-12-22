@@ -11863,14 +11863,6 @@
             <translation>Annuller</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Tilsluttet. Adresser og andre oplysninger findes i de avancerede indstillinger.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Ikke tilsluttet. Sæt et netværkskabel i for at bruge det.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Avancerede netværksindstillinger</translation>
         </message>
@@ -11881,6 +11873,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Tilsluttet, intet internet</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Brug denne først</translation>
         </message>
     </context>
     <context>

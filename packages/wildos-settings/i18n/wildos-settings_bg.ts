@@ -11863,14 +11863,6 @@
             <translation>Отказ</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Свързано. Адресите и другите подробности са в разширените настройки.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Не е свързано. Включете мрежов кабел, за да я използвате.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Разширени мрежови настройки</translation>
         </message>
@@ -11881,6 +11873,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Свързано, без интернет</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Използване първо на този</translation>
         </message>
     </context>
     <context>

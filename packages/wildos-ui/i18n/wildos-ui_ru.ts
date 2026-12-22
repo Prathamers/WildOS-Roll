@@ -495,4 +495,59 @@
             <translation>Закрыть</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>Ethernet на док-станции или концентраторе</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>USB Ethernet</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>Встроенный Ethernet</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>Подключено, для интернета используется первым</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Подключено</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Подключение</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>Отключено, пока вы не подключите его снова, даже после перезагрузки</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>Кабель не подключён</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Нет подключения</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>%1: не изменено</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Wild OS не удалось изменить это. Повторите попытку.</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>Не удалось подключиться к «%1»</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>Проверьте кабель и повторите попытку.</translation>
+        </message>
+    </context>
 </TS>

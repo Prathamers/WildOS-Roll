@@ -491,4 +491,59 @@
             <translation>Đóng</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>Ethernet trên đế cắm hoặc hub</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>Ethernet USB</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>Ethernet tích hợp</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>Đã kết nối, được dùng trước cho internet</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Đã kết nối</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Đang kết nối</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>Ngắt kết nối cho đến khi bạn kết nối lại, kể cả sau khi khởi động lại</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>Chưa cắm cáp</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Chưa kết nối</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>%1 chưa được thay đổi</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Wild OS không thể thay đổi. Hãy thử lại.</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>%1 không kết nối được</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>Kiểm tra cáp rồi thử lại.</translation>
+        </message>
+    </context>
 </TS>

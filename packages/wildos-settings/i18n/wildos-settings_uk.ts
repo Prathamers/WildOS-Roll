@@ -11871,14 +11871,6 @@
             <translation>Скасувати</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Підключено. Адреси й інші відомості є в розширених параметрах.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Не підключено. Підключіть мережевий кабель, щоб користуватися нею.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Розширені параметри мережі</translation>
         </message>
@@ -11889,6 +11881,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Підключено, без інтернету</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Використовувати першим</translation>
         </message>
     </context>
     <context>

@@ -497,4 +497,59 @@
             <translation>Zapri</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>Ethernet na priklopni postaji ali zvezdišču</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>USB Ethernet</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>Vgrajeni Ethernet</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>Povezano, za internet se uporablja najprej</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Povezano</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Povezovanje</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>Povezava je prekinjena, dokler je znova ne vzpostavite, tudi po vnovičnem zagonu</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>Noben kabel ni priključen</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Ni povezave</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>%1 ni bil spremenjen</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Wild OS tega ni mogel spremeniti. Poskusite znova.</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>%1 se ni povezal</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>Preverite kabel in poskusite znova.</translation>
+        </message>
+    </context>
 </TS>

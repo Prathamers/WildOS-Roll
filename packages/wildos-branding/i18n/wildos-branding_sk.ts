@@ -907,10 +907,6 @@
             <translation>Wi-Fi, %1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>Ethernet, %1. Otvorí nastavenia siete</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>Zobraziť zariadenia Bluetooth</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>Pripája sa</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>Zobraziť pripojenia Ethernet</translation>
         </message>
     </context>
     <context>
@@ -3732,6 +3732,36 @@
         <message>
             <source>Getting ready</source>
             <translation>Pripravuje sa</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>Nastavenia siete</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>Pripojené, bez internetu</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Pripojiť</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušiť</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Odpojiť</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Nepripojené</translation>
         </message>
     </context>
     <context>

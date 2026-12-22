@@ -907,10 +907,6 @@
             <translation>Wi-Fi, %1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>Ethernet, %1. Binubuksan ang mga setting ng network</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>Ipakita ang mga Bluetooth device</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>Kumokonekta</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>Ipakita ang mga koneksyon sa Ethernet</translation>
         </message>
     </context>
     <context>
@@ -3730,6 +3730,36 @@
         <message>
             <source>Getting ready</source>
             <translation>Naghahanda</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>Mga setting ng network</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>Nakakonekta, walang internet</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Kumonekta</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Idiskonekta</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Hindi nakakonekta</translation>
         </message>
     </context>
     <context>

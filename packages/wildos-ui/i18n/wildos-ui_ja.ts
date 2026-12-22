@@ -491,4 +491,59 @@
             <translation>閉じる</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>ドックまたはハブのイーサネット</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>USB イーサネット</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>内蔵イーサネット</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>接続済み、インターネットに優先して使用</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>接続済み</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>接続しています</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>もう一度接続するまで切断されたままです (再起動後も同じ)</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>ケーブルが接続されていません</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>未接続</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>%1 は変更されませんでした</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Wild OS は変更できませんでした。もう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>%1 に接続できませんでした</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>ケーブルを確認してから、もう一度お試しください。</translation>
+        </message>
+    </context>
 </TS>

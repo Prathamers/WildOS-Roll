@@ -907,10 +907,6 @@
             <translation>Wi-Fi, %1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>Ethernet, %1. Membuka tetapan rangkaian</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>Tunjukkan peranti Bluetooth</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>Menyambung</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>Tunjukkan sambungan Ethernet</translation>
         </message>
     </context>
     <context>
@@ -3728,6 +3728,36 @@
         <message>
             <source>Getting ready</source>
             <translation>Bersiap sedia</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>Tetapan rangkaian</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>Disambungkan, tiada internet</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Sambung</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Putuskan sambungan</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Tidak disambungkan</translation>
         </message>
     </context>
     <context>

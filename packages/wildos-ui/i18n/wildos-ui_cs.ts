@@ -495,4 +495,59 @@
             <translation>Zavřít</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>Ethernet v dokovací stanici nebo rozbočovači</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>USB Ethernet</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>Vestavěný Ethernet</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>Připojeno, pro internet se používá jako první</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Připojeno</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Připojování</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>Odpojeno, dokud ho znovu nepřipojíte, i po restartování</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>Není zapojen žádný kabel</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Nepřipojeno</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>%1: beze změny</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Wild OS to nemohl změnit. Zkuste to znovu.</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>Připojení k %1 se nezdařilo</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>Zkontrolujte kabel a zkuste to znovu.</translation>
+        </message>
+    </context>
 </TS>

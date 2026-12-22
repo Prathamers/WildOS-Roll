@@ -493,4 +493,59 @@
             <translation>Isara</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>Ethernet sa dock o hub</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>USB Ethernet</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>Built-in na Ethernet</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>Nakakonekta, unang ginagamit para sa internet</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Nakakonekta</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Kumokonekta</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>Nakadiskonekta hanggang ikonekta mo ulit, kahit pagkatapos mag-restart</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>Walang nakasaksak na cable</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Hindi nakakonekta</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>Hindi binago ang %1</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Hindi ito nabago ng Wild OS. Subukan ulit.</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>Hindi nakakonekta ang %1</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>Tingnan ang cable, pagkatapos ay subukan ulit.</translation>
+        </message>
+    </context>
 </TS>

@@ -907,10 +907,6 @@
             <translation>Wi-Fi, %1</translation>
         </message>
         <message>
-            <source>Ethernet, %1. Opens network settings</source>
-            <translation>Ethernet, %1. Deschide setările de rețea</translation>
-        </message>
-        <message>
             <source>Show Bluetooth devices</source>
             <translation>Afișare dispozitive Bluetooth</translation>
         </message>
@@ -1285,6 +1281,10 @@
         <message>
             <source>Connecting</source>
             <translation>Se conectează</translation>
+        </message>
+        <message>
+            <source>Show Ethernet connections</source>
+            <translation>Afișare conexiuni Ethernet</translation>
         </message>
     </context>
     <context>
@@ -3732,6 +3732,36 @@
         <message>
             <source>Getting ready</source>
             <translation>Se pregătește</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredPage</name>
+        <message>
+            <source>Network settings</source>
+            <translation>Setări de rețea</translation>
+        </message>
+    </context>
+    <context>
+        <name>WiredRows</name>
+        <message>
+            <source>Connected, no internet</source>
+            <translation>Conectat, fără internet</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Conectare</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anulare</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Deconectare</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Neconectat</translation>
         </message>
     </context>
     <context>

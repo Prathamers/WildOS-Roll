@@ -493,4 +493,59 @@
             <translation>বন্ধ করুন</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>ডক বা হাবের ইথারনেট</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>USB ইথারনেট</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>বিল্ট-ইন ইথারনেট</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>সংযুক্ত, ইন্টারনেটের জন্য আগে ব্যবহৃত হয়</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>সংযুক্ত</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>সংযুক্ত হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>আপনি আবার সংযোগ না করা পর্যন্ত বিচ্ছিন্ন, রিস্টার্টের পরেও</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>কোনো তার লাগানো নেই</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>সংযুক্ত নেই</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>%1 বদলানো হয়নি</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Wild OS এটি বদলাতে পারেনি। আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>%1 সংযুক্ত হয়নি</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>তারটি দেখে নিন, তারপর আবার চেষ্টা করুন।</translation>
+        </message>
+    </context>
 </TS>

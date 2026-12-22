@@ -11863,14 +11863,6 @@
             <translation>ரத்துசெய்</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>இணைக்கப்பட்டது. முகவரிகள் மற்றும் பிற விவரங்கள் மேம்பட்ட அமைப்புகளில் உள்ளன.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>இணைக்கப்படவில்லை. பயன்படுத்த ஒரு நெட்வொர்க் கேபிளைச் செருகவும்.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>மேம்பட்ட நெட்வொர்க் அமைப்புகள்</translation>
         </message>
@@ -11881,6 +11873,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>இணைக்கப்பட்டது, இணையம் இல்லை</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>இதை முதலில் பயன்படுத்து</translation>
         </message>
     </context>
     <context>

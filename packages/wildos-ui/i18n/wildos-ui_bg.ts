@@ -493,4 +493,59 @@
             <translation>Затваряне</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>Ethernet на докинг станция или хъб</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>USB Ethernet</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>Вграден Ethernet</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>Свързано, използва се първо за интернет</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Свързано</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Свързване</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>Прекъснато, докато не го свържете отново, дори след рестартиране</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>Няма включен кабел</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Няма връзка</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>%1 не е променен</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Wild OS не можа да го промени. Опитайте отново.</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>%1 не се свърза</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>Проверете кабела, след това опитайте отново.</translation>
+        </message>
+    </context>
 </TS>

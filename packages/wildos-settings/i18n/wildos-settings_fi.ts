@@ -11863,14 +11863,6 @@
             <translation>Peruuta</translation>
         </message>
         <message>
-            <source>Connected. Addresses and other details are in the advanced settings.</source>
-            <translation>Yhdistetty. Osoitteet ja muut tiedot ovat lisäasetuksissa.</translation>
-        </message>
-        <message>
-            <source>Not connected. Plug in a network cable to use it.</source>
-            <translation>Ei yhdistetty. Kytke verkkokaapeli käyttääksesi sitä.</translation>
-        </message>
-        <message>
             <source>Advanced network settings</source>
             <translation>Verkon lisäasetukset</translation>
         </message>
@@ -11881,6 +11873,10 @@
         <message>
             <source>Connected, no internet</source>
             <translation>Yhdistetty, ei internetyhteyttä</translation>
+        </message>
+        <message>
+            <source>Use this one first</source>
+            <translation>Käytä tätä ensin</translation>
         </message>
     </context>
     <context>

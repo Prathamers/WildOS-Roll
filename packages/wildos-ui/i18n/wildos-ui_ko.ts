@@ -491,4 +491,59 @@
             <translation>닫기</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>도크 또는 허브의 이더넷</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>USB 이더넷</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>내장 이더넷</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>연결됨, 인터넷에 먼저 사용됨</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>연결됨</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>연결하는 중</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>다시 연결할 때까지 연결이 끊긴 상태로 유지됩니다(다시 시작한 후에도)</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>케이블이 연결되어 있지 않습니다</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>연결되지 않음</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>%1이(가) 변경되지 않았습니다</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Wild OS에서 변경할 수 없습니다. 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>%1에 연결되지 않았습니다</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>케이블을 확인한 다음 다시 시도하세요.</translation>
+        </message>
+    </context>
 </TS>

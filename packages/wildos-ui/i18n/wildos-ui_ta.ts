@@ -493,4 +493,59 @@
             <translation>மூடு</translation>
         </message>
     </context>
+    <context>
+        <name>WiredPorts</name>
+        <message>
+            <source>Ethernet on a dock or hub</source>
+            <translation>டாக் அல்லது ஹப்பில் உள்ள ஈதர்நெட்</translation>
+        </message>
+        <message>
+            <source>USB Ethernet</source>
+            <translation>USB ஈதர்நெட்</translation>
+        </message>
+        <message>
+            <source>Built-in Ethernet</source>
+            <translation>உள்ளமைந்த ஈதர்நெட்</translation>
+        </message>
+        <message>
+            <source>Connected, used first for the internet</source>
+            <translation>இணைக்கப்பட்டது, இணையத்திற்கு முதலில் பயன்படுத்தப்படுகிறது</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>இணைக்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>இணைக்கிறது</translation>
+        </message>
+        <message>
+            <source>Disconnected until you connect it again, even after a restart</source>
+            <translation>நீங்கள் மீண்டும் இணைக்கும் வரை துண்டிக்கப்பட்டிருக்கும், மறுதொடக்கத்திற்குப் பிறகும்</translation>
+        </message>
+        <message>
+            <source>No cable plugged in</source>
+            <translation>கேபிள் எதுவும் செருகப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>இணைக்கப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>%1 was not changed</source>
+            <translation>%1 மாற்றப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Wild OS could not change it. Try again.</source>
+            <translation>Wild OS ஆல் அதை மாற்ற முடியவில்லை. மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>%1 did not connect</source>
+            <translation>%1 இணையவில்லை</translation>
+        </message>
+        <message>
+            <source>Check the cable, then try again.</source>
+            <translation>கேபிளைச் சரிபார்த்து, மீண்டும் முயலவும்.</translation>
+        </message>
+    </context>
 </TS>

@@ -313,9 +313,9 @@ FocusScope {
                 fill: "",
                 checked: net.wiredConnected,
                 switchable: false,
-                hasPage: false,
-                pageName: "",
-                description: qsTr("Ethernet, %1. Opens network settings").arg(status)
+                hasPage: true,
+                pageName: qsTr("Show Ethernet connections"),
+                description: "Ethernet, " + status
             };
         }
         case "bluetooth": {
@@ -453,7 +453,7 @@ FocusScope {
             net.setWifiEnabled(!net.wifiEnabled);
             break;
         case "ethernet":
-            quick.openSettings("network");
+            showPage("ethernet");
             break;
         case "bluetooth":
             bluetooth.setEnabled(!bluetooth.enabled);
@@ -878,6 +878,7 @@ FocusScope {
                 dx: UI.Style.travelMedium
             }
             sourceComponent: flyout.page === "wifi" ? wifiPage
+                : flyout.page === "ethernet" ? wiredPage
                 : flyout.page === "bluetooth" ? bluetoothPage
                 : flyout.page === "vpn" ? vpnPage
                 : flyout.page === "output" ? outputPage
@@ -909,6 +910,14 @@ FocusScope {
     Component {
         id: wifiPage
         WifiPage {
+            quick: flyout.quick
+            onBack: flyout.showMain()
+        }
+    }
+
+    Component {
+        id: wiredPage
+        WiredPage {
             quick: flyout.quick
             onBack: flyout.showMain()
         }
