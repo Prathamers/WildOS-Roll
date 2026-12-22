@@ -32,7 +32,7 @@ target_link_libraries(wildos-recovery PRIVATE Qt6::Gui Qt6::DBus Qt6::Qml Qt6::Q
 install(TARGETS wildos-recovery RUNTIME DESTINATION ${CMAKE_INSTALL_LIBEXECDIR}/wildos)
 install(PROGRAMS files/restore-points files/restore-points-menu files/reset-copy files/recovery-env
     files/recovery-boot files/settings-recovery files/recovery-session files/install-nocow
-    files/restore-preview-notice files/rewind files/rewind-save files/settings-rewind
+    files/restore-preview-notice files/container-space files/rewind files/rewind-save files/settings-rewind
     DESTINATION ${CMAKE_INSTALL_LIBEXECDIR}/wildos)
 
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by

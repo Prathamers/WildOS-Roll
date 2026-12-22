@@ -77,6 +77,8 @@ NOT_SYSTEM = [
     # the VM's definition. Going back never rolls Windows back.
     "/var/lib/wildos/winmode", "/var/lib/libvirt", "/etc/libvirt",
     "/etc/wildos/winmode.json",
+    # Containers and their images (container-space).
+    "/var/lib/docker", "/var/lib/containerd", "/var/lib/containers",
 ]
 
 # Part of the system, but what the go-back dialog promises stays: Wi-Fi,

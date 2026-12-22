@@ -67,6 +67,12 @@ partition (Argon2id, unchanged). Inside it, Btrfs (`compress=zstd:1`,
 | `@reset` | `/var/lib/wildos/reset` | no | the reset copy (2 GB). Inside `@` every replaced copy would stay pinned by every restore point |
 | `@swap` | `/swap` | no, copy-on-write off | Calamares' own swap file subvolume (a swap file cannot live in a snapshotted subvolume) |
 
+Docker, containerd and Podman get `@docker`, `@containerd` and `@containers`
+the first time the PC starts with something in `/var/lib/docker`,
+`/var/lib/containerd` or `/var/lib/containers` (`container-space`): inside `@`
+their deleted images stayed on the disk until every restore point holding them
+had gone. The line for each is added to `/etc/fstab`, which going back keeps.
+
 Copy-on-write is turned off with `chattr +C` on the empty `@winmode` and
 `@libvirt` directories before anything is copied in, by a shellprocess step
 right after `mount` (copy-on-write images fragment badly and double the
@@ -127,6 +133,7 @@ stay exactly as they are when going back:
 
 - Windows mode: `/var/lib/wildos/winmode`, `/var/lib/libvirt`,
   `/etc/libvirt` (the VM definition) and `/etc/wildos/winmode.json`
+- containers: `/var/lib/docker`, `/var/lib/containerd`, `/var/lib/containers`
 - `/var/log`, `/var/cache`, `/var/tmp`, `/tmp`
 - `/home`, the reset copy and the restore point store itself
 - every swap file, wherever the system's fstab and `/proc/swaps` put it

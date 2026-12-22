@@ -4,7 +4,7 @@ set -e
 if [ "$1" = "configure" ]; then
     systemctl enable wildos-boot-ok.service wildos-restore-points.service \
         wildos-restore-points.timer wildos-reset-copy.timer \
-        wildos-rewind.timer >/dev/null 2>&1 || true
+        wildos-rewind.timer wildos-container-space.service >/dev/null 2>&1 || true
 
     # On an installed PC (not the image build, not the live system): the
     # start-up files get the go-back hook, recovery's kernel goes to /boot

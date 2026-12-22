@@ -1,0 +1,19 @@
+[Unit]
+Description=Keep Docker and other containers out of restore points
+# The one time nothing is using their folders. Not before docker.socket: the
+# whole desktop would wait for the first move.
+Before=containerd.service docker.service podman.service podman-restart.service
+ConditionKernelCommandLine=!wildos.snapshot
+ConditionPathExists=!/run/initramfs/live
+ConditionPathExists=|/var/lib/docker
+ConditionPathExists=|/var/lib/containerd
+ConditionPathExists=|/var/lib/containers
+
+[Service]
+Type=oneshot
+ExecStart=/usr/libexec/wildos/container-space
+# A folder with millions of files takes a while the first time.
+TimeoutStartSec=infinity
+
+[Install]
+WantedBy=multi-user.target

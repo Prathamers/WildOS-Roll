@@ -1,0 +1,198 @@
+#!/usr/bin/python3 -I
+"""Keeps containers out of restore points.
+
+Docker, containerd and Podman keep their images and containers in /var/lib,
+inside the part of the disk a restore point holds. Tens of GB that were
+deleted from Docker stayed on the disk until every restore point holding
+them had gone, and going back would have rolled people's containers back.
+
+Each folder gets a subvolume of its own beside @log and the others
+(docs/recovery-design.md). It runs before those services at start-up, the
+only time nothing is using the folder, and moves what is there once. On
+ext4 there is nothing to move: restore-points leaves the folders out.
+
+Every step can be cut short by a power cut and is picked up at the next
+start. What is in the folder now is only deleted after the copy is whole,
+in place and mounted.
+"""
+
+import os
+import shutil
+import stat
+import subprocess
+import sys
+
+TOP = "/run/wildos-container-space"
+FSTAB = "/etc/fstab"
+PLACES = (
+    ("/var/lib/docker", "@docker", ("docker.service",)),
+    ("/var/lib/containerd", "@containerd", ("containerd.service", "docker.service")),
+    ("/var/lib/containers", "@containers", ()),
+)
+
+
+def run(*cmd):
+    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL)
+
+
+def out(*cmd):
+    return subprocess.run(cmd, check=False, capture_output=True, text=True).stdout.strip()
+
+
+def rows():
+    with open(FSTAB) as f:
+        return [line.split() for line in f if line.strip() and not line.lstrip().startswith("#")]
+
+
+def fstab_line(folder, name, table):
+    """The root's own line with another subvolume, or None if there is no
+    such line to go by."""
+    for f in table:
+        if len(f) < 4 or f[1] != "/" or f[2] != "btrfs":
+            continue
+        kept = [o for o in f[3].split(",") if not o.startswith(("subvol=", "subvolid="))]
+        # A start-up must never stop for this folder.
+        return f"{f[0]} {folder} btrfs {','.join([f'subvol=/{name}'] + kept + ['nofail'])} 0 0"
+    return None
+
+
+def add_to_fstab(line):
+    with open(FSTAB) as f:
+        text = f.read()
+    if text and not text.endswith("\n"):
+        text += "\n"
+    new = FSTAB + ".wildos-new"
+    with open(new, "w") as f:
+        f.write(text + line + "\n")
+        f.flush()
+        os.fsync(f.fileno())
+    shutil.copystat(FSTAB, new)
+    os.replace(new, FSTAB)
+
+
+def empty(folder):
+    return not os.listdir(folder)
+
+
+def holds_subvolumes(folder):
+    """Docker's and Podman's btrfs drivers keep a subvolume for each layer.
+    A copy would turn those into plain folders, so they are left alone."""
+    dev = os.lstat(folder).st_dev
+    for base in (folder, os.path.join(folder, "btrfs/subvolumes"), os.path.join(folder, "storage/btrfs/subvolumes")):
+        if os.path.isdir(base):
+            for entry in list(os.scandir(base)):
+                if entry.is_dir(follow_symlinks=False) and entry.stat(follow_symlinks=False).st_dev != dev:
+                    return True
+    return False
+
+
+def in_use(units):
+    return any(out("systemctl", "show", "-P", "ActiveState", u) in ("active", "activating", "deactivating")
+               for u in units)
+
+
+def clear(folder):
+    for entry in os.scandir(folder):
+        if entry.is_dir(follow_symlinks=False):
+            shutil.rmtree(entry.path)
+        else:
+            os.unlink(entry.path)
+
+
+def copy(src, dst):
+    """Shares the data with the original, so it needs no space and takes
+    seconds even for a big folder."""
+    run("cp", "-a", "--reflink=always", "--", src + "/.", dst + "/")
+    shutil.copystat(src, dst)
+    st = os.stat(src)
+    os.chown(dst, st.st_uid, st.st_gid)
+    run("btrfs", "filesystem", "sync", dst)
+
+
+def move(folder, name, table):
+    listed = any(len(f) >= 2 and f[1] == folder for f in table)
+    final, fresh = os.path.join(TOP, name), os.path.join(TOP, name + "-new")
+    if not listed:
+        # A subvolume nothing mounts was not left by this program, which
+        # writes the line first. Somebody else's: leave it all alone.
+        if os.path.exists(final):
+            return f"{name} is already there and not in {FSTAB}, left alone"
+        line = fstab_line(folder, name, table)
+        if not line:
+            return f"no btrfs line for / in {FSTAB}"
+        add_to_fstab(line)
+    if not os.path.exists(final):
+        if os.path.exists(fresh):
+            run("btrfs", "subvolume", "delete", fresh)
+        run("btrfs", "subvolume", "create", fresh)
+        copy(folder, fresh)
+        os.rename(fresh, final)
+        run("btrfs", "filesystem", "sync", TOP)
+    if not os.path.ismount(folder):
+        try:
+            run("mount", folder)
+        except subprocess.CalledProcessError:
+            # The service now starts on the original, so the copy is out of
+            # date from here on. It is made again next time.
+            os.rename(final, fresh)
+            raise
+    return "moved out of restore points"
+
+
+def ours(folder, name, table):
+    return any(len(f) >= 4 and f[1] == folder and f"subvol=/{name}" in f[3].split(",") for f in table)
+
+
+def main():
+    if out("findmnt", "-no", "FSTYPE", "/") != "btrfs":
+        return
+    source = out("findmnt", "-no", "SOURCE", "/")
+    # Only the layout the installer makes: / is @ and the rest sits beside it.
+    if not source.endswith("[/@]"):
+        return
+    wanted = []
+    for folder, name, units in PLACES:
+        table = rows()
+        listed = any(len(f) >= 2 and f[1] == folder for f in table)
+        if listed and not ours(folder, name, table):
+            continue
+        if not os.path.isdir(folder):
+            continue
+        if not listed and (os.path.ismount(folder) or os.path.islink(folder) or empty(folder)):
+            continue
+        wanted.append((folder, name, units))
+    if not wanted:
+        return
+    os.makedirs(TOP, mode=0o700, exist_ok=True)
+    run("mount", "-o", "subvolid=5", source[:-len("[/@]")], TOP)
+    failed = False
+    try:
+        for folder, name, units in wanted:
+            try:
+                if not os.path.ismount(folder):
+                    if in_use(units):
+                        print(f"{folder}: in use, left for the next start")
+                        continue
+                    if holds_subvolumes(folder):
+                        print(f"{folder}: keeps subvolumes of its own, left alone")
+                        continue
+                    print(f"{folder}: {move(folder, name, rows())}")
+                # What the mount now hides: the original, or an older copy
+                # that came back with a restore point.
+                under = os.path.join(TOP, "@" + folder)
+                if ours(folder, name, rows()) and os.path.ismount(folder) \
+                        and os.path.samefile(folder, os.path.join(TOP, name)) \
+                        and os.path.isdir(under) and not empty(under):
+                    clear(under)
+                    print(f"{folder}: removed the copy left underneath")
+            except (OSError, subprocess.CalledProcessError) as e:
+                print(f"{folder}: {e}", file=sys.stderr)
+                failed = True
+    finally:
+        subprocess.run(["umount", TOP], check=False)
+    if failed:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

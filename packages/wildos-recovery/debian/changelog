@@ -1,3 +1,12 @@
+wildos-recovery (0.1.24) trixie; urgency=medium
+
+  * Docker's and Podman's images and containers stay out of restore points.
+    Tens of GB deleted from Docker stayed on the disk until every restore
+    point holding them had gone. On Btrfs they move to a subvolume of their
+    own at the next start, and going back leaves them as they are.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 16:30:00 +0000
+
 wildos-recovery (0.1.23) trixie; urgency=medium
 
   * The notice while looking at an earlier restore point is in your
