@@ -351,6 +351,9 @@ struct ClientCallbacks {
             window->WindowIcon = windowIcon;
             window->WindowCachedIcon = windowCachedIcon;
             window->WindowDelete = windowDelete;
+            window->NotifyIconCreate = notifyIcon;
+            window->NotifyIconUpdate = notifyIcon;
+            window->NotifyIconDelete = notifyIconDelete;
             window->MonitoredDesktop = monitoredDesktop;
             window->NonMonitoredDesktop = nonMonitoredDesktop;
             std::lock_guard lock(self->m_channels);
@@ -576,6 +579,44 @@ struct ClientCallbacks {
         }
         clientOf(context)->heard();
         Q_EMIT clientOf(context)->windowDeleted(info->windowId);
+        return TRUE;
+    }
+
+    static BOOL notifyIcon(rdpContext *context, const WINDOW_ORDER_INFO *info, const NOTIFY_ICON_STATE_ORDER *state)
+    {
+        Client *self = clientOf(context);
+        self->heard();
+        TrayOrder o;
+        o.window = info->windowId;
+        o.icon = info->notifyIconId;
+        o.fields = info->fieldFlags;
+        o.created = info->fieldFlags & WINDOW_ORDER_STATE_NEW;
+        o.version = state->version;
+        o.state = state->state;
+        if (info->fieldFlags & WINDOW_ORDER_FIELD_NOTIFY_TIP) {
+            o.tip = utf8(state->toolTip);
+        }
+        // The same cache as the windows' icons.
+        if (info->fieldFlags & WINDOW_ORDER_ICON) {
+            o.image = iconImage(&state->icon);
+            if (!o.image.isNull() && state->icon.cacheId != 0xFF) {
+                self->m_icons.insert((state->icon.cacheId << 16) | state->icon.cacheEntry, o.image);
+            }
+        } else if (info->fieldFlags & WINDOW_ORDER_CACHED_ICON) {
+            o.image = self->m_icons.value((state->cachedIcon.cacheId << 16) | state->cachedIcon.cacheEntry);
+        }
+        if (o.created) {
+            qInfo("wildos-rdp: tray icon %u of window %08x \"%s\" version %u state %u %dx%d", o.icon, o.window, qPrintable(o.tip), o.version,
+                  o.state, o.image.width(), o.image.height());
+        }
+        Q_EMIT self->trayChanged(o);
+        return TRUE;
+    }
+
+    static BOOL notifyIconDelete(rdpContext *context, const WINDOW_ORDER_INFO *info)
+    {
+        clientOf(context)->heard();
+        Q_EMIT clientOf(context)->trayRemoved(info->windowId, info->notifyIconId);
         return TRUE;
     }
 
@@ -1144,6 +1185,18 @@ void Client::activate(quint32 id, bool active)
         order.windowId = id;
         order.enabled = active;
         (void)m_rail->ClientActivate(m_rail, &order);
+    }
+}
+
+void Client::notifyEvent(quint32 window, quint32 icon, quint32 message)
+{
+    std::lock_guard lock(m_channels);
+    if (m_rail) {
+        RAIL_NOTIFY_EVENT_ORDER order = {};
+        order.windowId = window;
+        order.notifyIconId = icon;
+        order.message = message;
+        (void)m_rail->ClientNotifyEvent(m_rail, &order);
     }
 }
 

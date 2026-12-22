@@ -108,6 +108,11 @@ public:
     // Whether Windows is running or paused, from the agent: a connection
     // only counts as frozen while Windows runs.
     void setWindowsState(const QString &state);
+    bool windowsPaused() const { return m_windowsState == QLatin1String("paused"); }
+    // A notification area icon is being clicked, at a place on the desktop
+    // here: Windows' pointer goes there, as that is where apps open their
+    // menu, and the menu that comes belongs to no window (realize).
+    void trayClicked(quint32 owner, const QPoint &at);
     // Nothing on screen (no app window, no loading window) and no launch
     // under way.
     bool idle() const;
@@ -208,6 +213,7 @@ Q_SIGNALS:
     // Try again ("retry"), Show details ("details"), or the answer to the
     // question about a stuck copy ("end_and_reopen", "keep_waiting").
     void launchAction(const QString &launchId, const QString &action);
+    void windowsStateChanged();
     // The loading window with this key is its app's window now.
     void loadingDone(quint64 key);
 
@@ -376,6 +382,7 @@ private:
         QString appId;
         QSize size;
         bool hasPlace = false;
+        bool tray = false;
         QPoint at;
         QElapsedTimer age;
     };
@@ -403,6 +410,12 @@ private:
     QHash<quint32, QString> m_notShown;
     QSet<quint32> m_forced;
     QSet<quint32> m_waitingPopups;
+    // Menus and panels opened from a notification area icon: windows of
+    // their own here, with no taskbar button. And the last such click: the
+    // window its icon belongs to, and when.
+    QSet<quint32> m_trayWindows;
+    quint32 m_trayOwner = 0;
+    QElapsedTimer m_trayClickAt;
     QSet<quint32> m_deleted;
     void notShown(quint32 id, const QString &why);
     void retryWaitingPopups();

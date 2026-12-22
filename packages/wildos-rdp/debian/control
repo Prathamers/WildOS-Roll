@@ -5,6 +5,7 @@ Maintainer: Wild OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
+ dbus-daemon,
  pkgconf,
  qt6-base-dev,
  qt6-base-private-dev,

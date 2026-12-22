@@ -400,12 +400,13 @@ class RemoteApp:
     bus."""
 
     def __init__(self, bus, on_window=None, on_window_gone=None, on_loading=None, on_details=None, on_close_stalled=None,
-                 on_retry=None, on_result=None, on_action=None, on_appeared=None):
+                 on_retry=None, on_result=None, on_action=None, on_appeared=None,
+                 on_wake=None):
         self.bus = bus
         name, path, iface = REMOTE_APP_BUS
         handlers = {"WindowAdded": on_window, "WindowRemoved": on_window_gone, "LoadingFinished": on_loading,
                     "DetailsRequested": on_details, "CloseStalled": on_close_stalled, "RetryRequested": on_retry,
-                    "LaunchResult": on_result, "LaunchAction": on_action}
+                    "LaunchResult": on_result, "LaunchAction": on_action, "WakeWanted": on_wake}
 
         def signal(conn, sender, obj, interface, member, params):
             handler = handlers.get(member)

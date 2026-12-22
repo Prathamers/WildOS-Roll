@@ -72,6 +72,8 @@ private Q_SLOTS:
 
     void cleanup()
     {
+        // A window left open would reach for its test's Rail, gone by now.
+        qDeleteAll(QGuiApplication::topLevelWindows());
         qInstallMessageHandler(nullptr);
     }
 

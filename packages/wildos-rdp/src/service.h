@@ -104,6 +104,8 @@ Q_SIGNALS:
     // LaunchStuck's question: "end_and_reopen" or "keep_waiting".
     void LaunchAction(const QString &launchId, const QString &action);
     void LoadingWindowDone(qulonglong key);
+    // A tray icon was clicked while Windows is paused: the agent wakes it.
+    void WakeWanted();
     void Connected();
     void Disconnected(const QString &error, bool authFailed);
 

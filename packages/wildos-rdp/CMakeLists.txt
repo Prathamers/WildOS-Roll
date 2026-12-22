@@ -44,6 +44,7 @@ qt_add_library(wildos-rdp-core STATIC
     src/style.cpp src/style.h
     src/pointer.cpp src/pointer.h
     src/service.cpp src/service.h
+    src/tray.cpp src/tray.h
     src/selftest.cpp src/selftest.h
     src/wayland.cpp src/wayland.h
     src/sharplayer.cpp src/sharplayer.h
@@ -105,5 +106,10 @@ if(BUILD_TESTING)
     qt_add_executable(input-test tests/input-test.cpp)
     target_link_libraries(input-test PRIVATE Qt6::Test wildos-rdp-core)
     add_test(NAME input COMMAND input-test)
-    set_tests_properties(rail input PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
+    # On a session bus of its own, where the test plays the desktop's tray.
+    qt_add_executable(tray-test tests/tray-test.cpp)
+    target_link_libraries(tray-test PRIVATE Qt6::Test wildos-rdp-core)
+    find_program(DBUS_RUN_SESSION dbus-run-session REQUIRED)
+    add_test(NAME tray COMMAND ${DBUS_RUN_SESSION} -- $<TARGET_FILE:tray-test>)
+    set_tests_properties(rail input tray PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
 endif()

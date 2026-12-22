@@ -1,3 +1,10 @@
+wildos-rdp (0.1.51) trixie; urgency=medium
+
+  * Windows apps that sit in the notification area have their icon in the
+    taskbar's tray, and clicking it reaches the app (#435).
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 13:12:02 +0000
+
 wildos-rdp (0.1.50) trixie; urgency=medium
 
   * The Windows desktop's title and its Leave full screen bar are

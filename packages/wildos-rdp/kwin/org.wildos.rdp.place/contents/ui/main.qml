@@ -182,13 +182,20 @@ Item {
                 if (offer && offer.key !== undefined) {
                     root.keys[String(window.internalId)] = String(offer.key);
                 }
+                if (offer && offer.tray) {
+                    // A tray icon's menu: on top, and no app of its own.
+                    window.skipTaskbar = true;
+                    window.skipSwitcher = true;
+                    window.skipPager = true;
+                    window.keepAbove = true;
+                }
                 if (offer && offer.loading) {
                     root.centre(window);
                 } else if (offer && offer.x !== undefined && !window.fullScreen) {
                     const at = root.clamped(window, offer.x, offer.y);
                     const now = window.frameGeometry;
                     window.frameGeometry = Qt.rect(at.x, at.y, now.width, now.height);
-                } else {
+                } else if (!offer || !offer.tray) {
                     root.arrive(window);
                 }
                 Qt.callLater(() => root.report(window));

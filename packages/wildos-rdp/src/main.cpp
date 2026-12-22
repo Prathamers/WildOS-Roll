@@ -26,6 +26,7 @@
 #include "screens.h"
 #include "selftest.h"
 #include "service.h"
+#include "tray.h"
 #include "workareas.h"
 
 #include <QCoreApplication>
@@ -46,6 +47,7 @@
 #include <cstdio>
 #include <cstdlib>
 #include <fcntl.h>
+#include <memory>
 #include <unistd.h>
 
 namespace
@@ -233,6 +235,13 @@ int main(int argc, char **argv)
         qInfo("wildos-rdp: org.wildos.RemoteApp is not available on the session bus");
     }
 
+    // Not for a session only being made ready, which ends in a moment.
+    std::unique_ptr<Tray> tray;
+    if (!options.prepareSession) {
+        tray = std::make_unique<Tray>(&client, &rail);
+        QObject::connect(tray.get(), &Tray::wakeWanted, &service, &Service::WakeWanted);
+    }
+
     quint32 coldToken = 0;
     // A program Windows mode has no entry for still has a name to show; its
     // window gets the program's own app id when Windows names it.
@@ -303,6 +312,9 @@ int main(int argc, char **argv)
             why = info.isEmpty() ? QStringLiteral("Windows ended it, giving no reason") : QStringLiteral("Windows ended it (%1)").arg(info);
         }
         rail.connectionEnded(why);
+        if (tray) {
+            tray->clear();
+        }
         if (authFailed) {
             qWarning("wildos-rdp: Windows refused the account (%s)", qPrintable(error));
         }

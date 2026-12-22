@@ -51,6 +51,21 @@ struct RailOrder {
 };
 Q_DECLARE_METATYPE(RailOrder)
 
+// One notification area icon order. Only the fields named in `fields`
+// (WINDOW_ORDER_FIELD_NOTIFY_*) carry news, and the picture when it is not
+// null.
+struct TrayOrder {
+    quint32 window = 0;
+    quint32 icon = 0;
+    quint32 fields = 0;
+    bool created = false;
+    quint32 version = 0;
+    quint32 state = 0;
+    QString tip;
+    QImage image;
+};
+Q_DECLARE_METATYPE(TrayOrder)
+
 // The FreeRDP session: settings, the connection thread and its callbacks.
 // Everything FreeRDP reports arrives here on its own threads and leaves as
 // queued signals for the GUI thread; the GUI thread sends input and
@@ -101,7 +116,7 @@ public:
     QPoint desktopOrigin() const { return m_origin; }
 
     // Input, in Windows' desktop coordinates.
-    void sendMouse(quint16 flags, int x, int y);
+    virtual void sendMouse(quint16 flags, int x, int y);
     void sendExtendedMouse(quint16 flags, int x, int y);
     void sendWheel(quint16 flags, int x, int y);
     // Virtual so the tests can see what an app is typed.
@@ -111,7 +126,10 @@ public:
     void sendFocusIn(quint16 toggles);
 
     // RemoteApp requests.
-    void activate(quint32 id, bool active);
+    virtual void activate(quint32 id, bool active);
+    // A click on a notification area icon, as the window message its app is
+    // sent.
+    virtual void notifyEvent(quint32 window, quint32 icon, quint32 message);
     void sysCommand(quint32 id, quint16 command);
     void moveWindow(quint32 id, const QRect &frame);
     void systemMenu(quint32 id, int x, int y);
@@ -150,6 +168,8 @@ Q_SIGNALS:
     void windowChanged(const RailOrder &order);
     void windowDeleted(quint32 id);
     void windowIcon(quint32 id, const QImage &icon, bool big);
+    void trayChanged(const TrayOrder &order);
+    void trayRemoved(quint32 window, quint32 icon);
     void desktopChanged(quint32 activeId, bool hasActive, const QList<quint32> &zOrder, bool hasZOrder);
     void surfaceDamaged(quint64 windowId, quint16 surfaceId, const QRegion &damage, const QSize &size);
     void primaryDamaged(const QRegion &damage);

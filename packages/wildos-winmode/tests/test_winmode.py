@@ -2102,6 +2102,28 @@ class AccountActivationAgent(unittest.TestCase):
         self.assertEqual(a.asked.count("ActivationEnd"), 1)
 
 
+class TrayIconWakesWindows(unittest.TestCase):
+    """A Windows app's tray icon clicked while Windows is paused (#435)."""
+
+    def test_wake(self):
+        from unittest import mock
+        from gi.repository import GLib
+        from winmode import agent
+        a = agent.Agent.__new__(agent.Agent)
+        a.removing = a.activation = None
+        a.call_json, a.refresh_host = mock.Mock(), mock.Mock()
+        bus = mock.Mock()
+        rdp.RemoteApp(bus, on_wake=a.remote_wake)
+        signal = bus.signal_subscribe.call_args[0][-1]
+        signal(None, "", "", "", "WakeWanted", GLib.Variant("()", ()))
+        self.assertEqual(a.call_json.call_args[0], ("Wake",))
+        a.call_json.call_args[1]["done"]({})
+        a.refresh_host.assert_called_once_with()
+        a.removing = True
+        signal(None, "", "", "", "WakeWanted", GLib.Variant("()", ()))
+        self.assertEqual(a.call_json.call_count, 1)
+
+
 class WindowsDesktopInStart(unittest.TestCase):
     """"Open the Windows desktop" on Windows mode's Start entry (D336)."""
 

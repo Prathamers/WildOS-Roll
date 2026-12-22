@@ -16,7 +16,9 @@
 #include <QStandardPaths>
 #include <QStringList>
 
+#include <freerdp/input.h>
 #include <freerdp/rail.h>
+#include <freerdp/scancode.h>
 #include <freerdp/window.h>
 
 #include <algorithm>
@@ -47,6 +49,12 @@ constexpr int pausedTcpMs = 60 * 60 * 1000;
 // How long a new window waits for the agent to say which app it is,
 // so it is shown once, in the right taskbar group.
 constexpr int appIdWaitMs = 400;
+// How long after a click on a tray icon a menu with no window to belong to
+// is taken for that icon's.
+constexpr int trayMenuMs = 3000;
+// How long a tray icon's menu has to close by itself once something else has
+// the keyboard, before it is sent Escape.
+constexpr int trayMenuCloseMs = 200;
 // How long a new window waits for Windows to say which program it belongs
 // to before a loading window is matched to it by name alone.
 constexpr int processWaitMs = 1000;
@@ -856,6 +864,19 @@ void Rail::closeAll()
     m_notShown.clear();
     m_forced.clear();
     m_waitingPopups.clear();
+    m_trayWindows.clear();
+    m_trayClickAt.invalidate();
+}
+
+void Rail::trayClicked(quint32 owner, const QPoint &at)
+{
+    bool ok = false;
+    const QPoint remote = toRemote(at, nullptr, &ok);
+    if (ok) {
+        m_client->sendMouse(PTR_FLAGS_MOVE, remote.x(), remote.y());
+    }
+    m_trayOwner = owner;
+    m_trayClickAt.start();
 }
 
 RailWindow *Rail::takePlaceholder(quint32 id, const QString &title, bool early)
@@ -1167,7 +1188,17 @@ void Rail::realize(quint32 id)
     // a window Windows lists as an app's own that was held back as one
     // (#253: a borderless, see-through main window).
     const int fullMonitor = fullScreenMonitor(s);
-    const bool popup = fullMonitor < 0 && !m_forced.contains(id) && isPopup(s.style, s.exStyle);
+    bool popup = fullMonitor < 0 && !m_forced.contains(id) && isPopup(s.style, s.exStyle);
+    // What a tray icon opens has no window here to be a popup of, and one
+    // that happens to be open is not its own. Its shadow stays out.
+    const bool tray = m_trayWindows.contains(id)
+        || (popup && m_trayClickAt.isValid() && m_trayClickAt.elapsed() < trayMenuMs && !ownedByShownWindow(s)
+            && !(s.exStyle & WS_EX_TRANSPARENT));
+    if (tray) {
+        popup = false;
+        m_trayWindows.insert(id);
+        m_trayClickAt.invalidate();
+    }
     const QRect rect(s.offset, s.size);
     // Windows 11 draws a window's drop shadow as see-through windows round
     // it; the compositor draws shadows here. A see-through window over an
@@ -1188,7 +1219,7 @@ void Rail::realize(quint32 id)
     m_waitingPopups.remove(id);
     // An app's main window is often owned by a hidden window of its own;
     // it is still the app's window, not a dialog of another.
-    const bool topLevel = !popup && !ownedByShownWindow(s);
+    const bool topLevel = !popup && !tray && !ownedByShownWindow(s);
     const bool appSized = s.size.width() >= 160 && s.size.height() >= 100;
     const bool shown = s.showState == 0x05 || s.showState == stateMaximized;
     // A dialog a closing window opens (Save changes?) is its question: the
@@ -1314,7 +1345,7 @@ void Rail::realize(quint32 id)
         w->beginHandoff();
         return;
     }
-    if (!popup) {
+    if (!popup && !tray) {
         stepAsideFor(id);
     }
     if (topLevel && appSized && shown && !closingOwner && !launch && takeCancelled(m_processes.value(id))) {
@@ -1332,7 +1363,7 @@ void Rail::realize(quint32 id)
         return;
     }
     log(id, QStringLiteral("shown as %1 (%2)")
-                .arg(popup ? QStringLiteral("a popup") : fullMonitor >= 0 ? QStringLiteral("a full screen window") : QStringLiteral("a window"), w->appId()));
+                .arg(popup ? QStringLiteral("a popup") : tray ? QStringLiteral("a tray icon's menu") : fullMonitor >= 0 ? QStringLiteral("a full screen window") : QStringLiteral("a window"), w->appId()));
     if (popup) {
         w->setTransientParent(parent);
         const double scale = parent->scale();
@@ -1346,7 +1377,7 @@ void Rail::realize(quint32 id)
         w->setTransientParent(owner);
     }
     w->resize(w->logicalSize(s.size));
-    if (m_apps.contains(id) || ownedByShownWindow(s) || m_programApps.contains(m_processes.value(id))) {
+    if (tray || m_apps.contains(id) || ownedByShownWindow(s) || m_programApps.contains(m_processes.value(id))) {
         showAs(w, s.showState);
         return;
     }
@@ -1449,9 +1480,12 @@ void Rail::offerPlace(RailWindow *w, quint32 state)
     if (w->remoteId() && !w->loading() && w->frame().isValid() && state != 0x03 && !w->remoteFullScreen()) {
         o.at = toLocal(w->frame(), &o.hasPlace);
     }
+    o.tray = m_trayWindows.contains(w->remoteId());
     o.age.start();
     m_offers.append(o);
-    m_placeKeys.insert(w->placeKey(), w);
+    if (!o.tray) {
+        m_placeKeys.insert(w->placeKey(), w);
+    }
 }
 
 QString Rail::takePlace(const QString &appId, int width, int height)
@@ -1471,7 +1505,13 @@ QString Rail::takePlace(const QString &appId, int width, int height)
         return {};
     }
     const PlaceOffer o = m_offers.takeAt(found);
-    QJsonObject out{{QStringLiteral("key"), QString::number(o.window->placeKey())}};
+    QJsonObject out;
+    if (o.tray) {
+        // No key: a menu moved to fit the screen here stays put in Windows.
+        out.insert(QStringLiteral("tray"), true);
+    } else {
+        out.insert(QStringLiteral("key"), QString::number(o.window->placeKey()));
+    }
     if (o.window->loading()) {
         // Centred on the screen the person is using, never at a place kept
         // from an earlier window.
@@ -2004,7 +2044,7 @@ void Rail::deleted(quint32 id)
     if (!w) {
         return;
     }
-    if (!w->isPopup() && w->isVisible()) {
+    if (!w->isPopup() && w->isVisible() && !m_trayWindows.contains(id)) {
         rememberSize(w->appId(), w->size());
     }
     // Popups of this window go with it.
@@ -2014,6 +2054,7 @@ void Rail::deleted(quint32 id)
             other->setTransientParent(nullptr);
         }
     }
+    m_trayWindows.remove(id);
     if (m_active == id) {
         m_active = 0;
     }
@@ -2117,6 +2158,22 @@ void Rail::minMax(quint32 id, const QSize &minTrack, const QSize &maxTrack)
 void Rail::windowActivated(RailWindow *window, bool active)
 {
     const quint32 id = window->remoteId();
+    if (m_trayWindows.contains(id)) {
+        // The app that owns the icon has the keyboard in Windows already;
+        // making its menu the active window there would close the menu. Once
+        // something else is used here it closes, as it does on Windows.
+        if (!active) {
+            m_client->activate(m_trayOwner, false);
+            QTimer::singleShot(trayMenuCloseMs, this, [this, id] {
+                RailWindow *w = m_windows.value(id);
+                if (w && w->isVisible() && !qobject_cast<RailWindow *>(QGuiApplication::focusWindow())) {
+                    m_client->sendKey(true, false, RDP_SCANCODE_ESCAPE);
+                    m_client->sendKey(false, false, RDP_SCANCODE_ESCAPE);
+                }
+            });
+        }
+        return;
+    }
     if (active) {
         if (window->remoteMinimized()) {
             m_client->sysCommand(id, SC_RESTORE);
@@ -2680,6 +2737,8 @@ void Rail::setWindowsState(const QString &state)
     }
     qInfo("wildos-rdp: Windows is %s", qPrintable(state));
     m_windowsState = state;
+    // Queued: the timeouts below are set for the new state first.
+    QMetaObject::invokeMethod(this, &Rail::windowsStateChanged, Qt::QueuedConnection);
     m_probeAt = -1;
     m_probes = 0;
     if (state == QLatin1String("paused")) {

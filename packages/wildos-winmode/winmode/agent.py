@@ -483,7 +483,7 @@ class Agent:
                                     on_loading=self.remote_loading,
                                     on_details=self.remote_details, on_close_stalled=self.remote_close_stalled,
                                     on_retry=self.remote_retry, on_result=self.remote_result, on_action=self.remote_action,
-                                    on_appeared=self.remote_appeared)
+                                    on_appeared=self.remote_appeared, on_wake=self.remote_wake)
         # Launches still waiting for their first window, watched for a
         # program that ends before it shows one.
         self.watched = []
@@ -936,6 +936,13 @@ class Agent:
         self.send_windows_state()
         for launch in list(self.pending.values()):
             self.send_stage(launch)
+
+    def remote_wake(self):
+        """A Windows app's tray icon was clicked while Windows is paused.
+        wildos-rdp passes the click on once it hears Windows runs."""
+        if self.removing or self.activation:
+            return
+        self.call_json("Wake", done=lambda reply: self.refresh_host())
 
     def launch_for_app(self, app_id):
         """The oldest launch of an app still waiting for its result."""
