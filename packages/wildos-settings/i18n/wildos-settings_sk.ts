@@ -10734,6 +10734,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>Zapnuté</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Vypnuté</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>Hodiny</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 alebo 24 hodín, ako v časti Čas a jazyk</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Dátum</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>Počasie</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>Miesto: %1. Uzamknutá obrazovka ukazuje teplotu a počasie, nikdy miesto.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>Teplota a počasie, nikdy miesto</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>Zmeniť miesto</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>Oznámenia</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>Keď nejaké príde, na uzamknutej obrazovke sa nič neukáže</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>Ukazuje, koľko ich prišlo a z ktorých aplikácií, nikdy čo v nich je</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>Prečíta si ich každý, kto vidí na obrazovku</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>Skryť obsah</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>Zobraziť obsah</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>Práve hrá</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>Hudba a videá s tlačidlami na pozastavenie a preskočenie</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>Sieť</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>Či je tento počítač pripojený, nikdy k čomu</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>Batéria</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10758,6 +10841,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Kedy sa obrazovka uzamkne a požiada o heslo</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Nič sa nezmenilo</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>Zobraziť na uzamknutej obrazovke</translation>
         </message>
     </context>
     <context>
@@ -12999,10 +13090,6 @@
             <translation>Uzamknutá obrazovka</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>Obrázok uzamknutej obrazovky a uzamknutie obrazovky</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>Panel úloh</translation>
         </message>
@@ -13417,6 +13504,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>Prilepte skôr skopírované veci a vymažte ich</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>Obrázok, hodiny, dátum, počasie a oznámenia, keď je obrazovka uzamknutá</translation>
         </message>
     </context>
     <context>
@@ -14417,6 +14508,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Pod týmto nabitím sa režim napájania prepne na Najdlhšiu výdrž batérie, kým počítač nezapojíte.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>sk_SK</translation>
         </message>
     </context>
     <context>
@@ -23537,6 +23635,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Uložené heslá stále používajú heslo. Zadajte ho a budú sa otvárať bez neho.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>Počasie pre aké miesto?</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>Meteorologickej službe sa posiela len miesto, ktoré sem zadáte, a nič ďalšie o tom, kde ste.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>Nájsť miesto</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Hľadá sa na mape</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Toto miesto zatiaľ nie je na mape. Skúste zadať okres alebo provinciu.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>Hľadá sa</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>Nenašli sa žiadne miesta. Skontrolujte pravopis alebo skúste väčšie mesto v okolí.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušiť</translation>
         </message>
     </context>
     <context>

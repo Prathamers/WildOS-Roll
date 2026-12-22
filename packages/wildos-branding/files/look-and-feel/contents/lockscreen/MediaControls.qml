@@ -14,9 +14,12 @@ Item {
 
     property Item backdrop: null
 
-    visible: players.count > 0
+    // Not `visible`, which a hidden parent turns off too: players are found a
+    // moment after this loads, and it stayed hidden for good.
+    readonly property bool present: players.count > 0
+
     implicitWidth: 300
-    implicitHeight: visible ? 56 : 0
+    implicitHeight: present ? 56 : 0
 
     Repeater {
         id: players

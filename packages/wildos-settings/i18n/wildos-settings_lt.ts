@@ -10734,6 +10734,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>Įjungta</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Išjungta</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>Laikrodis</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 arba 24 valandos, kaip nustatyta skiltyje „Laikas ir kalba“</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Data</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>Orai</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>Vieta: %1. Užrakinimo ekrane rodoma temperatūra ir orų sąlygos, bet niekada vieta.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>Temperatūra ir orų sąlygos, bet niekada vieta</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>Keisti vietą</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>Pranešimai</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>Gavus pranešimą užrakinimo ekrane nieko nerodoma</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>Rodo, kiek gauta ir iš kurių programų, bet niekada ne ką juose parašyta</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>Juos gali perskaityti kiekvienas, kas mato ekraną</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>Slėpti turinį</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>Rodyti turinį</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>Dabar groja</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>Muzika ir vaizdo įrašai su pristabdymo ir praleidimo mygtukais</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>Tinklas</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>Ar šis kompiuteris prisijungęs, bet niekada prie ko</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>Akumuliatorius</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10758,6 +10841,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Kada ekranas užrakinamas ir prašo slaptažodžio</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Niekas nepakeista</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>Rodyti užrakinimo ekrane</translation>
         </message>
     </context>
     <context>
@@ -12999,10 +13090,6 @@
             <translation>Užrakinimo ekranas</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>Užrakinimo ekrano paveikslėlis ir ekrano užraktas</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>Užduočių juosta</translation>
         </message>
@@ -13417,6 +13504,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>Įklijuokite anksčiau nukopijuotus dalykus ir juos išvalykite</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>Paveikslėlis, laikrodis, data, orai ir pranešimai, kai ekranas užrakintas</translation>
         </message>
     </context>
     <context>
@@ -14417,6 +14508,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Kai įkrova nukrenta žemiau šios ribos, energijos režimas persijungia į Ilgiausias akumuliatoriaus veikimas, kol prijungsite maitinimą.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>lt_LT</translation>
         </message>
     </context>
     <context>
@@ -23537,6 +23635,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Įrašyti slaptažodžiai vis dar naudoja slaptažodį. Įveskite jį ir jie bus atidaromi be jo.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>Kokios vietos orai?</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>Orų tarnybai siunčiama tik čia įvesta vieta ir nieko daugiau apie tai, kur esate.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>Raskite vietą</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Ieškoma žemėlapyje</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Šios vietos žemėlapyje dar nėra. Pabandykite nurodyti jos rajoną arba provinciją.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>Ieškoma</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>Vietų nerasta. Patikrinkite rašybą arba išbandykite didesnį netoliese esantį miestą.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atšaukti</translation>
         </message>
     </context>
     <context>

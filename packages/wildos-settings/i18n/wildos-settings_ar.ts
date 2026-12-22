@@ -10758,6 +10758,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>تشغيل</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>إيقاف</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>الساعة</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 أو 24 ساعة، كما في الوقت واللغة</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>التاريخ</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>الطقس</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>لـ %1. تعرض شاشة القفل درجة الحرارة وحالة الطقس، ولا تعرض المكان أبدًا.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>درجة الحرارة وحالة الطقس، دون المكان أبدًا</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>تغيير المكان</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>الإشعارات</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>لا يظهر شيء على شاشة القفل عند وصول إشعار</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>يعرض عدد ما وصل ومن أي تطبيقات، ولا يعرض المحتوى أبدًا</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>يمكن لأي شخص يرى الشاشة قراءتها</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>إخفاء المحتوى</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>إظهار المحتوى</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>قيد التشغيل الآن</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>الموسيقى والفيديو، مع أزرار للإيقاف المؤقت والتخطي</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>الشبكة</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>ما إذا كان هذا الكمبيوتر متصلًا، دون ذكر الشبكة أبدًا</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>البطارية</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10782,6 +10865,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>عندما تُقفل الشاشة وتطلب كلمة المرور</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>لم يتغير شيء</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>العرض على شاشة القفل</translation>
         </message>
     </context>
     <context>
@@ -13023,10 +13114,6 @@
             <translation>شاشة القفل</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>صورة شاشة القفل وقفل الشاشة</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>شريط المهام</translation>
         </message>
@@ -13441,6 +13528,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>الصق ما نسخته سابقًا، أو امسحه</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>الصورة والساعة والتاريخ والطقس والإشعارات عندما تكون الشاشة مقفلة</translation>
         </message>
     </context>
     <context>
@@ -14453,6 +14544,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>تحت هذا المستوى من الشحن يتحول وضع الطاقة إلى أفضل عمر للبطارية، حتى توصله بالطاقة.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>ar</translation>
         </message>
     </context>
     <context>
@@ -23585,6 +23683,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>ما زالت كلمات مرورك المحفوظة تستخدم كلمة مرور. اكتبها، وستُفتح من دونها.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>الطقس في أي مكان؟</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>لا يُرسَل إلى خدمة الطقس سوى المكان الذي تكتبه هنا، ولا شيء آخر عن مكان وجودك.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>البحث عن مكان</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>جارٍ تحديده على الخريطة</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>هذا المكان غير موجود على الخريطة بعد. جرّب المنطقة أو المحافظة التابع لها.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>جارٍ البحث</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>لم يتم العثور على أي أماكن. تحقق من الإملاء، أو جرّب مدينة أكبر قريبة.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>إلغاء الأمر</translation>
         </message>
     </context>
     <context>

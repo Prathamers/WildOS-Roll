@@ -10734,6 +10734,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>Ieslēgts</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Izslēgts</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>Pulkstenis</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 vai 24 stundas, kā sadaļā Laiks un valoda</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Datums</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>Laikapstākļi</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>Vieta: %1. Bloķēšanas ekrānā redzama temperatūra un laikapstākļi, bet nekad vieta.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>Temperatūra un laikapstākļi, bet nekad vieta</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>Mainīt vietu</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>Paziņojumi</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>Kad pienāk paziņojums, bloķēšanas ekrānā nekas neparādās</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>Rāda, cik ir pienācis un no kurām lietotnēm, bet nekad to saturu</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>Tos var izlasīt ikviens, kas redz ekrānu</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>Slēpt saturu</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>Rādīt saturu</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>Tagad skan</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>Mūzika un video ar pauzes un izlaišanas pogām</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>Tīkls</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>Vai šis dators ir savienots, bet nekad ar ko</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>Akumulators</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10758,6 +10841,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Kad ekrāns bloķējas un pieprasa jūsu paroli</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Nekas netika mainīts</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>Rādīt bloķēšanas ekrānā</translation>
         </message>
     </context>
     <context>
@@ -12999,10 +13090,6 @@
             <translation>Bloķēšanas ekrāns</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>Bloķēšanas ekrāna attēls un ekrāna bloķēšana</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>Uzdevumjosla</translation>
         </message>
@@ -13417,6 +13504,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>Ielīmējiet iepriekš nokopētās lietas un notīriet tās</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>Attēls, pulkstenis, datums, laikapstākļi un paziņojumi, kad ekrāns ir bloķēts</translation>
         </message>
     </context>
     <context>
@@ -14417,6 +14508,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Zem šī uzlādes līmeņa barošanas režīms pārslēdzas uz Ilgākais akumulatora darbības laiks, līdz pievienojat strāvai.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>lv_LV</translation>
         </message>
     </context>
     <context>
@@ -23537,6 +23635,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Saglabātās paroles joprojām izmanto paroli. Ievadiet to, un tās atvērsies bez tās.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>Laikapstākļi kādā vietā?</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>Laikapstākļu pakalpojumam tiek nosūtīta tikai šeit ierakstītā vieta un nekas cits par to, kur atrodaties.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>Atrodi vietu</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Meklē kartē</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Šīs vietas kartē vēl nav. Mēģiniet tās rajonu vai provinci.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>Notiek meklēšana</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>Vietas nav atrastas. Pārbaudi pareizrakstību vai pamēģini tuvāku lielāku pilsētu.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atcelt</translation>
         </message>
     </context>
     <context>

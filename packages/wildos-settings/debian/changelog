@@ -1,3 +1,11 @@
+wildos-settings (0.1.310) trixie; urgency=medium
+
+  * Personalisation > Lock screen chooses what the lock screen shows: the
+    clock, date, weather, notifications, what is playing, the network and
+    the battery.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 19:30:00 +0000
+
 wildos-settings (0.1.309) trixie; urgency=medium
 
   * System has a Clipboard page: turn clipboard history on or off, clear it,

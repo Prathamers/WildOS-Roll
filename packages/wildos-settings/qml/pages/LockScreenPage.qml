@@ -4,9 +4,25 @@ import WildOS.Settings
 import WildOS.UI as UI
 
 // Lock screen: the picture behind the sign-in panel, written to
-// kscreenlockerrc, and a way into when the screen locks.
+// kscreenlockerrc, what is shown over it (LockScreenCard), and a way into
+// when the screen locks.
 PageScroll {
     id: page
+
+    Notice {
+        id: notice
+        Layout.fillWidth: true
+    }
+
+    Connections {
+        target: Advanced
+        function onFailed(key, message) {
+            notice.show(qsTr("Nothing was changed"), message, true);
+        }
+        function onDone(key) {
+            notice.hide();
+        }
+    }
 
     RowLayout {
         Layout.fillWidth: true
@@ -17,6 +33,7 @@ PageScroll {
             Layout.preferredHeight: 190
             wallpaper: System.lockWallpaper
             lockScreen: true
+            parts: partsCard
         }
 
         ColumnLayout {
@@ -45,6 +62,20 @@ PageScroll {
                 text: qsTr("Use my desktop background")
                 onClicked: System.setLockWallpaper(System.wallpaper)
             }
+        }
+    }
+
+    ColumnLayout {
+        Layout.fillWidth: true
+        spacing: 10
+
+        SectionTitle {
+            text: qsTr("Show on the lock screen")
+        }
+
+        LockScreenCard {
+            id: partsCard
+            Layout.fillWidth: true
         }
     }
 

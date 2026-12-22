@@ -10718,6 +10718,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>開</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>關</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>時鐘</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 或 24 小時制，與「時間與語言」中的設定相同</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>日期</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>天氣</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>%1的天氣。鎖定畫面只會顯示溫度和天氣狀況，絕不會顯示地點。</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>只會顯示溫度和天氣狀況，絕不會顯示地點</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>變更地點</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>通知</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>收到通知時，鎖定畫面上不會顯示任何內容</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>顯示收到幾則以及來自哪些應用程式，絕不會顯示內容</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>任何看得到螢幕的人都能閱讀</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>隱藏內容</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>顯示內容</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>正在播放</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>音樂和影片，附有暫停和跳過按鈕</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>網路</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>只顯示這部電腦是否已連線，絕不會顯示連線到什麼</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>電池</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10742,6 +10825,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>螢幕何時鎖定並要求輸入密碼</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>沒有變更任何內容</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>在鎖定畫面上顯示</translation>
         </message>
     </context>
     <context>
@@ -12983,10 +13074,6 @@
             <translation>鎖定畫面</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>鎖定畫面圖片和螢幕鎖定</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>工作列</translation>
         </message>
@@ -13401,6 +13488,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>貼上先前複製的內容，並可將其清除</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>螢幕鎖定時的圖片、時鐘、日期、天氣和通知</translation>
         </message>
     </context>
     <context>
@@ -14393,6 +14484,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>電量低於此值時，電源模式會切換為最佳電池續航力，直到插上電源。</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>zh_TW</translation>
         </message>
     </context>
     <context>
@@ -23505,6 +23603,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>已儲存的密碼仍在使用一個密碼。輸入該密碼後，它們不需要密碼即可開啟。</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>要查看哪個地方的天氣？</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>只會將你在這裡輸入的地點傳送給天氣服務，不會傳送你所在位置的其他任何資訊。</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>尋找地點</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>正在地圖上尋找</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>地圖上還找不到這個地點。請試試它所在的區或省。</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>正在搜尋</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>找不到地點。請檢查拼字，或嘗試附近較大的城鎮。</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
         </message>
     </context>
     <context>

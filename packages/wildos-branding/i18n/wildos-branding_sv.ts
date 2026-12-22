@@ -376,6 +376,13 @@
         </message>
     </context>
     <context>
+        <name>BatteryStatus</name>
+        <message>
+            <source>Battery at %1%</source>
+            <translation>Batteri på %1 %</translation>
+        </message>
+    </context>
+    <context>
         <name>BluetoothPage</name>
         <message>
             <source>Disconnecting</source>
@@ -1650,10 +1657,6 @@
     </context>
     <context>
         <name>LockScreenUi</name>
-        <message>
-            <source>Battery at %1%</source>
-            <translation>Batteri på %1 %</translation>
-        </message>
         <message>
             <source>Hide on-screen keyboard</source>
             <translation>Dölj skärmtangentbordet</translation>

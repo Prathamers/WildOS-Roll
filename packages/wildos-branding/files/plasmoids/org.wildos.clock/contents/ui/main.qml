@@ -165,6 +165,12 @@ PlasmoidItem {
         }
     }
 
+    Loader {
+        active: clock.showPopups && clock.onMainDisplay
+        source: "LockScreenWeather.qml"
+        onLoaded: item.now = Qt.binding(() => clock.now)
+    }
+
     // The Caps Lock and Num Lock square in the middle of this screen. Plasma
     // has no indicator of its own for these, so the clock, which is always
     // on the taskbar, carries it.

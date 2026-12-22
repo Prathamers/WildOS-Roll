@@ -376,6 +376,13 @@
         </message>
     </context>
     <context>
+        <name>BatteryStatus</name>
+        <message>
+            <source>Battery at %1%</source>
+            <translation>Baterija na %1%</translation>
+        </message>
+    </context>
+    <context>
         <name>BluetoothPage</name>
         <message>
             <source>Disconnecting</source>
@@ -1651,10 +1658,6 @@
     </context>
     <context>
         <name>LockScreenUi</name>
-        <message>
-            <source>Battery at %1%</source>
-            <translation>Baterija na %1%</translation>
-        </message>
         <message>
             <source>Hide on-screen keyboard</source>
             <translation>Sakrij zaslonsku tipkovnicu</translation>

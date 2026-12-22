@@ -10718,6 +10718,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>オン</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>オフ</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>時計</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12時間制か24時間制かは「時刻と言語」の設定に従います</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>日付</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>天気</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>%1の天気です。ロック画面には気温と天候だけを表示し、場所は表示しません。</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>気温と天候だけを表示し、場所は表示しません</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>場所を変更</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>通知</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>通知が届いてもロック画面には何も表示しません</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>届いた数とアプリだけを表示し、内容は表示しません</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>画面を見られる人なら誰でも読めます</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>内容を隠す</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>内容を表示する</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>再生中</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>音楽と動画。一時停止とスキップのボタンが付きます</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>ネットワーク</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>このPCが接続されているかどうかだけを表示し、接続先は表示しません</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>バッテリー</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10742,6 +10825,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>画面がロックされ、パスワードが求められるタイミング</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>何も変更されませんでした</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>ロック画面に表示するもの</translation>
         </message>
     </context>
     <context>
@@ -12983,10 +13074,6 @@
             <translation>ロック画面</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>ロック画面の画像と画面ロック</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>タスクバー</translation>
         </message>
@@ -13401,6 +13488,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>以前コピーしたものを貼り付け、クリアします</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>画面がロックされているときの画像、時計、日付、天気、通知</translation>
         </message>
     </context>
     <context>
@@ -14393,6 +14484,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>残量がこれを下回ると、電源に接続するまで電源モードが最長のバッテリー駆動時間に切り替わります。</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>ja_JP</translation>
         </message>
     </context>
     <context>
@@ -23505,6 +23603,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>保存されたパスワードはまだパスワードを使用しています。入力すると、以後はパスワードなしで開きます。</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>どの場所の天気を表示しますか？</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>天気サービスに送るのはここに入力した場所だけで、現在地に関するほかの情報は送りません。</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>場所を検索</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>地図で探しています</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>その場所はまだ地図にありません。区や省で試してください。</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>検索しています</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>場所が見つかりません。スペルを確認するか、近くの大きな町を試してください。</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>キャンセル</translation>
         </message>
     </context>
     <context>

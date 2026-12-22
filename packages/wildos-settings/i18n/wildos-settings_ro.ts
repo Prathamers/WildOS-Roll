@@ -10734,6 +10734,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>Activat</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Dezactivat</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>Ceas</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 sau 24 de ore, ca în Oră și limbă</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Dată</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>Vreme</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>Pentru %1. Ecranul de blocare arată temperatura și starea vremii, niciodată locul.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>Temperatura și starea vremii, niciodată locul</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>Schimbați locul</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>Notificări</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>Nu apare nimic pe ecranul de blocare când sosește una</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>Arată câte au sosit și de la ce aplicații, niciodată ce spun</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>Oricine vede ecranul le poate citi</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>Ascunde ce spun</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>Arată ce spun</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>Se redă acum</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>Muzică și videoclipuri, cu butoane pentru pauză și salt</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>Rețea</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>Dacă acest PC este conectat, niciodată la ce</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>Baterie</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10758,6 +10841,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Când ecranul se blochează și cere parola</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Nu s-a modificat nimic</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>Afișare pe ecranul de blocare</translation>
         </message>
     </context>
     <context>
@@ -12999,10 +13090,6 @@
             <translation>Ecran de blocare</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>Imagine ecran de blocare și blocare ecran</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>Bara de activități</translation>
         </message>
@@ -13417,6 +13504,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>Lipiți lucruri copiate mai devreme și ștergeți-le</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>Imaginea, ceasul, data, vremea și notificările când ecranul este blocat</translation>
         </message>
     </context>
     <context>
@@ -14417,6 +14508,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Sub acest nivel de încărcare, modul de alimentare trece la Cea mai bună autonomie a bateriei, până îl conectați la priză.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>ro_RO</translation>
         </message>
     </context>
     <context>
@@ -23537,6 +23635,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Parolele salvate folosesc încă o parolă. Tastați-o și se vor deschide fără ea.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>Vremea pentru ce loc?</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>Serviciului meteo i se trimite doar locul pe care îl tastați aici și nimic altceva despre locul în care vă aflați.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>Găsiți un loc</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Se caută pe hartă</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Acest loc nu este încă pe hartă. Încercați districtul sau provincia din care face parte.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>Se caută</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>Nu s-au găsit locuri. Verificați ortografia sau încercați un oraș mai mare din apropiere.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anulare</translation>
         </message>
     </context>
     <context>

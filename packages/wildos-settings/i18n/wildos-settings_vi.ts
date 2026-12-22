@@ -10718,6 +10718,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>Bật</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Tắt</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>Đồng hồ</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 hoặc 24 giờ, theo Thời gian và ngôn ngữ</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Ngày</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>Thời tiết</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>Cho %1. Màn hình khóa hiện nhiệt độ và tình trạng thời tiết, không bao giờ hiện địa điểm.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>Nhiệt độ và tình trạng thời tiết, không bao giờ hiện địa điểm</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>Đổi địa điểm</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>Thông báo</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>Không có gì hiện trên màn hình khóa khi có thông báo đến</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>Cho biết có bao nhiêu thông báo và từ ứng dụng nào, không bao giờ hiện nội dung</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>Bất kỳ ai nhìn thấy màn hình đều có thể đọc</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>Ẩn nội dung</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>Hiện nội dung</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>Đang phát</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>Nhạc và video, có nút tạm dừng và bỏ qua</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>Mạng</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>Cho biết PC này có kết nối hay không, không bao giờ hiện kết nối với gì</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>Pin</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10742,6 +10825,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Khi màn hình khóa và yêu cầu mật khẩu của bạn</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Chưa có gì bị thay đổi</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>Hiện trên màn hình khóa</translation>
         </message>
     </context>
     <context>
@@ -12983,10 +13074,6 @@
             <translation>Màn hình khóa</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>Ảnh màn hình khóa và khóa màn hình</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>Thanh tác vụ</translation>
         </message>
@@ -13401,6 +13488,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>Dán những gì bạn đã sao chép trước đó và xóa chúng</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>Ảnh, đồng hồ, ngày, thời tiết và thông báo khi màn hình bị khóa</translation>
         </message>
     </context>
     <context>
@@ -14393,6 +14484,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Dưới mức pin này, chế độ nguồn chuyển sang Thời lượng pin tốt nhất, cho đến khi bạn cắm sạc.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>vi_VN</translation>
         </message>
     </context>
     <context>
@@ -23505,6 +23603,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Các mật khẩu đã lưu vẫn dùng một mật khẩu. Nhập mật khẩu đó và chúng sẽ mở mà không cần mật khẩu.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>Xem thời tiết ở đâu?</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>Chỉ địa điểm được nhập ở đây được gửi đến dịch vụ thời tiết, không gửi gì khác về nơi bạn đang ở.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>Tìm địa điểm</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Đang tìm trên bản đồ</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Nơi đó chưa có trên bản đồ. Hãy thử quận, huyện hoặc tỉnh của nơi đó.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>Đang tìm kiếm</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>Không tìm thấy địa điểm nào. Hãy kiểm tra chính tả hoặc thử một thị trấn lớn hơn gần đó.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hủy</translation>
         </message>
     </context>
     <context>

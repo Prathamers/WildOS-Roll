@@ -376,6 +376,13 @@
         </message>
     </context>
     <context>
+        <name>BatteryStatus</name>
+        <message>
+            <source>Battery at %1%</source>
+            <translation>แบตเตอรี่ %1%</translation>
+        </message>
+    </context>
+    <context>
         <name>BluetoothPage</name>
         <message>
             <source>Disconnecting</source>
@@ -1649,10 +1656,6 @@
     </context>
     <context>
         <name>LockScreenUi</name>
-        <message>
-            <source>Battery at %1%</source>
-            <translation>แบตเตอรี่ %1%</translation>
-        </message>
         <message>
             <source>Hide on-screen keyboard</source>
             <translation>ซ่อนคีย์บอร์ดบนหน้าจอ</translation>

@@ -228,7 +228,7 @@ FocusScope {
         Loader {
             anchors.horizontalCenter: parent.horizontalCenter
             active: block.showMediaControls
-            visible: item !== null && item.visible
+            visible: item !== null && item.present
             source: "MediaControls.qml"
             onLoaded: item.backdrop = Qt.binding(() => block.backdrop)
         }

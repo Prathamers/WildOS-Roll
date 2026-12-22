@@ -10718,6 +10718,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>Be</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ki</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>Óra</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 vagy 24 órás, ahogy itt van beállítva: Idő és nyelv</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Dátum</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>Időjárás</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>Hely: %1. A zárolási képernyőn a hőmérséklet és az időjárás látszik, a hely soha.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>A hőmérséklet és az időjárás, a hely soha</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>Hely módosítása</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>Értesítések</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>Semmi sem jelenik meg a zárolási képernyőn, amikor értesítés érkezik</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>Azt mutatja, hány érkezett és mely alkalmazásokból, a tartalmukat soha</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>Bárki elolvashatja őket, aki látja a képernyőt</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>Tartalom elrejtése</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>Tartalom megjelenítése</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>Lejátszás alatt</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>Zene és videók, szünet és léptetés gombokkal</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>Hálózat</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>Azt mutatja, hogy a gép csatlakozik-e, azt soha, hogy mihez</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>Akkumulátor</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10742,6 +10825,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Mikor záródik a képernyő, és mikor kér jelszót</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Semmi nem változott</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>Megjelenítés a zárolási képernyőn</translation>
         </message>
     </context>
     <context>
@@ -12983,10 +13074,6 @@
             <translation>Zárolási képernyő</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>Zárolási képernyő képe és képernyőzár</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>Tálca</translation>
         </message>
@@ -13401,6 +13488,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>Korábban másolt elemek beillesztése és törlése</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>A kép, az óra, a dátum, az időjárás és az értesítések, amikor a képernyő zárolva van</translation>
         </message>
     </context>
     <context>
@@ -14393,6 +14484,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>E töltöttség alatt az energiagazdálkodási mód Leghosszabb akkumulátor-üzemidőre vált, egészen a töltő csatlakoztatásáig.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>hu_HU</translation>
         </message>
     </context>
     <context>
@@ -23505,6 +23603,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>A mentett jelszavak még jelszót használnak. Írja be, és ezután anélkül nyílnak meg.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>Melyik hely időjárása legyen látható?</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>Az időjárási szolgáltatás csak az itt megadott helyet kapja meg, a tartózkodási helyéről semmi mást.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>Hely keresése</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Keresés a térképen</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Ez a hely még nem szerepel a térképen. Próbálja meg a járását vagy a tartományát.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>Keresés</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>Nincs találat. Ellenőrizze a helyesírást, vagy próbáljon egy közeli nagyobb települést.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Mégse</translation>
         </message>
     </context>
     <context>

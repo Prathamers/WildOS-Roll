@@ -10726,6 +10726,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>चालू</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>बंद</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>घड्याळ</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 किंवा 24 तास, वेळ आणि भाषा मध्ये असल्याप्रमाणे</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>तारीख</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>हवामान</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>%1 साठी. लॉक स्क्रीन तापमान आणि हवामानाची स्थिती दाखवते, ठिकाण कधीही नाही.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>तापमान आणि हवामानाची स्थिती, ठिकाण कधीही नाही</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>ठिकाण बदला</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>सूचना</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>सूचना आल्यावर लॉक स्क्रीनवर काहीही दिसत नाही</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>किती आल्या आणि कोणत्या अ‍ॅप्सकडून ते दाखवते, त्यात काय आहे ते कधीही नाही</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>स्क्रीन पाहू शकणारे कोणीही त्या वाचू शकते</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>मजकूर लपवा</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>मजकूर दाखवा</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>आता वाजत आहे</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>संगीत आणि व्हिडिओ, थांबवण्यासाठी आणि पुढे जाण्यासाठी बटणांसह</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>नेटवर्क</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>हा PC जोडलेला आहे की नाही, कशाशी ते कधीही नाही</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>बॅटरी</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10750,6 +10833,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>स्क्रीन केव्हा लॉक होते आणि पासवर्ड विचारते</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>काहीही बदललेले नाही</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>लॉक स्क्रीनवर दाखवा</translation>
         </message>
     </context>
     <context>
@@ -12991,10 +13082,6 @@
             <translation>लॉक स्क्रीन</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>लॉक स्क्रीन चित्र आणि स्क्रीन लॉक</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>टास्कबार</translation>
         </message>
@@ -13409,6 +13496,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>आधी कॉपी केलेल्या गोष्टी पेस्ट करा आणि त्या साफ करा</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>स्क्रीन लॉक असताना चित्र, घड्याळ, तारीख, हवामान आणि सूचना</translation>
         </message>
     </context>
     <context>
@@ -14405,6 +14496,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>या चार्जच्या खाली पॉवर मोड तुम्ही प्लग इन करेपर्यंत सर्वोत्तम बॅटरी लाइफवर बदलतो.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>mr_IN</translation>
         </message>
     </context>
     <context>
@@ -23521,6 +23619,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>तुमचे जतन केलेले पासवर्ड अजूनही एक पासवर्ड वापरतात. तो टाइप करा आणि ते त्याशिवाय उघडतील.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>कोणत्या ठिकाणचे हवामान?</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>हवामान सेवेला फक्त तुम्ही येथे टाइप केलेले ठिकाण पाठवले जाते, तुम्ही कुठे आहात याबद्दल आणखी काहीही नाही.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>ठिकाण शोधा</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>नकाशावर शोधत आहे</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>ते ठिकाण अजून नकाशावर नाही. त्याचा जिल्हा किंवा प्रांत वापरून पहा.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>शोधत आहे</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>कोणतीही ठिकाणे सापडली नाहीत. स्पेलिंग तपासा किंवा जवळचे मोठे शहर वापरून पहा.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करा</translation>
         </message>
     </context>
     <context>

@@ -3,6 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import ".."
 import "../readings"
+import "../readings/Format.js" as Format
 
 // Weather today, laid out like the other clock: the condition as one of the
 // boards' line icons, the place in the muted ink and the temperature
@@ -26,35 +27,6 @@ ReadingItem {
         ? { text: qsTr("Show in °C"), icon: "", run: () => weather.host.setItemConfig(weather, { unit: "c" }) }
         : { text: qsTr("Show in °F"), icon: "", run: () => weather.host.setItemConfig(weather, { unit: "f" }) }] : []
 
-    function iconFor(name: string): string {
-        if (name.length === 0) {
-            return "cloud-sun";
-        }
-        const night = name.indexOf("night") >= 0;
-        if (name.indexOf("storm") >= 0) {
-            return "cloud-lightning";
-        }
-        if (name.indexOf("snow") >= 0 || name.indexOf("hail") >= 0 || name.indexOf("freezing") >= 0) {
-            return "cloud-snow";
-        }
-        if (name.indexOf("showers-scattered") >= 0) {
-            return "cloud-drizzle";
-        }
-        if (name.indexOf("showers") >= 0 || name.indexOf("rain") >= 0) {
-            return "cloud-rain";
-        }
-        if (name.indexOf("mist") >= 0 || name.indexOf("fog") >= 0) {
-            return "cloud-fog";
-        }
-        if (name.indexOf("few-clouds") >= 0) {
-            return night ? "cloud-moon" : "cloud-sun";
-        }
-        if (name.indexOf("clear") >= 0) {
-            return night ? "moon" : "sun";
-        }
-        return "cloud";
-    }
-
     label: place
     valueText: temperature
     readonly property string conditions: preview ? qsTr("Partly cloudy") : src ? src.conditions : ""
@@ -65,7 +37,7 @@ ReadingItem {
         return conditions.length > 0 ? qsTr("Weather in %1, %2, %3").arg(place).arg(temperature).arg(conditions)
             : qsTr("Weather in %1, %2").arg(place).arg(temperature);
     }
-    icon: iconFor(preview ? "weather-few-clouds" : src ? src.iconName : "")
+    icon: Format.weatherIcon(preview ? "weather-few-clouds" : src ? src.iconName : "")
     iconColor: Qt.alpha(barInk, 0.86)
     openText: src && src.creditUrl.length > 0 ? qsTr("Full forecast") : ""
     openIcon: "globe"

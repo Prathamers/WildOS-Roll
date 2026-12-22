@@ -10726,6 +10726,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>Ενεργό</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ανενεργό</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>Ρολόι</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 ή 24 ώρες, όπως στο «Ώρα και γλώσσα»</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Ημερομηνία</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>Καιρός</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>Για %1. Η οθόνη κλειδώματος δείχνει τη θερμοκρασία και τον καιρό, ποτέ την τοποθεσία.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>Η θερμοκρασία και ο καιρός, ποτέ η τοποθεσία</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>Αλλαγή τοποθεσίας</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>Ειδοποιήσεις</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>Δεν εμφανίζεται τίποτα στην οθόνη κλειδώματος όταν φτάνει κάποια</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>Δείχνει πόσες έφτασαν και από ποιες εφαρμογές, ποτέ τι λένε</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>Όποιος βλέπει την οθόνη μπορεί να τις διαβάσει</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>Απόκρυψη περιεχομένου</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>Εμφάνιση περιεχομένου</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>Τώρα αναπαράγεται</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>Μουσική και βίντεο, με κουμπιά για παύση και παράλειψη</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>Δίκτυο</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>Αν αυτός ο υπολογιστής είναι συνδεδεμένος, ποτέ πού</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>Μπαταρία</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10750,6 +10833,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Πότε κλειδώνει η οθόνη και ζητά τον κωδικό πρόσβασής σας</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Δεν άλλαξε τίποτα</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>Εμφάνιση στην οθόνη κλειδώματος</translation>
         </message>
     </context>
     <context>
@@ -12991,10 +13082,6 @@
             <translation>Οθόνη κλειδώματος</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>Εικόνα οθόνης κλειδώματος και κλείδωμα οθόνης</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>Γραμμή εργασιών</translation>
         </message>
@@ -13409,6 +13496,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>Επικολλήστε όσα αντιγράψατε νωρίτερα και διαγράψτε τα</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>Η εικόνα, το ρολόι, η ημερομηνία, ο καιρός και οι ειδοποιήσεις όταν η οθόνη είναι κλειδωμένη</translation>
         </message>
     </context>
     <context>
@@ -14405,6 +14496,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Κάτω από αυτό το επίπεδο φόρτισης η λειτουργία ενέργειας αλλάζει σε Μέγιστη διάρκεια μπαταρίας, μέχρι να συνδέσετε τον υπολογιστή στο ρεύμα.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>el_GR</translation>
         </message>
     </context>
     <context>
@@ -23521,6 +23619,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Οι αποθηκευμένοι κωδικοί πρόσβασης χρησιμοποιούν ακόμη έναν κωδικό. Πληκτρολογήστε τον και θα ανοίγουν χωρίς αυτόν.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>Καιρός για ποιο μέρος;</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>Στην υπηρεσία καιρού στέλνεται μόνο η τοποθεσία που πληκτρολογείτε εδώ και τίποτα άλλο για το πού βρίσκεστε.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>Εύρεση τοποθεσίας</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Εντοπισμός στον χάρτη</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Αυτή η τοποθεσία δεν υπάρχει ακόμη στον χάρτη. Δοκιμάστε την περιοχή ή την επαρχία της.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>Αναζήτηση</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>Δεν βρέθηκαν τοποθεσίες. Ελέγξτε την ορθογραφία ή δοκιμάστε μια μεγαλύτερη πόλη κοντά.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Άκυρο</translation>
         </message>
     </context>
     <context>

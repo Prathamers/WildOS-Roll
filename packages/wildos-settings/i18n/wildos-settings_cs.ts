@@ -10734,6 +10734,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>Zapnuto</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Vypnuto</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>Hodiny</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 nebo 24 hodin, podle nastavení Čas a jazyk</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Datum</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>Počasí</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>Pro %1. Zamykací obrazovka ukazuje teplotu a počasí, nikdy místo.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>Teplota a počasí, nikdy místo</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>Změnit místo</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>Oznámení</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>Když nějaké dorazí, na zamykací obrazovce se nic neukáže</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>Ukazuje, kolik jich dorazilo a z jakých aplikací, nikdy co v nich je</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>Přečte si je každý, kdo vidí na obrazovku</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>Skrýt obsah</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>Zobrazit obsah</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>Právě hraje</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>Hudba a videa s tlačítky pro pozastavení a přeskočení</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>Síť</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>Zda je tento počítač připojený, nikdy k čemu</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>Baterie</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10758,6 +10841,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Kdy se obrazovka zamkne a požádá o heslo</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Nic nebylo změněno</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>Zobrazit na zamykací obrazovce</translation>
         </message>
     </context>
     <context>
@@ -12999,10 +13090,6 @@
             <translation>Zamykací obrazovka</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>Obrázek zamykací obrazovky a zamykání obrazovky</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>Hlavní panel</translation>
         </message>
@@ -13417,6 +13504,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>Vkládejte dříve zkopírované věci a mažte je</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>Obrázek, hodiny, datum, počasí a oznámení, když je obrazovka zamčená</translation>
         </message>
     </context>
     <context>
@@ -14417,6 +14508,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Pod tímto nabitím se režim napájení přepne na Nejdelší výdrž baterie, dokud nepřipojíte napájení.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>cs_CZ</translation>
         </message>
     </context>
     <context>
@@ -23537,6 +23635,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Uložená hesla stále používají heslo. Zadejte ho a budou se otevírat bez něj.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>Počasí pro které místo?</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>Meteorologické službě se posílá jen místo, které sem zadáte, a nic dalšího o tom, kde jste.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>Najít místo</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Hledání na mapě</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Toto místo zatím na mapě není. Zkuste zadat okres nebo provincii.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>Hledání</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>Nenašla se žádná místa. Zkontrolujte pravopis, nebo zkuste větší město v okolí.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušit</translation>
         </message>
     </context>
     <context>

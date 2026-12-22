@@ -10734,6 +10734,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>Włączone</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Wyłączone</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>Zegar</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 lub 24 godziny, jak w ustawieniach Czas i język</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Data</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>Pogoda</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>Miejsce: %1. Ekran blokady pokazuje temperaturę i pogodę, nigdy miejsce.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>Temperatura i pogoda, nigdy miejsce</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>Zmień miejsce</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>Powiadomienia</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>Gdy przyjdzie powiadomienie, na ekranie blokady nic się nie pojawia</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>Pokazuje, ile przyszło i z jakich aplikacji, nigdy treści</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>Każdy, kto widzi ekran, może je przeczytać</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>Ukryj treść</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>Pokaż treść</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>Teraz odtwarzane</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>Muzyka i filmy z przyciskami wstrzymywania i pomijania</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>Sieć</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>Czy ten komputer jest połączony, nigdy z czym</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>Bateria</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10758,6 +10841,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Kiedy ekran się blokuje i prosi o hasło</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Nic nie zostało zmienione</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>Pokaż na ekranie blokady</translation>
         </message>
     </context>
     <context>
@@ -12999,10 +13090,6 @@
             <translation>Ekran blokady</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>Obraz ekranu blokady i blokada ekranu</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>Pasek zadań</translation>
         </message>
@@ -13417,6 +13504,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>Wklejaj wcześniej skopiowane rzeczy i czyść je</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>Obraz, zegar, data, pogoda i powiadomienia, gdy ekran jest zablokowany</translation>
         </message>
     </context>
     <context>
@@ -14417,6 +14508,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Poniżej tego poziomu naładowania tryb zasilania przełącza się na Najdłuższy czas pracy na baterii, do czasu podłączenia zasilania.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>pl_PL</translation>
         </message>
     </context>
     <context>
@@ -23537,6 +23635,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Zapisane hasła nadal używają hasła. Wpisz je, a będą otwierać się bez niego.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>Pogoda dla jakiego miejsca?</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>Do serwisu pogodowego wysyłane jest tylko miejsce wpisane tutaj i nic więcej o tym, gdzie jesteś.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>Znajdź miejsce</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Szukanie na mapie</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Tego miejsca nie ma jeszcze na mapie. Spróbuj wpisać dystrykt lub prowincję.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>Wyszukiwanie</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>Nie znaleziono miejsc. Sprawdź pisownię lub spróbuj większej miejscowości w pobliżu.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anuluj</translation>
         </message>
     </context>
     <context>

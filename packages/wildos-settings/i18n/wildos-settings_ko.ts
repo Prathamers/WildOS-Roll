@@ -10718,6 +10718,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>켬</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>꺼짐</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>시계</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12시간제 또는 24시간제는 시간 및 언어 설정을 따릅니다</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>날짜</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>날씨</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>%1의 날씨입니다. 잠금 화면에는 기온과 날씨 상태만 표시하고 지역은 표시하지 않습니다.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>기온과 날씨 상태만 표시하고 지역은 표시하지 않습니다</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>지역 변경</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>알림</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>알림이 와도 잠금 화면에 아무것도 표시하지 않습니다</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>몇 개가 어떤 앱에서 왔는지만 표시하고 내용은 표시하지 않습니다</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>화면을 볼 수 있는 사람은 누구나 읽을 수 있습니다</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>내용 숨기기</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>내용 표시</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>지금 재생 중</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>음악과 동영상, 일시 중지 및 건너뛰기 버튼 포함</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>네트워크</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>이 PC가 연결되어 있는지만 표시하고 연결 대상은 표시하지 않습니다</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>배터리</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10742,6 +10825,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>화면이 잠기고 암호를 요구하는 시점</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>변경된 내용이 없습니다</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>잠금 화면에 표시</translation>
         </message>
     </context>
     <context>
@@ -12983,10 +13074,6 @@
             <translation>잠금 화면</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>잠금 화면 사진 및 화면 잠금</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>작업 표시줄</translation>
         </message>
@@ -13401,6 +13488,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>이전에 복사한 내용을 붙여넣고 지웁니다</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>화면이 잠겨 있을 때의 사진, 시계, 날짜, 날씨 및 알림</translation>
         </message>
     </context>
     <context>
@@ -14393,6 +14484,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>충전량이 이 값보다 낮으면 전원을 연결할 때까지 전원 모드가 최고의 배터리 수명으로 바뀝니다.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>ko_KR</translation>
         </message>
     </context>
     <context>
@@ -23505,6 +23603,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>저장된 암호가 아직 암호를 사용합니다. 입력하면 이후에는 암호 없이 열립니다.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>어느 지역의 날씨를 표시할까요?</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>여기에 입력한 지역만 날씨 서비스로 보내며, 현재 위치에 관한 다른 정보는 보내지 않습니다.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>지역 찾기</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>지도에서 찾는 중</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>아직 지도에 없는 장소입니다. 구나 성으로 검색해 보세요.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>검색 중</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>지역을 찾을 수 없습니다. 철자를 확인하거나 근처의 더 큰 도시로 검색해 보세요.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
         </message>
     </context>
     <context>

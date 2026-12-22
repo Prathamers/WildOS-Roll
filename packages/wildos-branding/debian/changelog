@@ -1,3 +1,15 @@
+wildos-branding (0.1.282) trixie; urgency=medium
+
+  * The lock screen shows only what is chosen in Settings, and can show the
+    weather beside the date. It never goes online for it: the taskbar's
+    clock keeps the last reading, without the place.
+  * Each of those parts is loaded on its own, so a damaged setting or a part
+    that fails leaves a lock screen that still unlocks.
+  * What is playing shows on the lock screen again when the player is found a
+    moment after the screen locks.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 19:30:00 +0000
+
 wildos-branding (0.1.281) trixie; urgency=medium
 
   * Searching Start for clipboard, history or paste opens clipboard history.

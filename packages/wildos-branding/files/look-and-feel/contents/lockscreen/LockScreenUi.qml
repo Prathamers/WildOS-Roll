@@ -5,7 +5,6 @@ import QtQuick.Controls
 import org.kde.plasma.workspace.components as PW
 import org.kde.plasma.private.keyboardindicator as KeyboardIndicator
 import org.kde.plasma.private.sessions
-import org.kde.plasma.private.battery
 import org.kde.breeze.components as Breeze
 import WildOS.UI as UI
 
@@ -26,6 +25,23 @@ Item {
     readonly property string userImageUrl: kscreenlocker_userImage !== ""
         ? "file://" + kscreenlocker_userImage.split("/").map(encodeURIComponent).join("/")
         : ""
+
+    // What is shown besides the sign-in block, which nothing here touches.
+    // The options and every part they switch are loaded on their own, so a
+    // damaged file or a part that fails leaves a lock screen that unlocks as
+    // always. Parts wait for the options, so one that is off never starts.
+    readonly property bool optionsRead: options.status === Loader.Ready || options.status === Loader.Error
+    readonly property var shown: options.item !== null ? options.item
+        : { clock: true, date: true, weather: false, notifications: true, media: true, network: true, battery: true }
+
+    Loader {
+        id: options
+        source: "LockOptions.qml"
+        onLoaded: {
+            item.plasmaClock = Qt.binding(() => !lockScreenUi.hasConfig || config.alwaysShowClock !== false);
+            item.plasmaMedia = Qt.binding(() => !lockScreenUi.hasConfig || config.showMediaControls !== false);
+        }
+    }
 
     // Set when PAM explains that signing in is blocked for now, so the
     // failure that follows does not claim the password was wrong.
@@ -218,10 +234,6 @@ Item {
         key: Qt.Key_CapsLock
     }
 
-    BatteryControlModel {
-        id: batteryControl
-    }
-
     PW.KeyboardLayoutSwitcher {
         id: keyboardLayoutSwitcher
         width: 0
@@ -345,9 +357,16 @@ Item {
             easing: UI.Style.easeOut
         }
 
-        LockClock {
+        Loader {
             id: clock
-            visible: !lockScreenUi.hasConfig || config.alwaysShowClock !== false
+            active: lockScreenUi.optionsRead
+            source: "components/LockClock.qml"
+            onLoaded: {
+                item.showTime = Qt.binding(() => lockScreenUi.shown.clock);
+                item.showDate = Qt.binding(() => lockScreenUi.shown.date);
+                item.showWeather = Qt.binding(() => lockScreenUi.shown.weather);
+                item.availableWidth = Qt.binding(() => lockScreenRoot.width - 64);
+            }
             anchors.horizontalCenter: parent.horizontalCenter
             y: Math.round(lockScreenRoot.height * 96 / 900) + mainStack.y + lockScreenRoot.keyboardLift
             opacity: y < 0 ? 0 : 1
@@ -360,11 +379,16 @@ Item {
             }
         }
 
-        LockNotices {
+        Loader {
+            id: notices
+            active: lockScreenUi.optionsRead && lockScreenUi.shown.notifications
+            source: "components/LockNotices.qml"
             anchors.horizontalCenter: parent.horizontalCenter
-            y: clock.y + clock.height + 20
-            backdrop: lockScreenUi.backdrop
-            availableHeight: mainStack.y + mainBlock.contentTop - y - 20
+            y: clock.y + (clock.height > 0 ? clock.height + 20 : 0)
+            onLoaded: {
+                item.backdrop = Qt.binding(() => lockScreenUi.backdrop);
+                item.availableHeight = Qt.binding(() => mainStack.y + mainBlock.contentTop - notices.y - 20);
+            }
             transform: Translate {
                 y: -mainStack.opacity * UI.Style.travelMedium
             }
@@ -409,7 +433,7 @@ Item {
                 layoutSwitcher: keyboardLayoutSwitcher
                 // On unless turned off, as Windows shows what is playing on
                 // its lock screen.
-                showMediaControls: !lockScreenUi.hasConfig || config.showMediaControls !== false
+                showMediaControls: lockScreenUi.optionsRead && lockScreenUi.shown.media
 
                 StackView.onStatusChanged: {
                     // Prepare for being shown again after another page.
@@ -472,47 +496,17 @@ Item {
             // Loaded on its own, so a computer without the network status
             // parts still locks and unlocks exactly as before.
             Loader {
+                active: lockScreenUi.optionsRead && lockScreenUi.shown.network
                 visible: status === Loader.Ready
                 source: "NetworkStatus.qml"
                 onLoaded: item.backdrop = Qt.binding(() => lockScreenUi.backdrop)
             }
 
-            Item {
-                id: battery
-
-                visible: batteryControl.hasInternalBatteries
-                width: batteryRow.implicitWidth + 28
-                height: 44
-                Accessible.role: Accessible.StaticText
-                Accessible.name: qsTr("Battery at %1%").arg(batteryControl.percent)
-
-                Glass {
-                    anchors.fill: parent
-                    backdrop: lockScreenUi.backdrop
-                    tint: UI.Style.glassOnWallpaper
-                    blurRadius: 64
-                }
-
-                Row {
-                    id: batteryRow
-                    anchors.centerIn: parent
-                    spacing: 6
-
-                    PW.BatteryIcon {
-                        anchors.verticalCenter: parent.verticalCenter
-                        width: 20
-                        height: 20
-                        pluggedIn: batteryControl.pluggedIn
-                        hasBattery: batteryControl.hasCumulative
-                        percent: batteryControl.percent
-                    }
-
-                    UI.Label {
-                        anchors.verticalCenter: parent.verticalCenter
-                        text: batteryControl.percent + "%"
-                        color: UI.Style.inkOnWallpaper
-                    }
-                }
+            Loader {
+                active: lockScreenUi.optionsRead && lockScreenUi.shown.battery
+                visible: item !== null && item.present
+                source: "BatteryStatus.qml"
+                onLoaded: item.backdrop = Qt.binding(() => lockScreenUi.backdrop)
             }
 
             RoundButton {

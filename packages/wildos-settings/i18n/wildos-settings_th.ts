@@ -10718,6 +10718,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>เปิด</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>ปิด</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>นาฬิกา</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 หรือ 24 ชั่วโมง ตามที่ตั้งไว้ในเวลาและภาษา</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>วันที่</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>สภาพอากาศ</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>สำหรับ %1 หน้าจอล็อกจะแสดงอุณหภูมิและสภาพอากาศ แต่จะไม่แสดงสถานที่</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>อุณหภูมิและสภาพอากาศ แต่จะไม่แสดงสถานที่</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>เปลี่ยนสถานที่</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>การแจ้งเตือน</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>ไม่มีอะไรแสดงบนหน้าจอล็อกเมื่อมีการแจ้งเตือนเข้ามา</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>แสดงว่ามีเข้ามากี่รายการและจากแอปใด แต่จะไม่แสดงเนื้อหา</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>ทุกคนที่เห็นหน้าจอสามารถอ่านได้</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>ซ่อนเนื้อหา</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>แสดงเนื้อหา</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>กำลังเล่น</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>เพลงและวิดีโอ พร้อมปุ่มหยุดชั่วคราวและข้าม</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>เครือข่าย</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>พีซีเครื่องนี้เชื่อมต่ออยู่หรือไม่ แต่จะไม่บอกว่าเชื่อมต่อกับอะไร</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>แบตเตอรี่</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10742,6 +10825,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>เมื่อหน้าจอล็อกและขอรหัสผ่านของคุณ</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>ไม่มีการเปลี่ยนแปลง</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>แสดงบนหน้าจอล็อก</translation>
         </message>
     </context>
     <context>
@@ -12983,10 +13074,6 @@
             <translation>หน้าจอล็อก</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>รูปภาพหน้าจอล็อกและการล็อกหน้าจอ</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>แถบงาน</translation>
         </message>
@@ -13401,6 +13488,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>วางสิ่งที่คุณคัดลอกไว้ก่อนหน้านี้ และล้างรายการ</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>รูปภาพ นาฬิกา วันที่ สภาพอากาศ และการแจ้งเตือนเมื่อหน้าจอล็อกอยู่</translation>
         </message>
     </context>
     <context>
@@ -14393,6 +14484,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>เมื่อแบตเตอรี่ต่ำกว่าระดับนี้ โหมดพลังงานจะเปลี่ยนเป็นแบตเตอรี่อยู่ได้นานที่สุด จนกว่าคุณจะเสียบปลั๊ก</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>en_GB</translation>
         </message>
     </context>
     <context>
@@ -23505,6 +23603,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>รหัสผ่านที่บันทึกไว้ยังใช้รหัสผ่านอยู่ พิมพ์รหัสผ่านนั้น แล้วจะเปิดได้โดยไม่ต้องใช้รหัสผ่าน</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>ดูสภาพอากาศของที่ไหน</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>ระบบจะส่งเฉพาะสถานที่ที่คุณพิมพ์ที่นี่ไปยังบริการสภาพอากาศ และไม่ส่งข้อมูลอื่นใดเกี่ยวกับตำแหน่งของคุณ</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>ค้นหาสถานที่</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>กำลังค้นหาบนแผนที่</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>สถานที่นั้นยังไม่มีบนแผนที่ ลองใช้ชื่ออำเภอหรือจังหวัด</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>กำลังค้นหา</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>ไม่พบสถานที่ ตรวจสอบการสะกด หรือลองใช้เมืองใหญ่ที่อยู่ใกล้เคียง</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ยกเลิก</translation>
         </message>
     </context>
     <context>

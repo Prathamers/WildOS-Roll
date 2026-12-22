@@ -10726,6 +10726,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>Til</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Fra</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>Ur</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 eller 24 timer, som i Tid og sprog</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Dato</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>Vejr</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>For %1. Låseskærmen viser temperaturen og vejret, aldrig stedet.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>Temperaturen og vejret, aldrig stedet</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>Skift sted</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>Meddelelser</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>Intet vises på låseskærmen, når der kommer en</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>Viser, hvor mange der er kommet og fra hvilke apps, aldrig hvad der står i dem</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>Alle, der kan se skærmen, kan læse dem</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>Skjul, hvad der står</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>Vis, hvad der står</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>Afspilles nu</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>Musik og videoer med knapper til pause og spring</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>Netværk</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>Om denne pc er forbundet, aldrig til hvad</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>Batteri</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10750,6 +10833,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Hvornår skærmen låses og beder om din adgangskode</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Intet blev ændret</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>Vis på låseskærmen</translation>
         </message>
     </context>
     <context>
@@ -12991,10 +13082,6 @@
             <translation>Låseskærm</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>Billede på låseskærmen og skærmlås</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>Proceslinje</translation>
         </message>
@@ -13409,6 +13496,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>Sæt ting ind, du har kopieret tidligere, og ryd dem</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>Billedet, uret, datoen, vejret og meddelelser, når skærmen er låst</translation>
         </message>
     </context>
     <context>
@@ -14405,6 +14496,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Under dette opladningsniveau skifter strømtilstanden til Bedste batteritid, indtil du slutter den til strøm.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>da_DK</translation>
         </message>
     </context>
     <context>
@@ -23521,6 +23619,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Dine gemte adgangskoder bruger stadig en adgangskode. Skriv den, så åbnes de uden.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>Vejr for hvilket sted?</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>Kun det sted, du skriver her, sendes til vejrtjenesten, og intet andet om, hvor du er.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>Find et sted</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Finder det på kortet</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Det sted er ikke på kortet endnu. Prøv med distriktet eller provinsen.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>Søger</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>Ingen steder fundet. Tjek stavningen, eller prøv en større by i nærheden.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuller</translation>
         </message>
     </context>
     <context>

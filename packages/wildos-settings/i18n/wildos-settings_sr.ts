@@ -10734,6 +10734,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>Укључено</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Искључено</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>Сат</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 или 24 сата, као у одељку Време и језик</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Датум</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>Временска прогноза</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>Место: %1. Закључани екран приказује температуру и време, никада место.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>Температура и време, никада место</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>Промените место</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>Обавештења</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>Када стигне обавештење, на закључаном екрану се ништа не приказује</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>Приказује колико их је стигло и из којих апликација, никада шта пише</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>Може да их прочита свако ко види екран</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>Сакриј шта пише</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>Прикажи шта пише</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>Тренутно се пушта</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>Музика и видео снимци, са дугмадима за паузу и прескакање</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>Мрежа</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>Да ли је овај рачунар повезан, никада са чим</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>Батерија</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10758,6 +10841,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Када се екран закључава и тражи вашу лозинку</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Ништа није промењено</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>Прикажи на закључаном екрану</translation>
         </message>
     </context>
     <context>
@@ -12999,10 +13090,6 @@
             <translation>Закључани екран</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>Слика закључаног екрана и закључавање екрана</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>Трака задатака</translation>
         </message>
@@ -13417,6 +13504,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>Налепите раније копиране ствари и обришите их</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>Слика, сат, датум, време и обавештења када је екран закључан</translation>
         </message>
     </context>
     <context>
@@ -14417,6 +14508,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Испод овог нивоа пуњења режим напајања прелази на Најдужи век батерије, док не прикључите рачунар.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>sr_RS</translation>
         </message>
     </context>
     <context>
@@ -23537,6 +23635,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Сачуване лозинке и даље користе лозинку. Унесите је и отвараће се без ње.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>Временска прогноза за које место?</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>Временској служби шаље се само место које овде унесете, и ништа друго о томе где се налазите.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>Пронађите место</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Тражење на мапи</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>То место још није на мапи. Пробајте његов округ или покрајину.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>Претраживање</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>Није пронађено ниједно место. Проверите правопис или покушајте са већим градом у близини.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Откажи</translation>
         </message>
     </context>
     <context>

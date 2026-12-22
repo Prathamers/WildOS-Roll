@@ -10726,6 +10726,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>இயக்கத்தில்</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>முடக்கத்தில்</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>கடிகாரம்</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 அல்லது 24 மணிநேரம், நேரம் மற்றும் மொழி பகுதியில் உள்ளபடி</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>தேதி</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>வானிலை</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>%1 இடத்திற்கு. பூட்டுத் திரை வெப்பநிலையையும் வானிலை நிலையையும் காட்டும், இடத்தை ஒருபோதும் காட்டாது.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>வெப்பநிலையும் வானிலை நிலையும், இடம் ஒருபோதும் இல்லை</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>இடத்தை மாற்று</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>அறிவிப்புகள்</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>அறிவிப்பு வரும்போது பூட்டுத் திரையில் எதுவும் தெரியாது</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>எத்தனை வந்தன, எந்தப் பயன்பாடுகளிலிருந்து என்று காட்டும், அவற்றில் என்ன உள்ளது என்பதை ஒருபோதும் காட்டாது</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>திரையைப் பார்க்கக்கூடிய எவரும் அவற்றைப் படிக்கலாம்</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>உள்ளடக்கத்தை மறை</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>உள்ளடக்கத்தைக் காட்டு</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>இப்போது இயங்குவது</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>இசையும் வீடியோக்களும், இடைநிறுத்தவும் தவிர்க்கவும் பொத்தான்களுடன்</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>நெட்வொர்க்</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>இந்த PC இணைக்கப்பட்டுள்ளதா என்பது மட்டும், எதனுடன் என்பது ஒருபோதும் இல்லை</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>பேட்டரி</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10750,6 +10833,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>திரை எப்போது பூட்டப்பட்டுக் கடவுச்சொல்லைக் கேட்கும்</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>எதுவும் மாற்றப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>பூட்டுத் திரையில் காட்டு</translation>
         </message>
     </context>
     <context>
@@ -12991,10 +13082,6 @@
             <translation>பூட்டுத் திரை</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>பூட்டுத் திரைப் படம் மற்றும் திரைப் பூட்டு</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>பணிப்பட்டி</translation>
         </message>
@@ -13409,6 +13496,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>முன்பு நகலெடுத்தவற்றை ஒட்டவும், அவற்றை அழிக்கவும்</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>திரை பூட்டப்பட்டிருக்கும்போது படம், கடிகாரம், தேதி, வானிலை மற்றும் அறிவிப்புகள்</translation>
         </message>
     </context>
     <context>
@@ -14405,6 +14496,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>இந்தச் சார்ஜுக்குக் கீழே, நீங்கள் மின்சாரத்தில் செருகும் வரை ஆற்றல் பயன்முறை சிறந்த பேட்டரி ஆயுளுக்கு மாறும்.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>ta_IN</translation>
         </message>
     </context>
     <context>
@@ -23521,6 +23619,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>சேமித்த கடவுச்சொற்கள் இன்னும் ஒரு கடவுச்சொல்லைப் பயன்படுத்துகின்றன. அதை உள்ளிட்டால், அவை கடவுச்சொல் இல்லாமல் திறக்கும்.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>எந்த இடத்துக்கான வானிலை?</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>நீங்கள் இங்கே தட்டச்சு செய்யும் இடம் மட்டுமே வானிலைச் சேவைக்கு அனுப்பப்படும், நீங்கள் எங்கே இருக்கிறீர்கள் என்பது பற்றி வேறு எதுவும் அல்ல.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>இடத்தைத் தேடு</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>வரைபடத்தில் தேடுகிறது</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>அந்த இடம் இன்னும் வரைபடத்தில் இல்லை. அதன் மாவட்டம் அல்லது மாகாணத்தை முயலவும்.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>தேடுகிறது</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>இடங்கள் எதுவும் கிடைக்கவில்லை. எழுத்துப்பிழையைச் சரிபார்க்கவும், அல்லது அருகிலுள்ள பெரிய நகரத்தை முயற்சிக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ரத்துசெய்</translation>
         </message>
     </context>
     <context>

@@ -10734,6 +10734,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>Вкл.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Откл.</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>Часы</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 или 24 часа, как в разделе «Время и язык»</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Дата</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>Погода</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>Место: %1. На экране блокировки видны температура и погода, но не место.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>Температура и погода, но не место</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>Изменить место</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>Уведомления</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>Когда приходит уведомление, на экране блокировки ничего не появляется</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>Показывает, сколько пришло и от каких приложений, но не содержимое</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>Их может прочитать любой, кто видит экран</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>Скрывать содержимое</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>Показывать содержимое</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>Сейчас играет</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>Музыка и видео с кнопками паузы и перехода</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>Сеть</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>Подключён ли этот компьютер, но не к чему</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>Батарея</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10758,6 +10841,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Когда экран блокируется и запрашивает пароль</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Ничего не изменено</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>Показывать на экране блокировки</translation>
         </message>
     </context>
     <context>
@@ -12999,10 +13090,6 @@
             <translation>Экран блокировки</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>Изображение экрана блокировки и блокировка экрана</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>Панель задач</translation>
         </message>
@@ -13417,6 +13504,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>Вставка скопированного ранее и его очистка</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>Изображение, часы, дата, погода и уведомления, когда экран заблокирован</translation>
         </message>
     </context>
     <context>
@@ -14417,6 +14508,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Ниже этого уровня заряда режим питания переключается на «Максимальное время работы от батареи», пока вы не подключите питание.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>ru_RU</translation>
         </message>
     </context>
     <context>
@@ -23537,6 +23635,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Сохранённые пароли всё ещё используют пароль. Введите его, и они будут открываться без него.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>Погода для какого места?</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>Погодной службе передаётся только место, которое вы здесь введёте, и больше ничего о вашем местоположении.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>Найти место</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Поиск на карте</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Этого места пока нет на карте. Попробуйте указать его район или провинцию.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>Поиск</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>Места не найдены. Проверьте написание или попробуйте ближайший крупный город.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отмена</translation>
         </message>
     </context>
     <context>

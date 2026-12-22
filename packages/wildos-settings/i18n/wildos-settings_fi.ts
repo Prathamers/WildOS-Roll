@@ -10726,6 +10726,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>Käytössä</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ei käytössä</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>Kello</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 tai 24 tuntia, kuten kohdassa Aika ja kieli</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Päivämäärä</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>Sää</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>Paikka: %1. Lukitusnäyttö näyttää lämpötilan ja sään, ei koskaan paikkaa.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>Lämpötila ja sää, ei koskaan paikkaa</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>Vaihda paikka</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>Ilmoitukset</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>Lukitusnäytössä ei näy mitään, kun ilmoitus saapuu</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>Näyttää, montako on saapunut ja mistä sovelluksista, ei koskaan sisältöä</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>Kuka tahansa näytön näkevä voi lukea ne</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>Piilota sisältö</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>Näytä sisältö</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>Nyt soi</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>Musiikki ja videot sekä painikkeet keskeytykseen ja ohitukseen</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>Verkko</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>Onko tämä tietokone yhteydessä, ei koskaan mihin</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>Akku</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10750,6 +10833,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Kun näyttö lukittuu ja pyytää salasanaasi</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Mitään ei muutettu</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>Näytä lukitusnäytössä</translation>
         </message>
     </context>
     <context>
@@ -12991,10 +13082,6 @@
             <translation>Lukitusnäyttö</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>Lukitusnäytön kuva ja näytön lukitus</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>Tehtäväpalkki</translation>
         </message>
@@ -13409,6 +13496,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>Liitä aiemmin kopioimiasi asioita ja tyhjennä ne</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>Kuva, kello, päivämäärä, sää ja ilmoitukset, kun näyttö on lukittu</translation>
         </message>
     </context>
     <context>
@@ -14405,6 +14496,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Tämän varaustason alapuolella virtatilaksi vaihtuu Paras akunkesto, kunnes kytket verkkovirtaan.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>fi_FI</translation>
         </message>
     </context>
     <context>
@@ -23521,6 +23619,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Tallennetut salasanasi käyttävät vielä salasanaa. Kirjoita se, niin ne avautuvat jatkossa ilman sitä.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>Minkä paikan sää?</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>Säätietopalveluun lähetetään vain tähän kirjoittamasi paikka eikä mitään muuta sijainnistasi.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>Etsi paikka</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Etsitään kartalta</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Paikkaa ei ole vielä kartalla. Kokeile sen piiriä tai maakuntaa.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>Haetaan</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>Paikkoja ei löytynyt. Tarkista kirjoitusasu tai kokeile lähellä olevaa suurempaa kaupunkia.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Peruuta</translation>
         </message>
     </context>
     <context>

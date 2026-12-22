@@ -10726,6 +10726,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>Aan</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Uit</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>Klok</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 of 24 uur, zoals bij Tijd en taal</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Datum</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>Weer</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>Voor %1. Het vergrendelingsscherm toont de temperatuur en het weer, nooit de plaats.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>De temperatuur en het weer, nooit de plaats</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>Plaats wijzigen</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>Meldingen</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>Er verschijnt niets op het vergrendelingsscherm als er een binnenkomt</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>Toont hoeveel er zijn binnengekomen en van welke apps, nooit wat erin staat</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>Iedereen die het scherm kan zien, kan ze lezen</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>Inhoud verbergen</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>Inhoud tonen</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>Nu aan het afspelen</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>Muziek en video's, met knoppen om te pauzeren en over te slaan</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>Netwerk</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>Of deze pc verbonden is, nooit waarmee</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>Batterij</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10750,6 +10833,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Wanneer het scherm wordt vergrendeld en om je wachtwoord vraagt</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Er is niets gewijzigd</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>Tonen op het vergrendelingsscherm</translation>
         </message>
     </context>
     <context>
@@ -12991,10 +13082,6 @@
             <translation>Vergrendelingsscherm</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>Afbeelding voor vergrendelingsscherm en schermvergrendeling</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>Taakbalk</translation>
         </message>
@@ -13409,6 +13496,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>Plak dingen die je eerder hebt gekopieerd en wis ze</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>De afbeelding, klok, datum, het weer en meldingen als het scherm is vergrendeld</translation>
         </message>
     </context>
     <context>
@@ -14405,6 +14496,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Onder deze lading schakelt de energiemodus naar Langste batterijduur, tot je de lader aansluit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>nl_NL</translation>
         </message>
     </context>
     <context>
@@ -23521,6 +23619,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Je opgeslagen wachtwoorden gebruiken nog een wachtwoord. Typ het, dan gaan ze voortaan zonder open.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>Weer voor welke plaats?</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>Alleen de plaats die je hier typt, wordt naar de weerdienst gestuurd, en verder niets over waar je bent.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>Een plaats zoeken</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Zoeken op de kaart</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Die plaats staat nog niet op de kaart. Probeer het district of de provincie.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>Zoeken</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>Geen plaatsen gevonden. Controleer de spelling, of probeer een grotere plaats in de buurt.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuleren</translation>
         </message>
     </context>
     <context>

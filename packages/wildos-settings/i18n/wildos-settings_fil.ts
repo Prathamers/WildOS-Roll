@@ -10726,6 +10726,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>Naka-on</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Naka-off</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>Orasan</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 o 24 na oras, gaya ng nasa Oras at wika</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Petsa</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>Panahon</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>Para sa %1. Ipinapakita ng lock screen ang temperatura at lagay ng panahon, hindi kailanman ang lugar.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>Ang temperatura at lagay ng panahon, hindi kailanman ang lugar</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>Palitan ang lugar</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>Mga Notification</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>Walang lumalabas sa lock screen kapag may dumating</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>Ipinapakita kung ilan ang dumating at mula sa aling mga app, hindi kailanman ang sinasabi ng mga ito</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>Mababasa ang mga ito ng sinumang nakakakita sa screen</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>Itago ang sinasabi ng mga ito</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>Ipakita ang sinasabi ng mga ito</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>Kasalukuyang tumutugtog</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>Musika at mga video, na may mga button para mag-pause at lumaktaw</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>Network</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>Kung nakakonekta ang PC na ito, hindi kailanman kung saan</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>Baterya</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10750,6 +10833,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Kapag nila-lock ang screen at humihingi ng iyong password</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Walang binago</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>Ipakita sa lock screen</translation>
         </message>
     </context>
     <context>
@@ -12991,10 +13082,6 @@
             <translation>Lock screen</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>Larawan sa lock screen at screen lock</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>Taskbar</translation>
         </message>
@@ -13409,6 +13496,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>I-paste ang mga kinopya mo kanina, at i-clear ang mga ito</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>Ang larawan, orasan, petsa, panahon at mga notification kapag naka-lock ang screen</translation>
         </message>
     </context>
     <context>
@@ -14405,6 +14496,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Kapag mas mababa sa charge na ito, lilipat ang power mode sa Pinakamahabang baterya, hanggang magsaksak ka.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>fil_PH</translation>
         </message>
     </context>
     <context>
@@ -23521,6 +23619,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Gumagamit pa rin ng password ang mga naka-save na password mo. I-type ito, at magbubukas na sila nang wala nito.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>Panahon sa anong lugar?</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>Ang lugar lang na ita-type mo rito ang ipinapadala sa weather service, at wala nang iba tungkol sa kinaroroonan mo.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>Maghanap ng lugar</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Hinahanap sa mapa</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Wala pa sa mapa ang lugar na iyan. Subukan ang distrito o probinsya nito.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>Naghahanap</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>Walang nakitang lugar. Tingnan ang spelling, o subukan ang mas malaking bayan sa malapit.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselahin</translation>
         </message>
     </context>
     <context>

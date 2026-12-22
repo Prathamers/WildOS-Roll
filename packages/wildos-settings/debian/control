@@ -94,8 +94,9 @@ Depends:
  libkscreen-bin,
 # Contrast of external monitors on the Display page (MonitorControl).
  ddcutil,
-# Its rule gives the person at the screen the monitors' I2C buses.
- wildos-branding (>= 0.1.205),
+# Its rule gives the person at the screen the monitors' I2C buses. Lock
+# screen uses the top bar's weather and the lock screen's own drawing of it.
+ wildos-branding (>= 0.1.282),
 # Games that ask for it get the processor's full speed while they run; its
 # rule follows the Steam and 32-bit apps switch (settings-32bit).
  gamemode,

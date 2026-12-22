@@ -10734,6 +10734,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>Увімк.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Вимк.</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>Годинник</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 або 24 години, як у розділі «Час і мова»</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Дата</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>Погода</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>Місце: %1. На екрані блокування видно температуру й погоду, але не місце.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>Температура й погода, але не місце</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>Змінити місце</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>Сповіщення</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>Коли надходить сповіщення, на екрані блокування нічого не з’являється</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>Показує, скільки надійшло і з яких програм, але не вміст</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>Їх може прочитати кожен, хто бачить екран</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>Приховувати вміст</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>Показувати вміст</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>Зараз грає</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>Музика й відео з кнопками паузи та переходу</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>Мережа</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>Чи підключено цей комп’ютер, але не до чого</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>Акумулятор</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10758,6 +10841,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Коли екран блокується й запитує пароль</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Нічого не змінено</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>Показувати на екрані блокування</translation>
         </message>
     </context>
     <context>
@@ -12999,10 +13090,6 @@
             <translation>Екран блокування</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>Зображення екрана блокування та блокування екрана</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>Панель завдань</translation>
         </message>
@@ -13417,6 +13504,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>Вставляйте скопійоване раніше й очищуйте його</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>Зображення, годинник, дата, погода й сповіщення, коли екран заблоковано</translation>
         </message>
     </context>
     <context>
@@ -14417,6 +14508,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Нижче цього заряду режим живлення перемикається на «Найдовша робота від акумулятора», доки ви не підключите живлення.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>uk_UA</translation>
         </message>
     </context>
     <context>
@@ -23537,6 +23635,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Збережені паролі досі використовують пароль. Введіть його, і вони відкриватимуться без нього.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>Погода для якого місця?</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>Службі погоди передається тільки місце, яке ви тут введете, і більше нічого про ваше розташування.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>Знайти місце</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Пошук на мапі</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Цього місця ще немає на мапі. Спробуйте вказати його район або провінцію.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>Пошук</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>Місць не знайдено. Перевірте написання або спробуйте більше місто поблизу.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Скасувати</translation>
         </message>
     </context>
     <context>

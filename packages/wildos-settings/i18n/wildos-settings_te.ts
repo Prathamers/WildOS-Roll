@@ -10726,6 +10726,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>ఆన్</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>ఆఫ్</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>గడియారం</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 లేదా 24 గంటలు, సమయం మరియు భాషలో ఉన్నట్లుగా</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>తేదీ</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>వాతావరణం</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>%1 కోసం. లాక్ స్క్రీన్ ఉష్ణోగ్రతను, వాతావరణ పరిస్థితిని చూపిస్తుంది, ప్రదేశాన్ని ఎప్పుడూ చూపించదు.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>ఉష్ణోగ్రత, వాతావరణ పరిస్థితి, ప్రదేశం ఎప్పుడూ కాదు</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>ప్రదేశాన్ని మార్చు</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>నోటిఫికేషన్‌లు</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>నోటిఫికేషన్ వచ్చినప్పుడు లాక్ స్క్రీన్‌పై ఏమీ కనిపించదు</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>ఎన్ని వచ్చాయో, ఏ యాప్‌ల నుండి వచ్చాయో చూపిస్తుంది, అవి ఏం చెబుతాయో ఎప్పుడూ చూపించదు</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>స్క్రీన్‌ను చూడగలిగే ఎవరైనా వాటిని చదవగలరు</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>కంటెంట్‌ను దాచు</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>కంటెంట్‌ను చూపించు</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>ఇప్పుడు ప్లే అవుతోంది</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>సంగీతం, వీడియోలు, పాజ్ చేయడానికి మరియు దాటవేయడానికి బటన్‌లతో</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>నెట్‌వర్క్</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>ఈ PC కనెక్ట్ అయి ఉందా అనేది మాత్రమే, దేనికి అనేది ఎప్పుడూ కాదు</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>బ్యాటరీ</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10750,6 +10833,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>స్క్రీన్ ఎప్పుడు లాక్ అయి మీ పాస్‌వర్డ్ అడుగుతుంది</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>ఏదీ మార్చబడలేదు</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>లాక్ స్క్రీన్‌పై చూపించు</translation>
         </message>
     </context>
     <context>
@@ -12991,10 +13082,6 @@
             <translation>లాక్ స్క్రీన్</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>లాక్ స్క్రీన్ చిత్రం మరియు స్క్రీన్ లాక్</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>టాస్క్‌బార్</translation>
         </message>
@@ -13409,6 +13496,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>ముందు కాపీ చేసినవి అతికించండి, వాటిని క్లియర్ చేయండి</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>స్క్రీన్ లాక్ అయినప్పుడు చిత్రం, గడియారం, తేదీ, వాతావరణం మరియు నోటిఫికేషన్‌లు</translation>
         </message>
     </context>
     <context>
@@ -14405,6 +14496,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>ఈ ఛార్జ్ కంటే తక్కువైతే, మీరు ప్లగ్ ఇన్ చేసే వరకు పవర్ మోడ్ ఉత్తమ బ్యాటరీ జీవితానికి మారుతుంది.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>te_IN</translation>
         </message>
     </context>
     <context>
@@ -23521,6 +23619,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>మీరు సేవ్ చేసిన పాస్‌వర్డ్‌లు ఇప్పటికీ ఒక పాస్‌వర్డ్‌ను ఉపయోగిస్తున్నాయి. దాన్ని టైప్ చేస్తే, అవి పాస్‌వర్డ్ లేకుండా తెరుచుకుంటాయి.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>ఏ ప్రదేశానికి వాతావరణం?</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>మీరు ఇక్కడ టైప్ చేసే ప్రదేశం మాత్రమే వాతావరణ సేవకు పంపబడుతుంది, మీరు ఎక్కడ ఉన్నారనే దాని గురించి మరేమీ కాదు.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>ప్రదేశాన్ని కనుగొనండి</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>దాన్ని మ్యాప్‌లో వెతుకుతోంది</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>ఆ ప్రదేశం ఇంకా మ్యాప్‌లో లేదు. దాని జిల్లా లేదా ప్రావిన్స్‌ను ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>శోధిస్తోంది</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>ప్రదేశాలు ఏవీ కనిపించలేదు. స్పెల్లింగ్‌ను తనిఖీ చేయండి, లేదా సమీపంలోని పెద్ద పట్టణాన్ని ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>రద్దు చేయి</translation>
         </message>
     </context>
     <context>

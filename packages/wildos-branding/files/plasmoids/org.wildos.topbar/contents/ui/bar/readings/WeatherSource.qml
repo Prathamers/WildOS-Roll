@@ -44,6 +44,16 @@ Item {
     readonly property string humidity: report && report["Humidity"] !== undefined && report["Humidity"] !== ""
         ? Weather.Util.percentToDisplayString(Number(report["Humidity"])) : ""
 
+    // The temperature now in Celsius, whatever the report is in, for what
+    // keeps it (LockWeather). NaN when there is none.
+    readonly property real celsius: {
+        const n = ready ? parseFloat(report["Temperature"]) : NaN;
+        return reportUnit === 6002 ? (n - 32) / 1.8 : reportUnit === 6000 ? n - 273.15 : n;
+    }
+
+    // A forecast has just come in, even one that says the same as the last.
+    signal refreshed()
+
     function temperatureText(value: var): string {
         const n = parseFloat(value);
         if (isNaN(n)) {
@@ -59,11 +69,21 @@ Item {
         engine: "weather"
         connectedSources: weather.live && weather.weatherSource.length > 0 && !weather.byCoordinates ? [weather.weatherSource] : []
         interval: 30 * 60 * 1000
+        onNewData: source => {
+            if (source === weather.weatherSource) {
+                Qt.callLater(weather.refreshed);
+            }
+        }
     }
 
     OpenMeteoReport {
         id: openMeteo
         weatherSource: weather.byCoordinates ? weather.weatherSource : ""
         live: weather.live
+        onReportChanged: {
+            if (report !== null) {
+                Qt.callLater(weather.refreshed);
+            }
+        }
     }
 }

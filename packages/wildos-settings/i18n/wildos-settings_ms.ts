@@ -10718,6 +10718,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>Hidup</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Mati</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>Jam</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 atau 24 jam, seperti dalam Masa dan bahasa</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Tarikh</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>Cuaca</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>Untuk %1. Skrin kunci menunjukkan suhu dan keadaan cuaca, tidak sekali-kali tempatnya.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>Suhu dan keadaan cuaca, tidak sekali-kali tempatnya</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>Tukar tempat</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>Pemberitahuan</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>Tiada apa-apa dipaparkan pada skrin kunci apabila pemberitahuan tiba</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>Menunjukkan bilangan yang tiba dan daripada apl mana, tidak sekali-kali kandungannya</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>Sesiapa yang dapat melihat skrin boleh membacanya</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>Sembunyikan kandungannya</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>Tunjukkan kandungannya</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>Sedang dimainkan</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>Muzik dan video, dengan butang untuk jeda dan langkau</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>Rangkaian</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>Sama ada PC ini disambungkan, tidak sekali-kali kepada apa</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>Bateri</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10742,6 +10825,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Apabila skrin dikunci dan meminta kata laluan anda</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Tiada apa-apa diubah</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>Tunjukkan pada skrin kunci</translation>
         </message>
     </context>
     <context>
@@ -12983,10 +13074,6 @@
             <translation>Skrin kunci</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>Gambar skrin kunci dan kunci skrin</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>Bar Tugas</translation>
         </message>
@@ -13401,6 +13488,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>Tampal perkara yang anda salin sebelum ini, dan kosongkannya</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>Gambar, jam, tarikh, cuaca dan pemberitahuan apabila skrin dikunci</translation>
         </message>
     </context>
     <context>
@@ -14393,6 +14484,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Di bawah cas ini, mod kuasa bertukar kepada Hayat bateri terbaik, sehingga anda memalamkannya.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>ms_MY</translation>
         </message>
     </context>
     <context>
@@ -23505,6 +23603,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Kata laluan tersimpan anda masih menggunakan kata laluan. Taipkannya, dan semuanya akan terbuka tanpanya.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>Cuaca untuk tempat mana?</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>Hanya tempat yang ditaip di sini dihantar kepada perkhidmatan cuaca, tanpa maklumat lain tentang lokasi anda.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>Cari tempat</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Mencarinya pada peta</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Tempat itu belum ada pada peta. Cuba daerah atau wilayahnya.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>Mencari</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>Tiada tempat ditemui. Semak ejaan, atau cuba bandar yang lebih besar berdekatan.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
         </message>
     </context>
     <context>

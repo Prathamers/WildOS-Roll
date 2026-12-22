@@ -106,3 +106,33 @@ function shortDuration(msec) {
     return rest === 0 ? qsTr("%1 h").arg(Math.floor(minutes / 60))
         : qsTr("%1 h %2 min").arg(Math.floor(minutes / 60)).arg(rest);
 }
+
+// Plasma's name for a condition as one of LineIcon's weather icons.
+function weatherIcon(name) {
+    if (name.length === 0) {
+        return "cloud-sun";
+    }
+    const night = name.indexOf("night") >= 0;
+    if (name.indexOf("storm") >= 0) {
+        return "cloud-lightning";
+    }
+    if (name.indexOf("snow") >= 0 || name.indexOf("hail") >= 0 || name.indexOf("freezing") >= 0) {
+        return "cloud-snow";
+    }
+    if (name.indexOf("showers-scattered") >= 0) {
+        return "cloud-drizzle";
+    }
+    if (name.indexOf("showers") >= 0 || name.indexOf("rain") >= 0) {
+        return "cloud-rain";
+    }
+    if (name.indexOf("mist") >= 0 || name.indexOf("fog") >= 0) {
+        return "cloud-fog";
+    }
+    if (name.indexOf("few-clouds") >= 0) {
+        return night ? "cloud-moon" : "cloud-sun";
+    }
+    if (name.indexOf("clear") >= 0) {
+        return night ? "moon" : "sun";
+    }
+    return "cloud";
+}

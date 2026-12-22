@@ -10726,6 +10726,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>Activat</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Desactivat</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>Rellotge</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 o 24 hores, com a Hora i idioma</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Data</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>Temps</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>Per a %1. La pantalla de bloqueig mostra la temperatura i el temps que fa, mai el lloc.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>La temperatura i el temps que fa, mai el lloc</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>Canvia el lloc</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>Notificacions</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>No es mostra res a la pantalla de bloqueig quan n'arriba una</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>Mostra quantes n'han arribat i de quines aplicacions, mai què diuen</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>Qualsevol persona que vegi la pantalla les pot llegir</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>Amaga què diuen</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>Mostra què diuen</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>Es reprodueix ara</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>Música i vídeos, amb botons per posar en pausa i saltar</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>Xarxa</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>Si aquest PC està connectat, mai a què</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>Bateria</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10750,6 +10833,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Quan la pantalla es bloqueja i demana la contrasenya</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>No s'ha canviat res</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>Mostra a la pantalla de bloqueig</translation>
         </message>
     </context>
     <context>
@@ -12991,10 +13082,6 @@
             <translation>Pantalla de bloqueig</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>Imatge de la pantalla de bloqueig i bloqueig de pantalla</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>Barra de tasques</translation>
         </message>
@@ -13409,6 +13496,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>Enganxa coses que has copiat abans i esborra-les</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>La imatge, el rellotge, la data, el temps i les notificacions quan la pantalla està bloquejada</translation>
         </message>
     </context>
     <context>
@@ -14405,6 +14496,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Per sota d'aquesta càrrega, el mode d'energia canvia a Màxima durada de la bateria fins que el connectis.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>ca_ES</translation>
         </message>
     </context>
     <context>
@@ -23521,6 +23619,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Les contrasenyes desades encara fan servir una contrasenya. Escriviu-la i s'obriran sense.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>El temps de quin lloc?</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>Al servei meteorològic només s'envia el lloc que escriguis aquí, i res més sobre on ets.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>Cerca un lloc</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>S'està cercant al mapa</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Aquest lloc encara no és al mapa. Prova amb el seu districte o província.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>S'està cercant</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>No s'ha trobat cap lloc. Comprova l'ortografia o prova amb una població més gran propera.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancel·la</translation>
         </message>
     </context>
     <context>

@@ -10718,6 +10718,89 @@
         </message>
     </context>
     <context>
+        <name>LockScreenCard</name>
+        <message>
+            <source>On</source>
+            <translation>Açık</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Kapalı</translation>
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation>Saat</translation>
+        </message>
+        <message>
+            <source>12 or 24 hours, as in Time and language</source>
+            <translation>12 veya 24 saat, Zaman ve dil bölümündeki gibi</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Tarih</translation>
+        </message>
+        <message>
+            <source>Weather</source>
+            <translation>Hava durumu</translation>
+        </message>
+        <message>
+            <source>For %1. The lock screen shows the temperature and conditions, never the place.</source>
+            <translation>%1 için. Kilit ekranı sıcaklığı ve hava koşullarını gösterir, yeri asla göstermez.</translation>
+        </message>
+        <message>
+            <source>The temperature and conditions, never the place</source>
+            <translation>Sıcaklık ve hava koşulları, yer asla gösterilmez</translation>
+        </message>
+        <message>
+            <source>Change the place</source>
+            <translation>Yeri değiştir</translation>
+        </message>
+        <message>
+            <source>Notifications</source>
+            <translation>Bildirimler</translation>
+        </message>
+        <message>
+            <source>Nothing shows on the lock screen when one arrives</source>
+            <translation>Bildirim geldiğinde kilit ekranında hiçbir şey görünmez</translation>
+        </message>
+        <message>
+            <source>Shows how many arrived and from which apps, never what they say</source>
+            <translation>Kaç tane geldiğini ve hangi uygulamalardan geldiğini gösterir, ne yazdığını asla göstermez</translation>
+        </message>
+        <message>
+            <source>Anyone who can see the screen can read them</source>
+            <translation>Ekranı görebilen herkes bunları okuyabilir</translation>
+        </message>
+        <message>
+            <source>Hide what they say</source>
+            <translation>İçeriği gizle</translation>
+        </message>
+        <message>
+            <source>Show what they say</source>
+            <translation>İçeriği göster</translation>
+        </message>
+        <message>
+            <source>Now playing</source>
+            <translation>Şimdi çalıyor</translation>
+        </message>
+        <message>
+            <source>Music and videos, with buttons to pause and skip</source>
+            <translation>Müzik ve videolar, duraklatma ve atlama düğmeleriyle</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>Ağ</translation>
+        </message>
+        <message>
+            <source>Whether this PC is connected, never to what</source>
+            <translation>Bu bilgisayarın bağlı olup olmadığı, neye bağlı olduğu asla gösterilmez</translation>
+        </message>
+        <message>
+            <source>Battery</source>
+            <translation>Pil</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -10742,6 +10825,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Ekran ne zaman kilitlenir ve parolanızı ister</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Hiçbir şey değiştirilmedi</translation>
+        </message>
+        <message>
+            <source>Show on the lock screen</source>
+            <translation>Kilit ekranında göster</translation>
         </message>
     </context>
     <context>
@@ -12983,10 +13074,6 @@
             <translation>Kilit ekranı</translation>
         </message>
         <message>
-            <source>Lock screen picture and screen lock</source>
-            <translation>Kilit ekranı resmi ve ekran kilidi</translation>
-        </message>
-        <message>
             <source>Taskbar</source>
             <translation>Görev çubuğu</translation>
         </message>
@@ -13401,6 +13488,10 @@
         <message>
             <source>Paste things you copied earlier, and clear them</source>
             <translation>Daha önce kopyaladıklarınızı yapıştırın ve temizleyin</translation>
+        </message>
+        <message>
+            <source>The picture, clock, date, weather and notifications when the screen is locked</source>
+            <translation>Ekran kilitliyken resim, saat, tarih, hava durumu ve bildirimler</translation>
         </message>
     </context>
     <context>
@@ -14393,6 +14484,13 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Bu şarjın altında güç modu, fişe takana kadar En iyi pil ömrü'ne geçer.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Preview</name>
+        <message>
+            <source>en_GB</source>
+            <translation>tr_TR</translation>
         </message>
     </context>
     <context>
@@ -23505,6 +23603,41 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Kayıtlı parolalarınız hâlâ bir parola kullanıyor. Yazın, bundan sonra parolasız açılırlar.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherPlaceDialog</name>
+        <message>
+            <source>Weather for which place?</source>
+            <translation>Hangi yerin hava durumu?</translation>
+        </message>
+        <message>
+            <source>Only the place you type here is sent to the weather service, nothing else about where you are.</source>
+            <translation>Hava durumu hizmetine yalnızca buraya yazdığınız yer gönderilir, nerede olduğunuzla ilgili başka hiçbir şey gönderilmez.</translation>
+        </message>
+        <message>
+            <source>Find a place</source>
+            <translation>Bir yer bulun</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Haritada aranıyor</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Bu yer henüz haritada yok. Bağlı olduğu ilçeyi veya ili deneyin.</translation>
+        </message>
+        <message>
+            <source>Searching</source>
+            <translation>Aranıyor</translation>
+        </message>
+        <message>
+            <source>No places found. Check the spelling, or try a larger town nearby.</source>
+            <translation>Yer bulunamadı. Yazımı denetleyin veya yakındaki daha büyük bir yerleşim yerini deneyin.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>İptal</translation>
         </message>
     </context>
     <context>

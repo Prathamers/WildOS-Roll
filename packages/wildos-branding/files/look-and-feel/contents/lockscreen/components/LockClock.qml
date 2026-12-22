@@ -8,15 +8,26 @@ import WildOS.UI as UI
 // leaves out AM and PM, as Windows does here. The time
 // box is exactly 136px tall like the design's line-height: 1, so the glyphs
 // are shifted up by half the font's extra leading.
+//
+// Each can be turned off in Personalisation > Lock screen, and the weather
+// turned on beside the date. What is off takes no room.
 Item {
     id: clock
 
     property date now: new Date()
+    property bool showTime: true
+    property bool showDate: true
+    property bool showWeather: false
+    // The widest the date and weather may be together.
+    property real availableWidth: Infinity
 
     readonly property string dateFormat: UI.RegionFormat.weekdayAndDay
 
-    implicitWidth: Math.max(dateLabel.implicitWidth, timeLabel.implicitWidth)
-    implicitHeight: dateLabel.height + 6 + timeBox.height
+    readonly property bool hasDateLine: showDate || weather.present
+
+    implicitWidth: Math.max(hasDateLine ? dateLine.implicitWidth : 0, showTime ? timeLabel.implicitWidth : 0)
+    implicitHeight: (hasDateLine ? dateLine.height : 0) + (hasDateLine && showTime ? 6 : 0) + (showTime ? timeBox.height : 0)
+    visible: hasDateLine || showTime
 
     Timer {
         // Ticking every second keeps the minute change on time without
@@ -37,21 +48,39 @@ Item {
         id: content
         anchors.fill: parent
 
-        Text {
-            id: dateLabel
+        Row {
+            id: dateLine
             anchors.horizontalCenter: parent.horizontalCenter
-            text: Qt.locale(qsTr("en_GB", "locale for day and month names")).toString(clock.now, clock.dateFormat)
-            font.family: UI.Style.fontFamily
-            font.letterSpacing: UI.Style.tracking(UI.Style.px(22))
-            font.pixelSize: UI.Style.px(22)
-            font.weight: UI.Style.weightRegular
-            color: UI.Style.inkOnWallpaper
+            visible: clock.hasDateLine
+            spacing: 22
+
+            Text {
+                id: dateLabel
+                visible: clock.showDate
+                text: Qt.locale(qsTr("en_GB", "locale for day and month names")).toString(clock.now, clock.dateFormat)
+                font.family: UI.Style.fontFamily
+                font.letterSpacing: UI.Style.tracking(UI.Style.px(22))
+                font.pixelSize: UI.Style.px(22)
+                font.weight: UI.Style.weightRegular
+                color: UI.Style.inkOnWallpaper
+            }
+
+            // On its own, so the clock is there whatever happens to it.
+            Loader {
+                id: weather
+                readonly property bool present: item !== null && item.present
+                active: clock.showWeather
+                visible: present
+                source: "LockWeather.qml"
+                onLoaded: item.availableWidth = Qt.binding(() => clock.availableWidth
+                    - (clock.showDate ? dateLabel.implicitWidth + dateLine.spacing : 0))
+            }
         }
 
         Item {
             id: timeBox
-            anchors.top: dateLabel.bottom
-            anchors.topMargin: 6
+            visible: clock.showTime
+            y: clock.hasDateLine ? dateLine.height + 6 : 0
             anchors.horizontalCenter: parent.horizontalCenter
             width: timeLabel.implicitWidth
             height: 136
