@@ -36,7 +36,7 @@ Depends:
  wildos-winmode,
  wildos-launch,
  wildos-lighting,
- wildos-setup (>= 0.1.11),
+ wildos-setup (>= 0.1.15),
  wildos-portal,
  wildos-taskmanager,
  wildos-recovery,

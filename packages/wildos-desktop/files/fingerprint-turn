@@ -80,8 +80,10 @@ fi
 
 # A locked password (passwd -l) locks the account, and Kicksecure checks
 # that after the password; a finger must not get round it.
+# An account without a password has nothing for a finger to stand in for,
+# and an empty password is then all it has.
 case "$(getent shadow "$PAM_USER" | cut -d: -f2)" in
-    '!'*|'*'*) exit 1 ;;
+    ''|'!'*|'*'*) exit 1 ;;
 esac
 
 [ -n "$(find "/var/lib/fprint/$PAM_USER" -type f 2>/dev/null | head -n 1)" ]

@@ -30,6 +30,7 @@ execute_after_dh_fixperms:
 		debian/wildos-desktop/usr/libexec/wildos/wildos-strings \
 		debian/wildos-desktop/usr/libexec/wildos/update-checks \
 		debian/wildos-desktop/usr/libexec/wildos/fingerprint-turn \
+		debian/wildos-desktop/usr/libexec/wildos/no-password \
 		debian/wildos-desktop/usr/libexec/wildos/sddm-display \
 		debian/wildos-desktop/usr/libexec/wildos/bt-battery \
 		debian/wildos-desktop/usr/libexec/wildos/trackpad-haptics \
@@ -43,4 +44,5 @@ execute_after_dh_auto_test:
 ifeq (,$(filter nocheck,$(DEB_BUILD_OPTIONS)))
 	sh tests/app-names-test.sh
 	sh tests/brave-gpu-test.sh
+	sh tests/no-password-test.sh
 endif

@@ -10,6 +10,10 @@
 # Kicksecure's full stack, including the lockout.
 auth    requisite       pam_nologin.so
 auth    required        pam_succeed_if.so user != root quiet_success
+# An account without a password: nothing to ask, so nothing below is asked
+# either, and the lock screen shows its one Unlock button. Skips everything
+# to pam_permit.
+auth    [success=6 default=ignore]      pam_exec.so quiet /usr/libexec/wildos/no-password
 # A security key from Settings > Accounts > Sign-in options: an empty
 # password with the key plugged in asks for a touch (security-key-turn
 # decides; it fails for anything typed, and then both lines are skipped).
@@ -23,8 +27,8 @@ auth    [success=4 default=die] pam_u2f.so authfile=/etc/wildos/security-keys/u2
 # sign-in screen takes the PIN through common-auth (the wildos-pin PAM
 # profile).
 auth    [success=3 default=ignore]      pam_wildos_pin.so
-# nullok: the live session user has no password; installed accounts always
-# do, because the installer refuses an empty one.
+# nullok: the live session user has no password, and an account can choose
+# to have none.
 auth    required        pam_unix.so nullok try_first_pass
 # A password unlock lets the fingerprint back in for Advanced protection's
 # "Fingerprint needs your password sometimes". fingerprint-stamp checks

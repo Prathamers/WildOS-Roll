@@ -1,3 +1,12 @@
+wildos-desktop (0.1.82) trixie; urgency=medium
+
+  * An account without a password can sign in and approve prompts at
+    this PC only. Any other service that signs people in turns it down.
+  * The lock screen of an account without a password shows its Unlock
+    button.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 15:00:00 +0000
+
 wildos-desktop (0.1.81) trixie; urgency=medium
 
   * Brave, Chrome and Chromium draw without the graphics card on Radeon HD

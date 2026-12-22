@@ -3,9 +3,11 @@ files/pam-kde etc/pam.d/
 files/pam-kde-fingerprint etc/pam.d/
 files/pam-configs/wildos-fingerprint usr/share/pam-configs/
 files/pam-configs/wildos-fingerprint-stamp usr/share/pam-configs/
+files/pam-configs/wildos-no-password usr/share/pam-configs/
 files/pam-configs/wildos-pin usr/share/pam-configs/
 files/pam-configs/wildos-security-key usr/share/pam-configs/
 files/fingerprint-turn usr/libexec/wildos/
+files/no-password usr/libexec/wildos/
 files/security-key-turn usr/libexec/wildos/
 files/wildos-app-names usr/libexec/wildos/
 files/wildos-strings usr/libexec/wildos/
