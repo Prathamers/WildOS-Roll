@@ -148,34 +148,6 @@
             <translation>अपने ईमेल प्रदाता की सेटिंग दर्ज करें। जो हमें मिल सका वह हम भर देते हैं।</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>आने वाला मेल (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>सर्वर</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>पोर्ट</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>कोई नहीं</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>जाने वाला मेल (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>उपयोगकर्ता नाम</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>SSL/TLS या STARTTLS के बिना आपका पासवर्ड और मेल नेटवर्क पर असुरक्षित रूप से जाते हैं।</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>आप इनमें से कुछ भी बाद में सेटिंग में बदल सकते हैं।</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>आप एक सुरक्षित विंडो में अपने प्रदाता के अपने पेज पर साइन इन करते हैं, इसलिए Wild OS आपका पासवर्ड कभी नहीं देखता। आप कभी भी पहुँच हटा सकते हैं।</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 का उपयोग करें</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>सर्वर सेटिंग</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 का उपयोग करें</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>जाँच हो रही है</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>सहेजें</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>फिर भी सहेजें</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>फिर से साइन इन करें</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>बंद करें</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करें</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 अपने प्रदाता के पेज पर साइन इन करता है, इसलिए ये सेटिंग यहाँ बदली नहीं जा सकतीं।</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2528,28 +2543,12 @@
             <translation>मेल कनेक्शन शुरू नहीं कर सका। मेल बंद करें और उसे फिर से खोलें।</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>आने वाले मेल सर्वर ने उत्तर नहीं दिया। सर्वर का नाम और पोर्ट जाँचें, और यह भी कि यह PC ऑनलाइन है।</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>आपके ईमेल प्रदाता ने वह पासवर्ड स्वीकार नहीं किया।</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>आने वाले मेल सर्वर तक नहीं पहुँचा जा सका। %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>सर्वर का नाम, पोर्ट और सुरक्षा सेटिंग जाँचें।</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>जाने वाले मेल सर्वर ने उत्तर नहीं दिया। सर्वर का नाम और पोर्ट जाँचें, और यह भी कि यह PC ऑनलाइन है।</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>जाने वाले मेल सर्वर ने वह पासवर्ड स्वीकार नहीं किया।</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2810,6 +2809,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>आउटबॉक्स का एक संदेश कई कोशिशों के बाद भी भेजा नहीं जा सका। उसे जाँचने के लिए आउटबॉक्स खोलें। %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>%1 नाम का कोई सर्वर नहीं है। वर्तनी जाँचें।</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>%1 का पता नहीं मिला। जाँचें कि यह PC ऑनलाइन है।</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1 ने पोर्ट %2 पर कनेक्शन अस्वीकार किया। पोर्ट जाँचें।</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1 ने पोर्ट %2 पर उत्तर नहीं दिया। पोर्ट जाँचें, और यह भी कि आपका नेटवर्क या VPN उसे रोक नहीं रहा।</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>पोर्ट %2 पर %1 तक नहीं पहुँचा जा सका। जाँचें कि यह PC ऑनलाइन है।</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>%1 का सुरक्षा प्रमाणपत्र इस समय मान्य नहीं है, इसलिए मेल कनेक्ट नहीं हुआ। जाँचें कि इस PC की तारीख और समय सही हैं।</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>%1 का सुरक्षा प्रमाणपत्र किसी दूसरे सर्वर नाम का है, इसलिए मेल कनेक्ट नहीं हुआ। सर्वर का नाम जाँचें।</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>यह PC %1 के सुरक्षा प्रमाणपत्र पर भरोसा नहीं करता, इसलिए मेल कनेक्ट नहीं हुआ।</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>मेल पोर्ट %2 पर %1 से सुरक्षित कनेक्शन नहीं बना सका। पोर्ट और सुरक्षा सेटिंग जाँचें।</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1 पोर्ट %2 पर STARTTLS नहीं देता। SSL/TLS या कोई दूसरा पोर्ट चुनें।</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1 ने पोर्ट %2 पर कनेक्शन लिया लेकिन कुछ नहीं भेजा। पोर्ट और सुरक्षा सेटिंग जाँचें।</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 एक POP3 सर्वर है। मेल IMAP के साथ काम करता है, इसलिए उसे आपके ईमेल प्रदाता का IMAP सर्वर चाहिए।</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>पोर्ट %2 पर %1 जाने वाले मेल का सर्वर (SMTP) नहीं है। सर्वर का नाम और पोर्ट जाँचें।</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>पोर्ट %2 पर %1 आने वाले मेल का सर्वर (IMAP) नहीं है। सर्वर का नाम और पोर्ट जाँचें।</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1 ने पोर्ट %2 पर कनेक्शन बंद कर दिया। थोड़ी देर में फिर से कोशिश करें।</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 ने उपयोगकर्ता नाम या पासवर्ड स्वीकार नहीं किया।</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>नया पासवर्ड अभी काम कर रहा है लेकिन सहेजा नहीं जा सका, इसलिए मेल उसे फिर से माँगेगा।</translation>
         </message>
     </context>
     <context>
@@ -3419,6 +3486,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>नया मेल जाँचें और आउटबॉक्स में प्रतीक्षा कर रहे संदेश भेजें</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>सर्वर सेटिंग</translation>
         </message>
     </context>
     <context>
@@ -5184,6 +5255,53 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>कोई नहीं</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>आने वाला मेल (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>सर्वर</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>पोर्ट</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>उपयोगकर्ता नाम</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>पासवर्ड</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>जाने वाला मेल (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>इस सर्वर में उसी पासवर्ड से साइन इन करना ज़रूरी है</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>जाने वाले मेल का उपयोगकर्ता नाम</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>SSL/TLS या STARTTLS के बिना आपका पासवर्ड और मेल नेटवर्क पर असुरक्षित रूप से जाते हैं।</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>कोई बदलाव नहीं</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5408,6 +5526,10 @@ was read on %4.</source>
         <message>
             <source>Separate addresses with commas</source>
             <translation>पतों को अल्पविराम से अलग करें</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>सर्वर सेटिंग</translation>
         </message>
     </context>
     <context>
@@ -5866,6 +5988,10 @@ was read on %4.</source>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>इनबॉक्स में फ़ोकस्ड और अन्य दिखाएँ</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>सर्वर पोर्ट पासवर्ड imap smtp</translation>
         </message>
     </context>
     <context>

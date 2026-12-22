@@ -15,6 +15,9 @@ Item {
     property string step: "email"
     property var settings: ({})
     property bool testing: false
+    property int testNumber: 0
+    // The IMAP server Mail found next to the POP3 one that was typed.
+    property var imapFound: null
     property string error
     property bool guessed: false
     // The provider chosen on step 1, for an address we don't recognise.
@@ -35,6 +38,7 @@ Item {
         picked = "";
         email.text = "";
         password.text = "";
+        servers.password = "";
         visible = true;
         email.forceActiveFocus();
     }
@@ -85,19 +89,20 @@ Item {
         password.forceActiveFocus();
     }
     function fillManual() {
-        imapHost.text = settings.imapHost || "";
-        imapPort.text = settings.imapPort || 993;
-        imapSecurity.currentIndex = ["ssl", "starttls", "none"].indexOf(settings.imapSecurity || "ssl");
-        smtpHost.text = settings.smtpHost || "";
-        smtpPort.text = settings.smtpPort || 465;
-        smtpSecurity.currentIndex = ["ssl", "starttls", "none"].indexOf(settings.smtpSecurity || "ssl");
-        user.text = settings.user || email.text.trim();
+        servers.fill(Object.assign({ user: email.text.trim() }, settings));
+    }
+    // Signs in with what the form has.
+    function testManual() {
+        settings = Object.assign({}, settings, { email: email.text.trim(), provider: "other" }, servers.values());
+        password.text = servers.password;
+        test(servers.password);
     }
     function test(pw) {
         error = "";
+        imapFound = null;
         secret = pw;
         testing = true;
-        MailEngine.testAccount(settings, pw);
+        testNumber = MailEngine.testAccount(settings, pw);
     }
     readonly property var appPasswordHelp: ({
         gmail: { name: "Gmail", url: "https://myaccount.google.com/apppasswords", how: qsTr("Gmail needs an app password: a separate password just for Mail, which you can take back any time. Turn on 2-Step Verification in your Google account first, then create one.") },
@@ -114,17 +119,21 @@ Item {
 
     Connections {
         target: MailEngine
-        function onAccountTested(ok, message) {
-            if (!dialog.visible) {
+        function onAccountTested(ok, message, details) {
+            if (!dialog.visible || details.test !== dialog.testNumber) {
                 return;
             }
             dialog.testing = false;
             if (ok) {
+                if (details.smtpMechanism) {
+                    dialog.settings.smtpMechanism = details.smtpMechanism;
+                }
                 fullName.text = dialog.settings.fullName || MailEngine.systemFullName();
                 accountName.text = MailEngine.accounts.length === 0 ? qsTr("Personal") : dialog.settings.email;
                 dialog.step = "details";
             } else {
                 dialog.error = message;
+                dialog.imapFound = details.imapHost ? details : null;
             }
         }
     }
@@ -582,107 +591,22 @@ Item {
                 }
 
                 // Step 2 for anything else: the servers.
-                GridLayout {
+                ColumnLayout {
                     visible: dialog.step === "manual"
                     Layout.fillWidth: true
-                    columns: 3
-                    columnSpacing: 10
-                    rowSpacing: 8
+                    spacing: 8
 
                     UI.Label {
-                        Layout.columnSpan: 3
                         Layout.fillWidth: true
                         text: dialog.guessed ? qsTr("We couldn't find settings for this address, so these are a guess. Check them against what your email provider gives.") : qsTr("Enter the settings from your email provider. We fill in what we can find.")
                         size: 13
                         color: UI.Style.inkMuted
                         wrapMode: Text.WordWrap
                     }
-                    UI.Label {
-                        Layout.columnSpan: 3
-                        Layout.topMargin: 6
-                        text: qsTr("Incoming mail (IMAP)")
-                        size: 13
-                        font.weight: UI.Style.weightSemiBold
-                    }
-                    UI.TextField {
-                        id: imapHost
+                    ServerForm {
+                        id: servers
                         Layout.fillWidth: true
-                        placeholderText: qsTr("Server")
-                    }
-                    UI.TextField {
-                        id: imapPort
-                        Layout.preferredWidth: 80
-                        placeholderText: qsTr("Port")
-                        validator: IntValidator { bottom: 1; top: 65535 }
-                    }
-                    UI.ComboBox {
-                        id: imapSecurity
-                        Layout.preferredWidth: 130
-                        model: [{ value: "ssl", text: "SSL/TLS" }, { value: "starttls", text: "STARTTLS" }, { value: "none", text: qsTr("None") }]
-                    }
-                    UI.Label {
-                        Layout.columnSpan: 3
-                        Layout.topMargin: 6
-                        text: qsTr("Outgoing mail (SMTP)")
-                        size: 13
-                        font.weight: UI.Style.weightSemiBold
-                    }
-                    UI.TextField {
-                        id: smtpHost
-                        Layout.fillWidth: true
-                        placeholderText: qsTr("Server")
-                    }
-                    UI.TextField {
-                        id: smtpPort
-                        Layout.preferredWidth: 80
-                        placeholderText: qsTr("Port")
-                        validator: IntValidator { bottom: 1; top: 65535 }
-                    }
-                    UI.ComboBox {
-                        id: smtpSecurity
-                        Layout.preferredWidth: 130
-                        model: [{ value: "ssl", text: "SSL/TLS" }, { value: "starttls", text: "STARTTLS" }, { value: "none", text: qsTr("None") }]
-                    }
-                    // Username and password side by side, to keep the step
-                    // short enough never to scroll.
-                    GridLayout {
-                        Layout.columnSpan: 3
-                        Layout.fillWidth: true
-                        Layout.topMargin: 6
-                        columns: 2
-                        columnSpacing: 10
-                        rowSpacing: 8
-
-                        UI.Label {
-                            text: qsTr("Username")
-                            size: 13
-                            font.weight: UI.Style.weightSemiBold
-                        }
-                        UI.Label {
-                            text: qsTr("Password")
-                            size: 13
-                            font.weight: UI.Style.weightSemiBold
-                        }
-                        UI.TextField {
-                            id: user
-                            Layout.fillWidth: true
-                            Layout.preferredWidth: 1
-                        }
-                        UI.TextField {
-                            id: manualPassword
-                            Layout.fillWidth: true
-                            Layout.preferredWidth: 1
-                            revealable: true
-                        }
-                    }
-                    UI.Label {
-                        Layout.columnSpan: 3
-                        Layout.fillWidth: true
-                        visible: imapSecurity.currentIndex === 2 || smtpSecurity.currentIndex === 2
-                        text: qsTr("Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.")
-                        size: 12
-                        color: UI.Style.warning
-                        wrapMode: Text.WordWrap
+                        enabled: !dialog.testing
                     }
                 }
 
@@ -762,6 +686,14 @@ Item {
                     color: UI.Style.danger
                     wrapMode: Text.WordWrap
                 }
+                UI.LinkButton {
+                    visible: dialog.step === "manual" && dialog.error.length > 0 && dialog.imapFound !== null
+                    text: dialog.imapFound ? qsTr("Use %1").arg(dialog.imapFound.imapHost) : ""
+                    onClicked: {
+                        servers.useIncoming(dialog.imapFound);
+                        dialog.testManual();
+                    }
+                }
 
                 RowLayout {
                     Layout.fillWidth: true
@@ -795,7 +727,7 @@ Item {
                         enabled: !dialog.testing && !autoConfig.busy
                             && (dialog.step !== "email" || dialog.addressComplete)
                             && (dialog.step !== "password" || password.text.length > 0)
-                            && (dialog.step !== "manual" || (imapHost.text.length > 0 && smtpHost.text.length > 0 && manualPassword.text.length > 0))
+                            && (dialog.step !== "manual" || (servers.complete && servers.password.length > 0))
                         text: dialog.step === "email" ? qsTr("Continue") : dialog.step === "details" ? qsTr("Finish")
                             : dialog.step === "done" ? qsTr("Go to Inbox") : dialog.testing ? qsTr("Checking") : qsTr("Sign in")
                         onClicked: {
@@ -809,15 +741,7 @@ Item {
                             } else if (dialog.step === "password") {
                                 dialog.test(password.text);
                             } else if (dialog.step === "manual") {
-                                const sec = ["ssl", "starttls", "none"];
-                                dialog.settings = Object.assign({}, dialog.settings, {
-                                    email: email.text.trim(), provider: "other",
-                                    imapHost: imapHost.text.trim(), imapPort: parseInt(imapPort.text), imapSecurity: sec[imapSecurity.currentIndex],
-                                    smtpHost: smtpHost.text.trim(), smtpPort: parseInt(smtpPort.text), smtpSecurity: sec[smtpSecurity.currentIndex],
-                                    user: user.text.trim()
-                                });
-                                password.text = manualPassword.text;
-                                dialog.test(manualPassword.text);
+                                dialog.testManual();
                             } else if (dialog.step === "details") {
                                 const s = Object.assign({}, dialog.settings, { fullName: fullName.text.trim(), name: accountName.text.trim() || dialog.settings.email, keepAll: keepAll.checked });
                                 MailEngine.saveAccount(s, dialog.secret);
@@ -829,7 +753,7 @@ Item {
                                 }
                                 dialog.secret = "";
                                 password.text = "";
-                                manualPassword.text = "";
+                                servers.password = "";
                                 dialog.step = "done";
                             } else {
                                 dialog.close();

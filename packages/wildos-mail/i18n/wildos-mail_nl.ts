@@ -148,34 +148,6 @@
             <translation>Voer de instellingen van je e-mailprovider in. We vullen in wat we kunnen vinden.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>Inkomende e-mail (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>Server</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>Poort</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>Geen</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>Uitgaande e-mail (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>Gebruikersnaam</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>Zonder SSL/TLS of STARTTLS gaan je wachtwoord en e-mail onbeveiligd over het netwerk.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>Je kunt dit later allemaal wijzigen in Instellingen.</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>Je meldt je aan op de eigen pagina van je provider in een beveiligd venster, zodat Wild OS je wachtwoord nooit ziet. Je kunt de toegang op elk moment intrekken.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 gebruiken</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>Serverinstellingen</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 gebruiken</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Controleren</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Opslaan</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>Toch opslaan</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>Opnieuw aanmelden</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sluiten</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuleren</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 meldt zich aan op de pagina van de provider zelf, dus deze instellingen kun je hier niet wijzigen.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2528,28 +2543,12 @@
             <translation>E-mail kon geen verbinding starten. Sluit E-mail en open het opnieuw.</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>De server voor inkomende e-mail reageerde niet. Controleer de servernaam en de poort, en of deze pc online is.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>Je e-mailprovider heeft dat wachtwoord niet geaccepteerd.</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>De server voor inkomende e-mail kon niet worden bereikt. %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>Controleer de servernaam, de poort en de beveiligingsinstelling.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>De server voor uitgaande e-mail reageerde niet. Controleer de servernaam en de poort, en of deze pc online is.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>De server voor uitgaande e-mail heeft dat wachtwoord niet geaccepteerd.</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2810,6 +2809,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>Een bericht in Postvak UIT kon na meerdere pogingen niet worden verzonden. Open Postvak UIT om het te controleren. %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>Er is geen server met de naam %1. Controleer de spelling.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>%1 kon niet worden opgezocht. Controleer of deze pc online is.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1 heeft de verbinding op poort %2 geweigerd. Controleer de poort.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1 reageerde niet op poort %2. Controleer de poort en of je netwerk of VPN deze niet blokkeert.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>%1 was niet te bereiken op poort %2. Controleer of deze pc online is.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>Het beveiligingscertificaat van %1 is op dit moment niet geldig, dus E-mail heeft geen verbinding gemaakt. Controleer of de datum en tijd van deze pc kloppen.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>Het beveiligingscertificaat van %1 is voor een andere servernaam, dus E-mail heeft geen verbinding gemaakt. Controleer de servernaam.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>Deze pc vertrouwt het beveiligingscertificaat van %1 niet, dus E-mail heeft geen verbinding gemaakt.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>E-mail kon geen beveiligde verbinding maken met %1 op poort %2. Controleer de poort en de beveiligingsinstelling.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1 biedt geen STARTTLS op poort %2. Kies SSL/TLS of een andere poort.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1 nam de verbinding op poort %2 aan, maar stuurde niets. Controleer de poort en de beveiligingsinstelling.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 is een POP3-server. E-mail werkt met IMAP en heeft dus de IMAP-server van je e-mailprovider nodig.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>%1 op poort %2 is geen server voor uitgaande e-mail (SMTP). Controleer de servernaam en de poort.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>%1 op poort %2 is geen server voor inkomende e-mail (IMAP). Controleer de servernaam en de poort.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1 heeft de verbinding op poort %2 verbroken. Probeer het zo opnieuw.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 heeft de gebruikersnaam of het wachtwoord niet geaccepteerd.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>Het nieuwe wachtwoord werkt voorlopig, maar kon niet worden opgeslagen. E-mail vraagt er dus opnieuw om.</translation>
         </message>
     </context>
     <context>
@@ -3419,6 +3486,10 @@ Een account omhoog of omlaag verplaatsen: Alt+Omhoog, Alt+Omlaag</translation>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>Nieuwe mail ophalen en versturen wat in Postvak UIT wacht</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Serverinstellingen</translation>
         </message>
     </context>
     <context>
@@ -5184,6 +5255,53 @@ is gelezen op %4.</translation>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>Geen</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>Inkomende e-mail (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>Server</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>Poort</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>Gebruikersnaam</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Wachtwoord</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>Uitgaande e-mail (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>Bij deze server moet je je aanmelden, met hetzelfde wachtwoord</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>Gebruikersnaam voor uitgaande e-mail</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>Zonder SSL/TLS of STARTTLS gaan je wachtwoord en e-mail onbeveiligd over het netwerk.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>Ongewijzigd</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5408,6 +5526,10 @@ is gelezen op %4.</translation>
         <message>
             <source>Separate addresses with commas</source>
             <translation>Scheid adressen met komma's</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Serverinstellingen</translation>
         </message>
     </context>
     <context>
@@ -5866,6 +5988,10 @@ is gelezen op %4.</translation>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>Gericht en Overig weergeven in Postvak IN</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>server poort wachtwoord imap smtp</translation>
         </message>
     </context>
     <context>

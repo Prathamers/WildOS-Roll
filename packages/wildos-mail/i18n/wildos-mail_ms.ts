@@ -148,34 +148,6 @@
             <translation>Masukkan tetapan daripada pembekal e-mel anda. Kami mengisi apa yang dapat kami temui.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>Mel masuk (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>Pelayan</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>Port</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>Tiada</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>Mel keluar (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>Nama pengguna</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>Tanpa SSL/TLS atau STARTTLS, kata laluan dan mel anda merentas rangkaian tanpa perlindungan.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>Anda boleh menukar mana-mana ini kemudian dalam Tetapan.</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>Anda mendaftar masuk di halaman pembekal anda sendiri dalam tetingkap selamat, jadi Wild OS tidak pernah melihat kata laluan anda. Anda boleh membuang akses pada bila-bila masa.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Gunakan %1</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>Tetapan pelayan</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Gunakan %1</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Menyemak</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Simpan</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>Simpan juga</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>Daftar masuk semula</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Tutup</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 mendaftar masuk di halaman penyedianya sendiri, jadi tetapan ini tidak boleh diubah di sini.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2524,28 +2539,12 @@
             <translation>Mel tidak dapat memulakan sambungan. Tutup Mel dan buka semula.</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Pelayan mel masuk tidak menjawab. Semak nama pelayan dan port, dan pastikan PC ini dalam talian.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>Pembekal e-mel anda tidak menerima kata laluan itu.</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>Pelayan mel masuk tidak dapat dicapai. %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>Semak nama pelayan, port dan tetapan keselamatan.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Pelayan mel keluar tidak menjawab. Semak nama pelayan dan port, dan pastikan PC ini dalam talian.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>Pelayan mel keluar tidak menerima kata laluan itu.</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2806,6 +2805,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>Satu mesej dalam Peti Keluar tidak dapat dihantar selepas beberapa percubaan. Buka Peti Keluar untuk menyemaknya. %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>Tiada pelayan bernama %1. Semak ejaannya.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>Alamat %1 tidak ditemui. Pastikan PC ini dalam talian.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1 menolak sambungan pada port %2. Semak port.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1 tidak menjawab pada port %2. Semak port, dan pastikan rangkaian atau VPN anda tidak menyekatnya.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>%1 tidak dapat dicapai pada port %2. Pastikan PC ini dalam talian.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>Sijil keselamatan %1 tidak sah pada masa ini, jadi Mel tidak bersambung. Pastikan tarikh dan masa PC ini betul.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>Sijil keselamatan %1 adalah untuk nama pelayan lain, jadi Mel tidak bersambung. Semak nama pelayan.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>PC ini tidak mempercayai sijil keselamatan %1, jadi Mel tidak bersambung.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>Mel tidak dapat membuat sambungan selamat ke %1 pada port %2. Semak port dan tetapan keselamatan.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1 tidak menawarkan STARTTLS pada port %2. Pilih SSL/TLS, atau port lain.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1 menerima sambungan pada port %2 tetapi tidak menghantar apa-apa. Semak port dan tetapan keselamatan.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 ialah pelayan POP3. Mel berfungsi dengan IMAP, jadi ia memerlukan pelayan IMAP penyedia e-mel anda.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>%1 pada port %2 bukan pelayan mel keluar (SMTP). Semak nama pelayan dan port.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>%1 pada port %2 bukan pelayan mel masuk (IMAP). Semak nama pelayan dan port.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1 menutup sambungan pada port %2. Cuba lagi sebentar nanti.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 tidak menerima nama pengguna atau kata laluan.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>Kata laluan baharu berfungsi buat masa ini tetapi tidak dapat disimpan, jadi Mel akan memintanya lagi.</translation>
         </message>
     </context>
     <context>
@@ -3415,6 +3482,10 @@ Alih akaun ke atas atau bawah: Alt+Up, Alt+Down</translation>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>Semak mel baharu dan hantar apa yang menunggu dalam Peti Keluar</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Tetapan pelayan</translation>
         </message>
     </context>
     <context>
@@ -5176,6 +5247,53 @@ telah dibaca pada %4.</translation>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>Tiada</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>Mel masuk (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>Pelayan</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>Port</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>Nama pengguna</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Kata laluan</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>Mel keluar (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>Pelayan ini memerlukan daftar masuk, dengan kata laluan yang sama</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>Nama pengguna untuk mel keluar</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>Tanpa SSL/TLS atau STARTTLS, kata laluan dan mel anda merentas rangkaian tanpa perlindungan.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>Tidak diubah</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5400,6 +5518,10 @@ telah dibaca pada %4.</translation>
         <message>
             <source>Separate addresses with commas</source>
             <translation>Asingkan alamat dengan koma</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Tetapan pelayan</translation>
         </message>
     </context>
     <context>
@@ -5858,6 +5980,10 @@ telah dibaca pada %4.</translation>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>Tunjukkan Fokus dan Lain-lain dalam Peti Masuk</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>pelayan port kata laluan imap smtp</translation>
         </message>
     </context>
     <context>

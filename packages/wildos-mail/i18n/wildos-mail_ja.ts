@@ -148,34 +148,6 @@
             <translation>メール プロバイダーの設定を入力してください。見つかったものは自動で入力されます。</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>受信メール (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>サーバー</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>ポート</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>なし</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>送信メール (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>ユーザー名</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>SSL/TLS または STARTTLS を使用しないと、パスワードとメールが保護されずにネットワークを流れます。</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>これらはすべて、後で設定から変更できます。</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>サインインはプロバイダー自身のページで安全なウィンドウを使って行うため、Wild OS にパスワードが渡ることはありません。アクセスはいつでも取り消せます。</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 を使う</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>サーバーの設定</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 を使う</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>確認中</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>保存</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>このまま保存</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>もう一度サインイン</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>閉じる</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>キャンセル</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 はプロバイダーのページでサインインするため、この設定はここでは変更できません。</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2524,28 +2539,12 @@
             <translation>メールで接続を開始できませんでした。メールを閉じて、もう一度開いてください。</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>受信メール サーバーが応答しませんでした。サーバー名とポート、およびこの PC がオンラインであることを確認してください。</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>メール プロバイダーがそのパスワードを受け付けませんでした。</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>受信メール サーバーに接続できませんでした。%1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>サーバー名、ポート、セキュリティの設定を確認してください。</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>送信メール サーバーが応答しませんでした。サーバー名とポート、およびこの PC がオンラインであることを確認してください。</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>送信メール サーバーがそのパスワードを受け付けませんでした。</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2806,6 +2805,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>送信トレイのメッセージが何度か試しても送信できませんでした。送信トレイを開いて確認してください。%1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>%1 という名前のサーバーはありません。つづりを確認してください。</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>%1 が見つかりませんでした。この PC がオンラインであることを確認してください。</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1 がポート %2 での接続を拒否しました。ポートを確認してください。</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1 がポート %2 で応答しませんでした。ポートと、ネットワークや VPN がブロックしていないことを確認してください。</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>%1 のポート %2 に到達できませんでした。この PC がオンラインであることを確認してください。</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>%1 のセキュリティ証明書が有効期間外のため、メールは接続しませんでした。この PC の日付と時刻が正しいことを確認してください。</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>%1 のセキュリティ証明書が別のサーバー名のものであるため、メールは接続しませんでした。サーバー名を確認してください。</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>この PC は %1 のセキュリティ証明書を信頼していないため、メールは接続しませんでした。</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>メールは %1 のポート %2 に安全に接続できませんでした。ポートとセキュリティの設定を確認してください。</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1 はポート %2 で STARTTLS に対応していません。SSL/TLS か別のポートを選んでください。</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1 はポート %2 で接続を受け付けましたが、何も送ってきませんでした。ポートとセキュリティの設定を確認してください。</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 は POP3 サーバーです。メールは IMAP を使うため、代わりにメール プロバイダーの IMAP サーバーが必要です。</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>%1 のポート %2 は送信メール サーバー (SMTP) ではありません。サーバー名とポートを確認してください。</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>%1 のポート %2 は受信メール サーバー (IMAP) ではありません。サーバー名とポートを確認してください。</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1 がポート %2 の接続を閉じました。しばらくしてからもう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 でユーザー名またはパスワードが受け付けられませんでした。</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>新しいパスワードは今は使えますが、保存できませんでした。メールで後ほどもう一度入力が必要になります。</translation>
         </message>
     </context>
     <context>
@@ -3415,6 +3482,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>新着メールを確認し、送信トレイで待機中のメールを送信します</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>サーバーの設定</translation>
         </message>
     </context>
     <context>
@@ -5176,6 +5247,53 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>なし</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>受信メール (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>サーバー</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>ポート</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>ユーザー名</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>パスワード</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>送信メール (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>このサーバーは同じパスワードでのサインインが必要</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>送信メールのユーザー名</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>SSL/TLS または STARTTLS を使用しないと、パスワードとメールが保護されずにネットワークを流れます。</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>変更なし</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5400,6 +5518,10 @@ was read on %4.</source>
         <message>
             <source>Separate addresses with commas</source>
             <translation>アドレスはコンマで区切ります</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>サーバーの設定</translation>
         </message>
     </context>
     <context>
@@ -5858,6 +5980,10 @@ was read on %4.</source>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>受信トレイに優先とその他を表示する</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>サーバー ポート パスワード imap smtp</translation>
         </message>
     </context>
     <context>

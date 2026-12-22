@@ -148,34 +148,6 @@
             <translation>Masukkan pengaturan dari penyedia email Anda. Kami mengisi yang dapat kami temukan.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>Surat masuk (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>Server</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>Port</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>Tidak ada</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>Surat keluar (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>Nama pengguna</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>Tanpa SSL/TLS atau STARTTLS, kata sandi dan surat Anda melintasi jaringan tanpa perlindungan.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>Anda dapat mengubah semua ini nanti di Pengaturan.</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>Anda masuk di halaman penyedia Anda sendiri dalam jendela yang aman, jadi Wild OS tidak pernah melihat kata sandi Anda. Anda dapat mencabut akses kapan saja.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Gunakan %1</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>Pengaturan server</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Gunakan %1</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Memeriksa</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Simpan</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>Tetap simpan</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>Masuk lagi</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Tutup</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 masuk melalui halaman penyedianya sendiri, jadi pengaturan ini tidak dapat diubah di sini.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2524,28 +2539,12 @@
             <translation>Surat tidak dapat memulai koneksi. Tutup Surat lalu buka lagi.</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Server surat masuk tidak merespons. Periksa nama server dan port, serta pastikan PC ini online.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>Penyedia email Anda tidak menerima kata sandi itu.</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>Server surat masuk tidak dapat dijangkau. %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>Periksa nama server, port, dan pengaturan keamanan.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Server surat keluar tidak merespons. Periksa nama server dan port, serta pastikan PC ini online.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>Server surat keluar tidak menerima kata sandi itu.</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2806,6 +2805,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>Pesan di Kotak Keluar tidak dapat dikirim setelah beberapa kali mencoba. Buka Kotak Keluar untuk memeriksanya. %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>Tidak ada server bernama %1. Periksa ejaannya.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>Alamat %1 tidak ditemukan. Pastikan PC ini online.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1 menolak koneksi di port %2. Periksa port.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1 tidak merespons di port %2. Periksa port, dan pastikan jaringan atau VPN Anda tidak memblokirnya.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>Tidak dapat mencapai %1 di port %2. Pastikan PC ini online.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>Sertifikat keamanan %1 sedang tidak berlaku, jadi Surat tidak terhubung. Pastikan tanggal dan waktu PC ini benar.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>Sertifikat keamanan %1 ditujukan untuk nama server lain, jadi Surat tidak terhubung. Periksa nama server.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>PC ini tidak memercayai sertifikat keamanan %1, jadi Surat tidak terhubung.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>Surat tidak dapat membuat koneksi aman ke %1 di port %2. Periksa port dan pengaturan keamanan.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1 tidak menyediakan STARTTLS di port %2. Pilih SSL/TLS, atau port lain.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1 menerima koneksi di port %2 tetapi tidak mengirim apa pun. Periksa port dan pengaturan keamanan.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 adalah server POP3. Surat bekerja dengan IMAP, jadi yang diperlukan adalah server IMAP penyedia email Anda.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>%1 di port %2 bukan server surat keluar (SMTP). Periksa nama server dan port.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>%1 di port %2 bukan server surat masuk (IMAP). Periksa nama server dan port.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1 menutup koneksi di port %2. Coba lagi sebentar lagi.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 tidak menerima nama pengguna atau kata sandi.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>Kata sandi baru berfungsi untuk saat ini tetapi tidak dapat disimpan, jadi Surat akan memintanya lagi.</translation>
         </message>
     </context>
     <context>
@@ -3415,6 +3482,10 @@ Pindahkan akun ke atas atau bawah: Alt+Up, Alt+Down</translation>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>Periksa surat baru dan kirim yang sedang menunggu di Kotak Keluar</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Pengaturan server</translation>
         </message>
     </context>
     <context>
@@ -5176,6 +5247,53 @@ telah dibaca pada %4.</translation>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>Tidak ada</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>Surat masuk (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>Server</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>Port</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>Nama pengguna</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Kata sandi</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>Surat keluar (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>Server ini perlu masuk, dengan kata sandi yang sama</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>Nama pengguna untuk surat keluar</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>Tanpa SSL/TLS atau STARTTLS, kata sandi dan surat Anda melintasi jaringan tanpa perlindungan.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>Tidak diubah</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5400,6 +5518,10 @@ telah dibaca pada %4.</translation>
         <message>
             <source>Separate addresses with commas</source>
             <translation>Pisahkan alamat dengan koma</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Pengaturan server</translation>
         </message>
     </context>
     <context>
@@ -5858,6 +5980,10 @@ telah dibaca pada %4.</translation>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>Tampilkan Fokus dan Lainnya di Kotak Masuk</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>server port kata sandi imap smtp</translation>
         </message>
     </context>
     <context>

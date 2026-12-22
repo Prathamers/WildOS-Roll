@@ -148,34 +148,6 @@
             <translation>Introdueix la configuració del teu proveïdor de correu. Omplim el que podem trobar.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>Correu entrant (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>Servidor</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>Port</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>Cap</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>Correu sortint (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>Nom d'usuari</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>Sense SSL/TLS ni STARTTLS, la contrasenya i el correu viatgen per la xarxa sense protecció.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>Pots canviar qualsevol d'això més endavant a Configuració.</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>Inicies la sessió a la pàgina del teu proveïdor en una finestra segura, de manera que Wild OS no veu mai la teva contrasenya. Pots retirar l'accés en qualsevol moment.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Utilitza %1</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>Configuració del servidor</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Utilitza %1</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>S'està comprovant</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Desa</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>Desa igualment</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>Torna a iniciar la sessió</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Tanca</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancel·la</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 inicia la sessió a la pàgina del seu proveïdor, de manera que aquesta configuració no es pot canviar aquí.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2528,28 +2543,12 @@
             <translation>Correu no ha pogut iniciar una connexió. Tanca Correu i torna'l a obrir.</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>El servidor de correu entrant no ha respost. Comprova el nom del servidor i el port, i que aquest PC tingui connexió.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>El teu proveïdor de correu no ha acceptat aquesta contrasenya.</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>No s'ha pogut accedir al servidor de correu entrant. %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>Comprova el nom del servidor, el port i la configuració de seguretat.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>El servidor de correu sortint no ha respost. Comprova el nom del servidor i el port, i que aquest PC tingui connexió.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>El servidor de correu sortint no ha acceptat aquesta contrasenya.</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2810,6 +2809,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>Un missatge de la safata de sortida no s'ha pogut enviar després de diversos intents. Obre la safata de sortida per revisar-lo. %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>No hi ha cap servidor que es digui %1. Comprova com està escrit.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>No s'ha pogut trobar l'adreça de %1. Comprova que aquest PC tingui connexió.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1 ha rebutjat la connexió al port %2. Comprova el port.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1 no ha respost al port %2. Comprova el port i que la xarxa o la VPN no el bloquegi.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>No s'ha pogut arribar a %1 al port %2. Comprova que aquest PC tingui connexió.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>El certificat de seguretat de %1 no és vigent, de manera que Correu no s'hi ha connectat. Comprova que la data i l'hora d'aquest PC siguin correctes.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>El certificat de seguretat de %1 és per a un altre nom de servidor, de manera que Correu no s'hi ha connectat. Comprova el nom del servidor.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>Aquest PC no confia en el certificat de seguretat de %1, de manera que Correu no s'hi ha connectat.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>Correu no ha pogut establir una connexió segura amb %1 al port %2. Comprova el port i la configuració de seguretat.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1 no ofereix STARTTLS al port %2. Tria SSL/TLS o un altre port.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1 ha acceptat la connexió al port %2, però no ha dit res. Comprova el port i la configuració de seguretat.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 és un servidor POP3. Correu funciona amb IMAP, de manera que necessita el servidor IMAP del teu proveïdor de correu.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>%1 al port %2 no és un servidor de correu sortint (SMTP). Comprova el nom del servidor i el port.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>%1 al port %2 no és un servidor de correu entrant (IMAP). Comprova el nom del servidor i el port.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1 ha tancat la connexió al port %2. Torna-ho a provar d'aquí a un moment.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 no ha acceptat el nom d'usuari o la contrasenya.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>La contrasenya nova funciona de moment, però no s'ha pogut desar, de manera que Correu la tornarà a demanar.</translation>
         </message>
     </context>
     <context>
@@ -3419,6 +3486,10 @@ Mou un compte amunt o avall: Alt+Amunt, Alt+Avall</translation>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>Comprova si hi ha correu nou i envia el que s'espera a la Safata de sortida</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Configuració del servidor</translation>
         </message>
     </context>
     <context>
@@ -5184,6 +5255,53 @@ s'ha llegit el %4.</translation>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>Cap</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>Correu entrant (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>Servidor</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>Port</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>Nom d'usuari</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Contrasenya</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>Correu sortint (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>Aquest servidor demana iniciar la sessió, amb la mateixa contrasenya</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>Nom d'usuari per al correu sortint</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>Sense SSL/TLS ni STARTTLS, la contrasenya i el correu viatgen per la xarxa sense protecció.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>Sense canvis</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5408,6 +5526,10 @@ s'ha llegit el %4.</translation>
         <message>
             <source>Separate addresses with commas</source>
             <translation>Separa les adreces amb comes</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Configuració del servidor</translation>
         </message>
     </context>
     <context>
@@ -5866,6 +5988,10 @@ s'ha llegit el %4.</translation>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>Mostra Prioritari i Altres a la safata d'entrada</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>servidor port contrasenya imap smtp</translation>
         </message>
     </context>
     <context>

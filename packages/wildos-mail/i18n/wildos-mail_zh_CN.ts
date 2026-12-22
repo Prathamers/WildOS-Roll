@@ -148,34 +148,6 @@
             <translation>请输入你的电子邮件提供商提供的设置。我们会填入能找到的内容。</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>接收邮件 (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>服务器</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>端口</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>无</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>发送邮件 (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>用户名</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>如果没有 SSL/TLS 或 STARTTLS，你的密码和邮件会在网络上不受保护地传输。</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>你之后可以在“设置”中更改这些内容。</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>你会在安全窗口中提供商自己的页面上登录，因此 Wild OS 永远不会看到你的密码。你可以随时撤销访问权限。</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>使用 %1</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>服务器设置</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>使用 %1</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>正在检查</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>保存</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>仍然保存</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>重新登录</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>关闭</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 在其提供商自己的页面上登录，因此无法在此处更改这些设置。</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2524,28 +2539,12 @@
             <translation>“邮件”无法启动连接。请关闭“邮件”后重新打开。</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>接收邮件服务器没有响应。请检查服务器名称和端口，并确认这台电脑已联网。</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>你的电子邮件提供商不接受该密码。</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>无法连接到接收邮件服务器。%1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>请检查服务器名称、端口和安全设置。</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>发送邮件服务器没有响应。请检查服务器名称和端口，并确认这台电脑已联网。</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>发送邮件服务器不接受该密码。</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2806,6 +2805,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>发件箱中有一封邮件多次尝试后仍无法发送。请打开发件箱进行检查。%1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>没有名为 %1 的服务器。请检查拼写。</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>找不到 %1 的地址。请确认这台电脑已联网。</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1 拒绝了端口 %2 上的连接。请检查端口。</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1 在端口 %2 上没有响应。请检查端口，并确认你的网络或 VPN 没有阻止它。</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>无法通过端口 %2 连接到 %1。请确认这台电脑已联网。</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>%1 的安全证书目前不在有效期内，因此“邮件”没有连接。请确认这台电脑的日期和时间正确。</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>%1 的安全证书属于另一个服务器名称，因此“邮件”没有连接。请检查服务器名称。</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>这台电脑不信任 %1 的安全证书，因此“邮件”没有连接。</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>“邮件”无法通过端口 %2 与 %1 建立安全连接。请检查端口和安全设置。</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1 在端口 %2 上不提供 STARTTLS。请选择 SSL/TLS 或其他端口。</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1 接受了端口 %2 上的连接，但没有发送任何内容。请检查端口和安全设置。</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 是 POP3 服务器。“邮件”使用 IMAP，因此需要你的电子邮件提供商的 IMAP 服务器。</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>端口 %2 上的 %1 不是发送邮件服务器 (SMTP)。请检查服务器名称和端口。</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>端口 %2 上的 %1 不是接收邮件服务器 (IMAP)。请检查服务器名称和端口。</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1 关闭了端口 %2 上的连接。请稍后重试。</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 未接受用户名或密码。</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>新密码目前可用，但无法保存，因此“邮件”会再次询问。</translation>
         </message>
     </context>
     <context>
@@ -3415,6 +3482,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>检查新邮件并发送发件箱中等待的内容</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>服务器设置</translation>
         </message>
     </context>
     <context>
@@ -5176,6 +5247,53 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>无</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>接收邮件 (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>服务器</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>端口</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>用户名</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>密码</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>发送邮件 (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>此服务器需要使用相同的密码登录</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>发送邮件的用户名</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>如果没有 SSL/TLS 或 STARTTLS，你的密码和邮件会在网络上不受保护地传输。</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>保持不变</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5400,6 +5518,10 @@ was read on %4.</source>
         <message>
             <source>Separate addresses with commas</source>
             <translation>用逗号分隔多个地址</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>服务器设置</translation>
         </message>
     </context>
     <context>
@@ -5858,6 +5980,10 @@ was read on %4.</source>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>在收件箱中显示“重点”和“其他”</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>服务器 端口 密码 imap smtp</translation>
         </message>
     </context>
     <context>

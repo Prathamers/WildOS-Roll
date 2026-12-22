@@ -148,34 +148,6 @@
             <translation>Anna sähköpostipalveluntarjoajasi asetukset. Täytämme sen, minkä löydämme.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>Saapuva posti (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>Palvelin</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>Portti</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>Ei mitään</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>Lähtevä posti (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>Käyttäjätunnus</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>Ilman SSL/TLS:ää tai STARTTLS:ää salasanasi ja sähköpostisi kulkevat verkossa suojaamattomina.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>Voit muuttaa näitä myöhemmin Asetuksissa.</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>Kirjaudut palveluntarjoajasi omalla sivulla suojatussa ikkunassa, joten Wild OS ei koskaan näe salasanaasi. Voit poistaa käyttöoikeuden milloin tahansa.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Käytä palvelinta %1</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>Palvelinasetukset</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Käytä palvelinta %1</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Tarkistetaan</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Tallenna</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>Tallenna silti</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>Kirjaudu sisään uudelleen</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sulje</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Peruuta</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 kirjautuu palveluntarjoajan omalla sivulla, joten näitä asetuksia ei voi muuttaa täällä.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2528,28 +2543,12 @@
             <translation>Sähköposti ei voinut aloittaa yhteyttä. Sulje Sähköposti ja avaa se uudelleen.</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Saapuvan postin palvelin ei vastannut. Tarkista palvelimen nimi ja portti sekä että tämä tietokone on verkossa.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>Sähköpostipalveluntarjoajasi ei hyväksynyt tätä salasanaa.</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>Saapuvan postin palvelimeen ei saatu yhteyttä. %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>Tarkista palvelimen nimi, portti ja suojausasetus.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Lähtevän postin palvelin ei vastannut. Tarkista palvelimen nimi ja portti sekä että tämä tietokone on verkossa.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>Lähtevän postin palvelin ei hyväksynyt tätä salasanaa.</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2810,6 +2809,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>Lähtevät-kansion viestiä ei voitu lähettää usean yrityksen jälkeen. Tarkista se avaamalla Lähtevät. %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>Palvelinta nimeltä %1 ei ole. Tarkista kirjoitusasu.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>Palvelimen %1 osoitetta ei löytynyt. Tarkista, että tämä tietokone on verkossa.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1 hylkäsi yhteyden portissa %2. Tarkista portti.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1 ei vastannut portissa %2. Tarkista portti ja ettei verkkosi tai VPN estä sitä.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>Palvelimeen %1 ei saatu yhteyttä portissa %2. Tarkista, että tämä tietokone on verkossa.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>Palvelimen %1 suojausvarmenne ei ole voimassa, joten Sähköposti ei muodostanut yhteyttä. Tarkista, että tämän tietokoneen päivämäärä ja aika ovat oikein.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>Palvelimen %1 suojausvarmenne on eri palvelinnimelle, joten Sähköposti ei muodostanut yhteyttä. Tarkista palvelimen nimi.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>Tämä tietokone ei luota palvelimen %1 suojausvarmenteeseen, joten Sähköposti ei muodostanut yhteyttä.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>Sähköposti ei voinut muodostaa suojattua yhteyttä palvelimeen %1 portissa %2. Tarkista portti ja suojausasetus.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1 ei tarjoa STARTTLS-suojausta portissa %2. Valitse SSL/TLS tai toinen portti.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1 hyväksyi yhteyden portissa %2, mutta ei lähettänyt mitään. Tarkista portti ja suojausasetus.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 on POP3-palvelin. Sähköposti käyttää IMAPia, joten se tarvitsee sähköpostipalvelusi IMAP-palvelimen.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>%1 portissa %2 ei ole lähtevän postin palvelin (SMTP). Tarkista palvelimen nimi ja portti.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>%1 portissa %2 ei ole saapuvan postin palvelin (IMAP). Tarkista palvelimen nimi ja portti.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1 sulki yhteyden portissa %2. Yritä hetken kuluttua uudelleen.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 ei hyväksynyt käyttäjätunnusta tai salasanaa.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>Uusi salasana toimii toistaiseksi, mutta sitä ei voitu tallentaa, joten Sähköposti kysyy sitä uudelleen.</translation>
         </message>
     </context>
     <context>
@@ -3419,6 +3486,10 @@ Siirrä tiliä ylös tai alas: Alt+Ylös, Alt+Alas</translation>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>Tarkista uusi sähköposti ja lähetä Lähtevissä odottavat viestit</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Palvelinasetukset</translation>
         </message>
     </context>
     <context>
@@ -5184,6 +5255,53 @@ on luettu %4.</translation>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>Ei mitään</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>Saapuva posti (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>Palvelin</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>Portti</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>Käyttäjätunnus</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Salasana</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>Lähtevä posti (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>Tämä palvelin vaatii kirjautumisen samalla salasanalla</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>Lähtevän postin käyttäjätunnus</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>Ilman SSL/TLS:ää tai STARTTLS:ää salasanasi ja sähköpostisi kulkevat verkossa suojaamattomina.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>Ei muutettu</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5408,6 +5526,10 @@ on luettu %4.</translation>
         <message>
             <source>Separate addresses with commas</source>
             <translation>Erota osoitteet pilkuilla</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Palvelinasetukset</translation>
         </message>
     </context>
     <context>
@@ -5866,6 +5988,10 @@ on luettu %4.</translation>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>Näytä Kohdennettu ja Muut Saapuneet-kansiossa</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>palvelin portti salasana imap smtp</translation>
         </message>
     </context>
     <context>

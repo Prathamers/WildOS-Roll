@@ -148,34 +148,6 @@
             <translation>Angiv indstillingerne fra din mailudbyder. Vi udfylder det, vi kan finde.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>Indgående mail (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>Server</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>Port</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>Ingen</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>Udgående mail (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>Brugernavn</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>Uden SSL/TLS eller STARTTLS krydser din adgangskode og mail netværket ubeskyttet.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>Du kan ændre alt dette senere i Indstillinger.</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>Du logger på via din udbyders egen side i et sikkert vindue, så Wild OS ser aldrig din adgangskode. Du kan til enhver tid fjerne adgangen.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Brug %1</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>Serverindstillinger</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Brug %1</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Kontrollerer</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Gem</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>Gem alligevel</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>Log på igen</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Luk</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuller</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 logger på via udbyderens egen side, så disse indstillinger kan ikke ændres her.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2528,28 +2543,12 @@
             <translation>Mail kunne ikke starte en forbindelse. Luk Mail, og åbn det igen.</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Serveren til indgående mail svarede ikke. Tjek servernavnet og porten, og at denne pc er online.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>Din mailudbyder accepterede ikke den adgangskode.</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>Serveren til indgående mail kunne ikke kontaktes. %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>Tjek servernavnet, porten og sikkerhedsindstillingen.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Serveren til udgående mail svarede ikke. Tjek servernavnet og porten, og at denne pc er online.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>Serveren til udgående mail accepterede ikke den adgangskode.</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2810,6 +2809,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>En meddelelse i Udbakke kunne ikke sendes efter flere forsøg. Åbn Udbakke for at kontrollere den. %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>Der findes ingen server, der hedder %1. Tjek stavningen.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>%1 kunne ikke slås op. Tjek, at denne pc er online.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1 afviste forbindelsen på port %2. Tjek porten.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1 svarede ikke på port %2. Tjek porten, og at dit netværk eller din VPN ikke blokerer den.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>Der var ingen vej til %1 på port %2. Tjek, at denne pc er online.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>Sikkerhedscertifikatet for %1 er ikke gyldigt på denne dato, så Mail oprettede ikke forbindelse. Tjek, at denne pc's dato og klokkeslæt er rigtige.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>Sikkerhedscertifikatet for %1 gælder et andet servernavn, så Mail oprettede ikke forbindelse. Tjek servernavnet.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>Denne pc har ikke tillid til sikkerhedscertifikatet for %1, så Mail oprettede ikke forbindelse.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>Mail kunne ikke oprette en sikker forbindelse til %1 på port %2. Tjek porten og sikkerhedsindstillingen.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1 tilbyder ikke STARTTLS på port %2. Vælg SSL/TLS eller en anden port.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1 tog imod forbindelsen på port %2, men sagde ingenting. Tjek porten og sikkerhedsindstillingen.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 er en POP3-server. Mail bruger IMAP, så den skal i stedet bruge din mailudbyders IMAP-server.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>%1 på port %2 er ikke en server til udgående mail (SMTP). Tjek servernavnet og porten.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>%1 på port %2 er ikke en server til indgående mail (IMAP). Tjek servernavnet og porten.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1 lukkede forbindelsen på port %2. Prøv igen om lidt.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 accepterede ikke brugernavnet eller adgangskoden.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>Den nye adgangskode virker indtil videre, men kunne ikke gemmes, så Mail beder om den igen.</translation>
         </message>
     </context>
     <context>
@@ -3419,6 +3486,10 @@ Flyt en konto op eller ned: Alt+Op, Alt+Ned</translation>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>Søg efter ny mail, og send det, der venter i Udbakke</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Serverindstillinger</translation>
         </message>
     </context>
     <context>
@@ -5184,6 +5255,53 @@ blev læst %4.</translation>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>Ingen</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>Indgående mail (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>Server</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>Port</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>Brugernavn</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Adgangskode</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>Udgående mail (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>Denne server kræver, at du logger på med samme adgangskode</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>Brugernavn til udgående mail</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>Uden SSL/TLS eller STARTTLS krydser din adgangskode og mail netværket ubeskyttet.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>Uændret</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5408,6 +5526,10 @@ blev læst %4.</translation>
         <message>
             <source>Separate addresses with commas</source>
             <translation>Adskil adresser med kommaer</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Serverindstillinger</translation>
         </message>
     </context>
     <context>
@@ -5866,6 +5988,10 @@ blev læst %4.</translation>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>Vis Prioriteret og Andre i Indbakken</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>server port adgangskode imap smtp</translation>
         </message>
     </context>
     <context>

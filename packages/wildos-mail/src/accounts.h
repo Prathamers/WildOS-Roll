@@ -31,6 +31,14 @@ struct Account {
     int smtpPort = 465;
     QString smtpSecurity = QStringLiteral("ssl");
     QString user;
+    // The outgoing server's own name for the person; empty when it is the
+    // same as `user`, as nearly everywhere.
+    QString smtpUser;
+    // Off for a server that sends without a sign-in (a company's relay).
+    bool smtpSignIn = true;
+    // How the outgoing server takes the password: PLAIN, or LOGIN on the few
+    // that know nothing else. Found when the account is checked.
+    QString smtpMechanism = QStringLiteral("PLAIN");
     // "password" (an ordinary or app password), "google" or "microsoft"
     // (Sign in with Google or Microsoft: the stored secret is the refresh
     // token).

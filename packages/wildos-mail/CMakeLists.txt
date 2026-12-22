@@ -21,7 +21,16 @@ pkg_check_modules(GIO REQUIRED IMPORTED_TARGET gio-2.0)
 
 qt_standard_project_setup(REQUIRES 6.8)
 
-qt_add_executable(wildos-mail src/main.cpp)
+# tests/accounts/run.sh builds the same program around a QML test runner in
+# place of main.cpp, so its tests drive the real engine and pages.
+option(WILDOS_MAIL_ACCOUNT_TESTS "Build Mail as its own account tests" OFF)
+if(WILDOS_MAIL_ACCOUNT_TESTS)
+    find_package(Qt6 REQUIRED COMPONENTS QuickTest)
+    qt_add_executable(wildos-mail tests/accounts/main.cpp)
+    target_link_libraries(wildos-mail PRIVATE Qt6::QuickTest)
+else()
+    qt_add_executable(wildos-mail src/main.cpp)
+endif()
 target_compile_definitions(wildos-mail PRIVATE WILDOS_MAIL_VERSION="${PROJECT_VERSION}" QT_NO_KEYWORDS)
 
 file(GLOB QML_SOURCES RELATIVE ${CMAKE_CURRENT_SOURCE_DIR} qml/*.qml qml/*.js)
@@ -48,6 +57,8 @@ qt_add_qml_module(wildos-mail
         src/printdialog.cpp src/printdialog.h
         src/composer.cpp src/composer.h
         src/autoconfig.cpp src/autoconfig.h
+        src/mailaddress.cpp src/mailaddress.h
+        src/connectioncheck.cpp src/connectioncheck.h
         src/notifier.cpp src/notifier.h
         src/formatter.cpp src/formatter.h
         src/spellcheck.cpp src/spellcheck.h

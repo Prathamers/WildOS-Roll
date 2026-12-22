@@ -148,34 +148,6 @@
             <translation>మీ ఇమెయిల్ ప్రొవైడర్ నుండి సెట్టింగ్‌లను నమోదు చేయండి. మేము కనుగొనగలిగినవి నింపుతాము.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>ఇన్‌కమింగ్ మెయిల్ (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>సర్వర్</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>పోర్ట్</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>ఏదీ కాదు</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>అవుట్‌గోయింగ్ మెయిల్ (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>వినియోగదారు పేరు</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>SSL/TLS లేదా STARTTLS లేకుండా మీ పాస్‌వర్డ్ మరియు మెయిల్ రక్షణ లేకుండా నెట్‌వర్క్ గుండా వెళ్తాయి.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>వీటిలో దేన్నైనా మీరు తర్వాత సెట్టింగ్‌లలో మార్చవచ్చు.</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>మీరు సురక్షిత విండోలో మీ ప్రొవైడర్ సొంత పేజీలో సైన్ ఇన్ చేస్తారు, కాబట్టి Wild OS మీ పాస్‌వర్డ్‌ను ఎప్పుడూ చూడదు. మీరు ఎప్పుడైనా యాక్సెస్‌ను తీసివేయవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 ఉపయోగించండి</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>సర్వర్ సెట్టింగ్‌లు</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 ఉపయోగించండి</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>తనిఖీ చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>సేవ్ చేయి</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>అయినా సేవ్ చేయండి</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>మళ్లీ సైన్ ఇన్ చేయి</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>మూసివేయి</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>రద్దు చేయి</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 తన ప్రొవైడర్ పేజీలోనే సైన్ ఇన్ చేస్తుంది, కాబట్టి ఈ సెట్టింగ్‌లను ఇక్కడ మార్చలేరు.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2528,28 +2543,12 @@
             <translation>మెయిల్ కనెక్షన్‌ను ప్రారంభించలేకపోయింది. మెయిల్‌ను మూసివేసి మళ్లీ తెరవండి.</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>ఇన్‌కమింగ్ మెయిల్ సర్వర్ స్పందించలేదు. సర్వర్ పేరు మరియు పోర్ట్‌ను, మరియు ఈ PC ఆన్‌లైన్‌లో ఉందో లేదో తనిఖీ చేయండి.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>మీ ఇమెయిల్ ప్రొవైడర్ ఆ పాస్‌వర్డ్‌ను అంగీకరించలేదు.</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>ఇన్‌కమింగ్ మెయిల్ సర్వర్‌ను చేరుకోవడం సాధ్యం కాలేదు. %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>సర్వర్ పేరు, పోర్ట్ మరియు భద్రతా సెట్టింగ్‌ను తనిఖీ చేయండి.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>అవుట్‌గోయింగ్ మెయిల్ సర్వర్ స్పందించలేదు. సర్వర్ పేరు మరియు పోర్ట్‌ను, మరియు ఈ PC ఆన్‌లైన్‌లో ఉందో లేదో తనిఖీ చేయండి.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>అవుట్‌గోయింగ్ మెయిల్ సర్వర్ ఆ పాస్‌వర్డ్‌ను అంగీకరించలేదు.</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2810,6 +2809,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>అవుట్‌బాక్స్‌లోని ఒక సందేశం చాలాసార్లు ప్రయత్నించినా పంపబడలేదు. తనిఖీ చేయడానికి అవుట్‌బాక్స్‌ను తెరవండి. %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>%1 అనే సర్వర్ లేదు. స్పెల్లింగ్‌ను తనిఖీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>%1 చిరునామా కనుగొనబడలేదు. ఈ PC ఆన్‌లైన్‌లో ఉందో లేదో తనిఖీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1 పోర్ట్ %2లో కనెక్షన్‌ను తిరస్కరించింది. పోర్ట్‌ను తనిఖీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1 పోర్ట్ %2లో స్పందించలేదు. పోర్ట్‌ను, మీ నెట్‌వర్క్ లేదా VPN దాన్ని నిరోధించడం లేదని తనిఖీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>పోర్ట్ %2లో %1ని చేరుకోలేకపోయాం. ఈ PC ఆన్‌లైన్‌లో ఉందో లేదో తనిఖీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>%1 భద్రతా సర్టిఫికెట్ ప్రస్తుతం చెల్లదు, కాబట్టి మెయిల్ కనెక్ట్ కాలేదు. ఈ PC తేదీ, సమయం సరిగ్గా ఉన్నాయో లేదో తనిఖీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>%1 భద్రతా సర్టిఫికెట్ వేరే సర్వర్ పేరుకు చెందినది, కాబట్టి మెయిల్ కనెక్ట్ కాలేదు. సర్వర్ పేరును తనిఖీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>ఈ PC %1 భద్రతా సర్టిఫికెట్‌ను విశ్వసించదు, కాబట్టి మెయిల్ కనెక్ట్ కాలేదు.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>మెయిల్ పోర్ట్ %2లో %1కి సురక్షిత కనెక్షన్ చేయలేకపోయింది. పోర్ట్ మరియు భద్రతా సెట్టింగ్‌ను తనిఖీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1 పోర్ట్ %2లో STARTTLS అందించదు. SSL/TLS లేదా మరో పోర్ట్ ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1 పోర్ట్ %2లో కనెక్షన్‌ను అంగీకరించింది కానీ ఏమీ పంపలేదు. పోర్ట్ మరియు భద్రతా సెట్టింగ్‌ను తనిఖీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 ఒక POP3 సర్వర్. మెయిల్ IMAPతో పనిచేస్తుంది, కాబట్టి దీనికి మీ ఇమెయిల్ ప్రొవైడర్ IMAP సర్వర్ అవసరం.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>పోర్ట్ %2లోని %1 అవుట్‌గోయింగ్ మెయిల్ సర్వర్ (SMTP) కాదు. సర్వర్ పేరు మరియు పోర్ట్‌ను తనిఖీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>పోర్ట్ %2లోని %1 ఇన్‌కమింగ్ మెయిల్ సర్వర్ (IMAP) కాదు. సర్వర్ పేరు మరియు పోర్ట్‌ను తనిఖీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1 పోర్ట్ %2లో కనెక్షన్‌ను మూసివేసింది. కాసేపట్లో మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 వినియోగదారు పేరును లేదా పాస్‌వర్డ్‌ను అంగీకరించలేదు.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>కొత్త పాస్‌వర్డ్ ప్రస్తుతానికి పనిచేస్తుంది కానీ సేవ్ కాలేదు, కాబట్టి మెయిల్ దాన్ని మళ్లీ అడుగుతుంది.</translation>
         </message>
     </context>
     <context>
@@ -3419,6 +3486,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>కొత్త మెయిల్ కోసం తనిఖీ చేసి, అవుట్‌బాక్స్‌లో వేచి ఉన్నవాటిని పంపు</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>సర్వర్ సెట్టింగ్‌లు</translation>
         </message>
     </context>
     <context>
@@ -5184,6 +5255,53 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>ఏదీ కాదు</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>ఇన్‌కమింగ్ మెయిల్ (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>సర్వర్</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>పోర్ట్</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>వినియోగదారు పేరు</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>పాస్‌వర్డ్</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>అవుట్‌గోయింగ్ మెయిల్ (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>ఈ సర్వర్‌కు అదే పాస్‌వర్డ్‌తో సైన్ ఇన్ అవసరం</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>అవుట్‌గోయింగ్ మెయిల్ కోసం వినియోగదారు పేరు</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>SSL/TLS లేదా STARTTLS లేకుండా మీ పాస్‌వర్డ్ మరియు మెయిల్ రక్షణ లేకుండా నెట్‌వర్క్ గుండా వెళ్తాయి.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>మార్పు లేదు</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5408,6 +5526,10 @@ was read on %4.</source>
         <message>
             <source>Separate addresses with commas</source>
             <translation>చిరునామాలను కామాలతో వేరు చేయండి</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>సర్వర్ సెట్టింగ్‌లు</translation>
         </message>
     </context>
     <context>
@@ -5866,6 +5988,10 @@ was read on %4.</source>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>ఇన్‌బాక్స్‌లో ఫోకస్డ్ మరియు ఇతర చూపించు</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>సర్వర్ పోర్ట్ పాస్‌వర్డ్ imap smtp</translation>
         </message>
     </context>
     <context>

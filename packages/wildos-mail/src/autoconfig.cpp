@@ -192,17 +192,21 @@ void AutoConfig::lookup(const QString &email)
            email);
 }
 
-void AutoConfig::tryUrl(const QStringList &urls, const QString &email)
+void AutoConfig::tryUrl(const QStringList &urls, const QString &email, const QString &mx)
 {
     if (urls.isEmpty()) {
-        tryMx(email);
+        if (mx.isEmpty()) {
+            tryMx(email);
+        } else {
+            guess(email);
+        }
         return;
     }
     const int generation = m_generation;
     QNetworkRequest request{QUrl(urls.first())};
     request.setTransferTimeout(6000);
     QNetworkReply *reply = m_network->get(request);
-    connect(reply, &QNetworkReply::finished, this, [this, reply, urls, email, generation]() {
+    connect(reply, &QNetworkReply::finished, this, [this, reply, urls, email, mx, generation]() {
         reply->deleteLater();
         if (generation != m_generation) {
             return;
@@ -216,12 +220,14 @@ void AutoConfig::tryUrl(const QStringList &urls, const QString &email)
             finish(s, false);
             return;
         }
-        tryUrl(urls.mid(1), email);
+        tryUrl(urls.mid(1), email, mx);
     });
 }
 
 // Mail for many company and custom domains is run by Google or Microsoft;
-// the domain's mail server record says which.
+// the domain's mail server record says which. Other hosts' customers are
+// found by the mail server's own domain: a domain at Strato has its mail at
+// smtpin.rzone.de, and the database lists rzone.de as Strato.
 void AutoConfig::tryMx(const QString &email)
 {
     const int generation = m_generation;
@@ -249,14 +255,32 @@ void AutoConfig::tryMx(const QString &email)
             finish({{QStringLiteral("provider"), QStringLiteral("proton")}, {QStringLiteral("email"), email}}, false);
             return;
         }
-        const QString domain = domainOf(email);
-        QVariantMap s = settings(QStringLiteral("other"), QStringLiteral("imap.") + domain, 993, QStringLiteral("ssl"), QStringLiteral("smtp.") + domain, 465,
-                                 QStringLiteral("ssl"));
-        s.insert(QStringLiteral("email"), email);
-        s.insert(QStringLiteral("user"), email);
-        finish(s, true);
+        const QStringList parts = mx.split(QLatin1Char('.'), Qt::SkipEmptyParts);
+        QStringList urls;
+        const int most = qMax(2, int(parts.size()) - 1);
+        for (int keep = most; keep >= 2 && keep >= most - 1; --keep) {
+            const QString host = parts.mid(qMax(0, int(parts.size()) - keep)).join(QLatin1Char('.'));
+            if (host != domainOf(email)) {
+                urls << QStringLiteral("https://autoconfig.thunderbird.net/v1.1/%1").arg(host);
+            }
+        }
+        if (urls.isEmpty()) {
+            guess(email);
+        } else {
+            tryUrl(urls, email, mx);
+        }
     });
     dns->lookup();
+}
+
+void AutoConfig::guess(const QString &email)
+{
+    const QString domain = domainOf(email);
+    QVariantMap s = settings(QStringLiteral("other"), QStringLiteral("imap.") + domain, 993, QStringLiteral("ssl"), QStringLiteral("smtp.") + domain, 465,
+                             QStringLiteral("ssl"));
+    s.insert(QStringLiteral("email"), email);
+    s.insert(QStringLiteral("user"), email);
+    finish(s, true);
 }
 
 void AutoConfig::finish(const QVariantMap &settings, bool guessed)

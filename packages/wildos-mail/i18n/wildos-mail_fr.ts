@@ -148,34 +148,6 @@
             <translation>Saisissez les paramètres fournis par votre fournisseur de messagerie. Nous remplissons ce que nous trouvons.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>Courrier entrant (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>Serveur</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>Port</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>Aucune</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>Courrier sortant (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>Nom d'utilisateur</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>Sans SSL/TLS ni STARTTLS, votre mot de passe et vos messages traversent le réseau sans protection.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>Vous pourrez modifier tout cela plus tard dans Paramètres.</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>Vous vous connectez sur la page de votre fournisseur, dans une fenêtre sécurisée : Wild OS ne voit donc jamais votre mot de passe. Vous pouvez retirer l'accès à tout moment.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Utiliser %1</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>Paramètres du serveur</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Utiliser %1</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Vérification</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Enregistrer</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>Enregistrer quand même</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>Se reconnecter</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Fermer</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuler</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 se connecte sur la page de son fournisseur, ces paramètres ne peuvent donc pas être modifiés ici.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2456,22 +2471,6 @@
             <translation>(Sans objet)</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Le serveur de courrier entrant n'a pas répondu. Vérifiez le nom du serveur et le port, et que ce PC est connecté.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>Votre fournisseur de messagerie n'a pas accepté ce mot de passe.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Le serveur de courrier sortant n'a pas répondu. Vérifiez le nom du serveur et le port, et que ce PC est connecté.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>Le serveur de courrier sortant n'a pas accepté ce mot de passe.</translation>
-        </message>
-        <message>
             <source>Personal</source>
             <translation>Personnel</translation>
         </message>
@@ -2810,6 +2809,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>Un message de la Boîte d'envoi n'a pas pu être envoyé après plusieurs tentatives. Ouvrez la Boîte d'envoi pour le vérifier. %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>Aucun serveur ne s'appelle %1. Vérifiez l'orthographe.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>Impossible de trouver l'adresse de %1. Vérifiez que ce PC est connecté.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1 a refusé la connexion sur le port %2. Vérifiez le port.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1 n'a pas répondu sur le port %2. Vérifiez le port, et que votre réseau ou votre VPN ne le bloque pas.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>Impossible d'atteindre %1 sur le port %2. Vérifiez que ce PC est connecté.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>Le certificat de sécurité de %1 n'est pas valide à cette date, Courrier ne s'est donc pas connecté. Vérifiez que la date et l'heure de ce PC sont exactes.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>Le certificat de sécurité de %1 correspond à un autre nom de serveur, Courrier ne s'est donc pas connecté. Vérifiez le nom du serveur.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>Ce PC ne fait pas confiance au certificat de sécurité de %1, Courrier ne s'est donc pas connecté.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>Courrier n'a pas pu établir de connexion sécurisée avec %1 sur le port %2. Vérifiez le port et le paramètre de sécurité.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1 ne propose pas STARTTLS sur le port %2. Choisissez SSL/TLS ou un autre port.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1 a accepté la connexion sur le port %2 mais n'a rien envoyé. Vérifiez le port et le paramètre de sécurité.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 est un serveur POP3. Courrier fonctionne avec IMAP, il lui faut donc le serveur IMAP de votre fournisseur de messagerie.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>%1 sur le port %2 n'est pas un serveur de courrier sortant (SMTP). Vérifiez le nom du serveur et le port.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>%1 sur le port %2 n'est pas un serveur de courrier entrant (IMAP). Vérifiez le nom du serveur et le port.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1 a fermé la connexion sur le port %2. Réessayez dans un instant.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 n'a pas accepté le nom d'utilisateur ou le mot de passe.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>Le nouveau mot de passe fonctionne pour l'instant mais n'a pas pu être enregistré, Courrier le redemandera donc.</translation>
         </message>
     </context>
     <context>
@@ -3419,6 +3486,10 @@ Monter ou descendre un compte : Alt+Haut, Alt+Bas</translation>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>Rechercher de nouveaux messages et envoyer ce qui attend dans la boîte d'envoi</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Paramètres du serveur</translation>
         </message>
     </context>
     <context>
@@ -5184,6 +5255,53 @@ a été lu le %4.</translation>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>Aucune</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>Courrier entrant (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>Serveur</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>Port</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>Nom d'utilisateur</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Mot de passe</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>Courrier sortant (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>Ce serveur demande une connexion, avec le même mot de passe</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>Nom d'utilisateur pour le courrier sortant</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>Sans SSL/TLS ni STARTTLS, votre mot de passe et vos messages traversent le réseau sans protection.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>Inchangé</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5408,6 +5526,10 @@ a été lu le %4.</translation>
         <message>
             <source>Separate addresses with commas</source>
             <translation>Séparez les adresses par des virgules</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Paramètres du serveur</translation>
         </message>
     </context>
     <context>
@@ -5866,6 +5988,10 @@ a été lu le %4.</translation>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>Afficher Prioritaire et Autre dans la Boîte de réception</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>serveur port mot de passe imap smtp</translation>
         </message>
     </context>
     <context>

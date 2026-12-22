@@ -44,7 +44,9 @@
 #include <algorithm>
 
 #include "camelsession.h"
+#include "connectioncheck.h"
 #include "focused.h"
+#include "mailaddress.h"
 #include "searchindex.h"
 #include "workoffline.h"
 
@@ -332,6 +334,28 @@ QString MailEngine::plainError(const GError *error, const QString &otherwise)
         return tr("Couldn't reach your email provider. Check that this PC is online.");
     }
     return otherwise;
+}
+
+namespace
+{
+ConnectionCheck::Server incomingOf(const Account &account)
+{
+    return {account.imapHost, account.imapPort, account.imapSecurity, false};
+}
+
+ConnectionCheck::Server outgoingOf(const Account &account)
+{
+    return {account.smtpHost, account.smtpPort, account.smtpSecurity, true};
+}
+
+// What went wrong with a server, naming it and its port where trying it
+// again shows why. For a worker thread.
+QString serverError(const ConnectionCheck::Server &server, const GError *error, const QString &otherwise)
+{
+    const QString plain = MailEngine::plainError(error, otherwise);
+    const QString why = ConnectionCheck::describe(ConnectionCheck::probe(server), server);
+    return why.isEmpty() ? plain : why;
+}
 }
 
 MailEngine *MailEngine::instance()
@@ -691,9 +715,35 @@ int keepValue(int days)
 }
 }
 
+namespace
+{
+GSocketConnectable *newConnectable(CamelNetworkService *service)
+{
+    CamelSettings *settings = camel_service_ref_settings(CAMEL_SERVICE(service));
+    gchar *host = camel_network_settings_dup_host_ensure_ascii(CAMEL_NETWORK_SETTINGS(settings));
+    const guint16 port = camel_network_settings_get_port(CAMEL_NETWORK_SETTINGS(settings));
+    g_object_unref(settings);
+    GSocketConnectable *address = host && *host ? mailAddressNew(QString::fromUtf8(host), port) : nullptr;
+    g_free(host);
+    return address;
+}
+
+// Has Camel connect to the address that answers (mailaddress.h). In place of
+// the function rather than with camel_network_service_set_connectable, which
+// Camel undoes at every disconnect.
+void useMailAddress(CamelService *service)
+{
+    auto *iface = CAMEL_NETWORK_SERVICE_GET_INTERFACE(service);
+    if (iface->new_connectable != newConnectable) {
+        iface->new_connectable = newConnectable;
+    }
+}
+}
+
 void MailEngine::configure(CamelService *store, CamelService *smtp, const Account &account) const
 {
     if (store) {
+        useMailAddress(store);
         CamelSettings *settings = camel_service_ref_settings(store);
         g_object_set(settings,
                      "host", account.imapHost.toUtf8().constData(),
@@ -712,13 +762,15 @@ void MailEngine::configure(CamelService *store, CamelService *smtp, const Accoun
         g_object_unref(settings);
     }
     if (smtp) {
+        useMailAddress(smtp);
+        const QByteArray mechanism = account.smtpMechanism.toLatin1();
         CamelSettings *settings = camel_service_ref_settings(smtp);
         g_object_set(settings,
                      "host", account.smtpHost.toUtf8().constData(),
                      "port", guint(account.smtpPort),
-                     "user", account.user.toUtf8().constData(),
+                     "user", (account.smtpUser.isEmpty() ? account.user : account.smtpUser).toUtf8().constData(),
                      "security-method", securityOf(account.smtpSecurity),
-                     "auth-mechanism", account.signsInWithOAuth() ? "XOAUTH2" : "PLAIN",
+                     "auth-mechanism", account.signsInWithOAuth() ? "XOAUTH2" : account.smtpSignIn ? mechanism.constData() : nullptr,
                      nullptr);
         g_object_unref(settings);
     }
@@ -804,26 +856,44 @@ void MailEngine::connectAccount(const QString &id)
     if (!m_live.contains(id) || !m_online) {
         return;
     }
+    const Account *found = m_store.find(id);
+    if (!found || !m_live[id].store) {
+        return;
+    }
     CamelStore *store = m_live[id].store;
     g_object_ref(store);
+    const int servers = m_live[id].servers;
+    const ConnectionCheck::Server server = incomingOf(*found);
+    if (!m_live[id].connecting) {
+        QMutexLocker lock(&m_folderLock);
+        m_live[id].connecting.reset(g_cancellable_new(), g_object_unref);
+    }
+    const std::shared_ptr<GCancellable> connecting = m_live[id].connecting;
     auto problem = std::make_shared<QString>();
     auto kind = std::make_shared<QString>();
     ++m_loading;
     Q_EMIT loadingChanged();
-    run([store, problem, kind]() {
+    run([store, server, connecting, problem, kind]() {
         GError *error = nullptr;
-        camel_offline_store_set_online_sync(CAMEL_OFFLINE_STORE(store), TRUE, nullptr, nullptr);
-        if (!camel_service_connect_sync(CAMEL_SERVICE(store), nullptr, &error)) {
-            *problem = plainError(error, tr("Couldn't reach your email provider."));
+        camel_offline_store_set_online_sync(CAMEL_OFFLINE_STORE(store), TRUE, connecting.get(), nullptr);
+        if (g_cancellable_is_cancelled(connecting.get())) {
+            return;
+        }
+        if (!camel_service_connect_sync(CAMEL_SERVICE(store), connecting.get(), &error)) {
+            if (g_cancellable_is_cancelled(connecting.get())) {
+                g_clear_error(&error);
+                return;
+            }
             const bool auth = error && error->domain == CAMEL_SERVICE_ERROR && error->code == CAMEL_SERVICE_ERROR_CANT_AUTHENTICATE;
+            *problem = auth ? plainError(error, {}) : serverError(server, error, tr("Couldn't reach your email provider."));
             *kind = auth ? QStringLiteral("password") : QStringLiteral("unreachable");
             g_clear_error(&error);
         }
-    }, [this, id, store, problem, kind]() {
+    }, [this, id, store, servers, problem, kind]() {
         g_object_unref(store);
         --m_loading;
         Q_EMIT loadingChanged();
-        if (!m_live.contains(id)) {
+        if (!m_live.contains(id) || m_live[id].servers != servers) {
             return;
         }
         if (!problem->isEmpty()) {
@@ -2225,8 +2295,11 @@ void MailEngine::refreshAccount(const QString &id)
         }
         auto problem = std::make_shared<QString>();
         auto kind = std::make_shared<QString>();
+        const int servers = it->servers;
+        const Account *account = m_store.find(id);
+        const ConnectionCheck::Server server = account ? incomingOf(*account) : ConnectionCheck::Server();
         run(
-            [store, problem, kind]() {
+            [store, server, problem, kind]() {
                 // Asks for each folder's counts; Camel fetches new mail for the
                 // folders it has open.
                 GError *error = nullptr;
@@ -2237,19 +2310,19 @@ void MailEngine::refreshAccount(const QString &id)
                     camel_folder_info_free(fi);
                 }
                 if (error && !g_error_matches(error, G_IO_ERROR, G_IO_ERROR_CANCELLED)) {
-                    *problem = plainError(error, tr("Couldn't reach your email provider."));
                     const bool auth = error->domain == CAMEL_SERVICE_ERROR && error->code == CAMEL_SERVICE_ERROR_CANT_AUTHENTICATE;
+                    *problem = auth ? plainError(error, {}) : serverError(server, error, tr("Couldn't reach your email provider."));
                     *kind = auth ? QStringLiteral("password") : QStringLiteral("unreachable");
                     qCWarning(mailLog) << "refresh failed:" << error->message;
                 }
                 g_clear_error(&error);
                 g_object_unref(store);
             },
-            [this, id, problem, kind]() {
+            [this, id, servers, problem, kind]() {
                 if (--m_syncing == 0) {
                     Q_EMIT syncingChanged();
                 }
-                if (!m_live.contains(id)) {
+                if (!m_live.contains(id) || m_live[id].servers != servers) {
                     return;
                 }
                 if (problem->isEmpty()) {
@@ -3774,9 +3847,44 @@ QVariantMap MailEngine::account(const QString &id) const
     return a ? a->toMap() : QVariantMap();
 }
 
-void MailEngine::testAccount(const QVariantMap &settings, const QString &password)
+int MailEngine::testAccount(const QVariantMap &settings, const QString &password)
 {
-    Account account = Account::fromMap(settings);
+    const Account account = Account::fromMap(settings);
+    const int test = m_nextTest++;
+    m_tests.insert(test, g_cancellable_new());
+    if (!password.isEmpty() || !m_store.find(account.id)) {
+        runTest(test, account, password);
+        return test;
+    }
+    // Asked for afresh rather than taken from the session, where it can
+    // still be missing.
+    m_store.readPassword(account.id, [this, test, account](const QString &saved) {
+        if (!saved.isEmpty()) {
+            runTest(test, account, saved);
+        } else if (GCancellable *cancellable = m_tests.take(test)) {
+            g_object_unref(cancellable);
+            QMetaObject::invokeMethod(this, [this, test]() {
+                Q_EMIT accountTested(false, tr("Wild OS Mail needs your password again."), {{QStringLiteral("test"), test}});
+            }, Qt::QueuedConnection);
+        }
+    });
+    return test;
+}
+
+void MailEngine::cancelTest(int test)
+{
+    if (GCancellable *cancellable = m_tests.take(test)) {
+        g_cancellable_cancel(cancellable);
+        g_object_unref(cancellable);
+    }
+}
+
+void MailEngine::runTest(int test, const Account &account, const QString &password)
+{
+    GCancellable *cancellable = m_tests.value(test);
+    if (!cancellable) {
+        return;
+    }
     const QString testId = QStringLiteral("test-") + AccountStore::newId();
     Session::instance().setPassword(testId, password);
     Session::instance().setOAuth(testId, account.auth);
@@ -3795,86 +3903,110 @@ void MailEngine::testAccount(const QVariantMap &settings, const QString &passwor
     if (!store || !smtp) {
         g_clear_object(&store);
         g_clear_object(&smtp);
-        Q_EMIT accountTested(false, tr("Mail couldn't start a connection. Close Mail and open it again."));
+        g_object_unref(m_tests.take(test));
+        QMetaObject::invokeMethod(this, [this, test]() {
+            Q_EMIT accountTested(false, tr("Mail couldn't start a connection. Close Mail and open it again."), {{QStringLiteral("test"), test}});
+        }, Qt::QueuedConnection);
         return;
     }
     configure(store, smtp, account);
     auto message = std::make_shared<QString>();
+    auto details = std::make_shared<QVariantMap>(QVariantMap{{QStringLiteral("test"), test}});
     auto ok = std::make_shared<bool>(false);
     // A server that never answers gets 45 seconds, then the person is told,
     // rather than left watching a spinner.
-    GCancellable *cancellable = g_cancellable_new();
     g_object_ref(cancellable);
     QTimer::singleShot(45000, this, [cancellable]() {
         g_cancellable_cancel(cancellable);
         g_object_unref(cancellable);
     });
+    g_object_ref(cancellable);
     qCInfo(mailLog) << "testing account" << account.imapHost << account.imapPort << account.imapSecurity << account.smtpHost << account.smtpPort
                     << account.smtpSecurity << "sign-in" << account.auth;
-    run([store, smtp, message, ok, cancellable]() {
+    run([store, smtp, account, message, details, ok, cancellable]() {
+        using ConnectionCheck::Problem;
+        // Tried on its own first: Camel can't say what is wrong with a
+        // server, and waits forever on one that isn't IMAP.
+        const auto unusable = [&](const ConnectionCheck::Server &server) {
+            const Problem problem = ConnectionCheck::probe(server, cancellable);
+            if (problem == Problem::Pop3 && !server.outgoing) {
+                const ConnectionCheck::Server imap = ConnectionCheck::imapInstead(server, cancellable);
+                if (!imap.host.isEmpty()) {
+                    details->insert(QStringLiteral("imapHost"), imap.host);
+                    details->insert(QStringLiteral("imapPort"), imap.port);
+                    details->insert(QStringLiteral("imapSecurity"), imap.security);
+                }
+            }
+            *message = ConnectionCheck::describe(problem, server);
+            return !message->isEmpty();
+        };
+        const auto failed = [&](const ConnectionCheck::Server &server, GError *gerror) {
+            if (g_cancellable_is_cancelled(cancellable)) {
+                *message = ConnectionCheck::describe(Problem::NoAnswer, server);
+            } else if (g_error_matches(gerror, CAMEL_SERVICE_ERROR, CAMEL_SERVICE_ERROR_CANT_AUTHENTICATE)) {
+                qCWarning(mailLog) << "not signed in:" << gerror->message;
+                *message = MailEngine::tr("%1 didn't accept the username or the password.").arg(server.host);
+            } else {
+                const QString reason = plainError(gerror, MailEngine::tr("Check the server name, the port and the security setting."));
+                *message = (server.outgoing ? MailEngine::tr("The outgoing mail server couldn't be reached. %1") : MailEngine::tr("The incoming mail server couldn't be reached. %1")).arg(reason);
+            }
+            g_clear_error(&gerror);
+        };
         GError *gerror = nullptr;
+        if (unusable(incomingOf(account))) {
+            return;
+        }
         camel_offline_store_set_online_sync(CAMEL_OFFLINE_STORE(store), TRUE, cancellable, nullptr);
         qCInfo(mailLog) << "connecting to incoming server";
         if (!camel_service_connect_sync(store, cancellable, &gerror)) {
-            if (g_cancellable_is_cancelled(cancellable)) {
-                *message = MailEngine::tr("The incoming mail server didn't answer. Check the server name and port, and that this PC is online.");
-                g_clear_error(&gerror);
-                return;
-            }
-            const bool auth = gerror->domain == CAMEL_SERVICE_ERROR && gerror->code == CAMEL_SERVICE_ERROR_CANT_AUTHENTICATE;
-            *message = auth ? MailEngine::tr("Your email provider didn't accept that password.") : MailEngine::tr("The incoming mail server couldn't be reached. %1").arg(plainError(gerror, MailEngine::tr("Check the server name, the port and the security setting.")));
-            g_clear_error(&gerror);
+            failed(incomingOf(account), gerror);
             return;
         }
         qCInfo(mailLog) << "incoming server signed in";
         camel_service_disconnect_sync(store, TRUE, nullptr, nullptr);
+        if (unusable(outgoingOf(account))) {
+            return;
+        }
         // Picks a sign-in method the outgoing server offers.
         // Google and Microsoft accounts keep XOAUTH2.
-        CamelSettings *current = camel_service_ref_settings(smtp);
-        gchar *chosen = nullptr;
-        g_object_get(current, "auth-mechanism", &chosen, nullptr);
-        g_object_unref(current);
-        const bool keep = g_strcmp0(chosen, "XOAUTH2") == 0;
-        g_free(chosen);
-        GList *types = keep ? nullptr : camel_service_query_auth_types_sync(smtp, cancellable, nullptr);
         const char *mechanism = nullptr;
-        for (GList *l = types; l; l = l->next) {
-            auto *type = static_cast<CamelServiceAuthType *>(l->data);
-            if (g_strcmp0(type->authproto, "PLAIN") == 0) {
-                mechanism = "PLAIN";
-                break;
+        if (!account.signsInWithOAuth() && account.smtpSignIn) {
+            GList *types = camel_service_query_auth_types_sync(smtp, cancellable, nullptr);
+            for (GList *l = types; l; l = l->next) {
+                auto *type = static_cast<CamelServiceAuthType *>(l->data);
+                if (g_strcmp0(type->authproto, "PLAIN") == 0) {
+                    mechanism = "PLAIN";
+                    break;
+                }
+                if (g_strcmp0(type->authproto, "LOGIN") == 0) {
+                    mechanism = "LOGIN";
+                }
             }
-            if (g_strcmp0(type->authproto, "LOGIN") == 0) {
-                mechanism = "LOGIN";
-            }
+            g_list_free(types);
         }
-        g_list_free(types);
         if (mechanism) {
+            details->insert(QStringLiteral("smtpMechanism"), QString::fromLatin1(mechanism));
             CamelSettings *s = camel_service_ref_settings(smtp);
             g_object_set(s, "auth-mechanism", mechanism, nullptr);
             g_object_unref(s);
         }
-        qCInfo(mailLog) << "connecting to outgoing server with" << (mechanism ? mechanism : (keep ? "XOAUTH2" : "default"));
+        qCInfo(mailLog) << "connecting to outgoing server with" << (mechanism ? mechanism : "default");
         if (!camel_service_connect_sync(smtp, cancellable, &gerror)) {
-            if (g_cancellable_is_cancelled(cancellable)) {
-                *message = MailEngine::tr("The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.");
-                g_clear_error(&gerror);
-                return;
-            }
-            const bool auth = gerror->domain == CAMEL_SERVICE_ERROR && gerror->code == CAMEL_SERVICE_ERROR_CANT_AUTHENTICATE;
-            *message = auth ? MailEngine::tr("The outgoing mail server didn't accept that password.") : MailEngine::tr("The outgoing mail server couldn't be reached. %1").arg(plainError(gerror, MailEngine::tr("Check the server name, the port and the security setting.")));
-            g_clear_error(&gerror);
+            failed(outgoingOf(account), gerror);
             return;
         }
         camel_service_disconnect_sync(smtp, TRUE, nullptr, nullptr);
         qCInfo(mailLog) << "outgoing server signed in";
         *ok = true;
-    }, [this, session, store, smtp, testId, message, ok, cancellable]() {
+    }, [this, session, store, smtp, test, testId, message, details, ok, cancellable]() {
         g_object_unref(cancellable);
         camel_session_remove_service(session, store);
         camel_session_remove_service(session, smtp);
         Session::instance().setPassword(testId, {});
-        Q_EMIT accountTested(*ok, *message);
+        if (GCancellable *mine = m_tests.take(test)) {
+            g_object_unref(mine);
+            Q_EMIT accountTested(*ok, *message, *details);
+        }
     });
 }
 
@@ -3912,6 +4044,88 @@ void MailEngine::updateAccount(const QVariantMap &settings)
         configure(CAMEL_SERVICE(m_live[account.id].store), m_live[account.id].smtp, account);
     }
     rebuildFolderModel();
+}
+
+void MailEngine::changeServers(const QVariantMap &settings, const QString &password)
+{
+    const Account given = Account::fromMap(settings);
+    const Account *kept = m_store.find(given.id);
+    if (!kept || kept->signsInWithOAuth() || !m_live.contains(given.id)) {
+        return;
+    }
+    Account account = *kept;
+    account.imapHost = given.imapHost;
+    account.imapPort = given.imapPort;
+    account.imapSecurity = given.imapSecurity;
+    account.user = given.user;
+    account.smtpHost = given.smtpHost;
+    account.smtpPort = given.smtpPort;
+    account.smtpSecurity = given.smtpSecurity;
+    account.smtpUser = given.smtpUser;
+    account.smtpSignIn = given.smtpSignIn;
+    account.smtpMechanism = given.smtpMechanism;
+    const QString id = account.id;
+    if (!password.isEmpty()) {
+        Session::instance().setPassword(id, password);
+        m_store.writePassword(id, password, [this](bool ok) {
+            if (!ok) {
+                Q_EMIT notice(tr("The new password works for now but couldn't be saved, so Mail will ask for it again."));
+            }
+        });
+    }
+    CamelService *store = nullptr;
+    CamelService *smtp = nullptr;
+    int servers = 0;
+    {
+        QMutexLocker lock(&m_folderLock);
+        Live &live = m_live[id];
+        servers = ++live.servers;
+        live.connected = false;
+        if (live.connecting) {
+            g_cancellable_cancel(live.connecting.get());
+            live.connecting.reset();
+        }
+        store = CAMEL_SERVICE(live.store);
+        smtp = live.smtp;
+        // Before disconnecting: anything that connects from here on goes to
+        // the new server.
+        configure(store, smtp, account);
+    }
+    m_refreshFailures.remove(id);
+    m_store.update(account);
+    setProblem(id, {}, {});
+    if (store) {
+        g_object_ref(store);
+    }
+    if (smtp) {
+        g_object_ref(smtp);
+    }
+    // The connections to the old servers go first, also one still being
+    // tried, which would otherwise answer for the new one. The mail on this
+    // PC is kept under the account's id, whatever its server is called.
+    run([store, smtp]() {
+        for (CamelService *service : {store, smtp}) {
+            if (service) {
+                camel_service_disconnect_sync(service, FALSE, nullptr, nullptr);
+            }
+        }
+    }, [this, id, servers, store, smtp]() {
+        if (m_live.contains(id) && m_live[id].servers == servers) {
+            for (const QFileInfo &file : QDir(outboxDir(id)).entryInfoList({QStringLiteral("*.eml")}, QDir::Files)) {
+                // Mail the old server turned down gets its tries again.
+                m_outboxFailures.remove(file.filePath());
+            }
+            if (!Session::instance().password(id).isEmpty()) {
+                connectAccount(id);
+            }
+        }
+        if (store) {
+            g_object_unref(store);
+        }
+        if (smtp) {
+            g_object_unref(smtp);
+        }
+    });
 }
 
 void MailEngine::removeAccount(const QString &id)
@@ -5914,7 +6128,8 @@ void MailEngine::sendOutbox()
         auto failure = std::make_shared<QString>();
         auto failedFiles = std::make_shared<QStringList>();
         auto sentFiles = std::make_shared<QStringList>();
-        run([this, smtp, files = due, id, filesItself, failed, failure, failedFiles, sentFiles]() {
+        const ConnectionCheck::Server server = outgoingOf(a);
+        run([this, smtp, server, files = due, id, filesItself, failed, failure, failedFiles, sentFiles]() {
             for (const QFileInfo &file : files) {
                 // Claimed by renaming: Undo send and a second send of the
                 // Outbox both leave a claimed message alone.
@@ -5943,7 +6158,8 @@ void MailEngine::sendOutbox()
                     }
                     if (!sent) {
                         *failed = true;
-                        *failure = plainError(error, QString());
+                        const bool auth = g_error_matches(error, CAMEL_SERVICE_ERROR, CAMEL_SERVICE_ERROR_CANT_AUTHENTICATE);
+                        *failure = reached || auth ? plainError(error, QString()) : serverError(server, error, QString());
                     }
                     g_clear_error(&error);
                     g_object_unref(recipients);

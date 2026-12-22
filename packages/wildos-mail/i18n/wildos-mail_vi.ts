@@ -148,34 +148,6 @@
             <translation>Hãy nhập cài đặt từ nhà cung cấp email của bạn. Chúng tôi điền những gì tìm được.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>Thư đến (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>Máy chủ</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>Cổng</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>Không</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>Thư đi (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>Tên người dùng</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>Nếu không có SSL/TLS hoặc STARTTLS, mật khẩu và thư của bạn đi qua mạng mà không được bảo vệ.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>Bạn có thể thay đổi bất kỳ mục nào trong số này sau trong Cài đặt.</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>Bạn đăng nhập trên trang riêng của nhà cung cấp trong một cửa sổ bảo mật, nên Wild OS không bao giờ thấy mật khẩu của bạn. Bạn có thể thu hồi quyền truy cập bất cứ lúc nào.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Dùng %1</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>Cài đặt máy chủ</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Dùng %1</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Đang kiểm tra</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Lưu</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>Vẫn lưu</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>Đăng nhập lại</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Đóng</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hủy</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 đăng nhập trên trang của nhà cung cấp, nên không thể thay đổi các cài đặt này ở đây.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2524,28 +2539,12 @@
             <translation>Thư không thể bắt đầu kết nối. Hãy đóng Thư và mở lại.</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Máy chủ thư đến không phản hồi. Hãy kiểm tra tên máy chủ, cổng, và PC này có trực tuyến không.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>Nhà cung cấp email của bạn không chấp nhận mật khẩu đó.</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>Không thể kết nối với máy chủ thư đến. %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>Hãy kiểm tra tên máy chủ, cổng và cài đặt bảo mật.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Máy chủ thư đi không phản hồi. Hãy kiểm tra tên máy chủ, cổng, và PC này có trực tuyến không.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>Máy chủ thư đi không chấp nhận mật khẩu đó.</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2806,6 +2805,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>Một thư trong Hộp thư đi không gửi được sau nhiều lần thử. Hãy mở Hộp thư đi để kiểm tra. %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>Không có máy chủ nào tên là %1. Hãy kiểm tra chính tả.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>Không tìm được địa chỉ của %1. Hãy kiểm tra PC này có trực tuyến không.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1 đã từ chối kết nối trên cổng %2. Hãy kiểm tra cổng.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1 không phản hồi trên cổng %2. Hãy kiểm tra cổng, và mạng hoặc VPN của bạn có chặn cổng đó không.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>Không thể kết nối tới %1 trên cổng %2. Hãy kiểm tra PC này có trực tuyến không.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>Chứng chỉ bảo mật của %1 hiện không còn hiệu lực, nên Thư không kết nối. Hãy kiểm tra ngày giờ của PC này có đúng không.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>Chứng chỉ bảo mật của %1 dành cho tên máy chủ khác, nên Thư không kết nối. Hãy kiểm tra tên máy chủ.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>PC này không tin cậy chứng chỉ bảo mật của %1, nên Thư không kết nối.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>Thư không thể tạo kết nối bảo mật tới %1 trên cổng %2. Hãy kiểm tra cổng và cài đặt bảo mật.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1 không hỗ trợ STARTTLS trên cổng %2. Hãy chọn SSL/TLS hoặc cổng khác.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1 đã nhận kết nối trên cổng %2 nhưng không gửi gì. Hãy kiểm tra cổng và cài đặt bảo mật.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 là máy chủ POP3. Thư hoạt động với IMAP, nên cần máy chủ IMAP của nhà cung cấp email của bạn.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>%1 trên cổng %2 không phải là máy chủ thư đi (SMTP). Hãy kiểm tra tên máy chủ và cổng.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>%1 trên cổng %2 không phải là máy chủ thư đến (IMAP). Hãy kiểm tra tên máy chủ và cổng.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1 đã đóng kết nối trên cổng %2. Hãy thử lại sau giây lát.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 không chấp nhận tên người dùng hoặc mật khẩu.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>Mật khẩu mới hiện dùng được nhưng không lưu được, nên Thư sẽ hỏi lại.</translation>
         </message>
     </context>
     <context>
@@ -3415,6 +3482,10 @@ Di chuyển tài khoản lên hoặc xuống: Alt+Up, Alt+Down</translation>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>Kiểm tra thư mới và gửi những gì đang chờ trong Hộp thư đi</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Cài đặt máy chủ</translation>
         </message>
     </context>
     <context>
@@ -5176,6 +5247,53 @@ Chủ đề: %2
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>Không</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>Thư đến (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>Máy chủ</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>Cổng</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>Tên người dùng</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Mật khẩu</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>Thư đi (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>Máy chủ này cần đăng nhập, với cùng mật khẩu</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>Tên người dùng cho thư đi</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>Nếu không có SSL/TLS hoặc STARTTLS, mật khẩu và thư của bạn đi qua mạng mà không được bảo vệ.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>Không đổi</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5400,6 +5518,10 @@ Chủ đề: %2
         <message>
             <source>Separate addresses with commas</source>
             <translation>Phân tách các địa chỉ bằng dấu phẩy</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Cài đặt máy chủ</translation>
         </message>
     </context>
     <context>
@@ -5858,6 +5980,10 @@ Chủ đề: %2
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>Hiển thị Quan trọng và Khác trong Hộp thư đến</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>máy chủ cổng mật khẩu imap smtp</translation>
         </message>
     </context>
     <context>

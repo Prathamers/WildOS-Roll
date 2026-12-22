@@ -148,34 +148,6 @@
             <translation>உங்கள் மின்னஞ்சல் வழங்குநரின் அமைப்புகளை உள்ளிடவும். நாங்கள் கண்டுபிடிக்கக்கூடியதை நிரப்புகிறோம்.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>உள்வரும் அஞ்சல் (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>சேவையகம்</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>போர்ட்</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>எதுவுமில்லை</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>வெளிச்செல்லும் அஞ்சல் (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>பயனர்பெயர்</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>SSL/TLS அல்லது STARTTLS இல்லாமல் உங்கள் கடவுச்சொல்லும் அஞ்சலும் பாதுகாப்பின்றி நெட்வொர்க்கில் செல்கின்றன.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>இவற்றில் எதையும் பின்னர் அமைப்புகளில் மாற்றலாம்.</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>பாதுகாப்பான சாளரத்தில் உங்கள் வழங்குநரின் சொந்தப் பக்கத்தில் உள்நுழைகிறீர்கள், எனவே Wild OS உங்கள் கடவுச்சொல்லை ஒருபோதும் பார்க்காது. எப்போது வேண்டுமானாலும் அணுகலை அகற்றலாம்.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 ஐப் பயன்படுத்து</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>சேவையக அமைப்புகள்</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 ஐப் பயன்படுத்து</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>சரிபார்க்கிறது</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>சேமி</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>இருந்தாலும் சேமி</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>மீண்டும் உள்நுழை</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>மூடு</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ரத்துசெய்</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 அதன் வழங்குநரின் பக்கத்தில் உள்நுழைகிறது, எனவே இந்த அமைப்புகளை இங்கே மாற்ற முடியாது.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2528,28 +2543,12 @@
             <translation>அஞ்சலால் இணைப்பைத் தொடங்க முடியவில்லை. அஞ்சலை மூடி மீண்டும் திறக்கவும்.</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>உள்வரும் அஞ்சல் சேவையகம் பதிலளிக்கவில்லை. சேவையகப் பெயர் மற்றும் போர்ட்டையும், இந்தக் கணினி ஆன்லைனில் உள்ளதா என்பதையும் சரிபார்க்கவும்.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>உங்கள் மின்னஞ்சல் வழங்குநர் அந்தக் கடவுச்சொல்லை ஏற்கவில்லை.</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>உள்வரும் அஞ்சல் சேவையகத்தை அணுக முடியவில்லை. %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>சேவையகப் பெயர், போர்ட் மற்றும் பாதுகாப்பு அமைப்பைச் சரிபார்க்கவும்.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>வெளிச்செல்லும் அஞ்சல் சேவையகம் பதிலளிக்கவில்லை. சேவையகப் பெயர் மற்றும் போர்ட்டையும், இந்தக் கணினி ஆன்லைனில் உள்ளதா என்பதையும் சரிபார்க்கவும்.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>வெளிச்செல்லும் அஞ்சல் சேவையகம் அந்தக் கடவுச்சொல்லை ஏற்கவில்லை.</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2810,6 +2809,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>வெளிச்செல்லும் பெட்டியில் உள்ள ஒரு செய்தியை பல முறை முயன்றும் அனுப்ப முடியவில்லை. சரிபார்க்க வெளிச்செல்லும் பெட்டியைத் திறக்கவும். %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>%1 என்ற பெயரில் சேவையகம் இல்லை. எழுத்துக்கூட்டலைச் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>%1 இன் முகவரியைக் கண்டறிய முடியவில்லை. இந்தக் கணினி ஆன்லைனில் உள்ளதா எனச் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1 போர்ட் %2 இல் இணைப்பை மறுத்தது. போர்ட்டைச் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1 போர்ட் %2 இல் பதிலளிக்கவில்லை. போர்ட்டையும், உங்கள் நெட்வொர்க் அல்லது VPN அதைத் தடுக்கவில்லை என்பதையும் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>போர்ட் %2 இல் %1 ஐ அடைய முடியவில்லை. இந்தக் கணினி ஆன்லைனில் உள்ளதா எனச் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>%1 இன் பாதுகாப்புச் சான்றிதழ் இப்போது செல்லுபடியாகாது, எனவே அஞ்சல் இணையவில்லை. இந்தக் கணினியின் தேதியும் நேரமும் சரியா எனச் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>%1 இன் பாதுகாப்புச் சான்றிதழ் வேறொரு சேவையகப் பெயருக்கானது, எனவே அஞ்சல் இணையவில்லை. சேவையகப் பெயரைச் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>%1 இன் பாதுகாப்புச் சான்றிதழை இந்தக் கணினி நம்பவில்லை, எனவே அஞ்சல் இணையவில்லை.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>அஞ்சலால் போர்ட் %2 இல் %1 உடன் பாதுகாப்பான இணைப்பை உருவாக்க முடியவில்லை. போர்ட் மற்றும் பாதுகாப்பு அமைப்பைச் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1 போர்ட் %2 இல் STARTTLS ஐ வழங்கவில்லை. SSL/TLS அல்லது வேறு போர்ட்டைத் தேர்ந்தெடுக்கவும்.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1 போர்ட் %2 இல் இணைப்பை ஏற்றது, ஆனால் எதையும் அனுப்பவில்லை. போர்ட் மற்றும் பாதுகாப்பு அமைப்பைச் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 ஒரு POP3 சேவையகம். அஞ்சல் IMAP உடன் செயல்படுகிறது, எனவே உங்கள் மின்னஞ்சல் வழங்குநரின் IMAP சேவையகம் தேவை.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>போர்ட் %2 இல் உள்ள %1 வெளிச்செல்லும் அஞ்சல் சேவையகம் (SMTP) அல்ல. சேவையகப் பெயரையும் போர்ட்டையும் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>போர்ட் %2 இல் உள்ள %1 உள்வரும் அஞ்சல் சேவையகம் (IMAP) அல்ல. சேவையகப் பெயரையும் போர்ட்டையும் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1 போர்ட் %2 இல் இணைப்பை மூடியது. சிறிது நேரத்தில் மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 பயனர்பெயரை அல்லது கடவுச்சொல்லை ஏற்கவில்லை.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>புதிய கடவுச்சொல் இப்போதைக்குச் செயல்படுகிறது, ஆனால் சேமிக்க முடியவில்லை, எனவே அஞ்சல் அதை மீண்டும் கேட்கும்.</translation>
         </message>
     </context>
     <context>
@@ -3419,6 +3486,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>புதிய அஞ்சலைச் சரிபார்த்து, வெளிச்செல்லும் பெட்டியில் காத்திருப்பதை அனுப்பு</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>சேவையக அமைப்புகள்</translation>
         </message>
     </context>
     <context>
@@ -5184,6 +5255,53 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>எதுவுமில்லை</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>உள்வரும் அஞ்சல் (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>சேவையகம்</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>போர்ட்</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>பயனர்பெயர்</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>கடவுச்சொல்</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>வெளிச்செல்லும் அஞ்சல் (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>இந்தச் சேவையகத்தில் அதே கடவுச்சொல்லுடன் உள்நுழைய வேண்டும்</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>வெளிச்செல்லும் அஞ்சலுக்கான பயனர்பெயர்</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>SSL/TLS அல்லது STARTTLS இல்லாமல் உங்கள் கடவுச்சொல்லும் அஞ்சலும் பாதுகாப்பின்றி நெட்வொர்க்கில் செல்கின்றன.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>மாற்றமில்லை</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5408,6 +5526,10 @@ was read on %4.</source>
         <message>
             <source>Separate addresses with commas</source>
             <translation>முகவரிகளை கமாக்களால் பிரிக்கவும்</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>சேவையக அமைப்புகள்</translation>
         </message>
     </context>
     <context>
@@ -5866,6 +5988,10 @@ was read on %4.</source>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>இன்பாக்ஸில் கவனம் செலுத்தப்பட்டது மற்றும் பிறவற்றைக் காட்டு</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>சேவையகம் போர்ட் கடவுச்சொல் imap smtp</translation>
         </message>
     </context>
     <context>

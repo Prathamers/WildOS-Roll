@@ -148,34 +148,6 @@
             <translation>Ange inställningarna från din e-postleverantör. Vi fyller i det vi kan hitta.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>Inkommande e-post (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>Server</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>Port</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>Ingen</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>Utgående e-post (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>Användarnamn</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>Utan SSL/TLS eller STARTTLS skickas ditt lösenord och din e-post oskyddade över nätverket.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>Du kan ändra allt detta senare i Inställningar.</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>Du loggar in på leverantörens egen sida i ett säkert fönster, så Wild OS ser aldrig ditt lösenord. Du kan ta bort åtkomsten när som helst.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Använd %1</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>Serverinställningar</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Använd %1</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Söker</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Spara</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>Spara ändå</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>Logga in igen</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Stäng</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 loggar in på leverantörens egen sida, så de här inställningarna kan inte ändras här.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2528,28 +2543,12 @@
             <translation>E-post kunde inte starta en anslutning. Stäng E-post och öppna det igen.</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Servern för inkommande e-post svarade inte. Kontrollera servernamn och port och att den här datorn är online.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>Din e-postleverantör godkände inte det lösenordet.</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>Servern för inkommande e-post kunde inte nås. %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>Kontrollera servernamn, port och säkerhetsinställning.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Servern för utgående e-post svarade inte. Kontrollera servernamn och port och att den här datorn är online.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>Servern för utgående e-post godkände inte det lösenordet.</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2810,6 +2809,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>Ett meddelande i Utkorgen kunde inte skickas efter flera försök. Öppna Utkorgen och kontrollera det. %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>Det finns ingen server som heter %1. Kontrollera stavningen.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>Det gick inte att slå upp %1. Kontrollera att den här datorn är online.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1 nekade anslutningen på port %2. Kontrollera porten.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1 svarade inte på port %2. Kontrollera porten och att ditt nätverk eller VPN inte blockerar den.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>Det gick inte att nå %1 på port %2. Kontrollera att den här datorn är online.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>Säkerhetscertifikatet för %1 är inte giltigt just nu, så E-post anslöt inte. Kontrollera att datorns datum och tid stämmer.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>Säkerhetscertifikatet för %1 gäller ett annat servernamn, så E-post anslöt inte. Kontrollera servernamnet.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>Den här datorn litar inte på säkerhetscertifikatet för %1, så E-post anslöt inte.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>E-post kunde inte upprätta en säker anslutning till %1 på port %2. Kontrollera porten och säkerhetsinställningen.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1 erbjuder inte STARTTLS på port %2. Välj SSL/TLS eller en annan port.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1 tog emot anslutningen på port %2 men skickade ingenting. Kontrollera porten och säkerhetsinställningen.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 är en POP3-server. E-post använder IMAP och behöver därför din e-postleverantörs IMAP-server i stället.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>%1 på port %2 är inte en server för utgående e-post (SMTP). Kontrollera servernamnet och porten.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>%1 på port %2 är inte en server för inkommande e-post (IMAP). Kontrollera servernamnet och porten.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1 stängde anslutningen på port %2. Försök igen om en stund.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 godkände inte användarnamnet eller lösenordet.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>Det nya lösenordet fungerar tills vidare men kunde inte sparas, så E-post kommer att fråga efter det igen.</translation>
         </message>
     </context>
     <context>
@@ -3419,6 +3486,10 @@ Flytta ett konto upp eller ned: Alt+Upp, Alt+Ned</translation>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>Sök efter ny e-post och skicka det som väntar i Utkorgen</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Serverinställningar</translation>
         </message>
     </context>
     <context>
@@ -5184,6 +5255,53 @@ lästes %4.</translation>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>Ingen</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>Inkommande e-post (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>Server</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>Port</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>Användarnamn</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Lösenord</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>Utgående e-post (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>Den här servern kräver inloggning med samma lösenord</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>Användarnamn för utgående e-post</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>Utan SSL/TLS eller STARTTLS skickas ditt lösenord och din e-post oskyddade över nätverket.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>Oförändrat</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5408,6 +5526,10 @@ lästes %4.</translation>
         <message>
             <source>Separate addresses with commas</source>
             <translation>Avgränsa adresser med kommatecken</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Serverinställningar</translation>
         </message>
     </context>
     <context>
@@ -5866,6 +5988,10 @@ lästes %4.</translation>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>Visa Prioriterade och Övriga i Inkorgen</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>server port lösenord imap smtp</translation>
         </message>
     </context>
     <context>

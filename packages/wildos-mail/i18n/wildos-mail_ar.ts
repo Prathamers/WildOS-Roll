@@ -148,34 +148,6 @@
             <translation>أدخل الإعدادات من مزوّد بريدك الإلكتروني. نملأ ما يمكننا العثور عليه.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>البريد الوارد (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>الخادم</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>المنفذ</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>لا شيء</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>البريد الصادر (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>اسم المستخدم</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>بدون SSL/TLS أو STARTTLS تنتقل كلمة مرورك وبريدك عبر الشبكة دون حماية.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>يمكنك تغيير أي من هذا لاحقًا في الإعدادات.</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>تسجّل الدخول على صفحة مزوّدك نفسه في نافذة آمنة، لذا لا يرى Wild OS كلمة مرورك أبدًا. يمكنك إزالة الوصول في أي وقت.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>استخدام %1</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>إعدادات الخادم</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>استخدام %1</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>جارٍ الفحص</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>حفظ</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>حفظ على أي حال</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>تسجيل الدخول مرة أخرى</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>إغلاق</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>إلغاء الأمر</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>يسجل %1 الدخول عبر صفحة مزود البريد نفسه، لذلك لا يمكن تغيير هذه الإعدادات هنا.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2544,28 +2559,12 @@
             <translation>تعذر على البريد بدء اتصال. أغلق البريد وافتحه مرة أخرى.</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>لم يستجب خادم البريد الوارد. تحقق من اسم الخادم والمنفذ ومن أن هذا الكمبيوتر متصل بالإنترنت.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>لم يقبل مزوّد بريدك الإلكتروني كلمة المرور هذه.</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>تعذر الوصول إلى خادم البريد الوارد. %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>تحقق من اسم الخادم والمنفذ وإعداد الأمان.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>لم يستجب خادم البريد الصادر. تحقق من اسم الخادم والمنفذ ومن أن هذا الكمبيوتر متصل بالإنترنت.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>لم يقبل خادم البريد الصادر كلمة المرور هذه.</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2826,6 +2825,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>تعذر إرسال رسالة في البريد الصادر بعد عدة محاولات. افتح البريد الصادر للتحقق منها. %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>لا يوجد خادم باسم %1. تحقق من الكتابة.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>تعذر العثور على عنوان %1. تحقق من أن هذا الكمبيوتر متصل بالإنترنت.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>رفض %1 الاتصال على المنفذ %2. تحقق من المنفذ.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>لم يستجب %1 على المنفذ %2. تحقق من المنفذ ومن أن شبكتك أو VPN لا تحظره.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>تعذر الوصول إلى %1 على المنفذ %2. تحقق من أن هذا الكمبيوتر متصل بالإنترنت.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>شهادة الأمان الخاصة بـ %1 خارج فترة صلاحيتها، لذلك لم يتصل البريد. تحقق من صحة التاريخ والوقت على هذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>شهادة الأمان الخاصة بـ %1 صادرة لاسم خادم مختلف، لذلك لم يتصل البريد. تحقق من اسم الخادم.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>لا يثق هذا الكمبيوتر بشهادة الأمان الخاصة بـ %1، لذلك لم يتصل البريد.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>تعذر على البريد إجراء اتصال آمن مع %1 على المنفذ %2. تحقق من المنفذ وإعداد الأمان.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>لا يوفر %1 ميزة STARTTLS على المنفذ %2. اختر SSL/TLS أو منفذًا آخر.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>قبل %1 الاتصال على المنفذ %2 لكنه لم يرسل شيئًا. تحقق من المنفذ وإعداد الأمان.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 هو خادم POP3. يعمل البريد مع IMAP، لذلك يحتاج إلى خادم IMAP الخاص بمزود بريدك بدلًا منه.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>%1 على المنفذ %2 ليس خادم بريد صادر (SMTP). تحقق من اسم الخادم والمنفذ.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>%1 على المنفذ %2 ليس خادم بريد وارد (IMAP). تحقق من اسم الخادم والمنفذ.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>أغلق %1 الاتصال على المنفذ %2. حاول مرة أخرى بعد لحظات.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>لم يقبل %1 اسم المستخدم أو كلمة المرور.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>تعمل كلمة المرور الجديدة الآن لكن تعذر حفظها، لذلك سيطلبها البريد مرة أخرى.</translation>
         </message>
     </context>
     <context>
@@ -3435,6 +3502,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>التحقق من وجود بريد جديد وإرسال ما ينتظر في البريد الصادر</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>إعدادات الخادم</translation>
         </message>
     </context>
     <context>
@@ -5216,6 +5287,53 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>لا شيء</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>البريد الوارد (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>الخادم</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>المنفذ</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>اسم المستخدم</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>كلمة المرور</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>البريد الصادر (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>يتطلب هذا الخادم تسجيل الدخول بكلمة المرور نفسها</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>اسم المستخدم للبريد الصادر</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>بدون SSL/TLS أو STARTTLS تنتقل كلمة مرورك وبريدك عبر الشبكة دون حماية.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>بلا تغيير</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5440,6 +5558,10 @@ was read on %4.</source>
         <message>
             <source>Separate addresses with commas</source>
             <translation>افصل العناوين بفواصل</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>إعدادات الخادم</translation>
         </message>
     </context>
     <context>
@@ -5898,6 +6020,10 @@ was read on %4.</source>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>إظهار الأولوية وأخرى في علبة الوارد</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>خادم منفذ كلمة المرور imap smtp</translation>
         </message>
     </context>
     <context>

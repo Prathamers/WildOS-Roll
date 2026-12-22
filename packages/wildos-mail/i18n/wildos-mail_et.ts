@@ -148,34 +148,6 @@
             <translation>Sisesta oma e-posti teenusepakkuja sätted. Täidame selle, mida leiame.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>Sissetulev meil (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>Server</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>Port</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>Puudub</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>Väljaminev meil (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>Kasutajanimi</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>Ilma SSL/TLS-i või STARTTLS-ita liiguvad sinu parool ja meil võrgus kaitseta.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>Seda kõike saad hiljem Sätetes muuta.</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>Logid sisse oma teenusepakkuja enda lehel turvalises aknas, nii et Wild OS ei näe kunagi sinu parooli. Saad juurdepääsu igal ajal eemaldada.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Kasuta %1</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>Serveri sätted</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Kasuta %1</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Kontrollimine</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Salvesta</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>Salvesta ikkagi</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>Logi uuesti sisse</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sule</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Loobu</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 logib sisse teenusepakkuja enda lehel, seega ei saa neid sätteid siin muuta.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2528,28 +2543,12 @@
             <translation>Meil ei saanud ühendust käivitada. Sulge Meil ja ava see uuesti.</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Sissetuleva meili server ei vastanud. Kontrolli serveri nime ja porti ning seda, et arvuti on võrgus.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>Sinu e-posti teenusepakkuja ei aktsepteerinud seda parooli.</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>Sissetuleva meili serveriga ei saanud ühendust. %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>Kontrolli serveri nime, porti ja turvasätet.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Väljamineva meili server ei vastanud. Kontrolli serveri nime ja porti ning seda, et arvuti on võrgus.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>Väljamineva meili server ei aktsepteerinud seda parooli.</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2810,6 +2809,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>Kaustas Saatmiseks olevat sõnumit ei saanud mitme katse järel saata. Ava kaust Saatmiseks, et seda kontrollida. %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>Serverit nimega %1 pole olemas. Kontrolli õigekirja.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>Serveri %1 aadressi ei õnnestunud leida. Kontrolli, et arvuti on võrgus.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1 keeldus ühendusest pordil %2. Kontrolli porti.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1 ei vastanud pordil %2. Kontrolli porti ja seda, et võrk või VPN seda ei blokeeri.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>Serverini %1 pordil %2 ei õnnestunud jõuda. Kontrolli, et arvuti on võrgus.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>Serveri %1 turvasertifikaat ei kehti praegu, seega Meil ei loonud ühendust. Kontrolli, et arvuti kuupäev ja kellaaeg on õiged.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>Serveri %1 turvasertifikaat on teise serverinime jaoks, seega Meil ei loonud ühendust. Kontrolli serveri nime.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>See arvuti ei usalda serveri %1 turvasertifikaati, seega Meil ei loonud ühendust.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>Meil ei saanud luua turvalist ühendust serveriga %1 pordil %2. Kontrolli porti ja turvasätet.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1 ei paku pordil %2 STARTTLS-i. Vali SSL/TLS või teine port.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1 võttis pordil %2 ühenduse vastu, kuid ei saatnud midagi. Kontrolli porti ja turvasätet.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 on POP3-server. Meil kasutab IMAP-i, seega on vaja sinu meiliteenuse pakkuja IMAP-serverit.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>%1 pordil %2 ei ole väljuva meili server (SMTP). Kontrolli serveri nime ja porti.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>%1 pordil %2 ei ole sissetuleva meili server (IMAP). Kontrolli serveri nime ja porti.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1 sulges ühenduse pordil %2. Proovi hetke pärast uuesti.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 ei aktsepteerinud kasutajanime või parooli.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>Uus parool praegu töötab, kuid seda ei õnnestunud salvestada, seega küsib Meil seda uuesti.</translation>
         </message>
     </context>
     <context>
@@ -3419,6 +3486,10 @@ Liiguta kontot üles või alla: Alt+Üles, Alt+Alla</translation>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>Otsi uut meili ja saada see, mis ootab kaustas Saatmiseks</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Serveri sätted</translation>
         </message>
     </context>
     <context>
@@ -5184,6 +5255,53 @@ on loetud %4.</translation>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>Puudub</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>Sissetulev meil (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>Server</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>Port</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>Kasutajanimi</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Parool</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>Väljaminev meil (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>See server nõuab sisselogimist sama parooliga</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>Väljuva meili kasutajanimi</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>Ilma SSL/TLS-i või STARTTLS-ita liiguvad sinu parool ja meil võrgus kaitseta.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>Muutmata</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5408,6 +5526,10 @@ on loetud %4.</translation>
         <message>
             <source>Separate addresses with commas</source>
             <translation>Eralda aadressid komadega</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Serveri sätted</translation>
         </message>
     </context>
     <context>
@@ -5866,6 +5988,10 @@ on loetud %4.</translation>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>Kuva Sisendkaustas Esiletõstetud ja Muud</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>server port parool imap smtp</translation>
         </message>
     </context>
     <context>

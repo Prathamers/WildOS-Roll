@@ -148,34 +148,6 @@
             <translation>Ilagay ang mga setting mula sa email provider mo. Pinupunan namin ang makikita namin.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>Papasok na mail (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>Server</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>Port</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>Wala</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>Palabas na mail (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>Username</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>Kung walang SSL/TLS o STARTTLS, dadaan sa network nang walang proteksyon ang password at mail mo.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>Maaari mong baguhin ang alinman dito mamaya sa Mga Setting.</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>Magsa-sign in ka sa sariling page ng provider mo sa isang secure na window, kaya hindi kailanman nakikita ng Wild OS ang password mo. Maaari mong alisin ang access anumang oras.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Gamitin ang %1</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>Mga setting ng server</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Gamitin ang %1</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Sinusuri</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>I-save</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>I-save pa rin</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>Mag-sign in ulit</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Isara</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>Nagsa-sign in ang %1 sa sariling page ng provider nito, kaya hindi mababago rito ang mga setting na ito.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2528,28 +2543,12 @@
             <translation>Hindi makapagsimula ng koneksyon ang Mail. Isara ang Mail at buksan itong muli.</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Hindi sumagot ang incoming mail server. Suriin ang pangalan at port ng server, at kung online ang PC na ito.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>Hindi tinanggap ng email provider mo ang password na iyon.</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>Hindi maabot ang incoming mail server. %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>Suriin ang pangalan ng server, ang port at ang setting ng seguridad.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Hindi sumagot ang outgoing mail server. Suriin ang pangalan at port ng server, at kung online ang PC na ito.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>Hindi tinanggap ng outgoing mail server ang password na iyon.</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2810,6 +2809,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>Hindi naipadala ang isang mensahe sa Outbox pagkatapos ng ilang beses na pagsubok. Buksan ang Outbox para suriin ito. %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>Walang server na may pangalang %1. Suriin ang baybay.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>Hindi mahanap ang %1. Suriin kung online ang PC na ito.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>Tinanggihan ng %1 ang koneksyon sa port %2. Suriin ang port.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>Hindi sumagot ang %1 sa port %2. Suriin ang port, at kung hindi ito hinaharang ng network o VPN mo.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>Hindi maabot ang %1 sa port %2. Suriin kung online ang PC na ito.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>Wala sa bisa ang security certificate ng %1, kaya hindi kumonekta ang Mail. Suriin kung tama ang petsa at oras ng PC na ito.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>Para sa ibang pangalan ng server ang security certificate ng %1, kaya hindi kumonekta ang Mail. Suriin ang pangalan ng server.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>Hindi pinagkakatiwalaan ng PC na ito ang security certificate ng %1, kaya hindi kumonekta ang Mail.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>Hindi makagawa ang Mail ng secure na koneksyon sa %1 sa port %2. Suriin ang port at ang setting ng seguridad.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>Walang STARTTLS ang %1 sa port %2. Piliin ang SSL/TLS, o ibang port.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>Tinanggap ng %1 ang koneksyon sa port %2 pero walang ipinadala. Suriin ang port at ang setting ng seguridad.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>POP3 server ang %1. IMAP ang gamit ng Mail, kaya ang IMAP server ng email provider mo ang kailangan nito.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>Hindi outgoing mail server (SMTP) ang %1 sa port %2. Suriin ang pangalan ng server at ang port.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>Hindi incoming mail server (IMAP) ang %1 sa port %2. Suriin ang pangalan ng server at ang port.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>Isinara ng %1 ang koneksyon sa port %2. Subukan ulit maya-maya.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>Hindi tinanggap ng %1 ang username o ang password.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>Gumagana sa ngayon ang bagong password pero hindi ito na-save, kaya hihingin ulit ito ng Mail.</translation>
         </message>
     </context>
     <context>
@@ -3419,6 +3486,10 @@ Maglipat ng account pataas o pababa: Alt+Up, Alt+Down</translation>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>Tumingin ng bagong mail at ipadala ang naghihintay sa Outbox</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Mga setting ng server</translation>
         </message>
     </context>
     <context>
@@ -5184,6 +5255,53 @@ ay nabasa noong %4.</translation>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>Wala</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>Papasok na mail (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>Server</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>Port</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>Username</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Password</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>Palabas na mail (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>Kailangan ng server na ito ng sign-in, gamit ang parehong password</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>Username para sa outgoing mail</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>Kung walang SSL/TLS o STARTTLS, dadaan sa network nang walang proteksyon ang password at mail mo.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>Walang pagbabago</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5408,6 +5526,10 @@ ay nabasa noong %4.</translation>
         <message>
             <source>Separate addresses with commas</source>
             <translation>Paghiwalayin ang mga address gamit ang kuwit</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Mga setting ng server</translation>
         </message>
     </context>
     <context>
@@ -5866,6 +5988,10 @@ ay nabasa noong %4.</translation>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>Ipakita ang Nakatuon at Iba pa sa Inbox</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>server port password imap smtp</translation>
         </message>
     </context>
     <context>

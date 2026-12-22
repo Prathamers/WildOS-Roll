@@ -298,11 +298,17 @@ public:
     Q_INVOKABLE void findFlagged();
 
     // Account setup. testAccount connects with the settings given and
-    // answers through accountTested; saveAccount keeps an account that
-    // passed.
-    Q_INVOKABLE void testAccount(const QVariantMap &settings, const QString &password);
+    // answers through accountTested, whose details carry the number returned
+    // here; saveAccount keeps an account that passed. For an account Mail
+    // already has (settings with its id), no password means the one it keeps.
+    Q_INVOKABLE int testAccount(const QVariantMap &settings, const QString &password);
+    // Gives up on that test, which then answers nothing.
+    Q_INVOKABLE void cancelTest(int test);
     Q_INVOKABLE void saveAccount(const QVariantMap &settings, const QString &password);
     Q_INVOKABLE void updateAccount(const QVariantMap &settings);
+    // New servers, user names or password (empty keeps it) for an account
+    // Mail has. Only those change, and Mail reconnects with them at once.
+    Q_INVOKABLE void changeServers(const QVariantMap &settings, const QString &password);
     Q_INVOKABLE void removeAccount(const QString &id);
     Q_INVOKABLE void signInAgain(const QString &id, const QString &password);
     // The calendars, contacts and task lists of an account signed in with
@@ -494,7 +500,10 @@ Q_SIGNALS:
     void syncingChanged();
     void rowsPendingChanged();
     void lastUpdatedChanged();
-    void accountTested(bool ok, const QString &message);
+    // details: test, the number testAccount gave; smtpMechanism, to save with
+    // the settings when ok; and for a POP3 server, imapHost, imapPort and
+    // imapSecurity of the IMAP server that goes with it, if there is one.
+    void accountTested(bool ok, const QString &message, const QVariantMap &details);
     void accountSaved(const QString &id);
     void notice(const QString &text);
     // A notice with Undo.
@@ -520,6 +529,11 @@ private:
         // ok, password or unreachable
         QString problemKind;
         bool connected = false;
+        // Counts changes of server, so an answer from the one before is
+        // not taken for the new one's.
+        int servers = 0;
+        // Stops the tries to connect that are under way.
+        std::shared_ptr<GCancellable> connecting;
         QList<CamelFolderInfo *> infos;
         QList<FolderEntry> folders;
         QSet<QString> knownInboxUids;
@@ -533,6 +547,9 @@ private:
     void startAccount(const Account &account);
     void stopAccount(const QString &id);
     void connectAccount(const QString &id);
+    void runTest(int test, const Account &account, const QString &password);
+    QHash<int, GCancellable *> m_tests;
+    int m_nextTest = 1;
     void configure(CamelService *store, CamelService *smtp, const Account &account) const;
     void listFolders(const QString &id);
     void rebuildFolderModel();

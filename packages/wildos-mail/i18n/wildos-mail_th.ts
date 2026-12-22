@@ -148,34 +148,6 @@
             <translation>ใส่การตั้งค่าจากผู้ให้บริการอีเมลของคุณ เราจะกรอกสิ่งที่หาได้ให้</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>จดหมายขาเข้า (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>เซิร์ฟเวอร์</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>พอร์ต</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>ไม่มี</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>จดหมายขาออก (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>ชื่อผู้ใช้</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>หากไม่มี SSL/TLS หรือ STARTTLS รหัสผ่านและจดหมายของคุณจะข้ามเครือข่ายโดยไม่มีการป้องกัน</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>คุณเปลี่ยนสิ่งเหล่านี้ได้ภายหลังในการตั้งค่า</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>คุณลงชื่อเข้าใช้ในหน้าของผู้ให้บริการเองผ่านหน้าต่างที่ปลอดภัย Wild OS จึงไม่เห็นรหัสผ่านของคุณ คุณยกเลิกสิทธิ์เข้าถึงได้ทุกเมื่อ</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>ใช้ %1</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>การตั้งค่าเซิร์ฟเวอร์</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>ใช้ %1</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>กำลังตรวจสอบ</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>บันทึก</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>บันทึกต่อไป</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>ลงชื่อเข้าใช้อีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>ปิด</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ยกเลิก</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 ลงชื่อเข้าใช้ในหน้าของผู้ให้บริการเอง จึงเปลี่ยนการตั้งค่าเหล่านี้ที่นี่ไม่ได้</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2524,28 +2539,12 @@
             <translation>จดหมายเริ่มการเชื่อมต่อไม่ได้ ปิดจดหมายแล้วเปิดใหม่</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>เซิร์ฟเวอร์จดหมายขาเข้าไม่ตอบสนอง ตรวจสอบชื่อเซิร์ฟเวอร์และพอร์ต และตรวจสอบว่าพีซีเครื่องนี้ออนไลน์อยู่</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>ผู้ให้บริการอีเมลของคุณไม่ยอมรับรหัสผ่านนั้น</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>ไม่สามารถเชื่อมต่อกับเซิร์ฟเวอร์จดหมายขาเข้าได้ %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>ตรวจสอบชื่อเซิร์ฟเวอร์ พอร์ต และการตั้งค่าความปลอดภัย</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>เซิร์ฟเวอร์จดหมายขาออกไม่ตอบสนอง ตรวจสอบชื่อเซิร์ฟเวอร์และพอร์ต และตรวจสอบว่าพีซีเครื่องนี้ออนไลน์อยู่</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>เซิร์ฟเวอร์จดหมายขาออกไม่ยอมรับรหัสผ่านนั้น</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2806,6 +2805,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>ข้อความในกล่องจดหมายออกส่งไม่ได้หลังจากลองหลายครั้ง เปิดกล่องจดหมายออกเพื่อตรวจสอบ %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>ไม่มีเซิร์ฟเวอร์ชื่อ %1 ตรวจสอบตัวสะกด</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>ค้นหาที่อยู่ของ %1 ไม่ได้ ตรวจสอบว่าพีซีเครื่องนี้ออนไลน์อยู่</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1 ปฏิเสธการเชื่อมต่อที่พอร์ต %2 ตรวจสอบพอร์ต</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1 ไม่ตอบสนองที่พอร์ต %2 ตรวจสอบพอร์ต และตรวจสอบว่าเครือข่ายหรือ VPN ของคุณไม่ได้บล็อกอยู่</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>ติดต่อ %1 ที่พอร์ต %2 ไม่ได้ ตรวจสอบว่าพีซีเครื่องนี้ออนไลน์อยู่</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>ใบรับรองความปลอดภัยของ %1 ไม่อยู่ในช่วงเวลาที่ใช้ได้ จดหมายจึงไม่ได้เชื่อมต่อ ตรวจสอบว่าวันที่และเวลาของพีซีเครื่องนี้ถูกต้อง</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>ใบรับรองความปลอดภัยของ %1 เป็นของชื่อเซิร์ฟเวอร์อื่น จดหมายจึงไม่ได้เชื่อมต่อ ตรวจสอบชื่อเซิร์ฟเวอร์</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>พีซีเครื่องนี้ไม่เชื่อถือใบรับรองความปลอดภัยของ %1 จดหมายจึงไม่ได้เชื่อมต่อ</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>จดหมายเชื่อมต่อกับ %1 ที่พอร์ต %2 อย่างปลอดภัยไม่ได้ ตรวจสอบพอร์ตและการตั้งค่าความปลอดภัย</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1 ไม่มี STARTTLS ที่พอร์ต %2 เลือก SSL/TLS หรือพอร์ตอื่น</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1 รับการเชื่อมต่อที่พอร์ต %2 แต่ไม่ส่งอะไรกลับมา ตรวจสอบพอร์ตและการตั้งค่าความปลอดภัย</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 เป็นเซิร์ฟเวอร์ POP3 จดหมายทำงานกับ IMAP จึงต้องใช้เซิร์ฟเวอร์ IMAP ของผู้ให้บริการอีเมลของคุณแทน</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>%1 ที่พอร์ต %2 ไม่ใช่เซิร์ฟเวอร์จดหมายขาออก (SMTP) ตรวจสอบชื่อเซิร์ฟเวอร์และพอร์ต</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>%1 ที่พอร์ต %2 ไม่ใช่เซิร์ฟเวอร์จดหมายขาเข้า (IMAP) ตรวจสอบชื่อเซิร์ฟเวอร์และพอร์ต</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1 ปิดการเชื่อมต่อที่พอร์ต %2 ลองอีกครั้งในอีกสักครู่</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 ไม่ยอมรับชื่อผู้ใช้หรือรหัสผ่าน</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>รหัสผ่านใหม่ใช้ได้ในตอนนี้แต่บันทึกไม่ได้ จดหมายจึงจะถามอีกครั้ง</translation>
         </message>
     </context>
     <context>
@@ -3415,6 +3482,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>ตรวจหาจดหมายใหม่และส่งสิ่งที่รออยู่ในกล่องจดหมายออก</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>การตั้งค่าเซิร์ฟเวอร์</translation>
         </message>
     </context>
     <context>
@@ -5176,6 +5247,53 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>ไม่มี</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>จดหมายขาเข้า (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>เซิร์ฟเวอร์</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>พอร์ต</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>ชื่อผู้ใช้</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>รหัสผ่าน</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>จดหมายขาออก (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>เซิร์ฟเวอร์นี้ต้องลงชื่อเข้าใช้ด้วยรหัสผ่านเดียวกัน</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>ชื่อผู้ใช้สำหรับจดหมายขาออก</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>หากไม่มี SSL/TLS หรือ STARTTLS รหัสผ่านและจดหมายของคุณจะข้ามเครือข่ายโดยไม่มีการป้องกัน</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>ไม่เปลี่ยนแปลง</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5400,6 +5518,10 @@ was read on %4.</source>
         <message>
             <source>Separate addresses with commas</source>
             <translation>คั่นที่อยู่ด้วยเครื่องหมายจุลภาค</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>การตั้งค่าเซิร์ฟเวอร์</translation>
         </message>
     </context>
     <context>
@@ -5858,6 +5980,10 @@ was read on %4.</source>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>แสดงโฟกัสและอื่นๆ ในกล่องขาเข้า</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>เซิร์ฟเวอร์ พอร์ต รหัสผ่าน imap smtp</translation>
         </message>
     </context>
     <context>

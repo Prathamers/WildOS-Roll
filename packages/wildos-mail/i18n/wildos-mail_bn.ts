@@ -148,34 +148,6 @@
             <translation>আপনার ইমেইল প্রদানকারীর সেটিংস লিখুন। যা পাওয়া যায় আমরা তা পূরণ করে দিই।</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>ইনকামিং মেইল (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>সার্ভার</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>পোর্ট</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>কিছু নয়</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>আউটগোয়িং মেইল (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>ইউজারনেম</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>SSL/TLS বা STARTTLS ছাড়া আপনার পাসওয়ার্ড ও মেইল নেটওয়ার্কে অরক্ষিতভাবে যায়।</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>এর যেকোনো কিছু পরে সেটিংসে বদলাতে পারবেন।</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>আপনি একটি সুরক্ষিত উইন্ডোতে আপনার প্রদানকারীর নিজস্ব পেজে সাইন ইন করেন, তাই Wild OS কখনও আপনার পাসওয়ার্ড দেখে না। আপনি যেকোনো সময় অ্যাক্সেস সরাতে পারেন।</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 ব্যবহার করুন</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>সার্ভার সেটিং</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 ব্যবহার করুন</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>পরীক্ষা করা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>সংরক্ষণ করুন</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>তবুও সেভ করুন</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>আবার সাইন ইন করুন</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>বন্ধ করুন</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>বাতিল</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 তার প্রদানকারীর নিজস্ব পৃষ্ঠায় সাইন ইন করে, তাই এই সেটিংগুলো এখানে বদলানো যায় না।</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2528,28 +2543,12 @@
             <translation>মেইল সংযোগ শুরু করতে পারেনি। মেইল বন্ধ করে আবার খুলুন।</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>ইনকামিং মেইল সার্ভার সাড়া দেয়নি। সার্ভারের নাম ও পোর্ট এবং এই পিসি অনলাইনে আছে কি না দেখে নিন।</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>আপনার ইমেইল প্রদানকারী ওই পাসওয়ার্ড গ্রহণ করেনি।</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>ইনকামিং মেইল সার্ভারের নাগাল পাওয়া যায়নি। %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>সার্ভারের নাম, পোর্ট ও নিরাপত্তা সেটিং দেখে নিন।</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>আউটগোয়িং মেইল সার্ভার সাড়া দেয়নি। সার্ভারের নাম ও পোর্ট এবং এই পিসি অনলাইনে আছে কি না দেখে নিন।</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>আউটগোয়িং মেইল সার্ভার ওই পাসওয়ার্ড গ্রহণ করেনি।</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2810,6 +2809,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>আউটবক্সের একটি বার্তা কয়েকবার চেষ্টার পরও পাঠানো যায়নি। যাচাই করতে আউটবক্স খুলুন। %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>%1 নামে কোনো সার্ভার নেই। বানান দেখে নিন।</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>%1 খুঁজে পাওয়া যায়নি। এই পিসি অনলাইনে আছে কি না দেখে নিন।</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1 পোর্ট %2-এ সংযোগ প্রত্যাখ্যান করেছে। পোর্ট দেখে নিন।</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1 পোর্ট %2-এ সাড়া দেয়নি। পোর্ট দেখে নিন, এবং আপনার নেটওয়ার্ক বা VPN এটি ব্লক করছে কি না দেখুন।</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>পোর্ট %2-এ %1 পর্যন্ত পৌঁছানো যায়নি। এই পিসি অনলাইনে আছে কি না দেখে নিন।</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>%1-এর নিরাপত্তা সার্টিফিকেটের মেয়াদ ঠিক নেই, তাই মেইল সংযোগ করেনি। এই পিসির তারিখ ও সময় ঠিক আছে কি না দেখে নিন।</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>%1-এর নিরাপত্তা সার্টিফিকেট অন্য সার্ভার নামের জন্য, তাই মেইল সংযোগ করেনি। সার্ভারের নাম দেখে নিন।</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>এই পিসি %1-এর নিরাপত্তা সার্টিফিকেট বিশ্বাস করে না, তাই মেইল সংযোগ করেনি।</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>মেইল পোর্ট %2-এ %1-এর সঙ্গে নিরাপদ সংযোগ করতে পারেনি। পোর্ট ও নিরাপত্তা সেটিং দেখে নিন।</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1 পোর্ট %2-এ STARTTLS দেয় না। SSL/TLS বা অন্য পোর্ট বেছে নিন।</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1 পোর্ট %2-এ সংযোগ নিয়েছে কিন্তু কিছুই পাঠায়নি। পোর্ট ও নিরাপত্তা সেটিং দেখে নিন।</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 একটি POP3 সার্ভার। মেইল IMAP দিয়ে কাজ করে, তাই এর বদলে আপনার ইমেইল প্রদানকারীর IMAP সার্ভার দরকার।</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>পোর্ট %2-এ %1 আউটগোয়িং মেইল সার্ভার (SMTP) নয়। সার্ভারের নাম ও পোর্ট দেখে নিন।</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>পোর্ট %2-এ %1 ইনকামিং মেইল সার্ভার (IMAP) নয়। সার্ভারের নাম ও পোর্ট দেখে নিন।</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1 পোর্ট %2-এ সংযোগ বন্ধ করে দিয়েছে। একটু পরে আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 ইউজারনেম বা পাসওয়ার্ড গ্রহণ করেনি।</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>নতুন পাসওয়ার্ড আপাতত কাজ করছে কিন্তু সেভ করা যায়নি, তাই মেইল আবার এটি চাইবে।</translation>
         </message>
     </context>
     <context>
@@ -3419,6 +3486,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>নতুন মেইল পরীক্ষা করুন এবং আউটবক্সে অপেক্ষমাণ সবকিছু পাঠান</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>সার্ভার সেটিং</translation>
         </message>
     </context>
     <context>
@@ -5184,6 +5255,53 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>কিছু নয়</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>ইনকামিং মেইল (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>সার্ভার</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>পোর্ট</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>ইউজারনেম</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>পাসওয়ার্ড</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>আউটগোয়িং মেইল (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>এই সার্ভারে একই পাসওয়ার্ড দিয়ে সাইন ইন করতে হয়</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>আউটগোয়িং মেইলের ইউজারনেম</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>SSL/TLS বা STARTTLS ছাড়া আপনার পাসওয়ার্ড ও মেইল নেটওয়ার্কে অরক্ষিতভাবে যায়।</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>অপরিবর্তিত</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5408,6 +5526,10 @@ was read on %4.</source>
         <message>
             <source>Separate addresses with commas</source>
             <translation>ঠিকানাগুলো কমা দিয়ে আলাদা করুন</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>সার্ভার সেটিং</translation>
         </message>
     </context>
     <context>
@@ -5866,6 +5988,10 @@ was read on %4.</source>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>ইনবক্সে ফোকাসড এবং অন্যান্য দেখান</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>সার্ভার পোর্ট পাসওয়ার্ড imap smtp</translation>
         </message>
     </context>
     <context>

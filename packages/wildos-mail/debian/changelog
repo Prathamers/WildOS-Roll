@@ -1,3 +1,17 @@
+wildos-mail (0.2.57) trixie; urgency=medium
+
+  * Settings, Accounts has Server settings, to see and change an account's
+    incoming and outgoing servers, usernames and password (#438). Mail checks
+    them before saving, and keeps the mail, rules and signatures.
+  * When a mail server can't be reached, Mail says which server and port it
+    tried and what went wrong, and says so when it is a POP3 server.
+  * Mail connects on networks where IPv6 is broken, and finds the servers of
+    more addresses with their own domain, such as those at Strato.
+  * Outgoing servers that need another username, no sign-in or the LOGIN
+    method work.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 14:18:25 +0000
+
 wildos-mail (0.2.56) trixie; urgency=medium
 
   * The wheel scrolls the row of search filters sideways again when it is

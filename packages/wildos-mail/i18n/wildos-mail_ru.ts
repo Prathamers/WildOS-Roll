@@ -148,34 +148,6 @@
             <translation>Введите параметры от вашего поставщика почты. Мы заполним то, что сможем найти.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>Входящая почта (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>Сервер</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>Порт</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>Нет</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>Исходящая почта (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>Имя пользователя</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>Без SSL/TLS или STARTTLS ваш пароль и почта передаются по сети незащищёнными.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>Всё это можно изменить позже в разделе «Параметры».</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>Вы входите на странице самого поставщика в защищённом окне, поэтому Wild OS никогда не видит ваш пароль. Доступ можно отозвать в любой момент.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Использовать %1</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>Параметры сервера</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Использовать %1</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Проверка</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Сохранить</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>Всё равно сохранить</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>Войти снова</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Закрыть</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отмена</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>Вход для %1 выполняется на странице поставщика, поэтому изменить эти параметры здесь нельзя.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2532,28 +2547,12 @@
             <translation>Почте не удалось начать соединение. Закройте Почту и откройте её снова.</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Сервер входящей почты не ответил. Проверьте имя сервера и порт, а также подключение этого компьютера к Интернету.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>Ваш поставщик электронной почты не принял этот пароль.</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>Не удалось связаться с сервером входящей почты. %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>Проверьте имя сервера, порт и параметр безопасности.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Сервер исходящей почты не ответил. Проверьте имя сервера и порт, а также подключение этого компьютера к Интернету.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>Сервер исходящей почты не принял этот пароль.</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2814,6 +2813,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>Сообщение в папке «Исходящие» не удалось отправить после нескольких попыток. Откройте «Исходящие», чтобы проверить его. %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>Сервера с именем %1 не существует. Проверьте написание.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>Не удалось найти адрес %1. Проверьте, что этот компьютер подключён к Интернету.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1 отклонил соединение через порт %2. Проверьте порт.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1 не ответил через порт %2. Проверьте порт и не блокирует ли его ваша сеть или VPN.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>Не удалось связаться с %1 через порт %2. Проверьте, что этот компьютер подключён к Интернету.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>Сертификат безопасности %1 сейчас недействителен, поэтому Почта не подключилась. Проверьте дату и время на этом компьютере.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>Сертификат безопасности %1 выдан для другого имени сервера, поэтому Почта не подключилась. Проверьте имя сервера.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>Этот компьютер не доверяет сертификату безопасности %1, поэтому Почта не подключилась.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>Почте не удалось установить безопасное соединение с %1 через порт %2. Проверьте порт и параметр безопасности.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1 не поддерживает STARTTLS на порту %2. Выберите SSL/TLS или другой порт.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1 принял соединение через порт %2, но ничего не прислал. Проверьте порт и параметр безопасности.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 является сервером POP3. Почта работает с IMAP, поэтому ей нужен сервер IMAP вашего поставщика почты.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>%1 на порту %2 не является сервером исходящей почты (SMTP). Проверьте имя сервера и порт.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>%1 на порту %2 не является сервером входящей почты (IMAP). Проверьте имя сервера и порт.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1 закрыл соединение через порт %2. Повторите попытку чуть позже.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 не принял имя пользователя или пароль.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>Новый пароль пока работает, но сохранить его не удалось, поэтому Почта запросит его снова.</translation>
         </message>
     </context>
     <context>
@@ -3423,6 +3490,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>Проверить новую почту и отправить то, что ждёт в папке «Исходящие»</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Параметры сервера</translation>
         </message>
     </context>
     <context>
@@ -5192,6 +5263,53 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>Нет</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>Входящая почта (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>Сервер</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>Порт</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>Имя пользователя</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Пароль</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>Исходящая почта (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>Этому серверу нужен вход с тем же паролем</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>Имя пользователя для исходящей почты</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>Без SSL/TLS или STARTTLS ваш пароль и почта передаются по сети незащищёнными.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>Без изменений</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5416,6 +5534,10 @@ was read on %4.</source>
         <message>
             <source>Separate addresses with commas</source>
             <translation>Разделяйте адреса запятыми</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Параметры сервера</translation>
         </message>
     </context>
     <context>
@@ -5874,6 +5996,10 @@ was read on %4.</source>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>Показывать Отсортированные и Другие во Входящих</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>сервер порт пароль imap smtp</translation>
         </message>
     </context>
     <context>

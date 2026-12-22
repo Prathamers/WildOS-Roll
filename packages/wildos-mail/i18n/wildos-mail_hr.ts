@@ -148,34 +148,6 @@
             <translation>Unesite postavke od svog pružatelja e-pošte. Mi upisujemo ono što možemo pronaći.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>Dolazna pošta (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>Poslužitelj</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>Port</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>Nema</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>Odlazna pošta (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>Korisničko ime</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>Bez SSL/TLS ili STARTTLS zaporka i pošta putuju mrežom nezaštićeni.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>Sve ovo možete promijeniti kasnije u Postavkama.</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>Prijavljujete se na stranici svojeg pružatelja u sigurnom prozoru, pa Wild OS nikad ne vidi vašu lozinku. Pristup možete ukloniti u bilo kojem trenutku.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Koristi %1</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>Postavke poslužitelja</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Koristi %1</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Provjera</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Spremi</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>Svejedno spremi</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>Prijavite se ponovno</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zatvori</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Odustani</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 se prijavljuje na stranici svojeg davatelja usluge, pa se ove postavke ne mogu promijeniti ovdje.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2532,28 +2547,12 @@
             <translation>Pošta nije mogla pokrenuti vezu. Zatvorite Poštu i ponovno je otvorite.</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Poslužitelj dolazne pošte nije odgovorio. Provjerite naziv poslužitelja i port te je li ovo računalo na mreži.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>Vaš pružatelj e-pošte nije prihvatio tu zaporku.</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>Poslužitelj dolazne pošte nije bio dostupan. %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>Provjerite naziv poslužitelja, port i sigurnosnu postavku.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Poslužitelj odlazne pošte nije odgovorio. Provjerite naziv poslužitelja i port te je li ovo računalo na mreži.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>Poslužitelj odlazne pošte nije prihvatio tu zaporku.</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2814,6 +2813,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>Poruka u Izlaznoj pošti nije poslana ni nakon nekoliko pokušaja. Otvorite Izlaznu poštu da je provjerite. %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>Ne postoji poslužitelj s nazivom %1. Provjerite je li dobro napisan.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>Adresa poslužitelja %1 nije pronađena. Provjerite je li ovo računalo na mreži.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1 je odbio vezu na portu %2. Provjerite port.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1 nije odgovorio na portu %2. Provjerite port i blokira li ga vaša mreža ili VPN.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>Nije moguće doći do poslužitelja %1 na portu %2. Provjerite je li ovo računalo na mreži.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>Sigurnosni certifikat poslužitelja %1 trenutačno nije valjan, pa se Pošta nije povezala. Provjerite jesu li datum i vrijeme na ovom računalu točni.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>Sigurnosni certifikat poslužitelja %1 izdan je za drugi naziv poslužitelja, pa se Pošta nije povezala. Provjerite naziv poslužitelja.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>Ovo računalo ne vjeruje sigurnosnom certifikatu poslužitelja %1, pa se Pošta nije povezala.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>Pošta nije mogla uspostaviti sigurnu vezu s poslužiteljem %1 na portu %2. Provjerite port i sigurnosnu postavku.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1 ne nudi STARTTLS na portu %2. Odaberite SSL/TLS ili drugi port.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1 je prihvatio vezu na portu %2, ali nije ništa poslao. Provjerite port i sigurnosnu postavku.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 je POP3 poslužitelj. Pošta radi s IMAP-om, pa joj treba IMAP poslužitelj vašeg davatelja e-pošte.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>%1 na portu %2 nije poslužitelj odlazne pošte (SMTP). Provjerite naziv poslužitelja i port.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>%1 na portu %2 nije poslužitelj dolazne pošte (IMAP). Provjerite naziv poslužitelja i port.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1 je zatvorio vezu na portu %2. Pokušajte ponovno za trenutak.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 nije prihvatio korisničko ime ili zaporku.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>Nova zaporka zasad radi, ali nije spremljena, pa će je Pošta ponovno zatražiti.</translation>
         </message>
     </context>
     <context>
@@ -3423,6 +3490,10 @@ Premjesti račun gore ili dolje: Alt+Up, Alt+Down</translation>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>Provjeri ima li nove pošte i pošalji ono što čeka u Izlaznoj pošti</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Postavke poslužitelja</translation>
         </message>
     </context>
     <context>
@@ -5192,6 +5263,53 @@ je pročitana %4.</translation>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>Nema</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>Dolazna pošta (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>Poslužitelj</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>Port</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>Korisničko ime</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Zaporka</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>Odlazna pošta (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>Ovaj poslužitelj traži prijavu istom zaporkom</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>Korisničko ime za odlaznu poštu</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>Bez SSL/TLS ili STARTTLS zaporka i pošta putuju mrežom nezaštićeni.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>Nepromijenjeno</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5416,6 +5534,10 @@ je pročitana %4.</translation>
         <message>
             <source>Separate addresses with commas</source>
             <translation>Odvojite adrese zarezima</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Postavke poslužitelja</translation>
         </message>
     </context>
     <context>
@@ -5874,6 +5996,10 @@ je pročitana %4.</translation>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>Prikaži Fokusirano i Ostalo u Pristigloj pošti</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>poslužitelj port zaporka lozinka imap smtp</translation>
         </message>
     </context>
     <context>

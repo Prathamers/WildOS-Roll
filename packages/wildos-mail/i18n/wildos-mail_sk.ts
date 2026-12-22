@@ -148,34 +148,6 @@
             <translation>Zadajte nastavenia od svojho poskytovateľa e-mailu. Vyplníme, čo sa nám podarí nájsť.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>Prichádzajúca pošta (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>Server</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>Port</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>Žiadne</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>Odchádzajúca pošta (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>Používateľské meno</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>Bez SSL/TLS alebo STARTTLS prechádzajú vaše heslo a pošta sieťou nechránene.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>Ktorékoľvek z týchto nastavení môžete neskôr zmeniť v Nastaveniach.</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>Prihlasujete sa na vlastnej stránke poskytovateľa v zabezpečenom okne, takže Wild OS nikdy nevidí vaše heslo. Prístup môžete kedykoľvek odobrať.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Použiť %1</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>Nastavenia servera</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Použiť %1</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Kontroluje sa</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Uložiť</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>Napriek tomu uložiť</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>Prihlásiť sa znova</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zavrieť</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušiť</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 sa prihlasuje na stránke svojho poskytovateľa, takže tieto nastavenia sa tu nedajú zmeniť.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2532,28 +2547,12 @@
             <translation>Pošta nedokázala nadviazať pripojenie. Zavrite Poštu a otvorte ju znova.</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Server prichádzajúcej pošty neodpovedal. Skontrolujte názov servera a port a či je tento počítač online.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>Váš poskytovateľ e-mailu toto heslo neprijal.</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>K serveru prichádzajúcej pošty sa nepodarilo pripojiť. %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>Skontrolujte názov servera, port a nastavenie zabezpečenia.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Server odchádzajúcej pošty neodpovedal. Skontrolujte názov servera a port a či je tento počítač online.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>Server odchádzajúcej pošty toto heslo neprijal.</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2814,6 +2813,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>Správu v priečinku Pošta na odoslanie sa nepodarilo odoslať ani po niekoľkých pokusoch. Otvorte tento priečinok a skontrolujte ju. %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>Server s názvom %1 neexistuje. Skontrolujte pravopis.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>Adresu servera %1 sa nepodarilo nájsť. Skontrolujte, či je tento počítač online.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1 odmietol pripojenie na porte %2. Skontrolujte port.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1 neodpovedal na porte %2. Skontrolujte port a či ho neblokuje vaša sieť alebo VPN.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>K serveru %1 sa na porte %2 nepodarilo dostať. Skontrolujte, či je tento počítač online.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>Certifikát zabezpečenia servera %1 teraz nie je platný, preto sa Pošta nepripojila. Skontrolujte, či má tento počítač správny dátum a čas.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>Certifikát zabezpečenia servera %1 je pre iný názov servera, preto sa Pošta nepripojila. Skontrolujte názov servera.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>Tento počítač nedôveruje certifikátu zabezpečenia servera %1, preto sa Pošta nepripojila.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>Pošta nedokázala nadviazať zabezpečené pripojenie k serveru %1 na porte %2. Skontrolujte port a nastavenie zabezpečenia.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1 na porte %2 neponúka STARTTLS. Vyberte SSL/TLS alebo iný port.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1 prijal pripojenie na porte %2, ale nič neposlal. Skontrolujte port a nastavenie zabezpečenia.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 je server POP3. Pošta pracuje s IMAP, preto potrebuje server IMAP vášho poskytovateľa e-mailu.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>%1 na porte %2 nie je server odchádzajúcej pošty (SMTP). Skontrolujte názov servera a port.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>%1 na porte %2 nie je server prichádzajúcej pošty (IMAP). Skontrolujte názov servera a port.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1 ukončil pripojenie na porte %2. Skúste to o chvíľu znova.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 neprijal používateľské meno alebo heslo.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>Nové heslo zatiaľ funguje, ale nepodarilo sa ho uložiť, takže si ho Pošta vyžiada znova.</translation>
         </message>
     </context>
     <context>
@@ -3423,6 +3490,10 @@ Presunúť účet nahor alebo nadol: Alt+Šípka nahor, Alt+Šípka nadol</trans
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>Skontrolovať novú poštu a odoslať to, čo čaká v Pošte na odoslanie</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Nastavenia servera</translation>
         </message>
     </context>
     <context>
@@ -5192,6 +5263,53 @@ bola prečítaná %4.</translation>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>Žiadne</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>Prichádzajúca pošta (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>Server</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>Port</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>Používateľské meno</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Heslo</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>Odchádzajúca pošta (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>Tento server vyžaduje prihlásenie rovnakým heslom</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>Používateľské meno pre odchádzajúcu poštu</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>Bez SSL/TLS alebo STARTTLS prechádzajú vaše heslo a pošta sieťou nechránene.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>Bez zmeny</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5416,6 +5534,10 @@ bola prečítaná %4.</translation>
         <message>
             <source>Separate addresses with commas</source>
             <translation>Adresy oddeľte čiarkami</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Nastavenia servera</translation>
         </message>
     </context>
     <context>
@@ -5874,6 +5996,10 @@ bola prečítaná %4.</translation>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>Zobraziť Prioritné a Ostatné v Doručenej pošte</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>server port heslo imap smtp</translation>
         </message>
     </context>
     <context>

@@ -148,34 +148,6 @@
             <translation>Ievadiet iestatījumus no sava e-pasta pakalpojumu sniedzēja. Mēs aizpildām to, ko varam atrast.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>Ienākošais pasts (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>Serveris</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>Ports</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>Nav</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>Izejošais pasts (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>Lietotājvārds</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>Bez SSL/TLS vai STARTTLS jūsu parole un pasts šķērso tīklu neaizsargāti.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>Jebkuru no šiem varat mainīt vēlāk iestatījumos.</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>Jūs pierakstāties pakalpojumu sniedzēja paša lapā drošā logā, tāpēc Wild OS nekad neredz jūsu paroli. Piekļuvi varat noņemt jebkurā laikā.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Izmantot %1</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>Servera iestatījumi</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Izmantot %1</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Notiek pārbaude</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Saglabāt</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>Tomēr saglabāt</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>Pierakstīties vēlreiz</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Aizvērt</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atcelt</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 pierakstās sava pakalpojuma sniedzēja lapā, tāpēc šos iestatījumus šeit nevar mainīt.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2532,28 +2547,12 @@
             <translation>Pasts nevarēja sākt savienojumu. Aizveriet Pastu un atveriet to vēlreiz.</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Ienākošā pasta serveris neatbildēja. Pārbaudiet servera nosaukumu un portu un to, vai šis dators ir tiešsaistē.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>Jūsu e-pasta pakalpojumu sniedzējs nepieņēma šo paroli.</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>Ienākošā pasta serveri nevarēja sasniegt. %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>Pārbaudiet servera nosaukumu, portu un drošības iestatījumu.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Izejošā pasta serveris neatbildēja. Pārbaudiet servera nosaukumu un portu un to, vai šis dators ir tiešsaistē.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>Izejošā pasta serveris nepieņēma šo paroli.</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2814,6 +2813,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>Ziņojumu izsūtnē pēc vairākiem mēģinājumiem nevarēja nosūtīt. Atveriet izsūtni, lai to pārbaudītu. %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>Nav servera ar nosaukumu %1. Pārbaudiet pareizrakstību.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>Nevarēja atrast %1 adresi. Pārbaudiet, vai šis dators ir tiešsaistē.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1 noraidīja savienojumu portā %2. Pārbaudiet portu.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1 neatbildēja portā %2. Pārbaudiet portu un to, vai jūsu tīkls vai VPN to nebloķē.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>Nevarēja sasniegt %1 portā %2. Pārbaudiet, vai šis dators ir tiešsaistē.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>%1 drošības sertifikāts pašlaik nav derīgs, tāpēc Pasts neizveidoja savienojumu. Pārbaudiet, vai šī datora datums un laiks ir pareizi.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>%1 drošības sertifikāts ir paredzēts citam servera nosaukumam, tāpēc Pasts neizveidoja savienojumu. Pārbaudiet servera nosaukumu.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>Šis dators neuzticas %1 drošības sertifikātam, tāpēc Pasts neizveidoja savienojumu.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>Pasts nevarēja izveidot drošu savienojumu ar %1 portā %2. Pārbaudiet portu un drošības iestatījumu.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1 nepiedāvā STARTTLS portā %2. Izvēlieties SSL/TLS vai citu portu.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1 pieņēma savienojumu portā %2, bet neko nenosūtīja. Pārbaudiet portu un drošības iestatījumu.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 ir POP3 serveris. Pasts strādā ar IMAP, tāpēc tam vajadzīgs jūsu e-pasta pakalpojuma sniedzēja IMAP serveris.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>%1 portā %2 nav izejošā pasta serveris (SMTP). Pārbaudiet servera nosaukumu un portu.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>%1 portā %2 nav ienākošā pasta serveris (IMAP). Pārbaudiet servera nosaukumu un portu.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1 aizvēra savienojumu portā %2. Pēc brīža mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 nepieņēma lietotājvārdu vai paroli.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>Jaunā parole pagaidām darbojas, bet to nevarēja saglabāt, tāpēc Pasts to prasīs vēlreiz.</translation>
         </message>
     </context>
     <context>
@@ -3423,6 +3490,10 @@ Pārvietot kontu uz augšu vai uz leju: Alt+Up, Alt+Down</translation>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>Pārbaudīt jaunu pastu un nosūtīt to, kas gaida Izsūtnē</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Servera iestatījumi</translation>
         </message>
     </context>
     <context>
@@ -5192,6 +5263,53 @@ tika izlasīts %4.</translation>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>Nav</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>Ienākošais pasts (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>Serveris</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>Ports</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>Lietotājvārds</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Parole</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>Izejošais pasts (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>Šim serverim ir jāpierakstās ar to pašu paroli</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>Izejošā pasta lietotājvārds</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>Bez SSL/TLS vai STARTTLS jūsu parole un pasts šķērso tīklu neaizsargāti.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>Nemainīta</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5416,6 +5534,10 @@ tika izlasīts %4.</translation>
         <message>
             <source>Separate addresses with commas</source>
             <translation>Atdaliet adreses ar komatiem</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Servera iestatījumi</translation>
         </message>
     </context>
     <context>
@@ -5874,6 +5996,10 @@ tika izlasīts %4.</translation>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>Rādīt Prioritārie un Citi iesūtnē</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>serveris ports parole imap smtp</translation>
         </message>
     </context>
     <context>

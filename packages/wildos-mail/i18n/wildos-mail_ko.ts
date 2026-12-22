@@ -148,34 +148,6 @@
             <translation>메일 공급자가 알려 주는 설정을 입력하세요. 찾을 수 있는 항목은 채워 드립니다.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>받는 메일(IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>서버</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>포트</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>없음</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>보내는 메일(SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>사용자 이름</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>SSL/TLS 또는 STARTTLS 없이는 암호와 메일이 보호되지 않은 채 네트워크를 지나갑니다.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>나중에 설정에서 언제든지 변경할 수 있습니다.</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>제공업체의 페이지에서 보안 창으로 로그인하므로 Wild OS는 암호를 볼 수 없습니다. 액세스 권한은 언제든지 해제할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 사용</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>서버 설정</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 사용</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>확인 중</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>저장</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>그래도 저장</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>다시 로그인</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>닫기</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 계정은 공급자의 페이지에서 로그인하므로 이 설정을 여기에서 바꿀 수 없습니다.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2524,28 +2539,12 @@
             <translation>메일에서 연결을 시작할 수 없었습니다. 메일을 닫았다가 다시 여세요.</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>받는 메일 서버가 응답하지 않습니다. 서버 이름과 포트를 확인하고 이 PC가 온라인인지 확인하세요.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>메일 공급자에서 이 암호를 허용하지 않았습니다.</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>받는 메일 서버에 연결할 수 없었습니다. %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>서버 이름, 포트, 보안 설정을 확인하세요.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>보내는 메일 서버가 응답하지 않습니다. 서버 이름과 포트를 확인하고 이 PC가 온라인인지 확인하세요.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>보내는 메일 서버에서 이 암호를 허용하지 않았습니다.</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2806,6 +2805,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>보낼 편지함의 메시지를 여러 번 시도했지만 보내지 못했습니다. 보낼 편지함을 열어 확인하세요. %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>%1(이)라는 서버가 없습니다. 철자를 확인하세요.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>%1의 주소를 찾을 수 없습니다. 이 PC가 온라인인지 확인하세요.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1에서 포트 %2의 연결을 거부했습니다. 포트를 확인하세요.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1에서 포트 %2에 응답하지 않습니다. 포트를 확인하고 네트워크나 VPN이 차단하지 않는지 확인하세요.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>포트 %2에서 %1에 연결할 수 없습니다. 이 PC가 온라인인지 확인하세요.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>%1의 보안 인증서가 유효 기간이 아니어서 메일이 연결하지 않았습니다. 이 PC의 날짜와 시간이 맞는지 확인하세요.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>%1의 보안 인증서가 다른 서버 이름의 것이어서 메일이 연결하지 않았습니다. 서버 이름을 확인하세요.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>이 PC가 %1의 보안 인증서를 신뢰하지 않아 메일이 연결하지 않았습니다.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>메일이 포트 %2에서 %1에 안전하게 연결할 수 없습니다. 포트와 보안 설정을 확인하세요.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1은(는) 포트 %2에서 STARTTLS를 제공하지 않습니다. SSL/TLS나 다른 포트를 선택하세요.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1에서 포트 %2의 연결을 받았지만 아무것도 보내지 않았습니다. 포트와 보안 설정을 확인하세요.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1은(는) POP3 서버입니다. 메일은 IMAP으로 작동하므로 이메일 공급자의 IMAP 서버가 필요합니다.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>포트 %2의 %1은(는) 보내는 메일 서버(SMTP)가 아닙니다. 서버 이름과 포트를 확인하세요.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>포트 %2의 %1은(는) 받는 메일 서버(IMAP)가 아닙니다. 서버 이름과 포트를 확인하세요.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1에서 포트 %2의 연결을 닫았습니다. 잠시 후 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1에서 사용자 이름이나 암호를 받아들이지 않았습니다.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>새 암호가 지금은 작동하지만 저장할 수 없어서 메일이 다시 물어봅니다.</translation>
         </message>
     </context>
     <context>
@@ -3415,6 +3482,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>새 메일을 확인하고 보낼 편지함에서 대기 중인 메일을 보냅니다</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>서버 설정</translation>
         </message>
     </context>
     <context>
@@ -5176,6 +5247,53 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>없음</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>받는 메일(IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>서버</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>포트</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>사용자 이름</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>암호</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>보내는 메일(SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>이 서버는 같은 암호로 로그인해야 함</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>보내는 메일의 사용자 이름</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>SSL/TLS 또는 STARTTLS 없이는 암호와 메일이 보호되지 않은 채 네트워크를 지나갑니다.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>변경 안 함</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5400,6 +5518,10 @@ was read on %4.</source>
         <message>
             <source>Separate addresses with commas</source>
             <translation>주소는 쉼표로 구분하세요</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>서버 설정</translation>
         </message>
     </context>
     <context>
@@ -5858,6 +5980,10 @@ was read on %4.</source>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>받은 편지함에 중요 및 기타 표시</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>서버 포트 암호 비밀번호 imap smtp</translation>
         </message>
     </context>
     <context>

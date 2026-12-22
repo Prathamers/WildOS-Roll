@@ -14,6 +14,7 @@ ColumnLayout {
     signal addAccount()
     signal importMail()
     signal signIn(string accountId)
+    signal editServers(string accountId)
     signal removeAccount(var account)
 
     // The account whose settings are open; the default one to begin with.
@@ -247,6 +248,7 @@ ColumnLayout {
                         }
                     }
                     UI.Label {
+                        visible: !row.open || !row.account.problem
                         text: row.account.problem ? row.account.problem
                             : row.account.connected ? qsTr("Up to date") : MailEngine.online ? qsTr("Connecting") : qsTr("Offline")
                         color: row.account.problem ? UI.Style.warning : UI.Style.inkMuted
@@ -268,6 +270,16 @@ ColumnLayout {
                         rowMenu.accountId = row.accountId;
                         rowMenu.popup();
                     }
+                }
+
+                // In full; closed, the line above shows the start of it.
+                UI.Label {
+                    visible: row.open && (row.account.problem || "").length > 0
+                    Layout.fillWidth: true
+                    text: row.account.problem || ""
+                    size: 13
+                    color: UI.Style.warning
+                    wrapMode: Text.WordWrap
                 }
 
                 GridLayout {
@@ -487,8 +499,16 @@ ColumnLayout {
                         text: qsTr("Send new mail from this account")
                         size: 13
                     }
-                    Item {
-                        Layout.fillWidth: true
+                }
+                Flow {
+                    visible: row.open
+                    Layout.fillWidth: true
+                    spacing: 10
+                    UI.Button {
+                        text: qsTr("Server settings")
+                        size: "small"
+                        iconName: "server"
+                        onClicked: accounts.editServers(row.accountId)
                     }
                     UI.Button {
                         text: qsTr("Sign in again")

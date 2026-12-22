@@ -148,34 +148,6 @@
             <translation>Adja meg az e-mail-szolgáltatótól kapott beállításokat. Amit tudunk, kitöltjük.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>Bejövő levelek (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>Kiszolgáló</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>Port</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>Nincs</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>Kimenő levelek (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>Felhasználónév</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>SSL/TLS vagy STARTTLS nélkül a jelszava és a levelei védelem nélkül haladnak át a hálózaton.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>Mindezt később módosíthatja a Beállításokban.</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>A szolgáltatója saját oldalán jelentkezik be, egy biztonságos ablakban, így a Wild OS soha nem látja a jelszavát. A hozzáférést bármikor visszavonhatja.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 használata</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>Kiszolgáló beállításai</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 használata</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Ellenőrzés</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Mentés</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>Mentés mindenképpen</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>Bejelentkezés újra</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Bezárás</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Mégse</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>A(z) %1 a szolgáltató saját oldalán jelentkezik be, ezért ezek a beállítások itt nem módosíthatók.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2524,28 +2539,12 @@
             <translation>A Levelezés nem tudott kapcsolatot indítani. Zárja be a Levelezést, és nyissa meg újra.</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>A bejövő levelek kiszolgálója nem válaszolt. Ellenőrizze a kiszolgáló nevét és portját, valamint hogy a számítógép online van-e.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>Az e-mail-szolgáltató nem fogadta el ezt a jelszót.</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>A bejövő levelek kiszolgálója nem érhető el. %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>Ellenőrizze a kiszolgáló nevét, a portot és a biztonsági beállítást.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>A kimenő levelek kiszolgálója nem válaszolt. Ellenőrizze a kiszolgáló nevét és portját, valamint hogy a számítógép online van-e.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>A kimenő levelek kiszolgálója nem fogadta el ezt a jelszót.</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2806,6 +2805,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>A Kimenő levelek egyik üzenetét több próbálkozás után sem sikerült elküldeni. Nyissa meg a Kimenő leveleket az ellenőrzéshez. %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>Nincs %1 nevű kiszolgáló. Ellenőrizze az írásmódot.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>A(z) %1 címe nem található. Ellenőrizze, hogy a számítógép online van-e.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>A(z) %1 elutasította a kapcsolatot a(z) %2 porton. Ellenőrizze a portot.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>A(z) %1 nem válaszolt a(z) %2 porton. Ellenőrizze a portot, és azt, hogy a hálózat vagy a VPN nem tiltja-e.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>A(z) %1 nem érhető el a(z) %2 porton. Ellenőrizze, hogy a számítógép online van-e.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>A(z) %1 biztonsági tanúsítványa jelenleg nem érvényes, ezért a Levelezés nem csatlakozott. Ellenőrizze, hogy helyes-e a számítógép dátuma és ideje.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>A(z) %1 biztonsági tanúsítványa másik kiszolgálónévhez tartozik, ezért a Levelezés nem csatlakozott. Ellenőrizze a kiszolgáló nevét.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>Ez a számítógép nem bízik meg a(z) %1 biztonsági tanúsítványában, ezért a Levelezés nem csatlakozott.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>A Levelezés nem tudott biztonságos kapcsolatot létesíteni a következővel: %1, port: %2. Ellenőrizze a portot és a biztonsági beállítást.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>A(z) %1 nem kínál STARTTLS-t a(z) %2 porton. Válassza az SSL/TLS lehetőséget vagy egy másik portot.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>A(z) %1 fogadta a kapcsolatot a(z) %2 porton, de nem küldött semmit. Ellenőrizze a portot és a biztonsági beállítást.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>A(z) %1 POP3-kiszolgáló. A Levelezés IMAP-pal működik, ezért az e-mail-szolgáltató IMAP-kiszolgálójára van szüksége.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>A(z) %1 a(z) %2 porton nem kimenő levelek kiszolgálója (SMTP). Ellenőrizze a kiszolgáló nevét és a portot.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>A(z) %1 a(z) %2 porton nem bejövő levelek kiszolgálója (IMAP). Ellenőrizze a kiszolgáló nevét és a portot.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>A(z) %1 lezárta a kapcsolatot a(z) %2 porton. Próbálja újra egy kis idő múlva.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>A(z) %1 nem fogadta el a felhasználónevet vagy a jelszót.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>Az új jelszó egyelőre működik, de nem sikerült menteni, ezért a Levelezés újra kérni fogja.</translation>
         </message>
     </context>
     <context>
@@ -3415,6 +3482,10 @@ Fiók mozgatása fel vagy le: Alt+Fel, Alt+Le</translation>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>Új levelek keresése és a Kimenő levelek között várakozók elküldése</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Kiszolgáló beállításai</translation>
         </message>
     </context>
     <context>
@@ -5176,6 +5247,53 @@ elolvasva: %4.</translation>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>Nincs</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>Bejövő levelek (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>Kiszolgáló</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>Port</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>Felhasználónév</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Jelszó</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>Kimenő levelek (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>Ehhez a kiszolgálóhoz be kell jelentkezni ugyanazzal a jelszóval</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>Felhasználónév a kimenő levelekhez</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>SSL/TLS vagy STARTTLS nélkül a jelszava és a levelei védelem nélkül haladnak át a hálózaton.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>Változatlan</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5400,6 +5518,10 @@ elolvasva: %4.</translation>
         <message>
             <source>Separate addresses with commas</source>
             <translation>A címeket vesszővel válassza el</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Kiszolgáló beállításai</translation>
         </message>
     </context>
     <context>
@@ -5858,6 +5980,10 @@ elolvasva: %4.</translation>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>Fontos és Egyéb megjelenítése a Beérkezett üzenetek között</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>kiszolgáló szerver port jelszó imap smtp</translation>
         </message>
     </context>
     <context>

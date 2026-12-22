@@ -862,7 +862,7 @@ UI.AppWindow {
                 required property var modelData
                 visible: MailEngine.online && window.section === "mail"
                 Layout.fillWidth: true
-                implicitHeight: 40
+                implicitHeight: Math.max(40, problemText.implicitHeight + 16)
                 color: UI.Style.warningSoft
 
                 RowLayout {
@@ -876,10 +876,18 @@ UI.AppWindow {
                         color: UI.Style.warning
                     }
                     UI.Label {
+                        id: problemText
                         Layout.fillWidth: true
                         text: modelData.name + ": " + modelData.text
                         size: 13
+                        wrapMode: Text.WordWrap
+                        maximumLineCount: 3
                         elide: Text.ElideRight
+                    }
+                    UI.Button {
+                        size: "small"
+                        text: qsTr("Server settings")
+                        onClicked: editAccount.edit(modelData.accountId)
                     }
                     UI.Button {
                         size: "small"
@@ -1669,6 +1677,9 @@ UI.AppWindow {
                         onSignIn: function (accountId) {
                             signInDialog.ask(accountId);
                         }
+                        onEditServers: function (accountId) {
+                            editAccount.edit(accountId);
+                        }
                     }
 
                     // No account yet.
@@ -1711,6 +1722,13 @@ UI.AppWindow {
 
     AddAccount {
         id: addAccount
+    }
+
+    EditAccount {
+        id: editAccount
+        onSignIn: function (accountId) {
+            signInDialog.ask(accountId);
+        }
     }
 
     SweepDialog {

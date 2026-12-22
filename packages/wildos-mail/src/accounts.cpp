@@ -71,6 +71,9 @@ QVariantMap Account::toMap() const
         {QStringLiteral("smtpPort"), smtpPort},
         {QStringLiteral("smtpSecurity"), smtpSecurity},
         {QStringLiteral("user"), user},
+        {QStringLiteral("smtpUser"), smtpUser},
+        {QStringLiteral("smtpSignIn"), smtpSignIn},
+        {QStringLiteral("smtpMechanism"), smtpMechanism},
         {QStringLiteral("auth"), auth},
         {QStringLiteral("keepAll"), keepAll},
         {QStringLiteral("keepDays"), keepDays},
@@ -103,6 +106,9 @@ Account Account::fromMap(const QVariantMap &map)
     a.smtpPort = map.value(QStringLiteral("smtpPort"), 465).toInt();
     a.smtpSecurity = map.value(QStringLiteral("smtpSecurity"), QStringLiteral("ssl")).toString();
     a.user = map.value(QStringLiteral("user")).toString();
+    a.smtpUser = map.value(QStringLiteral("smtpUser")).toString();
+    a.smtpSignIn = map.value(QStringLiteral("smtpSignIn"), true).toBool();
+    a.smtpMechanism = map.value(QStringLiteral("smtpMechanism"), QStringLiteral("PLAIN")).toString();
     a.auth = map.value(QStringLiteral("auth"), QStringLiteral("password")).toString();
     a.keepAll = map.value(QStringLiteral("keepAll"), true).toBool();
     if (map.contains(QStringLiteral("keepDays"))) {

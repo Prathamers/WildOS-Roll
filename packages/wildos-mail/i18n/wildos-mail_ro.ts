@@ -148,34 +148,6 @@
             <translation>Introduceți setările de la furnizorul de e-mail. Completăm ce putem găsi.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>Poștă de intrare (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>Server</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>Port</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>Niciuna</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>Poștă de ieșire (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>Nume de utilizator</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>Fără SSL/TLS sau STARTTLS, parola și poșta dvs. circulă neprotejate prin rețea.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>Puteți modifica oricare dintre acestea mai târziu în Setări.</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>Vă conectați pe pagina proprie a furnizorului, într-o fereastră securizată, așa că Wild OS nu vă vede niciodată parola. Puteți elimina accesul oricând.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Folosiți %1</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>Setări server</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Folosiți %1</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Se verifică</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Salvare</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>Salvați oricum</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>Conectare din nou</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Închidere</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anulare</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 se conectează pe pagina furnizorului său, așa că aceste setări nu pot fi modificate aici.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2532,28 +2547,12 @@
             <translation>Poștă nu a putut porni o conexiune. Închideți Poștă și deschideți-o din nou.</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Serverul de poștă de intrare nu a răspuns. Verificați numele serverului și portul, precum și dacă acest PC este online.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>Furnizorul de e-mail nu a acceptat acea parolă.</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>Serverul de poștă de intrare nu a putut fi accesat. %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>Verificați numele serverului, portul și setarea de securitate.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Serverul de poștă de ieșire nu a răspuns. Verificați numele serverului și portul, precum și dacă acest PC este online.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>Serverul de poștă de ieșire nu a acceptat acea parolă.</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2814,6 +2813,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>Un mesaj din Outbox nu a putut fi trimis după mai multe încercări. Deschideți Outbox pentru a-l verifica. %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>Nu există niciun server numit %1. Verificați ortografia.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>Adresa %1 nu a putut fi găsită. Verificați dacă acest PC este online.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1 a refuzat conexiunea pe portul %2. Verificați portul.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1 nu a răspuns pe portul %2. Verificați portul și dacă rețeaua sau VPN-ul nu îl blochează.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>Nu s-a putut ajunge la %1 pe portul %2. Verificați dacă acest PC este online.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>Certificatul de securitate al %1 nu este valabil acum, așa că Poștă nu s-a conectat. Verificați dacă data și ora acestui PC sunt corecte.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>Certificatul de securitate al %1 este pentru alt nume de server, așa că Poștă nu s-a conectat. Verificați numele serverului.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>Acest PC nu are încredere în certificatul de securitate al %1, așa că Poștă nu s-a conectat.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>Poștă nu a putut face o conexiune securizată la %1 pe portul %2. Verificați portul și setarea de securitate.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1 nu oferă STARTTLS pe portul %2. Alegeți SSL/TLS sau alt port.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1 a acceptat conexiunea pe portul %2, dar nu a trimis nimic. Verificați portul și setarea de securitate.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 este un server POP3. Poștă funcționează cu IMAP, așa că are nevoie de serverul IMAP al furnizorului dvs. de e-mail.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>%1 pe portul %2 nu este un server de poștă de ieșire (SMTP). Verificați numele serverului și portul.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>%1 pe portul %2 nu este un server de poștă de intrare (IMAP). Verificați numele serverului și portul.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1 a închis conexiunea pe portul %2. Încercați din nou peste puțin timp.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 nu a acceptat numele de utilizator sau parola.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>Parola nouă funcționează deocamdată, dar nu a putut fi salvată, așa că Poștă o va cere din nou.</translation>
         </message>
     </context>
     <context>
@@ -3423,6 +3490,10 @@ Mutarea unui cont în sus sau în jos: Alt+Up, Alt+Down</translation>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>Verificare e-mailuri noi și trimitere a ce așteaptă în Outbox</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Setări server</translation>
         </message>
     </context>
     <context>
@@ -5192,6 +5263,53 @@ a fost citit la %4.</translation>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>Niciuna</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>Poștă de intrare (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>Server</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>Port</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>Nume de utilizator</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Parolă</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>Poștă de ieșire (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>Acest server necesită conectare, cu aceeași parolă</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>Nume de utilizator pentru poșta de ieșire</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>Fără SSL/TLS sau STARTTLS, parola și poșta dvs. circulă neprotejate prin rețea.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>Neschimbată</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5416,6 +5534,10 @@ a fost citit la %4.</translation>
         <message>
             <source>Separate addresses with commas</source>
             <translation>Separați adresele prin virgule</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Setări server</translation>
         </message>
     </context>
     <context>
@@ -5874,6 +5996,10 @@ a fost citit la %4.</translation>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>Afișează Prioritare și Altele în Inbox</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>server port parolă imap smtp</translation>
         </message>
     </context>
     <context>

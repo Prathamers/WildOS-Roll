@@ -148,34 +148,6 @@
             <translation>E-posta sağlayıcınızın ayarlarını girin. Bulabildiklerimizi dolduruyoruz.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>Gelen posta (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>Sunucu</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>Bağlantı noktası</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>Yok</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>Giden posta (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>Kullanıcı adı</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>SSL/TLS veya STARTTLS olmadan parolanız ve postanız ağ üzerinde korumasız geçer.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>Bunların hepsini daha sonra Ayarlar'da değiştirebilirsiniz.</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>Sağlayıcınızın kendi sayfasında, güvenli bir pencerede oturum açarsınız, bu yüzden Wild OS parolanızı hiçbir zaman görmez. Erişimi istediğiniz zaman kaldırabilirsiniz.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 kullan</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>Sunucu ayarları</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 kullan</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Denetleniyor</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Kaydet</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>Yine de kaydet</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>Yeniden oturum aç</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Kapat</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>İptal</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 oturumu sağlayıcısının kendi sayfasında açar, bu yüzden bu ayarlar burada değiştirilemez.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2524,28 +2539,12 @@
             <translation>Posta bir bağlantı başlatamadı. Posta'yı kapatıp yeniden açın.</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Gelen posta sunucusu yanıt vermedi. Sunucu adını ve bağlantı noktasını, ayrıca bu bilgisayarın çevrimiçi olduğunu denetleyin.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>E-posta sağlayıcınız bu parolayı kabul etmedi.</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>Gelen posta sunucusuna ulaşılamadı. %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>Sunucu adını, bağlantı noktasını ve güvenlik ayarını denetleyin.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Giden posta sunucusu yanıt vermedi. Sunucu adını ve bağlantı noktasını, ayrıca bu bilgisayarın çevrimiçi olduğunu denetleyin.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>Giden posta sunucusu bu parolayı kabul etmedi.</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2806,6 +2805,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>Giden Kutusu'ndaki bir ileti birkaç denemeden sonra gönderilemedi. Denetlemek için Giden Kutusu'nu açın. %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>%1 adında bir sunucu yok. Yazımı denetleyin.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>%1 adresi bulunamadı. Bu bilgisayarın çevrimiçi olduğunu denetleyin.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1, %2 numaralı bağlantı noktasında bağlantıyı reddetti. Bağlantı noktasını denetleyin.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1, %2 numaralı bağlantı noktasında yanıt vermedi. Bağlantı noktasını ve ağınızın ya da VPN'inizin bunu engellemediğini denetleyin.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>%2 numaralı bağlantı noktasında %1 sunucusuna ulaşılamadı. Bu bilgisayarın çevrimiçi olduğunu denetleyin.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>%1 sunucusunun güvenlik sertifikası şu anda geçerli değil, bu yüzden Posta bağlanmadı. Bu bilgisayarın tarih ve saatinin doğru olduğunu denetleyin.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>%1 sunucusunun güvenlik sertifikası başka bir sunucu adına ait, bu yüzden Posta bağlanmadı. Sunucu adını denetleyin.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>Bu bilgisayar %1 sunucusunun güvenlik sertifikasına güvenmiyor, bu yüzden Posta bağlanmadı.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>Posta, %2 numaralı bağlantı noktasında %1 ile güvenli bağlantı kuramadı. Bağlantı noktasını ve güvenlik ayarını denetleyin.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1, %2 numaralı bağlantı noktasında STARTTLS sunmuyor. SSL/TLS'yi veya başka bir bağlantı noktasını seçin.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1, %2 numaralı bağlantı noktasında bağlantıyı kabul etti ama hiçbir şey göndermedi. Bağlantı noktasını ve güvenlik ayarını denetleyin.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 bir POP3 sunucusu. Posta IMAP ile çalışır, bu yüzden bunun yerine e-posta sağlayıcınızın IMAP sunucusu gerekir.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>%2 numaralı bağlantı noktasındaki %1 bir giden posta sunucusu (SMTP) değil. Sunucu adını ve bağlantı noktasını denetleyin.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>%2 numaralı bağlantı noktasındaki %1 bir gelen posta sunucusu (IMAP) değil. Sunucu adını ve bağlantı noktasını denetleyin.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1, %2 numaralı bağlantı noktasındaki bağlantıyı kapattı. Birazdan yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 kullanıcı adını veya parolayı kabul etmedi.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>Yeni parola şimdilik çalışıyor ama kaydedilemedi, bu yüzden Posta onu yeniden soracak.</translation>
         </message>
     </context>
     <context>
@@ -3415,6 +3482,10 @@ Hesabı yukarı ya da aşağı taşı: Alt+Yukarı, Alt+Aşağı</translation>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>Yeni postaları denetle ve Giden Kutusu'nda bekleyenleri gönder</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Sunucu ayarları</translation>
         </message>
     </context>
     <context>
@@ -5176,6 +5247,53 @@ Gönderilme: %3
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>Yok</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>Gelen posta (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>Sunucu</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>Bağlantı noktası</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>Kullanıcı adı</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Parola</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>Giden posta (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>Bu sunucu aynı parolayla oturum açmayı gerektirir</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>Giden posta için kullanıcı adı</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>SSL/TLS veya STARTTLS olmadan parolanız ve postanız ağ üzerinde korumasız geçer.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>Değişmedi</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5400,6 +5518,10 @@ Gönderilme: %3
         <message>
             <source>Separate addresses with commas</source>
             <translation>Adresleri virgülle ayırın</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Sunucu ayarları</translation>
         </message>
     </context>
     <context>
@@ -5858,6 +5980,10 @@ Gönderilme: %3
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>Gelen Kutusu'nda Odaklanmış ve Diğer'i göster</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>sunucu bağlantı noktası parola imap smtp</translation>
         </message>
     </context>
     <context>

@@ -148,34 +148,6 @@
             <translation>Įveskite nustatymus iš savo el. pašto teikėjo. Užpildome tai, ką randame.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>Gaunamasis paštas (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>Serveris</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>Prievadas</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>Nėra</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>Siunčiamasis paštas (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>Naudotojo vardas</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>Be SSL/TLS ar STARTTLS jūsų slaptažodis ir paštas keliauja tinklu neapsaugoti.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>Bet ką iš to vėliau galite pakeisti Parametruose.</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>Prisijungiate paties paslaugų teikėjo puslapyje saugiame lange, todėl Wild OS niekada nemato jūsų slaptažodžio. Prieigą galite pašalinti bet kada.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Naudoti %1</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>Serverio nustatymai</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Naudoti %1</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Tikrinama</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Įrašyti</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>Vis tiek įrašyti</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>Prisijungti iš naujo</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Uždaryti</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atšaukti</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>%1 prisijungia savo teikėjo puslapyje, todėl šių nustatymų čia pakeisti negalima.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2532,28 +2547,12 @@
             <translation>Paštas nepaleido ryšio. Uždarykite Paštą ir atidarykite iš naujo.</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Gaunamojo pašto serveris neatsakė. Patikrinkite serverio pavadinimą ir prievadą bei ar šis kompiuteris prisijungęs prie interneto.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>Jūsų el. pašto teikėjas nepriėmė šio slaptažodžio.</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>Gaunamojo pašto serverio pasiekti nepavyko. %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>Patikrinkite serverio pavadinimą, prievadą ir saugos nustatymą.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Siunčiamojo pašto serveris neatsakė. Patikrinkite serverio pavadinimą ir prievadą bei ar šis kompiuteris prisijungęs prie interneto.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>Siunčiamojo pašto serveris nepriėmė šio slaptažodžio.</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2814,6 +2813,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>Laiško iš Siunčiamųjų nepavyko išsiųsti po kelių bandymų. Atidarykite Siunčiamuosius ir patikrinkite. %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>Nėra serverio pavadinimu %1. Patikrinkite rašybą.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>Nepavyko rasti %1 adreso. Patikrinkite, ar šis kompiuteris prisijungęs prie interneto.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>%1 atmetė ryšį per prievadą %2. Patikrinkite prievadą.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>%1 neatsakė per prievadą %2. Patikrinkite prievadą ir ar jo neblokuoja tinklas arba VPN.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>Nepavyko pasiekti %1 per prievadą %2. Patikrinkite, ar šis kompiuteris prisijungęs prie interneto.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>%1 saugos sertifikatas šiuo metu negalioja, todėl Paštas neprisijungė. Patikrinkite, ar šio kompiuterio data ir laikas teisingi.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>%1 saugos sertifikatas skirtas kitam serverio pavadinimui, todėl Paštas neprisijungė. Patikrinkite serverio pavadinimą.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>Šis kompiuteris nepasitiki %1 saugos sertifikatu, todėl Paštas neprisijungė.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>Paštas negalėjo užmegzti saugaus ryšio su %1 per prievadą %2. Patikrinkite prievadą ir saugos nustatymą.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>%1 nesiūlo STARTTLS per prievadą %2. Pasirinkite SSL/TLS arba kitą prievadą.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>%1 priėmė ryšį per prievadą %2, bet nieko neatsiuntė. Patikrinkite prievadą ir saugos nustatymą.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>%1 yra POP3 serveris. Paštas veikia su IMAP, todėl jam reikia jūsų el. pašto teikėjo IMAP serverio.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>%1 per prievadą %2 nėra siunčiamojo pašto serveris (SMTP). Patikrinkite serverio pavadinimą ir prievadą.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>%1 per prievadą %2 nėra gaunamojo pašto serveris (IMAP). Patikrinkite serverio pavadinimą ir prievadą.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>%1 nutraukė ryšį per prievadą %2. Po akimirkos bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>%1 nepriėmė naudotojo vardo arba slaptažodžio.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>Naujasis slaptažodis kol kas veikia, bet jo nepavyko įrašyti, todėl Paštas vėl jo paprašys.</translation>
         </message>
     </context>
     <context>
@@ -3423,6 +3490,10 @@ Perkelti paskyrą aukštyn ar žemyn: Alt+Aukštyn, Alt+Žemyn</translation>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>Ieškoti naujų laiškų ir išsiųsti tai, kas laukia Siunčiamuosiuose</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Serverio nustatymai</translation>
         </message>
     </context>
     <context>
@@ -5192,6 +5263,53 @@ perskaitytas %4.</translation>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>Nėra</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>Gaunamasis paštas (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>Serveris</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>Prievadas</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>Naudotojo vardas</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Slaptažodis</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>Siunčiamasis paštas (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>Šis serveris reikalauja prisijungti tuo pačiu slaptažodžiu</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>Siunčiamojo pašto naudotojo vardas</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>Be SSL/TLS ar STARTTLS jūsų slaptažodis ir paštas keliauja tinklu neapsaugoti.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>Nepakeista</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5416,6 +5534,10 @@ perskaitytas %4.</translation>
         <message>
             <source>Separate addresses with commas</source>
             <translation>Adresus skirkite kableliais</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Serverio nustatymai</translation>
         </message>
     </context>
     <context>
@@ -5874,6 +5996,10 @@ perskaitytas %4.</translation>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>Rodyti Svarbiausi ir Kiti gautųjų aplanke</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>serveris prievadas slaptažodis imap smtp</translation>
         </message>
     </context>
     <context>

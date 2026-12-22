@@ -148,34 +148,6 @@
             <translation>Εισαγάγετε τις ρυθμίσεις από τον πάροχο email σας. Συμπληρώνουμε ό,τι μπορούμε να βρούμε.</translation>
         </message>
         <message>
-            <source>Incoming mail (IMAP)</source>
-            <translation>Εισερχόμενη αλληλογραφία (IMAP)</translation>
-        </message>
-        <message>
-            <source>Server</source>
-            <translation>Διακομιστής</translation>
-        </message>
-        <message>
-            <source>Port</source>
-            <translation>Θύρα</translation>
-        </message>
-        <message>
-            <source>None</source>
-            <translation>Κανένα</translation>
-        </message>
-        <message>
-            <source>Outgoing mail (SMTP)</source>
-            <translation>Εξερχόμενη αλληλογραφία (SMTP)</translation>
-        </message>
-        <message>
-            <source>Username</source>
-            <translation>Όνομα χρήστη</translation>
-        </message>
-        <message>
-            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
-            <translation>Χωρίς SSL/TLS ή STARTTLS ο κωδικός πρόσβασης και η αλληλογραφία σας ταξιδεύουν στο δίκτυο χωρίς προστασία.</translation>
-        </message>
-        <message>
             <source>You can change any of this later in Settings.</source>
             <translation>Μπορείτε να τα αλλάξετε όλα αυτά αργότερα στις Ρυθμίσεις.</translation>
         </message>
@@ -258,6 +230,10 @@
         <message>
             <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
             <translation>Συνδέεστε στη σελίδα του παρόχου σας σε ασφαλές παράθυρο, έτσι το Wild OS δεν βλέπει ποτέ τον κωδικό πρόσβασής σας. Μπορείτε να καταργήσετε την πρόσβαση οποιαδήποτε στιγμή.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Χρήση του %1</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1634,45 @@
         </message>
     </context>
     <context>
+        <name>EditAccount</name>
+        <message>
+            <source>Server settings</source>
+            <translation>Ρυθμίσεις διακομιστή</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Χρήση του %1</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Έλεγχος</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Αποθήκευση</translation>
+        </message>
+        <message>
+            <source>Save anyway</source>
+            <translation>Αποθήκευση ούτως ή άλλως</translation>
+        </message>
+        <message>
+            <source>Sign in again</source>
+            <translation>Είσοδος ξανά</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Κλείσιμο</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Άκυρο</translation>
+        </message>
+        <message>
+            <source>%1 signs in on its provider's own page, so these settings can't be changed here.</source>
+            <translation>Το %1 συνδέεται από τη σελίδα του παρόχου του, επομένως αυτές οι ρυθμίσεις δεν αλλάζουν εδώ.</translation>
+        </message>
+    </context>
+    <context>
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
@@ -2528,28 +2543,12 @@
             <translation>Η Αλληλογραφία δεν μπόρεσε να ξεκινήσει σύνδεση. Κλείστε την Αλληλογραφία και ανοίξτε την ξανά.</translation>
         </message>
         <message>
-            <source>The incoming mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Ο διακομιστής εισερχόμενης αλληλογραφίας δεν ανταποκρίθηκε. Ελέγξτε το όνομα και τη θύρα του διακομιστή και ότι ο υπολογιστής είναι συνδεδεμένος στο διαδίκτυο.</translation>
-        </message>
-        <message>
-            <source>Your email provider didn't accept that password.</source>
-            <translation>Ο πάροχος email σας δεν δέχτηκε αυτόν τον κωδικό πρόσβασης.</translation>
-        </message>
-        <message>
             <source>The incoming mail server couldn't be reached. %1</source>
             <translation>Δεν ήταν δυνατή η επικοινωνία με τον διακομιστή εισερχόμενης αλληλογραφίας. %1</translation>
         </message>
         <message>
             <source>Check the server name, the port and the security setting.</source>
             <translation>Ελέγξτε το όνομα του διακομιστή, τη θύρα και τη ρύθμιση ασφαλείας.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't answer. Check the server name and port, and that this PC is online.</source>
-            <translation>Ο διακομιστής εξερχόμενης αλληλογραφίας δεν ανταποκρίθηκε. Ελέγξτε το όνομα και τη θύρα του διακομιστή και ότι ο υπολογιστής είναι συνδεδεμένος στο διαδίκτυο.</translation>
-        </message>
-        <message>
-            <source>The outgoing mail server didn't accept that password.</source>
-            <translation>Ο διακομιστής εξερχόμενης αλληλογραφίας δεν δέχτηκε αυτόν τον κωδικό πρόσβασης.</translation>
         </message>
         <message>
             <source>The outgoing mail server couldn't be reached. %1</source>
@@ -2810,6 +2809,74 @@
         <message>
             <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
             <translation>Ένα μήνυμα στα Εξερχόμενα δεν στάλθηκε μετά από αρκετές προσπάθειες. Ανοίξτε τα Εξερχόμενα για να το ελέγξετε. %1</translation>
+        </message>
+        <message>
+            <source>There is no server called %1. Check the spelling.</source>
+            <translation>Δεν υπάρχει διακομιστής με όνομα %1. Ελέγξτε την ορθογραφία.</translation>
+        </message>
+        <message>
+            <source>Couldn't look up %1. Check that this PC is online.</source>
+            <translation>Δεν βρέθηκε η διεύθυνση του %1. Ελέγξτε ότι ο υπολογιστής είναι συνδεδεμένος στο διαδίκτυο.</translation>
+        </message>
+        <message>
+            <source>%1 refused the connection on port %2. Check the port.</source>
+            <translation>Ο %1 αρνήθηκε τη σύνδεση στη θύρα %2. Ελέγξτε τη θύρα.</translation>
+        </message>
+        <message>
+            <source>%1 didn't answer on port %2. Check the port, and that your network or VPN doesn't block it.</source>
+            <translation>Ο %1 δεν απάντησε στη θύρα %2. Ελέγξτε τη θύρα και ότι δεν την αποκλείει το δίκτυο ή το VPN σας.</translation>
+        </message>
+        <message>
+            <source>Couldn't get through to %1 on port %2. Check that this PC is online.</source>
+            <translation>Δεν ήταν δυνατή η πρόσβαση στον %1 στη θύρα %2. Ελέγξτε ότι ο υπολογιστής είναι συνδεδεμένος στο διαδίκτυο.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is out of date, so Mail didn't connect. Check that this PC's date and time are right.</source>
+            <translation>Το πιστοποιητικό ασφαλείας του %1 δεν ισχύει αυτήν τη στιγμή, γι' αυτό η Αλληλογραφία δεν συνδέθηκε. Ελέγξτε ότι η ημερομηνία και η ώρα του υπολογιστή είναι σωστές.</translation>
+        </message>
+        <message>
+            <source>The security certificate of %1 is for a different server name, so Mail didn't connect. Check the server name.</source>
+            <translation>Το πιστοποιητικό ασφαλείας του %1 αφορά άλλο όνομα διακομιστή, γι' αυτό η Αλληλογραφία δεν συνδέθηκε. Ελέγξτε το όνομα του διακομιστή.</translation>
+        </message>
+        <message>
+            <source>This PC doesn't trust the security certificate of %1, so Mail didn't connect.</source>
+            <translation>Ο υπολογιστής δεν εμπιστεύεται το πιστοποιητικό ασφαλείας του %1, γι' αυτό η Αλληλογραφία δεν συνδέθηκε.</translation>
+        </message>
+        <message>
+            <source>Mail couldn't make a secure connection to %1 on port %2. Check the port and the security setting.</source>
+            <translation>Η Αλληλογραφία δεν μπόρεσε να κάνει ασφαλή σύνδεση με τον %1 στη θύρα %2. Ελέγξτε τη θύρα και τη ρύθμιση ασφαλείας.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't offer STARTTLS on port %2. Choose SSL/TLS, or another port.</source>
+            <translation>Ο %1 δεν προσφέρει STARTTLS στη θύρα %2. Επιλέξτε SSL/TLS ή άλλη θύρα.</translation>
+        </message>
+        <message>
+            <source>%1 took the connection on port %2 but said nothing. Check the port and the security setting.</source>
+            <translation>Ο %1 δέχτηκε τη σύνδεση στη θύρα %2 αλλά δεν έστειλε τίποτα. Ελέγξτε τη θύρα και τη ρύθμιση ασφαλείας.</translation>
+        </message>
+        <message>
+            <source>%1 is a POP3 server. Mail works with IMAP, so it needs your email provider's IMAP server instead.</source>
+            <translation>Ο %1 είναι διακομιστής POP3. Η Αλληλογραφία λειτουργεί με IMAP, επομένως χρειάζεται τον διακομιστή IMAP του παρόχου σας.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an outgoing mail server (SMTP). Check the server name and the port.</source>
+            <translation>Ο %1 στη θύρα %2 δεν είναι διακομιστής εξερχόμενης αλληλογραφίας (SMTP). Ελέγξτε το όνομα του διακομιστή και τη θύρα.</translation>
+        </message>
+        <message>
+            <source>%1 on port %2 isn't an incoming mail server (IMAP). Check the server name and the port.</source>
+            <translation>Ο %1 στη θύρα %2 δεν είναι διακομιστής εισερχόμενης αλληλογραφίας (IMAP). Ελέγξτε το όνομα του διακομιστή και τη θύρα.</translation>
+        </message>
+        <message>
+            <source>%1 closed the connection on port %2. Try again in a moment.</source>
+            <translation>Ο %1 έκλεισε τη σύνδεση στη θύρα %2. Δοκιμάστε ξανά σε λίγο.</translation>
+        </message>
+        <message>
+            <source>%1 didn't accept the username or the password.</source>
+            <translation>Ο %1 δεν δέχτηκε το όνομα χρήστη ή τον κωδικό πρόσβασης.</translation>
+        </message>
+        <message>
+            <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
+            <translation>Ο νέος κωδικός πρόσβασης λειτουργεί προς το παρόν, αλλά δεν αποθηκεύτηκε, γι' αυτό η Αλληλογραφία θα τον ζητήσει ξανά.</translation>
         </message>
     </context>
     <context>
@@ -3419,6 +3486,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
             <translation>Έλεγχος για νέα αλληλογραφία και αποστολή όσων περιμένουν στα Εξερχόμενα</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Ρυθμίσεις διακομιστή</translation>
         </message>
     </context>
     <context>
@@ -5184,6 +5255,53 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>ServerForm</name>
+        <message>
+            <source>None</source>
+            <translation>Κανένα</translation>
+        </message>
+        <message>
+            <source>Incoming mail (IMAP)</source>
+            <translation>Εισερχόμενη αλληλογραφία (IMAP)</translation>
+        </message>
+        <message>
+            <source>Server</source>
+            <translation>Διακομιστής</translation>
+        </message>
+        <message>
+            <source>Port</source>
+            <translation>Θύρα</translation>
+        </message>
+        <message>
+            <source>Username</source>
+            <translation>Όνομα χρήστη</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Κωδικός πρόσβασης</translation>
+        </message>
+        <message>
+            <source>Outgoing mail (SMTP)</source>
+            <translation>Εξερχόμενη αλληλογραφία (SMTP)</translation>
+        </message>
+        <message>
+            <source>This server needs a sign-in, with the same password</source>
+            <translation>Αυτός ο διακομιστής χρειάζεται σύνδεση με τον ίδιο κωδικό πρόσβασης</translation>
+        </message>
+        <message>
+            <source>Username for outgoing mail</source>
+            <translation>Όνομα χρήστη για την εξερχόμενη αλληλογραφία</translation>
+        </message>
+        <message>
+            <source>Without SSL/TLS or STARTTLS your password and mail cross the network unprotected.</source>
+            <translation>Χωρίς SSL/TLS ή STARTTLS ο κωδικός πρόσβασης και η αλληλογραφία σας ταξιδεύουν στο δίκτυο χωρίς προστασία.</translation>
+        </message>
+        <message>
+            <source>Unchanged</source>
+            <translation>Χωρίς αλλαγή</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsAccounts</name>
         <message>
             <source>Microsoft 365</source>
@@ -5408,6 +5526,10 @@ was read on %4.</source>
         <message>
             <source>Separate addresses with commas</source>
             <translation>Διαχωρίστε τις διευθύνσεις με κόμματα</translation>
+        </message>
+        <message>
+            <source>Server settings</source>
+            <translation>Ρυθμίσεις διακομιστή</translation>
         </message>
     </context>
     <context>
@@ -5866,6 +5988,10 @@ was read on %4.</source>
         <message>
             <source>Show Focused and Other in the Inbox</source>
             <translation>Εμφάνιση των Εστίαση και Άλλα στα Εισερχόμενα</translation>
+        </message>
+        <message>
+            <source>server port password imap smtp</source>
+            <translation>διακομιστής θύρα κωδικός πρόσβασης imap smtp</translation>
         </message>
     </context>
     <context>
