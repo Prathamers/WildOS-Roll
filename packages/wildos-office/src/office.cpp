@@ -236,6 +236,50 @@ void Office::followSpellingLanguage()
     }
 }
 
+// The Navigator used to open floating over the page, and LibreOffice writes
+// down where it was even for someone who never moved it. That would win over
+// the place on the left it has now (wildos-write.xcd), so it is moved there
+// once. Anyone who takes it off again after that keeps it where they put it.
+void Office::attachNavigator()
+{
+    const QString stateDir = QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + QStringLiteral("/wildos-office");
+    const QString stateFile = stateDir + QStringLiteral("/navigator-attached");
+    if (app() != Office::Write || QFile::exists(stateFile) || libreOfficeRunning()) {
+        return;
+    }
+    QFile file(registryFile());
+    if (file.open(QIODevice::ReadOnly)) {
+        QStringList lines = QString::fromUtf8(file.readAll()).split(QLatin1Char('\n'));
+        file.close();
+        static const QRegularExpression floating(QStringLiteral("AL:\\(16,[^)]*\\)"));
+        bool changed = false;
+        for (QString &line : lines) {
+            const QString before = line;
+            if (line.contains(QLatin1String("Office.Views/Windows")) && line.contains(QLatin1String("swriter/10366"))) {
+                line.replace(floating, QStringLiteral("AL:(4,16,0/0/300/600,300;600)"));
+            } else if (line.contains(QLatin1String("Office.Writer/Navigator\"")) && line.contains(QLatin1String("\"NavigateOnSelect\""))) {
+                line.replace(QLatin1String("<value>false</value>"), QLatin1String("<value>true</value>"));
+            }
+            changed = changed || line != before;
+        }
+        if (changed) {
+            QSaveFile save(registryFile());
+            if (!save.open(QIODevice::WriteOnly)) {
+                return;
+            }
+            save.write(lines.join(QLatin1Char('\n')).toUtf8());
+            if (!save.commit()) {
+                return;
+            }
+        }
+    }
+    QDir().mkpath(stateDir);
+    QFile done(stateFile);
+    if (!done.open(QIODevice::WriteOnly)) {
+        qWarning("wildos-office: could not note that the Navigator was moved");
+    }
+}
+
 QString Office::soffice()
 {
     const QString custom = qEnvironmentVariable("WILDOS_OFFICE_SOFFICE");

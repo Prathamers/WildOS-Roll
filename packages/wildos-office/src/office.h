@@ -50,6 +50,8 @@ public:
     static bool running();
     // Gives new documents the spelling language chosen in Settings > Typing.
     static void followSpellingLanguage();
+    // Moves a Navigator that LibreOffice remembers as floating to the left, once.
+    static void attachNavigator();
     // Notes that LibreOffice has just started once and exited (the launch
     // splash's warm-up), so its files are in memory for a while.
     static void warmedUp();

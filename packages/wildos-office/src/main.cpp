@@ -162,6 +162,7 @@ int main(int argc, char *argv[])
     app.setDesktopFileName(tables ? QStringLiteral("libreoffice-calc") : slides ? QStringLiteral("libreoffice-impress") : QStringLiteral("libreoffice-writer"));
     app.setWindowIcon(QIcon::fromTheme(tables ? QStringLiteral("org.wildos.tables") : slides ? QStringLiteral("org.wildos.slides") : QStringLiteral("org.wildos.write")));
     Office::followSpellingLanguage();
+    Office::attachNavigator();
 
     if (opening) {
         QStringList arguments;
