@@ -4193,6 +4193,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>leikepöydän historia leikepöytä liitä kopioi aiemmin kopioimiasi asioita ja tyhjennä ne</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Korjaa ongelma</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>vianmääritys ratkaise ongelma korjaa apua ei toimi ei internetiä ei wifiä ei saa yhteyttä offline ei ääntä ei kuulu mitään päivitykset jumissa päivitys epäonnistui troubleshoot</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

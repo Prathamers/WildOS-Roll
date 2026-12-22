@@ -4193,6 +4193,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>ক্লিপবোর্ডের ইতিহাস ক্লিপবোর্ড পেস্ট কপি করুন আগে করা জিনিস ও মুছুন</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>সমস্যার সমাধান করুন</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>সমস্যা সমাধান ঠিক করুন সাহায্য কাজ করছে না ইন্টারনেট নেই ওয়াইফাই নেই সংযোগ হচ্ছে না অফলাইন শব্দ নেই শোনা যাচ্ছে না আপডেট আটকে গেছে আপডেট ব্যর্থ troubleshoot fix no internet no sound wifi</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

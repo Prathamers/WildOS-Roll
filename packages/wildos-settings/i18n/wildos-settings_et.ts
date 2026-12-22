@@ -6022,6 +6022,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Lahenda probleem</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9978,6 +9985,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>See arvuti on võrgus. Kui mõni veebisait või rakendus ei laadi, on viga tõenäoliselt seal.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>Ühendus näib korras, kuid internetti ei testitud, sest uuendused käivad läbi Tori või puhverserveri.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>Lennurežiim ja lülitid</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Võrguadapter</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>Sinu võrk</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>Internet</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>Puhverserver</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>Võrgu tüüp</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>Võrguteenus ei tööta</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>Selle uuesti käivitamiseks taaskäivita arvuti.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>Lennurežiim on sees</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>Lennurežiim on sees, seega juhtmevabad ühendused on väljas.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>Võrk on välja lülitatud</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>„Paranda“ lülitab selle uuesti sisse.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>Wi-Fi on arvutil endal välja lülitatud</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>Otsi arvutilt Wi-Fi lülitit või klahvi.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi on väljas</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>Võrguadapteril pole draiverit</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>Võrguadapterit ei leitud</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>„Seadmed“ näitab, mida on vaja.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>Lülita arvuti välja, eemalda see minutiks vooluvõrgust ja käivita uuesti.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Seadmed</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>Vali võrk</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>Ühendatud: %1</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>„%1“ ootab parooli</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>Vali võrk uuesti ja sisesta parool.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>Võrguga ühendamata</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>„Paranda“ loob ühenduse uuesti, või vali võrk ise.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>Võrgukaabel pole ühendatud</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>Ühenda see mõlemast otsast või proovi teist kaablit.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>Oled võrgus.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>Testimata</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>See võrk nõuab sisselogimist.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>Logi avaneval lehel sisse ja kontrolli siis uuesti.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Ava sisselogimisleht</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>Kuupäev või kellaaeg on vale</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>Turvalised veebisaidid ei laadi enne, kui see on õige.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Kuupäev ja kellaaeg</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>VPN-ühendus katkes</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>Hädakatkesti hoiab internetti kinni, kuni „%1“ on ühendatud. „Paranda“ loob ühenduse uuesti.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>Võrgu lisasätted</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>VPN-i kaudu ei tule midagi tagasi</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>„Paranda“ ühendab „%1“ uuesti.</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>Sellel võrgul pole väljapääsu internetti</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>Selle IP-aadress on käsitsi sisestatud, ilma lüüsita.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>Taaskäivita ruuter. „Paranda“ ühendab võrguga uuesti.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>Ruuter ei vasta</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>Miski teel blokeerib ühenduse</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>Selle võib peatada võrgu tulemüür või sinu internetiteenuse pakkuja.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>Sinu valitud DNS-serverid ei vasta</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>See võrk kasutab veebisaitide leidmiseks ainult neid. Võid valida teised.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>Veebisaite ei leita nime järgi</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>Nimesid otsivad DNS-serverid ei leia midagi. „Paranda“ ühendab võrguga uuesti.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>Ruuteri taga ei vasta miski</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>Taaskäivita ruuter. Kui ka teised seadmed on võrguta, küsi internetiteenuse pakkujalt.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Väljas</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>Puhverserver ei vasta</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>Brauserid ja rakendused kasutavad serverit %1. Paranda see või lülita välja.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>Teised seadmed ei pääse sellesse arvutisse</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>„%1“ käsitletakse avalikuna. See ei takista internetti.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>Tulemüür</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13501,6 +13755,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>Pilt, kell, kuupäev, ilm ja teatised, kui ekraan on lukus</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Lahenda probleem</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>Uuri välja, miks internet, heli või uuendused ei tööta</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15728,6 +15990,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Millal ekraan lukustub ja parooli küsib</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>Internet</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>Võrku ei pääse või lehed ei laadi</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Heli</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>Heli pole või see tuleb valest kohast</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Värskendused</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>Uuendusi ei saa otsida ega paigaldada</translation>
         </message>
     </context>
     <context>
@@ -20243,6 +20532,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>Kas kuulsid seda?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>Esita testheli</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>Testheli ei saanud esitada.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>Kaudu %1</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Jah</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Ei</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>Esita uuesti</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Esita</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>Proovi seda</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20515,6 +20843,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>Kõlarid, millesse see väljund mängib. Kodukino vastuvõtja või ruumilise heliga teler saab hakkama 5.1 või 7.1 heliga.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>See arvuti esitab seda. Kontrolli kõlarite või kõrvaklappide enda toidet, kaablit ja helitugevust.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>Heli peaks tulema seadmest %1. Kindluse mõttes esita testheli.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>Heli töötab</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>Heliteenus</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>Kõlarid ja kõrvaklapid</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>Kus heli esitatakse</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Helitugevus</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>Praegu esitavad rakendused</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>Heliteenus ei tööta</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>„Paranda“ käivitab selle uuesti. Esitamine peatub hetkeks.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>Helikaart on seatud mitte esitama</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>„Paranda“ esitab heli seadmes %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>Kõlareid ega kõrvaklappe ei leitud</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>Ühenda need või ühenda need Bluetoothi kaudu</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>Helikaarti ei leitud</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>„Seadmed“ näitab, mida on vaja.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Seadmed</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>Heli läheb millessegi, mis pole ühendatud</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Heli</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>Heli on vaigistatud</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>Helitugevus on peaaegu null</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>„Paranda“ tõstab helitugevust: %1.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>%1 on vaigistatud</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>„Paranda“ lülitab selle uuesti sisse.</translation>
         </message>
     </context>
     <context>
@@ -22565,6 +22996,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS otsib põhjuse, ütleb, mida leidis, ja küsib enne, kui midagi muudab.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Kontrollimine</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>Parandamine</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>See ei aidanud</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>Tõenäoline põhjus leitud</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>See aitas</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>Probleeme ei leitud</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>Kontrolli uuesti</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Proovi uuesti</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>Paranda</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>Mida kontrolliti</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>Teata probleemist</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>Midagi muud</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>Ikka ei tööta? Õige osa on juba valitud ja isikuandmed eemaldatakse.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23516,6 +24006,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>Nende paigaldamine eemaldaks %1. Värskendus ei võta kunagi ära rakendust, mille sa paigaldasid, seega ootavad need, kuni neid saab paigaldada seda eemaldamata.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>Kõik on ajakohane</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Peata ajutiselt</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>Vaba ruum</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>Varasemad paigaldused</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>Kinni hoitud uuendused</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>Uuenduste serverid</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>See võib võtta kuni kolm minutit.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Värskendused on peatatud</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Värskendused jätkuvad %1.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>„Paranda“ jätkab neid kohe.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>Uuenduste jaoks pole piisavalt vaba ruumi</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>Alglaadimissektsioonil on alles ainult %1. „Vabasta ruumi“ saab eemaldada vanad süsteemiversioonid.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>Alles on ainult %1.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Vabasta ruumi</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>Praegu paigaldatakse midagi</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>Teine installimine on veel pooleli, näiteks automaatsed turvavärskendused. Proovi uuesti, kui see on lõppenud.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>Varasem paigaldus katkes</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>Midagi muud ei saa paigaldada enne, kui see on parandatud. „Paranda“ küsib parooli ja teeb kõigepealt taastepunkti. See võib võtta mõne minuti.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>Mõnel tarkvaral puuduvad vajalikud osad</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>Uuendus, millest tagasi läksid, hoitakse eemal</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>Selle saab uuesti paigaldada kaks nädalat pärast tagasiminekut või kui ilmub uuem.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>Taaste</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>Mõnda tarkvara hoitakse selle versioonil</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>Uuendused jätavad vahele: %1, sest keegi valis nii terminalis.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>Värskendused ei ole saadaval</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>Värskendusteenus pole sellel arvutil installitud.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>Internetti ei saa ühendust</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>Kontrolli internetti</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS ei saanud värskendusi kontrollida</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Kuupäev ja kellaaeg</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Värskendused</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>Kõiki tarkvaraallikaid ei saanud kontrollida</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Värskendamise lõpetamiseks taaskäivita</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>Mõned värskendused jõustuvad alles pärast taaskäivitust.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>Uuendusi saab otsida ja paigaldada.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 värskendus on installimiseks valmis</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>%1 värskendust on installimiseks valmis</translation>
         </message>
     </context>
     <context>

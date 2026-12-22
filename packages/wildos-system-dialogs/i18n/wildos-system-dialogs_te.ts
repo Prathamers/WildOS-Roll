@@ -1015,6 +1015,10 @@
             <source>Remove Windows mode? Windows and the programs in it are deleted.</source>
             <translation>Windows మోడ్‌ను తీసివేయాలా? Windows, అందులోని ప్రోగ్రామ్‌లు తొలగించబడతాయి.</translation>
         </message>
+        <message>
+            <source>Finish an install that was cut off?</source>
+            <translation>మధ్యలో ఆగిన ఇన్‌స్టాలేషన్‌ను పూర్తి చేయాలా?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

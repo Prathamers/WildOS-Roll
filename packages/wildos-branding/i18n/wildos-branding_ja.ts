@@ -4191,6 +4191,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>クリップボードの履歴 クリップボード 貼り付け コピー 以前コピーしたものを貼り付け、クリアします</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>問題を解決</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>トラブルシューティング トラブルシューティング ツール 問題を解決 修正 ヘルプ 動かない インターネットにつながらない wifi につながらない 接続できない オフライン 音が出ない 聞こえない 更新が進まない 更新に失敗 troubleshoot</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

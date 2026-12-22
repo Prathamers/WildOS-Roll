@@ -25,28 +25,11 @@ PageScroll {
         return Math.round(value / 100 * PulseAudio.NormalVolume);
     }
 
-    function props(object) {
-        return object && object.properties ? object.properties : {};
-    }
-
-    function activePort(device) {
-        if (!device || !device.ports) {
-            return null;
-        }
-        const i = device.activePortIndex;
-        return i >= 0 && i < device.ports.length ? device.ports[i] : null;
-    }
-
-    function isBluetooth(device) {
-        const p = props(device);
-        return p["device.bus"] === "bluetooth" || p["device.api"] === "bluez5";
-    }
-
     // The battery of a Bluetooth output, from BlueZ's Battery1 through
     // BluezQt; -1 when the device does not report one. Reading the device
     // list and its battery here keeps the card's text bound to both.
     function batteryOf(device) {
-        const p = props(device);
+        const p = SoundNames.props(device);
         const address = String(p["api.bluez5.address"] || p["device.string"] || "").toUpperCase();
         if (address.length === 0) {
             return -1;
@@ -61,93 +44,20 @@ PageScroll {
         return -1;
     }
 
-    // What a Bluetooth or USB device is, from the form factor it reports.
-    function kindOf(device) {
-        switch (device.formFactor) {
-        case "headphone":
-            return "Headphones";
-        case "headset":
-        case "hands-free":
-            return "Headset";
-        case "speaker":
-        case "portable":
-            return "Speaker";
-        case "car":
-            return "Car";
-        default:
-            return "";
-        }
-    }
-
-    // kindOf's words as shown; kindOf's own stay English for the checks.
-    function kindName(kind) {
-        switch (kind) {
-        case "Headphones":
-            return qsTr("Headphones");
-        case "Headset":
-            return qsTr("Headset");
-        case "Speaker":
-            return qsTr("Speaker");
-        case "Car":
-            return qsTr("Car");
-        default:
-            return "";
-        }
-    }
-
-    // A card's words as the design has them: what it is on top (qsTr("Speakers"),
-    // "Headphones", qsTr("External display")), how it is connected underneath.
     function outputInfo(sink) {
-        const p = props(sink);
-        const port = activePort(sink);
-        const portName = port ? port.name : "";
-        const description = sink.description || sink.name || qsTr("Unknown device");
-        if (isBluetooth(sink)) {
-            const battery = batteryOf(sink);
-            const kind = kindOf(sink);
-            return {
-                title: kind ? kindName(kind) : qsTr("Headphones"),
-                caption: battery >= 0 ? qsTr("Bluetooth, %1% battery").arg(battery) : "Bluetooth",
-                icon: kind === "Speaker" || kind === "Car" ? "sound" : "headphones"
-            };
-        }
-        if (/hdmi|displayport/i.test(portName) || (port && port.type === Port.HDMI) || /hdmi|displayport/i.test(description)) {
-            return {
-                title: qsTr("External display"),
-                caption: /displayport/i.test(portName + " " + description) && !/hdmi/i.test(portName) ? "DisplayPort" : "HDMI",
-                icon: "display"
-            };
-        }
-        if (p["device.bus"] === "usb") {
-            const kind = kindOf(sink);
-            return {
-                title: kind ? kindName(kind) : description,
-                caption: "USB",
-                icon: kind === "Headphones" || kind === "Headset" ? "headphones" : "sound"
-            };
-        }
-        if (/headphone/i.test(portName) || (port && port.type === Port.Headphones)) {
-            return { title: qsTr("Headphones"), caption: qsTr("Headphone jack"), icon: "headphones" };
-        }
-        if (/lineout/i.test(portName) || (port && port.type === Port.Line)) {
-            return { title: qsTr("Line out"), caption: qsTr("Built-in"), icon: "sound" };
-        }
-        if (/speaker/i.test(portName) || sink.formFactor === "internal" || (port && port.type === Port.Speaker)) {
-            return { title: qsTr("Speakers"), caption: qsTr("Built-in"), icon: "sound" };
-        }
-        return { title: description, caption: qsTr("Sound output"), icon: "sound" };
+        return SoundNames.output(sink, batteryOf(sink));
     }
 
     // The microphone's name for the drop-down ("Headphones") and for the
     // sentence above the level ("Headphones microphone").
     function inputInfo(source) {
-        const p = props(source);
-        const port = activePort(source);
+        const p = SoundNames.props(source);
+        const port = SoundNames.activePort(source);
         const portName = port ? port.name : "";
         const description = source.description || source.name || qsTr("Unknown device");
-        if (isBluetooth(source)) {
-            const kind = kindOf(source);
-            const title = kind === "Speaker" || kind === "Car" || kind === "" ? qsTr("Headphones") : kindName(kind);
+        if (SoundNames.isBluetooth(source)) {
+            const kind = SoundNames.kindOf(source);
+            const title = kind === "Speaker" || kind === "Car" || kind === "" ? qsTr("Headphones") : SoundNames.kindName(kind);
             return { title: title, phrase: qsTr("%1 microphone").arg(title) };
         }
         if (p["device.bus"] === "usb") {
@@ -444,7 +354,7 @@ PageScroll {
             device.default = true;
             return;
         }
-        const id = parseInt(props(device)["object.id"]);
+        const id = parseInt(SoundNames.props(device)["object.id"]);
         if (id >= 0) {
             System.launch("wpctl", ["set-default", String(id)]);
         }
@@ -458,14 +368,14 @@ PageScroll {
     // runs as wildos-rdp (wildos-winmode rdp.py), so they are one stream and
     // one row.
     function isWindows(stream) {
-        const p = props(stream);
+        const p = SoundNames.props(stream);
         const binary = String(p["application.process.binary"] || "");
         return p["application.name"] === "freerdp" || /freerdp/i.test(binary)
             || (stream.client !== null && stream.client !== undefined && stream.client.name === "freerdp");
     }
 
     function appName(stream) {
-        const p = props(stream);
+        const p = SoundNames.props(stream);
         return String(p["application.name"] || (stream.client ? stream.client.name : "") || stream.name || qsTr("App"));
     }
 
@@ -479,7 +389,7 @@ PageScroll {
                 continue;
             }
             const windows = isWindows(s);
-            const p = props(s);
+            const p = SoundNames.props(s);
             const key = windows ? "windows" : "app:" + String(p["application.process.binary"] || appName(s));
             if (found[key] === undefined) {
                 found[key] = list.length;
@@ -879,6 +789,14 @@ PageScroll {
         }
     }
 
+    UI.Card {
+        Layout.fillWidth: true
+
+        FixRow {
+            topic: "sound"
+        }
+    }
+
     // The percentage beside a slider keeps its place as the digits change.
     component Percent: UI.Label {
         width: 34
@@ -1118,7 +1036,7 @@ PageScroll {
             if (!shown) {
                 return "";
             }
-            const text = String(page.props(shown)["media.name"] || shown.name || "");
+            const text = String(SoundNames.props(shown)["media.name"] || shown.name || "");
             return /^(playback|audio ?stream|output|sound|audio|simple ?dsp)$/i.test(text.trim()) || text === group.name ? "" : text;
         }
 
@@ -1197,7 +1115,7 @@ PageScroll {
             anchors.fill: parent
             visible: !app.group.windows && valid
             name: app.lead ? app.lead.iconName : ""
-            fallback: app.lead ? String(page.props(app.lead)["application.icon_name"] || page.props(app.lead)["application.process.binary"] || "") : ""
+            fallback: app.lead ? String(SoundNames.props(app.lead)["application.icon_name"] || SoundNames.props(app.lead)["application.process.binary"] || "") : ""
         }
 
         Rectangle {

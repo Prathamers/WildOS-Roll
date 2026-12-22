@@ -1014,6 +1014,10 @@
             <source>Remove Windows mode? Windows and the programs in it are deleted.</source>
             <translation>Windows modu kaldırılsın mı? Windows ve içindeki programlar silinir.</translation>
         </message>
+        <message>
+            <source>Finish an install that was cut off?</source>
+            <translation>Yarıda kesilen yükleme tamamlansın mı?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

@@ -6019,6 +6019,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Selesaikan masalah</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9970,6 +9977,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>PC ini dalam talian. Jika tapak web atau aplikasi tidak dimuatkan, masalahnya mungkin di pihaknya.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>Sambungan nampak betul, tetapi internet tidak diuji kerana kemas kini melalui Tor atau proksi.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>Mod pesawat dan suis</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Penyesuai rangkaian</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>Rangkaian anda</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>Internet</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>Proksi</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>Jenis rangkaian</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>Perkhidmatan rangkaian tidak berjalan</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>Mulakan semula PC untuk memulakannya lagi.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>Mod pesawat dihidupkan</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>Mod pesawat dihidupkan, jadi sambungan tanpa wayar dimatikan.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>Rangkaian dimatikan</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>“Betulkan” menghidupkannya semula.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>Wi-Fi dimatikan pada komputer itu sendiri</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>Cari suis atau kekunci Wi-Fi pada komputer.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi dimatikan</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>Penyesuai rangkaian tiada pemacu</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>Tiada penyesuai rangkaian ditemui</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>“Peranti” menunjukkan apa yang diperlukan.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>Matikan PC, cabut palamnya selama seminit, kemudian hidupkan semula.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Peranti</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>Pilih rangkaian</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>Disambungkan ke %1</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>“%1” menunggu kata laluannya</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>Pilih semula rangkaian itu dan taip kata laluannya.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>Tidak disambungkan ke rangkaian</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>“Betulkan” menyambung semula, atau pilih rangkaian sendiri.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>Tiada kabel rangkaian dipasang</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>Pasang di kedua-dua hujung, atau cuba kabel lain.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>Anda dalam talian.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>Tidak diuji</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Rangkaian ini memerlukan anda mendaftar masuk.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>Daftar masuk pada halaman yang dipaparkan, kemudian semak lagi.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Buka halaman daftar masuk</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>Tarikh atau masa salah</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>Tapak web selamat tidak akan dimuatkan sehingga ia betul.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Tarikh dan masa</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>VPN telah terputus</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>Suis pembunuh menahan internet sehingga “%1” disambungkan. “Betulkan” menyambungkannya semula.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>Tetapan rangkaian lanjutan</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>Tiada apa-apa kembali melalui VPN</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>“Betulkan” menyambungkan “%1” semula.</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>Rangkaian ini tiada jalan keluar ke internet</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>Alamat IPnya ditaip dengan tangan, tanpa get laluan.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>Mulakan semula penghala. “Betulkan” menyambung semula ke rangkaian.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>Penghala anda tidak menjawab</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>Sesuatu dalam perjalanan menyekat sambungan</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>Tembok api pada rangkaian ini atau pembekal internet anda mungkin menghentikannya.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>Pelayan DNS yang anda pilih tidak menjawab</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>Rangkaian ini hanya menggunakannya untuk mencari tapak web. Anda boleh memilih yang lain.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>Tapak web tidak ditemui mengikut nama</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>Pelayan DNS yang mencari namanya tidak menemui apa-apa. “Betulkan” menyambung semula ke rangkaian.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>Tiada apa-apa di luar penghala anda menjawab</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>Mulakan semula penghala. Jika peranti lain juga luar talian, tanya pembekal internet anda.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Mati</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>Proksi tidak menjawab</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>Pelayar dan aplikasi melalui %1. Betulkannya atau matikannya.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>Peranti lain tidak dapat mencapai PC ini</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>“%1” dianggap sebagai awam. Itu tidak menghentikan internet.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>Tembok api</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13493,6 +13747,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>Gambar, jam, tarikh, cuaca dan pemberitahuan apabila skrin dikunci</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Selesaikan masalah</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>Ketahui sebab internet, bunyi atau kemas kini tidak berfungsi</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15714,6 +15976,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Bila skrin dikunci dan meminta kata laluan anda</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>Internet</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>Tidak dapat masuk dalam talian, atau halaman tidak dimuatkan</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Bunyi</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>Tiada bunyi, atau ia keluar di tempat yang salah</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Kemas kini</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>Kemas kini tidak dapat disemak atau dipasang</translation>
         </message>
     </context>
     <context>
@@ -20228,6 +20517,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>Adakah anda mendengarnya?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>Mainkan bunyi ujian</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>Bunyi ujian tidak dapat dimainkan.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>Melalui %1</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Ya</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Tidak</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>Mainkan semula</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Main</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>Cuba yang ini</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20500,6 +20828,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>Pembesar suara yang dimainkan oleh output ini. Penerima pawagam rumah atau TV dengan surround boleh menerima 5.1 atau 7.1.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>PC ini memainkannya. Semak kuasa, kabel dan kelantangan pada pembesar suara atau fon kepala itu sendiri.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>Bunyi sepatutnya keluar dari %1. Mainkan bunyi ujian untuk memastikannya.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>Bunyi berfungsi</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>Perkhidmatan bunyi</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>Pembesar suara dan fon kepala</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>Tempat bunyi dimainkan</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Kelantangan</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>Aplikasi yang sedang bermain</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>Perkhidmatan bunyi tidak berfungsi</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>“Betulkan” memulakannya semula. Apa-apa yang dimainkan berhenti seketika.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>Kad bunyi ditetapkan supaya tidak bermain</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>“Betulkan” memainkannya melalui %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>Tiada pembesar suara atau fon kepala ditemui</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>Palamkannya atau sambungkannya melalui Bluetooth</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>Tiada kad bunyi ditemui</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>“Peranti” menunjukkan apa yang diperlukan.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Peranti</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>Bunyi dihantar ke sesuatu yang tidak dipasang</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Bunyi</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>Bunyi disenyapkan</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>Kelantangan hampir sifar</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>“Betulkan” menguatkan semula %1.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>%1 disenyapkan</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>“Betulkan” menghidupkannya semula.</translation>
         </message>
     </context>
     <context>
@@ -22550,6 +22981,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS mencari puncanya, memberitahu apa yang ditemui dan bertanya sebelum mengubah apa-apa.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Menyemak</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>Membetulkan</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>Itu tidak membetulkannya</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>Punca yang mungkin ditemui</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>Itu membetulkannya</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>Tiada masalah ditemui</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>Semak semula</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Cuba lagi</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>Betulkan</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>Apa yang disemak</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>Laporkan masalah</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>Lain-lain</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>Masih tidak berfungsi? Bahagian yang betul sudah dipilih, dan butiran peribadi dibuang.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23500,6 +23990,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>Memasangnya akan membuang %1. Kemas kini tidak pernah membuang apl yang anda pasang, jadi ia menunggu sehingga boleh dipasang tanpa membuangnya.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>Anda sudah terkini</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Jeda</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>Ruang kosong</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>Pemasangan terdahulu</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>Kemas kini yang ditahan</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>Pelayan kemas kini</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>Ini boleh mengambil masa hingga tiga minit.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Kemas kini dijeda</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Kemas kini akan disambung semula pada %1.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>“Betulkan” menyambungnya sekarang.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>Ruang kosong tidak mencukupi untuk kemas kini</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>Hanya tinggal %1 pada partition permulaan. “Bebaskan ruang” boleh membersihkan versi sistem lama.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>Hanya tinggal %1.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Bebaskan ruang</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>Sesuatu sedang dipasang sekarang</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>Pemasangan lain masih berjalan, seperti kemas kini keselamatan automatik. Cuba lagi apabila ia selesai.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>Pemasangan terdahulu terputus</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>Tiada apa-apa lagi boleh dipasang sehingga ini dibetulkan. “Betulkan” meminta kata laluan anda dan membuat titik pemulihan dahulu. Ia boleh mengambil masa beberapa minit.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>Sesetengah perisian kekurangan bahagian yang diperlukan</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>Kemas kini yang anda buat asal sedang dijauhkan</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>Ia boleh dipasang semula dua minggu selepas anda membuat asal, atau apabila yang lebih baharu keluar.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>Pemulihan</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>Sesetengah perisian ditahan pada versinya</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>Kemas kini melangkau %1 kerana seseorang memilihnya dalam terminal.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>Kemas kini tidak tersedia</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>Perkhidmatan kemas kini tidak dipasang pada komputer ini.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>Internet tidak dapat dicapai</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>Semak internet</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS tidak dapat menyemak kemas kini</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Tarikh dan masa</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Kemas kini</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>Tidak semua sumber perisian dapat disemak</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Mulakan semula untuk menyelesaikan pengemaskinian</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>Sesetengah kemas kini hanya berkuat kuasa selepas mula semula.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>Kemas kini boleh disemak dan dipasang.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 kemas kini sedia untuk dipasang</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>%1 kemas kini sedia untuk dipasang</translation>
         </message>
     </context>
     <context>

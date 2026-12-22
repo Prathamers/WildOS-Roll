@@ -6022,6 +6022,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>సమస్యను పరిష్కరించండి</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9978,6 +9985,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>ఈ PC ఆన్‌లైన్‌లో ఉంది. ఒక వెబ్‌సైట్ లేదా యాప్ లోడ్ కాకపోతే, సమస్య బహుశా వారి వైపే ఉంటుంది.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>కనెక్షన్ సరిగ్గానే ఉంది, కానీ నవీకరణలు Tor లేదా ప్రాక్సీ ద్వారా వెళ్తాయి కాబట్టి ఇంటర్నెట్‌ను పరీక్షించలేదు.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>విమాన మోడ్ మరియు స్విచ్‌లు</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>నెట్‌వర్క్ అడాప్టర్</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>మీ నెట్‌వర్క్</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>ఇంటర్నెట్</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>ప్రాక్సీ</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>నెట్‌వర్క్ రకం</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>నెట్‌వర్క్ సేవ అమలులో లేదు</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>దాన్ని మళ్లీ ప్రారంభించడానికి PCని పునఃప్రారంభించండి.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>విమాన మోడ్ ఆన్‌లో ఉంది</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>విమాన మోడ్ ఆన్‌లో ఉంది, కాబట్టి వైర్‌లెస్ కనెక్షన్‌లు ఆఫ్‌లో ఉన్నాయి.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>నెట్‌వర్కింగ్ ఆఫ్‌లో ఉంది</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>“సరిచేయి” దాన్ని మళ్లీ ఆన్ చేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>కంప్యూటర్‌లోనే Wi-Fi ఆఫ్ చేయబడింది</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>కంప్యూటర్‌పై Wi-Fi స్విచ్ లేదా కీ కోసం చూడండి.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi ఆఫ్‌లో ఉంది</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>నెట్‌వర్క్ అడాప్టర్‌కు డ్రైవర్ లేదు</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>నెట్‌వర్క్ అడాప్టర్ కనబడలేదు</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>ఏమి అవసరమో “పరికరాలు” చూపిస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>PCని ఆపివేసి, ఒక నిమిషం ప్లగ్ తీసి, మళ్లీ ప్రారంభించండి.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>పరికరాలు</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>నెట్‌వర్క్‌ను ఎంచుకోండి</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>%1కి కనెక్ట్ అయింది</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>“%1” పాస్‌వర్డ్ కోసం వేచి ఉంది</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>నెట్‌వర్క్‌ను మళ్లీ ఎంచుకుని పాస్‌వర్డ్ టైప్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>నెట్‌వర్క్‌కు కనెక్ట్ చేయలేదు</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>“సరిచేయి” మళ్లీ కనెక్ట్ చేస్తుంది, లేదా మీరే నెట్‌వర్క్‌ను ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>నెట్‌వర్క్ కేబుల్ ఏదీ పెట్టలేదు</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>దాన్ని రెండు చివర్లా పెట్టండి, లేదా వేరే కేబుల్ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>మీరు ఆన్‌లైన్‌లో ఉన్నారు.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>పరీక్షించలేదు</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>ఈ నెట్‌వర్క్‌కు మీరు సైన్ ఇన్ చేయాలి.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>కనిపించే పేజీలో సైన్ ఇన్ చేసి, మళ్లీ తనిఖీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>సైన్ ఇన్ పేజీని తెరువు</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>తేదీ లేదా సమయం తప్పుగా ఉంది</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>అది సరి అయ్యే వరకు సురక్షిత వెబ్‌సైట్‌లు లోడ్ కావు.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>తేదీ మరియు సమయం</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>VPN కనెక్షన్ తెగిపోయింది</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>“%1” కనెక్ట్ అయ్యే వరకు కిల్ స్విచ్ ఇంటర్నెట్‌ను ఆపుతుంది. “సరిచేయి” దాన్ని మళ్లీ కనెక్ట్ చేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>అధునాతన నెట్‌వర్క్ సెట్టింగ్‌లు</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>VPN ద్వారా ఏదీ తిరిగి రావడం లేదు</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>“సరిచేయి” “%1”ను మళ్లీ కనెక్ట్ చేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>ఈ నెట్‌వర్క్ నుండి ఇంటర్నెట్‌కు మార్గం లేదు</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>దీని IP చిరునామాను గేట్‌వే లేకుండా చేత్తో టైప్ చేశారు.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>రౌటర్‌ను పునఃప్రారంభించండి. “సరిచేయి” నెట్‌వర్క్‌కు మళ్లీ కనెక్ట్ చేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>మీ రౌటర్ స్పందించడం లేదు</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>దారిలో ఏదో కనెక్షన్‌ను నిరోధిస్తోంది</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>ఈ నెట్‌వర్క్‌లోని ఫైర్‌వాల్ లేదా మీ ఇంటర్నెట్ ప్రొవైడర్ దాన్ని ఆపుతుండవచ్చు.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>మీరు ఎంచుకున్న DNS సర్వర్లు స్పందించడం లేదు</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>వెబ్‌సైట్‌లను కనుగొనడానికి ఈ నెట్‌వర్క్ వాటినే ఉపయోగిస్తుంది. మీరు వేరేవి ఎంచుకోవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>వెబ్‌సైట్‌లు పేరుతో దొరకడం లేదు</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>పేర్లను వెతికే DNS సర్వర్లకు ఏమీ దొరకడం లేదు. “సరిచేయి” నెట్‌వర్క్‌కు మళ్లీ కనెక్ట్ చేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>మీ రౌటర్‌కు అవతల ఏదీ స్పందించడం లేదు</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>రౌటర్‌ను పునఃప్రారంభించండి. మీ ఇతర పరికరాలు కూడా ఆఫ్‌లైన్‌లో ఉంటే, మీ ఇంటర్నెట్ ప్రొవైడర్‌ను అడగండి.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>ఆఫ్</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>ప్రాక్సీ స్పందించడం లేదు</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>బ్రౌజర్లు మరియు యాప్‌లు %1 ద్వారా వెళ్తాయి. దాన్ని సరిచేయండి లేదా ఆఫ్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>ఇతర పరికరాలు ఈ PCని చేరుకోలేవు</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>“%1” పబ్లిక్‌గా పరిగణించబడుతుంది. అది ఇంటర్నెట్‌ను ఆపదు.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>ఫైర్‌వాల్</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13501,6 +13755,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>స్క్రీన్ లాక్ అయినప్పుడు చిత్రం, గడియారం, తేదీ, వాతావరణం మరియు నోటిఫికేషన్‌లు</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>సమస్యను పరిష్కరించండి</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>ఇంటర్నెట్, ధ్వని లేదా నవీకరణలు ఎందుకు పని చేయడం లేదో తెలుసుకోండి</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15728,6 +15990,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>స్క్రీన్ ఎప్పుడు లాక్ అయి మీ పాస్‌వర్డ్ అడుగుతుంది</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>ఇంటర్నెట్</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>ఆన్‌లైన్‌కు వెళ్లలేకపోతున్నారు, లేదా పేజీలు లోడ్ కావడం లేదు</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>ధ్వని</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>ధ్వని లేదు, లేదా తప్పు చోట వస్తోంది</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>నవీకరణలు</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>నవీకరణలను తనిఖీ చేయడం లేదా ఇన్‌స్టాల్ చేయడం కుదరడం లేదు</translation>
         </message>
     </context>
     <context>
@@ -20243,6 +20532,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>మీకు వినిపించిందా?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>పరీక్ష ధ్వనిని ప్లే చేయండి</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>పరీక్ష ధ్వనిని ప్లే చేయడం సాధ్యం కాలేదు.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>%1 ద్వారా</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>అవును</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>కాదు</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>మళ్లీ ప్లే చేయండి</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>ప్లే చేయి</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>దీన్ని ప్రయత్నించండి</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20515,6 +20843,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>ఈ అవుట్‌పుట్ ప్లే అయ్యే స్పీకర్‌లు. హోమ్ థియేటర్ రిసీవర్ లేదా సరౌండ్ ఉన్న TV 5.1 లేదా 7.1ని తీసుకోగలదు.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>PC దాన్ని ప్లే చేస్తోంది. స్పీకర్లు లేదా హెడ్‌ఫోన్‌ల స్వంత పవర్, కేబుల్, వాల్యూమ్‌ను తనిఖీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>ధ్వని ఇక్కడి నుండి రావాలి: %1. నిర్ధారించుకోవడానికి పరీక్ష ధ్వనిని ప్లే చేయండి.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>ధ్వని పని చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>ధ్వని సేవ</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>స్పీకర్లు మరియు హెడ్‌ఫోన్‌లు</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>ధ్వని ఎక్కడ ప్లే అవుతుంది</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>వాల్యూమ్</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>ఇప్పుడు ప్లే చేస్తున్న యాప్‌లు</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>ధ్వని సేవ పని చేయడం లేదు</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>“సరిచేయి” దాన్ని మళ్లీ ప్రారంభిస్తుంది. ప్లే అవుతున్నది కాసేపు ఆగుతుంది.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>సౌండ్ కార్డ్ ప్లే చేయకుండా సెట్ చేయబడింది</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>“సరిచేయి” దీని ద్వారా ప్లే చేస్తుంది: %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>స్పీకర్‌లు లేదా హెడ్‌ఫోన్‌లు కనుగొనబడలేదు</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>కొన్నింటిని ప్లగ్ చేయండి లేదా బ్లూటూత్ ద్వారా కనెక్ట్ చేయండి</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>సౌండ్ కార్డ్ కనబడలేదు</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>ఏమి అవసరమో “పరికరాలు” చూపిస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>పరికరాలు</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>పెట్టని పరికరానికి ధ్వని వెళ్తోంది</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>ధ్వని</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>ధ్వని మ్యూట్ చేయబడింది</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>వాల్యూమ్ దాదాపు సున్నా వద్ద ఉంది</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>“సరిచేయి” మళ్లీ వాల్యూమ్ పెంచుతుంది: %1.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>మ్యూట్ చేయబడింది: %1</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>“సరిచేయి” దాన్ని మళ్లీ ఆన్ చేస్తుంది.</translation>
         </message>
     </context>
     <context>
@@ -22565,6 +22996,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS కారణాన్ని వెతికి, కనుగొన్నది చెప్పి, ఏదైనా మార్చే ముందు అడుగుతుంది.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>తనిఖీ చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>సరిచేస్తోంది</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>అది సరిచేయలేదు</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>సంభావ్య కారణం దొరికింది</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>అది సరిచేసింది</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>సమస్యలు ఏవీ కనబడలేదు</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>మళ్లీ తనిఖీ చేయి</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>మళ్లీ ప్రయత్నించు</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>సరిచేయి</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>ఏమి తనిఖీ చేయబడింది</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>సమస్యను నివేదించండి</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>మరేదైనా</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>ఇంకా పని చేయడం లేదా? సరైన భాగం ఇప్పటికే ఎంచుకోబడింది, వ్యక్తిగత వివరాలు తీసివేయబడతాయి.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23516,6 +24006,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>వీటిని ఇన్‌స్టాల్ చేస్తే %1 తీసివేయబడుతుంది. మీరు ఇన్‌స్టాల్ చేసిన యాప్‌ను అప్‌డేట్ ఎప్పుడూ తీసివేయదు, కాబట్టి దాన్ని తీసివేయకుండా ఇన్‌స్టాల్ చేయగలిగే వరకు ఇవి వేచి ఉంటాయి.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>మీరు తాజాగా ఉన్నారు</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>పాజ్ చేయి</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>ఖాళీ స్థలం</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>మునుపటి ఇన్‌స్టాలేషన్‌లు</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>ఆపి ఉంచిన నవీకరణలు</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>నవీకరణ సర్వర్లు</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>దీనికి మూడు నిమిషాల వరకు పట్టవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>నవీకరణలు పాజ్ చేయబడ్డాయి</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>నవీకరణలు %1న మళ్లీ ప్రారంభమవుతాయి.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>“సరిచేయి” వాటిని ఇప్పుడే కొనసాగిస్తుంది.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>నవీకరణలకు సరిపడా ఖాళీ స్థలం లేదు</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>స్టార్టప్ విభజనలో %1 మాత్రమే మిగిలి ఉంది. “స్థలాన్ని ఖాళీ చేయి” పాత సిస్టమ్ వెర్షన్‌లను తొలగించగలదు.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>%1 మాత్రమే మిగిలి ఉంది.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>స్థలాన్ని ఖాళీ చేయి</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>ఇప్పుడు ఏదో ఇన్‌స్టాల్ అవుతోంది</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>స్వయంచాలక భద్రతా నవీకరణల వంటి మరో ఇన్‌స్టాల్ ఇంకా నడుస్తోంది. అది పూర్తయినప్పుడు మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>మునుపటి ఇన్‌స్టాలేషన్ మధ్యలో ఆగిపోయింది</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>ఇది సరి అయ్యే వరకు వేరే ఏదీ ఇన్‌స్టాల్ కాదు. “సరిచేయి” మీ పాస్‌వర్డ్ అడిగి, ముందుగా పునరుద్ధరణ పాయింట్‌ను సృష్టిస్తుంది. దీనికి కొన్ని నిమిషాలు పట్టవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>కొన్ని సాఫ్ట్‌వేర్‌లకు అవసరమైన భాగాలు లేవు</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>మీరు వెనక్కి తీసుకున్న నవీకరణను దూరంగా ఉంచారు</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>వెనక్కి తీసుకున్న రెండు వారాల తర్వాత, లేదా కొత్తది వచ్చినప్పుడు దాన్ని మళ్లీ ఇన్‌స్టాల్ చేయవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>రికవరీ</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>కొన్ని సాఫ్ట్‌వేర్‌లు వాటి వెర్షన్‌లోనే ఉంచబడ్డాయి</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>ఎవరో టెర్మినల్‌లో అలా ఎంచుకున్నందున నవీకరణలు వీటిని దాటవేస్తాయి: %1.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>నవీకరణలు అందుబాటులో లేవు</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>ఈ కంప్యూటర్‌లో నవీకరణ సేవ ఇన్‌స్టాల్ చేయబడలేదు.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>ఇంటర్నెట్‌ను చేరుకోలేకపోతున్నాము</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>ఇంటర్నెట్‌ను తనిఖీ చేయండి</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS నవీకరణలను తనిఖీ చేయలేకపోయింది</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>తేదీ మరియు సమయం</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>నవీకరణలు</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>ప్రతి సాఫ్ట్‌వేర్ మూలాన్ని తనిఖీ చేయలేకపోయింది</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>నవీకరణను పూర్తి చేయడానికి పునఃప్రారంభించండి</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>కొన్ని నవీకరణలు పునఃప్రారంభం తర్వాత మాత్రమే అమలులోకి వస్తాయి.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>నవీకరణలను తనిఖీ చేసి ఇన్‌స్టాల్ చేయవచ్చు.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 నవీకరణ ఇన్‌స్టాల్ చేయడానికి సిద్ధంగా ఉంది</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>%1 నవీకరణలు ఇన్‌స్టాల్ చేయడానికి సిద్ధంగా ఉన్నాయి</translation>
         </message>
     </context>
     <context>

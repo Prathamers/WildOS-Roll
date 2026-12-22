@@ -34,6 +34,19 @@
     <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/wildos/settings-update-policy</annotate>
   </action>
 
+  <!-- System > Fix a problem: finishes an install that was cut off. -->
+  <action id="org.wildos.settings.update-repair">
+    <description>Finish an install that was cut off</description>
+    <message>Finish an install that was cut off?</message>
+    <icon_name>preferences-system</icon_name>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/wildos/settings-update-repair</annotate>
+  </action>
+
   <!-- Pausing updates and active hours ask for no password, as on
        Windows: a pause ends by itself within five weeks, and active hours
        only move when a restart may happen. -->

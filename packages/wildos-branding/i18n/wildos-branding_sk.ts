@@ -4195,6 +4195,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>história schránky schránka prilepiť kopírovať prilepte skôr skopírované veci a vymažte ich</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Vyriešiť problém</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>riešenie problémov vyriešiť problém opraviť pomoc nefunguje nejde internet nejde wifi nedá sa pripojiť offline žiadny zvuk nejde zvuk nič nepočujem aktualizácie sa zasekli aktualizácia zlyhala troubleshoot</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

@@ -1019,6 +1019,10 @@
             <source>Remove Windows mode? Windows and the programs in it are deleted.</source>
             <translation>هل تريد إزالة وضع Windows؟ سيتم حذف Windows والبرامج الموجودة فيه.</translation>
         </message>
+        <message>
+            <source>Finish an install that was cut off?</source>
+            <translation>هل تريد إكمال عملية تثبيت انقطعت؟</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

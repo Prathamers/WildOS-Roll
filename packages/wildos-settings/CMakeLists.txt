@@ -42,6 +42,8 @@ set_source_files_properties(qml/components/Format.qml PROPERTIES QT_QML_SINGLETO
 set_source_files_properties(qml/components/Protection.qml PROPERTIES QT_QML_SINGLETON_TYPE TRUE)
 set_source_files_properties(qml/components/HistoryWords.qml PROPERTIES QT_QML_SINGLETON_TYPE TRUE)
 set_source_files_properties(qml/components/WhatsNew.qml PROPERTIES QT_QML_SINGLETON_TYPE TRUE)
+set_source_files_properties(qml/components/SoundNames.qml PROPERTIES QT_QML_SINGLETON_TYPE TRUE)
+set_source_files_properties(qml/troubleshoot/Problems.qml PROPERTIES QT_QML_SINGLETON_TYPE TRUE)
 set_source_files_properties(qml/protect/ProtectSetup.qml PROPERTIES QT_QML_SINGLETON_TYPE TRUE)
 
 qt_add_qml_module(wildos-settings
@@ -53,6 +55,8 @@ qt_add_qml_module(wildos-settings
         src/wallpaperpair.cpp src/wallpaperpair.h
         src/themes.cpp src/themes.h
         src/updates.cpp src/updates.h
+        src/pccheck.cpp src/pccheck.h
+        src/pcstate.cpp src/pcstate.h
         src/flatpakupdates.cpp src/flatpakupdates.h
         src/appsmodel.cpp src/appsmodel.h
         src/windowsapps.cpp src/windowsapps.h
@@ -157,8 +161,9 @@ target_link_libraries(wildos-settings PRIVATE
 
 # The Storage page's scanner against a tree made by the test, and About's
 # build number against a made-up dpkg status file, and the installed
-# pointer themes Accessibility offers, where a PDF printer's files go and
-# the pair of wallpapers for light and dark mode:
+# pointer themes Accessibility offers, where a PDF printer's files go, the
+# pair of wallpapers for light and dark mode, and what Fix a problem makes
+# of broken states:
 # cmake -DWILDOS_SETTINGS_TESTS=ON, then ctest.
 option(WILDOS_SETTINGS_TESTS "Build the unit tests" OFF)
 if(WILDOS_SETTINGS_TESTS)
@@ -178,6 +183,11 @@ if(WILDOS_SETTINGS_TESTS)
     target_include_directories(addresswatch-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src/networkd)
     target_link_libraries(addresswatch-test PRIVATE Qt6::Core Qt6::Test)
     add_test(NAME addresswatch COMMAND addresswatch-test)
+
+    qt_add_executable(pcstate-test tests/pcstate_test.cpp src/pcstate.cpp)
+    target_include_directories(pcstate-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+    target_link_libraries(pcstate-test PRIVATE Qt6::Core Qt6::Test)
+    add_test(NAME pcstate COMMAND pcstate-test)
 
     qt_add_executable(suntimes-test tests/suntimes_test.cpp src/suntimes.cpp)
     target_include_directories(suntimes-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
@@ -204,7 +214,7 @@ install(TARGETS wildos-settings RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
 install(FILES data/org.wildos.settings.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
 # The helpers are looked up by these exact paths (polkit pins the update
 # helper to it), so they do not follow the distribution's libexec layout.
-install(PROGRAMS data/settings-update-policy data/settings-users data/settings-locale data/settings-protection data/settings-firewall data/settings-firewall-off data/settings-history data/settings-devices data/settings-network data/settings-cpu-threads data/settings-thunderbolt data/settings-32bit data/settings-game-overlay data/steam-overlay data/settings-gamescope data/settings-graphics-driver data/driver-key data/settings-anticheat data/settings-game-ready data/settings-steam data/anticheat-check data/settings-wifi-driver data/settings-xbox-adapter data/settings-facetime-camera data/settings-input-method data/graphics-driver-trial data/graphics-driver-fallback data/nvidia-kernel-check data/settings-brave-spelling data/settings-fingerprint data/settings-fingerprint-key data/settings-security-keys data/settings-free-space data/settings-advanced data/advanced-protection-apply data/settings-time-source data/settings-update-schedule data/updates-background data/settings-update-keep data/sign-in-notices DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
+install(PROGRAMS data/settings-update-policy data/settings-users data/settings-locale data/settings-protection data/settings-firewall data/settings-firewall-off data/settings-history data/settings-devices data/settings-network data/settings-cpu-threads data/settings-thunderbolt data/settings-32bit data/settings-game-overlay data/steam-overlay data/settings-gamescope data/settings-graphics-driver data/driver-key data/settings-anticheat data/settings-game-ready data/settings-steam data/anticheat-check data/settings-wifi-driver data/settings-xbox-adapter data/settings-facetime-camera data/settings-input-method data/graphics-driver-trial data/graphics-driver-fallback data/nvidia-kernel-check data/settings-brave-spelling data/settings-fingerprint data/settings-fingerprint-key data/settings-security-keys data/settings-free-space data/settings-advanced data/advanced-protection-apply data/settings-time-source data/settings-update-schedule data/updates-background data/settings-update-keep data/settings-update-repair data/sign-in-notices DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
 install(FILES data/fingerprint-key-readers DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos-settings)
 install(FILES data/org.wildos.settings.policy DESTINATION ${CMAKE_INSTALL_DATADIR}/polkit-1/actions)
 # Not in polkit's own folder: settings-32bit links it in while Steam and

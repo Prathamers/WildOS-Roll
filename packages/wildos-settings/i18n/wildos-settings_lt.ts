@@ -6025,6 +6025,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Išspręsti problemą</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9986,6 +9993,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>Šis kompiuteris prisijungęs prie interneto. Jei svetainė ar programa neįkeliama, problema greičiausiai jos pusėje.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>Ryšys atrodo tvarkingas, bet internetas nepatikrintas, nes naujinimai eina per „Tor“ arba įgaliotąjį serverį.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>Lėktuvo režimas ir jungikliai</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Tinklo adapteris</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>Jūsų tinklas</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>Internetas</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>Tarpinis serveris</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>Tinklo tipas</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>Tinklo tarnyba neveikia</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>Paleiskite kompiuterį iš naujo, kad ji vėl veiktų.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>Lėktuvo režimas įjungtas</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>Lėktuvo režimas įjungtas, todėl belaidžiai ryšiai išjungti.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>Tinklas išjungtas</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>„Taisyti“ vėl įjungs.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>„Wi-Fi“ išjungtas pačiame kompiuteryje</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>Ieškokite jame „Wi-Fi“ jungiklio ar klavišo.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi išjungtas</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>Tinklo adapteris neturi tvarkyklės</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>Tinklo adapteris nerastas</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>„Įrenginiai“ rodo, ko reikia.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>Išjunkite kompiuterį, minutei atjunkite jį nuo elektros ir vėl įjunkite.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Įrenginiai</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>Pasirinkti tinklą</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>Prisijungta prie %1</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>„%1“ laukia slaptažodžio</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>Pasirinkite tinklą iš naujo ir įveskite slaptažodį.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>Neprisijungta prie tinklo</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>„Taisyti“ vėl prijungs, arba pasirinkite tinklą patys.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>Neprijungtas joks tinklo kabelis</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>Prijunkite jį abiejuose galuose arba išbandykite kitą kabelį.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>Esate prisijungę prie interneto.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>Netikrinta</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Šiame tinkle reikia prisijungti.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>Prisijunkite rodomame puslapyje ir patikrinkite dar kartą.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Atidaryti prisijungimo puslapį</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>Neteisinga data arba laikas</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>Saugios svetainės neįsikels, kol tai nebus pataisyta.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Data ir laikas</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>VPN ryšys nutrūko</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>Avarinis jungiklis sulaiko internetą, kol prijungtas „%1“. „Taisyti“ vėl prijungs.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>Išplėstiniai tinklo nustatymai</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>Per VPN niekas negrįžta</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>„Taisyti“ vėl prijungs „%1“.</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>Šis tinklas neturi išėjimo į internetą</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>IP adresas įvestas ranka, be tinklų sietuvo.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>Paleiskite maršrutizatorių iš naujo. „Taisyti“ vėl prijungs prie tinklo.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>Maršrutizatorius neatsako</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>Kažkas kelyje blokuoja ryšį</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>Jį gali stabdyti šio tinklo užkarda arba jūsų interneto tiekėjas.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>Jūsų pasirinkti DNS serveriai neatsako</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>Šis tinklas svetaines randa tik per juos. Galite pasirinkti kitus.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>Svetainės nerandamos pagal pavadinimą</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>Pavadinimų ieškantys DNS serveriai nieko neranda. „Taisyti“ vėl prijungs prie tinklo.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>Už maršrutizatoriaus niekas neatsako</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>Paleiskite maršrutizatorių iš naujo. Jei ir kiti įrenginiai neprisijungę, kreipkitės į interneto tiekėją.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Išjungta</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>Įgaliotasis serveris neatsako</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>Naršyklės ir programos eina per %1. Pataisykite jį arba išjunkite.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>Kiti įrenginiai negali pasiekti šio kompiuterio</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>„%1“ laikomas viešu. Internetui tai netrukdo.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>Užkarda</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13509,6 +13763,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>Paveikslėlis, laikrodis, data, orai ir pranešimai, kai ekranas užrakintas</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Išspręsti problemą</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>Sužinokite, kodėl neveikia internetas, garsas ar naujinimai</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15742,6 +16004,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Kada ekranas užrakinamas ir prašo slaptažodžio</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>Internetas</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>Nepavyksta prisijungti arba puslapiai neįkeliami</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Garsas</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>Nėra garso arba jis sklinda ne iš ten</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Naujinimai</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>Naujinimai neieškomi arba neįdiegiami</translation>
         </message>
     </context>
     <context>
@@ -20258,6 +20547,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>Ar girdėjote?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>Leisti bandomąjį garsą</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>Nepavyko paleisti bandomojo garso.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>Per %1</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Taip</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Ne</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>Leisti dar kartą</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Groti</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>Išbandyti šį</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20530,6 +20858,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>Garsiakalbiai, į kuriuos groja ši išvestis. Namų kino imtuvas arba televizorius su erdviniu garsu gali priimti 5.1 arba 7.1.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>Kompiuteris jį leidžia. Patikrinkite pačių garsiakalbių ar ausinių maitinimą, laidą ir garsumą.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>Garsas turėtų sklisti iš %1. Kad įsitikintumėte, paleiskite bandomąjį garsą.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>Garsas veikia</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>Garso tarnyba</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>Garsiakalbiai ir ausinės</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>Kur leidžiamas garsas</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Garsumas</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>Dabar grojančios programos</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>Garso tarnyba neveikia</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>„Taisyti“ vėl ją paleis. Atkūrimas trumpam sustos.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>Garso plokštė nustatyta neleisti garso</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>„Taisyti“ leis garsą per %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>Garsiakalbių ar ausinių nerasta</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>Prijunkite juos arba sujunkite per Bluetooth</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>Garso plokštė nerasta</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>„Įrenginiai“ rodo, ko reikia.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Įrenginiai</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>Garsas siunčiamas į neprijungtą įrenginį</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Garsas</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>Garsas nutildytas</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>Garsumas beveik lygus nuliui</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>„Taisyti“ vėl pagarsins: %1.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>Nutildyta: %1</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>„Taisyti“ vėl įjungs.</translation>
         </message>
     </context>
     <context>
@@ -22580,6 +23011,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>„Wild OS“ ieško priežasties, pasako, ką rado, ir klausia prieš ką nors keisdama.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Tikrinama</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>Taisoma</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>Tai nepadėjo</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>Rasta tikėtina priežastis</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>Tai padėjo</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>Problemų nerasta</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>Tikrinti dar kartą</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Bandyti dar kartą</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>Taisyti</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>Kas buvo patikrinta</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>Pranešti apie problemą</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>Kažkas kita</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>Vis dar neveikia? Tinkama dalis jau parinkta, o asmeniniai duomenys pašalinami.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23532,6 +24022,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>Juos įdiegus būtų pašalinta: %1. Naujinimas niekada nepašalina jūsų įdiegtos programos, todėl jie laukia, kol galės būti įdiegti jos nepašalindami.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>Viskas naujausia</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pristabdyti</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>Laisva vieta</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>Ankstesni diegimai</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>Sulaikyti naujinimai</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>Naujinimų serveriai</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>Tai gali užtrukti iki trijų minučių.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Naujinimai pristabdyti</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Naujinimai bus tęsiami %1.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>„Taisyti“ dabar juos atnaujins.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>Naujinimams nepakanka laisvos vietos</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>Paleisties skaidinyje liko tik %1. „Atlaisvinti vietos“ gali pašalinti senas sistemos versijas.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>Liko tik %1.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Atlaisvinti vietos</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>Šiuo metu kažkas diegiama</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>Vis dar vyksta kitas diegimas, pavyzdžiui, automatiniai saugos naujinimai. Pabandykite dar kartą, kai jis baigsis.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>Ankstesnis diegimas nutrūko</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>Nieko kito įdiegti negalima, kol tai nesutvarkyta. „Taisyti“ paprašys slaptažodžio ir pirmiausia sukurs atkūrimo tašką. Tai gali užtrukti kelias minutes.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>Kai kuriai programinei įrangai trūksta reikalingų dalių</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>Atšauktas naujinimas laikomas nuošalyje</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>Jį vėl bus galima įdiegti po dviejų savaičių nuo atšaukimo arba pasirodžius naujesniam.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>Atkūrimas</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>Kai kurios programinės įrangos versija užfiksuota</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>Naujinimai praleidžia %1, nes kažkas tai pasirinko terminale.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>Naujinimai nepasiekiami</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>Šiame kompiuteryje neįdiegta naujinimo tarnyba.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>Nepavyksta pasiekti interneto</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>Tikrinti internetą</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS nepavyko patikrinti naujinimų</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Data ir laikas</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Naujinimai</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>Nepavyko patikrinti visų programinės įrangos šaltinių</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Paleiskite iš naujo, kad baigtumėte naujinti</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>Kai kurie naujinimai įsigalioja tik paleidus iš naujo.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>Naujinimus galima rasti ir įdiegti.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 naujinimas paruoštas diegti</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>Naujinimų, paruoštų diegti: %1</translation>
         </message>
     </context>
     <context>

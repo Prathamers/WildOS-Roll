@@ -1014,6 +1014,10 @@
             <source>Remove Windows mode? Windows and the programs in it are deleted.</source>
             <translation>要移除 Windows 模式嗎？Windows 及其中的程式將會刪除。</translation>
         </message>
+        <message>
+            <source>Finish an install that was cut off?</source>
+            <translation>要完成中斷的安裝嗎？</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

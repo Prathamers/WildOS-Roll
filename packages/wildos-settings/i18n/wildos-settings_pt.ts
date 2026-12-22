@@ -6022,6 +6022,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Resolver um problema</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9978,6 +9985,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>Este PC está online. Se um site ou aplicação não carregar, o problema está provavelmente do outro lado.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>A ligação parece correta, mas a Internet não foi testada, porque as atualizações passam pelo Tor ou por um proxy.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>Modo de avião e interruptores</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Adaptador de rede</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>A sua rede</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>A Internet</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>Proxy</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>Tipo de rede</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>O serviço de rede não está em execução</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>Reinicie o PC para o iniciar novamente.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>O modo de avião está ativado</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>O modo de avião está ativado, pelo que as ligações sem fios estão desativadas.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>A rede está desativada</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>"Corrigir" volta a ativar.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>O Wi-Fi está desligado no próprio computador</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>Procure nele um interruptor ou uma tecla de Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>O Wi-Fi está desativado</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>O adaptador de rede não tem controlador</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>Nenhum adaptador de rede encontrado</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>"Dispositivos" mostra o que é necessário.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>Encerre o PC, desligue-o da tomada durante um minuto e volte a ligá-lo.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Dispositivos</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>Escolher uma rede</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>Ligado a %1</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>"%1" está à espera da palavra-passe</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>Escolha novamente a rede e escreva a palavra-passe.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>Sem ligação a uma rede</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>"Corrigir" volta a ligar, ou escolha uma rede.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>Nenhum cabo de rede ligado</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>Ligue-o nas duas extremidades ou experimente outro cabo.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>Está ligado à Internet.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>Não testado</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Esta rede requer que inicie sessão.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>Inicie sessão na página apresentada e verifique novamente.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Abrir a página de início de sessão</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>A data ou a hora está errada</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>Os sites seguros não carregam enquanto não estiver certa.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Data e hora</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>A VPN foi abaixo</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>O interruptor de segurança retém a Internet até "%1" estar ligada. "Corrigir" volta a ligá-la.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>Definições de rede avançadas</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>Nada regressa pela VPN</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>"Corrigir" volta a ligar "%1".</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>Esta rede não tem saída para a Internet</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>O endereço IP foi escrito à mão, sem gateway.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>Reinicie o router. "Corrigir" volta a ligar à rede.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>O seu router não responde</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>Algo no caminho bloqueia a ligação</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>Uma firewall nesta rede ou o seu fornecedor de Internet pode estar a bloqueá-la.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>Os servidores DNS que escolheu não respondem</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>Esta rede usa apenas esses para encontrar sites. Pode escolher outros.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>Os sites não são encontrados pelo nome</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>Os servidores DNS que procuram os nomes não encontram nada. "Corrigir" volta a ligar à rede.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>Nada responde para além do seu router</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>Reinicie o router. Se os seus outros dispositivos também estiverem offline, contacte o seu fornecedor de Internet.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Desativado</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>O proxy não responde</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>Os browsers e as aplicações passam por %1. Corrija-o ou desative-o.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>Outros dispositivos não conseguem chegar a este PC</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>"%1" é tratada como pública. Isso não impede o uso da Internet.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>Firewall</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13501,6 +13755,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>A imagem, o relógio, a data, a meteorologia e as notificações quando o ecrã está bloqueado</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Resolver um problema</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>Descubra porque não funcionam a Internet, o som ou as atualizações</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15728,6 +15990,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Quando o ecrã bloqueia e pede a palavra-passe</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>Internet</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>Sem ligação ou páginas que não carregam</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Som</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>Sem som ou som a sair no sítio errado</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Atualizações</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>As atualizações não são procuradas ou instaladas</translation>
         </message>
     </context>
     <context>
@@ -20243,6 +20532,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>Ouviu-o?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>Reproduzir um som de teste</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>Não foi possível reproduzir o som de teste.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>Através de %1</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Sim</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Não</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>Reproduzir novamente</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Reproduzir</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>Experimentar este</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20515,6 +20843,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>Os altifalantes para onde esta saída reproduz. Um recetor de cinema em casa ou uma TV com som surround suporta 5.1 ou 7.1.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>Este PC está a reproduzi-lo. Verifique a energia, o cabo e o volume dos próprios altifalantes ou auscultadores.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>O som deve sair por %1. Reproduza um som de teste para ter a certeza.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>O som está a funcionar</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>Serviço de som</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>Altifalantes e auscultadores</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>Onde o som é reproduzido</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Volume</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>Aplicações a tocar agora</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>O serviço de som não está a funcionar</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>"Corrigir" inicia-o novamente. O que estiver a tocar para por um momento.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>A placa de som está definida para não reproduzir</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>"Corrigir" reproduz por %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>Não foram encontrados altifalantes nem auscultadores</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>Ligue alguns ou ligue-os por Bluetooth</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>Nenhuma placa de som encontrada</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>"Dispositivos" mostra o que é necessário.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Dispositivos</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>O som vai para algo que não está ligado</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Som</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>O som está silenciado</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>O volume está quase a zero</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>"Corrigir" volta a aumentar o volume de %1.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>%1 está sem som</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>"Corrigir" volta a ativar.</translation>
         </message>
     </context>
     <context>
@@ -22565,6 +22996,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>O Wild OS procura a causa, diz o que encontrou e pergunta antes de alterar alguma coisa.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>A verificar</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>A corrigir</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>Isso não resolveu</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>Causa provável encontrada</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>Isso resolveu</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>Nenhum problema encontrado</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>Verificar novamente</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Tentar novamente</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>Corrigir</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>O que foi verificado</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>Comunicar um problema</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>Outra coisa</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>Ainda não funciona? A parte certa já está escolhida e os dados pessoais são removidos.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23516,6 +24006,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>Instalá-las removeria %1. Uma atualização nunca retira uma aplicação que instalou, por isso aguardam até poderem ser instaladas sem a remover.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>Está atualizado</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pausa</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>Espaço livre</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>Instalações anteriores</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>Atualizações retidas</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>Servidores de atualização</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>Isto pode demorar até três minutos.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>As atualizações estão em pausa</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>As atualizações serão retomadas a %1.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>"Corrigir" retoma-as agora.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>Não há espaço livre suficiente para atualizações</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>Restam apenas %1 na partição de arranque. "Libertar espaço" pode apagar versões antigas do sistema.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>Restam apenas %1.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Libertar espaço</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>Algo está a ser instalado neste momento</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>Ainda está em curso outra instalação, como as atualizações de segurança automáticas. Tente novamente quando terminar.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>Uma instalação anterior foi interrompida</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>Nada mais pode ser instalado até isto ser corrigido. "Corrigir" pede a sua palavra-passe e cria primeiro um ponto de restauro. Pode demorar alguns minutos.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>Faltam partes necessárias a algum software</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>Uma atualização que anulou está a ser mantida de fora</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>Pode ser instalada novamente duas semanas depois de a anular, ou quando sair uma mais recente.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>Recuperação</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>Algum software está retido na versão atual</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>As atualizações ignoram %1, porque alguém o escolheu num terminal.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>As atualizações não estão disponíveis</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>O serviço de atualização não está instalado neste computador.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>Não é possível aceder à Internet</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>Verificar a Internet</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>O Wild OS não conseguiu procurar atualizações</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Data e hora</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Atualizações</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>Nem todas as origens de software puderam ser verificadas</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Reinicie para concluir a atualização</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>Algumas atualizações só têm efeito depois de reiniciar.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>As atualizações podem ser procuradas e instaladas.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 atualização está pronta a instalar</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>%1 atualizações estão prontas a instalar</translation>
         </message>
     </context>
     <context>

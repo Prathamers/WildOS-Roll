@@ -6019,6 +6019,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>문제 해결</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9970,6 +9977,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>이 PC는 온라인입니다. 특정 웹 사이트나 앱만 로드되지 않으면 그쪽 문제일 가능성이 높습니다.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>연결은 올바른 것 같지만, 업데이트가 Tor 또는 프록시를 거치므로 인터넷은 테스트하지 않았습니다.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>항공기 탑승 모드 및 스위치</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>네트워크 어댑터</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>내 네트워크</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>인터넷</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>프록시</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>네트워크 종류</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>네트워크 서비스가 실행되고 있지 않습니다</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>PC를 다시 시작하면 서비스가 다시 시작됩니다.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>항공기 탑승 모드가 켜져 있습니다</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>비행기 모드가 켜져 있어서 무선 연결이 꺼져 있습니다.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>네트워킹이 꺼져 있습니다</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>"해결"을 누르면 다시 켭니다.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>컴퓨터 자체에서 Wi-Fi가 꺼져 있습니다</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>컴퓨터에서 Wi-Fi 스위치나 키를 찾아보세요.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi가 꺼져 있습니다</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>네트워크 어댑터에 드라이버가 없습니다</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>네트워크 어댑터를 찾을 수 없습니다</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>"장치"에서 필요한 항목을 확인할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>PC를 종료하고 1분 동안 전원을 뽑은 다음 다시 시작하세요.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>장치</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>네트워크 선택</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>%1에 연결했습니다</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>"%1"에 암호가 필요합니다</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>네트워크를 다시 선택하고 암호를 입력하세요.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>네트워크에 연결되지 않음</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>"해결"을 누르면 다시 연결합니다. 네트워크를 직접 선택할 수도 있습니다.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>네트워크 케이블이 연결되어 있지 않습니다</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>양쪽 끝을 모두 연결하거나 다른 케이블을 사용해 보세요.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>온라인 상태입니다.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>테스트하지 않음</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>이 네트워크는 로그인이 필요합니다.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>표시되는 페이지에서 로그인한 다음 다시 확인하세요.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>로그인 페이지 열기</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>날짜 또는 시간이 잘못되었습니다</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>올바르게 설정될 때까지 보안 웹 사이트가 로드되지 않습니다.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>날짜 및 시간</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>VPN 연결이 끊어졌습니다</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>"%1"에 연결될 때까지 킬 스위치가 인터넷을 차단합니다. "해결"을 누르면 다시 연결합니다.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>고급 네트워크 설정</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>VPN을 통해 돌아오는 응답이 없습니다</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>"해결"을 누르면 "%1"에 다시 연결합니다.</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>이 네트워크에는 인터넷으로 나가는 경로가 없습니다</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>IP 주소가 게이트웨이 없이 직접 입력되었습니다.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>공유기를 다시 시작하세요. "해결"을 누르면 네트워크에 다시 연결합니다.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>공유기가 응답하지 않습니다</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>중간에서 연결이 차단되고 있습니다</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>이 네트워크의 방화벽이나 인터넷 공급자가 막고 있을 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>선택한 DNS 서버가 응답하지 않습니다</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>이 네트워크는 해당 서버로만 웹 사이트를 찾습니다. 다른 서버를 선택할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>이름으로 웹 사이트를 찾을 수 없습니다</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>이름을 조회하는 DNS 서버가 아무것도 찾지 못합니다. "해결"을 누르면 네트워크에 다시 연결합니다.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>공유기 너머에서 응답이 없습니다</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>공유기를 다시 시작하세요. 다른 장치도 오프라인이면 인터넷 공급자에게 문의하세요.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>꺼짐</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>프록시가 응답하지 않습니다</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>브라우저와 앱이 %1을(를) 거칩니다. 수정하거나 끄세요.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>다른 장치에서 이 PC에 연결할 수 없습니다</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>"%1"은(는) 공용으로 처리됩니다. 인터넷은 그대로 사용할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>방화벽</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13493,6 +13747,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>화면이 잠겨 있을 때의 사진, 시계, 날짜, 날씨 및 알림</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>문제 해결</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>인터넷, 소리 또는 업데이트가 작동하지 않는 이유를 알아봅니다</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15714,6 +15976,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>화면이 잠기고 암호를 요구하는 시점</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>인터넷</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>온라인 상태가 아니거나 페이지가 로드되지 않음</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>소리</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>소리가 나지 않거나 엉뚱한 곳에서 남</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>업데이트</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>업데이트를 확인하거나 설치할 수 없음</translation>
         </message>
     </context>
     <context>
@@ -20228,6 +20517,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>소리가 들렸나요?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>테스트 소리 재생</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>테스트 소리를 재생할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>%1 경유</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>예</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>아니요</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>다시 재생</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>재생</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>이 장치 사용해 보기</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20500,6 +20828,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>이 출력이 재생되는 스피커입니다. 홈 시어터 리시버나 서라운드를 지원하는 TV는 5.1 또는 7.1을 사용할 수 있습니다.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>PC에서 재생하고 있습니다. 스피커나 헤드폰 자체의 전원, 케이블, 볼륨을 확인하세요.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>소리는 %1에서 나야 합니다. 테스트 소리를 재생해 확인하세요.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>소리가 작동합니다</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>소리 서비스</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>스피커 및 헤드폰</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>소리가 재생되는 위치</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>볼륨</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>지금 재생 중인 앱</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>소리 서비스가 작동하지 않습니다</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>"해결"을 누르면 다시 시작합니다. 재생 중인 소리가 잠시 멈춥니다.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>사운드 카드가 재생하지 않도록 설정되어 있습니다</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>"해결"을 누르면 %1(으)로 재생합니다.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>스피커나 헤드폰을 찾을 수 없습니다</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>연결하거나 Bluetooth로 페어링하세요</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>사운드 카드를 찾을 수 없습니다</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>"장치"에서 필요한 항목을 확인할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>장치</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>연결되지 않은 장치로 소리가 전송되고 있습니다</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>소리</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>소리가 음소거되어 있습니다</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>볼륨이 거의 0입니다</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>"해결"을 누르면 %1의 볼륨을 다시 높입니다.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>%1이(가) 음소거되어 있습니다</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>"해결"을 누르면 다시 켭니다.</translation>
         </message>
     </context>
     <context>
@@ -22550,6 +22981,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS가 원인을 찾아 결과를 알려 주고, 변경하기 전에 물어봅니다.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>확인 중</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>해결하는 중</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>해결되지 않았습니다</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>가능한 원인을 찾았습니다</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>해결되었습니다</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>문제를 찾지 못했습니다</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>다시 확인</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>다시 시도</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>해결</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>확인한 항목</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>문제 신고</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>기타</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>아직 작동하지 않나요? 해당 부분이 이미 선택되어 있으며 개인 정보는 제거됩니다.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23500,6 +23990,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>설치하면 %1이(가) 제거됩니다. 업데이트는 사용자가 설치한 앱을 절대 제거하지 않으므로, 제거하지 않고 설치할 수 있을 때까지 기다립니다.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>최신 상태입니다</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>일시 중지</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>여유 공간</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>이전 설치</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>보류된 업데이트</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>업데이트 서버</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>최대 3분이 걸릴 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>업데이트가 일시 중지됨</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>업데이트가 %1에 다시 시작됩니다.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>"해결"을 누르면 지금 다시 시작합니다.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>업데이트에 필요한 여유 공간이 부족합니다</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>시작 파티션에 %1만 남았습니다. "공간 확보"에서 이전 시스템 버전을 지울 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>%1만 남았습니다.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>공간 확보</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>지금 설치 중인 항목이 있습니다</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>자동 보안 업데이트 같은 다른 설치가 아직 실행 중입니다. 끝난 후 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>이전 설치가 중단되었습니다</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>이 문제가 해결될 때까지 다른 항목을 설치할 수 없습니다. "해결"을 누르면 암호를 묻고 먼저 복원 지점을 만듭니다. 몇 분 정도 걸릴 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>일부 소프트웨어에 필요한 구성 요소가 없습니다</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>되돌린 업데이트를 보류하고 있습니다</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>되돌린 후 2주가 지나거나 새 업데이트가 나오면 다시 설치할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>복구</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>일부 소프트웨어가 현재 버전으로 고정되어 있습니다</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>누군가 터미널에서 설정했으므로 업데이트가 %1을(를) 건너뜁니다.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>업데이트를 사용할 수 없습니다</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>이 컴퓨터에 업데이트 서비스가 설치되어 있지 않습니다.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>인터넷에 연결할 수 없습니다</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>인터넷 확인</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS에서 업데이트를 확인하지 못했습니다</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>날짜 및 시간</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>업데이트</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>일부 소프트웨어 소스는 확인하지 못했습니다</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>업데이트를 완료하려면 다시 시작하세요</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>일부 업데이트는 다시 시작한 후에 적용됩니다.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>업데이트를 확인하고 설치할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>업데이트 1개를 설치할 준비가 되었습니다</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>업데이트 %1개를 설치할 준비가 되었습니다</translation>
         </message>
     </context>
     <context>

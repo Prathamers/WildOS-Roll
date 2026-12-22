@@ -6019,6 +6019,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Khắc phục sự cố</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9970,6 +9977,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>PC này đang trực tuyến. Nếu một trang web hoặc ứng dụng không tải được, có thể sự cố nằm ở phía họ.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>Kết nối có vẻ ổn, nhưng chưa kiểm tra được internet vì các bản cập nhật đi qua Tor hoặc proxy.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>Chế độ trên máy bay và công tắc</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Bộ điều hợp mạng</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>Mạng của bạn</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>Internet</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>Proxy</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>Loại mạng</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>Dịch vụ mạng không chạy</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>Khởi động lại PC để chạy lại dịch vụ này.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>Chế độ trên máy bay đang bật</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>Chế độ trên máy bay đang bật, nên các kết nối không dây đã tắt.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>Mạng đang tắt</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>"Sửa" sẽ bật lại.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>Wi-Fi bị tắt ngay trên máy tính</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>Tìm công tắc hoặc phím Wi-Fi trên máy.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi đang tắt</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>Bộ điều hợp mạng không có trình điều khiển</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>Không tìm thấy bộ điều hợp mạng</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>"Thiết bị" cho biết cần gì.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>Tắt PC, rút phích cắm trong một phút, rồi bật lại.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Thiết bị</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>Chọn mạng</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>Đã kết nối với %1</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>"%1" đang chờ mật khẩu</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>Chọn lại mạng và nhập mật khẩu.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>Chưa kết nối với mạng</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>"Sửa" sẽ kết nối lại, hoặc tự chọn một mạng.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>Chưa cắm cáp mạng</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>Cắm cả hai đầu, hoặc thử cáp khác.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>Bạn đang trực tuyến.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>Chưa kiểm tra</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Mạng này yêu cầu bạn đăng nhập.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>Đăng nhập trên trang hiện ra, rồi kiểm tra lại.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Mở trang đăng nhập</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>Ngày hoặc giờ không đúng</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>Các trang web bảo mật sẽ không tải cho đến khi ngày giờ đúng.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Ngày và giờ</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>VPN đã bị ngắt</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>Công tắc ngắt kết nối giữ internet lại cho đến khi "%1" được kết nối. "Sửa" sẽ kết nối lại.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>Cài đặt mạng nâng cao</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>Không có gì trở về qua VPN</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>"Sửa" sẽ kết nối lại "%1".</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>Mạng này không có đường ra internet</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>Địa chỉ IP được nhập thủ công, không có cổng nối.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>Khởi động lại bộ định tuyến. "Sửa" sẽ kết nối lại vào mạng.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>Bộ định tuyến không trả lời</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>Có gì đó trên đường đi chặn kết nối</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>Có thể tường lửa trên mạng này hoặc nhà cung cấp internet đang chặn.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>Các máy chủ DNS đã chọn không trả lời</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>Mạng này chỉ dùng các máy chủ đó để tìm trang web. Có thể chọn máy chủ khác.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>Không tìm được trang web theo tên</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>Các máy chủ DNS tra cứu tên không tìm thấy gì. "Sửa" sẽ kết nối lại vào mạng.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>Không có gì phía sau bộ định tuyến trả lời</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>Khởi động lại bộ định tuyến. Nếu các thiết bị khác cũng ngoại tuyến, hãy hỏi nhà cung cấp internet.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Tắt</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>Proxy không trả lời</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>Trình duyệt và ứng dụng đi qua %1. Hãy sửa lại hoặc tắt đi.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>Các thiết bị khác không truy cập được PC này</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>"%1" được coi là mạng công cộng. Điều đó không chặn internet.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>Tường lửa</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13493,6 +13747,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>Ảnh, đồng hồ, ngày, thời tiết và thông báo khi màn hình bị khóa</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Khắc phục sự cố</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>Tìm hiểu vì sao internet, âm thanh hoặc bản cập nhật không hoạt động</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15714,6 +15976,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Khi màn hình khóa và yêu cầu mật khẩu của bạn</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>Internet</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>Không lên mạng được, hoặc trang không tải</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Âm thanh</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>Không có âm thanh, hoặc phát sai chỗ</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Bản cập nhật</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>Không kiểm tra hoặc cài đặt được bản cập nhật</translation>
         </message>
     </context>
     <context>
@@ -20228,6 +20517,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>Có nghe thấy không?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>Phát âm thanh thử</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>Không phát được âm thanh thử.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>Qua %1</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Có</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Không</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>Phát lại</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Phát</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>Thử thiết bị này</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20500,6 +20828,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>Loa mà đầu ra này phát tới. Bộ thu rạp hát tại gia hoặc TV có âm thanh vòm có thể dùng 5.1 hoặc 7.1.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>PC đang phát âm thanh. Kiểm tra nguồn, cáp và âm lượng của chính loa hoặc tai nghe.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>Âm thanh sẽ phát ra từ %1. Hãy phát âm thanh thử để chắc chắn.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>Âm thanh hoạt động</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>Dịch vụ âm thanh</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>Loa và tai nghe</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>Nơi phát âm thanh</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Âm lượng</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>Ứng dụng đang phát</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>Dịch vụ âm thanh không hoạt động</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>"Sửa" sẽ khởi động lại dịch vụ. Nội dung đang phát sẽ dừng một lát.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>Card âm thanh được đặt để không phát</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>"Sửa" sẽ phát qua %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>Không tìm thấy loa hoặc tai nghe</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>Hãy cắm vào hoặc kết nối qua Bluetooth</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>Không tìm thấy card âm thanh</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>"Thiết bị" cho biết cần gì.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Thiết bị</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>Âm thanh được gửi đến thiết bị chưa cắm</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Âm thanh</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>Âm thanh đang bị tắt</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>Âm lượng gần bằng không</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>"Sửa" sẽ tăng lại âm lượng cho %1.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>%1 đang bị tắt tiếng</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>"Sửa" sẽ bật lại.</translation>
         </message>
     </context>
     <context>
@@ -22550,6 +22981,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS tìm nguyên nhân, cho biết đã tìm thấy gì và hỏi trước khi thay đổi bất cứ điều gì.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Đang kiểm tra</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>Đang sửa</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>Cách đó không khắc phục được</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>Đã tìm thấy nguyên nhân có thể</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>Đã khắc phục</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>Không tìm thấy sự cố</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>Kiểm tra lại</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Thử lại</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>Sửa</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>Những gì đã kiểm tra</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>Báo cáo sự cố</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>Việc khác</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>Vẫn không hoạt động? Phần phù hợp đã được chọn sẵn và thông tin cá nhân được xóa.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23500,6 +23990,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>Cài đặt chúng sẽ gỡ bỏ %1. Bản cập nhật không bao giờ lấy đi ứng dụng bạn đã cài, nên chúng sẽ chờ đến khi có thể cài mà không cần gỡ bỏ ứng dụng đó.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>Bạn đã được cập nhật</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Tạm dừng</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>Dung lượng trống</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>Các lần cài đặt trước</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>Bản cập nhật bị giữ lại</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>Máy chủ cập nhật</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>Việc này có thể mất tới ba phút.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Cập nhật đang tạm dừng</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Cập nhật sẽ tiếp tục vào %1.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>"Sửa" sẽ tiếp tục ngay.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>Không đủ dung lượng trống cho bản cập nhật</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>Phân vùng khởi động chỉ còn %1. "Giải phóng dung lượng" có thể xóa các phiên bản hệ thống cũ.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>Chỉ còn %1.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Giải phóng dung lượng</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>Đang có gì đó được cài đặt</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>Một bản cài đặt khác vẫn đang chạy, như các bản cập nhật bảo mật tự động. Hãy thử lại khi nó hoàn tất.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>Một lần cài đặt trước đã bị gián đoạn</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>Không thể cài đặt gì khác cho đến khi lỗi này được sửa. "Sửa" sẽ hỏi mật khẩu và tạo điểm khôi phục trước. Việc này có thể mất vài phút.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>Một số phần mềm thiếu các phần cần thiết</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>Một bản cập nhật đã hoàn tác đang được giữ lại</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>Có thể cài đặt lại sau hai tuần kể từ khi hoàn tác, hoặc khi có bản mới hơn.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>Khôi phục</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>Một số phần mềm được giữ ở phiên bản hiện tại</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>Các bản cập nhật bỏ qua %1 vì ai đó đã chọn như vậy trong terminal.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>Bản cập nhật không khả dụng</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>Dịch vụ cập nhật chưa được cài đặt trên máy tính này.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>Không truy cập được internet</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>Kiểm tra internet</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS không kiểm tra được bản cập nhật</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Ngày và giờ</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Bản cập nhật</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>Không thể kiểm tra mọi nguồn phần mềm</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Khởi động lại để hoàn tất cập nhật</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>Một số bản cập nhật chỉ có hiệu lực sau khi khởi động lại.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>Có thể kiểm tra và cài đặt bản cập nhật.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 bản cập nhật sẵn sàng để cài đặt</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>%1 bản cập nhật sẵn sàng để cài đặt</translation>
         </message>
     </context>
     <context>

@@ -1015,6 +1015,10 @@
             <source>Remove Windows mode? Windows and the programs in it are deleted.</source>
             <translation>Да се премахне ли режим Windows? Windows и програмите в него ще бъдат изтрити.</translation>
         </message>
+        <message>
+            <source>Finish an install that was cut off?</source>
+            <translation>Да се завърши ли прекъсната инсталация?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

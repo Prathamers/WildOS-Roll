@@ -6025,6 +6025,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Rezolvă o problemă</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9986,6 +9993,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>Acest PC este online. Dacă un site sau o aplicație nu se încarcă, problema este probabil la ele.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>Conexiunea pare în regulă, dar internetul nu a fost testat, deoarece actualizările trec prin Tor sau printr-un proxy.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>Mod avion și comutatoare</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Adaptor de rețea</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>Rețeaua dvs.</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>Internetul</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>Proxy</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>Tip de rețea</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>Serviciul de rețea nu rulează</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>Reporniți PC-ul pentru a-l porni din nou.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>Modul avion este activat</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>Modul avion este activat, deci conexiunile wireless sunt dezactivate.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>Rețeaua este dezactivată</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>„Remediere” o activează din nou.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>Wi-Fi este oprit chiar de pe computer</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>Căutați pe el un comutator sau o tastă Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi este dezactivat</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>Adaptorul de rețea nu are driver</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>Nu s-a găsit niciun adaptor de rețea</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>„Dispozitive” arată ce este necesar.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>Opriți PC-ul, scoateți-l din priză un minut, apoi porniți-l din nou.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Dispozitive</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>Alegeți o rețea</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>Conectat la %1</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>„%1” își așteaptă parola</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>Alegeți din nou rețeaua și introduceți parola.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>Neconectat la o rețea</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>„Remediere” reface conexiunea, sau alegeți singur o rețea.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>Nu este conectat niciun cablu de rețea</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>Conectați-l la ambele capete sau încercați alt cablu.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>Sunteți online.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>Netestat</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Această rețea necesită conectare.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>Conectați-vă în pagina afișată, apoi verificați din nou.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Deschidere pagină de conectare</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>Data sau ora este greșită</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>Site-urile securizate nu se încarcă până nu este corectă.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Dată și oră</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>Conexiunea VPN a căzut</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>Kill switch reține internetul până când „%1” este conectat. „Remediere” îl reconectează.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>Setări avansate de rețea</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>Nu se întoarce nimic prin VPN</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>„Remediere” reconectează „%1”.</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>Această rețea nu are ieșire la internet</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>Adresa IP a fost introdusă manual, fără gateway.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>Reporniți routerul. „Remediere” se reconectează la rețea.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>Routerul nu răspunde</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>Ceva de pe traseu blochează conexiunea</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>Poate fi oprită de un firewall din această rețea sau de furnizorul de internet.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>Serverele DNS alese nu răspund</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>Această rețea găsește site-urile doar prin ele. Puteți alege altele.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>Site-urile nu pot fi găsite după nume</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>Serverele DNS care le caută numele nu găsesc nimic. „Remediere” se reconectează la rețea.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>Nimic nu răspunde dincolo de router</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>Reporniți routerul. Dacă și celelalte dispozitive sunt offline, întrebați furnizorul de internet.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Dezactivat</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>Proxy-ul nu răspunde</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>Browserele și aplicațiile trec prin %1. Corectați-l sau dezactivați-l.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>Alte dispozitive nu pot ajunge la acest PC</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>„%1” este tratată ca publică. Asta nu oprește internetul.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>Firewall</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13509,6 +13763,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>Imaginea, ceasul, data, vremea și notificările când ecranul este blocat</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Rezolvă o problemă</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>Aflați de ce nu funcționează internetul, sunetul sau actualizările</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15742,6 +16004,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Când se blochează ecranul și vă cere parola</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>Internet</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>Nu există conexiune sau paginile nu se încarcă</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Sunet</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>Nu se aude nimic sau se aude unde nu trebuie</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Actualizări</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>Actualizările nu se caută sau nu se instalează</translation>
         </message>
     </context>
     <context>
@@ -20258,6 +20547,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>L-ați auzit?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>Redă un sunet de test</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>Sunetul de test nu a putut fi redat.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>Prin %1</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Da</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Nu</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>Redă din nou</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Redare</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>Încearcă aici</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20530,6 +20858,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>Difuzoarele pe care redă această ieșire. Un receiver home cinema sau un televizor cu surround acceptă 5.1 sau 7.1.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>PC-ul îl redă. Verificați alimentarea, cablul și volumul difuzoarelor sau căștilor.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>Sunetul ar trebui să vină din: %1. Pentru siguranță, redați un sunet de test.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>Sunetul funcționează</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>Serviciul de sunet</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>Difuzoare și căști</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>Unde se redă sunetul</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Volum</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>Aplicații care redau acum</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>Serviciul de sunet nu funcționează</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>„Remediere” îl pornește din nou. Redarea se oprește o clipă.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>Placa de sunet este setată să nu redea</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>„Remediere” redă prin: %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>Nu au fost găsite difuzoare sau căști</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>Conectați unele sau asociați-le prin Bluetooth</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>Nu s-a găsit nicio placă de sunet</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>„Dispozitive” arată ce este necesar.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Dispozitive</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>Sunetul merge la ceva ce nu este conectat</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Sunet</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>Sunetul este dezactivat</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>Volumul este aproape de zero</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>„Remediere” mărește din nou volumul: %1.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>Fără sunet: %1</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>„Remediere” o activează din nou.</translation>
         </message>
     </context>
     <context>
@@ -22580,6 +23011,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS caută cauza, spune ce a găsit și întreabă înainte de a schimba ceva.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Se verifică</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>Se remediază</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>Nu a rezolvat problema</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>S-a găsit cauza probabilă</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>Problema s-a rezolvat</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>Nu s-au găsit probleme</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>Verificare din nou</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Încercați din nou</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>Remediere</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>Ce s-a verificat</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>Raportați o problemă</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>Altceva</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>Tot nu funcționează? Partea corectă este deja aleasă, iar datele personale sunt eliminate.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23532,6 +24022,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>Instalarea lor ar elimina %1. O actualizare nu elimină niciodată o aplicație pe care ați instalat-o, așa că așteaptă până se pot instala fără s-o elimine.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>Sunteți la zi</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pauză</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>Spațiu liber</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>Instalări anterioare</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>Actualizări reținute</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>Servere de actualizare</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>Poate dura până la trei minute.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Actualizările sunt întrerupte</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Actualizările se reiau pe %1.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>„Remediere” le reia acum.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>Nu există suficient spațiu liber pentru actualizări</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>Pe partiția de pornire au rămas doar %1. „Eliberare spațiu” poate șterge versiunile vechi ale sistemului.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>Au rămas doar %1.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Eliberare spațiu</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>Se instalează ceva chiar acum</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>O altă instalare încă rulează, precum actualizările automate de securitate. Încercați din nou când s-a terminat.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>O instalare anterioară a fost întreruptă</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>Nimic altceva nu se poate instala până când acest lucru nu este remediat. „Remediere” vă cere parola și creează mai întâi un punct de restaurare. Poate dura câteva minute.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>Unor programe le lipsesc părți necesare</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>O actualizare la care ați renunțat este ținută deoparte</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>Se va putea instala din nou la două săptămâni după ce ați renunțat la ea sau când apare una mai nouă.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>Recuperare</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>Unele programe sunt păstrate la versiunea lor</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>Actualizările omit %1, deoarece cineva a ales asta într-un terminal.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>Actualizările nu sunt disponibile</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>Serviciul de actualizare nu este instalat pe acest computer.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>Internetul nu poate fi accesat</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>Verifică internetul</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS nu a putut căuta actualizări</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Dată și oră</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Actualizări</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>Nu au putut fi verificate toate sursele de software</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Reporniți pentru a termina actualizarea</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>Unele actualizări au efect doar după o repornire.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>Actualizările pot fi căutate și instalate.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 actualizare este pregătită pentru instalare</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>%1 actualizări sunt pregătite pentru instalare</translation>
         </message>
     </context>
     <context>

@@ -4193,6 +4193,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>ιστορικό προχείρου πρόχειρο επικόλληση αντιγραφή επικολλήστε όσα αντιγράψατε νωρίτερα και διαγράψτε τα</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Επίλυση προβλήματος</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>αντιμετώπιση προβλημάτων επίλυση προβλήματος διόρθωση βοήθεια δεν λειτουργεί δεν έχω internet δεν έχω wifi δεν συνδέεται εκτός σύνδεσης δεν έχει ήχο δεν ακούγεται οι ενημερώσεις κόλλησαν αποτυχία ενημέρωσης troubleshoot</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

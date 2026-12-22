@@ -4195,6 +4195,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>historia schowka schowek wklej kopiuj wklejaj wcześniej skopiowane rzeczy i czyść je</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Rozwiąż problem</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>rozwiązywanie problemów rozwiąż problem napraw pomoc nie działa brak internetu brak wifi nie można się połączyć offline brak dźwięku nic nie słychać aktualizacje się zacięły aktualizacja nie powiodła się troubleshoot</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

@@ -6022,6 +6022,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>সমস্যার সমাধান করুন</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9978,6 +9985,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>এই পিসি অনলাইনে আছে। কোনো একটি ওয়েবসাইট বা অ্যাপ লোড না হলে সমস্যাটি সম্ভবত তাদের দিকেই।</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>সংযোগ ঠিক মনে হচ্ছে, কিন্তু ইন্টারনেট পরীক্ষা করা হয়নি, কারণ আপডেট Tor বা প্রক্সির মাধ্যমে যায়।</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>ফ্লাইট মোড ও সুইচ</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>নেটওয়ার্ক অ্যাডাপ্টার</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>আপনার নেটওয়ার্ক</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>ইন্টারনেট</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>প্রক্সি</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>নেটওয়ার্কের ধরন</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>নেটওয়ার্ক পরিষেবা চলছে না</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>এটি আবার চালু করতে পিসি রিস্টার্ট করুন।</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>ফ্লাইট মোড চালু</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>ফ্লাইট মোড চালু, তাই ওয়্যারলেস সংযোগ বন্ধ।</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>নেটওয়ার্কিং বন্ধ আছে</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>“ঠিক করুন” এটি আবার চালু করে।</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>কম্পিউটারেই Wi-Fi বন্ধ করা আছে</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>কম্পিউটারে Wi-Fi সুইচ বা কী খুঁজুন।</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi বন্ধ</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>নেটওয়ার্ক অ্যাডাপ্টারের কোনো ড্রাইভার নেই</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>কোনো নেটওয়ার্ক অ্যাডাপ্টার পাওয়া যায়নি</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>কী দরকার তা “ডিভাইস” দেখায়।</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>পিসি বন্ধ করুন, এক মিনিটের জন্য প্লাগ খুলে রাখুন, তারপর আবার চালু করুন।</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>ডিভাইস</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>নেটওয়ার্ক বেছে নিন</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>%1-এ সংযুক্ত হয়েছে</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>“%1” পাসওয়ার্ডের অপেক্ষায় আছে</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>নেটওয়ার্কটি আবার বেছে নিয়ে পাসওয়ার্ড লিখুন।</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>কোনো নেটওয়ার্কে সংযুক্ত নেই</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>“ঠিক করুন” আবার সংযোগ করে, অথবা নিজে একটি নেটওয়ার্ক বেছে নিন।</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>কোনো নেটওয়ার্ক কেবল লাগানো নেই</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>দুই প্রান্তেই লাগান, অথবা অন্য কেবল দিয়ে দেখুন।</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>আপনি অনলাইনে আছেন।</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>পরীক্ষা করা হয়নি</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>এই নেটওয়ার্কে আপনাকে সাইন ইন করতে হবে।</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>যে পেজ দেখাবে সেখানে সাইন ইন করুন, তারপর আবার পরীক্ষা করুন।</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>সাইন-ইন পেজ খুলুন</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>তারিখ বা সময় ভুল</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>এটি ঠিক না হওয়া পর্যন্ত নিরাপদ ওয়েবসাইট লোড হবে না।</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>তারিখ ও সময়</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>VPN সংযোগ কেটে গেছে</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>“%1” সংযুক্ত না হওয়া পর্যন্ত কিল সুইচ ইন্টারনেট আটকে রাখে। “ঠিক করুন” এটি আবার সংযোগ করে।</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>উন্নত নেটওয়ার্ক সেটিংস</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>VPN দিয়ে কিছু ফিরে আসছে না</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>“ঠিক করুন” “%1” আবার সংযোগ করে।</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>এই নেটওয়ার্ক থেকে ইন্টারনেটে যাওয়ার পথ নেই</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>এর IP ঠিকানা গেটওয়ে ছাড়া হাতে লেখা হয়েছে।</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>রাউটার রিস্টার্ট করুন। “ঠিক করুন” নেটওয়ার্কে আবার সংযোগ করে।</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>আপনার রাউটার সাড়া দিচ্ছে না</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>পথে কিছু একটা সংযোগ আটকাচ্ছে</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>এই নেটওয়ার্কের ফায়ারওয়াল বা আপনার ইন্টারনেট প্রদানকারী হয়তো এটি থামাচ্ছে।</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>আপনার বেছে নেওয়া DNS সার্ভার সাড়া দিচ্ছে না</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>এই নেটওয়ার্ক ওয়েবসাইট খুঁজতে শুধু সেগুলোই ব্যবহার করে। আপনি অন্য সার্ভার বেছে নিতে পারেন।</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>নাম দিয়ে ওয়েবসাইট খুঁজে পাওয়া যাচ্ছে না</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>যে DNS সার্ভার নাম খোঁজে তারা কিছু পাচ্ছে না। “ঠিক করুন” নেটওয়ার্কে আবার সংযোগ করে।</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>রাউটারের ওপার থেকে কোনো সাড়া নেই</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>রাউটার রিস্টার্ট করুন। অন্য ডিভাইসগুলোও অফলাইন থাকলে ইন্টারনেট প্রদানকারীকে জিজ্ঞাসা করুন।</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>বন্ধ</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>প্রক্সি সাড়া দিচ্ছে না</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>ব্রাউজার ও অ্যাপ %1 দিয়ে যায়। এটি ঠিক করুন বা বন্ধ করুন।</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>অন্য ডিভাইস এই পিসিতে পৌঁছাতে পারে না</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>“%1” পাবলিক হিসেবে ধরা হয়। এতে ইন্টারনেট বন্ধ হয় না।</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>ফায়ারওয়াল</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13501,6 +13755,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>স্ক্রিন লক থাকলে ছবি, ঘড়ি, তারিখ, আবহাওয়া ও বিজ্ঞপ্তি</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>সমস্যার সমাধান করুন</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>ইন্টারনেট, শব্দ বা আপডেট কেন কাজ করছে না জানুন</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15728,6 +15990,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>কখন স্ক্রিন লক হয়ে আপনার পাসওয়ার্ড চায়</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>ইন্টারনেট</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>অনলাইনে যাওয়া যাচ্ছে না, বা পেজ লোড হচ্ছে না</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>শব্দ</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>শব্দ নেই, বা ভুল জায়গা থেকে আসছে</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>আপডেট</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>আপডেট পরীক্ষা বা ইনস্টল হচ্ছে না</translation>
         </message>
     </context>
     <context>
@@ -20243,6 +20532,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>শুনতে পেয়েছেন?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>পরীক্ষামূলক শব্দ চালান</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>পরীক্ষামূলক শব্দ চালানো যায়নি।</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>%1 এর মাধ্যমে</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>হ্যাঁ</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>না</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>আবার চালান</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>চালান</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>এটি দিয়ে দেখুন</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20515,6 +20843,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>এই আউটপুট যে স্পিকারগুলোতে বাজে। হোম থিয়েটার রিসিভার বা সারাউন্ডসহ টিভি 5.1 বা 7.1 নিতে পারে।</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>পিসি শব্দ চালাচ্ছে। স্পিকার বা হেডফোনের নিজের বিদ্যুৎ, কেবল ও ভলিউম দেখুন।</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>শব্দ %1 থেকে আসার কথা। নিশ্চিত হতে পরীক্ষামূলক শব্দ চালান।</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>শব্দ কাজ করছে</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>শব্দ পরিষেবা</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>স্পিকার ও হেডফোন</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>শব্দ কোথায় বাজে</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>ভলিউম</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>এখন যেসব অ্যাপ বাজছে</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>শব্দ পরিষেবা কাজ করছে না</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>“ঠিক করুন” এটি আবার চালু করে। যা বাজছে তা একটু থামবে।</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>সাউন্ড কার্ড না বাজানোর জন্য সেট করা আছে</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>“ঠিক করুন” এটি %1 দিয়ে বাজায়।</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>কোনো স্পিকার বা হেডফোন পাওয়া যায়নি</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>কিছু লাগান বা ব্লুটুথে সংযুক্ত করুন</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>কোনো সাউন্ড কার্ড পাওয়া যায়নি</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>কী দরকার তা “ডিভাইস” দেখায়।</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>ডিভাইস</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>শব্দ এমন কিছুতে যাচ্ছে যা লাগানো নেই</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>শব্দ</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>শব্দ মিউট করা আছে</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>ভলিউম প্রায় শূন্য</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>“ঠিক করুন” %1 এর ভলিউম আবার বাড়ায়।</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>%1 মিউট করা আছে</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>“ঠিক করুন” এটি আবার চালু করে।</translation>
         </message>
     </context>
     <context>
@@ -22565,6 +22996,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS কারণ খোঁজে, কী পেয়েছে জানায় এবং কিছু বদলানোর আগে জিজ্ঞাসা করে।</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>পরীক্ষা করা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>ঠিক করা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>এতে ঠিক হয়নি</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>সম্ভাব্য কারণ পাওয়া গেছে</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>এতে ঠিক হয়েছে</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>কোনো সমস্যা পাওয়া যায়নি</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>আবার পরীক্ষা করুন</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>আবার চেষ্টা করুন</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>ঠিক করুন</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>যা পরীক্ষা করা হয়েছে</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>একটি সমস্যা জানান</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>অন্য কিছু</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>এখনও কাজ করছে না? সঠিক অংশ আগেই বেছে নেওয়া আছে, আর ব্যক্তিগত তথ্য সরিয়ে দেওয়া হয়।</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23516,6 +24006,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>এগুলো ইনস্টল করলে %1 সরে যাবে। কোনো আপডেট কখনো আপনার ইনস্টল করা অ্যাপ সরিয়ে দেয় না, তাই সেটি না সরিয়ে ইনস্টল করা না যাওয়া পর্যন্ত এগুলো অপেক্ষা করে।</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>আপনি হালনাগাদ আছেন</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>বিরতি দিন</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>ফাঁকা জায়গা</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>আগের ইনস্টল</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>আটকে রাখা আপডেট</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>আপডেট সার্ভার</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>এতে তিন মিনিট পর্যন্ত লাগতে পারে।</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>আপডেট বিরতিতে আছে</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>আপডেট আবার শুরু হবে %1।</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>“ঠিক করুন” এখনই সেগুলো আবার শুরু করে।</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>আপডেটের জন্য যথেষ্ট খালি জায়গা নেই</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>স্টার্ট-আপ পার্টিশনে মাত্র %1 বাকি আছে। “জায়গা খালি করুন” সিস্টেমের পুরোনো সংস্করণ মুছতে পারে।</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>মাত্র %1 বাকি আছে।</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>জায়গা খালি করুন</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>এখন কিছু একটা ইনস্টল হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>আরেকটি ইনস্টল এখনও চলছে, যেমন স্বয়ংক্রিয় নিরাপত্তা আপডেট। শেষ হলে আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>আগের একটি ইনস্টল মাঝপথে থেমে গেছে</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>এটি ঠিক না হওয়া পর্যন্ত আর কিছু ইনস্টল করা যাবে না। “ঠিক করুন” আপনার পাসওয়ার্ড চায় এবং আগে একটি রিস্টোর পয়েন্ট তৈরি করে। এতে কয়েক মিনিট লাগতে পারে।</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>কিছু সফটওয়্যারের দরকারি অংশ নেই</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>আপনার ফিরিয়ে নেওয়া একটি আপডেট দূরে রাখা হয়েছে</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>ফিরিয়ে নেওয়ার দুই সপ্তাহ পরে, বা নতুন আপডেট এলে এটি আবার ইনস্টল করা যাবে।</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>রিকভারি</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>কিছু সফটওয়্যার তার সংস্করণে আটকে রাখা আছে</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>আপডেট %1 বাদ দেয়, কারণ কেউ টার্মিনালে তা বেছে নিয়েছেন।</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>আপডেট উপলব্ধ নেই</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>এই কম্পিউটারে আপডেট পরিষেবা ইনস্টল করা নেই।</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>ইন্টারনেটে পৌঁছানো যাচ্ছে না</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>ইন্টারনেট পরীক্ষা করুন</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS আপডেট যাচাই করতে পারেনি</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>তারিখ ও সময়</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>আপডেট</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>সব সফটওয়্যার সোর্স যাচাই করা যায়নি</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>আপডেট শেষ করতে রিস্টার্ট করুন</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>কিছু আপডেট রিস্টার্টের পরই কার্যকর হয়।</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>আপডেট পরীক্ষা ও ইনস্টল করা যায়।</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1টি আপডেট ইনস্টলের জন্য প্রস্তুত</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>%1টি আপডেট ইনস্টলের জন্য প্রস্তুত</translation>
         </message>
     </context>
     <context>

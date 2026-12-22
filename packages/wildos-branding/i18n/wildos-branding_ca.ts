@@ -4193,6 +4193,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>historial del porta-retalls enganxa copia coses que has copiat abans i esborra-les</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Soluciona un problema</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>solucionar problemes solució de problemes resoldre un problema arreglar ajuda no funciona sense internet sense wifi no es pot connectar sense connexió sense so no se sent res actualitzacions encallades error d'actualització troubleshoot</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

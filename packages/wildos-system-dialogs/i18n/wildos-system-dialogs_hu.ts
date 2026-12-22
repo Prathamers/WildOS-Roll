@@ -1014,6 +1014,10 @@
             <source>Remove Windows mode? Windows and the programs in it are deleted.</source>
             <translation>Eltávolítja a Windows-módot? A Windows és a benne lévő programok törlődnek.</translation>
         </message>
+        <message>
+            <source>Finish an install that was cut off?</source>
+            <translation>Befejezi a megszakadt telepítést?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

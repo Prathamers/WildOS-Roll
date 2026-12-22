@@ -6022,6 +6022,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Korjaa ongelma</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9978,6 +9985,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>Tämä tietokone on verkossa. Jos sivusto tai sovellus ei lataudu, vika on luultavasti sen päässä.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>Yhteys näyttää olevan kunnossa, mutta internetiä ei testattu, koska päivitykset kulkevat Torin tai välityspalvelimen kautta.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>Lentotila ja kytkimet</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Verkkosovitin</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>Verkkosi</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>Internet</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>Välityspalvelin</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>Verkon tyyppi</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>Verkkopalvelu ei ole käynnissä</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>Käynnistä se uudelleen käynnistämällä tietokone uudelleen.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>Lentotila on käytössä</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>Lentokonetila on käytössä, joten langattomat yhteydet ovat pois päältä.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>Verkkotoiminnot on poistettu käytöstä</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>”Korjaa” ottaa ne takaisin käyttöön.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>Wi-Fi on katkaistu itse tietokoneesta</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>Etsi siitä Wi-Fi-kytkin tai -näppäin.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi on pois käytöstä</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>Verkkosovittimella ei ole ohjainta</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>Verkkosovitinta ei löytynyt</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>”Laitteet” näyttää, mitä tarvitaan.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>Sammuta tietokone, irrota se pistorasiasta minuutiksi ja käynnistä se uudelleen.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Laitteet</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>Valitse verkko</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>Yhdistetty kohteeseen %1</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>”%1” odottaa salasanaa</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>Valitse verkko uudelleen ja kirjoita salasana.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>Ei yhteyttä verkkoon</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>”Korjaa” yhdistää uudelleen, tai valitse verkko itse.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>Verkkokaapelia ei ole kytketty</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>Kytke se molemmista päistä tai kokeile toista kaapelia.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>Olet verkossa.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>Ei testattu</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Tämä verkko edellyttää kirjautumista.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>Kirjaudu sisään avautuvalla sivulla ja tarkista sitten uudelleen.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Avaa kirjautumissivu</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>Päivämäärä tai kellonaika on väärä</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>Suojatut sivustot eivät lataudu, ennen kuin se on oikein.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Päivämäärä ja aika</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>VPN-yhteys on katkennut</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>Katkaisukytkin pidättää internetin, kunnes ”%1” on yhdistetty. ”Korjaa” yhdistää sen uudelleen.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>Verkon lisäasetukset</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>VPN:n kautta ei tule mitään takaisin</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>”Korjaa” yhdistää uudelleen: ”%1”.</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>Tästä verkosta ei pääse internetiin</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>Sen IP-osoite on kirjoitettu käsin ilman yhdyskäytävää.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>Käynnistä reititin uudelleen. ”Korjaa” liittyy verkkoon uudelleen.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>Reititin ei vastaa</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>Jokin matkalla estää yhteyden</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>Tämän verkon palomuuri tai internetpalveluntarjoajasi saattaa estää sen.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>Valitsemasi DNS-palvelimet eivät vastaa</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>Tämä verkko etsii sivustot vain niiden avulla. Voit valita toiset.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>Sivustoja ei löydy nimellä</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>Nimiä hakevat DNS-palvelimet eivät löydä mitään. ”Korjaa” liittyy verkkoon uudelleen.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>Mikään reitittimen takana ei vastaa</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>Käynnistä reititin uudelleen. Jos muutkin laitteesi ovat offline-tilassa, kysy internetpalveluntarjoajalta.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ei käytössä</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>Välityspalvelin ei vastaa</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>Selaimet ja sovellukset käyttävät palvelinta %1. Korjaa se tai poista se käytöstä.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>Muut laitteet eivät saa yhteyttä tähän tietokoneeseen</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>”%1” käsitellään julkisena. Se ei estä internetiä.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>Palomuuri</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13501,6 +13755,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>Kuva, kello, päivämäärä, sää ja ilmoitukset, kun näyttö on lukittu</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Korjaa ongelma</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>Selvitä, miksi internet, ääni tai päivitykset eivät toimi</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15728,6 +15990,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Milloin näyttö lukittuu ja kysyy salasanaasi</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>Internet</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>Verkkoon ei pääse tai sivut eivät lataudu</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Ääni</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>Ei ääntä, tai se kuuluu väärästä paikasta</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Päivitykset</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>Päivityksiä ei voi hakea tai asentaa</translation>
         </message>
     </context>
     <context>
@@ -20243,6 +20532,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>Kuulitko sen?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>Toista testiääni</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>Testiääntä ei voitu toistaa.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>Kautta %1</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Kyllä</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Ei</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>Toista uudelleen</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Toista</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>Kokeile tätä</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20515,6 +20843,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>Kaiuttimet, joihin tämä ulostulo toistaa. Kotiteatterivahvistin tai tilaääntä tukeva televisio voi toistaa 5.1- tai 7.1-ääntä.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>Tämä tietokone toistaa sen. Tarkista itse kaiuttimien tai kuulokkeiden virta, johto ja äänenvoimakkuus.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>Äänen pitäisi kuulua laitteesta %1. Varmista toistamalla testiääni.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>Ääni toimii</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>Äänipalvelu</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>Kaiuttimet ja kuulokkeet</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>Missä ääni toistetaan</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Äänenvoimakkuus</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>Nyt ääntä toistavat sovellukset</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>Äänipalvelu ei toimi</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>”Korjaa” käynnistää sen uudelleen. Toisto keskeytyy hetkeksi.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>Äänikortti on asetettu olemaan toistamatta</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>”Korjaa” toistaa äänen laitteella %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>Kaiuttimia tai kuulokkeita ei löytynyt</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>Liitä ne tai yhdistä ne Bluetoothilla</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>Äänikorttia ei löytynyt</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>”Laitteet” näyttää, mitä tarvitaan.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Laitteet</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>Ääni menee laitteeseen, jota ei ole kytketty</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Ääni</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1 %</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>Ääni on mykistetty</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>Äänenvoimakkuus on lähes nollassa</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>”Korjaa” nostaa äänenvoimakkuutta: %1.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>%1 on mykistetty</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>”Korjaa” ottaa ne takaisin käyttöön.</translation>
         </message>
     </context>
     <context>
@@ -22565,6 +22996,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS etsii syyn, kertoo mitä löysi ja kysyy ennen kuin muuttaa mitään.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Tarkistetaan</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>Korjataan</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>Se ei auttanut</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>Todennäköinen syy löytyi</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>Se auttoi</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>Ongelmia ei löytynyt</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>Tarkista uudelleen</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Yritä uudelleen</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>Korjaa</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>Mitä tarkistettiin</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>Ilmoita ongelmasta</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>Jokin muu</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>Eikö se vieläkään toimi? Oikea osa on jo valittu, ja henkilötiedot poistetaan.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23516,6 +24006,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>Niiden asentaminen poistaisi seuraavan: %1. Päivitys ei koskaan vie pois sovellusta, jonka olet asentanut, joten ne odottavat, kunnes ne voidaan asentaa poistamatta sitä.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>Olet ajan tasalla</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Keskeytä</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>Vapaa tila</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>Aiemmat asennukset</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>Pidätetyt päivitykset</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>Päivityspalvelimet</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>Tämä voi kestää jopa kolme minuuttia.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Päivitykset on keskeytetty</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Päivitykset jatkuvat %1.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>”Korjaa” jatkaa niitä nyt.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>Päivityksille ei ole tarpeeksi vapaata tilaa</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>Käynnistysosiolla on jäljellä vain %1. ”Vapauta tilaa” voi poistaa vanhoja järjestelmäversioita.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>Jäljellä on vain %1.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Vapauta tilaa</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>Jotain asennetaan juuri nyt</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>Toinen asennus on vielä käynnissä, kuten automaattiset tietoturvapäivitykset. Yritä uudelleen, kun se on valmis.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>Aiempi asennus keskeytyi</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>Mitään muuta ei voi asentaa, ennen kuin tämä on korjattu. ”Korjaa” kysyy salasanasi ja luo ensin palautuspisteen. Tämä voi kestää muutaman minuutin.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>Joltakin ohjelmistolta puuttuu sen tarvitsemia osia</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>Peruuttamasi päivitys pidetään poissa</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>Se voidaan asentaa uudelleen kahden viikon kuluttua peruuttamisesta tai kun uudempi ilmestyy.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>Palautus</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>Jokin ohjelmisto pidetään versiossaan</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>Päivitykset ohittavat paketit %1, koska joku valitsi niin päätteessä.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>Päivitykset eivät ole käytettävissä</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>Päivityspalvelua ei ole asennettu tähän tietokoneeseen.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>Internetiin ei saada yhteyttä</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>Tarkista internet</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS ei voinut tarkistaa päivityksiä</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Päivämäärä ja aika</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Päivitykset</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>Kaikkia ohjelmistolähteitä ei voitu tarkistaa</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Viimeistele päivitys käynnistämällä uudelleen</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>Jotkin päivitykset tulevat voimaan vasta uudelleenkäynnistyksen jälkeen.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>Päivityksiä voi hakea ja asentaa.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 päivitys on valmis asennettavaksi</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>%1 päivitystä on valmiina asennettaviksi</translation>
         </message>
     </context>
     <context>

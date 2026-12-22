@@ -1014,6 +1014,10 @@
             <source>Remove Windows mode? Windows and the programs in it are deleted.</source>
             <translation>Gỡ chế độ Windows? Windows và các chương trình trong đó sẽ bị xóa.</translation>
         </message>
+        <message>
+            <source>Finish an install that was cut off?</source>
+            <translation>Hoàn tất lần cài đặt bị gián đoạn?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

@@ -1015,6 +1015,10 @@
             <source>Remove Windows mode? Windows and the programs in it are deleted.</source>
             <translation>Kas eemaldada Windowsi režiim? Windows ja selles olevad programmid kustutatakse.</translation>
         </message>
+        <message>
+            <source>Finish an install that was cut off?</source>
+            <translation>Kas viia katkenud paigaldus lõpule?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

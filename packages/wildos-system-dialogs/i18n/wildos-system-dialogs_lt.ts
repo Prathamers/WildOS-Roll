@@ -1016,6 +1016,10 @@
             <source>Remove Windows mode? Windows and the programs in it are deleted.</source>
             <translation>Pašalinti „Windows“ režimą? „Windows“ ir joje esančios programos bus panaikintos.</translation>
         </message>
+        <message>
+            <source>Finish an install that was cut off?</source>
+            <translation>Užbaigti nutrūkusį diegimą?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

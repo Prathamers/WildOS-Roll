@@ -4191,6 +4191,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>sejarah papan keratan tampal salin perkara yang anda sebelum ini dan kosongkannya</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Selesaikan masalah</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>penyelesaian masalah selesaikan masalah betulkan bantuan tidak berfungsi tiada internet tiada wifi tidak dapat menyambung luar talian tiada bunyi tidak kedengaran kemas kini tersekat kemas kini gagal troubleshoot</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

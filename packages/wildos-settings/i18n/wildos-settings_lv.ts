@@ -6025,6 +6025,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Novērst problēmu</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9986,6 +9993,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>Šis dators ir tiešsaistē. Ja kāda vietne vai lietotne neielādējas, problēma, visticamāk, ir tās pusē.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>Savienojums izskatās pareizs, bet internets netika pārbaudīts, jo atjauninājumi iet caur Tor vai starpniekserveri.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>Lidojuma režīms un slēdži</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Tīkla adapteris</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>Jūsu tīkls</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>Internets</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>Starpniekserveris</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>Tīkla veids</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>Tīkla pakalpojums nedarbojas</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>Restartējiet datoru, lai to atkal palaistu.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>Lidojuma režīms ir ieslēgts</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>Lidmašīnas režīms ir ieslēgts, tāpēc bezvadu savienojumi ir izslēgti.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>Tīkls ir izslēgts</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>“Labot” to atkal ieslēgs.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>Wi-Fi ir izslēgts pašā datorā</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>Meklējiet tajā Wi-Fi slēdzi vai taustiņu.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi ir izslēgts</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>Tīkla adapterim nav draivera</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>Tīkla adapteris nav atrasts</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>“Ierīces” parāda, kas vajadzīgs.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>Izslēdziet datoru, uz minūti atvienojiet to no strāvas un atkal ieslēdziet.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Ierīces</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>Izvēlēties tīklu</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>Savienots ar %1</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>“%1” gaida paroli</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>Izvēlieties tīklu vēlreiz un ierakstiet paroli.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>Nav savienojuma ar tīklu</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>“Labot” atkal izveidos savienojumu, vai izvēlieties tīklu pats.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>Nav pievienots tīkla kabelis</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>Pievienojiet to abos galos vai mēģiniet ar citu kabeli.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>Jūs esat tiešsaistē.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>Nav pārbaudīts</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Šim tīklam nepieciešama pierakstīšanās.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>Pierakstieties parādītajā lapā un pēc tam pārbaudiet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Atvērt pierakstīšanās lapu</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>Datums vai laiks ir nepareizs</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>Drošas vietnes neielādēsies, kamēr tas nebūs pareizs.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Datums un laiks</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>VPN savienojums ir pārtrūcis</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>Avārijas slēdzis aiztur internetu, līdz “%1” ir savienots. “Labot” to atkal savienos.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>Papildu tīkla iestatījumi</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>Caur VPN nekas nenāk atpakaļ</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>“Labot” atkal savienos “%1”.</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>Šim tīklam nav izejas uz internetu</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>Tā IP adrese ir ierakstīta ar roku, bez vārtejas.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>Restartējiet maršrutētāju. “Labot” atkal pievienos tīklam.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>Maršrutētājs neatbild</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>Kaut kas ceļā bloķē savienojumu</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>To, iespējams, aptur šī tīkla ugunsmūris vai interneta pakalpojumu sniedzējs.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>Jūsu izvēlētie DNS serveri neatbild</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>Šis tīkls vietņu atrašanai izmanto tikai tos. Varat izvēlēties citus.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>Vietnes nevar atrast pēc nosaukuma</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>DNS serveri, kas meklē nosaukumus, neko neatrod. “Labot” atkal pievienos tīklam.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>Aiz maršrutētāja nekas neatbild</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>Restartējiet maršrutētāju. Ja arī citas ierīces ir bezsaistē, jautājiet interneta pakalpojumu sniedzējam.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Izslēgts</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>Starpniekserveris neatbild</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>Pārlūki un lietotnes iet caur %1. Izlabojiet to vai izslēdziet.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>Citas ierīces nevar sasniegt šo datoru</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>“%1” tiek uzskatīts par publisku. Internetu tas neaptur.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>Ugunsmūris</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13509,6 +13763,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>Attēls, pulkstenis, datums, laikapstākļi un paziņojumi, kad ekrāns ir bloķēts</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Novērst problēmu</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>Uzziniet, kāpēc nedarbojas internets, skaņa vai atjauninājumi</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15742,6 +16004,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Kad ekrāns tiek bloķēts un pieprasa paroli</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>Internets</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>Nevar tikt tiešsaistē vai lapas neielādējas</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Skaņa</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>Nav skaņas, vai tā skan nepareizajā vietā</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Atjauninājumi</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>Atjauninājumus nevar pārbaudīt vai instalēt</translation>
         </message>
     </context>
     <context>
@@ -20258,6 +20547,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>Vai dzirdējāt?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>Atskaņot testa skaņu</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>Testa skaņu nevarēja atskaņot.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>Caur %1</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Jā</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Nē</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>Atskaņot vēlreiz</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Atskaņot</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>Mēģināt šo</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20530,6 +20858,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>Skaļruņi, uz kuriem atskaņo šī izeja. Mājas kinozāles uztvērējs vai televizors ar telpisko skaņu var atskaņot 5.1 vai 7.1.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>Šis dators to atskaņo. Pārbaudiet pašu skaļruņu vai austiņu strāvu, vadu un skaļumu.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>Skaņai jānāk no %1. Lai pārliecinātos, atskaņojiet testa skaņu.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>Skaņa darbojas</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>Skaņas pakalpojums</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>Skaļruņi un austiņas</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>Kur skan skaņa</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Skaļums</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>Lietotnes, kas pašlaik atskaņo</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>Skaņas pakalpojums nedarbojas</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>“Labot” to atkal palaidīs. Atskaņošana uz brīdi apstāsies.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>Skaņas karte ir iestatīta neatskaņot</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>“Labot” atskaņos caur %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>Skaļruņi vai austiņas nav atrastas</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>Pievienojiet tos vai savienojiet, izmantojot Bluetooth</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>Skaņas karte nav atrasta</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>“Ierīces” parāda, kas vajadzīgs.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Ierīces</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>Skaņa tiek sūtīta uz ierīci, kas nav pievienota</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Skaņa</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>Skaņa ir izslēgta</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>Skaļums ir gandrīz nulle</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>“Labot” atkal palielinās skaļumu: %1.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>Bez skaņas: %1</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>“Labot” to atkal ieslēgs.</translation>
         </message>
     </context>
     <context>
@@ -22580,6 +23011,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS meklē cēloni, pasaka, ko atrada, un jautā, pirms kaut ko maina.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Notiek pārbaude</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>Labošana</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>Tas nepalīdzēja</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>Atrasts iespējamais cēlonis</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>Tas palīdzēja</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>Problēmas nav atrastas</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>Pārbaudīt vēlreiz</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Mēģināt vēlreiz</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>Labot</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>Kas tika pārbaudīts</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>Ziņot par problēmu</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>Kaut kas cits</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>Joprojām nedarbojas? Pareizā daļa jau ir izvēlēta, un personas dati tiek noņemti.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23532,6 +24022,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>To instalēšana noņemtu %1. Atjauninājums nekad nenoņem jūsu instalētu lietotni, tāpēc tie gaida, līdz tos varēs instalēt, to nenoņemot.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>Viss ir atjaunināts</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pauze</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>Brīvā vieta</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>Iepriekšējās instalēšanas</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>Aizturētie atjauninājumi</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>Atjauninājumu serveri</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>Tas var ilgt līdz trim minūtēm.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Atjauninājumi ir apturēti</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Atjauninājumi atsāksies %1.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>“Labot” tos tūlīt atsāks.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>Atjauninājumiem nepietiek brīvas vietas</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>Sāknēšanas nodalījumā atlicis tikai %1. “Atbrīvot vietu” var dzēst vecās sistēmas versijas.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>Atlicis tikai %1.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Atbrīvot vietu</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>Pašlaik kaut kas tiek instalēts</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>Joprojām darbojas cita instalēšana, piemēram, automātiskie drošības atjauninājumi. Mēģiniet vēlreiz, kad tā būs pabeigta.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>Iepriekšēja instalēšana tika pārtraukta</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>Neko citu nevar instalēt, kamēr tas nav izlabots. “Labot” prasīs paroli un vispirms izveidos atjaunošanas punktu. Tas var ilgt dažas minūtes.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>Kādai programmatūrai trūkst vajadzīgo daļu</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>Atjauninājums, no kura atgriezāties, tiek turēts atstatus</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>To varēs instalēt vēlreiz divas nedēļas pēc atgriešanās vai kad iznāks jaunāks.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>Atkopšana</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>Kāda programmatūra tiek turēta savā versijā</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>Atjauninājumi izlaiž %1, jo kāds to izvēlējās terminālī.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>Atjauninājumi nav pieejami</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>Atjauninājumu pakalpojums šajā datorā nav instalēts.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>Internets nav sasniedzams</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>Pārbaudīt internetu</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS nevarēja pārbaudīt atjauninājumus</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Datums un laiks</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Atjauninājumi</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>Ne visus programmatūras avotus izdevās pārbaudīt</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Restartējiet, lai pabeigtu atjaunināšanu</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>Daži atjauninājumi stājas spēkā tikai pēc restartēšanas.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>Atjauninājumus var pārbaudīt un instalēt.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 atjauninājums ir gatavs instalēšanai</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>%1 atjauninājumi ir gatavi instalēšanai</translation>
         </message>
     </context>
     <context>

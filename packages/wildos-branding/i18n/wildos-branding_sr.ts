@@ -4195,6 +4195,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>историја привремене меморије клипборд налепи копирај налепите раније копиране ствари и обришите их</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Реши проблем</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>решавање проблема реши проблем поправи помоћ не ради нема интернета нема wifi не може да се повеже ван мреже нема звука ништа се не чује ажурирања су се заглавила ажурирање није успело troubleshoot</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

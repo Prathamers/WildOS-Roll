@@ -4191,6 +4191,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>lịch sử bảng nhớ tạm dán sao chép những gì bạn đã trước đó và xóa chúng</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Khắc phục sự cố</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>khắc phục sự cố giải quyết vấn đề sửa lỗi trợ giúp không hoạt động không có internet mất mạng không có wifi không kết nối được ngoại tuyến không có âm thanh mất tiếng không nghe thấy cập nhật bị kẹt cập nhật thất bại troubleshoot</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

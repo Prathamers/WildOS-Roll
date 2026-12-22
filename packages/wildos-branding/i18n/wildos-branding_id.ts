@@ -4191,6 +4191,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>riwayat papan klip tempel salin hal yang anda sebelumnya dan hapus</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Atasi masalah</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>pemecahan masalah atasi masalah perbaiki bantuan tidak berfungsi tidak ada internet tidak ada wifi tidak bisa tersambung offline tidak ada suara tidak terdengar pembaruan macet pembaruan gagal troubleshoot</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

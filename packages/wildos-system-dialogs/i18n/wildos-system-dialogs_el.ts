@@ -1015,6 +1015,10 @@
             <source>Remove Windows mode? Windows and the programs in it are deleted.</source>
             <translation>Κατάργηση της Λειτουργίας Windows; Τα Windows και τα προγράμματα που περιέχουν θα διαγραφούν.</translation>
         </message>
+        <message>
+            <source>Finish an install that was cut off?</source>
+            <translation>Να ολοκληρωθεί μια εγκατάσταση που διακόπηκε;</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

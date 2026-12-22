@@ -6019,6 +6019,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>แก้ปัญหา</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9970,6 +9977,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>พีซีเครื่องนี้ออนไลน์อยู่ หากเว็บไซต์หรือแอปใดโหลดไม่ได้ ปัญหาน่าจะอยู่ที่ฝั่งนั้น</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>การเชื่อมต่อดูถูกต้อง แต่ยังไม่ได้ทดสอบอินเทอร์เน็ต เพราะการอัปเดตผ่าน Tor หรือพร็อกซี</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>โหมดเครื่องบินและสวิตช์</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>อะแดปเตอร์เครือข่าย</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>เครือข่ายของคุณ</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>อินเทอร์เน็ต</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>พร็อกซี</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>ประเภทเครือข่าย</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>บริการเครือข่ายไม่ทำงาน</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>รีสตาร์ตพีซีเพื่อเริ่มบริการอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>โหมดเครื่องบินเปิดอยู่</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>โหมดเครื่องบินเปิดอยู่ การเชื่อมต่อไร้สายจึงปิด</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>ระบบเครือข่ายปิดอยู่</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>“แก้ไข” จะเปิดให้อีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>Wi-Fi ถูกปิดที่ตัวคอมพิวเตอร์</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>มองหาสวิตช์หรือปุ่ม Wi-Fi บนเครื่อง</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi ปิดอยู่</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>อะแดปเตอร์เครือข่ายไม่มีไดรเวอร์</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>ไม่พบอะแดปเตอร์เครือข่าย</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>“อุปกรณ์” จะแสดงสิ่งที่ต้องใช้</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>ปิดพีซี ถอดปลั๊กหนึ่งนาที แล้วเปิดใหม่</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>อุปกรณ์</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>เลือกเครือข่าย</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>เชื่อมต่อกับ %1 แล้ว</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>“%1” กำลังรอรหัสผ่าน</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>เลือกเครือข่ายอีกครั้งแล้วพิมพ์รหัสผ่าน</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>ไม่ได้เชื่อมต่อกับเครือข่าย</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>“แก้ไข” จะเชื่อมต่อใหม่ หรือเลือกเครือข่ายเอง</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>ไม่ได้เสียบสายเครือข่าย</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>เสียบสายทั้งสองด้าน หรือลองใช้สายอื่น</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>คุณออนไลน์อยู่</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>ไม่ได้ทดสอบ</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>เครือข่ายนี้ต้องให้คุณลงชื่อเข้าใช้</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>ลงชื่อเข้าใช้ในหน้าที่แสดง แล้วตรวจสอบอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>เปิดหน้าลงชื่อเข้าใช้</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>วันที่หรือเวลาไม่ถูกต้อง</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>เว็บไซต์ที่ปลอดภัยจะไม่โหลดจนกว่าจะถูกต้อง</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>วันที่และเวลา</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>VPN หลุด</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>สวิตช์ตัดการเชื่อมต่อกันอินเทอร์เน็ตไว้จนกว่า “%1” จะเชื่อมต่อ “แก้ไข” จะเชื่อมต่อใหม่</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>การตั้งค่าเครือข่ายขั้นสูง</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>ไม่มีอะไรตอบกลับผ่าน VPN</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>“แก้ไข” จะเชื่อมต่อ “%1” ใหม่</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>เครือข่ายนี้ไม่มีทางออกสู่อินเทอร์เน็ต</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>ที่อยู่ IP ถูกพิมพ์เอง โดยไม่มีเกตเวย์</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>รีสตาร์ตเราเตอร์ “แก้ไข” จะเชื่อมต่อเครือข่ายใหม่</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>เราเตอร์ไม่ตอบสนอง</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>มีบางอย่างระหว่างทางบล็อกการเชื่อมต่อ</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>ไฟร์วอลล์บนเครือข่ายนี้หรือผู้ให้บริการอินเทอร์เน็ตอาจบล็อกอยู่</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>เซิร์ฟเวอร์ DNS ที่คุณเลือกไม่ตอบสนอง</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>เครือข่ายนี้ใช้เฉพาะเซิร์ฟเวอร์เหล่านั้นค้นหาเว็บไซต์ คุณเลือกเซิร์ฟเวอร์อื่นได้</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>ค้นหาเว็บไซต์ตามชื่อไม่ได้</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>เซิร์ฟเวอร์ DNS ที่ค้นหาชื่อไม่พบอะไรเลย “แก้ไข” จะเชื่อมต่อเครือข่ายใหม่</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>ไม่มีอะไรตอบสนองถัดจากเราเตอร์</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>รีสตาร์ตเราเตอร์ หากอุปกรณ์อื่นออฟไลน์ด้วย ให้สอบถามผู้ให้บริการอินเทอร์เน็ต</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>ปิด</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>พร็อกซีไม่ตอบสนอง</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>เบราว์เซอร์และแอปผ่าน %1 โปรดแก้ไขหรือปิดพร็อกซี</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>อุปกรณ์อื่นเข้าถึงพีซีเครื่องนี้ไม่ได้</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>“%1” ถือเป็นเครือข่ายสาธารณะ ซึ่งไม่ได้ปิดกั้นอินเทอร์เน็ต</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>ไฟร์วอลล์</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13493,6 +13747,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>รูปภาพ นาฬิกา วันที่ สภาพอากาศ และการแจ้งเตือนเมื่อหน้าจอล็อกอยู่</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>แก้ปัญหา</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>ค้นหาว่าทำไมอินเทอร์เน็ต เสียง หรือการอัปเดตจึงใช้งานไม่ได้</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15714,6 +15976,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>เมื่อหน้าจอล็อกและขอรหัสผ่านของคุณ</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>อินเทอร์เน็ต</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>ออนไลน์ไม่ได้ หรือหน้าเว็บไม่โหลด</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>เสียง</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>ไม่มีเสียง หรือเสียงออกผิดที่</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>การอัปเดต</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>ตรวจสอบหรือติดตั้งการอัปเดตไม่ได้</translation>
         </message>
     </context>
     <context>
@@ -20228,6 +20517,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>คุณได้ยินไหม</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>เล่นเสียงทดสอบ</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>เล่นเสียงทดสอบไม่ได้</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>ผ่าน %1</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>ใช่</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>ไม่</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>เล่นอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>เล่น</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>ลองอันนี้</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20500,6 +20828,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>ลำโพงที่เอาต์พุตนี้เล่นเสียงออกไป เครื่องรับสัญญาณโฮมเธียเตอร์หรือทีวีที่รองรับเสียงรอบทิศทางใช้ 5.1 หรือ 7.1 ได้</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>พีซีกำลังเล่นเสียงอยู่ ตรวจสอบไฟ สาย และระดับเสียงที่ตัวลำโพงหรือหูฟัง</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>เสียงควรออกจาก %1 เล่นเสียงทดสอบเพื่อให้แน่ใจ</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>เสียงใช้งานได้</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>บริการเสียง</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>ลำโพงและหูฟัง</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>ตำแหน่งที่เล่นเสียง</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>ระดับเสียง</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>แอปที่กำลังเล่นอยู่</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>บริการเสียงไม่ทำงาน</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>“แก้ไข” จะเริ่มบริการอีกครั้ง สิ่งที่เล่นอยู่จะหยุดชั่วครู่</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>การ์ดเสียงถูกตั้งไว้ไม่ให้เล่น</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>“แก้ไข” จะเล่นผ่าน %1</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>ไม่พบลำโพงหรือหูฟัง</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>เสียบอุปกรณ์หรือเชื่อมต่อผ่าน Bluetooth</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>ไม่พบการ์ดเสียง</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>“อุปกรณ์” จะแสดงสิ่งที่ต้องใช้</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>อุปกรณ์</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>เสียงถูกส่งไปยังอุปกรณ์ที่ไม่ได้เสียบอยู่</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>เสียง</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>เสียงถูกปิดอยู่</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>ระดับเสียงเกือบเป็นศูนย์</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>“แก้ไข” จะเพิ่มเสียงของ %1 อีกครั้ง</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>%1 ถูกปิดเสียง</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>“แก้ไข” จะเปิดให้อีกครั้ง</translation>
         </message>
     </context>
     <context>
@@ -22550,6 +22981,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS ค้นหาสาเหตุ บอกสิ่งที่พบ และถามก่อนเปลี่ยนแปลงสิ่งใด</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>กำลังตรวจสอบ</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>กำลังแก้ไข</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>วิธีนั้นไม่ได้ผล</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>พบสาเหตุที่เป็นไปได้</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>แก้ไขได้แล้ว</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>ไม่พบปัญหา</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>ตรวจสอบอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>ลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>แก้ไข</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>สิ่งที่ตรวจสอบ</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>รายงานปัญหา</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>อื่นๆ</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>ยังใช้งานไม่ได้ใช่ไหม เลือกส่วนที่ถูกต้องไว้แล้ว และข้อมูลส่วนตัวจะถูกลบออก</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23500,6 +23990,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>การติดตั้งจะลบ %1 การอัปเดตจะไม่ลบแอปที่คุณติดตั้งไว้ จึงรอจนกว่าจะติดตั้งได้โดยไม่ต้องลบแอปนั้น</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>คุณใช้เวอร์ชันล่าสุดแล้ว</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>หยุดชั่วคราว</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>พื้นที่ว่าง</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>การติดตั้งก่อนหน้านี้</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>การอัปเดตที่ถูกพักไว้</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>เซิร์ฟเวอร์อัปเดต</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>อาจใช้เวลาถึงสามนาที</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>หยุดการอัปเดตชั่วคราวอยู่</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>การอัปเดตจะกลับมาทำงานต่อในวันที่ %1</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>“แก้ไข” จะดำเนินการต่อทันที</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>พื้นที่ว่างไม่พอสำหรับการอัปเดต</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>พาร์ติชันเริ่มต้นระบบเหลือเพียง %1 “เพิ่มพื้นที่ว่าง” ช่วยล้างระบบเวอร์ชันเก่าได้</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>เหลือเพียง %1</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>เพิ่มพื้นที่ว่าง</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>กำลังติดตั้งบางอย่างอยู่</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>การติดตั้งอื่นยังทำงานอยู่ เช่น การอัปเดตความปลอดภัยอัตโนมัติ ลองอีกครั้งเมื่อเสร็จแล้ว</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>การติดตั้งก่อนหน้านี้ถูกขัดจังหวะ</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>จะติดตั้งอย่างอื่นไม่ได้จนกว่าจะแก้ไขเรื่องนี้ “แก้ไข” จะขอรหัสผ่านและสร้างจุดคืนค่าก่อน อาจใช้เวลาสองสามนาที</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>ซอฟต์แวร์บางตัวขาดส่วนที่จำเป็น</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>การอัปเดตที่คุณย้อนกลับถูกกันไว้</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>ติดตั้งได้อีกครั้งหลังย้อนกลับสองสัปดาห์ หรือเมื่อมีเวอร์ชันใหม่กว่า</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>การกู้คืน</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>ซอฟต์แวร์บางตัวถูกตรึงไว้ที่เวอร์ชันเดิม</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>การอัปเดตข้าม %1 เพราะมีคนเลือกไว้ในเทอร์มินัล</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>ไม่มีการอัปเดต</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>ยังไม่ได้ติดตั้งบริการอัปเดตในคอมพิวเตอร์เครื่องนี้</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>เข้าถึงอินเทอร์เน็ตไม่ได้</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>ตรวจสอบอินเทอร์เน็ต</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS ตรวจสอบการอัปเดตไม่ได้</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>วันที่และเวลา</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>การอัปเดต</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>ตรวจสอบแหล่งซอฟต์แวร์ได้ไม่ครบทุกแหล่ง</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>เริ่มระบบใหม่เพื่ออัปเดตให้เสร็จ</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>การอัปเดตบางรายการมีผลหลังเริ่มระบบใหม่เท่านั้น</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>ตรวจสอบและติดตั้งการอัปเดตได้</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>การอัปเดต 1 รายการพร้อมติดตั้งแล้ว</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>การอัปเดต %1 รายการพร้อมติดตั้งแล้ว</translation>
         </message>
     </context>
     <context>

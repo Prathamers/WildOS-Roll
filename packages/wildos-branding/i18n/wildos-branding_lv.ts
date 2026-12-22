@@ -4195,6 +4195,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>starpliktuves vēsture starpliktuve ielīmēt kopēt ielīmējiet iepriekš nokopētās lietas un notīriet tās</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Novērst problēmu</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>problēmu novēršana novērst problēmu labot palīdzība nedarbojas nav interneta nav wifi nevar izveidot savienojumu bezsaistē nav skaņas neko nevar dzirdēt atjauninājumi iestrēguši atjaunināšana neizdevās troubleshoot</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

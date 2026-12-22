@@ -4191,6 +4191,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>剪贴板历史记录 剪贴板 粘贴 复制 粘贴之前复制的内容，并可将其清除</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>解决问题</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>疑难解答 故障排除 解决问题 修复 获取帮助 无法工作 用不了 没有网络 上不了网 没有 wifi 连接不上 离线 没有声音 没声音 听不到 更新卡住 更新失败 troubleshoot</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

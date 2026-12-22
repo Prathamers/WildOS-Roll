@@ -4191,6 +4191,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>ประวัติคลิปบอร์ด คลิปบอร์ด วาง คัดลอก วางสิ่งที่คุณคัดลอกไว้ก่อนหน้านี้ และล้างรายการ</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>แก้ปัญหา</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>แก้ไขปัญหา แก้ปัญหา ซ่อม ขอความช่วยเหลือ ใช้งานไม่ได้ ไม่มีอินเทอร์เน็ต เน็ตไม่ได้ ไม่มี wifi เชื่อมต่อไม่ได้ ออฟไลน์ ไม่มีเสียง ไม่ได้ยิน อัปเดตค้าง อัปเดตล้มเหลว troubleshoot</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

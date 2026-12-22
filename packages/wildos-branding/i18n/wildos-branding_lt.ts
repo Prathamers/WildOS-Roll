@@ -4195,6 +4195,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>iškarpinės istorija iškarpinė įklijuoti kopijuoti įklijuokite anksčiau nukopijuotus dalykus ir juos išvalykite</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Išspręsti problemą</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>trikčių šalinimas išspręsti problemą taisyti pagalba neveikia nėra interneto nėra wifi nepavyksta prisijungti neprisijungta nėra garso nieko negirdėti naujinimai įstrigo naujinti nepavyko troubleshoot</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

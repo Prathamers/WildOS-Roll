@@ -4193,6 +4193,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>kasaysayan ng clipboard i-paste kopyahin ang mga kinopya mo kanina at i-clear ito</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Ayusin ang problema</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>troubleshoot troubleshooter ayusin ang problema tulong hindi gumagana walang internet walang wifi hindi makakonekta offline walang tunog walang audio walang marinig na-stuck ang update pumalya ang update</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

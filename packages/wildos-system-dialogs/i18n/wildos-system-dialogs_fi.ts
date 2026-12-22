@@ -1015,6 +1015,10 @@
             <source>Remove Windows mode? Windows and the programs in it are deleted.</source>
             <translation>Poistetaanko Windows-tila? Windows ja siinä olevat ohjelmat poistetaan.</translation>
         </message>
+        <message>
+            <source>Finish an install that was cut off?</source>
+            <translation>Viimeistelläänkö keskeytynyt asennus?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

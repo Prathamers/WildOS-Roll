@@ -4201,6 +4201,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>سجل الحافظة لصق نسخ الصق ما نسخته سابقًا، أو امسحه</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>حل مشكلة</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>استكشاف الأخطاء وإصلاحها حل مشكلة إصلاح مساعدة لا يعمل لا يوجد إنترنت لا يوجد واي فاي تعذر الاتصال غير متصل لا يوجد صوت لا أسمع شيئًا التحديثات عالقة فشل التحديث troubleshoot fix no internet no sound wifi</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

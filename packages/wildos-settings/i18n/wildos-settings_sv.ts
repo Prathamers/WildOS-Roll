@@ -6022,6 +6022,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Lös ett problem</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9978,6 +9985,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>Datorn är online. Om en webbplats eller app inte läses in ligger problemet troligen där.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>Anslutningen ser rätt ut, men internet testades inte eftersom uppdateringar går genom Tor eller en proxy.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>Flygplansläge och reglage</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Nätverkskort</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>Ditt nätverk</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>Internet</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>Proxy</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>Nätverkstyp</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>Nätverkstjänsten körs inte</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>Starta om datorn för att starta den igen.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>Flygplansläge är på</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>Flygplansläge är på, så trådlösa anslutningar är avstängda.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>Nätverk är avstängt</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>”Åtgärda” slår på det igen.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>Wi-Fi är avstängt på själva datorn</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>Leta efter ett Wi-Fi-reglage eller en Wi-Fi-tangent på den.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi är av</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>Nätverkskortet saknar drivrutin</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>Inget nätverkskort hittades</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>”Enheter” visar vad som behövs.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>Stäng av datorn, dra ur sladden i en minut och starta den igen.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Enheter</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>Välj ett nätverk</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>Ansluten till %1</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>”%1” väntar på lösenordet</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>Välj nätverket igen och skriv lösenordet.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>Inte ansluten till ett nätverk</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>”Åtgärda” ansluter igen, eller välj ett nätverk själv.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>Ingen nätverkskabel är ansluten</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>Sätt i den i båda ändar eller prova en annan kabel.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>Du är online.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>Inte testat</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Det här nätverket kräver att du loggar in.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>Logga in på sidan som visas och kontrollera sedan igen.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Öppna inloggningssidan</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>Datumet eller tiden är fel</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>Säkra webbplatser läses inte in förrän det stämmer.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Datum och tid</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>VPN-anslutningen har brutits</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>Nödbrytaren håller tillbaka internet tills ”%1” är ansluten. ”Åtgärda” ansluter igen.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>Avancerade nätverksinställningar</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>Inget kommer tillbaka genom VPN</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>”Åtgärda” ansluter ”%1” igen.</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>Det här nätverket har ingen väg ut till internet</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>IP-adressen skrevs in för hand, utan gateway.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>Starta om routern. ”Åtgärda” ansluter till nätverket igen.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>Routern svarar inte</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>Något på vägen blockerar anslutningen</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>En brandvägg på nätverket eller din internetleverantör kan stoppa den.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>DNS-servrarna du valde svarar inte</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>Det här nätverket använder bara dem för att hitta webbplatser. Du kan välja andra.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>Webbplatser hittas inte med namn</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>DNS-servrarna som slår upp namnen hittar ingenting. ”Åtgärda” ansluter till nätverket igen.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>Inget svarar bortom routern</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>Starta om routern. Om dina andra enheter också är offline, fråga din internetleverantör.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Av</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>Proxyn svarar inte</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>Webbläsare och appar går genom %1. Rätta den eller stäng av den.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>Andra enheter kan inte nå den här datorn</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>”%1” behandlas som offentligt. Det stoppar inte internet.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>Brandvägg</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13501,6 +13755,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>Bilden, klockan, datumet, vädret och aviseringar när skärmen är låst</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Lös ett problem</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>Ta reda på varför internet, ljud eller uppdateringar inte fungerar</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15728,6 +15990,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>När skärmen låses och ber om ditt lösenord</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>Internet</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>Kommer inte ut på nätet, eller sidor läses inte in</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Ljud</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>Inget ljud, eller så hörs det på fel ställe</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Uppdateringar</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>Uppdateringar kan inte sökas eller installeras</translation>
         </message>
     </context>
     <context>
@@ -20243,6 +20532,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>Hörde du det?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>Spela ett testljud</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>Testljudet kunde inte spelas.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>Via %1</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Ja</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Nej</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>Spela igen</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Spela upp</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>Prova den här</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20515,6 +20843,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>Högtalarna som den här utgången spelar till. En hemmabioreceiver eller en tv med surround klarar 5.1 eller 7.1.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>Datorn spelar det. Kontrollera ström, kabel och volym på själva högtalarna eller hörlurarna.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>Ljudet bör höras från %1. Spela ett testljud för att vara säker.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>Ljudet fungerar</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>Ljudtjänst</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>Högtalare och hörlurar</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>Var ljudet spelas</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Volym</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>Appar som spelar nu</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>Ljudtjänsten fungerar inte</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>”Åtgärda” startar den igen. Det som spelas stannar en stund.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>Ljudkortet är inställt på att inte spela</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>”Åtgärda” spelar det genom %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>Inga högtalare eller hörlurar hittades</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>Anslut några eller koppla dem via Bluetooth</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>Inget ljudkort hittades</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>”Enheter” visar vad som behövs.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Enheter</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>Ljudet går till något som inte är anslutet</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Ljud</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1 %</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>Ljudet är avstängt</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>Volymen är nästan noll</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>”Åtgärda” höjer %1 igen.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>%1 är tyst</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>”Åtgärda” slår på det igen.</translation>
         </message>
     </context>
     <context>
@@ -22565,6 +22996,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS letar efter orsaken, säger vad det hittade och frågar innan det ändrar något.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Kontrollerar</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>Åtgärdar</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>Det löste det inte</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>Den troliga orsaken hittades</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>Det löste det</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>Inga problem hittades</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>Kontrollera igen</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Försök igen</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>Åtgärda</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>Vad som kontrollerades</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>Rapportera ett problem</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>Något annat</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>Fungerar det fortfarande inte? Rätt del är redan vald och personliga uppgifter tas bort.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23516,6 +24006,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>Att installera dem skulle ta bort %1. En uppdatering tar aldrig bort en app du har installerat, så de väntar tills de kan installeras utan att ta bort den.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>Du är uppdaterad</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pausa</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>Ledigt utrymme</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>Tidigare installationer</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>Uppdateringar som hålls tillbaka</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>Uppdateringsservrar</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>Det kan ta upp till tre minuter.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Uppdateringar är pausade</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Uppdateringarna återupptas %1.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>”Åtgärda” återupptar dem nu.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>Det finns inte tillräckligt med ledigt utrymme för uppdateringar</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>Bara %1 finns kvar på startpartitionen. ”Frigör utrymme” kan rensa gamla systemversioner.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>Bara %1 finns kvar.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Frigör utrymme</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>Något installeras just nu</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>En annan installation pågår fortfarande, till exempel de automatiska säkerhetsuppdateringarna. Försök igen när den är klar.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>En tidigare installation avbröts</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>Inget annat kan installeras förrän detta är åtgärdat. ”Åtgärda” frågar efter ditt lösenord och skapar först en återställningspunkt. Det kan ta några minuter.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>Viss programvara saknar delar som den behöver</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>En uppdatering du gick tillbaka från hålls borta</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>Den kan installeras igen två veckor efter att du gick tillbaka, eller när en nyare kommer.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>Återställning</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>Viss programvara hålls kvar på sin version</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>Uppdateringar hoppar över %1 eftersom någon valde det i en terminal.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>Uppdateringar är inte tillgängliga</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>Uppdateringstjänsten är inte installerad på den här datorn.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>Internet kan inte nås</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>Kontrollera internet</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS kunde inte söka efter uppdateringar</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Datum och tid</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Uppdateringar</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>Alla programvarukällor kunde inte kontrolleras</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Starta om för att slutföra uppdateringen</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>Vissa uppdateringar börjar gälla först efter en omstart.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>Uppdateringar kan sökas och installeras.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 uppdatering är redo att installeras</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>%1 uppdateringar är redo att installeras</translation>
         </message>
     </context>
     <context>

@@ -6025,6 +6025,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Реши проблем</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9986,6 +9993,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>Овај рачунар је на мрежи. Ако се неки сајт или апликација не учитава, проблем је вероватно на њиховој страни.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>Веза изгледа исправно, али интернет није проверен јер ажурирања иду кроз Tor или прокси.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>Режим рада у авиону и прекидачи</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Мрежни адаптер</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>Ваша мрежа</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>Интернет</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>Прокси</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>Врста мреже</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>Мрежна услуга не ради</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>Поново покрените рачунар да би се опет покренула.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>Режим рада у авиону је укључен</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>Режим рада у авиону је укључен, па су бежичне везе искључене.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>Мрежа је искључена</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>„Поправи“ је поново укључује.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>Wi-Fi је искључен на самом рачунару</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>Потражите на њему прекидач или тастер за Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi је искључен</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>Мрежни адаптер нема управљачки програм</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>Није пронађен мрежни адаптер</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>„Уређаји“ показује шта му треба.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>Искључите рачунар, на минут га ископчајте из струје, па га поново покрените.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Уређаји</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>Изабери мрежу</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>Повезано са %1</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>„%1“ чека лозинку</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>Поново изаберите мрежу и унесите лозинку.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>Није повезано на мрежу</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>„Поправи“ поново успоставља везу, или сами изаберите мрежу.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>Мрежни кабл није прикључен</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>Прикључите га на оба краја или пробајте други кабл.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>На мрежи сте.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>Није проверено</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Ова мрежа тражи да се пријавите.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>Пријавите се на страници која се прикаже, па проверите поново.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Отвори страницу за пријаву</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>Датум или време није тачно</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>Безбедни сајтови се неће учитати док не буде тачно.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Датум и време</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>VPN веза је прекинута</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>Прекидач за случај нужде задржава интернет док се „%1“ не повеже. „Поправи“ га поново повезује.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>Напредна мрежна подешавања</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>Ништа се не враћа кроз VPN</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>„Поправи“ поново повезује „%1“.</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>Ова мрежа нема излаз на интернет</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>Њена IP адреса је унета ручно, без мрежног пролаза.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>Поново покрените рутер. „Поправи“ се поново повезује са мрежом.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>Рутер не одговара</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>Нешто на путу блокира везу</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>Можда је зауставља заштитни зид на овој мрежи или ваш интернет провајдер.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>DNS сервери које сте изабрали не одговарају</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>Ова мрежа проналази сајтове само преко њих. Можете изабрати друге.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>Сајтови не могу да се пронађу по имену</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>DNS сервери који траже имена не проналазе ништа. „Поправи“ се поново повезује са мрежом.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>Иза рутера ништа не одговара</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>Поново покрените рутер. Ако ни други уређаји немају везу, питајте интернет провајдера.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Искључено</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>Прокси не одговара</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>Прегледачи и апликације иду кроз %1. Исправите га или га искључите.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>Други уређаји не могу да приступе овом рачунару</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>„%1“ се сматра јавном. То не зауставља интернет.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>Заштитни зид</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13509,6 +13763,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>Слика, сат, датум, време и обавештења када је екран закључан</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Реши проблем</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>Сазнајте зашто интернет, звук или ажурирања не раде</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15742,6 +16004,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Када се екран закључава и тражи лозинку</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>Интернет</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>Нема везе или се странице не учитавају</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Звук</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>Нема звука или се чује на погрешном месту</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Ажурирања</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>Ажурирања не могу да се провере или инсталирају</translation>
         </message>
     </context>
     <context>
@@ -20258,6 +20547,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>Да ли сте га чули?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>Пусти пробни звук</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>Пробни звук није могао да се пусти.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>Преко %1</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Да</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Не</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>Пусти поново</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Пусти</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>Пробај ово</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20530,6 +20858,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>Звучници на које овај излаз репродукује. Пријемник кућног биоскопа или ТВ са сураунд звуком може да прими 5.1 или 7.1.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>Рачунар га пушта. Проверите напајање, кабл и јачину самих звучника или слушалица.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>Звук би требало да долази из: %1. За сваки случај пустите пробни звук.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>Звук ради</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>Услуга звука</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>Звучници и слушалице</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>Где се звук пушта</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Јачина звука</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>Апликације које сада свирају</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>Услуга звука не ради</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>„Поправи“ је поново покреће. Репродукција накратко стаје.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>Звучна картица је подешена да не пушта звук</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>„Поправи“ пушта звук кроз: %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>Нису пронађени звучници или слушалице</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>Прикључите их или их повежите преко Bluetooth-а</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>Није пронађена звучна картица</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>„Уређаји“ показује шта му треба.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Уређаји</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>Звук иде у нешто што није прикључено</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Звук</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>Звук је искључен</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>Јачина звука је скоро на нули</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>„Поправи“ поново појачава: %1.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>Утишано: %1</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>„Поправи“ је поново укључује.</translation>
         </message>
     </context>
     <context>
@@ -22580,6 +23011,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS тражи узрок, каже шта је пронашао и пита пре него што ишта промени.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Провера</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>Поправљање</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>То није помогло</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>Пронађен је вероватан узрок</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>То је помогло</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>Нема пронађених проблема</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>Провери поново</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Покушај поново</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>Поправи</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>Шта је проверено</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>Пријавите проблем</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>Нешто друго</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>И даље не ради? Прави део је већ изабран, а лични подаци се уклањају.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23532,6 +24022,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>Њихова инсталација би уклонила %1. Ажурирање никада не уклања апликацију коју сте инсталирали, па она чекају док не буду могла да се инсталирају без њеног уклањања.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>Ажурирани сте</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Паузирај</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>Слободан простор</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>Раније инсталације</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>Задржана ажурирања</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>Сервери за ажурирање</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>То може да потраје до три минута.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Ажурирања су паузирана</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Ажурирања ће се наставити %1.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>„Поправи“ их сада наставља.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>Нема довољно слободног простора за ажурирања</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>На партицији за покретање остало је само %1. „Ослободи простор“ може да обрише старе верзије система.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>Остало је само %1.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Ослободи простор</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>Нешто се управо инсталира</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>Друга инсталација је још у току, као што су аутоматска безбедносна ажурирања. Покушајте поново када се заврши.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>Ранија инсталација је прекинута</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>Ништа друго не може да се инсталира док се ово не поправи. „Поправи“ тражи лозинку и прво прави тачку враћања. То може да потраје неколико минута.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>Неком софтверу недостају потребни делови</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>Поништено ажурирање се држи по страни</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>Моћи ће поново да се инсталира две недеље после поништавања или кад изађе новије.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>Опоравак</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>Неки софтвер је задржан на својој верзији</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>Ажурирања прескачу %1 јер је то неко изабрао у терминалу.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>Ажурирања нису доступна</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>Услуга ажурирања није инсталирана на овом рачунару.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>Интернет није доступан</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>Провери интернет</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS није могао да провери ажурирања</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Датум и време</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Ажурирања</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>Није могао да се провери сваки извор софтвера</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Поново покрените да бисте завршили ажурирање</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>Нека ажурирања ступају на снагу тек после поновног покретања.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>Ажурирања могу да се провере и инсталирају.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 ажурирање је спремно за инсталирање</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>Ажурирања спремна за инсталирање: %1</translation>
         </message>
     </context>
     <context>

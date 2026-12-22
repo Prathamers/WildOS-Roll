@@ -6019,6 +6019,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Probléma megoldása</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9970,6 +9977,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>Ez a számítógép online. Ha egy webhely vagy alkalmazás nem töltődik be, valószínűleg ott van a hiba.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>A kapcsolat rendben lévőnek látszik, de az internet nem lett ellenőrizve, mert a frissítések Toron vagy proxyn át érkeznek.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>Repülő üzemmód és kapcsolók</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Hálózati adapter</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>A hálózat</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>Az internet</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>Proxy</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>Hálózat típusa</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>A hálózati szolgáltatás nem fut</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>Az újraindításához indítsa újra a számítógépet.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>A repülő üzemmód be van kapcsolva</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>A repülőgép mód be van kapcsolva, ezért a vezeték nélküli kapcsolatok ki vannak kapcsolva.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>A hálózat ki van kapcsolva</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>„Javítás”: visszakapcsolás.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>A Wi-Fi magán a számítógépen van kikapcsolva</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>Keressen rajta Wi-Fi kapcsolót vagy billentyűt.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>A Wi-Fi ki van kapcsolva</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>A hálózati adapternek nincs illesztőprogramja</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>Nem található hálózati adapter</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>„Eszközök”: itt látható, mire van szükség.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>Állítsa le a számítógépet, húzza ki egy percre a konnektorból, majd indítsa el újra.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Eszközök</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>Hálózat kiválasztása</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>Csatlakozva ehhez: %1</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>„%1” a jelszóra vár</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>Válassza ki újra a hálózatot, és írja be a jelszót.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>Nincs hálózathoz csatlakoztatva</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>„Javítás”: újracsatlakozás. Hálózatot kézzel is választhat.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>Nincs csatlakoztatva hálózati kábel</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>Csatlakoztassa mindkét végén, vagy próbáljon másik kábelt.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>Online van.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>Nincs ellenőrizve</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Ehhez a hálózathoz be kell jelentkeznie.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>Jelentkezzen be a megjelenő oldalon, majd ellenőrizze újra.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Bejelentkezési oldal megnyitása</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>A dátum vagy az idő hibás</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>A biztonságos webhelyek addig nem töltődnek be, amíg ez nincs rendben.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Dátum és idő</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>A VPN-kapcsolat megszakadt</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>A Kill switch visszatartja az internetet, amíg „%1” nem csatlakozik. „Javítás”: újracsatlakozás.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>Speciális hálózati beállítások</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>Semmi sem jön vissza a VPN-en át</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>„Javítás”: „%1” újracsatlakoztatása.</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>Ennek a hálózatnak nincs kijárata az internetre</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>Az IP-címét kézzel adták meg, átjáró nélkül.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>Indítsa újra az útválasztót. „Javítás”: újracsatlakozás a hálózathoz.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>Az útválasztó nem válaszol</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>Valami útközben blokkolja a kapcsolatot</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>Lehet, hogy a hálózat tűzfala vagy az internetszolgáltató állítja meg.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>A kiválasztott DNS-kiszolgálók nem válaszolnak</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>Ez a hálózat csak ezekkel keresi meg a webhelyeket. Választhat másikat.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>A webhelyek név szerint nem találhatók</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>A neveket kereső DNS-kiszolgálók nem találnak semmit. „Javítás”: újracsatlakozás a hálózathoz.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>Az útválasztón túl semmi sem válaszol</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>Indítsa újra az útválasztót. Ha a többi eszköz is offline, kérdezze meg az internetszolgáltatót.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ki</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>A proxy nem válaszol</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>A böngészők és alkalmazások ezen mennek át: %1. Javítsa ki, vagy kapcsolja ki.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>Más eszközök nem érik el ezt a számítógépet</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>„%1” nyilvánosnak számít. Ez nem akadályozza az internetet.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>Tűzfal</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13493,6 +13747,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>A kép, az óra, a dátum, az időjárás és az értesítések, amikor a képernyő zárolva van</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Probléma megoldása</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>Derítse ki, miért nem működik az internet, a hang vagy a frissítés</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15714,6 +15976,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Mikor zárolódik a képernyő, és mikor kéri a jelszavát</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>Internet</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>Nincs kapcsolat, vagy nem töltődnek be az oldalak</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Hang</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>Nincs hang, vagy rossz helyen szól</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Frissítések</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>A frissítések nem kereshetők vagy nem telepíthetők</translation>
         </message>
     </context>
     <context>
@@ -20228,6 +20517,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>Hallotta?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>Teszthang lejátszása</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>A teszthangot nem sikerült lejátszani.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>Ezen keresztül: %1</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Igen</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Nem</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>Lejátszás újra</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Lejátszás</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>Ennek kipróbálása</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20500,6 +20828,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>A hangszórók, amelyeken ez a kimenet szól. Egy házimozi-erősítő vagy térhatású tévé 5.1 vagy 7.1 hangot is fogad.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>A számítógép lejátssza. Ellenőrizze magának a hangszórónak vagy fejhallgatónak az áramellátását, kábelét és hangerejét.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>A hangnak innen kell szólnia: %1. A biztonság kedvéért játsszon le teszthangot.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>A hang működik</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>Hangszolgáltatás</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>Hangszórók és fejhallgatók</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>Hol szól a hang</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Hangerő</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>Most játszó alkalmazások</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>A hangszolgáltatás nem működik</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>„Javítás”: újraindítás. A lejátszás egy pillanatra leáll.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>A hangkártya úgy van beállítva, hogy ne játsszon le</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>„Javítás”: lejátszás ezen: %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>Nem található hangszóró vagy fejhallgató</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>Csatlakoztasson egyet, vagy kapcsolja össze Bluetooth-on keresztül</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>Nem található hangkártya</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>„Eszközök”: itt látható, mire van szükség.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Eszközök</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>A hang olyan eszközre megy, amely nincs csatlakoztatva</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Hang</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>A hang el van némítva</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>A hangerő majdnem nulla</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>„Javítás”: %1 újra hangosabb lesz.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>Elnémítva: %1</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>„Javítás”: visszakapcsolás.</translation>
         </message>
     </context>
     <context>
@@ -22550,6 +22981,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>A Wild OS megkeresi az okot, elmondja, mit talált, és kérdez, mielőtt bármit módosítana.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Ellenőrzés</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>Javítás folyamatban</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>Ez nem oldotta meg</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>Megvan a valószínű ok</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>Ez megoldotta</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>Nem található probléma</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>Ellenőrzés újra</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Próbálja újra</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>Javítás</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>Mi lett ellenőrizve</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>Probléma jelentése</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>Valami más</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>Még mindig nem működik? A megfelelő rész már ki van választva, a személyes adatok pedig törlődnek.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23500,6 +23990,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>Telepítésük eltávolítaná a következőt: %1. Egy frissítés soha nem vesz el olyan alkalmazást, amelyet Ön telepített, ezért megvárják, amíg eltávolítás nélkül telepíthetők.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>Naprakész</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Szüneteltetés</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>Szabad hely</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>Korábbi telepítések</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>Visszatartott frissítések</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>Frissítési kiszolgálók</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>Ez akár három percig is tarthat.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>A frissítések szüneteltetve</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>A frissítések ekkor folytatódnak: %1.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>„Javítás”: folytatás most.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>Nincs elég szabad hely a frissítésekhez</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>Az indítópartíción csak %1 maradt. „Hely felszabadítása”: a régi rendszerverziók törölhetők.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>Csak %1 maradt.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Hely felszabadítása</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>Éppen telepítés folyik</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>Még fut egy másik telepítés, például az automatikus biztonsági frissítések. Próbálja újra, ha befejeződött.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>Egy korábbi telepítés megszakadt</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>Amíg ez nincs kijavítva, semmi más nem telepíthető. „Javítás”: jelszót kér, és először visszaállítási pontot készít. Ez néhány percig tarthat.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>Egyes szoftverekből szükséges részek hiányoznak</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>Egy visszavont frissítés vissza van tartva</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>Két héttel a visszavonás után, vagy egy újabb megjelenésekor telepíthető újra.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>Helyreállítás</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>Egyes szoftverek a jelenlegi verziójukon vannak tartva</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>A frissítések kihagyják: %1, mert valaki ezt választotta egy terminálban.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>A frissítések nem érhetők el</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>A frissítési szolgáltatás nincs telepítve ezen a számítógépen.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>Az internet nem érhető el</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>Internet ellenőrzése</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>A Wild OS nem tudta ellenőrizni a frissítéseket</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Dátum és idő</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Frissítések</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>Nem sikerült minden szoftverforrást ellenőrizni</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Indítsa újra a frissítés befejezéséhez</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>Egyes frissítések csak újraindítás után lépnek érvénybe.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>A frissítések kereshetők és telepíthetők.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 frissítés telepítésre kész</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>%1 frissítés telepítésre kész</translation>
         </message>
     </context>
     <context>

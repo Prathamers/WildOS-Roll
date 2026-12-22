@@ -295,6 +295,10 @@ PageScroll {
                 chevron: true
                 onClicked: Navigator.open("networkadvanced")
             }
+
+            FixRow {
+                topic: "internet"
+            }
         }
     }
 }

@@ -4193,6 +4193,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>история на клипборда клипборд поставяне копиране поставяйте копирани по-рано неща и ги изчиствайте</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Решаване на проблем</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>отстраняване на неизправности решаване на проблем поправка помощ не работи няма интернет няма wifi не се свързва офлайн няма звук не се чува актуализациите са блокирали неуспешна актуализация troubleshoot</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

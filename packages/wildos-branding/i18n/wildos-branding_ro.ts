@@ -4195,6 +4195,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>istoric clipboard lipire copiere lipiți lucruri copiate mai devreme și ștergeți-le</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Rezolvă o problemă</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>depanare rezolvă o problemă repară ajutor nu funcționează nu merge fără internet fără wifi nu se conectează offline fără sunet nu se aude actualizări blocate actualizare eșuată troubleshoot</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

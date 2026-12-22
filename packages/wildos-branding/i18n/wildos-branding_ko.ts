@@ -4191,6 +4191,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>클립보드 기록 붙여넣기 복사 이전에 복사한 내용을 붙여넣고 지웁니다</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>문제 해결</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>문제 해결 문제 해결사 수정 도움말 작동하지 않음 안 됨 인터넷 안 됨 와이파이 안 됨 연결할 수 없음 오프라인 소리 안 남 소리가 안 들림 업데이트 멈춤 업데이트 실패 troubleshoot wifi</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

@@ -6019,6 +6019,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Sorun gider</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9970,6 +9977,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>Bu bilgisayar çevrimiçi. Bir web sitesi veya uygulama yüklenmiyorsa sorun büyük olasılıkla onlardadır.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>Bağlantı doğru görünüyor ancak güncellemeler Tor veya bir ara sunucu üzerinden geçtiği için internet test edilmedi.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>Uçak modu ve anahtarlar</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Ağ bağdaştırıcısı</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>Ağınız</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>İnternet</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>Ara sunucu</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>Ağ türü</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>Ağ hizmeti çalışmıyor</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>Yeniden başlatmak için bilgisayarı yeniden başlatın.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>Uçak modu açık</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>Uçak modu açık, bu yüzden kablosuz bağlantılar kapalı.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>Ağ kapalı</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>“Düzelt”, yeniden açar.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>Wi-Fi bilgisayarın kendisinden kapatılmış</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>Üzerinde bir Wi-Fi anahtarı veya tuşu arayın.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi kapalı</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>Ağ bağdaştırıcısının sürücüsü yok</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>Ağ bağdaştırıcısı bulunamadı</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>“Cihazlar”, neye ihtiyaç duyduğunu gösterir.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>Bilgisayarı kapatın, fişini bir dakika çekin, sonra yeniden başlatın.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Cihazlar</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>Ağ seç</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>%1 bağlantısı kuruldu</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>“%1” parolasını bekliyor</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>Ağı yeniden seçin ve parolayı yazın.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>Bir ağa bağlı değil</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>“Düzelt”, yeniden bağlanır; isterseniz ağı kendiniz de seçebilirsiniz.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>Takılı ağ kablosu yok</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>İki ucunu da takın veya başka bir kablo deneyin.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>Çevrimiçisiniz.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>Test edilmedi</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Bu ağ oturum açmanızı gerektiriyor.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>Açılan sayfada oturum açın, sonra yeniden denetleyin.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Oturum açma sayfasını aç</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>Tarih veya saat yanlış</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>Doğru olana kadar güvenli web siteleri yüklenmez.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Tarih ve saat</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>VPN bağlantısı koptu</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>Kill switch, “%1” bağlanana kadar interneti tutar. “Düzelt”, yeniden bağlar.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>Gelişmiş ağ ayarları</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>VPN üzerinden hiçbir şey geri gelmiyor</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>“Düzelt”, “%1” bağlantısını yeniden kurar.</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>Bu ağın internete çıkışı yok</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>IP adresi elle, ağ geçidi olmadan girilmiş.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>Yönlendiriciyi yeniden başlatın. “Düzelt”, ağa yeniden bağlanır.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>Yönlendiriciniz yanıt vermiyor</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>Yoldaki bir şey bağlantıyı engelliyor</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>Bu ağdaki bir güvenlik duvarı veya internet sağlayıcınız durduruyor olabilir.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>Seçtiğiniz DNS sunucuları yanıt vermiyor</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>Bu ağ, web sitelerini yalnızca onlarla bulur. Başkalarını seçebilirsiniz.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>Web siteleri adlarıyla bulunamıyor</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>Adları arayan DNS sunucuları hiçbir şey bulamıyor. “Düzelt”, ağa yeniden bağlanır.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>Yönlendiricinizin ötesinde hiçbir şey yanıt vermiyor</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>Yönlendiriciyi yeniden başlatın. Diğer cihazlarınız da çevrimdışıysa internet sağlayıcınıza sorun.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Kapalı</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>Ara sunucu yanıt vermiyor</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>Tarayıcılar ve uygulamalar %1 üzerinden geçiyor. Düzeltin veya kapatın.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>Diğer cihazlar bu bilgisayara ulaşamıyor</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>“%1” ortak ağ olarak değerlendiriliyor. Bu, interneti durdurmaz.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>Güvenlik duvarı</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13493,6 +13747,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>Ekran kilitliyken resim, saat, tarih, hava durumu ve bildirimler</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Sorun gider</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>İnternetin, sesin veya güncellemelerin neden çalışmadığını öğrenin</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15714,6 +15976,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Ekranın ne zaman kilitlenip parolanızı soracağı</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>İnternet</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>Bağlantı yok veya sayfalar yüklenmiyor</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Ses</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>Ses yok veya yanlış yerden geliyor</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Güncelleştirmeler</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>Güncellemeler denetlenmiyor veya yüklenmiyor</translation>
         </message>
     </context>
     <context>
@@ -20228,6 +20517,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>Duydunuz mu?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>Test sesi çal</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>Test sesi çalınamadı.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>%1 üzerinden</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Evet</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Hayır</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>Yeniden çal</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Oynat</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>Bunu dene</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20500,6 +20828,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>Bu çıkışın ses verdiği hoparlörler. Bir ev sineması alıcısı veya surround destekli bir TV 5.1 ya da 7.1 alabilir.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>Bilgisayar sesi çalıyor. Hoparlörlerin veya kulaklığın kendi gücünü, kablosunu ve ses düzeyini denetleyin.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>Ses şuradan gelmeli: %1. Emin olmak için bir test sesi çalın.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>Ses çalışıyor</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>Ses hizmeti</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>Hoparlörler ve kulaklıklar</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>Sesin çalındığı yer</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Ses</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>Şu anda çalan uygulamalar</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>Ses hizmeti çalışmıyor</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>“Düzelt”, yeniden başlatır. Çalan sesler kısa süre durur.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>Ses kartı çalmayacak şekilde ayarlanmış</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>“Düzelt”, sesi şuradan çalar: %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>Hoparlör veya kulaklık bulunamadı</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>Takın veya Bluetooth ile bağlayın</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>Ses kartı bulunamadı</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>“Cihazlar”, neye ihtiyaç duyduğunu gösterir.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Cihazlar</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>Ses, takılı olmayan bir şeye gidiyor</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Ses</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%%1</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>Ses kapalı</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>Ses düzeyi neredeyse sıfır</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>“Düzelt”, sesi yeniden açar: %1.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>Sesi kapalı: %1</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>“Düzelt”, yeniden açar.</translation>
         </message>
     </context>
     <context>
@@ -22550,6 +22981,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS nedeni arar, ne bulduğunu söyler ve bir şeyi değiştirmeden önce sorar.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Denetleniyor</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>Düzeltiliyor</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>Bu düzeltmedi</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>Olası neden bulundu</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>Bu düzeltti</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>Sorun bulunamadı</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>Yeniden denetle</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Yeniden dene</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>Düzelt</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>Neler denetlendi</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>Sorun bildir</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>Başka bir şey</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>Hâlâ çalışmıyor mu? Doğru bölüm zaten seçili ve kişisel bilgiler kaldırılıyor.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23500,6 +23990,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>Bunları yüklemek şunu kaldırır: %1. Bir güncelleme yüklediğiniz bir uygulamayı asla kaldırmaz, bu yüzden bunlar onu kaldırmadan yüklenebilene kadar bekler.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>Güncelsiniz</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Duraklat</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>Boş alan</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>Önceki yüklemeler</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>Bekletilen güncellemeler</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>Güncelleme sunucuları</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>Bu işlem üç dakikaya kadar sürebilir.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Güncelleştirmeler duraklatıldı</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Güncelleştirmeler %1 tarihinde devam edecek.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>“Düzelt”, şimdi sürdürür.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>Güncellemeler için yeterli boş alan yok</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>Başlangıç bölümünde yalnızca %1 kaldı. “Yer aç”, eski sistem sürümlerini temizleyebilir.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>Yalnızca %1 kaldı.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Yer aç</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>Şu anda bir şey yükleniyor</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>Başka bir yükleme hâlâ çalışıyor, örneğin otomatik güvenlik güncelleştirmeleri. Bittiğinde yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>Önceki bir yükleme yarıda kesildi</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>Bu düzeltilene kadar başka hiçbir şey yüklenemez. “Düzelt”, parolanızı sorar ve önce bir geri yükleme noktası oluşturur. Birkaç dakika sürebilir.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>Bazı yazılımların gerekli parçaları eksik</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>Geri aldığınız bir güncelleme uzak tutuluyor</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>Geri almanızdan iki hafta sonra veya daha yenisi çıktığında yeniden yüklenebilir.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>Kurtarma</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>Bazı yazılımlar kendi sürümünde tutuluyor</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>Biri terminalde böyle seçtiği için güncellemeler şunları atlıyor: %1.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>Güncelleştirmeler kullanılamıyor</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>Güncelleştirme hizmeti bu bilgisayarda yüklü değil.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>İnternete ulaşılamıyor</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>İnterneti denetle</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS güncelleştirmeleri denetleyemedi</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Tarih ve saat</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Güncelleştirmeler</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>Her yazılım kaynağı denetlenemedi</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Güncelleştirmeyi bitirmek için yeniden başlatın</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>Bazı güncelleştirmeler yalnızca yeniden başlatmadan sonra etkili olur.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>Güncellemeler denetlenebilir ve yüklenebilir.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 güncelleştirme yüklenmeye hazır</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>%1 güncelleştirme yüklenmeye hazır</translation>
         </message>
     </context>
     <context>

@@ -731,6 +731,14 @@ PageScroll {
         }
     }
 
+    UI.Card {
+        Layout.fillWidth: true
+
+        FixRow {
+            topic: "updates"
+        }
+    }
+
     readonly property int goBackPoint: Recovery.points, Recovery.pointForBuild(Updates.installedBuild)
 
     GoBackDialog {

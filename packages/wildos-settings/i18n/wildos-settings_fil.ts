@@ -6022,6 +6022,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Ayusin ang problema</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9978,6 +9985,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>Online ang PC na ito. Kung may website o app na ayaw mag-load, malamang nasa panig nila ang problema.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>Mukhang tama ang koneksyon, pero hindi nasubukan ang internet dahil dumadaan sa Tor o proxy ang mga update.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>Airplane mode at mga switch</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Network adapter</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>Ang iyong network</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>Ang internet</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>Proxy</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>Uri ng network</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>Hindi tumatakbo ang serbisyo ng network</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>I-restart ang PC para mapatakbo ulit ito.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>Naka-on ang airplane mode</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>Naka-on ang Airplane mode, kaya naka-off ang mga wireless na koneksyon.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>Naka-off ang networking</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>Ibabalik ito ng “Ayusin”.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>Naka-off ang Wi-Fi sa mismong computer</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>Maghanap ng switch o key ng Wi-Fi sa computer.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Naka-off ang Wi-Fi</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>Walang driver ang network adapter</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>Walang nakitang network adapter</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>Ipinapakita ng “Mga Device” kung ano ang kailangan.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>I-shut down ang PC, bunutin sa saksakan nang isang minuto, saka buksan ulit.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Mga Device</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>Pumili ng network</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>Nakakonekta sa %1</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>Hinihintay ng “%1” ang password nito</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>Piliin ulit ang network at i-type ang password.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>Hindi nakakonekta sa network</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>Kokonekta ulit ang “Ayusin”, o ikaw mismo ang pumili ng network.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>Walang nakasaksak na network cable</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>Isaksak ito sa magkabilang dulo, o sumubok ng ibang cable.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>Online ka.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>Hindi nasubukan</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Kailangan mong mag-sign in sa network na ito.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>Mag-sign in sa page na lalabas, saka suriin ulit.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Buksan ang pahina ng pag-sign in</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>Mali ang petsa o oras</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>Hindi maglo-load ang mga secure na website hangga't hindi ito tama.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Petsa at oras</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>Naputol ang VPN</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>Pinipigil ng kill switch ang internet hanggang makakonekta ang “%1”. Ikokonekta ulit ito ng “Ayusin”.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>Mga advanced na setting ng network</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>Walang bumabalik sa pamamagitan ng VPN</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>Ikokonekta ulit ng “Ayusin” ang “%1”.</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>Walang daan palabas sa internet ang network na ito</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>Mano-manong tinype ang IP address nito, nang walang gateway.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>I-restart ang router. Kokonekta ulit sa network ang “Ayusin”.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>Hindi sumasagot ang router mo</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>May humaharang sa koneksyon sa daan</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>Baka pinipigilan ito ng firewall sa network na ito o ng internet provider mo.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>Hindi sumasagot ang mga DNS server na pinili mo</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>Ang mga iyon lang ang ginagamit ng network na ito para hanapin ang mga website. Puwede kang pumili ng iba.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>Hindi mahanap ang mga website ayon sa pangalan</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>Walang nakikita ang mga DNS server na naghahanap ng mga pangalan. Kokonekta ulit sa network ang “Ayusin”.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>Walang sumasagot lampas sa router mo</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>I-restart ang router. Kung offline din ang iba mong device, magtanong sa internet provider mo.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Naka-off</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>Hindi sumasagot ang proxy</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>Dumadaan sa %1 ang mga browser at app. Itama ito o i-off.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>Hindi maabot ng ibang device ang PC na ito</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>Itinuturing na pampubliko ang “%1”. Hindi nito pinipigilan ang internet.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>Firewall</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13501,6 +13755,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>Ang larawan, orasan, petsa, panahon at mga notification kapag naka-lock ang screen</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Ayusin ang problema</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>Alamin kung bakit hindi gumagana ang internet, tunog o mga update</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15728,6 +15990,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Kung kailan nagla-lock ang screen at humihingi ng iyong password</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>Internet</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>Hindi maka-online, o ayaw mag-load ng mga page</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Tunog</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>Walang tunog, o sa maling lugar lumalabas</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Mga Update</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>Ayaw masuri o ma-install ang mga update</translation>
         </message>
     </context>
     <context>
@@ -20243,6 +20532,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>Narinig mo ba?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>Magpatugtog ng test sound</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>Hindi napatugtog ang test sound.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>Sa pamamagitan ng %1</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Oo</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Hindi</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>Patugtugin ulit</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>I-play</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>Subukan ito</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20515,6 +20843,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>Ang mga speaker na pinapatugtugan ng output na ito. Kaya ng home cinema receiver o TV na may surround ang 5.1 o 7.1.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>Pinapatugtog ito ng PC. Suriin ang kuryente, cable at volume ng mismong speaker o headphones.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>Dapat lumabas ang tunog sa %1. Magpatugtog ng test sound para makasiguro.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>Gumagana ang tunog</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>Serbisyo ng tunog</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>Mga speaker at headphones</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>Kung saan tumutugtog ang tunog</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Volume</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>Mga app na tumutugtog ngayon</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>Hindi gumagana ang serbisyo ng tunog</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>Sisimulan ulit ito ng “Ayusin”. Sandaling hihinto ang anumang tumutugtog.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>Nakatakda ang sound card na huwag magpatugtog</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>Patutugtugin ito ng “Ayusin” sa %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>Walang nakitang speaker o headphone</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>Magsaksak ng ilan o ikonekta ang mga ito sa Bluetooth</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>Walang nakitang sound card</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>Ipinapakita ng “Mga Device” kung ano ang kailangan.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Mga Device</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>Napupunta ang tunog sa bagay na hindi nakasaksak</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Tunog</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>Naka-mute ang tunog</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>Halos zero na ang volume</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>Lalakasan ulit ng “Ayusin” ang %1.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>Naka-mute ang %1</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>Ibabalik ito ng “Ayusin”.</translation>
         </message>
     </context>
     <context>
@@ -22565,6 +22996,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Hinahanap ng Wild OS ang sanhi, sinasabi ang nakita, at nagtatanong bago may baguhin.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Sinusuri</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>Inaayos</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>Hindi iyon nakaayos</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>Nakita ang malamang na sanhi</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>Naayos iyon</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>Walang nakitang problema</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>Suriin ulit</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Subukan ulit</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>Ayusin</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>Ano ang sinuri</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>Mag-ulat ng problema</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>Iba pa</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>Hindi pa rin gumagana? Napili na ang tamang bahagi, at inaalis ang mga personal na detalye.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23516,6 +24006,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>Kapag in-install ang mga ito, maaalis ang %1. Hindi kailanman inaalis ng update ang app na in-install mo, kaya naghihintay ang mga ito hanggang ma-install nang hindi ito inaalis.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>Updated ka na</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>I-pause</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>Libreng espasyo</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>Mga naunang pag-install</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>Mga update na pinipigil</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>Mga server ng update</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>Puwede itong tumagal nang hanggang tatlong minuto.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Naka-pause ang mga update</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Magpapatuloy ang mga update sa %1.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>Itutuloy na sila ng “Ayusin”.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>Kulang ang libreng espasyo para sa mga update</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>%1 na lang ang natitira sa start-up partition. Kayang linisin ng “Magpalaya ng espasyo” ang mga lumang bersyon ng system.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>%1 na lang ang natitira.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Magpalaya ng espasyo</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>May ini-install ngayon</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>May isa pang pag-install na tumatakbo pa, gaya ng mga awtomatikong update sa seguridad. Subukan ulit kapag tapos na ito.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>Naputol ang isang naunang pag-install</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>Walang ibang puwedeng i-install hangga't hindi ito naaayos. Hihingin ng “Ayusin” ang password mo at gagawa muna ito ng restore point. Puwede itong tumagal nang ilang minuto.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>May software na kulang sa mga bahaging kailangan nito</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>Inilalayo muna ang isang update na binawi mo</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>Puwede itong i-install ulit dalawang linggo matapos mong bawiin, o kapag may lumabas na mas bago.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>Recovery</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>May software na pinapanatili sa bersyon nito</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>Nilalaktawan ng mga update ang %1 dahil may pumili niyon sa terminal.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>Hindi available ang mga update</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>Hindi naka-install ang update service sa computer na ito.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>Hindi maabot ang internet</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>Suriin ang internet</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Hindi nakapagsuri ng mga update ang Wild OS</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Petsa at oras</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Mga Update</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>Hindi nasuri ang bawat pinagmulan ng software</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>I-restart para matapos ang pag-update</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>Ang ilang update ay magkakabisa lang pagkatapos mag-restart.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>Puwedeng suriin at i-install ang mga update.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 update ang handa nang i-install</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>%1 update ang handa nang i-install</translation>
         </message>
     </context>
     <context>

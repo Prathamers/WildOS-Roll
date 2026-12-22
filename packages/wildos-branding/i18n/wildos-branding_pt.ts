@@ -4193,6 +4193,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>histórico da área de transferência colar copiar cole coisas que copiou antes e limpe-as</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Resolver um problema</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>resolução de problemas resolver um problema reparar ajuda não funciona sem internet sem wifi não consegue ligar offline sem som não se ouve atualizações bloqueadas falha na atualização troubleshoot</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

@@ -1,3 +1,10 @@
+wildos-system-dialogs (0.1.57) trixie; urgency=medium
+
+  * The password dialog's text for finishing an install that was cut off, in
+    every language.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 21:00:00 +0000
+
 wildos-system-dialogs (0.1.56) trixie; urgency=medium
 
   * Locking the screen starts a check for updates, and tells the lock screen

@@ -6025,6 +6025,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Vyřešit problém</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9986,6 +9993,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>Tento počítač je online. Pokud se některý web nebo aplikace nenačte, problém je nejspíš na jejich straně.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>Připojení vypadá v pořádku, ale internet se netestoval, protože aktualizace jdou přes Tor nebo proxy server.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>Režim Letadlo a přepínače</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Síťový adaptér</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>Vaše síť</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>Internet</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>Proxy</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>Typ sítě</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>Síťová služba neběží</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>Restartujte počítač, aby se znovu spustila.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>Režim Letadlo je zapnutý</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>Režim Letadlo je zapnutý, takže bezdrátová připojení jsou vypnutá.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>Síť je vypnutá</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>„Opravit“ ji znovu zapne.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>Wi-Fi je vypnutá přímo na počítači</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>Najděte na něm přepínač nebo klávesu Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi je vypnuta</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>Síťový adaptér nemá ovladač</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>Nenašel se žádný síťový adaptér</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>„Zařízení“ ukáže, co je potřeba.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>Vypněte počítač, na minutu ho odpojte ze zásuvky a znovu ho zapněte.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Zařízení</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>Vybrat síť</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>Připojeno k %1</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>„%1“ čeká na heslo</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>Vyberte síť znovu a zadejte heslo.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>Nepřipojeno k síti</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>„Opravit“ znovu naváže připojení, nebo vyberte síť sami.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>Není připojený žádný síťový kabel</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>Zapojte ho na obou koncích nebo zkuste jiný kabel.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>Jste online.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>Netestováno</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Tato síť vyžaduje přihlášení.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>Přihlaste se na zobrazené stránce a pak zkontrolujte znovu.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Otevřít přihlašovací stránku</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>Datum nebo čas je nesprávný</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>Zabezpečené weby se nenačtou, dokud nebude správný.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Datum a čas</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>Připojení VPN vypadlo</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>Kill switch zadržuje internet, dokud nebude připojeno „%1“. „Opravit“ ho znovu připojí.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>Rozšířené nastavení sítě</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>Přes VPN se nic nevrací</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>„Opravit“ znovu připojí „%1“.</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>Tato síť nemá cestu do internetu</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>Její IP adresa byla zadána ručně, bez brány.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>Restartujte směrovač. „Opravit“ se k síti znovu připojí.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>Směrovač neodpovídá</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>Něco po cestě blokuje připojení</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>Možná ho zastavuje brána firewall v této síti nebo poskytovatel internetu.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>Vybrané servery DNS neodpovídají</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>Tato síť hledá weby jen přes ně. Můžete vybrat jiné.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>Weby nelze najít podle názvu</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>Servery DNS, které hledají názvy, nic nenacházejí. „Opravit“ se k síti znovu připojí.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>Za směrovačem nic neodpovídá</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>Restartujte směrovač. Pokud jsou offline i ostatní zařízení, zeptejte se poskytovatele internetu.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Vypnuto</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>Proxy server neodpovídá</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>Prohlížeče a aplikace jdou přes %1. Opravte ho nebo ho vypněte.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>Ostatní zařízení se k tomuto počítači nedostanou</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>„%1“ se považuje za veřejnou. Internetu to nebrání.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>Brána firewall</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13509,6 +13763,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>Obrázek, hodiny, datum, počasí a oznámení, když je obrazovka zamčená</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Vyřešit problém</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>Zjistěte, proč nefunguje internet, zvuk nebo aktualizace</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15742,6 +16004,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Kdy se obrazovka zamkne a požádá o heslo</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>Internet</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>Nejde se připojit nebo se stránky nenačítají</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Zvuk</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>Není slyšet zvuk nebo hraje jinde</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Aktualizace</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>Aktualizace nejde vyhledat nebo nainstalovat</translation>
         </message>
     </context>
     <context>
@@ -20258,6 +20547,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>Bylo ho slyšet?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>Přehrát zkušební zvuk</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>Zkušební zvuk se nepodařilo přehrát.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>Přes %1</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Ano</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Ne</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>Přehrát znovu</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Přehrát</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>Zkusit toto</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20530,6 +20858,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>Reproduktory, do kterých tento výstup hraje. Receiver domácího kina nebo televize s prostorovým zvukem zvládne 5.1 nebo 7.1.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>Počítač ho přehrává. Zkontrolujte napájení, kabel a hlasitost samotných reproduktorů nebo sluchátek.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>Zvuk má vycházet z: %1. Pro jistotu přehrajte zkušební zvuk.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>Zvuk funguje</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>Zvuková služba</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>Reproduktory a sluchátka</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>Kde se zvuk přehrává</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Hlasitost</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>Aplikace, které právě hrají</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>Zvuková služba nefunguje</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>„Opravit“ ji znovu spustí. Přehrávání se na chvíli zastaví.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>Zvuková karta je nastavená tak, že nepřehrává</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>„Opravit“ přehraje zvuk přes: %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>Nebyly nalezeny žádné reproduktory ani sluchátka</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>Připojte je nebo je spárujte přes Bluetooth</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>Nenašla se žádná zvuková karta</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>„Zařízení“ ukáže, co je potřeba.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Zařízení</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>Zvuk jde do něčeho, co není připojené</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Zvuk</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1 %</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>Zvuk je ztlumený</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>Hlasitost je téměř na nule</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>„Opravit“ znovu zvýší hlasitost: %1.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>Ztlumeno: %1</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>„Opravit“ ji znovu zapne.</translation>
         </message>
     </context>
     <context>
@@ -22580,6 +23011,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS hledá příčinu, řekne, co našel, a než něco změní, zeptá se.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Kontroluje se</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>Opravování</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>Nepomohlo to</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>Nalezena pravděpodobná příčina</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>Pomohlo to</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>Nenašly se žádné problémy</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>Zkontrolovat znovu</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Zkusit znovu</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>Opravit</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>Co se zkontrolovalo</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>Nahlásit problém</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>Něco jiného</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>Pořád to nefunguje? Správná část už je vybraná a osobní údaje se odstraní.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23532,6 +24022,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>Jejich instalace by odebrala %1. Aktualizace nikdy neodebere aplikaci, kterou jste nainstalovali, proto počkají, až půjdou nainstalovat bez jejího odebrání.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>Máte vše aktuální</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pozastavit</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>Volné místo</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>Dřívější instalace</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>Pozdržené aktualizace</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>Servery aktualizací</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>Může to trvat až tři minuty.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Aktualizace jsou pozastavené</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Aktualizace se obnoví %1.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>„Opravit“ v nich teď bude pokračovat.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>Pro aktualizace není dost volného místa</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>Na spouštěcím oddílu zbývá jen %1. „Uvolnit místo“ může vymazat staré verze systému.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>Zbývá jen %1.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Uvolnit místo</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>Právě se něco instaluje</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>Stále běží jiná instalace, například automatické aktualizace zabezpečení. Zkuste to znovu, až skončí.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>Dřívější instalace byla přerušena</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>Dokud se to neopraví, nejde nainstalovat nic jiného. „Opravit“ požádá o heslo a nejdřív vytvoří bod obnovení. Může to trvat několik minut.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>Některému softwaru chybí potřebné části</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>Vrácená aktualizace se zatím neinstaluje</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>Půjde nainstalovat dva týdny po vrácení, nebo až vyjde novější.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>Obnovení</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>Některý software je držen ve své verzi</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>Aktualizace vynechávají %1, protože to někdo zvolil v terminálu.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>Aktualizace nejsou k dispozici</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>Služba aktualizací není v tomto počítači nainstalována.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>Internet není dostupný</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>Zkontrolovat internet</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS nemohl zkontrolovat aktualizace</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Datum a čas</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Aktualizace</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>Nepodařilo se zkontrolovat všechny zdroje softwaru</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Dokončete aktualizaci restartováním</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>Některé aktualizace se projeví až po restartu.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>Aktualizace jde vyhledat a nainstalovat.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 aktualizace je připravena k instalaci</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>Aktualizace připravené k instalaci: %1</translation>
         </message>
     </context>
     <context>

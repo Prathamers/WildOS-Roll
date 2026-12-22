@@ -6022,6 +6022,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Løs et problem</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9978,6 +9985,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>Denne pc er online. Hvis et websted eller en app ikke indlæses, ligger problemet nok dér.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>Forbindelsen ser rigtig ud, men internettet blev ikke testet, fordi opdateringer går gennem Tor eller en proxy.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>Flytilstand og kontakter</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Netværksadapter</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>Dit netværk</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>Internettet</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>Proxy</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>Netværkstype</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>Netværkstjenesten kører ikke</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>Genstart pc'en for at starte den igen.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>Flytilstand er slået til</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>Flytilstand er slået til, så trådløse forbindelser er slået fra.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>Netværk er slået fra</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>“Ret” slår det til igen.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>Wi-Fi er slået fra på selve computeren</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>Se efter en Wi-Fi-kontakt eller -tast på den.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi er slået fra</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>Netværkskortet har ingen driver</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>Der blev ikke fundet noget netværkskort</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>“Enheder” viser, hvad der mangler.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>Luk pc'en, tag stikket ud i et minut, og start den igen.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Enheder</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>Vælg et netværk</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>Forbundet til %1</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>“%1” venter på adgangskoden</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>Vælg netværket igen, og skriv adgangskoden.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>Ikke forbundet til et netværk</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>“Ret” opretter forbindelse igen, eller vælg selv et netværk.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>Der er ikke tilsluttet noget netværkskabel</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>Sæt det i begge ender, eller prøv et andet kabel.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>Du er online.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>Ikke testet</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Dette netværk kræver, at du logger på.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>Log på på siden, der vises, og kontrollér igen.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Åbn logonsiden</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>Datoen eller klokkeslættet er forkert</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>Sikre websteder indlæses ikke, før det er rigtigt.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Dato og klokkeslæt</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>VPN-forbindelsen er afbrudt</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>Kill switch holder internettet tilbage, indtil “%1” er forbundet. “Ret” opretter forbindelsen igen.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>Avancerede netværksindstillinger</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>Der kommer intet tilbage gennem VPN</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>“Ret” forbinder “%1” igen.</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>Dette netværk har ingen vej ud til internettet</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>IP-adressen blev skrevet i hånden, uden gateway.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>Genstart routeren. “Ret” opretter forbindelse til netværket igen.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>Din router svarer ikke</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>Noget på vejen blokerer forbindelsen</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>En firewall på dette netværk eller din internetudbyder stopper den måske.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>De DNS-servere, du har valgt, svarer ikke</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>Dette netværk bruger kun dem til at finde websteder. Du kan vælge andre.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>Websteder kan ikke findes ved navn</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>DNS-serverne, der slår navnene op, finder intet. “Ret” opretter forbindelse til netværket igen.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>Intet svarer på den anden side af routeren</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>Genstart routeren. Hvis dine andre enheder også er offline, så spørg din internetudbyder.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Fra</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>Proxyen svarer ikke</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>Browsere og apps går gennem %1. Ret den, eller slå den fra.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>Andre enheder kan ikke nå denne pc</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>“%1” behandles som offentligt. Det stopper ikke internettet.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>Firewall</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13501,6 +13755,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>Billedet, uret, datoen, vejret og meddelelser, når skærmen er låst</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Løs et problem</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>Find ud af, hvorfor internet, lyd eller opdateringer ikke virker</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15728,6 +15990,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Hvornår skærmen låses og beder om din adgangskode</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>Internet</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>Kan ikke komme online, eller sider indlæses ikke</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Lyd</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>Ingen lyd, eller den kommer ud det forkerte sted</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Opdateringer</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>Opdateringer kan ikke søges eller installeres</translation>
         </message>
     </context>
     <context>
@@ -20243,6 +20532,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>Kunne du høre den?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>Afspil en testlyd</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>Testlyden kunne ikke afspilles.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>Via %1</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Ja</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Nej</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>Afspil igen</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Afspil</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>Prøv denne</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20515,6 +20843,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>De højttalere, denne udgang afspiller til. En hjemmebiografreceiver eller et tv med surround kan klare 5.1 eller 7.1.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>Denne pc afspiller den. Tjek strøm, kabel og lydstyrke på selve højttalerne eller hovedtelefonerne.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>Lyden bør komme fra %1. Afspil en testlyd for at være sikker.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>Lyden virker</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>Lydtjeneste</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>Højttalere og hovedtelefoner</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>Hvor lyden afspilles</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Lydstyrke</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>Apps, der afspiller nu</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>Lydtjenesten virker ikke</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>“Ret” starter den igen. Det, der afspilles, stopper et øjeblik.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>Lydkortet er indstillet til ikke at afspille</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>“Ret” afspiller gennem %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>Der blev ikke fundet højttalere eller hovedtelefoner</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>Sæt nogle i, eller tilslut dem via Bluetooth</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>Der blev ikke fundet noget lydkort</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>“Enheder” viser, hvad der mangler.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Enheder</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>Lyden går til noget, der ikke er tilsluttet</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Lyd</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>Lyden er slået fra</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>Lydstyrken er næsten nul</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>“Ret” skruer op for %1 igen.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>%1 er uden lyd</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>“Ret” slår det til igen.</translation>
         </message>
     </context>
     <context>
@@ -22565,6 +22996,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS leder efter årsagen, siger hvad det fandt, og spørger, før det ændrer noget.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Kontrollerer</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>Løser problemet</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>Det løste det ikke</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>Den sandsynlige årsag er fundet</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>Det løste det</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>Ingen problemer fundet</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>Tjek igen</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Prøv igen</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>Ret</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>Hvad der blev tjekket</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>Rapportér et problem</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>Noget andet</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>Virker det stadig ikke? Den rigtige del er allerede valgt, og personlige oplysninger fjernes.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23516,6 +24006,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>Hvis de blev installeret, ville de fjerne %1. En opdatering fjerner aldrig en app, du har installeret, så de venter, til de kan installeres uden at fjerne den.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>Du er ajour</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pause</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>Ledig plads</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>Tidligere installationer</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>Tilbageholdte opdateringer</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>Opdateringsservere</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>Det kan tage op til tre minutter.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Opdateringer er sat på pause</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Opdateringer genoptages %1.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>“Ret” genoptager dem nu.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>Der er ikke plads nok til opdateringer</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>Der er kun %1 tilbage på startpartitionen. “Frigør plads” kan rydde gamle systemversioner.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>Der er kun %1 tilbage.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Frigør plads</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>Noget bliver installeret lige nu</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>En anden installation kører stadig, som de automatiske sikkerhedsopdateringer. Prøv igen, når den er færdig.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>En tidligere installation blev afbrudt</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>Intet andet kan installeres, før dette er løst. “Ret” beder om din adgangskode og laver først et gendannelsespunkt. Det kan tage nogle minutter.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>Noget software mangler dele, det har brug for</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>En opdatering, du gik tilbage fra, holdes væk</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>Den kan installeres igen to uger efter, at du gik tilbage, eller når der kommer en nyere.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>Gendannelse</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>Noget software holdes på sin version</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>Opdateringer springer %1 over, fordi nogen har valgt det i en terminal.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>Opdateringer er ikke tilgængelige</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>Opdateringstjenesten er ikke installeret på denne computer.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>Internettet kan ikke nås</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>Tjek internettet</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS kunne ikke søge efter opdateringer</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Dato og klokkeslæt</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Opdateringer</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>Ikke alle softwarekilder kunne tjekkes</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Genstart for at færdiggøre opdateringen</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>Nogle opdateringer træder først i kraft efter en genstart.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>Opdateringer kan søges og installeres.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 opdatering er klar til installation</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>%1 opdateringer er klar til installation</translation>
         </message>
     </context>
     <context>

@@ -40,7 +40,8 @@ class NetworkSettings : public QObject
     Q_PROPERTY(QVariantList savedWifi READ savedWifi NOTIFY savedWifiChanged)
     // The Wi-Fi or Ethernet connection in use, or empty: uuid, name, wifi,
     // address, prefix, gateway, manual, dns, dnsServers, dnsCustom,
-    // dnsEncrypted, privateAddress, privateKept (the private address is the
+    // dnsOnly (the network's own servers are left out), dnsEncrypted,
+    // privateAddress, privateKept (the private address is the
     // same every time, or would be once switched on), oneAddress (Wi-Fi
     // that keeps one private address), passwordWifi (Wi-Fi with a password
     // of its own, which would keep one if wifiNewAddress were off), metered, speed (kbit/s), frequency

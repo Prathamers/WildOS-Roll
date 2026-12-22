@@ -6022,6 +6022,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Решаване на проблем</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9978,6 +9985,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>Този компютър е онлайн. Ако някой сайт или приложение не се зарежда, проблемът вероятно е при тях.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>Връзката изглежда наред, но интернет не е проверен, защото актуализациите минават през Tor или прокси.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>Самолетен режим и превключватели</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Мрежов адаптер</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>Вашата мрежа</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>Интернет</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>Прокси</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>Тип мрежа</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>Мрежовата услуга не работи</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>Рестартирайте компютъра, за да се стартира отново.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>Самолетният режим е включен</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>Самолетният режим е включен, така че безжичните връзки са изключени.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>Мрежата е изключена</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>„Поправяне“ я включва отново.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>Wi-Fi е изключен на самия компютър</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>Потърсете на него превключвател или клавиш за Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi е изключен</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>Мрежовият адаптер няма драйвер</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>Не е намерен мрежов адаптер</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>„Устройства“ показва какво е нужно.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>Изключете компютъра, извадете го от контакта за минута и го включете отново.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Устройства</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>Избор на мрежа</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>Свързан с %1</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>„%1“ чака паролата си</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>Изберете мрежата отново и въведете паролата.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>Няма връзка с мрежа</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>„Поправяне“ свързва отново, или изберете мрежа сами.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>Не е включен мрежов кабел</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>Включете го в двата края или опитайте с друг кабел.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>Вие сте онлайн.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>Не е проверено</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Тази мрежа изисква да влезете.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>Влезте в показаната страница и проверете отново.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Отваряне на страницата за влизане</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>Датата или часът са грешни</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>Защитените сайтове няма да се заредят, докато не са верни.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Дата и час</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>VPN връзката прекъсна</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>Kill switch задържа интернет, докато „%1“ се свърже. „Поправяне“ свързва отново.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>Разширени мрежови настройки</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>Нищо не се връща през VPN</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>„Поправяне“ свързва „%1“ отново.</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>Тази мрежа няма изход към интернет</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>IP адресът ѝ е въведен ръчно, без шлюз.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>Рестартирайте рутера. „Поправяне“ свързва отново с мрежата.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>Рутерът не отговаря</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>Нещо по пътя блокира връзката</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>Може да я спира защитна стена в тази мрежа или интернет доставчикът ви.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>Избраните от вас DNS сървъри не отговарят</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>Тази мрежа намира сайтовете само чрез тях. Можете да изберете други.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>Сайтовете не се намират по име</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>DNS сървърите, които търсят имената, не намират нищо. „Поправяне“ свързва отново с мрежата.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>Нищо отвъд рутера не отговаря</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>Рестартирайте рутера. Ако и другите ви устройства са офлайн, попитайте интернет доставчика си.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Изкл.</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>Проксито не отговаря</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>Браузърите и приложенията минават през %1. Поправете го или го изключете.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>Други устройства нямат достъп до този компютър</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>„%1“ се смята за публична. Това не спира интернет.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>Защитна стена</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13501,6 +13755,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>Картината, часовникът, датата, времето и известията, когато екранът е заключен</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Решаване на проблем</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>Разберете защо интернет, звукът или актуализациите не работят</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15728,6 +15990,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Кога екранът се заключва и иска паролата ви</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>Интернет</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>Няма връзка или страниците не се зареждат</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Звук</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>Няма звук или се чува на грешното място</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Актуализации</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>Актуализациите не се проверяват или не се инсталират</translation>
         </message>
     </context>
     <context>
@@ -20243,6 +20532,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>Чухте ли го?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>Пускане на пробен звук</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>Пробният звук не можа да се пусне.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>През %1</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Да</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Не</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>Пускане отново</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Възпроизвеждане</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>Опитайте това</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20515,6 +20843,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>Високоговорителите, към които възпроизвежда този изход. Приемник за домашно кино или телевизор със съраунд поддържат 5.1 или 7.1.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>Компютърът го възпроизвежда. Проверете захранването, кабела и силата на самите тонколони или слушалки.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>Звукът трябва да идва от: %1. За по-сигурно пуснете пробен звук.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>Звукът работи</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>Звукова услуга</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>Тонколони и слушалки</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>Къде се възпроизвежда звукът</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Сила на звука</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>Приложения, които свирят сега</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>Звуковата услуга не работи</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>„Поправяне“ я стартира отново. Възпроизвеждането спира за момент.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>Звуковата карта е настроена да не възпроизвежда</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>„Поправяне“ пуска звука през: %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>Не са намерени високоговорители или слушалки</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>Включете такива или ги свържете чрез Bluetooth</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>Не е намерена звукова карта</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>„Устройства“ показва какво е нужно.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Устройства</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>Звукът отива към нещо, което не е включено</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Звук</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>Звукът е заглушен</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>Силата на звука е почти нула</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>„Поправяне“ усилва отново: %1.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>Заглушено: %1</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>„Поправяне“ я включва отново.</translation>
         </message>
     </context>
     <context>
@@ -22565,6 +22996,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS търси причината, казва какво е намерил и пита, преди да промени нещо.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Проверка</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>Поправя се</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>Това не помогна</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>Намерена е вероятната причина</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>Това помогна</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>Няма намерени проблеми</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>Нова проверка</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Опитайте отново</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>Поправяне</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>Какво беше проверено</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>Съобщаване за проблем</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>Нещо друго</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>Още не работи? Правилната част вече е избрана, а личните данни се премахват.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23516,6 +24006,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>Инсталирането им би премахнало %1. Актуализация никога не премахва приложение, което сте инсталирали, затова те изчакват, докато могат да се инсталират, без да го премахват.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>Актуализирани сте</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Пауза</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>Свободно място</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>Предишни инсталации</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>Задържани актуализации</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>Сървъри за актуализации</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>Това може да отнеме до три минути.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Актуализациите са на пауза</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Актуализациите ще продължат на %1.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>„Поправяне“ ги възобновява сега.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>Няма достатъчно свободно място за актуализации</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>На дяла за стартиране остават само %1. „Освобождаване на място“ може да изчисти старите версии на системата.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>Остават само %1.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Освобождаване на място</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>В момента се инсталира нещо</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>Все още върви друго инсталиране, например автоматичните актуализации за сигурност. Опитайте отново, когато приключи.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>Предишна инсталация беше прекъсната</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>Нищо друго не може да се инсталира, докато това не се поправи. „Поправяне“ пита за паролата ви и първо създава точка за възстановяване. Може да отнеме няколко минути.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>На някои програми им липсват нужни части</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>Отменена от вас актуализация се държи настрана</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>Може да се инсталира отново две седмици след отмяната или когато излезе по-нова.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>Възстановяване</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>Някои програми са задържани на версията си</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>Актуализациите пропускат %1, защото някой е избрал това в терминал.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>Актуализациите не са налични</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>Услугата за актуализации не е инсталирана на този компютър.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>Няма достъп до интернет</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>Проверка на интернет</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS не можа да провери за актуализации</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Дата и час</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Актуализации</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>Не всички източници на софтуер можаха да бъдат проверени</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Рестартирайте, за да завършите актуализирането</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>Някои актуализации влизат в сила само след рестартиране.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>Актуализациите могат да се проверяват и инсталират.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 актуализация е готова за инсталиране</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>%1 актуализации са готови за инсталиране</translation>
         </message>
     </context>
     <context>

@@ -6019,6 +6019,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>問題を解決</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9970,6 +9977,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>この PC はオンラインです。特定の Web サイトやアプリだけが読み込めない場合は、相手側の問題と考えられます。</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>接続は正しいようですが、更新が Tor またはプロキシを経由するため、インターネットはテストされていません。</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>機内モードとスイッチ</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>ネットワーク アダプター</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>ネットワーク</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>インターネット</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>プロキシ</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>ネットワークの種類</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>ネットワーク サービスが実行されていません</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>PC を再起動すると、もう一度開始されます。</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>機内モードはオンです</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>機内モードがオンのため、ワイヤレス接続はオフです。</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>ネットワークがオフになっています</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>「修正」を押すと、オンに戻ります。</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>Wi-Fi がコンピューター本体でオフになっています</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>本体の Wi-Fi スイッチまたはキーを探してください。</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi はオフです</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>ネットワーク アダプターにドライバーがありません</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>ネットワーク アダプターが見つかりません</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>「デバイス」で必要なものを確認できます。</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>PC をシャットダウンし、電源ケーブルを 1 分間抜いてから、もう一度起動してください。</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>デバイス</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>ネットワークを選択</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>%1 に接続しました</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>「%1」がパスワードを待っています</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>ネットワークをもう一度選択し、パスワードを入力してください。</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>ネットワークに接続されていません</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>「修正」を押すと再接続します。自分でネットワークを選ぶこともできます。</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>ネットワーク ケーブルが接続されていません</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>両端を差し込むか、別のケーブルを試してください。</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>オンラインです。</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>未テスト</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>このネットワークではサインインが必要です。</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>表示されるページでサインインしてから、もう一度確認してください。</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>サインイン ページを開く</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>日付または時刻が正しくありません</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>正しくなるまで、安全な Web サイトは読み込まれません。</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>日付と時刻</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>VPN が切断されました</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>「%1」が接続されるまで、キル スイッチがインターネットを止めています。「修正」を押すと再接続します。</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>ネットワークの詳細設定</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>VPN から何も返ってきません</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>「修正」を押すと「%1」に再接続します。</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>このネットワークにはインターネットへの出口がありません</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>IP アドレスがゲートウェイなしで手動入力されています。</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>ルーターを再起動してください。「修正」を押すとネットワークに再接続します。</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>ルーターが応答しません</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>途中で接続がブロックされています</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>このネットワークのファイアウォールかインターネット プロバイダーが止めている可能性があります。</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>選択した DNS サーバーが応答しません</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>このネットワークはそのサーバーだけを使って Web サイトを探します。別のサーバーを選択できます。</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>Web サイトを名前で見つけられません</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>名前を調べる DNS サーバーで何も見つかりません。「修正」を押すとネットワークに再接続します。</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>ルーターの先から応答がありません</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>ルーターを再起動してください。他のデバイスもオフラインの場合は、インターネット プロバイダーに問い合わせてください。</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>オフ</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>プロキシが応答しません</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>ブラウザーとアプリは %1 を経由します。修正するか、オフにしてください。</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>他のデバイスからこの PC に接続できません</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>「%1」はパブリックとして扱われています。インターネットは問題なく使えます。</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>ファイアウォール</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13493,6 +13747,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>画面がロックされているときの画像、時計、日付、天気、通知</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>問題を解決</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>インターネット、サウンド、更新が動作しない理由を調べます</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15714,6 +15976,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>画面がロックされてパスワードを求めるタイミング</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>インターネット</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>オンラインにならない、またはページが読み込まれない</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>サウンド</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>音が出ない、または別の場所から出る</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>更新プログラム</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>更新の確認またはインストールができない</translation>
         </message>
     </context>
     <context>
@@ -20228,6 +20517,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>聞こえましたか?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>テスト音を再生</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>テスト音を再生できませんでした。</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>%1 経由</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>はい</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>いいえ</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>もう一度再生</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>再生</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>これを試す</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20500,6 +20828,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>この出力で音を再生するスピーカーです。ホーム シアター レシーバーやサラウンド対応のテレビでは 5.1 または 7.1 を使用できます。</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>この PC は再生しています。スピーカーやヘッドホン本体の電源、ケーブル、音量を確認してください。</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>音は%1から出るはずです。テスト音を再生して確かめてください。</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>サウンドは動作しています</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>サウンド サービス</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>スピーカーとヘッドホン</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>音の再生先</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>音量</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>再生中のアプリ</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>サウンド サービスが動作していません</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>「修正」を押すと、もう一度開始します。再生中の音は少しの間止まります。</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>サウンド カードが再生しない設定になっています</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>「修正」を押すと、%1で再生します。</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>スピーカーまたはヘッドホンが見つかりません</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>接続するか、Bluetooth で接続してください</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>サウンド カードが見つかりません</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>「デバイス」で必要なものを確認できます。</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>デバイス</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>接続されていない機器に音が送られています</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>サウンド</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>サウンドがミュートされています</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>音量がほぼゼロです</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>「修正」を押すと、%1の音量を上げます。</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>%1がミュートされています</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>「修正」を押すと、オンに戻ります。</translation>
         </message>
     </context>
     <context>
@@ -22550,6 +22981,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS は原因を探し、見つけたことを伝え、何かを変更する前に確認します。</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>確認中</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>修正しています</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>解決しませんでした</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>考えられる原因が見つかりました</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>解決しました</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>問題は見つかりませんでした</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>再確認</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>再試行</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>修正</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>確認した内容</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>問題の報告</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>その他</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>まだ動作しませんか? 該当する部分は選択済みで、個人情報は削除されます。</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23500,6 +23990,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>これらをインストールすると %1 が削除されます。更新によってインストールしたアプリが削除されることはないため、削除せずにインストールできるようになるまで待機します。</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>最新の状態です</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>一時停止</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>空き領域</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>以前のインストール</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>保留中の更新</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>更新サーバー</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>最大 3 分かかることがあります。</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>更新は一時停止中です</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>更新は %1 に再開されます。</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>「修正」を押すと、今すぐ再開します。</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>更新に必要な空き領域が足りません</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>スタートアップ パーティションの残りは %1 だけです。「空き領域を確保」で古いシステム バージョンを削除できます。</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>残りは %1 だけです。</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>空き領域を確保</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>現在、何かをインストールしています</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>自動セキュリティ更新プログラムなど、別のインストールがまだ実行中です。完了してからもう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>以前のインストールが中断されました</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>これを修正するまで、他に何もインストールできません。「修正」を押すと、パスワードを確認し、最初に復元ポイントを作成します。数分かかることがあります。</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>必要な部品が足りないソフトウェアがあります</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>元に戻した更新が保留されています</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>元に戻してから 2 週間後、または新しい更新が出たときに、もう一度インストールできます。</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>回復</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>バージョンが固定されているソフトウェアがあります</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>ターミナルでそう設定されたため、更新は %1 をスキップします。</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>更新プログラムは利用できません</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>この PC には更新サービスがインストールされていません。</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>インターネットに接続できません</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>インターネットを確認</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS で更新プログラムを確認できませんでした</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>日付と時刻</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>更新プログラム</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>一部のソフトウェア ソースは確認できませんでした</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>更新を完了するために再起動</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>一部の更新プログラムは、再起動後に有効になります。</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>更新の確認とインストールができます。</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 件の更新プログラムをインストールできます</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>%1 件の更新プログラムをインストールできます</translation>
         </message>
     </context>
     <context>

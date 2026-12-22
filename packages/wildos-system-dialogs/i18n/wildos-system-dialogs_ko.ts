@@ -1014,6 +1014,10 @@
             <source>Remove Windows mode? Windows and the programs in it are deleted.</source>
             <translation>Windows 모드를 제거하시겠습니까? Windows와 그 안의 프로그램이 삭제됩니다.</translation>
         </message>
+        <message>
+            <source>Finish an install that was cut off?</source>
+            <translation>중단된 설치를 완료할까요?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

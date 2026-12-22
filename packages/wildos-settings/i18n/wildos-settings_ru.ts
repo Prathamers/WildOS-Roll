@@ -6025,6 +6025,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Устранить проблему</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9986,6 +9993,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>Этот компьютер в сети. Если сайт или приложение не загружается, причина, скорее всего, на их стороне.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>Подключение выглядит исправным, но интернет не проверялся, потому что обновления идут через Tor или прокси.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>Режим «в самолёте» и переключатели</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Сетевой адаптер</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>Ваша сеть</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>Интернет</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>Прокси-сервер</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>Тип сети</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>Сетевая служба не запущена</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>Перезагрузите компьютер, чтобы запустить её снова.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>Режим «в самолёте» включён</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>Включён режим «в самолёте», поэтому беспроводные подключения выключены.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>Сеть выключена</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>«Исправить» снова включит.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>Wi-Fi выключен на самом компьютере</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>Найдите на нём переключатель или клавишу Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi отключён</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>У сетевого адаптера нет драйвера</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>Сетевой адаптер не найден</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>Раздел «Устройства» покажет, что нужно.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>Выключите компьютер, отсоедините его от розетки на минуту и включите снова.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Устройства</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>Выбрать сеть</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>Подключено к %1</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>«%1» ожидает пароль</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>Выберите сеть ещё раз и введите пароль.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>Нет подключения к сети</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>«Исправить» подключит снова. Можно и выбрать сеть самостоятельно.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>Сетевой кабель не подключён</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>Подключите его с обоих концов или попробуйте другой кабель.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>Вы в сети.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>Не проверялось</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Для этой сети нужно выполнить вход.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>Войдите на открывшейся странице и проверьте ещё раз.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Открыть страницу входа</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>Неверная дата или время</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>Защищённые сайты не загрузятся, пока это не исправлено.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Дата и время</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>Соединение VPN прервано</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>Аварийный выключатель удерживает интернет, пока не подключится «%1». «Исправить» подключит снова.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>Дополнительные параметры сети</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>Через VPN ничего не возвращается</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>«Исправить» снова подключит «%1».</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>У этой сети нет выхода в интернет</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>Её IP-адрес введён вручную, без шлюза.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>Перезагрузите маршрутизатор. «Исправить» снова подключит к сети.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>Маршрутизатор не отвечает</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>Что-то на пути блокирует соединение</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>Возможно, его останавливает брандмауэр в этой сети или ваш интернет-провайдер.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>Выбранные DNS-серверы не отвечают</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>Эта сеть находит сайты только через них. Можно выбрать другие.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>Сайты не находятся по имени</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>DNS-серверы, которые ищут имена, ничего не находят. «Исправить» снова подключит к сети.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>За маршрутизатором ничего не отвечает</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>Перезагрузите маршрутизатор. Если и другие устройства не в сети, обратитесь к интернет-провайдеру.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Откл.</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>Прокси-сервер не отвечает</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>Браузеры и приложения работают через %1. Исправьте его или отключите.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>Другие устройства не могут подключиться к этому компьютеру</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>Сеть «%1» считается общедоступной. Интернету это не мешает.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>Брандмауэр</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13509,6 +13763,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>Изображение, часы, дата, погода и уведомления, когда экран заблокирован</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Устранить проблему</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>Узнайте, почему не работает интернет, звук или обновления</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15742,6 +16004,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Когда экран блокируется и запрашивает пароль</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>Интернет</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>Нет подключения или страницы не загружаются</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Звук</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>Нет звука или он идёт не туда</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Обновления</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>Обновления не проверяются или не устанавливаются</translation>
         </message>
     </context>
     <context>
@@ -20258,6 +20547,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>Вы его слышали?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>Воспроизвести проверочный звук</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>Не удалось воспроизвести проверочный звук.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>Через %1</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Да</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Нет</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>Воспроизвести снова</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Воспроизвести</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>Попробовать это</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20530,6 +20858,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>Динамики, на которые выводится звук с этого выхода. Ресивер домашнего кинотеатра или телевизор с объёмным звуком поддерживают 5.1 или 7.1.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>Компьютер его воспроизводит. Проверьте питание, кабель и громкость самих колонок или наушников.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>Звук должен идти через: %1. Чтобы убедиться, воспроизведите проверочный звук.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>Звук работает</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>Служба звука</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>Колонки и наушники</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>Куда выводится звук</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Громкость</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>Приложения, которые сейчас играют</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>Служба звука не работает</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>«Исправить» запустит её снова. Воспроизведение ненадолго прервётся.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>Звуковая карта настроена так, что не воспроизводит звук</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>«Исправить» выведет звук через: %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>Динамики и наушники не найдены</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>Подключите их или соедините по Bluetooth</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>Звуковая карта не найдена</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>Раздел «Устройства» покажет, что нужно.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Устройства</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>Звук идёт на то, что не подключено</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Звук</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>Звук отключён</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>Громкость почти на нуле</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>«Исправить» снова прибавит громкость: %1.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>Без звука: %1</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>«Исправить» снова включит.</translation>
         </message>
     </context>
     <context>
@@ -22580,6 +23011,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS ищет причину, сообщает, что нашла, и спрашивает, прежде чем что-то изменить.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Проверка</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>Исправление</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>Это не помогло</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>Найдена вероятная причина</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>Это помогло</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>Проблем не найдено</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>Проверить снова</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Повторить</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>Исправить</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>Что было проверено</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>Сообщить о проблеме</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>Что-то другое</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>Всё ещё не работает? Нужный раздел уже выбран, а личные данные удаляются.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23532,6 +24022,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>Их установка удалила бы %1. Обновление никогда не удаляет установленные вами приложения, поэтому они ждут, пока их можно будет установить, ничего не удаляя.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>У вас всё актуально</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Приостановить</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>Свободное место</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>Предыдущие установки</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>Отложенные обновления</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>Серверы обновлений</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>Это может занять до трёх минут.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Обновления приостановлены</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Обновления возобновятся %1.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>«Исправить» возобновит их сейчас.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>Недостаточно свободного места для обновлений</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>На загрузочном разделе осталось только %1. «Освободить место» поможет удалить старые версии системы.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>Осталось только %1.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Освободить место</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>Сейчас что-то устанавливается</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>Всё ещё выполняется другая установка, например автоматические обновления безопасности. Повторите попытку после её завершения.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>Предыдущая установка была прервана</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>Пока это не исправлено, ничего другого установить нельзя. «Исправить» запросит пароль и сначала создаст точку восстановления. Это может занять несколько минут.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>Некоторым программам не хватает нужных частей</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>Отменённое вами обновление придерживается</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>Его можно будет установить через две недели после отмены или когда выйдет более новое.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>Восстановление</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>Некоторые программы закреплены на своей версии</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>Обновления пропускают %1, потому что кто-то выбрал это в терминале.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>Обновления недоступны</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>Служба обновления не установлена на этом компьютере.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>Интернет недоступен</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>Проверить интернет</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS не удалось проверить наличие обновлений</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Дата и время</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Обновления</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>Не удалось проверить все источники программ</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Перезагрузите компьютер, чтобы завершить обновление</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>Некоторые обновления вступают в силу только после перезагрузки.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>Обновления можно проверять и устанавливать.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>Готово к установке 1 обновление</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>Обновлений, готовых к установке: %1</translation>
         </message>
     </context>
     <context>

@@ -6025,6 +6025,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Усунути проблему</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9986,6 +9993,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>Цей комп'ютер у мережі. Якщо сайт або програма не завантажується, причина, найімовірніше, на їхньому боці.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>З'єднання має справний вигляд, але інтернет не перевірявся, бо оновлення йдуть через Tor або проксі.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>Режим польоту та перемикачі</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Мережевий адаптер</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>Ваша мережа</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>Інтернет</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>Проксі</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>Тип мережі</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>Мережева служба не запущена</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>Перезавантажте комп'ютер, щоб запустити її знову.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>Режим польоту ввімкнено</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>Режим польоту ввімкнено, тому бездротові з'єднання вимкнено.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>Мережу вимкнено</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>«Виправити» знову ввімкне.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>Wi-Fi вимкнено на самому комп'ютері</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>Знайдіть на ньому перемикач або клавішу Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi вимкнено</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>Мережевий адаптер не має драйвера</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>Мережевий адаптер не знайдено</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>Розділ «Пристрої» покаже, що потрібно.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>Вимкніть комп'ютер, від'єднайте його від розетки на хвилину й увімкніть знову.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Пристрої</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>Вибрати мережу</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>Підключено до %1</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>«%1» очікує на пароль</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>Виберіть мережу ще раз і введіть пароль.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>Не підключено до мережі</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>«Виправити» під'єднає знову. Можна й вибрати мережу самостійно.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>Мережевий кабель не під'єднано</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>Під'єднайте його з обох кінців або спробуйте інший кабель.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>Ви в мережі.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>Не перевірено</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Ця мережа вимагає входу.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>Увійдіть на сторінці, що відкриється, і перевірте ще раз.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Відкрити сторінку входу</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>Неправильна дата або час</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>Захищені сайти не завантажаться, доки це не виправлено.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Дата й час</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>З'єднання VPN перервано</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>Аварійний вимикач утримує інтернет, доки не під'єднається «%1». «Виправити» під'єднає знову.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>Розширені параметри мережі</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>Через VPN нічого не повертається</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>«Виправити» знову під'єднає «%1».</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>Ця мережа не має виходу в інтернет</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>Її IP-адресу введено вручну, без шлюзу.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>Перезавантажте маршрутизатор. «Виправити» знову під'єднає до мережі.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>Маршрутизатор не відповідає</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>Щось на шляху блокує з'єднання</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>Можливо, його зупиняє брандмауер у цій мережі або ваш інтернет-провайдер.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>Вибрані DNS-сервери не відповідають</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>Ця мережа знаходить сайти лише через них. Можна вибрати інші.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>Сайти не знаходяться за назвою</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>DNS-сервери, що шукають назви, нічого не знаходять. «Виправити» знову під'єднає до мережі.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>За маршрутизатором нічого не відповідає</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>Перезавантажте маршрутизатор. Якщо й інші пристрої не в мережі, зверніться до інтернет-провайдера.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Вимк.</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>Проксі-сервер не відповідає</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>Браузери та програми працюють через %1. Виправте його або вимкніть.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>Інші пристрої не можуть під'єднатися до цього комп'ютера</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>Мережа «%1» вважається загальнодоступною. Інтернету це не заважає.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>Брандмауер</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13509,6 +13763,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>Зображення, годинник, дата, погода й сповіщення, коли екран заблоковано</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Усунути проблему</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>Дізнайтеся, чому не працює інтернет, звук або оновлення</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15742,6 +16004,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Коли екран блокується й запитує пароль</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>Інтернет</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>Немає з'єднання або сторінки не завантажуються</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Звук</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>Немає звуку або він лунає не там</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Оновлення</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>Оновлення не перевіряються або не встановлюються</translation>
         </message>
     </context>
     <context>
@@ -20258,6 +20547,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>Ви його чули?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>Відтворити перевірний звук</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>Не вдалося відтворити перевірний звук.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>Через %1</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Так</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Ні</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>Відтворити знову</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Відтворити</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>Спробувати це</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20530,6 +20858,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>Динаміки, на які виводиться звук із цього виходу. Ресивер домашнього кінотеатру або телевізор з об'ємним звуком підтримують 5.1 або 7.1.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>Комп'ютер його відтворює. Перевірте живлення, кабель і гучність самих колонок або навушників.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>Звук має лунати через: %1. Щоб переконатися, відтворіть перевірний звук.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>Звук працює</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>Служба звуку</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>Колонки та навушники</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>Куди виводиться звук</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Гучність</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>Програми, що зараз грають</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>Служба звуку не працює</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>«Виправити» запустить її знову. Відтворення ненадовго перерветься.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>Звукову карту налаштовано так, що вона не відтворює</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>«Виправити» виведе звук через: %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>Динаміків або навушників не знайдено</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>Підключіть їх або з'єднайте через Bluetooth</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>Звукову карту не знайдено</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>Розділ «Пристрої» покаже, що потрібно.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Пристрої</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>Звук іде на те, що не під'єднано</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Звук</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>Звук вимкнено</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>Гучність майже на нулі</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>«Виправити» знову збільшить гучність: %1.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>Без звуку: %1</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>«Виправити» знову ввімкне.</translation>
         </message>
     </context>
     <context>
@@ -22580,6 +23011,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS шукає причину, повідомляє, що знайшла, і питає, перш ніж щось змінити.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Перевірка</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>Виправлення</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>Це не допомогло</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>Знайдено ймовірну причину</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>Це допомогло</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>Проблем не знайдено</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>Перевірити знову</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Повторити</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>Виправити</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>Що було перевірено</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>Повідомити про проблему</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>Щось інше</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>Досі не працює? Потрібний розділ уже вибрано, а особисті дані вилучаються.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23532,6 +24022,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>Їх встановлення видалило б %1. Оновлення ніколи не видаляє встановлені вами програми, тому вони чекають, доки їх можна буде встановити, нічого не видаляючи.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>Усе оновлено</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Призупинити</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>Вільне місце</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>Попередні встановлення</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>Відкладені оновлення</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>Сервери оновлень</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>Це може тривати до трьох хвилин.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Оновлення призупинено</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Оновлення відновляться %1.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>«Виправити» відновить їх зараз.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>Недостатньо вільного місця для оновлень</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>На завантажувальному розділі лишилося тільки %1. «Звільнити місце» допоможе видалити старі версії системи.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>Лишилося тільки %1.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Звільнити місце</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>Зараз щось встановлюється</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>Ще триває інше встановлення, наприклад автоматичних оновлень безпеки. Повторіть спробу, коли воно завершиться.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>Попереднє встановлення було перервано</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>Доки це не виправлено, нічого іншого встановити не можна. «Виправити» запитає пароль і спершу створить точку відновлення. Це може тривати кілька хвилин.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>Деяким програмам бракує потрібних частин</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>Скасоване вами оновлення притримується</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>Його можна буде встановити через два тижні після скасування або коли вийде новіше.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>Відновлення</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>Деякі програми закріплено на їхній версії</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>Оновлення пропускають %1, бо хтось вибрав це в терміналі.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>Оновлення недоступні</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>Службу оновлення не встановлено на цьому комп'ютері.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>Інтернет недоступний</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>Перевірити інтернет</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS не вдалося перевірити оновлення</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Дата й час</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Оновлення</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>Не вдалося перевірити всі джерела програмного забезпечення</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Перезавантажте, щоб завершити оновлення</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>Деякі оновлення набувають чинності лише після перезавантаження.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>Оновлення можна перевіряти й встановлювати.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 оновлення готове до встановлення</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>Оновлень, готових до встановлення: %1</translation>
         </message>
     </context>
     <context>

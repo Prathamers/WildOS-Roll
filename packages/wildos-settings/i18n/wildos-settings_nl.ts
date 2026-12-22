@@ -6022,6 +6022,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Een probleem oplossen</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9978,6 +9985,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>Deze pc is online. Als één website of app niet laadt, ligt het probleem waarschijnlijk daar.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>De verbinding lijkt in orde, maar internet is niet getest omdat updates via Tor of een proxy gaan.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>Vliegtuigmodus en schakelaars</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Netwerkadapter</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>Je netwerk</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>Internet</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>Proxy</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>Netwerktype</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>De netwerkservice is niet actief</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>Start de pc opnieuw op om die weer te starten.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>Vliegtuigmodus staat aan</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>Vliegtuigmodus is ingeschakeld, dus draadloze verbindingen zijn uitgeschakeld.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>Netwerken is uitgeschakeld</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>"Oplossen" zet het weer aan.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>Wifi is op de computer zelf uitgeschakeld</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>Zoek op de computer naar een wifi-schakelaar of -toets.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi staat uit</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>De netwerkadapter heeft geen stuurprogramma</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>Geen netwerkadapter gevonden</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>"Apparaten" laat zien wat er nodig is.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>Zet de pc uit, haal de stekker er een minuut uit en start hem weer.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Apparaten</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>Netwerk kiezen</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>Verbonden met %1</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>"%1" wacht op het wachtwoord</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>Kies het netwerk opnieuw en typ het wachtwoord.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>Niet verbonden met een netwerk</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>"Oplossen" maakt opnieuw verbinding, of kies zelf een netwerk.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>Er is geen netwerkkabel aangesloten</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>Sluit hem aan beide kanten aan of probeer een andere kabel.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>Je bent online.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>Niet getest</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Je moet je aanmelden bij dit netwerk.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>Meld je aan op de pagina die verschijnt en controleer dan opnieuw.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Aanmeldpagina openen</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>De datum of tijd klopt niet</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>Beveiligde websites laden pas als die klopt.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Datum en tijd</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>De VPN is weggevallen</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>De kill switch houdt internet tegen tot "%1" verbonden is. "Oplossen" maakt opnieuw verbinding.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>Geavanceerde netwerkinstellingen</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>Er komt niets terug via de VPN</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>"Oplossen" verbindt "%1" opnieuw.</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>Dit netwerk heeft geen uitgang naar internet</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>Het IP-adres is met de hand ingevuld, zonder gateway.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>Start de router opnieuw op. "Oplossen" maakt opnieuw verbinding met het netwerk.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>Je router antwoordt niet</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>Iets onderweg blokkeert de verbinding</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>Misschien houdt een firewall op dit netwerk of je internetprovider die tegen.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>De DNS-servers die je hebt gekozen antwoorden niet</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>Dit netwerk gebruikt alleen die om websites te vinden. Je kunt andere kiezen.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>Websites worden niet op naam gevonden</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>De DNS-servers die hun namen opzoeken vinden niets. "Oplossen" maakt opnieuw verbinding met het netwerk.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>Voorbij je router antwoordt niets</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>Start de router opnieuw op. Als je andere apparaten ook offline zijn, vraag het je internetprovider.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Uit</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>De proxy antwoordt niet</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>Browsers en apps gaan via %1. Verbeter hem of zet hem uit.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>Andere apparaten kunnen deze pc niet bereiken</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>"%1" wordt als openbaar behandeld. Internet werkt gewoon.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>Firewall</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13501,6 +13755,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>De afbeelding, klok, datum, het weer en meldingen als het scherm is vergrendeld</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Een probleem oplossen</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>Ontdek waarom internet, geluid of updates niet werken</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15728,6 +15990,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Wanneer het scherm vergrendelt en om je wachtwoord vraagt</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>Internet</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>Niet online, of pagina's laden niet</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Geluid</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>Geen geluid, of het komt op de verkeerde plek uit</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Updates</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>Updates zoeken of installeren lukt niet</translation>
         </message>
     </context>
     <context>
@@ -20243,6 +20532,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>Heb je het gehoord?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>Testgeluid afspelen</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>Het testgeluid kon niet worden afgespeeld.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>Via %1</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Ja</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Nee</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>Opnieuw afspelen</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Afspelen</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>Deze proberen</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20515,6 +20843,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>De luidsprekers waarop deze uitvoer afspeelt. Een thuisbioscoopreceiver of een tv met surround kan 5.1 of 7.1 aan.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>Deze pc speelt het af. Controleer de stroom, de kabel en het volume van de luidsprekers of koptelefoon zelf.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>Geluid zou uit %1 moeten komen. Speel een testgeluid af om het zeker te weten.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>Geluid werkt</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>Geluidsservice</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>Luidsprekers en koptelefoons</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>Waar geluid wordt afgespeeld</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Volume</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>Apps die nu afspelen</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>De geluidsservice werkt niet</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>"Oplossen" start die opnieuw. Wat nu speelt, stopt even.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>De geluidskaart is ingesteld om niet af te spelen</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>"Oplossen" speelt het af via %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>Geen luidsprekers of hoofdtelefoons gevonden</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>Sluit ze aan of verbind ze via Bluetooth</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>Geen geluidskaart gevonden</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>"Apparaten" laat zien wat er nodig is.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Apparaten</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>Geluid gaat naar iets dat niet is aangesloten</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Geluid</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>Geluid is gedempt</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>Het volume staat bijna op nul</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>"Oplossen" zet %1 weer harder.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>%1 is gedempt</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>"Oplossen" zet het weer aan.</translation>
         </message>
     </context>
     <context>
@@ -22565,6 +22996,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS zoekt de oorzaak, vertelt wat het heeft gevonden en vraagt het voordat er iets verandert.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Controleren</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>Bezig met oplossen</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>Dat heeft het niet opgelost</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>Waarschijnlijke oorzaak gevonden</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>Dat heeft het opgelost</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>Geen problemen gevonden</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>Opnieuw controleren</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Opnieuw proberen</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>Oplossen</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>Wat is gecontroleerd</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>Een probleem melden</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>Iets anders</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>Werkt het nog niet? Het juiste onderdeel is al gekozen en persoonlijke gegevens worden verwijderd.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23516,6 +24006,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>Als ze worden geïnstalleerd, wordt %1 verwijderd. Een update haalt nooit een app weg die jij hebt geïnstalleerd, dus wachten ze tot ze kunnen worden geïnstalleerd zonder die te verwijderen.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>Je bent up-to-date</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Onderbreken</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>Vrije ruimte</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>Eerdere installaties</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>Tegengehouden updates</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>Updateservers</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>Dit kan tot drie minuten duren.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Updates zijn gepauzeerd</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Updates gaan verder op %1.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>"Oplossen" hervat ze nu.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>Er is niet genoeg vrije ruimte voor updates</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>Er is nog maar %1 over op de opstartpartitie. "Ruimte vrijmaken" kan oude systeemversies wissen.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>Er is nog maar %1 over.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Ruimte vrijmaken</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>Er wordt nu iets geïnstalleerd</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>Er wordt nog een andere installatie uitgevoerd, zoals de automatische beveiligingsupdates. Probeer het opnieuw wanneer die klaar is.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>Een eerdere installatie is afgebroken</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>Er kan niets anders worden geïnstalleerd tot dit is opgelost. "Oplossen" vraagt om je wachtwoord en maakt eerst een herstelpunt. Dit kan een paar minuten duren.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>Sommige software mist onderdelen die nodig zijn</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>Een update die je hebt teruggedraaid wordt weggehouden</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>Die kan twee weken na het terugdraaien weer worden geïnstalleerd, of zodra er een nieuwere is.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>Herstel</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>Sommige software wordt op de huidige versie gehouden</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>Updates slaan %1 over, omdat iemand dat in een terminal heeft gekozen.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>Updates zijn niet beschikbaar</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>De updateservice is niet geïnstalleerd op deze computer.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>Internet is niet bereikbaar</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>Internet controleren</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS kon niet controleren op updates</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Datum en tijd</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Updates</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>Niet alle softwarebronnen konden worden gecontroleerd</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Start opnieuw op om het bijwerken te voltooien</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>Sommige updates worden pas actief na een herstart.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>Updates kunnen worden gezocht en geïnstalleerd.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 update staat klaar om te installeren</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>%1 updates staan klaar om te installeren</translation>
         </message>
     </context>
     <context>

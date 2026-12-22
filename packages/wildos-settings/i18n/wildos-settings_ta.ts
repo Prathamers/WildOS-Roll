@@ -6022,6 +6022,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>சிக்கலைத் தீர்</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9978,6 +9985,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>இந்தக் கணினி ஆன்லைனில் உள்ளது. ஒரு வலைத்தளமோ செயலியோ ஏற்றப்படாவிட்டால், சிக்கல் பெரும்பாலும் அவர்கள் பக்கத்தில் இருக்கும்.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>இணைப்பு சரியாகத் தெரிகிறது, ஆனால் புதுப்பிப்புகள் Tor அல்லது ப்ராக்ஸி வழியாகச் செல்வதால் இணையம் சோதிக்கப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>விமானப் பயன்முறையும் சுவிட்சுகளும்</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>நெட்வொர்க் அடாப்டர்</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>உங்கள் நெட்வொர்க்</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>இணையம்</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>ப்ராக்ஸி</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>நெட்வொர்க் வகை</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>நெட்வொர்க் சேவை இயங்கவில்லை</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>அதை மீண்டும் தொடங்க கணினியை மறுதொடக்கம் செய்யவும்.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>விமானப் பயன்முறை இயக்கத்தில் உள்ளது</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>விமானப் பயன்முறை இயக்கத்தில் உள்ளது, எனவே வயர்லெஸ் இணைப்புகள் முடக்கப்பட்டுள்ளன.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>நெட்வொர்க்கிங் முடக்கப்பட்டுள்ளது</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>“சரிசெய்” அதை மீண்டும் இயக்கும்.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>கணினியிலேயே Wi-Fi முடக்கப்பட்டுள்ளது</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>கணினியில் Wi-Fi சுவிட்ச் அல்லது விசையைத் தேடவும்.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi முடக்கத்தில் உள்ளது</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>நெட்வொர்க் அடாப்டருக்கு இயக்கி இல்லை</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>நெட்வொர்க் அடாப்டர் எதுவும் இல்லை</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>என்ன தேவை என்பதை “சாதனங்கள்” காட்டும்.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>கணினியை நிறுத்தி, ஒரு நிமிடம் மின் இணைப்பைத் துண்டித்து, மீண்டும் தொடங்கவும்.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>சாதனங்கள்</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>நெட்வொர்க்கைத் தேர்ந்தெடு</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>%1 உடன் இணைக்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>“%1” கடவுச்சொல்லுக்காகக் காத்திருக்கிறது</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>நெட்வொர்க்கை மீண்டும் தேர்ந்தெடுத்து கடவுச்சொல்லை உள்ளிடவும்.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>நெட்வொர்க்குடன் இணைக்கப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>“சரிசெய்” மீண்டும் இணைக்கும், அல்லது நீங்களே ஒரு நெட்வொர்க்கைத் தேர்ந்தெடுக்கவும்.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>நெட்வொர்க் கேபிள் எதுவும் செருகப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>இரு முனைகளிலும் செருகவும், அல்லது வேறு கேபிளை முயலவும்.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>நீங்கள் இணையத்தில் உள்ளீர்கள்.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>சோதிக்கப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>இந்த நெட்வொர்க்கில் நீங்கள் உள்நுழைய வேண்டும்.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>காட்டப்படும் பக்கத்தில் உள்நுழைந்து, பிறகு மீண்டும் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>உள்நுழைவுப் பக்கத்தைத் திற</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>தேதி அல்லது நேரம் தவறாக உள்ளது</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>அது சரியாகும் வரை பாதுகாப்பான வலைத்தளங்கள் ஏற்றப்படாது.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>தேதி மற்றும் நேரம்</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>VPN துண்டிக்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>“%1” இணையும் வரை கில் ஸ்விட்ச் இணையத்தைத் தடுக்கும். “சரிசெய்” அதை மீண்டும் இணைக்கும்.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>மேம்பட்ட நெட்வொர்க் அமைப்புகள்</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>VPN வழியாக எதுவும் திரும்பி வரவில்லை</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>“சரிசெய்” “%1”-ஐ மீண்டும் இணைக்கும்.</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>இந்த நெட்வொர்க்கிலிருந்து இணையத்துக்கு வழி இல்லை</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>இதன் IP முகவரி நுழைவாயில் இல்லாமல் கையால் உள்ளிடப்பட்டது.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>திசைவியை மறுதொடக்கம் செய்யவும். “சரிசெய்” நெட்வொர்க்குடன் மீண்டும் இணைக்கும்.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>உங்கள் திசைவி பதிலளிக்கவில்லை</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>வழியில் ஏதோ ஒன்று இணைப்பைத் தடுக்கிறது</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>இந்த நெட்வொர்க்கின் ஃபயர்வால் அல்லது உங்கள் இணைய வழங்குநர் அதை நிறுத்தியிருக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>நீங்கள் தேர்ந்தெடுத்த DNS சேவையகங்கள் பதிலளிக்கவில்லை</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>வலைத்தளங்களைக் கண்டறிய இந்த நெட்வொர்க் அவற்றை மட்டுமே பயன்படுத்துகிறது. நீங்கள் வேறு சேவையகங்களைத் தேர்ந்தெடுக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>வலைத்தளங்களைப் பெயரால் கண்டறிய முடியவில்லை</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>பெயர்களைத் தேடும் DNS சேவையகங்களுக்கு எதுவும் கிடைக்கவில்லை. “சரிசெய்” நெட்வொர்க்குடன் மீண்டும் இணைக்கும்.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>உங்கள் திசைவிக்கு அப்பால் எதுவும் பதிலளிக்கவில்லை</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>திசைவியை மறுதொடக்கம் செய்யவும். உங்கள் மற்ற சாதனங்களும் ஆஃப்லைனில் இருந்தால், இணைய வழங்குநரிடம் கேட்கவும்.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>முடக்கத்தில்</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>ப்ராக்ஸி பதிலளிக்கவில்லை</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>உலாவிகளும் செயலிகளும் %1 வழியாகச் செல்கின்றன. அதைத் திருத்தவும் அல்லது முடக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>மற்ற சாதனங்களால் இந்தக் கணினியை அணுக முடியாது</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>“%1” பொது நெட்வொர்க்காகக் கருதப்படுகிறது. அது இணையத்தை நிறுத்தாது.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>ஃபயர்வால்</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13501,6 +13755,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>திரை பூட்டப்பட்டிருக்கும்போது படம், கடிகாரம், தேதி, வானிலை மற்றும் அறிவிப்புகள்</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>சிக்கலைத் தீர்</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>இணையம், ஒலி அல்லது புதுப்பிப்புகள் ஏன் வேலை செய்யவில்லை எனக் கண்டறியவும்</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15728,6 +15990,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>திரை எப்போது பூட்டப்பட்டு உங்கள் கடவுச்சொல்லைக் கேட்கும்</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>இணையம்</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>ஆன்லைனில் செல்ல முடியவில்லை, அல்லது பக்கங்கள் ஏற்றப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>ஒலி</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>ஒலி இல்லை, அல்லது தவறான இடத்தில் ஒலிக்கிறது</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>புதுப்பிப்புகள்</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>புதுப்பிப்புகளைச் சரிபார்க்கவோ நிறுவவோ முடியவில்லை</translation>
         </message>
     </context>
     <context>
@@ -20243,6 +20532,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>உங்களுக்குக் கேட்டதா?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>சோதனை ஒலியை இயக்கு</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>சோதனை ஒலியை இயக்க முடியவில்லை.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>%1 வழியாக</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>ஆம்</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>இல்லை</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>மீண்டும் இயக்கு</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>இயக்கு</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>இதை முயலவும்</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20515,6 +20843,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>இந்த வெளியீடு ஒலிக்கும் ஸ்பீக்கர்கள். ஹோம் தியேட்டர் ரிசீவர் அல்லது சரவுண்ட் உள்ள டிவி 5.1 அல்லது 7.1 ஐ ஏற்கும்.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>கணினி அதை இயக்குகிறது. ஸ்பீக்கர்கள் அல்லது ஹெட்ஃபோன்களின் மின்சாரம், கேபிள், ஒலியளவு ஆகியவற்றைச் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>ஒலி இதிலிருந்து வர வேண்டும்: %1. உறுதிசெய்ய சோதனை ஒலியை இயக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>ஒலி வேலை செய்கிறது</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>ஒலிச் சேவை</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>ஸ்பீக்கர்களும் ஹெட்ஃபோன்களும்</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>ஒலி எங்கே ஒலிக்கிறது</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>ஒலியளவு</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>இப்போது ஒலிக்கும் செயலிகள்</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>ஒலிச் சேவை வேலை செய்யவில்லை</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>“சரிசெய்” அதை மீண்டும் தொடங்கும். ஒலிப்பவை சிறிது நேரம் நிற்கும்.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>ஒலி அட்டை இயக்காதபடி அமைக்கப்பட்டுள்ளது</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>“சரிசெய்” இதன் வழியாக இயக்கும்: %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>ஸ்பீக்கர்கள் அல்லது ஹெட்ஃபோன்கள் எதுவும் கிடைக்கவில்லை</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>ஏதேனும் செருகவும் அல்லது புளூடூத் வழியாக இணைக்கவும்</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>ஒலி அட்டை எதுவும் இல்லை</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>என்ன தேவை என்பதை “சாதனங்கள்” காட்டும்.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>சாதனங்கள்</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>செருகப்படாத ஒன்றுக்கு ஒலி செல்கிறது</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>ஒலி</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>ஒலி முடக்கப்பட்டுள்ளது</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>ஒலியளவு கிட்டத்தட்ட பூஜ்ஜியம்</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>“சரிசெய்” மீண்டும் ஒலியளவைக் கூட்டும்: %1.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>ஒலி முடக்கப்பட்டது: %1</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>“சரிசெய்” அதை மீண்டும் இயக்கும்.</translation>
         </message>
     </context>
     <context>
@@ -22565,6 +22996,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS காரணத்தைத் தேடி, கண்டறிந்ததைச் சொல்லி, எதையும் மாற்றும் முன் கேட்கும்.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>சரிபார்க்கிறது</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>சரிசெய்கிறது</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>அது சரிசெய்யவில்லை</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>சாத்தியமான காரணம் கண்டறியப்பட்டது</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>அது சரிசெய்தது</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>சிக்கல்கள் எதுவும் இல்லை</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>மீண்டும் சரிபார்</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>மீண்டும் முயல்</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>சரிசெய்</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>சரிபார்க்கப்பட்டவை</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>சிக்கலைப் புகாரளி</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>வேறு ஏதாவது</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>இன்னும் வேலை செய்யவில்லையா? சரியான பகுதி ஏற்கனவே தேர்ந்தெடுக்கப்பட்டுள்ளது, தனிப்பட்ட விவரங்கள் நீக்கப்படும்.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23516,6 +24006,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>இவற்றை நிறுவினால் %1 அகற்றப்படும். நீங்கள் நிறுவிய பயன்பாட்டை ஒரு புதுப்பிப்பு ஒருபோதும் அகற்றாது, எனவே அதை அகற்றாமல் நிறுவ முடியும் வரை இவை காத்திருக்கும்.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>நீங்கள் புதுப்பித்த நிலையில் உள்ளீர்கள்</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>இடைநிறுத்து</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>காலி இடம்</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>முந்தைய நிறுவல்கள்</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>நிறுத்திவைக்கப்பட்ட புதுப்பிப்புகள்</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>புதுப்பிப்புச் சேவையகங்கள்</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>இதற்கு மூன்று நிமிடங்கள் வரை ஆகலாம்.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>புதுப்பிப்புகள் இடைநிறுத்தப்பட்டுள்ளன</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>புதுப்பிப்புகள் %1 அன்று மீண்டும் தொடங்கும்.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>“சரிசெய்” அவற்றை இப்போது மீண்டும் தொடரும்.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>புதுப்பிப்புகளுக்குப் போதுமான காலி இடம் இல்லை</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>தொடக்கப் பகிர்வில் %1 மட்டுமே மீதமுள்ளது. “இடத்தை விடுவி” பழைய கணினிப் பதிப்புகளை அழிக்கும்.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>%1 மட்டுமே மீதமுள்ளது.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>இடத்தை விடுவி</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>இப்போது ஏதோ நிறுவப்படுகிறது</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>தானியங்கி பாதுகாப்பு புதுப்பிப்புகள் போன்ற மற்றொரு நிறுவல் இன்னும் இயங்குகிறது. அது முடிந்ததும் மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>முந்தைய நிறுவல் ஒன்று பாதியில் நின்றது</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>இது சரிசெய்யப்படும் வரை வேறு எதையும் நிறுவ முடியாது. “சரிசெய்” உங்கள் கடவுச்சொல்லைக் கேட்டு, முதலில் ஒரு மீட்டெடுப்புப் புள்ளியை உருவாக்கும். இதற்குச் சில நிமிடங்கள் ஆகலாம்.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>சில மென்பொருளில் தேவையான பாகங்கள் இல்லை</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>நீங்கள் திரும்பப் பெற்ற புதுப்பிப்பு தள்ளி வைக்கப்பட்டுள்ளது</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>திரும்பப் பெற்ற இரண்டு வாரங்களுக்குப் பிறகு, அல்லது புதிய ஒன்று வந்ததும், அதை மீண்டும் நிறுவலாம்.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>மீட்பு</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>சில மென்பொருள் அதன் பதிப்பிலேயே நிறுத்தப்பட்டுள்ளது</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>யாரோ முனையத்தில் அப்படித் தேர்ந்தெடுத்ததால், புதுப்பிப்புகள் இவற்றைத் தவிர்க்கின்றன: %1.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>புதுப்பிப்புகள் கிடைக்கவில்லை</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>இந்தக் கணினியில் புதுப்பிப்புச் சேவை நிறுவப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>இணையத்தை அணுக முடியவில்லை</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>இணையத்தைச் சரிபார்</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS ஆல் புதுப்பிப்புகளைச் சரிபார்க்க முடியவில்லை</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>தேதி மற்றும் நேரம்</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>புதுப்பிப்புகள்</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>ஒவ்வொரு மென்பொருள் மூலத்தையும் சரிபார்க்க முடியவில்லை</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>புதுப்பிப்பை முடிக்க மறுதொடக்கம் செய்யவும்</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>சில புதுப்பிப்புகள் மறுதொடக்கத்திற்குப் பிறகே செயல்படும்.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>புதுப்பிப்புகளைச் சரிபார்த்து நிறுவலாம்.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 புதுப்பிப்பு நிறுவத் தயாராக உள்ளது</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>%1 புதுப்பிப்புகள் நிறுவத் தயாராக உள்ளன</translation>
         </message>
     </context>
     <context>

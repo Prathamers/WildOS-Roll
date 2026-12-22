@@ -25,7 +25,7 @@ QtObject {
             keywords: "start overview recommended welcome control panel all settings" },
 
         "system": { title: QT_TR_NOOP("System"), icon: "system", component: "CategoryPage",
-            children: ["display", "sound", "notifications", "power", "storage", "hardware", "multitasking", "clipboard", "startupdisk", "backuprewind", "recovery", "history", "about"],
+            children: ["display", "sound", "notifications", "power", "storage", "hardware", "multitasking", "clipboard", "startupdisk", "backuprewind", "recovery", "troubleshoot", "history", "about"],
             keywords: "system computer pc" },
         "display": { title: QT_TR_NOOP("Display"), parent: "system", icon: "display", component: "DisplayPage", fallback: "kcm_kscreen",
             description: QT_TR_NOOP("Monitors, brightness, resolution and scale"),
@@ -61,6 +61,9 @@ QtObject {
         "startupdisk": { title: QT_TR_NOOP("Start-up disk"), parent: "system", icon: "drive", component: "StartupDiskPage",
             description: QT_TR_NOOP("What this PC starts by default, and restarting into Windows"),
             keywords: "startup disk start-up disk start up boot boot disk boot order boot menu boot manager start-up manager startup manager dual boot dual-boot multi boot grub default operating system default os choose operating system other system another system windows restart into windows boot into windows linux usb stick boot from usb hold space countdown timeout bios uefi firmware firmware settings boot password" },
+        "troubleshoot": { title: QT_TR_NOOP("Fix a problem"), parent: "system", icon: "wand", component: "TroubleshootPage",
+            description: QT_TR_NOOP("Find out why the internet, sound or updates don't work"),
+            keywords: "troubleshoot troubleshooter troubleshooting troubleshooters fix a problem fix it repair get help help diagnose diagnostics not working doesn't work broken no internet can't connect not connected offline wifi not working wi-fi not working no wifi website won't load dns network troubleshooter no sound no audio can't hear anything muted silent audio troubleshooter updates stuck update failed updates not working can't update can't install dpkg interrupted windows update troubleshooter" },
         "history": { title: QT_TR_NOOP("History"), parent: "system", icon: "clock", component: "HistoryPage",
             description: QT_TR_NOOP("What happened on this PC, in plain words"),
             keywords: "history event viewer events event log log logs reliability monitor reliability history what happened crash crashes crashed closed unexpectedly app crash problems errors error warnings sign in sign-ins signed in logon login failed password wrong password usb drive removed firewall blocked updates installed update history restore point backup installed apps removed apps audit security log journal" },
@@ -383,6 +386,8 @@ QtObject {
         // The Updates icon on the taskbar's Install button: the page, which
         // then installs what is waiting.
         "update-install": "update",
+        "troubleshooter": "troubleshoot",
+        "fix-a-problem": "troubleshoot",
         "security": "privacy",
         "network-advanced": "networkadvanced",
         "kcm_kscreen": "display",

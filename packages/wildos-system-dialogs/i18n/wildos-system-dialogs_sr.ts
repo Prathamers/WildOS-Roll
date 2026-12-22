@@ -1016,6 +1016,10 @@
             <source>Remove Windows mode? Windows and the programs in it are deleted.</source>
             <translation>Желите ли да уклоните Windows режим? Windows и програми у њему биће избрисани.</translation>
         </message>
+        <message>
+            <source>Finish an install that was cut off?</source>
+            <translation>Довршити прекинуту инсталацију?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

@@ -113,6 +113,8 @@ const settingsPages = {
 const wildosPages = [
     { page: "history", title: QT_TR_NOOP("History"), category: QT_TR_NOOP("System"),
       keywords: QT_TR_NOOP("history event viewer events event log logs what happened reliability crash crashes closed unexpectedly problems errors sign in sign-ins signed in failed password wrong password fingerprint shut down shutdown restart restarted sleep woke lid start-up startup boot usb drive firewall blocked updates installed restore point backup") },
+    { page: "troubleshoot", title: QT_TR_NOOP("Fix a problem"), category: QT_TR_NOOP("System"),
+      keywords: QT_TR_NOOP("troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed") },
     { page: "hardware", title: QT_TR_NOOP("Devices"), category: QT_TR_NOOP("System"),
       keywords: QT_TR_NOOP("device manager devices hardware drivers driver missing driver unknown device firmware graphics card gpu wifi adapter network adapter sound card webcam camera fingerprint reader touchpad battery health disk health drive health smart usb device pci") },
     { page: "clipboard", title: QT_TR_NOOP("Clipboard"), category: QT_TR_NOOP("System"),

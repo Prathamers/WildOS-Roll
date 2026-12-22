@@ -1015,6 +1015,10 @@
             <source>Remove Windows mode? Windows and the programs in it are deleted.</source>
             <translation>Alisin ang Windows mode? Made-delete ang Windows at ang mga program na nasa loob nito.</translation>
         </message>
+        <message>
+            <source>Finish an install that was cut off?</source>
+            <translation>Tapusin ang naputol na pag-install?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

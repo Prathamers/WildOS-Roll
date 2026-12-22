@@ -72,6 +72,11 @@ UI.AppWindow {
             revealTries = 0;
             revealTimer.restart();
         }
+        // Fix a problem with one already picked, such as "fix:sound".
+        if (id.startsWith("fix:")) {
+            Navigator.request = id;
+            id = "troubleshoot";
+        }
         // Start's Uninstall for an app that installed itself in the home
         // folder: Installed apps opens with the app's dialog.
         if (id.startsWith("uninstall:")) {

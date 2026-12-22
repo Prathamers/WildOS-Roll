@@ -6022,6 +6022,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Επίλυση προβλήματος</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9978,6 +9985,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>Αυτός ο υπολογιστής είναι συνδεδεμένος. Αν ένας ιστότοπος ή μια εφαρμογή δεν φορτώνει, το πρόβλημα είναι μάλλον εκεί.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>Η σύνδεση φαίνεται σωστή, αλλά το internet δεν ελέγχθηκε, επειδή οι ενημερώσεις περνούν από το Tor ή από διακομιστή μεσολάβησης.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>Λειτουργία πτήσης και διακόπτες</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Προσαρμογέας δικτύου</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>Το δίκτυό σας</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>Το Διαδίκτυο</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>Διακομιστής μεσολάβησης</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>Τύπος δικτύου</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>Η υπηρεσία δικτύου δεν εκτελείται</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>Κάντε επανεκκίνηση του υπολογιστή για να ξεκινήσει ξανά.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>Η λειτουργία πτήσης είναι ενεργή</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>Η Λειτουργία πτήσης είναι ενεργή, οπότε οι ασύρματες συνδέσεις είναι απενεργοποιημένες.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>Η δικτύωση είναι απενεργοποιημένη</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>«Διόρθωση»: την ενεργοποιεί ξανά.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>Το Wi-Fi είναι κλειστό στον ίδιο τον υπολογιστή</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>Αναζητήστε πάνω του έναν διακόπτη ή ένα πλήκτρο Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Το Wi-Fi είναι απενεργοποιημένο</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>Ο προσαρμογέας δικτύου δεν έχει πρόγραμμα οδήγησης</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>Δεν βρέθηκε προσαρμογέας δικτύου</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>«Συσκευές»: δείχνει τι χρειάζεται.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>Τερματίστε τον υπολογιστή, βγάλτε τον από την πρίζα για ένα λεπτό και ξεκινήστε τον ξανά.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Συσκευές</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>Επιλογή δικτύου</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>Συνδεθήκατε με το %1</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>Το «%1» περιμένει τον κωδικό πρόσβασης</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>Επιλέξτε ξανά το δίκτυο και πληκτρολογήστε τον κωδικό πρόσβασης.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>Δεν υπάρχει σύνδεση σε δίκτυο</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>«Διόρθωση»: συνδέεται ξανά. Μπορείτε και να επιλέξετε εσείς δίκτυο.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>Δεν υπάρχει συνδεδεμένο καλώδιο δικτύου</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>Συνδέστε το και στα δύο άκρα ή δοκιμάστε άλλο καλώδιο.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>Είστε συνδεδεμένοι.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>Δεν ελέγχθηκε</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Αυτό το δίκτυο απαιτεί να συνδεθείτε.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>Συνδεθείτε στη σελίδα που εμφανίζεται και μετά ελέγξτε ξανά.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Άνοιγμα σελίδας εισόδου</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>Η ημερομηνία ή η ώρα είναι λάθος</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>Οι ασφαλείς ιστότοποι δεν θα φορτώνουν μέχρι να διορθωθεί.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Ημερομηνία και ώρα</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>Η σύνδεση VPN διακόπηκε</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>Ο διακόπτης έκτακτης ανάγκης κρατά κλειστό το internet μέχρι να συνδεθεί το «%1». «Διόρθωση»: το συνδέει ξανά.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>Σύνθετες ρυθμίσεις δικτύου</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>Τίποτα δεν επιστρέφει μέσω του VPN</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>«Διόρθωση»: συνδέει ξανά το «%1».</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>Αυτό το δίκτυο δεν έχει έξοδο στο internet</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>Η διεύθυνση IP πληκτρολογήθηκε με το χέρι, χωρίς πύλη.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>Κάντε επανεκκίνηση του δρομολογητή. «Διόρθωση»: συνδέεται ξανά στο δίκτυο.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>Ο δρομολογητής δεν αποκρίνεται</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>Κάτι στη διαδρομή εμποδίζει τη σύνδεση</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>Ίσως τη σταματά ένα τείχος προστασίας σε αυτό το δίκτυο ή ο πάροχος internet.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>Οι διακομιστές DNS που επιλέξατε δεν αποκρίνονται</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>Αυτό το δίκτυο βρίσκει ιστότοπους μόνο μέσω αυτών. Μπορείτε να επιλέξετε άλλους.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>Οι ιστότοποι δεν βρίσκονται με το όνομά τους</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>Οι διακομιστές DNS που αναζητούν τα ονόματα δεν βρίσκουν τίποτα. «Διόρθωση»: συνδέεται ξανά στο δίκτυο.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>Τίποτα πέρα από τον δρομολογητή δεν αποκρίνεται</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>Κάντε επανεκκίνηση του δρομολογητή. Αν είναι εκτός σύνδεσης και οι άλλες συσκευές, ρωτήστε τον πάροχο internet.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ανενεργό</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>Ο διακομιστής μεσολάβησης δεν αποκρίνεται</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>Τα προγράμματα περιήγησης και οι εφαρμογές περνούν από το %1. Διορθώστε το ή απενεργοποιήστε το.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>Άλλες συσκευές δεν έχουν πρόσβαση σε αυτόν τον υπολογιστή</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>Το «%1» θεωρείται δημόσιο. Αυτό δεν εμποδίζει το internet.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>Τείχος προστασίας</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13501,6 +13755,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>Η εικόνα, το ρολόι, η ημερομηνία, ο καιρός και οι ειδοποιήσεις όταν η οθόνη είναι κλειδωμένη</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Επίλυση προβλήματος</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>Μάθετε γιατί δεν λειτουργούν το internet, ο ήχος ή οι ενημερώσεις</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15728,6 +15990,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Πότε κλειδώνει η οθόνη και ζητά τον κωδικό πρόσβασής σας</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>Διαδίκτυο</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>Δεν υπάρχει σύνδεση ή οι σελίδες δεν φορτώνουν</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Ήχος</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>Δεν υπάρχει ήχος ή ακούγεται σε λάθος μέρος</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Ενημερώσεις</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>Δεν γίνεται έλεγχος ή εγκατάσταση ενημερώσεων</translation>
         </message>
     </context>
     <context>
@@ -20243,6 +20532,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>Τον ακούσατε;</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>Αναπαραγωγή δοκιμαστικού ήχου</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>Δεν ήταν δυνατή η αναπαραγωγή του δοκιμαστικού ήχου.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>Μέσω %1</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Ναι</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Όχι</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>Αναπαραγωγή ξανά</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Αναπαραγωγή</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>Δοκιμή αυτού</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20515,6 +20843,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>Τα ηχεία στα οποία αναπαράγει αυτή η έξοδος. Ένας δέκτης οικιακού κινηματογράφου ή μια τηλεόραση με surround υποστηρίζει 5.1 ή 7.1.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>Ο υπολογιστής τον αναπαράγει. Ελέγξτε το ρεύμα, το καλώδιο και την ένταση στα ίδια τα ηχεία ή τα ακουστικά.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>Ο ήχος πρέπει να ακούγεται από: %1. Για να βεβαιωθείτε, αναπαραγάγετε έναν δοκιμαστικό ήχο.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>Ο ήχος λειτουργεί</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>Υπηρεσία ήχου</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>Ηχεία και ακουστικά</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>Πού αναπαράγεται ο ήχος</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Ένταση ήχου</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>Εφαρμογές που παίζουν τώρα</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>Η υπηρεσία ήχου δεν λειτουργεί</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>«Διόρθωση»: την ξεκινά ξανά. Η αναπαραγωγή σταματά για λίγο.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>Η κάρτα ήχου έχει ρυθμιστεί να μην αναπαράγει</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>«Διόρθωση»: αναπαράγει τον ήχο μέσω: %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>Δεν βρέθηκαν ηχεία ή ακουστικά</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>Συνδέστε κάποια ή συνδέστε τα μέσω Bluetooth</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>Δεν βρέθηκε κάρτα ήχου</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>«Συσκευές»: δείχνει τι χρειάζεται.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Συσκευές</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>Ο ήχος πηγαίνει σε κάτι που δεν είναι συνδεδεμένο</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>Ήχος</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>Ο ήχος είναι σε σίγαση</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>Η ένταση είναι σχεδόν στο μηδέν</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>«Διόρθωση»: δυναμώνει ξανά: %1.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>Σε σίγαση: %1</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>«Διόρθωση»: την ενεργοποιεί ξανά.</translation>
         </message>
     </context>
     <context>
@@ -22565,6 +22996,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Το Wild OS αναζητά την αιτία, λέει τι βρήκε και ρωτά πριν αλλάξει οτιδήποτε.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Έλεγχος</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>Γίνεται διόρθωση</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>Αυτό δεν το διόρθωσε</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>Βρέθηκε η πιθανή αιτία</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>Αυτό το διόρθωσε</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>Δεν βρέθηκαν προβλήματα</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>Νέος έλεγχος</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Δοκιμάστε ξανά</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>Διόρθωση</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>Τι ελέγχθηκε</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>Αναφορά προβλήματος</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>Κάτι άλλο</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>Εξακολουθεί να μη λειτουργεί; Το σωστό τμήμα έχει ήδη επιλεγεί και τα προσωπικά στοιχεία αφαιρούνται.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23516,6 +24006,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>Η εγκατάστασή τους θα αφαιρούσε %1. Μια ενημέρωση δεν αφαιρεί ποτέ μια εφαρμογή που έχετε εγκαταστήσει, γι' αυτό περιμένουν μέχρι να μπορούν να εγκατασταθούν χωρίς να την αφαιρέσουν.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>Είστε ενημερωμένοι</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Παύση</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>Ελεύθερος χώρος</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>Προηγούμενες εγκαταστάσεις</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>Ενημερώσεις σε αναμονή</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>Διακομιστές ενημερώσεων</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>Μπορεί να διαρκέσει έως τρία λεπτά.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Οι ενημερώσεις έχουν παυθεί</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Οι ενημερώσεις θα συνεχιστούν στις %1.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>«Διόρθωση»: τις συνεχίζει τώρα.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>Δεν υπάρχει αρκετός ελεύθερος χώρος για ενημερώσεις</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>Στο διαμέρισμα εκκίνησης απομένουν μόνο %1. «Αποδέσμευση χώρου»: μπορεί να διαγράψει παλιές εκδόσεις του συστήματος.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>Απομένουν μόνο %1.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Αποδέσμευση χώρου</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>Κάτι εγκαθίσταται αυτή τη στιγμή</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>Εκτελείται ακόμη μια άλλη εγκατάσταση, όπως οι αυτόματες ενημερώσεις ασφαλείας. Δοκιμάστε ξανά όταν ολοκληρωθεί.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>Μια προηγούμενη εγκατάσταση διακόπηκε</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>Τίποτα άλλο δεν μπορεί να εγκατασταθεί μέχρι να διορθωθεί αυτό. «Διόρθωση»: ζητά τον κωδικό πρόσβασης και δημιουργεί πρώτα ένα σημείο επαναφοράς. Μπορεί να διαρκέσει μερικά λεπτά.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>Από κάποιο λογισμικό λείπουν απαραίτητα μέρη</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>Μια ενημέρωση που αναιρέσατε κρατιέται στην άκρη</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>Μπορεί να εγκατασταθεί ξανά δύο εβδομάδες μετά την αναίρεση ή όταν βγει νεότερη.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>Ανάκτηση</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>Κάποιο λογισμικό παραμένει στην έκδοσή του</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>Οι ενημερώσεις παραλείπουν: %1, επειδή κάποιος το επέλεξε σε τερματικό.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>Οι ενημερώσεις δεν είναι διαθέσιμες</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>Η υπηρεσία ενημέρωσης δεν είναι εγκατεστημένη σε αυτόν τον υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>Δεν υπάρχει πρόσβαση στο internet</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>Έλεγχος του internet</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Το Wild OS δεν μπόρεσε να ελέγξει για ενημερώσεις</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Ημερομηνία και ώρα</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Ενημερώσεις</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>Δεν ήταν δυνατός ο έλεγχος όλων των πηγών λογισμικού</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Κάντε επανεκκίνηση για να ολοκληρωθεί η ενημέρωση</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>Ορισμένες ενημερώσεις τίθενται σε ισχύ μόνο μετά από επανεκκίνηση.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>Οι ενημερώσεις μπορούν να ελεγχθούν και να εγκατασταθούν.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 ενημέρωση είναι έτοιμη για εγκατάσταση</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>%1 ενημερώσεις είναι έτοιμες για εγκατάσταση</translation>
         </message>
     </context>
     <context>

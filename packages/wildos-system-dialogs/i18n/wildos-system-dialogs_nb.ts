@@ -1015,6 +1015,10 @@
             <source>Remove Windows mode? Windows and the programs in it are deleted.</source>
             <translation>Vil du fjerne Windows-modus? Windows og programmene i det slettes.</translation>
         </message>
+        <message>
+            <source>Finish an install that was cut off?</source>
+            <translation>Fullføre en avbrutt installasjon?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

@@ -1,0 +1,65 @@
+#!/bin/sh
+# Finishes an install that was cut off (the PC lost power or was switched
+# off half way) and adds what installed packages are missing, for Settings >
+# System > Fix a problem. apt refuses every install and update until both
+# are done. Runs as root through pkexec
+# (org.wildos.settings.policy) and takes no request at all.
+#
+# It keeps a restore point first, as every update does. It only finishes
+# what was started: configuration files stay as they are, and nothing is
+# ever removed to make the rest fit. What apt and dpkg said goes to the
+# journal and to /var/log/wildos-update-repair.log. Exit 0 means every
+# package is set up.
+
+set -u
+[ "$#" -eq 0 ] || { echo "usage: settings-update-repair" >&2; exit 2; }
+
+export DEBIAN_FRONTEND=noninteractive LC_ALL=C TERM=dumb
+PATH=/usr/sbin:/usr/bin:/sbin:/bin
+LOG=/var/log/wildos-update-repair.log
+RP=/usr/libexec/wildos/restore-points
+
+# Settings may be closed before this is done.
+trap '' HUP PIPE
+exec 3>&2 >"$LOG" 2>&1 </dev/null
+
+# Shutting down now would cut it off a second time.
+hold() {
+    if [ -d /run/systemd/system ] && command -v systemd-inhibit >/dev/null; then
+        systemd-inhibit --what=shutdown:sleep --who="Wild OS" --why="Finishing an install" --mode=block "$@"
+    else
+        "$@"
+    fi
+}
+
+apt() {
+    hold apt-get -y --no-remove -o Dpkg::Options::=--force-confdef -o Dpkg::Options::=--force-confold "$@"
+}
+
+if [ -x "$RP" ]; then
+    WILDOS_RESTORE_LABEL="Before finishing an install" "$RP" apt-pre
+fi
+
+hold dpkg --force-confdef --force-confold --configure -a
+
+# Cut off while its files were being unpacked: only a fresh copy will do.
+broken=$(dpkg-query -W -f '${db:Status-Eflag} ${binary:Package}\n' | sed -n 's/^reinstreq //p')
+if [ -n "$broken" ]; then
+    # shellcheck disable=SC2086
+    apt install --reinstall $broken
+fi
+apt-get check || apt --fix-broken install
+
+if [ -x "$RP" ]; then
+    "$RP" apt-post
+fi
+
+left=$(dpkg-query -W -f '${db:Status-Status} ${binary:Package}\n' | sed -nE 's/^(half-installed|unpacked|half-configured|triggers-awaited|triggers-pending) //p')
+status=0
+if [ -n "$left" ] || ! apt-get check; then
+    status=1
+    echo "not finished:" $left
+fi
+command -v logger >/dev/null && logger -t settings-update-repair -f "$LOG"
+[ "$status" -eq 0 ] || tail -n 3 "$LOG" >&3
+exit "$status"

@@ -4195,6 +4195,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>журнал буфера обміну буфер вставити копіювати вставляйте скопійоване раніше й очищуйте його</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Усунути проблему</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>усунення несправностей вирішити проблему виправити допомога не працює немає інтернету немає wifi не під'єднується не в мережі немає звуку нічого не чути оновлення зависли помилка оновлення troubleshoot</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

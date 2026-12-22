@@ -6019,6 +6019,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>解决问题</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9970,6 +9977,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>这台电脑已联网。如果某个网站或应用无法加载，问题可能出在对方。</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>连接看起来正常，但由于更新经过 Tor 或代理，未测试互联网。</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>飞行模式和开关</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>网络适配器</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>你的网络</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>互联网</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>代理</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>网络类型</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>网络服务未运行</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>请重启电脑以重新启动它。</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>飞行模式已打开</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>飞行模式已开启，因此无线连接已关闭。</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>网络已关闭</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>“修复”会重新打开它。</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>Wi-Fi 在电脑本身上被关闭</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>请在电脑上查找 Wi-Fi 开关或按键。</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi 已关闭</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>网络适配器没有驱动程序</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>未找到网络适配器</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>“设备”会显示它需要什么。</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>关闭电脑，拔下电源一分钟，然后重新启动。</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>设备</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>选择网络</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>已连接到 %1</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>“%1”正在等待密码</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>请重新选择该网络并输入密码。</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>未连接到网络</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>“修复”会重新连接，你也可以自己选择网络。</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>未插入网线</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>请插好两端，或换一根网线试试。</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>你已联机。</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>未测试</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>此网络需要你登录。</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>请在显示的页面上登录，然后重新检查。</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>打开登录页面</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>日期或时间不正确</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>在改正之前，安全网站无法加载。</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>日期和时间</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>VPN 已断开</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>在“%1”连接之前，终止开关会阻止互联网。“修复”会重新连接。</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>高级网络设置</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>VPN 没有返回任何内容</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>“修复”会重新连接“%1”。</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>此网络没有通往互联网的出口</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>其 IP 地址是手动输入的，没有网关。</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>请重启路由器。“修复”会重新连接到网络。</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>路由器没有响应</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>途中有东西阻止了连接</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>可能是此网络上的防火墙或你的互联网提供商阻止了它。</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>你选择的 DNS 服务器没有响应</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>此网络只用它们来查找网站。你可以选择其他服务器。</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>无法按名称找到网站</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>查找名称的 DNS 服务器什么也没找到。“修复”会重新连接到网络。</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>路由器之外没有任何响应</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>请重启路由器。如果你的其他设备也离线，请咨询互联网提供商。</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>关</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>代理没有响应</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>浏览器和应用经过 %1。请更正或关闭它。</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>其他设备无法访问这台电脑</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>“%1”被视为公用网络。这不会影响上网。</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>防火墙</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13493,6 +13747,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>屏幕锁定时的图片、时钟、日期、天气和通知</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>解决问题</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>了解互联网、声音或更新无法工作的原因</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15714,6 +15976,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>屏幕何时锁定并要求输入密码</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>互联网</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>无法上网，或页面无法加载</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>声音</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>没有声音，或从错误的地方播放</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>更新</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>无法检查或安装更新</translation>
         </message>
     </context>
     <context>
@@ -20228,6 +20517,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>你听到了吗？</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>播放测试声音</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>无法播放测试声音。</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>通过 %1</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>是</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>否</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>再次播放</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>播放</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>试试这个</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20500,6 +20828,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>此输出播放到的扬声器。家庭影院接收器或支持环绕声的电视可以使用 5.1 或 7.1。</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>这台电脑正在播放。请检查扬声器或耳机本身的电源、连接线和音量。</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>声音应该从%1发出。播放测试声音来确认。</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>声音正常</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>声音服务</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>扬声器和耳机</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>声音播放位置</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>音量</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>正在播放的应用</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>声音服务无法工作</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>“修复”会重新启动它。正在播放的内容会暂停片刻。</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>声卡被设置为不播放</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>“修复”会通过%1播放。</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>未找到扬声器或耳机</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>请插入设备，或通过蓝牙连接</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>未找到声卡</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>“设备”会显示它需要什么。</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>设备</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>声音发送到了未插入的设备</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>声音</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>声音已静音</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>音量几乎为零</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>“修复”会重新调高%1的音量。</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>%1已静音</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>“修复”会重新打开它。</translation>
         </message>
     </context>
     <context>
@@ -22550,6 +22981,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS 会查找原因，说明发现了什么，并在更改任何内容之前先询问。</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>正在检查</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>正在修复</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>这没有解决问题</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>已找到可能的原因</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>问题已解决</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>未发现问题</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>重新检查</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>重试</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>修复</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>检查了什么</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>报告问题</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>其他</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>仍然无法工作？已选好对应的部分，并会移除个人信息。</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23500,6 +23990,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>安装它们会移除 %1。更新绝不会拿走你安装的应用，因此它们会等到无需移除即可安装时再安装。</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>你已是最新</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>暂停</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>可用空间</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>之前的安装</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>被保留的更新</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>更新服务器</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>这最多可能需要三分钟。</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>更新已暂停</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>更新将于 %1 恢复。</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>“修复”会立即恢复更新。</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>可用空间不足，无法更新</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>启动分区只剩 %1。“释放空间”可以清除旧的系统版本。</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>只剩 %1。</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>释放空间</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>正在安装某些内容</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>另一个安装仍在运行，例如自动安全更新。请在它完成后重试。</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>之前的安装被中断</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>在修复之前，无法安装其他任何内容。“修复”会要求输入密码，并先创建还原点。这可能需要几分钟。</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>某些软件缺少所需的部分</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>你退回的更新暂时不会安装</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>退回两周后，或有更新的版本时，可以再次安装。</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>恢复</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>某些软件被固定在当前版本</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>更新会跳过 %1，因为有人在终端中这样选择。</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>更新不可用</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>此电脑上未安装更新服务。</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>无法访问互联网</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>检查互联网</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS 无法检查更新</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>日期和时间</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>更新</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>并非所有软件源都能检查</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>重启以完成更新</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>部分更新只有在重启后才会生效。</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>可以检查和安装更新。</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>有 1 个更新可供安装</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>有 %1 个更新可供安装</translation>
         </message>
     </context>
     <context>

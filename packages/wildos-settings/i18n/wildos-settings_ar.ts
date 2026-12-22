@@ -6034,6 +6034,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>حل مشكلة</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -10010,6 +10017,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>هذا الكمبيوتر متصل بالإنترنت. إذا لم يتم تحميل موقع أو تطبيق معين، فالمشكلة على الأرجح من جهته.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>يبدو الاتصال سليمًا، لكن لم يُختبر الإنترنت لأن التحديثات تمر عبر Tor أو وكيل.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>وضع الطيران والمفاتيح</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>محول شبكة</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>شبكتك</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>الإنترنت</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>الوكيل</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>نوع الشبكة</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>خدمة الشبكة لا تعمل</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>أعد تشغيل الكمبيوتر لبدء تشغيلها من جديد.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>وضع الطيران قيد التشغيل</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>وضع الطيران قيد التشغيل، لذا الاتصالات اللاسلكية متوقفة.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>الشبكة متوقفة</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>يعيد “إصلاح” تشغيلها.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>تم إيقاف Wi-Fi من الكمبيوتر نفسه</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>ابحث عن مفتاح أو زر Wi-Fi على الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi متوقف</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>لا يوجد برنامج تشغيل لمحول الشبكة</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>لم يتم العثور على محول شبكة</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>تعرض صفحة “الأجهزة” ما يلزم.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>أوقف تشغيل الكمبيوتر، وافصله عن الكهرباء لمدة دقيقة، ثم شغّله من جديد.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>الأجهزة</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>اختيار شبكة</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>تم الاتصال بـ %1</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>“%1” في انتظار كلمة المرور</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>اختر الشبكة مرة أخرى واكتب كلمة المرور.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>غير متصل بشبكة</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>يعيد “إصلاح” الاتصال، أو اختر شبكة بنفسك.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>لا يوجد كابل شبكة موصول</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>وصّله من الطرفين، أو جرّب كابلًا آخر.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>أنت متصل بالإنترنت.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>لم يُختبر</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>تتطلب هذه الشبكة تسجيل الدخول.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>سجّل الدخول في الصفحة التي تظهر، ثم تحقق مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>فتح صفحة تسجيل الدخول</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>التاريخ أو الوقت غير صحيح</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>لن يتم تحميل المواقع الآمنة حتى يصبح صحيحًا.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>التاريخ والوقت</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>انقطع اتصال VPN</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>يحجب مفتاح الإيقاف الإنترنت حتى يتصل “%1”. يعيد “إصلاح” توصيله.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>إعدادات الشبكة المتقدمة</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>لا يعود أي شيء عبر VPN</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>يعيد “إصلاح” توصيل “%1”.</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>ليس لهذه الشبكة منفذ إلى الإنترنت</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>تمت كتابة عنوان IP يدويًا من دون بوابة.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>أعد تشغيل جهاز التوجيه. يعيد “إصلاح” الاتصال بالشبكة.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>جهاز التوجيه لا يستجيب</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>هناك ما يحظر الاتصال في الطريق</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>ربما يوقفه جدار حماية على هذه الشبكة أو مزود خدمة الإنترنت.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>خوادم DNS التي اخترتها لا تستجيب</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>تستخدم هذه الشبكة تلك الخوادم فقط للعثور على المواقع. يمكنك اختيار غيرها.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>لا يمكن العثور على المواقع بالاسم</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>خوادم DNS التي تبحث عن الأسماء لا تجد شيئًا. يعيد “إصلاح” الاتصال بالشبكة.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>لا شيء يستجيب بعد جهاز التوجيه</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>أعد تشغيل جهاز التوجيه. إذا كانت أجهزتك الأخرى غير متصلة أيضًا، فاسأل مزود خدمة الإنترنت.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>إيقاف</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>الوكيل لا يستجيب</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>تمر المتصفحات والتطبيقات عبر %1. صحّحه أو أوقفه.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>لا يمكن للأجهزة الأخرى الوصول إلى هذا الكمبيوتر</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>تُعامل “%1” كشبكة عامة. هذا لا يوقف الإنترنت.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>جدار الحماية</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13533,6 +13787,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>الصورة والساعة والتاريخ والطقس والإشعارات عندما تكون الشاشة مقفلة</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>حل مشكلة</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>اكتشف سبب عدم عمل الإنترنت أو الصوت أو التحديثات</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15784,6 +16046,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>متى تُقفل الشاشة وتطلب كلمة المرور</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>الإنترنت</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>لا يوجد اتصال، أو لا يتم تحميل الصفحات</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>الصوت</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>لا يوجد صوت، أو يصدر من المكان الخطأ</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>التحديثات</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>لا يمكن التحقق من التحديثات أو تثبيتها</translation>
         </message>
     </context>
     <context>
@@ -20303,6 +20592,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>هل سمعته؟</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>تشغيل صوت تجريبي</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>تعذّر تشغيل الصوت التجريبي.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>عبر %1</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>نعم</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>لا</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>تشغيل مرة أخرى</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>تشغيل</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>تجربة هذا</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20575,6 +20903,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>مكبرات الصوت التي يُشغَّل عليها هذا الإخراج. يمكن لجهاز استقبال المسرح المنزلي أو التلفزيون المزود بصوت محيطي استخدام 5.1 أو 7.1.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>الكمبيوتر يشغّله. تحقق من الطاقة والكابل ومستوى الصوت في مكبرات الصوت أو سماعات الرأس نفسها.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>يجب أن يصدر الصوت من %1. شغّل صوتًا تجريبيًا للتأكد.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>الصوت يعمل</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>خدمة الصوت</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>مكبرات الصوت وسماعات الرأس</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>مكان تشغيل الصوت</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>مستوى الصوت</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>التطبيقات التي تشغّل الصوت الآن</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>خدمة الصوت لا تعمل</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>يعيد “إصلاح” تشغيلها. يتوقف ما يتم تشغيله للحظة.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>تم ضبط بطاقة الصوت بحيث لا تشغّل شيئًا</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>يشغّله “إصلاح” عبر %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>لم يتم العثور على مكبرات صوت أو سماعات رأس</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>وصّل بعضها أو اتصل بها عبر Bluetooth</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>لم يتم العثور على بطاقة صوت</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>تعرض صفحة “الأجهزة” ما يلزم.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>الأجهزة</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>يذهب الصوت إلى جهاز غير موصول</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>الصوت</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>الصوت مكتوم</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>مستوى الصوت يقترب من الصفر</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>يرفع “إصلاح” مستوى صوت %1 من جديد.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>%1 مكتوم</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>يعيد “إصلاح” تشغيلها.</translation>
         </message>
     </context>
     <context>
@@ -22625,6 +23056,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>يبحث Wild OS عن السبب، ويخبرك بما وجده، ويسألك قبل تغيير أي شيء.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>جارٍ التحقق</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>جارٍ الإصلاح</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>لم يحل ذلك المشكلة</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>تم العثور على السبب المحتمل</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>تم حل المشكلة</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>لم يتم العثور على مشكلات</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>التحقق مرة أخرى</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>حاول مرة أخرى</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>إصلاح</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>ما تم التحقق منه</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>الإبلاغ عن مشكلة</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>شيء آخر</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>ألا يزال لا يعمل؟ تم اختيار الجزء الصحيح بالفعل، وتُزال التفاصيل الشخصية.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23580,6 +24070,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>تثبيتها سيزيل %1. لا يزيل أي تحديث تطبيقًا ثبّته، لذا تنتظر إلى أن يمكن تثبيتها دون إزالته.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>كل شيء محدّث</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>إيقاف مؤقت</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>المساحة الحرة</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>عمليات التثبيت السابقة</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>التحديثات المؤجلة</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>خوادم التحديث</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>قد يستغرق ذلك حتى ثلاث دقائق.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>التحديثات متوقفة مؤقتًا</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>ستُستأنف التحديثات في %1.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>يستأنفها “إصلاح” الآن.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>لا توجد مساحة خالية كافية للتحديثات</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>لم يتبقَّ سوى %1 في قسم بدء التشغيل. يمكن أن تمسح صفحة “تحرير مساحة” إصدارات النظام القديمة.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>لم يتبقَّ سوى %1.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>تحرير مساحة</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>يجري تثبيت شيء ما الآن</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>لا يزال تثبيت آخر قيد التشغيل، مثل التحديثات الأمنية التلقائية. حاول مرة أخرى بعد انتهائه.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>انقطعت عملية تثبيت سابقة</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>لا يمكن تثبيت أي شيء آخر حتى يتم إصلاح ذلك. يطلب “إصلاح” كلمة المرور وينشئ نقطة استعادة أولًا. قد يستغرق ذلك بضع دقائق.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>تنقص بعض البرامج أجزاء تحتاج إليها</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>يتم إبعاد تحديث تراجعت عنه</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>يمكن تثبيته مرة أخرى بعد أسبوعين من تراجعك عنه، أو عند صدور تحديث أحدث.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>الاسترداد</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>بعض البرامج مثبّتة على إصدارها</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>تتخطى التحديثات %1 لأن شخصًا ما اختار ذلك في الوحدة الطرفية.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>التحديثات غير متاحة</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>خدمة التحديث غير مثبتة على هذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>لا يمكن الوصول إلى الإنترنت</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>التحقق من الإنترنت</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>تعذر على Wild OS التحقق من التحديثات</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>التاريخ والوقت</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>التحديثات</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>تعذر التحقق من كل مصادر البرامج</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>أعد التشغيل لإنهاء التحديث</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>تدخل بعض التحديثات حيز التنفيذ بعد إعادة التشغيل فقط.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>يمكن التحقق من التحديثات وتثبيتها.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>تحديث واحد جاهز للتثبيت</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>%1 تحديث جاهز للتثبيت</translation>
         </message>
     </context>
     <context>

@@ -398,6 +398,8 @@ QVariantMap NetworkSettings::readCurrent()
     const bool tls = c.value(QStringLiteral("dns-over-tls"), -1).toInt() >= 1;
     current.insert(QStringLiteral("dns"), dns);
     current.insert(QStringLiteral("dnsCustom"), dns == QLatin1String("custom") ? dnsEntries.join(QStringLiteral(", ")) : QString());
+    // Nothing stands in for the chosen servers when they don't answer.
+    current.insert(QStringLiteral("dnsOnly"), dns != QLatin1String("automatic") && ipv4.value(QStringLiteral("ignore-auto-dns")).toBool());
     current.insert(QStringLiteral("dnsEncrypted"), dns != QLatin1String("automatic") && tls);
 
     // An empty choice means the default (NetworkManager.conf.d): Wi-Fi gets

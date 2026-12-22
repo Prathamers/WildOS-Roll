@@ -6022,6 +6022,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>समस्या सोडवा</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9978,6 +9985,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>हा PC ऑनलाइन आहे. एखादी वेबसाइट किंवा ॲप लोड होत नसेल, तर समस्या बहुधा त्यांच्याकडे आहे.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>कनेक्शन बरोबर दिसते, पण इंटरनेट तपासले नाही, कारण अपडेट Tor किंवा प्रॉक्सीमधून जातात.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>फ्लाइट मोड आणि स्विच</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>नेटवर्क अडॅप्टर</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>तुमचे नेटवर्क</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>इंटरनेट</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>प्रॉक्सी</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>नेटवर्कचा प्रकार</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>नेटवर्क सेवा चालू नाही</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>ती पुन्हा सुरू करण्यासाठी PC रीस्टार्ट करा.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>फ्लाइट मोड चालू आहे</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>विमान मोड चालू आहे, त्यामुळे वायरलेस कनेक्शन्स बंद आहेत.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>नेटवर्किंग बंद आहे</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>“दुरुस्त करा” ते पुन्हा चालू करते.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>Wi-Fi संगणकावरच बंद केले आहे</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>संगणकावर Wi-Fi चा स्विच किंवा की शोधा.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>Wi-Fi बंद आहे</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>नेटवर्क अडॅप्टरला ड्रायव्हर नाही</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>नेटवर्क अडॅप्टर सापडला नाही</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>“डिव्हाइसेस” मध्ये काय हवे ते दिसते.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>PC बंद करा, एक मिनिट प्लग काढा, मग पुन्हा चालू करा.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>डिव्हाइसेस</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>नेटवर्क निवडा</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>%1 शी कनेक्ट झाले</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>“%1” पासवर्डची वाट पाहत आहे</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>नेटवर्क पुन्हा निवडा आणि पासवर्ड टाइप करा.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>नेटवर्कशी कनेक्ट केलेले नाही</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>“दुरुस्त करा” पुन्हा कनेक्ट करते, किंवा स्वतः नेटवर्क निवडा.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>नेटवर्क केबल जोडलेली नाही</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>ती दोन्ही टोकांना जोडा, किंवा दुसरी केबल वापरून पहा.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>तुम्ही ऑनलाइन आहात.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>तपासले नाही</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>या नेटवर्कसाठी तुम्हाला साइन इन करावे लागेल.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>दिसणाऱ्या पेजवर साइन इन करा, मग पुन्हा तपासा.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>साइन-इन पेज उघडा</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>तारीख किंवा वेळ चुकीची आहे</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>ती बरोबर होईपर्यंत सुरक्षित वेबसाइट लोड होणार नाहीत.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>तारीख आणि वेळ</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>VPN कनेक्शन तुटले आहे</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>“%1” कनेक्ट होईपर्यंत किल स्विच इंटरनेट रोखून ठेवते. “दुरुस्त करा” ते पुन्हा कनेक्ट करते.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>प्रगत नेटवर्क सेटिंग्ज</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>VPN मधून काहीही परत येत नाही</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>“दुरुस्त करा” “%1” पुन्हा कनेक्ट करते.</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>या नेटवर्कला इंटरनेटकडे जाण्याचा मार्ग नाही</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>त्याचा IP पत्ता गेटवेशिवाय हाताने टाइप केला होता.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>राउटर रीस्टार्ट करा. “दुरुस्त करा” नेटवर्कशी पुन्हा कनेक्ट करते.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>तुमचा राउटर उत्तर देत नाही</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>वाटेत काहीतरी कनेक्शन अडवत आहे</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>या नेटवर्कवरील फायरवॉल किंवा तुमचा इंटरनेट प्रदाता ते थांबवत असेल.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>तुम्ही निवडलेले DNS सर्व्हर उत्तर देत नाहीत</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>हे नेटवर्क वेबसाइट शोधण्यासाठी फक्त तेच वापरते. तुम्ही दुसरे निवडू शकता.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>वेबसाइट नावाने सापडत नाहीत</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>नावे शोधणाऱ्या DNS सर्व्हरना काहीही सापडत नाही. “दुरुस्त करा” नेटवर्कशी पुन्हा कनेक्ट करते.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>तुमच्या राउटरच्या पलीकडून उत्तर येत नाही</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>राउटर रीस्टार्ट करा. तुमची इतर डिव्हाइसेसही ऑफलाइन असतील, तर इंटरनेट प्रदात्याला विचारा.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>बंद</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>प्रॉक्सी उत्तर देत नाही</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>ब्राउझर आणि ॲप्स %1 मधून जातात. ते दुरुस्त करा किंवा बंद करा.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>इतर डिव्हाइसेस या PC पर्यंत पोहोचू शकत नाहीत</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>“%1” सार्वजनिक मानले जाते. त्यामुळे इंटरनेट थांबत नाही.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>फायरवॉल</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13501,6 +13755,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>स्क्रीन लॉक असताना चित्र, घड्याळ, तारीख, हवामान आणि सूचना</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>समस्या सोडवा</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>इंटरनेट, ध्वनी किंवा अपडेट का काम करत नाहीत ते शोधा</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15728,6 +15990,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>स्क्रीन केव्हा लॉक होते आणि तुमचा पासवर्ड विचारते</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>इंटरनेट</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>ऑनलाइन जाता येत नाही, किंवा पेज लोड होत नाहीत</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>ध्वनी</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>आवाज येत नाही, किंवा चुकीच्या ठिकाणी येतो</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>अपडेट्स</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>अपडेट तपासता किंवा इंस्टॉल करता येत नाहीत</translation>
         </message>
     </context>
     <context>
@@ -20243,6 +20532,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>तुम्हाला ऐकू आले का?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>चाचणी ध्वनी वाजवा</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>चाचणी ध्वनी वाजवता आला नाही.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>%1 मार्गे</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>होय</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>नाही</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>पुन्हा वाजवा</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>प्ले करा</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>हे वापरून पहा</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20515,6 +20843,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>हे आउटपुट ज्या स्पीकरवर वाजते ते. होम थिएटर रिसीव्हर किंवा सराउंड असलेला TV 5.1 किंवा 7.1 घेऊ शकतो.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>हा PC तो वाजवत आहे. स्पीकर किंवा हेडफोनची स्वतःची वीज, केबल आणि आवाज तपासा.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>आवाज %1 मधून यायला हवा. खात्रीसाठी चाचणी ध्वनी वाजवा.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>ध्वनी काम करत आहे</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>ध्वनी सेवा</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>स्पीकर आणि हेडफोन</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>ध्वनी कुठे वाजतो</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>आवाज</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>आता वाजवत असलेली ॲप्स</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>ध्वनी सेवा काम करत नाही</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>“दुरुस्त करा” ती पुन्हा सुरू करते. जे वाजत आहे ते क्षणभर थांबते.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>साउंड कार्ड न वाजवण्यावर सेट आहे</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>“दुरुस्त करा” ते %1 मधून वाजवते.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>कोणतेही स्पीकर किंवा हेडफोन सापडले नाहीत</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>ते जोडा किंवा ब्लूटूथद्वारे कनेक्ट करा</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>साउंड कार्ड सापडले नाही</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>“डिव्हाइसेस” मध्ये काय हवे ते दिसते.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>डिव्हाइसेस</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>ध्वनी न जोडलेल्या गोष्टीकडे जात आहे</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>ध्वनी</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>ध्वनी म्यूट आहे</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>आवाज जवळजवळ शून्यावर आहे</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>“दुरुस्त करा” %1 चा आवाज पुन्हा वाढवते.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>%1 म्यूट आहे</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>“दुरुस्त करा” ते पुन्हा चालू करते.</translation>
         </message>
     </context>
     <context>
@@ -22565,6 +22996,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS कारण शोधते, काय सापडले ते सांगते आणि काहीही बदलण्याआधी विचारते.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>तपासत आहे</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>दुरुस्त करत आहे</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>त्याने दुरुस्त झाले नाही</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>संभाव्य कारण सापडले</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>त्याने दुरुस्त झाले</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>समस्या सापडली नाही</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>पुन्हा तपासा</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>पुन्हा प्रयत्न करा</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>दुरुस्त करा</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>काय तपासले</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>समस्येची तक्रार करा</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>काहीतरी वेगळे</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>अजूनही काम करत नाही? योग्य भाग आधीच निवडला आहे, आणि वैयक्तिक तपशील काढले जातात.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23516,6 +24006,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>ते इंस्टॉल केल्यास %1 काढले जाईल. अपडेट तुम्ही इंस्टॉल केलेले ॲप कधीच काढून टाकत नाही, म्हणून ते न काढता इंस्टॉल होईपर्यंत हे थांबतात.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>तुम्ही अद्ययावत आहात</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>विराम द्या</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>मोकळी जागा</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>आधीची इंस्टॉलेशन्स</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>रोखून ठेवलेले अपडेट</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>अपडेट सर्व्हर</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>याला तीन मिनिटांपर्यंत लागू शकतात.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>अपडेट्स थांबवले आहेत</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>अपडेट्स %1 रोजी पुन्हा सुरू होतील.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>“दुरुस्त करा” ते आता पुन्हा सुरू करते.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>अपडेटसाठी पुरेशी मोकळी जागा नाही</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>स्टार्ट-अप पार्टिशनवर फक्त %1 शिल्लक आहे. “जागा मोकळी करा” जुन्या सिस्टम आवृत्त्या काढू शकते.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>फक्त %1 शिल्लक आहे.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>जागा मोकळी करा</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>आत्ता काहीतरी इंस्टॉल होत आहे</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>दुसरे इंस्टॉल अजूनही चालू आहे, जसे की आपोआप होणारे सुरक्षा अपडेट्स. ते संपल्यावर पुन्हा प्रयत्न करा.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>आधीचे एक इंस्टॉलेशन अर्धवट थांबले</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>हे दुरुस्त होईपर्यंत दुसरे काहीही इंस्टॉल होऊ शकत नाही. “दुरुस्त करा” तुमचा पासवर्ड विचारते आणि आधी रिस्टोअर पॉइंट तयार करते. याला काही मिनिटे लागू शकतात.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>काही सॉफ्टवेअरमध्ये आवश्यक भाग नाहीत</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>तुम्ही मागे घेतलेला अपडेट दूर ठेवला आहे</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>मागे घेतल्यानंतर दोन आठवड्यांनी, किंवा नवीन अपडेट आल्यावर तो पुन्हा इंस्टॉल होऊ शकतो.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>रिकव्हरी</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>काही सॉफ्टवेअर त्याच्या आवृत्तीवर रोखलेले आहे</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>अपडेट %1 वगळतात, कारण कोणीतरी टर्मिनलमध्ये तसे निवडले.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>अपडेट्स उपलब्ध नाहीत</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>अपडेट सेवा या संगणकावर इंस्टॉल केलेली नाही.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>इंटरनेटपर्यंत पोहोचता येत नाही</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>इंटरनेट तपासा</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS अपडेट्स तपासू शकले नाही</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>तारीख आणि वेळ</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>अपडेट्स</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>प्रत्येक सॉफ्टवेअर स्रोत तपासता आला नाही</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>अपडेट पूर्ण करण्यासाठी रीस्टार्ट करा</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>काही अपडेट्स रीस्टार्ट केल्यानंतरच लागू होतात.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>अपडेट तपासता आणि इंस्टॉल करता येतात.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 अपडेट इंस्टॉल करण्यास तयार आहे</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>%1 अपडेट्स इंस्टॉल करण्यास तयार आहेत</translation>
         </message>
     </context>
     <context>

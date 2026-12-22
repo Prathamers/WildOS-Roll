@@ -4193,6 +4193,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>urklippshistorik urklipp klistra in kopiera saker du kopierat tidigare och rensa dem</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Lös ett problem</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>felsökning felsökare lös ett problem åtgärda få hjälp fungerar inte inget internet inget wifi kan inte ansluta offline inget ljud hör ingenting uppdateringar har fastnat uppdateringen misslyckades troubleshoot</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

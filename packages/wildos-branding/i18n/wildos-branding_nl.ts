@@ -4193,6 +4193,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>klembordgeschiedenis klembord plakken kopiëren plak dingen die je eerder hebt gekopieerd en wis ze</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Een probleem oplossen</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>probleemoplosser problemen oplossen probleem oplossen repareren hulp werkt niet geen internet geen wifi kan geen verbinding maken offline geen geluid niets te horen updates lopen vast update mislukt troubleshoot</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

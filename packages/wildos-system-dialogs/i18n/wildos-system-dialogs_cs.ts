@@ -1016,6 +1016,10 @@
             <source>Remove Windows mode? Windows and the programs in it are deleted.</source>
             <translation>Odebrat režim Windows? Windows a programy v něm se odstraní.</translation>
         </message>
+        <message>
+            <source>Finish an install that was cut off?</source>
+            <translation>Dokončit přerušenou instalaci?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

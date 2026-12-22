@@ -4191,6 +4191,14 @@
             <source>clipboard history paste paste again copy copied copied earlier clipboard manager</source>
             <translation>pano geçmişi yapıştır kopyala daha önce kopyaladıklarınızı yapıştırın ve temizleyin</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Sorun gider</translation>
+        </message>
+        <message>
+            <source>troubleshoot troubleshooter troubleshooting fix a problem get help not working no internet no wifi can't connect offline no sound no audio can't hear updates stuck update failed</source>
+            <translation>sorun giderme sorun giderici sorunu çöz düzelt yardım çalışmıyor internet yok wifi yok bağlanamıyor çevrimdışı ses yok ses gelmiyor duyulmuyor güncelleme takıldı güncelleme başarısız troubleshoot</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

@@ -6022,6 +6022,13 @@
         </message>
     </context>
     <context>
+        <name>FixRow</name>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Soluciona un problema</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderColourPicker</name>
         <message>
             <source>Yellow</source>
@@ -9978,6 +9985,253 @@
         </message>
     </context>
     <context>
+        <name>InternetTopic</name>
+        <message>
+            <source>This PC is online. If one website or app won't load, the problem is probably at its end.</source>
+            <translation>Aquest PC està en línia. Si un lloc web o una aplicació no es carrega, el problema segurament és a l'altra banda.</translation>
+        </message>
+        <message>
+            <source>The connection looks right, but the internet wasn't tested, because updates go through Tor or a proxy.</source>
+            <translation>La connexió sembla correcta, però no s'ha provat Internet perquè les actualitzacions passen per Tor o un servidor intermediari.</translation>
+        </message>
+        <message>
+            <source>Flight mode and switches</source>
+            <translation>Mode avió i interruptors</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Adaptador de xarxa</translation>
+        </message>
+        <message>
+            <source>Your network</source>
+            <translation>La teva xarxa</translation>
+        </message>
+        <message>
+            <source>The internet</source>
+            <translation>Internet</translation>
+        </message>
+        <message>
+            <source>Proxy</source>
+            <translation>Servidor intermediari</translation>
+        </message>
+        <message>
+            <source>Network type</source>
+            <translation>Tipus de xarxa</translation>
+        </message>
+        <message>
+            <source>The network service isn't running</source>
+            <translation>El servei de xarxa no s'està executant</translation>
+        </message>
+        <message>
+            <source>Restart the PC to start it again.</source>
+            <translation>Reinicia el PC per tornar-lo a iniciar.</translation>
+        </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>El mode avió està activat</translation>
+        </message>
+        <message>
+            <source>Flight mode is on, so wireless connections are off.</source>
+            <translation>El mode avió està activat, de manera que les connexions sense fil estan desactivades.</translation>
+        </message>
+        <message>
+            <source>Networking is switched off</source>
+            <translation>La xarxa està desactivada</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>«Corregeix» ho torna a activar.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is switched off on the computer itself</source>
+            <translation>La Wi-Fi està desactivada al mateix ordinador</translation>
+        </message>
+        <message>
+            <source>Look for a Wi-Fi switch or key on it.</source>
+            <translation>Busca-hi un interruptor o una tecla de Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>Wi-Fi is off</source>
+            <translation>El Wi-Fi està desactivat</translation>
+        </message>
+        <message>
+            <source>The network adapter has no driver</source>
+            <translation>L'adaptador de xarxa no té controlador</translation>
+        </message>
+        <message>
+            <source>No network adapter found</source>
+            <translation>No s'ha trobat cap adaptador de xarxa</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>«Dispositius» mostra què necessita.</translation>
+        </message>
+        <message>
+            <source>Shut the PC down, unplug it for a minute, then start it again.</source>
+            <translation>Apaga el PC, desendolla'l durant un minut i torna'l a engegar.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Dispositius</translation>
+        </message>
+        <message>
+            <source>Choose a network</source>
+            <translation>Tria una xarxa</translation>
+        </message>
+        <message>
+            <source>Connected to %1</source>
+            <translation>Connectat a %1</translation>
+        </message>
+        <message>
+            <source>“%1” is waiting for its password</source>
+            <translation>«%1» espera la contrasenya</translation>
+        </message>
+        <message>
+            <source>Choose the network again and type the password.</source>
+            <translation>Torna a triar la xarxa i escriu la contrasenya.</translation>
+        </message>
+        <message>
+            <source>Not connected to a network</source>
+            <translation>No connectat a cap xarxa</translation>
+        </message>
+        <message>
+            <source>Fix connects again, or choose a network yourself.</source>
+            <translation>«Corregeix» torna a connectar, o tria tu una xarxa.</translation>
+        </message>
+        <message>
+            <source>No network cable is plugged in</source>
+            <translation>No hi ha cap cable de xarxa connectat</translation>
+        </message>
+        <message>
+            <source>Plug it in at both ends, or try another cable.</source>
+            <translation>Connecta'l pels dos extrems o prova un altre cable.</translation>
+        </message>
+        <message>
+            <source>You are online.</source>
+            <translation>Tens connexió.</translation>
+        </message>
+        <message>
+            <source>Not tested</source>
+            <translation>No provat</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Aquesta xarxa requereix que hi iniciïs la sessió.</translation>
+        </message>
+        <message>
+            <source>Sign in on the page it shows, then check again.</source>
+            <translation>Inicia la sessió a la pàgina que es mostra i torna a comprovar.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Obre la pàgina d'inici de sessió</translation>
+        </message>
+        <message>
+            <source>The date or time is wrong</source>
+            <translation>La data o l'hora és incorrecta</translation>
+        </message>
+        <message>
+            <source>Secure websites won't load until it's right.</source>
+            <translation>Els llocs web segurs no es carregaran fins que sigui correcta.</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Data i hora</translation>
+        </message>
+        <message>
+            <source>The VPN has dropped</source>
+            <translation>La VPN s'ha desconnectat</translation>
+        </message>
+        <message>
+            <source>The kill switch holds the internet back until “%1” is connected. Fix connects it again.</source>
+            <translation>L'interruptor d'emergència reté Internet fins que «%1» estigui connectada. «Corregeix» la torna a connectar.</translation>
+        </message>
+        <message>
+            <source>Advanced network settings</source>
+            <translation>Configuració avançada de xarxa</translation>
+        </message>
+        <message>
+            <source>Nothing comes back through the VPN</source>
+            <translation>No torna res per la VPN</translation>
+        </message>
+        <message>
+            <source>Fix connects “%1” again.</source>
+            <translation>«Corregeix» torna a connectar «%1».</translation>
+        </message>
+        <message>
+            <source>This network has no way out to the internet</source>
+            <translation>Aquesta xarxa no té sortida a Internet</translation>
+        </message>
+        <message>
+            <source>Its IP address was typed in by hand, without a gateway.</source>
+            <translation>L'adreça IP es va escriure a mà, sense passarel·la.</translation>
+        </message>
+        <message>
+            <source>Restart the router. Fix joins the network again.</source>
+            <translation>Reinicia l'encaminador. «Corregeix» torna a connectar a la xarxa.</translation>
+        </message>
+        <message>
+            <source>Your router isn't answering</source>
+            <translation>L'encaminador no respon</translation>
+        </message>
+        <message>
+            <source>Something on the way blocks the connection</source>
+            <translation>Alguna cosa bloqueja la connexió pel camí</translation>
+        </message>
+        <message>
+            <source>A firewall on this network or your internet provider may be stopping it.</source>
+            <translation>Potser l'atura un tallafoc d'aquesta xarxa o el teu proveïdor d'Internet.</translation>
+        </message>
+        <message>
+            <source>The DNS servers you chose don't answer</source>
+            <translation>Els servidors DNS que has triat no responen</translation>
+        </message>
+        <message>
+            <source>This network uses only those to find websites. You can choose others.</source>
+            <translation>Aquesta xarxa només fa servir aquests per trobar llocs web. En pots triar d'altres.</translation>
+        </message>
+        <message>
+            <source>Websites can't be found by name</source>
+            <translation>No es troben els llocs web pel nom</translation>
+        </message>
+        <message>
+            <source>The DNS servers that look up their names find nothing. Fix joins the network again.</source>
+            <translation>Els servidors DNS que en busquen els noms no troben res. «Corregeix» torna a connectar a la xarxa.</translation>
+        </message>
+        <message>
+            <source>Nothing past your router answers</source>
+            <translation>No respon res més enllà de l'encaminador</translation>
+        </message>
+        <message>
+            <source>Restart the router. If your other devices are offline too, ask your internet provider.</source>
+            <translation>Reinicia l'encaminador. Si els altres dispositius tampoc tenen connexió, pregunta al teu proveïdor d'Internet.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Desactivat</translation>
+        </message>
+        <message>
+            <source>The proxy doesn't answer</source>
+            <translation>El servidor intermediari no respon</translation>
+        </message>
+        <message>
+            <source>Browsers and apps go through %1. Correct it or turn it off.</source>
+            <translation>Els navegadors i les aplicacions passen per %1. Corregeix-lo o desactiva'l.</translation>
+        </message>
+        <message>
+            <source>Other devices can't reach this PC</source>
+            <translation>Altres dispositius no poden arribar a aquest PC</translation>
+        </message>
+        <message>
+            <source>“%1” is treated as public. That doesn't stop the internet.</source>
+            <translation>«%1» es tracta com a pública. Això no atura Internet.</translation>
+        </message>
+        <message>
+            <source>Firewall</source>
+            <translation>Tallafoc</translation>
+        </message>
+    </context>
+    <context>
         <name>KcmHost</name>
         <message>
             <source>%1 is not installed</source>
@@ -13501,6 +13755,14 @@
             <source>The picture, clock, date, weather and notifications when the screen is locked</source>
             <translation>La imatge, el rellotge, la data, el temps i les notificacions quan la pantalla està bloquejada</translation>
         </message>
+        <message>
+            <source>Fix a problem</source>
+            <translation>Soluciona un problema</translation>
+        </message>
+        <message>
+            <source>Find out why the internet, sound or updates don't work</source>
+            <translation>Esbrina per què no funcionen Internet, el so o les actualitzacions</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -15728,6 +15990,33 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Quan es bloqueja la pantalla i et demana la contrasenya</translation>
+        </message>
+    </context>
+    <context>
+        <name>Problems</name>
+        <message>
+            <source>Internet</source>
+            <translation>Internet</translation>
+        </message>
+        <message>
+            <source>Can't get online, or pages won't load</source>
+            <translation>No hi ha connexió o les pàgines no es carreguen</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>So</translation>
+        </message>
+        <message>
+            <source>No sound, or it plays in the wrong place</source>
+            <translation>No hi ha so, o surt per on no toca</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Actualitzacions</translation>
+        </message>
+        <message>
+            <source>Updates won't check or install</source>
+            <translation>Les actualitzacions no es cerquen o no s'instal·len</translation>
         </message>
     </context>
     <context>
@@ -20243,6 +20532,45 @@
         </message>
     </context>
     <context>
+        <name>SoundConfirm</name>
+        <message>
+            <source>Did you hear it?</source>
+            <translation>L'has sentit?</translation>
+        </message>
+        <message>
+            <source>Play a test sound</source>
+            <translation>Reprodueix un so de prova</translation>
+        </message>
+        <message>
+            <source>The test sound couldn't be played.</source>
+            <translation>No s'ha pogut reproduir el so de prova.</translation>
+        </message>
+        <message>
+            <source>Through %1</source>
+            <translation>Mitjançant %1</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Sí</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>No</translation>
+        </message>
+        <message>
+            <source>Play again</source>
+            <translation>Torna a reproduir</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Reprodueix</translation>
+        </message>
+        <message>
+            <source>Try this one</source>
+            <translation>Prova aquest</translation>
+        </message>
+    </context>
+    <context>
         <name>SoundPage</name>
         <message>
             <source>Headphones</source>
@@ -20515,6 +20843,109 @@
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
             <translation>Els altaveus on sona aquesta sortida. Un receptor de cinema a casa o un televisor amb so envoltant pot fer servir 5.1 o 7.1.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundTopic</name>
+        <message>
+            <source>This PC is playing it. Check the power, cable and volume of the speakers or headphones themselves.</source>
+            <translation>Aquest PC el reprodueix. Comprova el corrent, el cable i el volum dels altaveus o auriculars.</translation>
+        </message>
+        <message>
+            <source>Sound should come from %1. Play a test sound to be sure.</source>
+            <translation>El so hauria de sortir per %1. Reprodueix un so de prova per assegurar-te'n.</translation>
+        </message>
+        <message>
+            <source>Sound is working</source>
+            <translation>El so funciona</translation>
+        </message>
+        <message>
+            <source>Sound service</source>
+            <translation>Servei de so</translation>
+        </message>
+        <message>
+            <source>Speakers and headphones</source>
+            <translation>Altaveus i auriculars</translation>
+        </message>
+        <message>
+            <source>Where sound plays</source>
+            <translation>On es reprodueix el so</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Volum</translation>
+        </message>
+        <message>
+            <source>Apps playing now</source>
+            <translation>Aplicacions que sonen ara</translation>
+        </message>
+        <message>
+            <source>The sound service isn't working</source>
+            <translation>El servei de so no funciona</translation>
+        </message>
+        <message>
+            <source>Fix starts it again. Anything playing stops for a moment.</source>
+            <translation>«Corregeix» el torna a iniciar. El que soni s'atura un moment.</translation>
+        </message>
+        <message>
+            <source>The sound card is set not to play</source>
+            <translation>La targeta de so està configurada per no reproduir</translation>
+        </message>
+        <message>
+            <source>Fix plays it through %1.</source>
+            <translation>«Corregeix» el reprodueix per %1.</translation>
+        </message>
+        <message>
+            <source>No speakers or headphones found</source>
+            <translation>No s'han trobat altaveus ni auriculars</translation>
+        </message>
+        <message>
+            <source>Plug some in or connect them over Bluetooth</source>
+            <translation>Connecta'n o enllaça'ls per Bluetooth</translation>
+        </message>
+        <message>
+            <source>No sound card found</source>
+            <translation>No s'ha trobat cap targeta de so</translation>
+        </message>
+        <message>
+            <source>Devices shows what it needs.</source>
+            <translation>«Dispositius» mostra què necessita.</translation>
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation>Dispositius</translation>
+        </message>
+        <message>
+            <source>Sound goes to something that isn't plugged in</source>
+            <translation>El so va a una cosa que no està connectada</translation>
+        </message>
+        <message>
+            <source>Sound</source>
+            <translation>So</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Sound is muted</source>
+            <translation>El so està silenciat</translation>
+        </message>
+        <message>
+            <source>The volume is almost at zero</source>
+            <translation>El volum és gairebé a zero</translation>
+        </message>
+        <message>
+            <source>Fix turns %1 back up.</source>
+            <translation>«Corregeix» torna a apujar el volum de %1.</translation>
+        </message>
+        <message>
+            <source>%1 is muted</source>
+            <translation>%1 està en silenci</translation>
+        </message>
+        <message>
+            <source>Fix switches it back on.</source>
+            <translation>«Corregeix» ho torna a activar.</translation>
         </message>
     </context>
     <context>
@@ -22565,6 +22996,65 @@
         </message>
     </context>
     <context>
+        <name>TroubleshootPage</name>
+        <message>
+            <source>Wild OS looks for the cause, says what it found and asks before it changes anything.</source>
+            <translation>Wild OS busca la causa, diu què ha trobat i pregunta abans de canviar res.</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>S'està comprovant</translation>
+        </message>
+        <message>
+            <source>Fixing</source>
+            <translation>S'està corregint</translation>
+        </message>
+        <message>
+            <source>That didn't fix it</source>
+            <translation>Això no ho ha solucionat</translation>
+        </message>
+        <message>
+            <source>Found the likely cause</source>
+            <translation>S'ha trobat la causa probable</translation>
+        </message>
+        <message>
+            <source>That fixed it</source>
+            <translation>Això ho ha solucionat</translation>
+        </message>
+        <message>
+            <source>No problems found</source>
+            <translation>No s'ha trobat cap problema</translation>
+        </message>
+        <message>
+            <source>Check again</source>
+            <translation>Torna a comprovar</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Torna-ho a provar</translation>
+        </message>
+        <message>
+            <source>Fix</source>
+            <translation>Corregeix</translation>
+        </message>
+        <message>
+            <source>What was checked</source>
+            <translation>Què s'ha comprovat</translation>
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation>Informa d'un problema</translation>
+        </message>
+        <message>
+            <source>Something else</source>
+            <translation>Una altra cosa</translation>
+        </message>
+        <message>
+            <source>Still not working? The right part is already chosen, and personal details are removed.</source>
+            <translation>Encara no funciona? La part correcta ja està triada i es treuen les dades personals.</translation>
+        </message>
+    </context>
+    <context>
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
@@ -23516,6 +24006,157 @@
         <message>
             <source>Installing them would remove %1. An update never takes away an app you installed, so they wait until they can install without removing it.</source>
             <translation>Instal·lar-les eliminaria %1. Una actualització mai treu una aplicació que has instal·lat, així que esperen fins que es puguin instal·lar sense eliminar-la.</translation>
+        </message>
+    </context>
+    <context>
+        <name>UpdatesTopic</name>
+        <message>
+            <source>You're up to date</source>
+            <translation>Estàs al dia</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Posa en pausa</translation>
+        </message>
+        <message>
+            <source>Free space</source>
+            <translation>Espai lliure</translation>
+        </message>
+        <message>
+            <source>Earlier installs</source>
+            <translation>Instal·lacions anteriors</translation>
+        </message>
+        <message>
+            <source>Updates held back</source>
+            <translation>Actualitzacions retingudes</translation>
+        </message>
+        <message>
+            <source>Update servers</source>
+            <translation>Servidors d'actualització</translation>
+        </message>
+        <message>
+            <source>This can take up to three minutes.</source>
+            <translation>Pot trigar fins a tres minuts.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Les actualitzacions estan en pausa</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Les actualitzacions es reprendran el %1.</translation>
+        </message>
+        <message>
+            <source>Fix resumes them now.</source>
+            <translation>«Corregeix» les reprèn ara.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space for updates</source>
+            <translation>No hi ha prou espai lliure per a les actualitzacions</translation>
+        </message>
+        <message>
+            <source>Only %1 is left on the start-up partition. Free up space can clear old system versions.</source>
+            <translation>Només queden %1 a la partició d'arrencada. «Allibera espai» pot esborrar versions antigues del sistema.</translation>
+        </message>
+        <message>
+            <source>Only %1 is left.</source>
+            <translation>Només queden %1.</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Allibera espai</translation>
+        </message>
+        <message>
+            <source>Something is installing right now</source>
+            <translation>Ara mateix s'està instal·lant alguna cosa</translation>
+        </message>
+        <message>
+            <source>Another install is still running, such as the automatic security updates. Try again when it has finished.</source>
+            <translation>Encara s'està executant una altra instal·lació, com les actualitzacions de seguretat automàtiques. Torna-ho a provar quan hagi acabat.</translation>
+        </message>
+        <message>
+            <source>An earlier install was cut off</source>
+            <translation>Una instal·lació anterior es va interrompre</translation>
+        </message>
+        <message>
+            <source>Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.</source>
+            <translation>No es pot instal·lar res més fins que això es corregeixi. «Corregeix» demana la contrasenya i crea primer un punt de restauració. Pot trigar uns minuts.</translation>
+        </message>
+        <message>
+            <source>Some software is missing parts it needs</source>
+            <translation>A algun programari li falten parts que necessita</translation>
+        </message>
+        <message>
+            <source>An update you went back from is being kept away</source>
+            <translation>Es manté apartada una actualització que vas desfer</translation>
+        </message>
+        <message>
+            <source>It can install again two weeks after you went back, or once a newer one is out.</source>
+            <translation>Es podrà tornar a instal·lar dues setmanes després d'haver-la desfet, o quan n'hi hagi una de més nova.</translation>
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation>Recuperació</translation>
+        </message>
+        <message>
+            <source>Some software is held at its version</source>
+            <translation>Algun programari està retingut a la seva versió</translation>
+        </message>
+        <message>
+            <source>Updates skip %1, because someone chose that in a terminal.</source>
+            <translation>Les actualitzacions ometen %1 perquè algú ho va triar en un terminal.</translation>
+        </message>
+        <message>
+            <source>Updates are not available</source>
+            <translation>Les actualitzacions no estan disponibles</translation>
+        </message>
+        <message>
+            <source>The update service is not installed on this computer.</source>
+            <translation>El servei d'actualització no està instal·lat en aquest ordinador.</translation>
+        </message>
+        <message>
+            <source>The internet can't be reached</source>
+            <translation>No es pot arribar a Internet</translation>
+        </message>
+        <message>
+            <source>Check the internet</source>
+            <translation>Comprova Internet</translation>
+        </message>
+        <message>
+            <source>Wild OS could not check for updates</source>
+            <translation>Wild OS no ha pogut cercar actualitzacions</translation>
+        </message>
+        <message>
+            <source>Date and time</source>
+            <translation>Data i hora</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Actualitzacions</translation>
+        </message>
+        <message>
+            <source>Not every software source could be checked</source>
+            <translation>No s'han pogut comprovar totes les fonts de programari</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Reinicia per acabar d'actualitzar</translation>
+        </message>
+        <message>
+            <source>Some updates only take effect after a restart.</source>
+            <translation>Algunes actualitzacions només tenen efecte després de reiniciar.</translation>
+        </message>
+        <message>
+            <source>Updates can be checked and installed.</source>
+            <translation>Les actualitzacions es poden cercar i instal·lar.</translation>
+        </message>
+        <message>
+            <source>1 update is ready to install</source>
+            <translation>1 actualització a punt per instal·lar</translation>
+        </message>
+        <message>
+            <source>%1 updates are ready to install</source>
+            <translation>%1 actualitzacions a punt per instal·lar</translation>
         </message>
     </context>
     <context>

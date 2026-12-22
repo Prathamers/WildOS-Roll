@@ -1016,6 +1016,10 @@
             <source>Remove Windows mode? Windows and the programs in it are deleted.</source>
             <translation>Eliminați Mod Windows? Windows și programele din el vor fi șterse.</translation>
         </message>
+        <message>
+            <source>Finish an install that was cut off?</source>
+            <translation>Finalizați o instalare întreruptă?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
