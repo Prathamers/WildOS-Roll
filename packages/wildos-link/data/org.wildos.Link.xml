@@ -317,7 +317,8 @@
     <!--
       Pairing ended. On success id is the new device's id and reason is
       empty; otherwise id is empty and reason is "refused", "timeout",
-      "cancelled", "mismatch" or "error".
+      "cancelled", "mismatch", "unreachable" (the PC given to PairWith did
+      not answer) or "error".
     -->
     <signal name="PairingFinished">
       <arg name="pairingId" type="s"/>

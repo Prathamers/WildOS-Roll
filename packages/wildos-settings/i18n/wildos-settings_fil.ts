@@ -10612,6 +10612,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>Wala sa network ang PC na ito</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>Naka-off ang mga naka-link na device sa mga network sa trabaho</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>Naka-mark na Public ang “%1”</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>Hindi naka-mark na Home ang “%1”</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>Para mag-link ng isa pang PC, o ng telepono sa Wi-Fi, ikonekta ang dalawa sa parehong network. Gumagana ang teleponong naka-cable kahit walang network.</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>Naka-mark na Trabaho ang “%1”, kaya hindi maabot ng ibang PC at ng mga teleponong nasa Wi-Fi ang PC na ito. Kaya pa rin ng teleponong naka-cable.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>Hindi maabot ng ibang PC at ng mga teleponong nasa Wi-Fi ang PC na ito sa pampublikong network. Baguhin lang ito para sa network na pinagkakatiwalaan mo, hindi kailanman sa café o hotel. Gumagana pa rin ang teleponong naka-cable.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>Hindi maabot ng ibang PC at ng mga teleponong nasa Wi-Fi ang PC na ito hangga't hindi mo mina-mark na Home ang network. Gawin lang ito sa network na pinagkakatiwalaan mo. Gumagana pa rin ang teleponong naka-cable.</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>I-on para sa mga network sa trabaho</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>I-mark na Home</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13366,6 +13409,22 @@
         <message>
             <source>Link</source>
             <translation>I-link</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>Wala pang nahanap. Tingnan ang mga ito sa kabilang PC:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>Bukas din doon ang Mag-link ng device, sa Mga Setting &gt; Mga naka-link na device.</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>Nasa parehong network ito ng PC na ito, “%1”.</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>Naka-mark din na Home ang network na iyon doon, sa Mga Setting &gt; Privacy at seguridad &gt; Firewall.</translation>
         </message>
     </context>
     <context>

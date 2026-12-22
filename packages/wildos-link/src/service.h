@@ -164,8 +164,11 @@ private:
     void onApprovalRequest(const QString &deviceId, const Packet &packet);
     void finishApproval(const QString &reqId, const QString &decision);
     void closePairing(const QString &reason);
-    void startPairing(QTcpSocket *socket, bool initiator);
-    void dialPairing(const QHostAddress &address, quint16 port);
+    // chosen: the id of the PC picked from the nearby list, when that is
+    // who was dialled.
+    void startPairing(QTcpSocket *socket, bool initiator, const QString &chosen = {});
+    void dialPairing(const QHostAddress &address, quint16 port, const QString &chosen = {});
+    void dropHeldCaller();
     void dialUsbPeer();
     void forget(const QString &id, bool tellPeer);
     void announce(const QString &id);
@@ -204,6 +207,10 @@ private:
     QString m_pairingId;
     QTcpServer *m_pairingServer = nullptr;
     QPointer<Pairing> m_pairing;
+    // The PC m_pairing dialled, until there is a code to compare, and the
+    // call that came in meanwhile (startPairing).
+    QString m_pairingChosen;
+    QPointer<QTcpSocket> m_heldCaller;
     QTimer *m_pairingTimer = nullptr;
     QPointer<BeaconAdvert> m_beaconAdvert;
     QPointer<BeaconScan> m_beaconScan;

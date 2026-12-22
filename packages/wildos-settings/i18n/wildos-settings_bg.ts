@@ -10612,6 +10612,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>Този компютър не е в мрежа</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>Свързаните устройства са изключени в служебни мрежи</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>„%1“ е отбелязана като Обществена</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>„%1“ не е отбелязана като Домашна</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>За да свържете друг компютър или телефон през Wi-Fi, включете и двете устройства в една и съща мрежа. Телефон с кабел работи и без мрежа.</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>„%1“ е отбелязана като Служебна, затова други компютри и телефони по Wi-Fi не могат да достигнат до този компютър. Телефон с кабел все още може.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>Други компютри и телефони по Wi-Fi не могат да достигнат до този компютър в обществена мрежа. Променете това само за мрежа, на която имате доверие, никога в кафене или хотел. Телефон с кабел все още работи.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>Други компютри и телефони по Wi-Fi не могат да достигнат до този компютър, докато не отбележите мрежата като Домашна. Правете това само в мрежа, на която имате доверие. Телефон с кабел все още работи.</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>Включване за служебни мрежи</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>Отбелязване като Домашна</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13366,6 +13409,22 @@
         <message>
             <source>Link</source>
             <translation>Свързване</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>Още нищо не е намерено. Проверете следното на другия компютър:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>Свързване на устройство е отворено и там, в Настройки &gt; Свързани устройства.</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>Той е в същата мрежа като този компютър, „%1“.</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>Тази мрежа е отбелязана като Домашна и там, в Настройки &gt; Поверителност и защита &gt; Защитна стена.</translation>
         </message>
     </context>
     <context>

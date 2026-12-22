@@ -10612,6 +10612,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>এই পিসি কোনো নেটওয়ার্কে নেই</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>কাজের নেটওয়ার্কে লিঙ্ক করা ডিভাইস বন্ধ আছে</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>“%1” সর্বজনীন হিসেবে চিহ্নিত</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>“%1” বাড়ি হিসেবে চিহ্নিত নয়</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>আরেকটি পিসি, বা Wi-Fi-এর মাধ্যমে কোনো ফোন লিঙ্ক করতে, দুটিকেই একই নেটওয়ার্কে সংযুক্ত করুন। কেবলে লাগানো ফোন নেটওয়ার্ক ছাড়াই কাজ করে।</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>“%1” কাজ হিসেবে চিহ্নিত, তাই অন্যান্য পিসি এবং Wi-Fi-এ থাকা ফোন এই পিসিতে পৌঁছাতে পারে না। কেবলে লাগানো ফোন এখনও পারে।</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>সর্বজনীন নেটওয়ার্কে অন্যান্য পিসি এবং Wi-Fi-এ থাকা ফোন এই পিসিতে পৌঁছাতে পারে না। শুধু আপনার বিশ্বস্ত নেটওয়ার্কের জন্য এটি বদলান, কখনও ক্যাফে বা হোটেলে নয়। কেবলে লাগানো ফোন এখনও কাজ করে।</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>আপনি নেটওয়ার্কটিকে বাড়ি হিসেবে চিহ্নিত না করা পর্যন্ত অন্যান্য পিসি এবং Wi-Fi-এ থাকা ফোন এই পিসিতে পৌঁছাতে পারে না। শুধু আপনার বিশ্বস্ত নেটওয়ার্কে এটি করুন। কেবলে লাগানো ফোন এখনও কাজ করে।</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>কাজের নেটওয়ার্কের জন্য চালু করুন</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>বাড়ি হিসেবে চিহ্নিত করুন</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13366,6 +13409,22 @@
         <message>
             <source>Link</source>
             <translation>লিঙ্ক করুন</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>এখনও কিছু পাওয়া যায়নি। অন্য পিসিতে এগুলো দেখুন:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>সেখানেও সেটিংস &gt; লিঙ্ক করা ডিভাইস-এ একটি ডিভাইস লিঙ্ক করুন খোলা আছে।</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>সেটি এই পিসির মতো একই নেটওয়ার্কে আছে, “%1”।</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>সেখানেও সেটিংস &gt; গোপনীয়তা ও নিরাপত্তা &gt; ফায়ারওয়াল-এ ওই নেটওয়ার্ক বাড়ি হিসেবে চিহ্নিত আছে।</translation>
         </message>
     </context>
     <context>

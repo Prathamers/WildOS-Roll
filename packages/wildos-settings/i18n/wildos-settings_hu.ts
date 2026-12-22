@@ -10604,6 +10604,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>Ez a számítógép nincs hálózaton</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>A társított eszközök ki vannak kapcsolva munkahelyi hálózatokon</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>„%1” Nyilvános jelölésű</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>„%1” nem Otthoni jelölésű</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>Másik számítógép vagy Wi-Fi-n lévő telefon társításához csatlakoztassa mindkettőt ugyanahhoz a hálózathoz. A kábellel csatlakoztatott telefon hálózat nélkül is működik.</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>„%1” Munkahelyi jelölésű, ezért más számítógépek és a Wi-Fi-n lévő telefonok nem érik el ezt a számítógépet. A kábellel csatlakoztatott telefon továbbra is eléri.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>Nyilvános hálózaton más számítógépek és a Wi-Fi-n lévő telefonok nem érik el ezt a számítógépet. Ezt csak megbízható hálózatnál módosítsa, kávézóban vagy szállodában soha. A kábellel csatlakoztatott telefon továbbra is működik.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>Más számítógépek és a Wi-Fi-n lévő telefonok nem érik el ezt a számítógépet, amíg a hálózatot Otthoninak nem jelöli. Ezt csak megbízható hálózaton tegye. A kábellel csatlakoztatott telefon továbbra is működik.</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>Bekapcsolás munkahelyi hálózatokon</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>Megjelölés Otthoniként</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13358,6 +13401,22 @@
         <message>
             <source>Link</source>
             <translation>Társítás</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>Még nincs találat. Ellenőrizze ezeket a másik számítógépen:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>Az Eszköz társítása ott is nyitva van, itt: Beállítások &gt; Társított eszközök.</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>Ugyanazon a hálózaton van, mint ez a számítógép: „%1”.</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>Ez a hálózat ott is Otthoni jelölésű, itt: Beállítások &gt; Adatvédelem és biztonság &gt; Tűzfal.</translation>
         </message>
     </context>
     <context>

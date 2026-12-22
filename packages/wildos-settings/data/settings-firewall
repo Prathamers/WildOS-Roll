@@ -161,6 +161,26 @@ def askable(net):
             and not usb_link(net["device"]))
 
 
+def linked_devices(cfg, net):
+    """Whether this PC's linked phones and PCs, and one being linked, can
+    reach it on this network."""
+    trust = cfg["networks"].get(net["uuid"])
+    if trust in ("public", UNANSWERED):
+        return False
+    return trust == "home" or trust == "work" and cfg["work"]["link"] or usb_link(net["device"])
+
+
+def link_word(cfg, net):
+    """The same for Settings > Linked devices: "open", or "closed" where
+    calling the network something else would let them in. Empty for what is
+    not a network to meet other PCs on: a phone's cable, this computer's own
+    hotspot, or one with no IPv4 address, which is how they find each other."""
+    if (net["type"] not in ("802-11-wireless", "802-3-ethernet") or not net["v4"] or net.get("shared")
+            or usb_link(net["device"])):
+        return ""
+    return "open" if linked_devices(cfg, net) else "closed"
+
+
 # mDNS, as Wild OS has always let in: how printers, Chromecasts and AirPlay
 # speakers are found and announce themselves. Windows PCs find this one
 # through File sharing's own wsdd2 port.
@@ -453,7 +473,7 @@ def ruleset(cfg, level, nets, session, extras):
         if trust in ("public", UNANSWERED):
             continue
         work = trust == "work"
-        if os.path.exists(PHONE_LINK) and (trust == "home" or work and cfg["work"]["link"] or usb_link(dev)):
+        if os.path.exists(PHONE_LINK) and linked_devices(cfg, net):
             for proto, port in PHONE_LINK_PORTS:
                 body += accept_lines(dev, net, proto, port, "network")
         if cfg["discovery"] and level != "maximum":
@@ -541,7 +561,7 @@ def apply():
         "loaded": bool(loaded and cfg["enabled"]),
         "level": level,
         "next_expiry": min(expiries) if expiries else 0,
-        "networks": [dict(n, trust=cfg["networks"].get(n["uuid"], ""),
+        "networks": [dict(n, trust=cfg["networks"].get(n["uuid"], ""), link=link_word(cfg, n),
                           ask=cfg["networks"].get(n["uuid"], UNANSWERED) == UNANSWERED and askable(n)) for n in nets],
     })
     return loaded

@@ -10604,6 +10604,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>PC ini tidak tersambung ke jaringan</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>Perangkat tertaut nonaktif di jaringan kantor</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>“%1” ditandai sebagai Publik</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>“%1” tidak ditandai sebagai Rumah</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>Untuk menautkan PC lain, atau ponsel lewat Wi-Fi, sambungkan keduanya ke jaringan yang sama. Ponsel dengan kabel berfungsi tanpa jaringan.</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>“%1” ditandai sebagai Kantor, jadi PC lain dan ponsel di Wi-Fi tidak dapat menjangkau PC ini. Ponsel dengan kabel masih bisa.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>PC lain dan ponsel di Wi-Fi tidak dapat menjangkau PC ini di jaringan publik. Ubah ini hanya untuk jaringan yang Anda percayai, jangan pernah di kafe atau hotel. Ponsel dengan kabel tetap berfungsi.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>PC lain dan ponsel di Wi-Fi tidak dapat menjangkau PC ini sampai Anda menandai jaringan sebagai Rumah. Lakukan ini hanya di jaringan yang Anda percayai. Ponsel dengan kabel tetap berfungsi.</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>Aktifkan untuk jaringan kantor</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>Tandai sebagai Rumah</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13358,6 +13401,22 @@
         <message>
             <source>Link</source>
             <translation>Tautkan</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>Belum ada yang ditemukan. Periksa hal berikut di PC lain:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>Tautkan perangkat juga terbuka di sana, di Pengaturan &gt; Perangkat tertaut.</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>PC itu berada di jaringan yang sama dengan PC ini, “%1”.</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>Jaringan itu juga ditandai sebagai Rumah di sana, di Pengaturan &gt; Privasi dan keamanan &gt; Firewall.</translation>
         </message>
     </context>
     <context>

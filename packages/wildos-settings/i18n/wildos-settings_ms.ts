@@ -10604,6 +10604,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>PC ini tidak berada pada rangkaian</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>Peranti dipautkan dimatikan pada rangkaian kerja</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>“%1” ditandai sebagai Awam</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>“%1” tidak ditandai sebagai Rumah</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>Untuk memautkan PC lain, atau telefon melalui Wi-Fi, sambungkan kedua-duanya ke rangkaian yang sama. Telefon dengan kabel berfungsi tanpa rangkaian.</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>“%1” ditandai sebagai Kerja, jadi PC lain dan telefon pada Wi-Fi tidak dapat mencapai PC ini. Telefon dengan kabel masih boleh.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>PC lain dan telefon pada Wi-Fi tidak dapat mencapai PC ini pada rangkaian awam. Tukar ini hanya untuk rangkaian yang anda percayai, jangan sekali-kali di kafe atau hotel. Telefon dengan kabel masih berfungsi.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>PC lain dan telefon pada Wi-Fi tidak dapat mencapai PC ini sehingga anda menandai rangkaian sebagai Rumah. Lakukan ini hanya pada rangkaian yang anda percayai. Telefon dengan kabel masih berfungsi.</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>Hidupkan untuk rangkaian kerja</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>Tandai sebagai Rumah</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13358,6 +13401,22 @@
         <message>
             <source>Link</source>
             <translation>Pautkan</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>Belum ada apa-apa ditemui. Semak perkara ini pada PC yang satu lagi:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>Pautkan peranti turut dibuka di sana, dalam Tetapan &gt; Peranti dipautkan.</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>PC itu berada pada rangkaian yang sama dengan PC ini, “%1”.</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>Rangkaian itu turut ditandai sebagai Rumah di sana, dalam Tetapan &gt; Privasi dan keselamatan &gt; Tembok api.</translation>
         </message>
     </context>
     <context>

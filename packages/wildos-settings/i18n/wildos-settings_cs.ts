@@ -10620,6 +10620,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>Tento počítač není v žádné síti</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>Propojená zařízení jsou v pracovních sítích vypnutá</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>Síť „%1“ je označená jako Veřejná</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>Síť „%1“ není označená jako Domácí</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>Chcete-li propojit jiný počítač nebo telefon přes Wi-Fi, připojte obě zařízení ke stejné síti. Telefon připojený kabelem funguje i bez ní.</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>Síť „%1“ je označená jako Pracovní, takže se jiné počítače ani telefony přes Wi-Fi s tímto počítačem nespojí. Telefon připojený kabelem stále ano.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>Ve veřejné síti se jiné počítače ani telefony přes Wi-Fi s tímto počítačem nespojí. Změňte to jen u sítě, které důvěřujete, nikdy v kavárně nebo hotelu. Telefon připojený kabelem stále funguje.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>Jiné počítače ani telefony přes Wi-Fi se s tímto počítačem nespojí, dokud síť neoznačíte jako Domácí. Udělejte to jen v síti, které důvěřujete. Telefon připojený kabelem stále funguje.</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>Zapnout pro pracovní sítě</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>Označit jako Domácí</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13374,6 +13417,22 @@
         <message>
             <source>Link</source>
             <translation>Propojit</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>Zatím se nic nenašlo. Na druhém počítači zkontrolujte:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>Je na něm také otevřené Propojit zařízení, v Nastavení &gt; Propojená zařízení.</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>Je ve stejné síti jako tento počítač, „%1“.</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>Tato síť je i na něm označená jako Domácí, v Nastavení &gt; Ochrana osobních údajů a zabezpečení &gt; Brána firewall.</translation>
         </message>
     </context>
     <context>

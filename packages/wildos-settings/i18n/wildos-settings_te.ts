@@ -10612,6 +10612,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>ఈ PC ఏ నెట్‌వర్క్‌లోనూ లేదు</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>పని నెట్‌వర్క్‌లలో లింక్ చేసిన పరికరాలు ఆఫ్‌లో ఉన్నాయి</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>“%1” పబ్లిక్‌గా గుర్తించబడింది</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>“%1” హోమ్‌గా గుర్తించబడలేదు</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>మరో PCని, లేదా Wi-Fi ద్వారా ఫోన్‌ను లింక్ చేయడానికి, రెండింటినీ ఒకే నెట్‌వర్క్‌కు కనెక్ట్ చేయండి. కేబుల్‌తో ఉన్న ఫోన్ నెట్‌వర్క్ లేకుండానే పని చేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>“%1” పనిగా గుర్తించబడింది, కాబట్టి ఇతర PCలు, Wi-Fiలో ఉన్న ఫోన్‌లు ఈ PCని చేరుకోలేవు. కేబుల్‌తో ఉన్న ఫోన్ ఇప్పటికీ చేరుకోగలదు.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>పబ్లిక్ నెట్‌వర్క్‌లో ఇతర PCలు, Wi-Fiలో ఉన్న ఫోన్‌లు ఈ PCని చేరుకోలేవు. మీరు నమ్మే నెట్‌వర్క్‌కు మాత్రమే దీన్ని మార్చండి, కేఫ్ లేదా హోటల్‌లో ఎప్పుడూ వద్దు. కేబుల్‌తో ఉన్న ఫోన్ ఇప్పటికీ పని చేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>మీరు నెట్‌వర్క్‌ను హోమ్‌గా గుర్తించే వరకు ఇతర PCలు, Wi-Fiలో ఉన్న ఫోన్‌లు ఈ PCని చేరుకోలేవు. మీరు నమ్మే నెట్‌వర్క్‌లో మాత్రమే ఇలా చేయండి. కేబుల్‌తో ఉన్న ఫోన్ ఇప్పటికీ పని చేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>పని నెట్‌వర్క్‌ల కోసం ఆన్ చేయి</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>హోమ్‌గా గుర్తించు</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13366,6 +13409,22 @@
         <message>
             <source>Link</source>
             <translation>లింక్ చేయి</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>ఇంకా ఏదీ కనుగొనబడలేదు. మరో PCలో వీటిని తనిఖీ చేయండి:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>అక్కడ కూడా సెట్టింగ్‌లు &gt; లింక్ చేసిన పరికరాలులో పరికరాన్ని లింక్ చేయి తెరిచి ఉంది.</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>అది ఈ PC ఉన్న నెట్‌వర్క్‌లోనే ఉంది, “%1”.</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>అక్కడ కూడా సెట్టింగ్‌లు &gt; గోప్యత మరియు భద్రత &gt; ఫైర్‌వాల్లో ఆ నెట్‌వర్క్ హోమ్‌గా గుర్తించబడి ఉంది.</translation>
         </message>
     </context>
     <context>

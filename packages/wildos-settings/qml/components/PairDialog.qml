@@ -9,16 +9,57 @@ import WildOS.UI as UI
 // digit code both screens show, compared by the person before either side
 // trusts the other. The phone finds this computer over Bluetooth and
 // connects over the local network, or over a USB cable; a PC picked from
-// the list is dialled over the local network.
+// the list is dialled over the local network. A network that turns both
+// away is said at once, and what to check on the other PC once a while has
+// passed with nothing found.
 T.Dialog {
     id: dialog
 
     readonly property string pairState: PhoneLink.pairingState
     readonly property bool withPhone: PhoneLink.pairingPeerType !== "desktop"
 
+    readonly property bool searching: pairState === "waiting" && PhoneLink.nearby.length === 0
+    // Looking on a network where another PC could answer.
+    readonly property bool hunting: visible && searching && !networkNotice.blocked && !networkNotice.offline
+    // Long enough with nothing found to say what could be wrong.
+    property bool quiet: false
+    readonly property string networkName: {
+        const open = networkNotice.open;
+        const net = open.find(n => n.uuid === NetworkSettings.current.uuid) || open[0] || NetworkSettings.current;
+        return net.name || "";
+    }
+
     function start() {
-        PhoneLink.startPairing();
+        look();
         open();
+    }
+
+    function look() {
+        quiet = false;
+        if (quietTimer.running) {
+            quietTimer.restart();
+        }
+        PhoneLink.startPairing();
+    }
+
+    onHuntingChanged: quiet = false
+
+    Timer {
+        id: quietTimer
+        interval: 15000
+        running: dialog.hunting && !dialog.quiet
+        onTriggered: dialog.quiet = true
+    }
+
+    // Let in now: the two minutes start again, also when they ran out over
+    // the password.
+    Connections {
+        target: Firewall
+        function onDone(what) {
+            if (dialog.opened && (what === "trust" || what === "link") && (dialog.pairState === "waiting" || dialog.pairState === "failed")) {
+                dialog.look();
+            }
+        }
     }
 
     parent: T.Overlay.overlay
@@ -52,10 +93,10 @@ T.Dialog {
 
     background: UI.BoxShadow {
         radius: 14
-        surfaceColor: Qt.rgba(24 / 255, 26 / 255, 34 / 255, 0.96)
+        surfaceColor: UI.Style.glassDialog
         borderWidth: 1
-        borderColor: Qt.rgba(1, 1, 1, 0.093)
-        color: Qt.rgba(0, 0, 0, 0.5)
+        borderColor: UI.Style.borderDialog
+        color: UI.Style.shadowDialog
         verticalOffset: 30
         blur: 1.0
         blurMax: 64
@@ -117,9 +158,9 @@ T.Dialog {
             Layout.fillWidth: true
             implicitHeight: codeColumn.implicitHeight + 38
             radius: 12
-            color: Qt.rgba(1, 1, 1, 0.051)
+            color: UI.Style.tone(0.051)
             border.width: 1
-            border.color: Qt.rgba(1, 1, 1, 0.07)
+            border.color: UI.Style.tone(0.07)
 
             ColumnLayout {
                 id: codeColumn
@@ -162,10 +203,20 @@ T.Dialog {
             }
         }
 
+        LinkNetworkNotice {
+            id: networkNotice
+            visible: wanted && (dialog.pairState === "waiting" || dialog.pairState === "failed")
+            saysOffline: true
+            saysSecond: dialog.quiet && dialog.searching
+            iconCircle: 36
+            iconSize: 18
+            titleSize: 14
+        }
+
         ColumnLayout {
             Layout.fillWidth: true
             spacing: 6
-            visible: dialog.pairState === "waiting"
+            visible: dialog.pairState === "waiting" && !(dialog.searching && (networkNotice.blocked || networkNotice.offline))
 
             UI.Label {
                 Layout.fillWidth: true
@@ -175,11 +226,52 @@ T.Dialog {
 
             UI.Label {
                 Layout.fillWidth: true
-                visible: PhoneLink.nearby.length === 0
+                visible: dialog.searching && !dialog.quiet
                 text: qsTr("On another Wild OS PC on this network, open Settings > Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.")
                 color: UI.Style.inkMuted
                 wrapMode: Text.Wrap
                 elide: Text.ElideNone
+            }
+
+            UI.Label {
+                Layout.fillWidth: true
+                visible: dialog.searching && dialog.quiet
+                text: qsTr("Nothing found yet. Check these on the other PC:")
+                color: UI.Style.inkMuted
+                wrapMode: Text.Wrap
+                elide: Text.ElideNone
+            }
+
+            Repeater {
+                model: dialog.searching && dialog.quiet ? [
+                    qsTr("Link a device is open there too, in Settings > Linked devices."),
+                    dialog.networkName.length > 0 ? qsTr("It's on the same network as this PC, “%1”.").arg(dialog.networkName) : "",
+                    qsTr("That network is marked as Home there too, in Settings > Privacy and security > Firewall.")
+                ].filter(line => line.length > 0) : []
+
+                delegate: RowLayout {
+                    id: checkRow
+                    required property string modelData
+                    Layout.fillWidth: true
+                    spacing: 8
+
+                    Rectangle {
+                        Layout.alignment: Qt.AlignTop
+                        Layout.topMargin: 7
+                        implicitWidth: 4
+                        implicitHeight: 4
+                        radius: 2
+                        color: UI.Style.inkMuted
+                    }
+
+                    UI.Label {
+                        Layout.fillWidth: true
+                        text: checkRow.modelData
+                        color: UI.Style.inkMuted
+                        wrapMode: Text.Wrap
+                        elide: Text.ElideNone
+                    }
+                }
             }
 
             Repeater {
@@ -219,12 +311,11 @@ T.Dialog {
                 Layout.fillWidth: true
             }
 
-
             UI.Button {
                 visible: dialog.pairState === "failed"
                 kind: "primary"
                 text: qsTr("Try again")
-                onClicked: PhoneLink.startPairing()
+                onClicked: dialog.look()
             }
 
             UI.Button {

@@ -10612,6 +10612,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>Den här datorn är inte på något nätverk</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>Länkade enheter är av på arbetsnätverk</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>”%1” är markerat som Offentligt</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>”%1” är inte markerat som Hem</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>Om du vill länka en annan dator, eller en telefon via Wi-Fi, ansluter du båda till samma nätverk. En telefon med kabel fungerar utan.</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>”%1” är markerat som Arbete, så andra datorer och telefoner på Wi-Fi kan inte nå den här datorn. En telefon med kabel kan fortfarande det.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>Andra datorer och telefoner på Wi-Fi kan inte nå den här datorn på ett offentligt nätverk. Ändra det bara för ett nätverk du litar på, aldrig på ett kafé eller hotell. En telefon med kabel fungerar fortfarande.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>Andra datorer och telefoner på Wi-Fi kan inte nå den här datorn förrän du markerar nätverket som Hem. Gör det bara på ett nätverk du litar på. En telefon med kabel fungerar fortfarande.</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>Aktivera för arbetsnätverk</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>Markera som Hem</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13366,6 +13409,22 @@
         <message>
             <source>Link</source>
             <translation>Länka</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>Inget hittat än. Kontrollera detta på den andra datorn:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>Länka en enhet är öppet där också, i Inställningar &gt; Länkade enheter.</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>Den är på samma nätverk som den här datorn, ”%1”.</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>Nätverket är markerat som Hem där också, i Inställningar &gt; Sekretess och säkerhet &gt; Brandvägg.</translation>
         </message>
     </context>
     <context>

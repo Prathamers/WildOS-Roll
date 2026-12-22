@@ -10604,6 +10604,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>พีซีนี้ไม่ได้อยู่ในเครือข่าย</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>อุปกรณ์ที่เชื่อมโยงปิดอยู่บนเครือข่ายที่ทำงาน</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>“%1” ตั้งเป็นสาธารณะ</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>“%1” ยังไม่ได้ตั้งเป็นบ้าน</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>หากต้องการเชื่อมโยงพีซีเครื่องอื่นหรือโทรศัพท์ผ่าน Wi-Fi ให้เชื่อมต่อทั้งสองเครื่องกับเครือข่ายเดียวกัน โทรศัพท์ที่ต่อสายใช้ได้โดยไม่ต้องมีเครือข่าย</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>“%1” ตั้งเป็นที่ทำงาน พีซีเครื่องอื่นและโทรศัพท์บน Wi-Fi จึงเข้าถึงพีซีนี้ไม่ได้ โทรศัพท์ที่ต่อสายยังเข้าถึงได้</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>พีซีเครื่องอื่นและโทรศัพท์บน Wi-Fi เข้าถึงพีซีนี้บนเครือข่ายสาธารณะไม่ได้ เปลี่ยนเฉพาะกับเครือข่ายที่คุณเชื่อถือเท่านั้น อย่าเปลี่ยนในร้านกาแฟหรือโรงแรม โทรศัพท์ที่ต่อสายยังใช้ได้</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>พีซีเครื่องอื่นและโทรศัพท์บน Wi-Fi เข้าถึงพีซีนี้ไม่ได้จนกว่าคุณจะตั้งเครือข่ายเป็นบ้าน ทำเช่นนี้เฉพาะบนเครือข่ายที่คุณเชื่อถือเท่านั้น โทรศัพท์ที่ต่อสายยังใช้ได้</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>เปิดสำหรับเครือข่ายที่ทำงาน</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>ตั้งเป็นบ้าน</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13358,6 +13401,22 @@
         <message>
             <source>Link</source>
             <translation>เชื่อมโยง</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>ยังไม่พบอะไร ตรวจสอบสิ่งเหล่านี้บนพีซีอีกเครื่อง:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>เชื่อมโยงอุปกรณ์เปิดอยู่บนเครื่องนั้นด้วย ในการตั้งค่า &gt; อุปกรณ์ที่เชื่อมโยง</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>เครื่องนั้นอยู่ในเครือข่ายเดียวกับพีซีนี้ “%1”</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>เครือข่ายนั้นตั้งเป็นบ้านบนเครื่องนั้นด้วย ในการตั้งค่า &gt; ความเป็นส่วนตัวและความปลอดภัย &gt; ไฟร์วอลล์</translation>
         </message>
     </context>
     <context>

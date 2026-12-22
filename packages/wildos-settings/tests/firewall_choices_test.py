@@ -145,6 +145,32 @@ class Choices(unittest.TestCase):
         self.assertNotIn("1719", self.rules)
         self.assertNotEqual(self.run_helper("service", "link", "on"), 0)
 
+    def test_link_word_says_what_the_rules_do(self):
+        # What Settings > Linked devices goes by, against the rules, also at
+        # Maximum protection.
+        for level in ("standard", "maximum"):
+            with open(self.fw.LEVEL_FILE, "w", encoding="utf-8") as f:
+                f.write(level)
+            for trust in ("", "unanswered", "public", "work", "work+", "home"):
+                cfg = {"networks": {A: trust.rstrip("+")} if trust else {}, "work": {"link": trust == "work+"}}
+                with open(self.fw.CONFIG, "w", encoding="utf-8") as f:
+                    json.dump(cfg, f)
+                self.assertEqual(self.run_helper("apply"), 0)
+                self.assertEqual(self.state()["link"], "open" if trust in ("work+", "home") else "closed", (level, trust))
+                for port in ("tcp dport 1716", "tcp dport 1717", "udp dport 1718"):
+                    self.assertEqual(port in self.rules, self.state()["link"] == "open", (level, trust, port))
+
+    def test_link_word_is_for_networks_to_meet_on(self):
+        for network in (net(kind="bluetooth"), net(shared=True), dict(net(), v4=[])):
+            self.nets = [network]
+            self.run_helper("apply")
+            self.assertEqual(self.state()["link"], "", network)
+        self.nets = [net()]
+        self.fw.usb_link = lambda dev: True
+        self.run_helper("apply")
+        self.assertEqual(self.state()["link"], "")
+        self.assertIn("tcp dport 1717", self.rules, "a phone's cable is always let in")
+
     def test_port_added_at_work(self):
         self.run_helper("trust", A, "work")
         self.assertEqual(self.run_helper("allow", "Web", "8080", "tcp", "network", "-", "forever", "work"), 0)

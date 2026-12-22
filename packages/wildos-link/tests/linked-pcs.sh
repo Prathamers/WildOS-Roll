@@ -1,7 +1,8 @@
 #!/bin/sh
 # Two Wild OS PCs and a stranger's, as three containers on one network,
 # each with its own session bus, the fakes in fakes.py and the real
-# daemon. Proves: finding each other, pairing with matching codes, the
+# daemon. Proves: finding each other, pairing with matching codes, also
+# when both people press Link at the same moment, the
 # clipboard both ways (and a secret staying put), a file between linked
 # PCs, re-finding a PC after its address changes, and a stranger's offer
 # declined then accepted.
@@ -54,6 +55,24 @@ check $? "pc-b finds pc-a too"
 link c "Nearby" | grep -q "pc-a"
 [ $? != 0 ]
 check $? "pc-c, not looking, lists nobody"
+
+# Both people press Link at the same moment, a few times over, as each
+# time the two calls cross differently.
+same=0
+for round in 1 2 3 4 5 6; do
+    x a ": > /tmp/mon.log"; x b ": > /tmp/mon.log"
+    at=$(($(date +%s) + 2))
+    x a "python3 /t/linkctl.py pairat $B $at" >/dev/null 2>&1 &
+    x b "python3 /t/linkctl.py pairat $A $at" >/dev/null 2>&1 &
+    wait
+    sleep 2
+    codeA=$(x a "grep -o \"'[0-9]* [0-9]*'\" /tmp/mon.log | tail -1"); codeB=$(x b "grep -o \"'[0-9]* [0-9]*'\" /tmp/mon.log | tail -1")
+    [ -n "$codeA" ] && [ "$codeA" = "$codeB" ] && same=$((same + 1))
+    for n in a b; do link $n CancelPairing >/dev/null; link $n "Pair network" >/dev/null; done
+    sleep 3
+done
+[ "$same" = 6 ]
+check $? "Link pressed on both at the same moment gives both the same code ($same of 6)"
 
 link a "PairWith $B" >/dev/null
 sleep 3

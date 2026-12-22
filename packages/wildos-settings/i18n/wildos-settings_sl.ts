@@ -10628,6 +10628,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>Ta računalnik ni v omrežju</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>Povezane naprave so v službenih omrežjih izklopljene</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>Omrežje „%1“ je označeno kot Javno</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>Omrežje „%1“ ni označeno kot Domače</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>Če želite povezati drug računalnik ali telefon prek omrežja Wi-Fi, oba povežite v isto omrežje. Telefon, priključen s kablom, deluje tudi brez njega.</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>Omrežje „%1“ je označeno kot Službeno, zato drugi računalniki in telefoni v omrežju Wi-Fi ne morejo doseči tega računalnika. Telefon, priključen s kablom, ga še vedno lahko.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>V javnem omrežju drugi računalniki in telefoni v omrežju Wi-Fi ne morejo doseči tega računalnika. To spremenite samo za omrežje, ki mu zaupate, nikoli v kavarni ali hotelu. Telefon, priključen s kablom, še vedno deluje.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>Drugi računalniki in telefoni v omrežju Wi-Fi ne morejo doseči tega računalnika, dokler omrežja ne označite kot Domače. To storite samo v omrežju, ki mu zaupate. Telefon, priključen s kablom, še vedno deluje.</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>Vklopi za službena omrežja</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>Označi kot Domače</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13382,6 +13425,22 @@
         <message>
             <source>Link</source>
             <translation>Poveži</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>Nič še ni najdeno. Na drugem računalniku preverite:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>Tudi tam je odprto Poveži napravo, v Nastavitve &gt; Povezane naprave.</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>Je v istem omrežju kot ta računalnik, „%1“.</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>To omrežje je tudi tam označeno kot Domače, v Nastavitve &gt; Zasebnost in varnost &gt; Požarni zid.</translation>
         </message>
     </context>
     <context>

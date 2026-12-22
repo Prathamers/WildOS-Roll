@@ -10612,6 +10612,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>இந்தக் கணினி எந்த நெட்வொர்க்கிலும் இல்லை</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>பணியிட நெட்வொர்க்குகளில் இணைக்கப்பட்ட சாதனங்கள் முடக்கப்பட்டுள்ளன</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>“%1” பொது எனக் குறிக்கப்பட்டுள்ளது</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>“%1” வீடு எனக் குறிக்கப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>வேறொரு கணினியை, அல்லது Wi-Fi வழியாக ஃபோனை இணைக்க, இரண்டையும் ஒரே நெட்வொர்க்கில் இணைக்கவும். கேபிளில் உள்ள ஃபோன் நெட்வொர்க் இல்லாமலும் செயல்படும்.</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>“%1” பணி எனக் குறிக்கப்பட்டுள்ளதால், மற்ற கணினிகளும் Wi-Fi இல் உள்ள ஃபோன்களும் இந்தக் கணினியை அடைய முடியாது. கேபிளில் உள்ள ஃபோன் இன்னும் அடைய முடியும்.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>பொது நெட்வொர்க்கில் மற்ற கணினிகளும் Wi-Fi இல் உள்ள ஃபோன்களும் இந்தக் கணினியை அடைய முடியாது. நீங்கள் நம்பும் நெட்வொர்க்கிற்கு மட்டுமே இதை மாற்றவும், கஃபே அல்லது ஹோட்டலில் ஒருபோதும் வேண்டாம். கேபிளில் உள்ள ஃபோன் இன்னும் செயல்படும்.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>நெட்வொர்க்கை வீடு எனக் குறிக்கும் வரை மற்ற கணினிகளும் Wi-Fi இல் உள்ள ஃபோன்களும் இந்தக் கணினியை அடைய முடியாது. நீங்கள் நம்பும் நெட்வொர்க்கில் மட்டுமே இதைச் செய்யவும். கேபிளில் உள்ள ஃபோன் இன்னும் செயல்படும்.</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>பணியிட நெட்வொர்க்குகளுக்கு இயக்கு</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>வீடு எனக் குறி</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13366,6 +13409,22 @@
         <message>
             <source>Link</source>
             <translation>இணை</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>இன்னும் எதுவும் கிடைக்கவில்லை. மற்ற கணினியில் இவற்றைச் சரிபார்க்கவும்:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>அங்கும் அமைப்புகள் &gt; இணைக்கப்பட்ட சாதனங்கள் இல் சாதனத்தை இணை திறந்துள்ளது.</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>அது இந்தக் கணினி உள்ள அதே நெட்வொர்க்கில் உள்ளது, “%1”.</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>அங்கும் அமைப்புகள் &gt; தனியுரிமை மற்றும் பாதுகாப்பு &gt; ஃபயர்வால் இல் அந்த நெட்வொர்க் வீடு எனக் குறிக்கப்பட்டுள்ளது.</translation>
         </message>
     </context>
     <context>

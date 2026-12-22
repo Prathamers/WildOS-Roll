@@ -5,6 +5,7 @@
 #include "store.h"
 
 #include <QDateTime>
+#include <QDir>
 #include <QJsonArray>
 #include <QNetworkInterface>
 #include <QUdpSocket>
@@ -71,6 +72,31 @@ void Discovery::query(const QList<DeviceRecord> &lost, quint16 sessionPort, bool
     sendToAll(packet.serialise());
 }
 
+bool Discovery::staysInside(const QString &name, const QString &sysfs)
+{
+    // Windows mode's bridge, and what Docker, VirtualBox and VMware make.
+    static const QStringList known{QStringLiteral("virbr"), QStringLiteral("wildos-win"), QStringLiteral("docker"), QStringLiteral("veth"),
+                                   QStringLiteral("vboxnet"), QStringLiteral("vmnet")};
+    for (const QString &prefix : known) {
+        if (name.startsWith(prefix)) {
+            return true;
+        }
+    }
+    const QDir ports(QStringLiteral("%1/%2/brif").arg(sysfs, name));
+    if (!ports.exists()) {
+        return false;
+    }
+    // A bridge can also be how this PC is on its network, with the network
+    // card, or a bond or VLAN on top of one (lower_*), plugged into it.
+    for (const QString &port : ports.entryList(QDir::AllEntries | QDir::System | QDir::NoDotAndDotDot)) {
+        const QDir dir(QStringLiteral("%1/%2").arg(sysfs, port));
+        if (dir.exists(QStringLiteral("device")) || !dir.entryList({QStringLiteral("lower_*")}, QDir::AllEntries | QDir::System).isEmpty()) {
+            return false;
+        }
+    }
+    return true;
+}
+
 void Discovery::sendToAll(const QByteArray &datagram)
 {
     const auto interfaces = QNetworkInterface::allInterfaces();
@@ -80,8 +106,7 @@ void Discovery::sendToAll(const QByteArray &datagram)
             || (flags & QNetworkInterface::IsLoopBack)) {
             continue;
         }
-        // Windows mode's bridge leads only to this PC's own Windows.
-        if (interface.name().startsWith(QLatin1String("virbr")) || interface.name().startsWith(QLatin1String("wildos-win"))) {
+        if (staysInside(interface.name())) {
             continue;
         }
         for (const QNetworkAddressEntry &entry : interface.addressEntries()) {

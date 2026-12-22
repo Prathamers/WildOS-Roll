@@ -10612,6 +10612,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>Αυτός ο υπολογιστής δεν είναι σε δίκτυο</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>Οι συνδεδεμένες συσκευές είναι ανενεργές σε δίκτυα εργασίας</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>Το «%1» έχει οριστεί ως Δημόσιο</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>Το «%1» δεν έχει οριστεί ως Οικιακό</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>Για να συνδέσετε άλλον υπολογιστή ή ένα τηλέφωνο μέσω Wi-Fi, συνδέστε και τα δύο στο ίδιο δίκτυο. Ένα τηλέφωνο με καλώδιο λειτουργεί και χωρίς δίκτυο.</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>Το «%1» έχει οριστεί ως Εργασίας, οπότε άλλοι υπολογιστές και τηλέφωνα σε Wi-Fi δεν μπορούν να φτάσουν σε αυτόν τον υπολογιστή. Ένα τηλέφωνο με καλώδιο εξακολουθεί να μπορεί.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>Άλλοι υπολογιστές και τηλέφωνα σε Wi-Fi δεν μπορούν να φτάσουν σε αυτόν τον υπολογιστή σε δημόσιο δίκτυο. Αλλάξτε το μόνο για δίκτυο που εμπιστεύεστε, ποτέ σε καφετέρια ή ξενοδοχείο. Ένα τηλέφωνο με καλώδιο εξακολουθεί να λειτουργεί.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>Άλλοι υπολογιστές και τηλέφωνα σε Wi-Fi δεν μπορούν να φτάσουν σε αυτόν τον υπολογιστή μέχρι να ορίσετε το δίκτυο ως Οικιακό. Κάντε το μόνο σε δίκτυο που εμπιστεύεστε. Ένα τηλέφωνο με καλώδιο εξακολουθεί να λειτουργεί.</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>Ενεργοποίηση για δίκτυα εργασίας</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>Ορισμός ως Οικιακό</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13366,6 +13409,22 @@
         <message>
             <source>Link</source>
             <translation>Σύνδεση</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>Δεν βρέθηκε τίποτα ακόμη. Ελέγξτε τα εξής στον άλλο υπολογιστή:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>Η Σύνδεση συσκευής είναι ανοιχτή και εκεί, στις Ρυθμίσεις &gt; Συνδεδεμένες συσκευές.</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>Είναι στο ίδιο δίκτυο με αυτόν τον υπολογιστή, «%1».</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>Το δίκτυο έχει οριστεί ως Οικιακό και εκεί, στις Ρυθμίσεις &gt; Απόρρητο και ασφάλεια &gt; Τείχος προστασίας.</translation>
         </message>
     </context>
     <context>

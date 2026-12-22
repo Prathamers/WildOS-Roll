@@ -82,6 +82,12 @@ PageScroll {
         Layout.fillWidth: true
     }
 
+    // One that is connected anyway (this PC reached it, or a phone on its
+    // cable) shows the network is no trouble for it.
+    LinkNetworkNotice {
+        visible: blocked && page.devices.some(d => d.reachable !== true)
+    }
+
     UI.Card {
         Layout.fillWidth: true
         visible: PhoneLink.loaded && page.devices.length === 0

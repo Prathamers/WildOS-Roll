@@ -10604,6 +10604,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>PC này không ở trong mạng nào</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>Thiết bị đã liên kết đang tắt trên mạng nơi làm việc</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>“%1” được đánh dấu là Công cộng</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>“%1” chưa được đánh dấu là Nhà</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>Để liên kết một PC khác, hoặc điện thoại qua Wi-Fi, hãy kết nối cả hai vào cùng một mạng. Điện thoại nối cáp vẫn dùng được khi không có mạng.</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>“%1” được đánh dấu là Nơi làm việc, nên các PC khác và điện thoại dùng Wi-Fi không truy cập được PC này. Điện thoại nối cáp vẫn truy cập được.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>Các PC khác và điện thoại dùng Wi-Fi không truy cập được PC này trên mạng công cộng. Chỉ thay đổi điều đó với mạng bạn tin cậy, không bao giờ ở quán cà phê hay khách sạn. Điện thoại nối cáp vẫn dùng được.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>Các PC khác và điện thoại dùng Wi-Fi không truy cập được PC này cho đến khi bạn đánh dấu mạng là Nhà. Chỉ làm vậy trên mạng bạn tin cậy. Điện thoại nối cáp vẫn dùng được.</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>Bật cho mạng nơi làm việc</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>Đánh dấu là Nhà</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13358,6 +13401,22 @@
         <message>
             <source>Link</source>
             <translation>Liên kết</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>Chưa tìm thấy gì. Hãy kiểm tra những điều này trên PC kia:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>Liên kết thiết bị cũng đang mở trên đó, trong Cài đặt &gt; Thiết bị đã liên kết.</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>PC đó ở cùng mạng với PC này, “%1”.</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>Mạng đó cũng được đánh dấu là Nhà trên đó, trong Cài đặt &gt; Quyền riêng tư và bảo mật &gt; Tường lửa.</translation>
         </message>
     </context>
     <context>

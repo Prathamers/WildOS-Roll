@@ -55,6 +55,9 @@ QString reasonText(const QString &reason)
     if (reason == QLatin1String("timeout")) {
         return QCoreApplication::translate("PhoneLink", "Nothing answered in two minutes. Try again when the other device is ready.");
     }
+    if (reason == QLatin1String("unreachable")) {
+        return QCoreApplication::translate("PhoneLink", "That PC could not be reached. Check Link a device is still open on it.");
+    }
     if (reason == QLatin1String("cancelled")) {
         return {};
     }
@@ -191,10 +194,12 @@ void PhoneLink::onNearbyChanged(const QDBusMessage &message)
         return;
     }
     QVariantList list;
-    // Only the ones that can be paired with, and not already linked.
+    // Only the ones that can be paired with, and not already linked. One
+    // that is linked but not connected may have forgotten this PC, and
+    // linking the two again is what puts that right.
     for (const QVariant &value : readList(message.arguments().first().value<QDBusArgument>())) {
         const QVariantMap entry = value.toMap();
-        if (entry.value(QStringLiteral("pairing")).toBool() && !entry.value(QStringLiteral("linked")).toBool()) {
+        if (entry.value(QStringLiteral("pairing")).toBool() && !(entry.value(QStringLiteral("linked")).toBool() && device(entry.value(QStringLiteral("id")).toString()).value(QStringLiteral("reachable")).toBool())) {
             list.append(entry);
         }
     }
@@ -207,7 +212,20 @@ void PhoneLink::pairWith(const QString &id)
     if (m_pairingState != QLatin1String("waiting")) {
         return;
     }
-    call(QStringLiteral("PairWith"), {id}, tr("That PC could not be reached. Check Link a device is still open on it."));
+    QDBusInterface *iface = link();
+    if (!iface) {
+        return;
+    }
+    auto *watcher = new QDBusPendingCallWatcher(iface->asyncCall(QStringLiteral("PairWith"), id), this);
+    connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *w) {
+        w->deleteLater();
+        // Busy: the other person was a moment quicker, and the code is on
+        // its way.
+        if (w->isError() && !w->error().name().endsWith(QLatin1String(".Busy")) && m_pairingState == QLatin1String("waiting")) {
+            m_pairingError = reasonText(QStringLiteral("unreachable"));
+            setPairing(QStringLiteral("failed"));
+        }
+    });
 }
 
 void PhoneLink::setPairing(const QString &state)

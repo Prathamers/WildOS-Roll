@@ -46,6 +46,9 @@ public:
     void start();
     // The local user's answer to the code.
     void confirm(bool accept);
+    // This side has answered the other's hello, so the other may already
+    // show the code.
+    bool begun() const { return m_proofSent; }
 
     static QString codeFor(const QByteArray &transcript);
     static QByteArray pairSecretFor(const QByteArray &shared, const QByteArray &transcript);

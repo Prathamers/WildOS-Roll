@@ -10620,6 +10620,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>Acest PC nu este într-o rețea</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>Dispozitivele legate sunt dezactivate în rețelele de serviciu</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>„%1” este marcată ca Publică</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>„%1” nu este marcată ca Acasă</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>Pentru a lega alt PC sau un telefon prin Wi-Fi, conectați-le pe ambele la aceeași rețea. Un telefon conectat prin cablu funcționează și fără rețea.</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>„%1” este marcată ca Serviciu, așa că alte PC-uri și telefoanele din Wi-Fi nu pot ajunge la acest PC. Un telefon conectat prin cablu încă poate.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>Alte PC-uri și telefoanele din Wi-Fi nu pot ajunge la acest PC într-o rețea publică. Schimbați acest lucru doar pentru o rețea în care aveți încredere, niciodată într-o cafenea sau un hotel. Un telefon conectat prin cablu funcționează în continuare.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>Alte PC-uri și telefoanele din Wi-Fi nu pot ajunge la acest PC până când nu marcați rețeaua ca Acasă. Faceți acest lucru doar într-o rețea în care aveți încredere. Un telefon conectat prin cablu funcționează în continuare.</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>Activare pentru rețelele de serviciu</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>Marcare ca Acasă</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13374,6 +13417,22 @@
         <message>
             <source>Link</source>
             <translation>Legare</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>Încă nu s-a găsit nimic. Verificați următoarele pe celălalt PC:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>Legare dispozitiv este deschis și acolo, în Setări &gt; Dispozitive legate.</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>Este în aceeași rețea cu acest PC, „%1”.</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>Rețeaua este marcată ca Acasă și acolo, în Setări &gt; Confidențialitate și securitate &gt; Firewall.</translation>
         </message>
     </context>
     <context>

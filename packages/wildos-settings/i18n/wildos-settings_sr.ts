@@ -10620,6 +10620,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>Овај рачунар није на мрежи</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>Повезани уређаји су искључени на пословним мрежама</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>Мрежа „%1“ је означена као Јавна</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>Мрежа „%1“ није означена као Кућна</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>Да бисте повезали други рачунар или телефон преко Wi-Fi мреже, повежите оба уређаја на исту мрежу. Телефон на каблу ради и без ње.</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>Мрежа „%1“ је означена као Пословна, па други рачунари и телефони на Wi-Fi мрежи не могу да приступе овом рачунару. Телефон на каблу и даље може.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>Други рачунари и телефони на Wi-Fi мрежи не могу да приступе овом рачунару на јавној мрежи. Промените то само за мрежу којој верујете, никада у кафићу или хотелу. Телефон на каблу и даље ради.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>Други рачунари и телефони на Wi-Fi мрежи не могу да приступе овом рачунару док мрежу не означите као Кућну. Урадите то само на мрежи којој верујете. Телефон на каблу и даље ради.</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>Укључи за пословне мреже</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>Означи као Кућну</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13374,6 +13417,22 @@
         <message>
             <source>Link</source>
             <translation>Повежи</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>Још ништа није пронађено. Проверите ово на другом рачунару:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>Повежи уређај је отворено и тамо, у Подешавања &gt; Повезани уређаји.</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>На истој је мрежи као и овај рачунар, „%1“.</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>Та мрежа је и тамо означена као Кућна, у Подешавања &gt; Приватност и безбедност &gt; Заштитни зид.</translation>
         </message>
     </context>
     <context>

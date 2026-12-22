@@ -10612,6 +10612,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>यह PC किसी नेटवर्क पर नहीं है</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>काम के नेटवर्क पर लिंक किए गए डिवाइस बंद हैं</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>“%1” सार्वजनिक के रूप में चिह्नित है</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>“%1” होम के रूप में चिह्नित नहीं है</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>दूसरा PC, या Wi-Fi पर कोई फ़ोन लिंक करने के लिए, दोनों को एक ही नेटवर्क से कनेक्ट करें। केबल से जुड़ा फ़ोन नेटवर्क के बिना भी काम करता है।</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>“%1” काम के रूप में चिह्नित है, इसलिए दूसरे PC और Wi-Fi पर मौजूद फ़ोन इस PC तक नहीं पहुँच सकते। केबल से जुड़ा फ़ोन अब भी पहुँच सकता है।</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>सार्वजनिक नेटवर्क पर दूसरे PC और Wi-Fi पर मौजूद फ़ोन इस PC तक नहीं पहुँच सकते। इसे सिर्फ़ उस नेटवर्क के लिए बदलें जिस पर आपको भरोसा है, कैफ़े या होटल में कभी नहीं। केबल से जुड़ा फ़ोन अब भी काम करता है।</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>जब तक आप नेटवर्क को होम के रूप में चिह्नित नहीं करते, दूसरे PC और Wi-Fi पर मौजूद फ़ोन इस PC तक नहीं पहुँच सकते। ऐसा सिर्फ़ उस नेटवर्क पर करें जिस पर आपको भरोसा है। केबल से जुड़ा फ़ोन अब भी काम करता है।</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>काम के नेटवर्क के लिए चालू करें</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>होम के रूप में चिह्नित करें</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13366,6 +13409,22 @@
         <message>
             <source>Link</source>
             <translation>लिंक करें</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>अभी तक कुछ नहीं मिला। दूसरे PC पर ये जाँचें:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>डिवाइस लिंक करें वहाँ भी सेटिंग &gt; लिंक किए गए डिवाइस में खुला है।</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>वह इस PC वाले नेटवर्क पर ही है, “%1”।</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>वह नेटवर्क वहाँ भी सेटिंग &gt; गोपनीयता और सुरक्षा &gt; फ़ायरवॉल में होम के रूप में चिह्नित है।</translation>
         </message>
     </context>
     <context>

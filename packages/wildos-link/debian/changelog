@@ -1,3 +1,12 @@
+wildos-link (0.1.7) trixie; urgency=medium
+
+  * Two PCs link when Link is pressed on both at the same moment. One that
+    did not answer can be tried again, and is said to be out of reach. Trying
+    again shows the PCs nearby.
+  * Looking for PCs leaves out Docker's and virtual machines' own networks.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 14:16:19 +0000
+
 wildos-link (0.1.6) trixie; urgency=medium
 
   * Phone notifications, the phone in Files and the Share menu are in your

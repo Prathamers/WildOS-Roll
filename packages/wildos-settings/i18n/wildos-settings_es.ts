@@ -10612,6 +10612,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>Este PC no está en ninguna red</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>Los dispositivos vinculados están desactivados en redes de trabajo</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>«%1» está marcada como Pública</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>«%1» no está marcada como Casa</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>Para vincular otro PC, o un teléfono por Wi-Fi, conecta ambos a la misma red. Un teléfono con cable funciona sin ella.</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>«%1» está marcada como Trabajo, así que otros PC y los teléfonos por Wi-Fi no pueden llegar a este PC. Un teléfono con cable sí puede.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>Otros PC y los teléfonos por Wi-Fi no pueden llegar a este PC en una red pública. Cámbialo solo en una red de confianza, nunca en una cafetería o un hotel. Un teléfono con cable sigue funcionando.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>Otros PC y los teléfonos por Wi-Fi no pueden llegar a este PC hasta que marques la red como Casa. Hazlo solo en una red de confianza. Un teléfono con cable sigue funcionando.</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>Activar en redes de trabajo</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>Marcar como Casa</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13366,6 +13409,22 @@
         <message>
             <source>Link</source>
             <translation>Vincular</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>Aún no se ha encontrado nada. Comprueba esto en el otro PC:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>Vincular un dispositivo también está abierto allí, en Configuración &gt; Dispositivos vinculados.</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>Está en la misma red que este PC, «%1».</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>Esa red también está marcada como Casa allí, en Configuración &gt; Privacidad y seguridad &gt; Firewall.</translation>
         </message>
     </context>
     <context>

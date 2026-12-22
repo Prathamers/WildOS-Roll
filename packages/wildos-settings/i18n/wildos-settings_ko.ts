@@ -10604,6 +10604,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>이 PC가 네트워크에 연결되어 있지 않습니다</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>직장 네트워크에서는 연결된 장치가 꺼져 있습니다</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>"%1"이(가) 공용으로 설정되어 있습니다</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>"%1"이(가) 홈으로 설정되어 있지 않습니다</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>다른 PC나 Wi-Fi를 사용하는 휴대폰을 연결하려면 둘 다 같은 네트워크에 연결하세요. 케이블로 연결한 휴대폰은 네트워크 없이도 됩니다.</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>"%1"이(가) 직장으로 설정되어 있어 다른 PC와 Wi-Fi를 사용하는 휴대폰이 이 PC에 접근할 수 없습니다. 케이블로 연결한 휴대폰은 계속 접근할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>공용 네트워크에서는 다른 PC와 Wi-Fi를 사용하는 휴대폰이 이 PC에 접근할 수 없습니다. 신뢰하는 네트워크에서만 변경하고, 카페나 호텔에서는 절대 변경하지 마세요. 케이블로 연결한 휴대폰은 계속 작동합니다.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>네트워크를 홈으로 설정하기 전에는 다른 PC와 Wi-Fi를 사용하는 휴대폰이 이 PC에 접근할 수 없습니다. 신뢰하는 네트워크에서만 설정하세요. 케이블로 연결한 휴대폰은 계속 작동합니다.</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>직장 네트워크에서 켜기</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>홈으로 설정</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13358,6 +13401,22 @@
         <message>
             <source>Link</source>
             <translation>연결</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>아직 찾은 장치가 없습니다. 다른 PC에서 다음을 확인하세요:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>그 PC에서도 설정 &gt; 연결된 장치에서 장치 연결이 열려 있습니다.</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>이 PC와 같은 네트워크("%1")에 연결되어 있습니다.</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>그 PC에서도 설정 &gt; 개인 정보 및 보안 &gt; 방화벽에서 해당 네트워크가 홈으로 설정되어 있습니다.</translation>
         </message>
     </context>
     <context>

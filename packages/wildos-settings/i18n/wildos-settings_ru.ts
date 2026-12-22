@@ -10620,6 +10620,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>Этот компьютер не подключён к сети</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>Связанные устройства отключены в рабочих сетях</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>Сеть «%1» отмечена как общедоступная</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>Сеть «%1» не отмечена как домашняя</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>Чтобы связать другой компьютер или телефон по Wi-Fi, подключите оба устройства к одной сети. Телефон, подключённый кабелем, работает и без неё.</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>Сеть «%1» отмечена как рабочая, поэтому другие компьютеры и телефоны в Wi-Fi не могут подключиться к этому компьютеру. Телефон, подключённый кабелем, по-прежнему может.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>В общедоступной сети другие компьютеры и телефоны в Wi-Fi не могут подключиться к этому компьютеру. Меняйте это только для сети, которой доверяете, и никогда в кафе или гостинице. Телефон, подключённый кабелем, по-прежнему работает.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>Другие компьютеры и телефоны в Wi-Fi не могут подключиться к этому компьютеру, пока вы не отметите сеть как домашнюю. Делайте это только в сети, которой доверяете. Телефон, подключённый кабелем, по-прежнему работает.</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>Включить для рабочих сетей</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>Отметить как домашнюю</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13374,6 +13417,22 @@
         <message>
             <source>Link</source>
             <translation>Связать</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>Пока ничего не найдено. Проверьте на другом компьютере:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>На нём тоже открыто «Связать устройство» в разделе «Параметры &gt; Связанные устройства».</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>Он в той же сети, что и этот компьютер, «%1».</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>Эта сеть и на нём отмечена как домашняя в разделе «Параметры &gt; Конфиденциальность и защита &gt; Брандмауэр».</translation>
         </message>
     </context>
     <context>

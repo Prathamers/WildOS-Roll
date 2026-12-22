@@ -52,6 +52,9 @@ public:
     void query(const QList<DeviceRecord> &lost, quint16 sessionPort, bool nearby);
 
     static QByteArray tagFor(const QByteArray &pairSecret, const QByteArray &nonce);
+    // A network interface that leads only to virtual machines or containers
+    // on this PC, where there is no other PC to find.
+    static bool staysInside(const QString &name, const QString &sysfs = QStringLiteral("/sys/class/net"));
 
 Q_SIGNALS:
     // A lost paired device asked for this one from that address.

@@ -10612,6 +10612,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>Deze pc zit niet op een netwerk</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>Gekoppelde apparaten staan uit op werknetwerken</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>“%1” is gemarkeerd als Openbaar</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>“%1” is niet gemarkeerd als Thuis</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>Om een andere pc, of een telefoon via wifi, te koppelen, verbind je beide met hetzelfde netwerk. Een telefoon aan een kabel werkt ook zonder.</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>“%1” is gemarkeerd als Werk, dus andere pc's en telefoons op wifi kunnen deze pc niet bereiken. Een telefoon aan een kabel kan dat nog wel.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>Andere pc's en telefoons op wifi kunnen deze pc niet bereiken op een openbaar netwerk. Verander dat alleen voor een netwerk dat je vertrouwt, nooit in een café of hotel. Een telefoon aan een kabel werkt nog steeds.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>Andere pc's en telefoons op wifi kunnen deze pc niet bereiken totdat je het netwerk als Thuis markeert. Doe dat alleen op een netwerk dat je vertrouwt. Een telefoon aan een kabel werkt nog steeds.</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>Inschakelen voor werknetwerken</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>Als Thuis markeren</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13366,6 +13409,22 @@
         <message>
             <source>Link</source>
             <translation>Koppelen</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>Nog niets gevonden. Controleer dit op de andere pc:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>Een apparaat koppelen staat daar ook open, in Instellingen &gt; Gekoppelde apparaten.</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>Hij zit op hetzelfde netwerk als deze pc, “%1”.</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>Dat netwerk is daar ook als Thuis gemarkeerd, in Instellingen &gt; Privacy en beveiliging &gt; Firewall.</translation>
         </message>
     </context>
     <context>

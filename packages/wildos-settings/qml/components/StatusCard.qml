@@ -15,6 +15,7 @@ Rectangle {
     property int iconCircle: 64
     property int iconSize: 32
     property real iconStroke: 2.2
+    property int titleSize: 18
     // Flat, as Updates.dc.html and the Backup and Recovery boards draw it: a
     // neutral card with a 7% white edge, and the state only in a pale circle
     // with the icon in its colour. "success" is the boards' green, "warning"
@@ -110,7 +111,7 @@ Rectangle {
             UI.Label {
                 Layout.fillWidth: true
                 text: card.title
-                size: 18
+                size: card.titleSize
                 font.weight: UI.Style.weightSemiBold
                 wrapMode: Text.Wrap
                 elide: Text.ElideNone

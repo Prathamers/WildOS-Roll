@@ -1,3 +1,12 @@
+wildos-settings (0.1.306) trixie; urgency=medium
+
+  * Link a device says when this PC's network keeps other devices out, with a
+    button that marks it as Home, and what to check on the other PC when
+    nothing turns up. The Linked devices page says so too. The window follows
+    the light theme.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 18:20:00 +0000
+
 wildos-settings (0.1.305) trixie; urgency=medium
 
   * Network and internet shows each Ethernet port on its own card, with

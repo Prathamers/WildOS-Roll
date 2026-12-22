@@ -10604,6 +10604,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>この PC はネットワークに接続されていません</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>職場のネットワークではリンクされたデバイスがオフです</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>「%1」はパブリックに設定されています</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>「%1」はホームに設定されていません</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>別の PC、または Wi-Fi 経由のスマートフォンをリンクするには、両方を同じネットワークに接続してください。ケーブルでつないだスマートフォンはネットワークがなくても使えます。</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>「%1」は職場に設定されているため、ほかの PC や Wi-Fi 上のスマートフォンはこの PC に接続できません。ケーブルでつないだスマートフォンは引き続き接続できます。</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>パブリック ネットワークでは、ほかの PC や Wi-Fi 上のスマートフォンはこの PC に接続できません。変更するのは信頼できるネットワークだけにし、カフェやホテルでは絶対に変更しないでください。ケーブルでつないだスマートフォンは引き続き使えます。</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>ネットワークをホームに設定するまで、ほかの PC や Wi-Fi 上のスマートフォンはこの PC に接続できません。設定するのは信頼できるネットワークだけにしてください。ケーブルでつないだスマートフォンは引き続き使えます。</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>職場のネットワークでオンにする</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>ホームに設定</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13358,6 +13401,22 @@
         <message>
             <source>Link</source>
             <translation>リンク</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>まだ見つかりません。もう一方の PC で次の点を確認してください:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>その PC でも [設定] &gt; [リンクされたデバイス] で [デバイスをリンク] が開いている。</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>この PC と同じネットワーク「%1」に接続している。</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>その PC でも [設定] &gt; [プライバシーとセキュリティ] &gt; [ファイアウォール] でそのネットワークがホームに設定されている。</translation>
         </message>
     </context>
     <context>

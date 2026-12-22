@@ -32,6 +32,10 @@ constexpr quint16 PairingPort = 1717;
 constexpr int PairingMs = 2 * 60 * 1000;
 // A PC that stops answering nearby queries drops off the list after this.
 constexpr int NearbyMs = 8 * 1000;
+constexpr int PairingDialMs = 5 * 1000;
+// How long a call from the other PC may still take when it turned this
+// one's away for it.
+constexpr int CrossedCallMs = 1500;
 constexpr int MaxLookSeconds = 120;
 constexpr int MaxApprovalSeconds = 60;
 const QString ErrorPrefix = QStringLiteral("org.wildos.Link.Error.");
@@ -498,7 +502,7 @@ QString Service::PairWith(const QString &nearbyId)
         return {};
     }
     m_pairingTimer->start(PairingMs);
-    dialPairing(QHostAddress(it->address), PairingPort);
+    dialPairing(QHostAddress(it->address), PairingPort, it->id);
     return m_pairingId;
 }
 
@@ -588,6 +592,11 @@ QString Service::Pair(const QString &transport)
     }
     if (m_pairingOpen) {
         m_pairingTimer->start(PairingMs);
+        // Whoever asks again starts from an empty list, and one that has not
+        // changed would never be sent.
+        if (!m_nearby.isEmpty()) {
+            Q_EMIT NearbyChanged(Nearby());
+        }
         return m_pairingId;
     }
     const bool dials = m_deviceType == QLatin1String("phone");
@@ -605,7 +614,9 @@ QString Service::Pair(const QString &transport)
     m_pairingTimer->start(PairingMs);
     if (dials) {
         m_beaconScan = new BeaconScan(this);
-        connect(m_beaconScan, &BeaconScan::found, this, &Service::dialPairing);
+        connect(m_beaconScan, &BeaconScan::found, this, [this](const QHostAddress &address, quint16 port) {
+            dialPairing(address, port);
+        });
         m_usbDialTimer = new QTimer(this);
         m_usbDialTimer->setInterval(3000);
         connect(m_usbDialTimer, &QTimer::timeout, this, &Service::dialUsbPeer);
@@ -619,7 +630,10 @@ QString Service::Pair(const QString &transport)
             }
         });
         // Other PCs in Link a device show up to pick from, and this one
-        // shows up on theirs.
+        // shows up on theirs. What the last look found is said again, as above.
+        if (!m_nearby.isEmpty()) {
+            Q_EMIT NearbyChanged(Nearby());
+        }
         if (m_nearbyTimer && !m_nearbyTimer->isActive()) {
             m_nearbyTimer->start();
             QTimer::singleShot(0, this, &Service::lookNearby);
@@ -629,8 +643,26 @@ QString Service::Pair(const QString &transport)
     return m_pairingId;
 }
 
-void Service::startPairing(QTcpSocket *socket, bool initiator)
+void Service::startPairing(QTcpSocket *socket, bool initiator, const QString &chosen)
 {
+    // Both people may press Link at the same moment, and each PC then has a
+    // call out when the other's comes in. Each dropping one of the two would
+    // end both, so the call from the PC with the lower device id is the one
+    // that counts: that PC goes with its own, and the other holds on to the
+    // call that came in, for when its own is refused.
+    if (m_pairingOpen && m_pairing) {
+        if (!initiator && !m_heldCaller && !m_pairingChosen.isEmpty() && m_pairingChosen < m_store->deviceId()) {
+            socket->setParent(this);
+            m_heldCaller = socket;
+            return;
+        }
+        if (initiator && m_store->deviceId() < chosen && m_pairingChosen.isEmpty() && !m_pairing->begun()) {
+            m_pairing->disconnect(this);
+            // At once: until it is gone it would still answer, and the other
+            // PC would show a code for a call about to end.
+            delete m_pairing;
+        }
+    }
     // One pairing at a time; later callers are turned away.
     if (m_pairing || !m_pairingOpen) {
         socket->abort();
@@ -639,7 +671,10 @@ void Service::startPairing(QTcpSocket *socket, bool initiator)
     }
     const QString pairingId = m_pairingId;
     m_pairing = new Pairing(socket, initiator, m_store->identity(), m_deviceName, m_deviceType, this);
+    m_pairingChosen = chosen;
     connect(m_pairing, &Pairing::codeReady, this, [this, pairingId](const QString &code, const QString &name, const QString &type) {
+        m_pairingChosen.clear();
+        dropHeldCaller();
         Q_EMIT PairingCode(pairingId, code, name, type);
     });
     connect(m_pairing, &Pairing::succeeded, this, [this, pairingId](const PairedPeer &peer) {
@@ -657,18 +692,47 @@ void Service::startPairing(QTcpSocket *socket, bool initiator)
         QTimer::singleShot(500, this, &Service::dialAll);
     });
     connect(m_pairing, &Pairing::failed, this, [this, pairingId](const QString &reason) {
-        Q_EMIT PairingFinished(pairingId, QString(), reason);
+        const bool crossed = reason == QLatin1String("closed") && (!m_pairingChosen.isEmpty() || (m_pairing && !m_pairing->begun()));
         if (m_pairing) {
             m_pairing->deleteLater();
+            m_pairing = nullptr;
         }
+        m_pairingChosen.clear();
+        if (!crossed) {
+            dropHeldCaller();
+            Q_EMIT PairingFinished(pairingId, QString(), reason);
+            return;
+        }
+        if (m_heldCaller && m_heldCaller->state() == QAbstractSocket::ConnectedState) {
+            QTcpSocket *held = m_heldCaller;
+            m_heldCaller = nullptr;
+            startPairing(held, false);
+            return;
+        }
+        dropHeldCaller();
+        QTimer::singleShot(CrossedCallMs, this, [this, pairingId, reason] {
+            if (m_pairingOpen && m_pairingId == pairingId && !m_pairing) {
+                Q_EMIT PairingFinished(pairingId, QString(), reason);
+            }
+        });
     });
     m_pairing->start();
 }
 
+void Service::dropHeldCaller()
+{
+    if (m_heldCaller) {
+        m_heldCaller->abort();
+        m_heldCaller->deleteLater();
+        m_heldCaller = nullptr;
+    }
+}
+
 // The phone opens the pairing connection to a computer in pairing mode. A
 // computer that is not listening (yet) costs nothing: the next
-// advertisement or USB retry dials again.
-void Service::dialPairing(const QHostAddress &address, quint16 port)
+// advertisement or USB retry dials again. A PC somebody chose is dialled
+// once, so they are told when it does not answer.
+void Service::dialPairing(const QHostAddress &address, quint16 port, const QString &chosen)
 {
     const QString key = address.toString() + QLatin1Char(':') + QString::number(port);
     if (!m_pairingOpen || m_pairing || m_pairingDials.contains(key)) {
@@ -677,20 +741,29 @@ void Service::dialPairing(const QHostAddress &address, quint16 port)
     m_pairingDials.insert(key);
     qInfo("wildos-link: dialling %s for pairing", qPrintable(key));
     auto *socket = new QTcpSocket(this);
-    connect(socket, &QTcpSocket::connected, this, [this, socket, key] {
+    auto *limit = new QTimer(socket);
+    limit->setSingleShot(true);
+    connect(socket, &QTcpSocket::connected, this, [this, socket, limit, key, chosen] {
+        limit->stop();
         m_pairingDials.remove(key);
         socket->disconnect(this);
-        startPairing(socket, true);
+        startPairing(socket, true, chosen);
     });
-    connect(socket, &QTcpSocket::errorOccurred, this, [this, socket, key] {
+    const auto giveUp = [this, socket, limit, key, chosen, pairingId = m_pairingId] {
         m_pairingDials.remove(key);
+        limit->stop();
+        socket->disconnect(this);
+        socket->abort();
         socket->deleteLater();
-    });
-    QTimer::singleShot(5000, socket, [socket] {
-        if (socket->state() != QAbstractSocket::ConnectedState) {
-            socket->abort();
+        if (!chosen.isEmpty() && m_pairingOpen && m_pairingId == pairingId && !m_pairing) {
+            Q_EMIT PairingFinished(pairingId, QString(), QStringLiteral("unreachable"));
         }
-    });
+    };
+    connect(socket, &QTcpSocket::errorOccurred, this, giveUp);
+    // A firewall that drops the call says nothing, and neither does abort():
+    // the address has to be let go of here, or it is never dialled again.
+    connect(limit, &QTimer::timeout, this, giveUp);
+    limit->start(PairingDialMs);
     socket->connectToHost(address, port);
 }
 
@@ -743,7 +816,10 @@ void Service::closePairing(const QString &reason)
     if (m_pairing) {
         m_pairing->disconnect(this);
         m_pairing->deleteLater();
+        m_pairing = nullptr;
     }
+    m_pairingChosen.clear();
+    dropHeldCaller();
     if (m_pairingServer) {
         m_pairingServer->close();
         m_pairingServer->deleteLater();

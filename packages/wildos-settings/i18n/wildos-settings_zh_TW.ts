@@ -10604,6 +10604,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>這部電腦未連上網路</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>已連結的裝置在工作網路上已關閉</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>「%1」已標示為「公用」</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>「%1」未標示為「家用」</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>若要連結另一部電腦，或透過 Wi-Fi 連結手機，請將兩者連上同一個網路。以傳輸線連接的手機不需要網路也能使用。</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>「%1」已標示為「工作」，因此其他電腦和 Wi-Fi 上的手機無法連到這部電腦。以傳輸線連接的手機仍然可以。</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>在公用網路上，其他電腦和 Wi-Fi 上的手機無法連到這部電腦。請只對您信任的網路變更此設定，切勿在咖啡廳或飯店變更。以傳輸線連接的手機仍可使用。</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>在您將網路標示為「家用」之前，其他電腦和 Wi-Fi 上的手機無法連到這部電腦。請只在您信任的網路上這麼做。以傳輸線連接的手機仍可使用。</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>在工作網路上開啟</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>標示為「家用」</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13358,6 +13401,22 @@
         <message>
             <source>Link</source>
             <translation>連結</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>尚未找到任何裝置。請在另一部電腦上檢查以下幾點：</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>該電腦上也已開啟「連結裝置」，位於「設定」&gt;「已連結的裝置」。</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>它與這部電腦在同一個網路「%1」上。</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>該電腦上也已將該網路標示為「家用」，位於「設定」&gt;「隱私權與安全性」&gt;「防火牆」。</translation>
         </message>
     </context>
     <context>

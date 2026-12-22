@@ -10612,6 +10612,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>Dieser PC ist mit keinem Netzwerk verbunden</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>Verknüpfte Geräte sind in Arbeitsnetzwerken ausgeschaltet</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>„%1“ ist als Öffentlich markiert</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>„%1“ ist nicht als Zuhause markiert</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>Um einen anderen PC oder ein Telefon über WLAN zu verknüpfen, verbinden Sie beide mit demselben Netzwerk. Ein Telefon am Kabel funktioniert auch ohne.</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>„%1“ ist als Arbeit markiert, daher können andere PCs und Telefone im WLAN diesen PC nicht erreichen. Ein Telefon am Kabel kann es weiterhin.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>Andere PCs und Telefone im WLAN können diesen PC in einem öffentlichen Netzwerk nicht erreichen. Ändern Sie das nur für ein Netzwerk, dem Sie vertrauen, nie in einem Café oder Hotel. Ein Telefon am Kabel funktioniert weiterhin.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>Andere PCs und Telefone im WLAN können diesen PC erst erreichen, wenn Sie das Netzwerk als Zuhause markieren. Tun Sie das nur in einem Netzwerk, dem Sie vertrauen. Ein Telefon am Kabel funktioniert weiterhin.</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>Für Arbeitsnetzwerke einschalten</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>Als Zuhause markieren</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13366,6 +13409,22 @@
         <message>
             <source>Link</source>
             <translation>Verknüpfen</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>Noch nichts gefunden. Prüfen Sie Folgendes auf dem anderen PC:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>Gerät verknüpfen ist auch dort geöffnet, unter Einstellungen &gt; Verknüpfte Geräte.</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>Er ist im selben Netzwerk wie dieser PC, „%1“.</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>Das Netzwerk ist auch dort als Zuhause markiert, unter Einstellungen &gt; Datenschutz und Sicherheit &gt; Firewall.</translation>
         </message>
     </context>
     <context>

@@ -10612,6 +10612,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>Ce PC n'est connecté à aucun réseau</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>Les appareils liés sont désactivés sur les réseaux de travail</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>« %1 » est marqué Public</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>« %1 » n'est pas marqué Domicile</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>Pour lier un autre PC, ou un téléphone en Wi-Fi, connectez les deux au même réseau. Un téléphone relié par câble fonctionne sans réseau.</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>« %1 » est marqué Travail, donc les autres PC et les téléphones en Wi-Fi ne peuvent pas joindre ce PC. Un téléphone relié par câble le peut toujours.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>Les autres PC et les téléphones en Wi-Fi ne peuvent pas joindre ce PC sur un réseau public. Ne changez cela que pour un réseau de confiance, jamais dans un café ou un hôtel. Un téléphone relié par câble fonctionne toujours.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>Les autres PC et les téléphones en Wi-Fi ne peuvent pas joindre ce PC tant que vous n'avez pas marqué le réseau Domicile. Ne le faites que sur un réseau de confiance. Un téléphone relié par câble fonctionne toujours.</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>Activer pour les réseaux de travail</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>Marquer Domicile</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13366,6 +13409,22 @@
         <message>
             <source>Link</source>
             <translation>Lier</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>Rien trouvé pour l'instant. Vérifiez ceci sur l'autre PC :</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>Lier un appareil y est ouvert aussi, dans Paramètres &gt; Appareils liés.</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>Il est sur le même réseau que ce PC, « %1 ».</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>Ce réseau y est aussi marqué Domicile, dans Paramètres &gt; Confidentialité et sécurité &gt; Pare-feu.</translation>
         </message>
     </context>
     <context>

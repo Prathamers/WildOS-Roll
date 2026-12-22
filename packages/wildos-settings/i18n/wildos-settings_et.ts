@@ -10612,6 +10612,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>See arvuti pole üheski võrgus</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>Lingitud seadmed on töövõrkudes välja lülitatud</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>„%1“ on märgitud Avalikuks</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>„%1“ pole märgitud Koduks</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>Teise arvuti või Wi-Fi kaudu telefoni linkimiseks ühenda mõlemad samasse võrku. Kaabliga ühendatud telefon töötab ka ilma võrguta.</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>„%1“ on märgitud Tööks, seega ei jõua teised arvutid ja Wi-Fi-võrgus telefonid selle arvutini. Kaabliga ühendatud telefon jõuab endiselt.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>Teised arvutid ja Wi-Fi-võrgus telefonid ei jõua avalikus võrgus selle arvutini. Muuda seda ainult usaldusväärse võrgu puhul, mitte kunagi kohvikus ega hotellis. Kaabliga ühendatud telefon töötab endiselt.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>Teised arvutid ja Wi-Fi-võrgus telefonid ei jõua selle arvutini enne, kui märgid võrgu Koduks. Tee seda ainult usaldusväärses võrgus. Kaabliga ühendatud telefon töötab endiselt.</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>Lülita töövõrkudes sisse</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>Märgi Koduks</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13366,6 +13409,22 @@
         <message>
             <source>Link</source>
             <translation>Lingi</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>Midagi pole veel leitud. Kontrolli teises arvutis järgmist:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>Lingi seade on ka seal avatud: Sätted &gt; Lingitud seadmed.</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>See on selle arvutiga samas võrgus, „%1“.</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>See võrk on ka seal märgitud Koduks: Sätted &gt; Privaatsus ja turvalisus &gt; Tulemüür.</translation>
         </message>
     </context>
     <context>

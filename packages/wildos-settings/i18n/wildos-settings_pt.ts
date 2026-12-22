@@ -10612,6 +10612,49 @@
         </message>
     </context>
     <context>
+        <name>LinkNetworkNotice</name>
+        <message>
+            <source>This PC isn't on a network</source>
+            <translation>Este PC não está em nenhuma rede</translation>
+        </message>
+        <message>
+            <source>Linked devices are off on work networks</source>
+            <translation>Os dispositivos associados estão desativados nas redes de trabalho</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Public</source>
+            <translation>“%1” está marcada como Pública</translation>
+        </message>
+        <message>
+            <source>“%1” isn't marked as Home</source>
+            <translation>“%1” não está marcada como Casa</translation>
+        </message>
+        <message>
+            <source>To link another PC, or a phone over Wi-Fi, connect both to the same network. A phone on a cable works without one.</source>
+            <translation>Para associar outro PC, ou um telemóvel por Wi-Fi, ligue ambos à mesma rede. Um telemóvel ligado por cabo funciona sem rede.</translation>
+        </message>
+        <message>
+            <source>“%1” is marked as Work, so other PCs, and phones on Wi-Fi, can't reach this PC. A phone on a cable still can.</source>
+            <translation>“%1” está marcada como Trabalho, por isso outros PCs e os telemóveis por Wi-Fi não conseguem aceder a este PC. Um telemóvel ligado por cabo ainda consegue.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC on a public network. Only change that for a network you trust, never in a café or hotel. A phone on a cable still works.</source>
+            <translation>Outros PCs e os telemóveis por Wi-Fi não conseguem aceder a este PC numa rede pública. Altere isto apenas numa rede em que confie, nunca num café ou hotel. Um telemóvel ligado por cabo continua a funcionar.</translation>
+        </message>
+        <message>
+            <source>Other PCs, and phones on Wi-Fi, can't reach this PC until you mark the network as Home. Only do that on a network you trust. A phone on a cable still works.</source>
+            <translation>Outros PCs e os telemóveis por Wi-Fi não conseguem aceder a este PC até marcar a rede como Casa. Faça-o apenas numa rede em que confie. Um telemóvel ligado por cabo continua a funcionar.</translation>
+        </message>
+        <message>
+            <source>Turn on for work networks</source>
+            <translation>Ativar para redes de trabalho</translation>
+        </message>
+        <message>
+            <source>Mark as Home</source>
+            <translation>Marcar como Casa</translation>
+        </message>
+    </context>
+    <context>
         <name>LockScreenPage</name>
         <message>
             <source>Lock screen picture</source>
@@ -13366,6 +13409,22 @@
         <message>
             <source>Link</source>
             <translation>Associar</translation>
+        </message>
+        <message>
+            <source>Nothing found yet. Check these on the other PC:</source>
+            <translation>Ainda não foi encontrado nada. Verifique o seguinte no outro PC:</translation>
+        </message>
+        <message>
+            <source>Link a device is open there too, in Settings &gt; Linked devices.</source>
+            <translation>Associar um dispositivo também está aberto nele, em Definições &gt; Dispositivos associados.</translation>
+        </message>
+        <message>
+            <source>It's on the same network as this PC, “%1”.</source>
+            <translation>Está na mesma rede que este PC, “%1”.</translation>
+        </message>
+        <message>
+            <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
+            <translation>Essa rede também está marcada como Casa nele, em Definições &gt; Privacidade e segurança &gt; Firewall.</translation>
         </message>
     </context>
     <context>

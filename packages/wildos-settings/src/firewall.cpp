@@ -24,6 +24,7 @@ const QString helper = QStringLiteral("/usr/libexec/wildos/settings-firewall");
 const QString offHelper = QStringLiteral("/usr/libexec/wildos/settings-firewall-off");
 const QString configFile = QStringLiteral("/etc/wildos/firewall.json");
 const QString sessionFile = QStringLiteral("/run/wildos/firewall-session.json");
+const QString stateFile = QStringLiteral("/run/wildos/firewall-state.json");
 const QString markFile = QStringLiteral("/run/wildos/firewall");
 const QString logDir = QStringLiteral("/var/lib/wildos/firewall");
 const QString logFile = QStringLiteral("/var/lib/wildos/firewall/blocked.log");
@@ -160,6 +161,27 @@ void Firewall::refresh()
     }
     m_services.insert(QStringLiteral("link"), QVariantMap{{QStringLiteral("work"), work.value(QStringLiteral("link")).toBool()},
                                                           {QStringLiteral("installed"), QFileInfo::exists(linkService)}});
+
+    // Only what was really loaded turns anything away.
+    QVariantList linkNetworks;
+    const QJsonObject state = readObject(stateFile);
+    if (m_enabled && m_loaded && state.value(QStringLiteral("loaded")).toBool()) {
+        for (const QJsonValue &v : state.value(QStringLiteral("networks")).toArray()) {
+            const QJsonObject n = v.toObject();
+            const QString link = n.value(QStringLiteral("link")).toString();
+            if (!link.isEmpty()) {
+                linkNetworks.append(QVariantMap{{QStringLiteral("uuid"), n.value(QStringLiteral("uuid")).toString()},
+                                                {QStringLiteral("name"), n.value(QStringLiteral("name")).toString()},
+                                                {QStringLiteral("wifi"), n.value(QStringLiteral("type")).toString() == QLatin1String("802-11-wireless")},
+                                                {QStringLiteral("kind"), n.value(QStringLiteral("trust")).toString()},
+                                                {QStringLiteral("open"), link == QLatin1String("open")}});
+            }
+        }
+    }
+    if (linkNetworks != m_linkNetworks) {
+        m_linkNetworks = linkNetworks;
+        Q_EMIT linkNetworksChanged();
+    }
 
     m_rules.clear();
     const qint64 now = QDateTime::currentSecsSinceEpoch();
