@@ -43,6 +43,14 @@
             <source>Caps Lock is on</source>
             <translation>Verr. Maj est activé</translation>
         </message>
+        <message>
+            <source>Press Tab to show what you typed</source>
+            <translation>Appuyez sur Tab pour afficher votre saisie</translation>
+        </message>
+        <message>
+            <source>Press Tab to hide what you typed</source>
+            <translation>Appuyez sur Tab pour masquer votre saisie</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

@@ -183,8 +183,14 @@ prompt = place(prompt_file, -200, -35, 20);
 field = place("field.png", -160, 0, 20);
 hint = place("hint.png", -200, 70, 20);
 caps = place("caps.png", -200, 95, 20);
+tab_show = place("tab-show.png", -200, 120, 20);
+tab_hide = place("tab-hide.png", -200, 120, 20);
 for (i = 0; i < BULLET_MAX; i++)
     bullets[i] = place("bullet.png", -145 + 10 * i, 20, 21);
+# What was typed, in the dots' place while Tab shows it.
+plain_sprite = Sprite();
+plain_sprite.SetZ(21);
+plain_sprite.SetOpacity(0);
 
 # The W after unlocking: the glide out of the tile, then its own loop.
 glide = place("", -85, -205, 22);
@@ -210,6 +216,7 @@ fun relayout() {
         sp.SetY(cy + px(global.placed_y[i]));
     }
     prompt.SetImage(sentence(global.prompt_file));
+    draw_plain();
     global.flash_size = -1;
     global.spark_k = -1;
     global.stroke_k = -1;
@@ -239,6 +246,12 @@ submitted = 0;
 last_prompt = "";
 last_kind = "";
 typed = 0;
+# Tab shows what is typed: whether it does now, the text (kept only while it
+# does), and whether the text could be drawn. Until it is, the dots stay.
+revealed = 0;
+plain = "";
+plain_drawn = 0;
+key_came = 0;
 question_sprite = NULL;
 answer_sprite = NULL;
 # Set once the password has been entered: the time it was, on the splash
@@ -375,12 +388,19 @@ fun draw_unlock(alpha) {
         caps.SetOpacity(alpha);
     else
         caps.SetOpacity(0);
+    # A security key waiting for its touch has nothing typed to show.
+    offer = alpha;
+    if (global.touching)
+        offer = 0;
+    tab_show.SetOpacity(offer * (1 - global.revealed));
+    tab_hide.SetOpacity(offer * global.revealed);
+    plain_sprite.SetOpacity(alpha * global.plain_drawn);
     dots = alpha;
     if (global.checking)
         dots = alpha * (0.6 + 0.4 * Math.Cos((global.t - global.checking_at) * 2 * Math.Pi / 1.1));
     for (i = 0; i < BULLET_MAX; i++) {
         shift(bullets[i], -145 + 10 * i + dx, 20, 0);
-        if (i < global.typed)
+        if (i < global.typed && !global.plain_drawn)
             bullets[i].SetOpacity(dots);
         else
             bullets[i].SetOpacity(0);
@@ -424,6 +444,9 @@ fun draw_after_unlock(a) {
     field.SetOpacity(away);
     hint.SetOpacity(away);
     caps.SetOpacity(0);
+    tab_show.SetOpacity(away);
+    tab_hide.SetOpacity(0);
+    plain_sprite.SetOpacity(0);
     for (i = 0; i < BULLET_MAX; i++) {
         if (i < global.typed)
             bullets[i].SetOpacity(away);
@@ -530,7 +553,109 @@ fun accepted() {
     global.unlocked_at = global.t;
 }
 
+# The text as it can be drawn. Before the disk opens Plymouth runs in the C
+# locale and reads only ASCII: for a letter such as an accented e it draws
+# whatever it read last, often the letter before it. Each of those becomes an
+# escape character, which no font has, so it shows as one empty box. Only the
+# end can fit in the field, so only that is kept.
+#
+# FIRST_BYTE is the lowest byte a character outside ASCII starts with; the
+# bytes that follow it are all lower.
+FIRST_BYTE = "£";
+FIRST_BYTE = FIRST_BYTE.CharAt(0);
+fun drawable(text) {
+    drawn_text = "";
+    kept = 0;
+    for (at = 0; at < 4000; at++) {
+        byte = text.CharAt(at);
+        if (byte == "")
+            break;
+        if (byte >= FIRST_BYTE)
+            byte = "\e";
+        else if (byte > "~")
+            continue;
+        drawn_text = drawn_text + byte;
+        kept++;
+    }
+    if (kept > 80)
+        drawn_text = drawn_text.SubString(kept - 80, kept);
+    return drawn_text;
+}
+
+# Draws the typed text into the field, its end when it is too long for it.
+# When nothing can be drawn at all the dots stay.
+fun draw_plain() {
+    global.plain_drawn = 0;
+    if (!global.revealed || global.plain == "")
+        return;
+    # Never a font name with "Mono" in it: Plymouth frees the first font
+    # twice when that one is missing, and stops.
+    picture = Image.Text(drawable(global.plain), 1, 1, 1, 1, "Albert Sans " + Math.Int(16 * s + 0.5) + "px");
+    wide = picture.GetWidth();
+    high = picture.GetHeight();
+    if (!(wide > 0 && high > 0))
+        return;
+    room = px(255);
+    if (wide > room)
+        picture = picture.Crop(wide - room, 0, room, high);
+    plain_sprite.SetImage(picture);
+    plain_sprite.SetX(cx + px(-145));
+    plain_sprite.SetY(cy + px(27) - Math.Int(high / 2));
+    global.plain_drawn = 1;
+}
+
+fun conceal() {
+    global.revealed = 0;
+    global.plain = "";
+    global.plain_drawn = 0;
+}
+
+fun reveal(entry) {
+    global.revealed = 1;
+    global.plain = entry;
+    draw_plain();
+    if (entry != "" && !global.plain_drawn)
+        conceal();
+}
+
+# Plymouth asks this about every key before it takes it, and drops the key
+# unless the answer is 1, so everything but Tab gets a 1 straight away.
+#
+# The string holds a real tab character: Plymouth reads a written escape as
+# the letter t. A tab sorts before a line break, and neither a space nor a t
+# does, so if an editor ever turns it into something else, Tab stops working
+# here instead of a letter vanishing from passwords. The package's build
+# checks it too.
+TAB = "	";
+fun validate_callback(entry, key) {
+    if (key == TAB && key < "\n" && global.in_password) {
+        # Before the prompt is on screen Tab does nothing.
+        if (global.unlock_alpha > 0) {
+            if (global.revealed)
+                conceal();
+            else
+                reveal(entry);
+        }
+        return 0;
+    }
+    global.key_came = 1;
+    return 1;
+}
+Plymouth.SetValidateInputFunction(validate_callback);
+
+# Plymouth calls this right after password_callback, with the text itself.
+fun prompt_callback(prompt_text, entry, secret) {
+    if (secret && global.revealed)
+        reveal(entry);
+}
+Plymouth.SetDisplayPromptFunction(prompt_callback);
+
 fun password_callback(prompt_text, bullet_count) {
+    # Every prompt starts hidden. When two are waiting, the second follows
+    # the first with nothing in between: a key went in, yet nothing is typed.
+    if (!global.in_password || (bullet_count == 0 && global.key_came))
+        conceal();
+    global.key_came = 0;
     if (!global.in_password) {
         # Asked again while the last answer was being checked: it was wrong.
         if (global.checking) {
@@ -566,6 +691,7 @@ fun password_callback(prompt_text, bullet_count) {
 Plymouth.SetDisplayPasswordFunction(password_callback);
 
 fun normal_callback() {
+    conceal();
     if (global.in_password) {
         global.submitted = 1;
         global.in_password = 0;

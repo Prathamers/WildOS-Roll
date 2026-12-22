@@ -43,6 +43,14 @@
             <source>Caps Lock is on</source>
             <translation>Bloq Mayús está activado</translation>
         </message>
+        <message>
+            <source>Press Tab to show what you typed</source>
+            <translation>Presiona Tab para mostrar lo que has escrito</translation>
+        </message>
+        <message>
+            <source>Press Tab to hide what you typed</source>
+            <translation>Presiona Tab para ocultar lo que has escrito</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

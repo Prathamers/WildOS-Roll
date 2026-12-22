@@ -43,6 +43,14 @@
             <source>Caps Lock is on</source>
             <translation>Caps Lock이 켜져 있습니다</translation>
         </message>
+        <message>
+            <source>Press Tab to show what you typed</source>
+            <translation>Tab 키를 누르면 입력한 내용이 표시됩니다</translation>
+        </message>
+        <message>
+            <source>Press Tab to hide what you typed</source>
+            <translation>Tab 키를 누르면 입력한 내용이 숨겨집니다</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

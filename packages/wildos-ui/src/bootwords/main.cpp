@@ -51,6 +51,8 @@ const Words sentences[] = {
     {"prompt-lockdown-retry", QT_TRANSLATE_NOOP("BootScreen", "That password did not work. Try again."), prompt, 14, -31, 0.85, false},
     {"hint", QT_TRANSLATE_NOOP("BootScreen", "Your files are encrypted until this is entered"), {-200, 70, 400, 20}, 12, 74, 0.786, true},
     {"caps", QT_TRANSLATE_NOOP("BootScreen", "Caps Lock is on"), {-200, 95, 400, 20}, 12, 98, 0.786, false},
+    {"tab-show", QT_TRANSLATE_NOOP("BootScreen", "Press Tab to show what you typed"), {-200, 120, 400, 20}, 12, 123, 0.786, false},
+    {"tab-hide", QT_TRANSLATE_NOOP("BootScreen", "Press Tab to hide what you typed"), {-200, 120, 400, 20}, 12, 123, 0.786, false},
 };
 
 constexpr qreal scales[] = {0.8, 1.0, 1.2, 1.6, 2.0, 2.4};

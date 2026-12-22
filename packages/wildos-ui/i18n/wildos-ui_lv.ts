@@ -43,6 +43,14 @@
             <source>Caps Lock is on</source>
             <translation>Caps Lock ir ieslēgts</translation>
         </message>
+        <message>
+            <source>Press Tab to show what you typed</source>
+            <translation>Nospiediet Tab, lai parādītu ievadīto</translation>
+        </message>
+        <message>
+            <source>Press Tab to hide what you typed</source>
+            <translation>Nospiediet Tab, lai paslēptu ievadīto</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

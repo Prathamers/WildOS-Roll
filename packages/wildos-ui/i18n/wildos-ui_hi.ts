@@ -43,6 +43,14 @@
             <source>Caps Lock is on</source>
             <translation>Caps Lock चालू है</translation>
         </message>
+        <message>
+            <source>Press Tab to show what you typed</source>
+            <translation>टाइप किया हुआ दिखाने के लिए Tab दबाएँ</translation>
+        </message>
+        <message>
+            <source>Press Tab to hide what you typed</source>
+            <translation>टाइप किया हुआ छिपाने के लिए Tab दबाएँ</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

@@ -43,6 +43,14 @@
             <source>Caps Lock is on</source>
             <translation>大写锁定已打开</translation>
         </message>
+        <message>
+            <source>Press Tab to show what you typed</source>
+            <translation>按 Tab 显示你输入的内容</translation>
+        </message>
+        <message>
+            <source>Press Tab to hide what you typed</source>
+            <translation>按 Tab 隐藏你输入的内容</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

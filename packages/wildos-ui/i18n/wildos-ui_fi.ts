@@ -43,6 +43,14 @@
             <source>Caps Lock is on</source>
             <translation>Caps Lock on käytössä</translation>
         </message>
+        <message>
+            <source>Press Tab to show what you typed</source>
+            <translation>Näytä kirjoittamasi painamalla Tab</translation>
+        </message>
+        <message>
+            <source>Press Tab to hide what you typed</source>
+            <translation>Piilota kirjoittamasi painamalla Tab</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

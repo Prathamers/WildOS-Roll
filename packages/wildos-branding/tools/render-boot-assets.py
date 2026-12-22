@@ -210,6 +210,7 @@ FIELD_CANVAS = (-160, 0, 320, 50)
 BULLET_CANVAS = (0, 0, 10, 15)
 HINT_CANVAS = (-200, 70, 400, 20)
 CAPS_CANVAS = (-200, 95, 400, 20)
+TAB_CANVAS = (-200, 120, 400, 20)
 
 # The spark's arrival (0 to 0.26 s), one frame per 50th of a second. The W's
 # outline and the name are drawn per step of their eased progress instead,
@@ -388,6 +389,8 @@ def jobs_for_scale(scale, dest):
         '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></g>'
         + text_el(hint, 12, 400, MUTED, 74, anchor="start", x=x0 + 22))
     add("caps", CAPS_CANVAS, text_el("Caps Lock is on", 12, 400, MUTED, 98))
+    add("tab-show", TAB_CANVAS, text_el("Press Tab to show what you typed", 12, 400, MUTED, 123))
+    add("tab-hide", TAB_CANVAS, text_el("Press Tab to hide what you typed", 12, 400, MUTED, 123))
     return jobs
 
 

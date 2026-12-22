@@ -43,6 +43,14 @@
             <source>Caps Lock is on</source>
             <translation>Die Feststelltaste ist aktiviert</translation>
         </message>
+        <message>
+            <source>Press Tab to show what you typed</source>
+            <translation>Drücken Sie Tab, um Ihre Eingabe anzuzeigen</translation>
+        </message>
+        <message>
+            <source>Press Tab to hide what you typed</source>
+            <translation>Drücken Sie Tab, um Ihre Eingabe auszublenden</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

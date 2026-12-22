@@ -43,6 +43,14 @@
             <source>Caps Lock is on</source>
             <translation>Caps Lock がオンです</translation>
         </message>
+        <message>
+            <source>Press Tab to show what you typed</source>
+            <translation>Tab キーを押すと入力内容を表示します</translation>
+        </message>
+        <message>
+            <source>Press Tab to hide what you typed</source>
+            <translation>Tab キーを押すと入力内容を隠します</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

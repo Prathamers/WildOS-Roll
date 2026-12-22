@@ -43,6 +43,14 @@
             <source>Caps Lock is on</source>
             <translation>Caps Lock este activat</translation>
         </message>
+        <message>
+            <source>Press Tab to show what you typed</source>
+            <translation>Apăsați Tab pentru a afișa ce ați tastat</translation>
+        </message>
+        <message>
+            <source>Press Tab to hide what you typed</source>
+            <translation>Apăsați Tab pentru a ascunde ce ați tastat</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

@@ -90,6 +90,9 @@ execute_after_dh_install:
 	rm -rf debian/breeze-light
 	# The start-up animation and disk unlock screen, every frame drawn from
 	# the logo masters and Albert Sans at each screen scale (see the tool for why).
+	# The unlock prompt knows the Tab key by a real tab character in its
+	# script, which an editor can turn into spaces without a trace.
+	grep -qP '^TAB = "\t";$$' files/plymouth/wildos/wildos.script
 	python3 tools/render-boot-assets.py debian/wildos-branding/usr/share/plymouth/themes/wildos \
 		debian/wildos-branding/usr/share/wildos/boot-handoff
 	# The start-up menu, drawn by the same generator as the USB stick's so

@@ -1,3 +1,9 @@
+wildos-ui (0.1.91) trixie; urgency=medium
+
+  * boot-words draws the unlock prompt's two lines about Tab.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 19:45:00 +0000
+
 wildos-ui (0.1.90) trixie; urgency=medium
 
   * WiredPorts tells the PC's Ethernet ports apart, turns each off for good

@@ -43,6 +43,14 @@
             <source>Caps Lock is on</source>
             <translation>Naka-on ang Caps Lock</translation>
         </message>
+        <message>
+            <source>Press Tab to show what you typed</source>
+            <translation>Pindutin ang Tab para ipakita ang tinype mo</translation>
+        </message>
+        <message>
+            <source>Press Tab to hide what you typed</source>
+            <translation>Pindutin ang Tab para itago ang tinype mo</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

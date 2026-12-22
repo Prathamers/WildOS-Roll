@@ -43,6 +43,14 @@
             <source>Caps Lock is on</source>
             <translation>Το Caps Lock είναι ενεργό</translation>
         </message>
+        <message>
+            <source>Press Tab to show what you typed</source>
+            <translation>Πατήστε Tab για εμφάνιση όσων πληκτρολογήσατε</translation>
+        </message>
+        <message>
+            <source>Press Tab to hide what you typed</source>
+            <translation>Πατήστε Tab για απόκρυψη όσων πληκτρολογήσατε</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

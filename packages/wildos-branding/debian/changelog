@@ -1,3 +1,11 @@
+wildos-branding (0.1.286) trixie; urgency=medium
+
+  * Tab shows or hides what is typed at the start-up unlock prompt. It is
+    hidden at every new prompt, after a wrong password and once Enter is
+    pressed, and Tab never goes into the password.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 19:45:00 +0000
+
 wildos-branding (0.1.285) trixie; urgency=medium
 
   * Start finds Settings > System > Fix a problem, also as "troubleshoot",

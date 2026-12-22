@@ -43,6 +43,14 @@
             <source>Caps Lock is on</source>
             <translation>Caps Lock está ativado</translation>
         </message>
+        <message>
+            <source>Press Tab to show what you typed</source>
+            <translation>Pressione Tab para mostrar o que você digitou</translation>
+        </message>
+        <message>
+            <source>Press Tab to hide what you typed</source>
+            <translation>Pressione Tab para ocultar o que você digitou</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

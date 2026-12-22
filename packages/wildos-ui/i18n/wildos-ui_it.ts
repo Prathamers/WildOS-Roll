@@ -43,6 +43,14 @@
             <source>Caps Lock is on</source>
             <translation>Bloc Maiusc è attivo</translation>
         </message>
+        <message>
+            <source>Press Tab to show what you typed</source>
+            <translation>Premi Tab per mostrare ciò che hai digitato</translation>
+        </message>
+        <message>
+            <source>Press Tab to hide what you typed</source>
+            <translation>Premi Tab per nascondere ciò che hai digitato</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

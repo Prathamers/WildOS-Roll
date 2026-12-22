@@ -43,6 +43,14 @@
             <source>Caps Lock is on</source>
             <translation>A Caps Lock be van kapcsolva</translation>
         </message>
+        <message>
+            <source>Press Tab to show what you typed</source>
+            <translation>A beírt szöveg megjelenítéséhez nyomja meg a Tabot</translation>
+        </message>
+        <message>
+            <source>Press Tab to hide what you typed</source>
+            <translation>A beírt szöveg elrejtéséhez nyomja meg a Tabot</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>
