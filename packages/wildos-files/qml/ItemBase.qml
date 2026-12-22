@@ -37,6 +37,8 @@ Item {
     // The label that draws the name. When it has to cut the name short,
     // resting the pointer on the item shows the whole of it.
     property Item nameLabel: null
+    // A folder, or a drive that is mounted.
+    readonly property bool opensInTab: isDrive ? url.toString().length > 0 : isDir
     readonly property bool hovered: mouse.containsMouse
     readonly property bool highlighted: hovered || drop.containsDrag
     // The views underline their name label with this, as Windows does for
@@ -79,7 +81,9 @@ Item {
         anchors.bottomMargin: entry.gap
         hoverEnabled: true
         preventStealing: true
-        acceptedButtons: Qt.LeftButton | Qt.RightButton | Qt.MiddleButton
+        // The middle button only where it does something, so that over a
+        // file it scrolls the page instead.
+        acceptedButtons: Qt.LeftButton | Qt.RightButton | (entry.opensInTab ? Qt.MiddleButton : Qt.NoButton)
         enabled: !entry.renaming
         drag.target: entry.isDrive || !draggable ? null : proxy
         drag.threshold: 8
@@ -153,9 +157,7 @@ Item {
                     entry.view.folder.activate(entry.index);
                 }
             } else if (m.button === Qt.MiddleButton) {
-                if (entry.isDir && !entry.isDrive) {
-                    entry.view.newTab(entry.url, false);
-                }
+                entry.view.newTab(entry.url, false);
             } else if (m.button === Qt.RightButton) {
                 entry.view.openItemMenu(entry, m.x, m.y);
             }

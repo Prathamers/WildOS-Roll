@@ -51,7 +51,8 @@ qt_add_qml_module(wildosui
         src/networktrust.cpp src/networktrust.h
         src/translations.cpp src/translations.h
         src/crashtrace.cpp
-        src/smoothwheel.cpp
+        src/smoothwheel.cpp src/itemsunder.h
+        src/middleclick.cpp src/middleclick.h
 )
 
 # BoxShadow's shader, built into the plugin beside the QML that loads it.
@@ -121,6 +122,14 @@ if(WILDOS_UI_TESTS)
     add_dependencies(smoothwheel-test wildosui)
     add_test(NAME smoothwheel COMMAND smoothwheel-test)
     set_tests_properties(smoothwheel PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
+
+    # KWin's side of the conversation needs a session bus of the test's own.
+    add_executable(middleclick-test tests/middleclick_test.cpp)
+    target_link_libraries(middleclick-test PRIVATE Qt6::Gui Qt6::Qml Qt6::Quick Qt6::DBus Qt6::Test)
+    target_compile_definitions(middleclick-test PRIVATE WILDOS_UI_QML_DIR="${CMAKE_BINARY_DIR}/qml")
+    add_dependencies(middleclick-test wildosui)
+    add_test(NAME middleclick COMMAND dbus-run-session -- $<TARGET_FILE:middleclick-test>)
+    set_tests_properties(middleclick PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
 
     add_executable(regionformat-test tests/regionformat_test.cpp src/regionformat.cpp src/timeformat.cpp)
     set_target_properties(regionformat-test PROPERTIES AUTOMOC ON)

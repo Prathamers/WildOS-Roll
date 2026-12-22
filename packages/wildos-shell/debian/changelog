@@ -1,3 +1,12 @@
+wildos-shell (0.1.120) trixie; urgency=medium
+
+  * Middle clicks reach tabs, folders and anything else that takes them in
+    Wild OS apps. Autoscroll took every one, so they did nothing. Pressing
+    the wheel and moving still scrolls there, and a click anywhere else
+    starts scrolling as before (D413).
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 14:30:00 +0000
+
 wildos-shell (0.1.119) trixie; urgency=medium
 
   * A KWin effect draws a coloured border round every window of Windows

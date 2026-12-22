@@ -104,6 +104,7 @@ qreal along(qreal offset)
 
 Autoscroll::Autoscroll()
     : KWin::InputEventFilter(KWin::InputFilterOrder::WindowAction)
+    , m_clicks(QDBusConnection::sessionBus())
 {
     m_timer.setInterval(frameMs);
     m_timer.setTimerType(Qt::PreciseTimer);
@@ -138,13 +139,67 @@ bool Autoscroll::wanted(KWin::Window *window)
     return desktopEntryWelcomes(window->desktopFileName());
 }
 
-void Autoscroll::start(const QPointF &origin)
+void Autoscroll::answered(quint64 press, MiddleClicks::Answer answer)
+{
+    if (press != m_press || m_waiting != Waiting::Answer) {
+        return;
+    }
+    m_waiting = Waiting::Nothing;
+    if (!m_window || m_window->isDeleted()) {
+        return;
+    }
+    // Pressed, moved and let go before the answer: that scroll is over.
+    const bool over = m_dragged && !m_held;
+    switch (answer) {
+    case MiddleClicks::Button:
+        // The app sees the button go up by itself if it is still down.
+        if (m_held) {
+            m_swallow &= ~Qt::MouseButtons(Qt::MiddleButton);
+        }
+        passOn(!m_held);
+        return;
+    case MiddleClicks::Click:
+        if (!m_held && !m_dragged) {
+            passOn(true);
+            return;
+        }
+        if (m_held && !m_dragged) {
+            m_waiting = Waiting::Move;
+            return;
+        }
+        break;
+    case MiddleClicks::Scroll:
+        break;
+    }
+    if (!over) {
+        start();
+    }
+}
+
+// The button as KWin would have sent it, through its other filters too, so
+// the window is raised as for any other click.
+void Autoscroll::passOn(bool release)
+{
+    // Not to somewhere the pointer has gone on to since.
+    if (!KWin::input() || KWin::input()->pointer()->hover() != m_window
+        || (release && QLineF(m_origin, KWin::input()->pointer()->pos()).length() > dragSlop)) {
+        return;
+    }
+    const auto time = std::chrono::duration_cast<std::chrono::microseconds>(std::chrono::steady_clock::now().time_since_epoch());
+    KWin::PointerInputRedirection *pointer = KWin::input()->pointer();
+    m_passing = true;
+    pointer->processButton(m_nativeButton, KWin::PointerButtonState::Pressed, time);
+    pointer->processFrame();
+    if (release) {
+        pointer->processButton(m_nativeButton, KWin::PointerButtonState::Released, time);
+        pointer->processFrame();
+    }
+    m_passing = false;
+}
+
+void Autoscroll::start()
 {
     m_active = true;
-    m_held = true;
-    m_dragged = false;
-    m_origin = origin;
-    m_pointer = origin;
     m_carry = {};
     m_last = std::chrono::steady_clock::now();
     KWin::input()->pointer()->setEffectsOverrideCursor(Qt::SizeAllCursor);
@@ -210,10 +265,14 @@ void Autoscroll::tick()
 
 bool Autoscroll::pointerMotion(KWin::PointerMotionEvent *event)
 {
-    if (m_active) {
+    if (m_active || m_waiting != Waiting::Nothing) {
         m_pointer = event->position;
         if (m_held && QLineF(m_origin, m_pointer).length() > dragSlop) {
             m_dragged = true;
+            if (m_waiting == Waiting::Move) {
+                m_waiting = Waiting::Nothing;
+                start();
+            }
         }
     }
     return false;
@@ -221,11 +280,25 @@ bool Autoscroll::pointerMotion(KWin::PointerMotionEvent *event)
 
 bool Autoscroll::pointerButton(KWin::PointerButtonEvent *event)
 {
+    if (m_passing) {
+        return false;
+    }
     if (event->state == KWin::PointerButtonState::Released) {
         if (!(m_swallow & event->button)) {
             return false;
         }
         m_swallow &= ~Qt::MouseButtons(event->button);
+        if (event->button == Qt::MiddleButton && m_waiting != Waiting::Nothing) {
+            m_held = false;
+            if (m_waiting == Waiting::Move) {
+                m_waiting = Waiting::Nothing;
+                // Once this release is dealt with.
+                QMetaObject::invokeMethod(this, [this] {
+                    passOn(true);
+                }, Qt::QueuedConnection);
+            }
+            return true;
+        }
         if (event->button == Qt::MiddleButton && m_active && m_held) {
             m_held = false;
             // Press, drag, let go: it ends with the wheel. A plain click
@@ -244,6 +317,9 @@ bool Autoscroll::pointerButton(KWin::PointerButtonEvent *event)
         return true;
     }
 
+    // Another button takes over from a press still waiting.
+    m_waiting = Waiting::Nothing;
+
     // Only the wheel on its own; with another button held it is the app's.
     if (event->button != Qt::MiddleButton || (event->buttons & ~Qt::MouseButtons(Qt::MiddleButton))) {
         return false;
@@ -254,7 +330,19 @@ bool Autoscroll::pointerButton(KWin::PointerButtonEvent *event)
     }
     m_window = window;
     m_swallow |= Qt::MiddleButton;
-    start(event->position);
+    m_nativeButton = event->nativeButton;
+    m_held = true;
+    m_dragged = false;
+    m_origin = event->position;
+    m_pointer = event->position;
+    if (m_clicks.knows(window->pid())) {
+        m_waiting = Waiting::Answer;
+        m_clicks.ask(window->pid(), window->mapToLocal(event->position), [this, press = ++m_press](MiddleClicks::Answer answer) {
+            answered(press, answer);
+        });
+    } else {
+        start();
+    }
     return true;
 }
 

@@ -165,6 +165,11 @@ FocusScope {
                     lit: crumbDrop.containsDrag
                     onClicked: address.folder.openUrl(crumb.modelData.url)
 
+                    TapHandler {
+                        acceptedButtons: Qt.MiddleButton
+                        onTapped: address.view.newTab(crumb.modelData.url, false)
+                    }
+
                     UI.Label {
                         id: label
                         anchors.centerIn: parent

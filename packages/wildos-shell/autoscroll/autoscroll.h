@@ -6,6 +6,8 @@
 
 #pragma once
 
+#include "middleclicks.h"
+
 #include <input.h>
 #include <input_event.h>
 #include <plugin.h>
@@ -33,6 +35,10 @@ namespace WildOS
 // LibreOffice (its own autoscroll), terminals (paste) and games, including
 // anything full screen. The desktop, taskbar and other shell surfaces are
 // not app windows and are left alone too.
+//
+// In Wild OS's own apps a click on something that takes a middle click, such
+// as a tab or a folder, goes to the app. Pressing and moving there scrolls as
+// anywhere else.
 class Autoscroll : public KWin::Plugin, public KWin::InputEventFilter
 {
     Q_OBJECT
@@ -48,9 +54,27 @@ public:
 
 private:
     static bool wanted(KWin::Window *window);
-    void start(const QPointF &origin);
+    void answered(quint64 press, MiddleClicks::Answer answer);
+    void passOn(bool release);
+    void start();
     void stop();
     void tick();
+
+    // What a press waits for before it scrolls.
+    enum class Waiting {
+        Nothing,
+        // The app's answer.
+        Answer,
+        // Something there takes a click: a move, or the button let go.
+        Move,
+    };
+
+    MiddleClicks m_clicks;
+    Waiting m_waiting = Waiting::Nothing;
+    // Which press an answer is for.
+    quint64 m_press = 0;
+    quint32 m_nativeButton = 0;
+    bool m_passing = false;
 
     QTimer m_timer;
     QPointer<KWin::Window> m_window;

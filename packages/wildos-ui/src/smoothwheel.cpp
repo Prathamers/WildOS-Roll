@@ -38,6 +38,8 @@
 #include <QVariantAnimation>
 #include <QWheelEvent>
 
+#include "itemsunder.h"
+
 namespace
 {
 
@@ -94,40 +96,6 @@ bool takesWheel(QQuickItem *item, Qt::KeyboardModifiers modifiers)
         }
     }
     return false;
-}
-
-// The items under the pointer in the order Qt Quick offers them the wheel:
-// topmost first, each item's children before the item itself. An item
-// drawn over a page that does nothing with the wheel (Settings'
-// navigation pane, a window's resize grips) is passed by, as Qt Quick
-// passes it by, rather than hiding the page under it.
-void wheelOrder(QQuickItem *item, const QPointF &scenePos, QList<QQuickItem *> *order)
-{
-    if (!item->isVisible() || !item->isEnabled()) {
-        return;
-    }
-    const bool inside = item->contains(item->mapFromScene(scenePos));
-    // Children can lie outside an item that does not clip.
-    if (item->clip() && !inside) {
-        return;
-    }
-    auto children = item->childItems();
-    std::stable_sort(children.begin(), children.end(), [](QQuickItem *a, QQuickItem *b) {
-        return a->z() < b->z();
-    });
-    for (auto it = children.crbegin(); it != children.crend(); ++it) {
-        wheelOrder(*it, scenePos, order);
-    }
-    if (inside) {
-        order->append(item);
-    }
-}
-
-QList<QQuickItem *> wheelOrder(QQuickWindow *window, const QPointF &scenePos)
-{
-    QList<QQuickItem *> order;
-    wheelOrder(window->contentItem(), scenePos, &order);
-    return order;
 }
 
 // The range contentY can take, false when there is nothing to scroll.
@@ -188,7 +156,7 @@ public:
         }
         const QPointF scenePos = wheel->position();
         const qreal step = -wheel->angleDelta().y() / 120.0 * QGuiApplication::styleHints()->wheelScrollLines() * pixelsPerLine;
-        for (QQuickItem *item : wheelOrder(window, scenePos)) {
+        for (QQuickItem *item : itemsUnder(window, scenePos)) {
             if (takesWheel(item, wheel->modifiers())) {
                 return false;
             }
@@ -355,7 +323,7 @@ private:
     static QList<QPointer<QQuickItem>> touchpadLists(QQuickWindow *window, const QPointF &scenePos)
     {
         QList<QPointer<QQuickItem>> lists;
-        for (QQuickItem *item : wheelOrder(window, scenePos)) {
+        for (QQuickItem *item : itemsUnder(window, scenePos)) {
             if (takesWheel(item, Qt::NoModifier)) {
                 break;
             }

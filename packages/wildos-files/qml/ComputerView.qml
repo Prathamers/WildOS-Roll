@@ -171,9 +171,15 @@ FocusScope {
                         }
 
                         TapHandler {
-                            acceptedButtons: Qt.RightButton
-                            onTapped: point => computer.view.openPlaceMenu(tile, point.position.x, point.position.y,
-                                                                           { name: tile.modelData.name, url: tile.url, kind: "place", removable: false, udi: "" })
+                            acceptedButtons: Qt.RightButton | Qt.MiddleButton
+                            onTapped: (point, button) => {
+                                if (button === Qt.MiddleButton) {
+                                    computer.view.newTab(tile.url, false);
+                                } else {
+                                    computer.view.openPlaceMenu(tile, point.position.x, point.position.y,
+                                                                { name: tile.modelData.name, url: tile.url, kind: "place", removable: false, udi: "" });
+                                }
+                            }
                         }
 
                         DropArea {
@@ -356,6 +362,13 @@ FocusScope {
                                 }
                                 computer.view.openItemMenu(card, point.position.x, point.position.y);
                             }
+                        }
+
+                        // As Open in new tab in its menu.
+                        TapHandler {
+                            enabled: card.url.toString().length > 0
+                            acceptedButtons: Qt.MiddleButton
+                            onTapped: computer.view.newTab(card.url, false)
                         }
 
                         DropArea {

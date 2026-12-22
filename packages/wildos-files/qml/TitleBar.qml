@@ -185,7 +185,14 @@ Item {
             width: parent.width + 8
             room: bar.width - 190
             currentIndex: bar.view.currentIndex
-            onCurrentIndexChanged: if (currentIndex >= 0 && currentIndex !== bar.view.currentIndex) bar.view.currentIndex = currentIndex
+            // The bar follows the view and never leads it: the tabs are built
+            // again when one opens or closes, and the bar then picks the
+            // first, which took you there from a tab you were still in.
+            onCurrentIndexChanged: Qt.callLater(follow)
+            onCountChanged: Qt.callLater(follow)
+            function follow() {
+                setCurrentIndex(bar.view.currentIndex);
+            }
             onNewTabRequested: bar.view.newTab()
             // Files slides its tabs itself and lets them leave the window.
             reorderable: false
@@ -215,6 +222,8 @@ Item {
                     // index is set; tabs come and go with the folders.
                     checked: index === bar.view.currentIndex
                     onPressed: bar.view.currentIndex = index
+                    // A screen reader clicks without a press.
+                    onClicked: bar.view.currentIndex = index
                     onCloseRequested: bar.view.closeTab(index)
 
                     DragHandler {

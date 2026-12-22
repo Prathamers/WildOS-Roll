@@ -45,7 +45,7 @@ private:
         component.setData("import QtQuick\nimport WildOS.Files\n"
                           "Item { id: root; width: 700\n"
                           "Sidebar { height: root.height; folder: QtObject { property url url: \"wildos:home\"; signal sortChanged() }\n"
-                          "view: QtObject { property bool keyboardUsed: false } } }",
+                          "view: QtObject { property bool keyboardUsed: false; property var tabs: []; function newTab(url) { tabs = tabs.concat([url]) } } } }",
                           QUrl(QStringLiteral("qrc:/sidebar_test.qml")));
         QObject *root = component.create();
         QVERIFY2(root, qPrintable(component.errorString()));
@@ -307,6 +307,16 @@ private Q_SLOTS:
         QTRY_COMPARE_WITH_TIMEOUT(gap(), 0, 10000);
         release(edge);
         QCOMPARE(pins().constFirst(), QStringLiteral("Desktop"));
+    }
+
+    // On a place and on the words in it; not on the empty space below.
+    void middleClickOpensTab()
+    {
+        const auto tabs = [this] { return m_sidebar->property("view").value<QObject *>()->property("tabs").toList(); };
+        QTest::mouseClick(m_view.get(), Qt::MiddleButton, {}, at(place(QStringLiteral("Downloads"))));
+        QCOMPARE(tabs(), QVariantList{folder(QStringLiteral("Downloads"))});
+        QTest::mouseClick(m_view.get(), Qt::MiddleButton, {}, QPoint(60, 690));
+        QCOMPARE(tabs().size(), 1);
     }
 
     // A drive plugged in while a pin is held makes the rows again.
