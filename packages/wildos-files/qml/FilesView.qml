@@ -600,16 +600,16 @@ Item {
 
     // Ctrl and the mouse wheel step through the layouts, larger as the
     // wheel rolls away from you, as in File Explorer. A touchpad sends many
-    // small movements, so they add up to a notch first. The change waits
-    // for the wheel event to finish, because it replaces the view the
-    // event came through.
+    // small movements, so they add up to a notch first, every 40 px of
+    // finger. The change waits for the wheel event to finish, because it
+    // replaces the view the event came through.
     property real wheelTravel: 0
 
-    function wheelLayout(delta) {
+    function wheelLayout(event) {
         if (fixedLayout()) {
             return;
         }
-        wheelTravel += delta;
+        wheelTravel += event.pixelDelta.y * 3 || event.angleDelta.y;
         if (Math.abs(wheelTravel) < 120) {
             return;
         }

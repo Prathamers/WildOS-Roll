@@ -354,18 +354,20 @@ FocusScope {
         }
 
         WheelHandler {
+            acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad
             acceptedModifiers: Qt.ControlModifier
-            onWheel: event => details.view.wheelLayout(event.angleDelta.y)
+            onWheel: event => details.view.wheelLayout(event)
         }
 
         // Shift and the wheel scroll columns wider than the window, as in
         // File Explorer.
         WheelHandler {
+            acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad
             acceptedModifiers: Qt.ShiftModifier
             enabled: list.contentWidth > list.width
             onWheel: event => {
-                const delta = event.angleDelta.y || event.angleDelta.x;
-                list.contentX = Math.max(0, Math.min(list.contentWidth - list.width, list.contentX - delta / 120 * 48));
+                const step = event.pixelDelta.y || event.angleDelta.y / 120 * 48;
+                list.contentX = Math.max(0, Math.min(list.contentWidth - list.width, list.contentX - step));
             }
         }
 

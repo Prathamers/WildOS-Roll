@@ -310,10 +310,13 @@ Rectangle {
 
                 WheelHandler {
                     enabled: refinerStrip.interactive
-                    acceptedDevices: PointerDevice.Mouse
+                    acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad
                     onWheel: event => {
+                        // A sideways swipe is rarely quite level, so the
+                        // larger direction counts.
+                        const fingers = Math.abs(event.pixelDelta.x) > Math.abs(event.pixelDelta.y) ? event.pixelDelta.x : event.pixelDelta.y;
                         refinerStrip.contentX = Math.max(0, Math.min(refinerStrip.contentWidth - refinerStrip.width,
-                            refinerStrip.contentX - event.angleDelta.y));
+                            refinerStrip.contentX - (fingers || event.angleDelta.y)));
                     }
                 }
 

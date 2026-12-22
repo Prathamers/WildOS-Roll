@@ -257,11 +257,13 @@ Flickable {
     }
 
     // Ctrl and the wheel zooms, as in a browser; the wheel alone scrolls.
+    // On a touchpad 40 px of finger zoom as much as a notch.
     WheelHandler {
         target: null
+        acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad
         acceptedModifiers: Qt.ControlModifier
         onWheel: event => {
-            view.setZoom(view.zoom * (event.angleDelta.y > 0 ? 1.1 : 1 / 1.1));
+            view.setZoom(view.zoom * Math.pow(1.1, event.pixelDelta.y / 40 || event.angleDelta.y / 120));
         }
     }
 

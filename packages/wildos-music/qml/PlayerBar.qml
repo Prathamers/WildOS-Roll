@@ -232,11 +232,13 @@ Rectangle {
                 Player.volume = value;
             }
 
-            // A touchpad sends many small turns; a step is a full notch.
+            // A touchpad sends many small turns; a step is a full notch or
+            // 40 px of finger.
             WheelHandler {
                 property real turned: 0
+                acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad
                 onWheel: event => {
-                    turned += event.angleDelta.y;
+                    turned += event.pixelDelta.y * 3 || event.angleDelta.y;
                     const steps = Math.trunc(turned / 120);
                     if (steps !== 0) {
                         turned -= steps * 120;

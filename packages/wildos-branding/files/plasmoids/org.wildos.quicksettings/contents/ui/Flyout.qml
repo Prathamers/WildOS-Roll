@@ -681,7 +681,8 @@ FocusScope {
 
             WheelHandler {
                 enabled: flyout.overflowing && flyout.editing
-                onWheel: event => scroller.scrollTo(scroller.contentY - event.angleDelta.y / 2)
+                acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad
+                onWheel: event => scroller.scrollTo(scroller.contentY - (event.pixelDelta.y || event.angleDelta.y / 2))
             }
 
             // Laid out by hand: the sliders are 44 px tall for touch, but the design

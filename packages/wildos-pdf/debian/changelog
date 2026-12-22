@@ -1,3 +1,9 @@
+wildos-pdf (0.1.29) trixie; urgency=medium
+
+  * Ctrl and the wheel zooms again, by a mouse or a touchpad.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 13:40:12 +0000
+
 wildos-pdf (0.1.28) trixie; urgency=medium
 
   * The date added to a signed page reads properly in every language.

@@ -74,8 +74,9 @@ FocusScope {
         Accessible.name: content.folder ? content.folder.title : ""
 
         WheelHandler {
+            acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad
             acceptedModifiers: Qt.ControlModifier
-            onWheel: event => content.view.wheelLayout(event.angleDelta.y)
+            onWheel: event => content.view.wheelLayout(event)
         }
 
         Background {

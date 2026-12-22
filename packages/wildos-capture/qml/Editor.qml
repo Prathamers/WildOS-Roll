@@ -598,25 +598,29 @@ UI.AppWindow {
 
             // Ctrl and the wheel zooms about the pointer, as in PDF. Once
             // zoomed in, the wheel alone moves the picture up and down,
-            // with Shift sideways, and the middle button drags it.
+            // with Shift sideways, and the middle button drags it. On a
+            // touchpad the picture follows the fingers, and 40 px zoom as
+            // much as a notch.
             WheelHandler {
                 id: zoomWheel
                 target: null
+                acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad
                 acceptedModifiers: Qt.ControlModifier
-                onWheel: event => win.zoomAbout(zoomWheel.point.position, win.zoom * (event.angleDelta.y > 0 ? 1.1 : 1 / 1.1))
+                onWheel: event => win.zoomAbout(zoomWheel.point.position, win.zoom * Math.pow(1.1, event.pixelDelta.y / 40 || event.angleDelta.y / 120))
             }
             WheelHandler {
                 target: null
                 enabled: win.zoom > 1
                 acceptedModifiers: Qt.NoModifier
                 acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad
-                onWheel: event => win.panBy(event.angleDelta.x / 2, event.angleDelta.y / 2)
+                onWheel: event => win.panBy(event.pixelDelta.x || event.angleDelta.x / 2, event.pixelDelta.y || event.angleDelta.y / 2)
             }
             WheelHandler {
                 target: null
                 enabled: win.zoom > 1
+                acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad
                 acceptedModifiers: Qt.ShiftModifier
-                onWheel: event => win.panBy((event.angleDelta.y !== 0 ? event.angleDelta.y : event.angleDelta.x) / 2, 0)
+                onWheel: event => win.panBy(event.pixelDelta.y || event.angleDelta.y / 2, 0)
             }
             DragHandler {
                 target: null

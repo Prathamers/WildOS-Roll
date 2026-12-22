@@ -124,8 +124,9 @@ FocusScope {
         Accessible.name: icons.folder ? icons.folder.title : ""
 
         WheelHandler {
+            acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad
             acceptedModifiers: Qt.ControlModifier
-            onWheel: event => icons.view.wheelLayout(event.angleDelta.y)
+            onWheel: event => icons.view.wheelLayout(event)
         }
 
         // List flows down in columns, so it scrolls sideways, and a view

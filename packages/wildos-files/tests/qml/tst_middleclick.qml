@@ -64,7 +64,7 @@ Item {
         property var tabs: []
         function focusContent() {
         }
-        function wheelLayout(delta) {
+        function wheelLayout(event) {
         }
         function newTab(url, activate) {
             tabs = tabs.concat([url.toString()]);

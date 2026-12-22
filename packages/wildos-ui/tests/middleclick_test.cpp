@@ -53,7 +53,10 @@ Window {
         contentHeight: 3000
 
         // Either makes what it is on accept every button.
-        WheelHandler { acceptedModifiers: Qt.ControlModifier }
+        WheelHandler {
+            acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad
+            acceptedModifiers: Qt.ControlModifier
+        }
         TapHandler { acceptedButtons: Qt.BackButton }
 
         T.AbstractButton {

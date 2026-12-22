@@ -81,9 +81,11 @@ UI.Dialog {
             }
         }
 
+        // 40 px of finger on a touchpad zoom as much as a notch.
         WheelHandler {
+            acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad
             onWheel: event => {
-                zoomSlider.value = Math.max(zoomSlider.from, Math.min(zoomSlider.to, zoomSlider.value + event.angleDelta.y / 600));
+                zoomSlider.value = Math.max(zoomSlider.from, Math.min(zoomSlider.to, zoomSlider.value + (event.pixelDelta.y / 200 || event.angleDelta.y / 600)));
                 dialog.zoom = zoomSlider.value;
             }
         }

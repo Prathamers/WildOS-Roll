@@ -72,7 +72,7 @@ Item {
         }
         function openFolderMenu(item, x, y) {
         }
-        function wheelLayout(delta) {
+        function wheelLayout(event) {
         }
         function newTab(url, background) {
         }

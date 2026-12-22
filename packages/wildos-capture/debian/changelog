@@ -1,3 +1,10 @@
+wildos-capture (0.1.30) trixie; urgency=medium
+
+  * In the editor, Ctrl and the wheel zooms and Shift and the wheel moves
+    the picture sideways again. On a touchpad it follows the fingers.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 13:40:12 +0000
+
 wildos-capture (0.1.29) trixie; urgency=medium
 
   * Its notifications carry the app's translated name.

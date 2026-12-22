@@ -85,20 +85,6 @@ Item {
             return EdgeMetrics.edges.map(edge => ({ tag: edge, edge: edge }));
         }
 
-        // As Wayland sends them, a mouse's wheel is a touchpad's too.
-        function test_devices() {
-            open("right");
-            let handlers = 0;
-            for (const handler of flick("right").contentItem.resources.concat(Array.from(flick("right").contentItem.data))) {
-                if (handler instanceof WheelHandler) {
-                    ++handlers;
-                    verify(handler.acceptedDevices & PointerDevice.TouchPad);
-                    verify(handler.acceptedDevices & PointerDevice.Mouse);
-                }
-            }
-            verify(handlers > 0);
-        }
-
         function test_wheel_data() {
             return edges();
         }

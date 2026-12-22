@@ -51,8 +51,8 @@ Item {
         property bool menuOpen: false
         property bool renamingItem: false
         property real layoutTravel: 0
-        function wheelLayout(delta) {
-            layoutTravel += delta;
+        function wheelLayout(event) {
+            layoutTravel += event.angleDelta.y;
         }
     }
 

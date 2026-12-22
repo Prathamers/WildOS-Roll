@@ -116,6 +116,10 @@ mkdir -p "$WORK/pkgsrc" "$WORK/repo" "$WORK/iso" "$CACHE" "$OUT"
 # it, --packages ones too; the image is checked again once it is put together.
 python3 "$SRC/tools/check-apps.py"
 
+# A wheel handler that only listens to a mouse passes every offscreen test
+# and never runs on Wayland.
+python3 "$SRC/tools/check-wheels.py"
+
 log "Building Wild OS packages"
 cp -r "$SRC/packages/." "$WORK/pkgsrc/"
 # Artwork has one master copy at the repo root; packages that ship it build

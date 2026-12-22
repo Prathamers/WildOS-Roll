@@ -1,3 +1,10 @@
+wildos-mail (0.2.56) trixie; urgency=medium
+
+  * The wheel scrolls the row of search filters sideways again when it is
+    wider than the list.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 13:40:12 +0000
+
 wildos-mail (0.2.55) trixie; urgency=medium
 
   * Dates in Mail and Calendar read properly in every language, without a
