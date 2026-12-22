@@ -2,7 +2,9 @@
 
 #include "qwayland-keystate.h"
 
+#include <KConfigGroup>
 #include <KModifierKeyInfo>
+#include <KSharedConfig>
 
 #include <QFileInfo>
 #include <QGuiApplication>
@@ -55,7 +57,14 @@ private:
 
 KeyState::KeyState(QObject *parent)
     : QObject(parent)
+    , m_config(KConfigWatcher::create(KSharedConfig::openConfig(QStringLiteral("wildosrc"))))
 {
+    connect(m_config.data(), &KConfigWatcher::configChanged, this, [this](const KConfigGroup &group) {
+        if (group.name() == QLatin1String("Keyboard")) {
+            readSettings();
+        }
+    });
+    readSettings();
     if (QGuiApplication::platformName().startsWith(QLatin1String("wayland"))) {
         m_watcher = std::make_unique<LockWatcher>([this](bool capsLock, bool on) {
             update(capsLock, on);
@@ -74,6 +83,11 @@ KeyState::KeyState(QObject *parent)
 
 KeyState::~KeyState() = default;
 
+void KeyState::readSettings()
+{
+    m_message = m_config->config()->group(QStringLiteral("Keyboard")).readEntry("LockKeysMessage", true);
+}
+
 void KeyState::update(bool capsLock, bool on)
 {
     std::optional<bool> &known = capsLock ? m_caps : m_num;
@@ -87,7 +101,7 @@ void KeyState::update(bool capsLock, bool on)
     if (changed) {
         Q_EMIT capsLock ? capsLockChanged() : numLockChanged();
     }
-    if (pressed && !gaming()) {
+    if (pressed && m_message && !gaming()) {
         Q_EMIT toggled(capsLock, on);
     }
 }

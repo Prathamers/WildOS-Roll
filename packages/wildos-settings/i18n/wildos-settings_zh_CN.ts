@@ -10452,6 +10452,14 @@
             <source>Open the editor straight away</source>
             <translation>直接打开编辑器</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>大写锁定或数字锁定更改时显示消息</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>显示在屏幕中央。大写锁定打开时，登录屏幕和锁屏界面始终会提示。</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12792,10 +12800,6 @@
             <translation>键盘</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>布局、按键重复和 Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>键盘快捷方式</translation>
         </message>
@@ -13322,6 +13326,10 @@
         <message>
             <source>What it can reach</source>
             <translation>它可以访问的内容</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>布局、按键重复、大写锁定和数字锁定</translation>
         </message>
     </context>
     <context>

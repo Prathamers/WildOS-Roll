@@ -10452,6 +10452,14 @@
             <source>Open the editor straight away</source>
             <translation>바로 편집기 열기</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Caps Lock 또는 Num Lock이 바뀌면 메시지 표시</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>화면 가운데에 표시됩니다. 로그인 화면과 잠금 화면은 Caps Lock이 켜져 있으면 항상 알려 줍니다.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12792,10 +12800,6 @@
             <translation>키보드</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>레이아웃, 키 반복 및 Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>키보드 바로 가기</translation>
         </message>
@@ -13322,6 +13326,10 @@
         <message>
             <source>What it can reach</source>
             <translation>접근할 수 있는 항목</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>레이아웃, 키 반복, Caps Lock 및 Num Lock</translation>
         </message>
     </context>
     <context>

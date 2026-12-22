@@ -1,5 +1,7 @@
 #pragma once
 
+#include <KConfigWatcher>
+
 #include <QObject>
 #include <QQmlEngine>
 
@@ -37,14 +39,19 @@ Q_SIGNALS:
     void numLockChanged();
     // Only real changes, never the state read at start-up, and none while a
     // Steam game runs (wildos-proton's game mode marker): games use Num Lock
-    // and Caps Lock as keys, and the card over them took their focus.
+    // and Caps Lock as keys, and the card over them took their focus. None
+    // either while Settings > Keyboard has the message switched off: wildosrc
+    // [Keyboard] LockKeysMessage, on unless it says otherwise.
     void toggled(bool capsLock, bool on);
 
 private:
+    void readSettings();
     void update(bool capsLock, bool on);
 
     KModifierKeyInfo *m_info = nullptr;
     std::unique_ptr<LockWatcher> m_watcher;
+    KConfigWatcher::Ptr m_config;
+    bool m_message = true;
     // Unset until the compositor has said.
     std::optional<bool> m_caps;
     std::optional<bool> m_num;

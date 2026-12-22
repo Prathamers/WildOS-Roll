@@ -10460,6 +10460,14 @@
             <source>Open the editor straight away</source>
             <translation>Άμεσο άνοιγμα του προγράμματος επεξεργασίας</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Εμφάνιση μηνύματος όταν αλλάζει το Caps Lock ή το Num Lock</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>Στο κέντρο της οθόνης. Οι οθόνες εισόδου και κλειδώματος ενημερώνουν πάντα όταν το Caps Lock είναι ενεργό.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12800,10 +12808,6 @@
             <translation>Πληκτρολόγιο</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>Διατάξεις, επανάληψη πλήκτρων και Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>Συντομεύσεις πληκτρολογίου</translation>
         </message>
@@ -13330,6 +13334,10 @@
         <message>
             <source>What it can reach</source>
             <translation>Σε τι έχει πρόσβαση</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>Διατάξεις, επανάληψη πλήκτρων, Caps Lock και Num Lock</translation>
         </message>
     </context>
     <context>

@@ -10460,6 +10460,14 @@
             <source>Open the editor straight away</source>
             <translation>Apri subito l'editor</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Mostra un messaggio quando cambia Bloc Maiusc o Bloc Num</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>Al centro dello schermo. Le schermate di accesso e di blocco avvisano sempre quando Bloc Maiusc è attivo.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12800,10 +12808,6 @@
             <translation>Tastiera</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>Layout, ripetizione dei tasti e Bloc Num</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>Scorciatoie da tastiera</translation>
         </message>
@@ -13330,6 +13334,10 @@
         <message>
             <source>What it can reach</source>
             <translation>Cosa può raggiungere</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>Layout, ripetizione dei tasti, Bloc Maiusc e Bloc Num</translation>
         </message>
     </context>
     <context>

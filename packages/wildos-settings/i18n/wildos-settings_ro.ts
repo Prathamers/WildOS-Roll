@@ -10468,6 +10468,14 @@
             <source>Open the editor straight away</source>
             <translation>Deschidere imediată a editorului</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Afișare mesaj când se schimbă Caps Lock sau Num Lock</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>În mijlocul ecranului. Ecranele de conectare și de blocare anunță întotdeauna când Caps Lock este activat.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12808,10 +12816,6 @@
             <translation>Tastatură</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>Aranjamente, repetarea tastelor și Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>Comenzi rapide de la tastatură</translation>
         </message>
@@ -13338,6 +13342,10 @@
         <message>
             <source>What it can reach</source>
             <translation>La ce poate ajunge</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>Aranjamente, repetarea tastelor, Caps Lock și Num Lock</translation>
         </message>
     </context>
     <context>

@@ -10452,6 +10452,14 @@
             <source>Open the editor straight away</source>
             <translation>Szerkesztő megnyitása azonnal</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Üzenet megjelenítése, ha a Caps Lock vagy a Num Lock változik</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>A képernyő közepén. A bejelentkezési és a zárolási képernyő mindig jelzi, ha a Caps Lock be van kapcsolva.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12792,10 +12800,6 @@
             <translation>Billentyűzet</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>Kiosztások, billentyűismétlés és Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>Billentyűparancsok</translation>
         </message>
@@ -13322,6 +13326,10 @@
         <message>
             <source>What it can reach</source>
             <translation>Mit érhet el</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>Kiosztások, billentyűismétlés, Caps Lock és Num Lock</translation>
         </message>
     </context>
     <context>

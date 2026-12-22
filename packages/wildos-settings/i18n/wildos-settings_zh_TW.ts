@@ -10452,6 +10452,14 @@
             <source>Open the editor straight away</source>
             <translation>立即開啟編輯器</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Caps Lock 或 Num Lock 變更時顯示訊息</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>顯示在螢幕中央。Caps Lock 開啟時，登入畫面和鎖定畫面一律會提示。</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12792,10 +12800,6 @@
             <translation>鍵盤</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>配置、按鍵重複和 Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>鍵盤快速鍵</translation>
         </message>
@@ -13322,6 +13326,10 @@
         <message>
             <source>What it can reach</source>
             <translation>它可以存取的項目</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>配置、按鍵重複、Caps Lock 和 Num Lock</translation>
         </message>
     </context>
     <context>

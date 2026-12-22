@@ -10460,6 +10460,14 @@
             <source>Open the editor straight away</source>
             <translation>Ava redaktor kohe</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Kuva teade, kui Caps Lock või Num Lock muutub</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>Ekraani keskel. Sisselogimiskuva ja lukustuskuva annavad alati teada, kui Caps Lock on sees.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12800,10 +12808,6 @@
             <translation>Klaviatuur</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>Paigutused, klahvi kordus ja Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>Kiirklahvid</translation>
         </message>
@@ -13330,6 +13334,10 @@
         <message>
             <source>What it can reach</source>
             <translation>Millele see ligi pääseb</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>Paigutused, klahvi kordus, Caps Lock ja Num Lock</translation>
         </message>
     </context>
     <context>

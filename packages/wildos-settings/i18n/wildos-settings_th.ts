@@ -10452,6 +10452,14 @@
             <source>Open the editor straight away</source>
             <translation>เปิดตัวแก้ไขทันที</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>แสดงข้อความเมื่อ Caps Lock หรือ Num Lock เปลี่ยน</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>ที่กลางหน้าจอ หน้าจอลงชื่อเข้าใช้และหน้าจอล็อกจะแจ้งเสมอเมื่อ Caps Lock เปิดอยู่</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12792,10 +12800,6 @@
             <translation>คีย์บอร์ด</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>เลย์เอาต์ การทำซ้ำปุ่ม และ Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>แป้นพิมพ์ลัด</translation>
         </message>
@@ -13322,6 +13326,10 @@
         <message>
             <source>What it can reach</source>
             <translation>สิ่งที่เข้าถึงได้</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>เลย์เอาต์ การทำซ้ำปุ่ม Caps Lock และ Num Lock</translation>
         </message>
     </context>
     <context>

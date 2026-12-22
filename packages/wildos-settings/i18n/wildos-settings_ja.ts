@@ -10452,6 +10452,14 @@
             <source>Open the editor straight away</source>
             <translation>すぐにエディターを開く</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Caps Lock または Num Lock が切り替わったときにメッセージを表示</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>画面の中央に表示します。サインイン画面とロック画面では、Caps Lock がオンのとき常にお知らせします。</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12792,10 +12800,6 @@
             <translation>キーボード</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>レイアウト、キーの繰り返し、Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>キーボード ショートカット</translation>
         </message>
@@ -13322,6 +13326,10 @@
         <message>
             <source>What it can reach</source>
             <translation>アクセスできるもの</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>レイアウト、キーの繰り返し、Caps Lock、Num Lock</translation>
         </message>
     </context>
     <context>

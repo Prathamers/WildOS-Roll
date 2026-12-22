@@ -10460,6 +10460,14 @@
             <source>Open the editor straight away</source>
             <translation>Öppna redigeraren direkt</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Visa ett meddelande när Caps Lock eller Num Lock ändras</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>Mitt på skärmen. Inloggningsskärmen och låsskärmen säger alltid till när Caps Lock är på.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12800,10 +12808,6 @@
             <translation>Tangentbord</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>Layouter, tangentupprepning och Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>Kortkommandon</translation>
         </message>
@@ -13330,6 +13334,10 @@
         <message>
             <source>What it can reach</source>
             <translation>Vad den kan nå</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>Layouter, tangentupprepning, Caps Lock och Num Lock</translation>
         </message>
     </context>
     <context>

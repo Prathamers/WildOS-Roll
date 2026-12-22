@@ -10468,6 +10468,14 @@
             <source>Open the editor straight away</source>
             <translation>Iškart atidaryti rengyklę</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Rodyti pranešimą, kai pasikeičia Caps Lock arba Num Lock</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>Ekrano viduryje. Prisijungimo ir užrakinimo ekranai visada praneša, kai Caps Lock įjungtas.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12808,10 +12816,6 @@
             <translation>Klaviatūra</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>Išdėstymai, klavišų kartojimas ir Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>Spartieji klavišai</translation>
         </message>
@@ -13338,6 +13342,10 @@
         <message>
             <source>What it can reach</source>
             <translation>Ką ji gali pasiekti</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>Išdėstymai, klavišų kartojimas, Caps Lock ir Num Lock</translation>
         </message>
     </context>
     <context>

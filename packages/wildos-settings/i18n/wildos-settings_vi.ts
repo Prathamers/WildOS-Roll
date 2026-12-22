@@ -10452,6 +10452,14 @@
             <source>Open the editor straight away</source>
             <translation>Mở trình chỉnh sửa ngay</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Hiện thông báo khi Caps Lock hoặc Num Lock thay đổi</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>Ở giữa màn hình. Màn hình đăng nhập và màn hình khóa luôn cho biết khi Caps Lock đang bật.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12792,10 +12800,6 @@
             <translation>Bàn phím</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>Bố cục, lặp phím và Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>Phím tắt</translation>
         </message>
@@ -13322,6 +13326,10 @@
         <message>
             <source>What it can reach</source>
             <translation>Những gì ứng dụng có thể truy cập</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>Bố cục, lặp phím, Caps Lock và Num Lock</translation>
         </message>
     </context>
     <context>

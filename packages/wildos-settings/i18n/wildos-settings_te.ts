@@ -10460,6 +10460,14 @@
             <source>Open the editor straight away</source>
             <translation>వెంటనే ఎడిటర్‌ను తెరువు</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Caps Lock లేదా Num Lock మారినప్పుడు సందేశాన్ని చూపించు</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>స్క్రీన్ మధ్యలో. Caps Lock ఆన్‌లో ఉన్నప్పుడు సైన్-ఇన్ స్క్రీన్, లాక్ స్క్రీన్ ఎల్లప్పుడూ తెలియజేస్తాయి.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12800,10 +12808,6 @@
             <translation>కీబోర్డ్</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>లేఅవుట్‌లు, కీ రిపీట్ మరియు Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>కీబోర్డ్ షార్ట్‌కట్‌లు</translation>
         </message>
@@ -13330,6 +13334,10 @@
         <message>
             <source>What it can reach</source>
             <translation>అది చేరుకోగలవి</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>లేఅవుట్‌లు, కీ రిపీట్, Caps Lock మరియు Num Lock</translation>
         </message>
     </context>
     <context>

@@ -10460,6 +10460,14 @@
             <source>Open the editor straight away</source>
             <translation>Abrir o editor imediatamente</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Mostrar uma mensagem quando o Caps Lock ou o Num Lock muda</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>No meio do ecrã. Os ecrãs de início de sessão e de bloqueio avisam sempre quando o Caps Lock está ativado.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12800,10 +12808,6 @@
             <translation>Teclado</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>Disposições, repetição de teclas e Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>Atalhos de teclado</translation>
         </message>
@@ -13330,6 +13334,10 @@
         <message>
             <source>What it can reach</source>
             <translation>O que pode aceder</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>Disposições, repetição de teclas, Caps Lock e Num Lock</translation>
         </message>
     </context>
     <context>

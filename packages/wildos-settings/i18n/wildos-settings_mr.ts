@@ -10460,6 +10460,14 @@
             <source>Open the editor straight away</source>
             <translation>एडिटर लगेच उघडा</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Caps Lock किंवा Num Lock बदलल्यावर संदेश दाखवा</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>स्क्रीनच्या मध्यभागी. Caps Lock चालू असताना साइन इन स्क्रीन आणि लॉक स्क्रीन नेहमी सांगतात.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12800,10 +12808,6 @@
             <translation>कीबोर्ड</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>लेआउट, की पुनरावृत्ती आणि Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>कीबोर्ड शॉर्टकट्स</translation>
         </message>
@@ -13330,6 +13334,10 @@
         <message>
             <source>What it can reach</source>
             <translation>ते कशापर्यंत पोहोचू शकते</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>लेआउट, की पुनरावृत्ती, Caps Lock आणि Num Lock</translation>
         </message>
     </context>
     <context>

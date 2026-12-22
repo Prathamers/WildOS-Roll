@@ -10460,6 +10460,14 @@
             <source>Open the editor straight away</source>
             <translation>Åbn editoren med det samme</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Vis en meddelelse, når Caps Lock eller Num Lock ændres</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>Midt på skærmen. Logonskærmen og låseskærmen viser altid, når Caps Lock er slået til.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12800,10 +12808,6 @@
             <translation>Tastatur</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>Layouts, tastegentagelse og Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>Tastaturgenveje</translation>
         </message>
@@ -13330,6 +13334,10 @@
         <message>
             <source>What it can reach</source>
             <translation>Hvad den kan nå</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>Layouts, tastegentagelse, Caps Lock og Num Lock</translation>
         </message>
     </context>
     <context>

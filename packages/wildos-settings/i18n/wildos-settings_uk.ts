@@ -10468,6 +10468,14 @@
             <source>Open the editor straight away</source>
             <translation>Одразу відкрити редактор</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Показувати повідомлення, коли змінюється Caps Lock або Num Lock</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>Посередині екрана. Екрани входу та блокування завжди повідомляють, коли Caps Lock увімкнено.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12808,10 +12816,6 @@
             <translation>Клавіатура</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>Розкладки, повторення клавіш і Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>Комбінації клавіш</translation>
         </message>
@@ -13338,6 +13342,10 @@
         <message>
             <source>What it can reach</source>
             <translation>До чого має доступ</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>Розкладки, повторення клавіш, Caps Lock і Num Lock</translation>
         </message>
     </context>
     <context>

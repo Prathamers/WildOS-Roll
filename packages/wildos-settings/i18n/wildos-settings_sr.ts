@@ -10468,6 +10468,14 @@
             <source>Open the editor straight away</source>
             <translation>Одмах отвори уређивач</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Прикажи поруку када се промени Caps Lock или Num Lock</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>На средини екрана. Екран за пријаву и закључани екран увек јављају када је Caps Lock укључен.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12808,10 +12816,6 @@
             <translation>Тастатура</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>Распореди, понављање тастера и Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>Пречице на тастатури</translation>
         </message>
@@ -13338,6 +13342,10 @@
         <message>
             <source>What it can reach</source>
             <translation>До чега може да дође</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>Распореди, понављање тастера, Caps Lock и Num Lock</translation>
         </message>
     </context>
     <context>

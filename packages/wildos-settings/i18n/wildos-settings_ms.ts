@@ -10452,6 +10452,14 @@
             <source>Open the editor straight away</source>
             <translation>Buka editor serta-merta</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Tunjukkan mesej apabila Caps Lock atau Num Lock berubah</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>Di tengah skrin. Skrin daftar masuk dan skrin kunci sentiasa memberitahu apabila Caps Lock dihidupkan.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12792,10 +12800,6 @@
             <translation>Papan kekunci</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>Susun atur, ulangan kekunci dan Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>Pintasan papan kekunci</translation>
         </message>
@@ -13322,6 +13326,10 @@
         <message>
             <source>What it can reach</source>
             <translation>Apa yang boleh dicapainya</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>Susun atur, ulangan kekunci, Caps Lock dan Num Lock</translation>
         </message>
     </context>
     <context>

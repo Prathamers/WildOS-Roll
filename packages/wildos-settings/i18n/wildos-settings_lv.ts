@@ -10468,6 +10468,14 @@
             <source>Open the editor straight away</source>
             <translation>Uzreiz atvērt redaktoru</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Rādīt ziņojumu, kad mainās Caps Lock vai Num Lock</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>Ekrāna vidū. Pierakstīšanās un bloķēšanas ekrāns vienmēr paziņo, kad Caps Lock ir ieslēgts.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12808,10 +12816,6 @@
             <translation>Tastatūra</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>Izkārtojumi, taustiņu atkārtošana un Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>Tastatūras īsinājumtaustiņi</translation>
         </message>
@@ -13338,6 +13342,10 @@
         <message>
             <source>What it can reach</source>
             <translation>Ko tā var sasniegt</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>Izkārtojumi, taustiņu atkārtošana, Caps Lock un Num Lock</translation>
         </message>
     </context>
     <context>

@@ -10460,6 +10460,14 @@
             <source>Open the editor straight away</source>
             <translation>Editor sofort öffnen</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Meldung anzeigen, wenn sich Feststelltaste oder Num-Taste ändert</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>In der Mitte des Bildschirms. Anmelde- und Sperrbildschirm zeigen immer an, wenn die Feststelltaste aktiviert ist.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12800,10 +12808,6 @@
             <translation>Tastatur</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>Layouts, Tastenwiederholung und Num-Taste</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>Tastenkombinationen</translation>
         </message>
@@ -13330,6 +13334,10 @@
         <message>
             <source>What it can reach</source>
             <translation>Worauf sie zugreifen kann</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>Layouts, Tastenwiederholung, Feststelltaste und Num-Taste</translation>
         </message>
     </context>
     <context>

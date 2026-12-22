@@ -10460,6 +10460,14 @@
             <source>Open the editor straight away</source>
             <translation>Avaa muokkain heti</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Näytä viesti, kun Caps Lock tai Num Lock muuttuu</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>Näytön keskellä. Kirjautumisnäyttö ja lukitusnäyttö ilmoittavat aina, kun Caps Lock on käytössä.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12800,10 +12808,6 @@
             <translation>Näppäimistö</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>Asettelut, näppäintoisto ja Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>Pikanäppäimet</translation>
         </message>
@@ -13330,6 +13334,10 @@
         <message>
             <source>What it can reach</source>
             <translation>Mihin se pääsee käsiksi</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>Asettelut, näppäintoisto, Caps Lock ja Num Lock</translation>
         </message>
     </context>
     <context>

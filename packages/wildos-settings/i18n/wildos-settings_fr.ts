@@ -10460,6 +10460,14 @@
             <source>Open the editor straight away</source>
             <translation>Ouvrir l'éditeur immédiatement</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Afficher un message lorsque Verr. Maj ou Verr. Num change</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>Au milieu de l'écran. Les écrans de connexion et de verrouillage signalent toujours quand Verr. Maj est activé.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12792,10 +12800,6 @@
             <translation>Clavier</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>Dispositions, répétition des touches et Verr Num</translation>
-        </message>
-        <message>
             <source>More keyboard options</source>
             <translation>Plus d'options de clavier</translation>
         </message>
@@ -13330,6 +13334,10 @@
         <message>
             <source>What it can reach</source>
             <translation>Ce à quoi elle a accès</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>Dispositions, répétition des touches, Verr. Maj et Verr. Num</translation>
         </message>
     </context>
     <context>

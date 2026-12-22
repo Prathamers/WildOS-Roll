@@ -10468,6 +10468,14 @@
             <source>Open the editor straight away</source>
             <translation>Hneď otvoriť editor</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Zobraziť správu pri zmene Caps Lock alebo Num Lock</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>V strede obrazovky. Prihlasovacia a uzamknutá obrazovka vždy upozornia, keď je Caps Lock zapnutý.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12808,10 +12816,6 @@
             <translation>Klávesnica</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>Rozloženia, opakovanie klávesov a Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>Klávesové skratky</translation>
         </message>
@@ -13338,6 +13342,10 @@
         <message>
             <source>What it can reach</source>
             <translation>K čomu sa dostane</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>Rozloženia, opakovanie klávesov, Caps Lock a Num Lock</translation>
         </message>
     </context>
     <context>

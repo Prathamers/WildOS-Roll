@@ -10460,6 +10460,14 @@
             <source>Open the editor straight away</source>
             <translation>De editor meteen openen</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Een bericht tonen wanneer Caps Lock of Num Lock verandert</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>In het midden van het scherm. Het aanmeldscherm en het vergrendelingsscherm melden altijd wanneer Caps Lock aan staat.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12800,10 +12808,6 @@
             <translation>Toetsenbord</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>Indelingen, toetsherhaling en Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>Sneltoetsen</translation>
         </message>
@@ -13330,6 +13334,10 @@
         <message>
             <source>What it can reach</source>
             <translation>Waartoe de app toegang heeft</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>Indelingen, toetsherhaling, Caps Lock en Num Lock</translation>
         </message>
     </context>
     <context>

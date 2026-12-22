@@ -10492,6 +10492,14 @@
             <source>Open the editor straight away</source>
             <translation>فتح المحرر فورًا</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>إظهار رسالة عند تغيّر Caps Lock أو Num Lock</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>في وسط الشاشة. تُعلمك شاشة تسجيل الدخول وشاشة القفل دائمًا عندما يكون Caps Lock قيد التشغيل.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12832,10 +12840,6 @@
             <translation>لوحة المفاتيح</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>التخطيطات وتكرار المفاتيح وNum Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>اختصارات لوحة المفاتيح</translation>
         </message>
@@ -13362,6 +13366,10 @@
         <message>
             <source>What it can reach</source>
             <translation>ما يمكنه الوصول إليه</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>التخطيطات وتكرار المفاتيح وCaps Lock وNum Lock</translation>
         </message>
     </context>
     <context>

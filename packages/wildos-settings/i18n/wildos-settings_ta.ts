@@ -10460,6 +10460,14 @@
             <source>Open the editor straight away</source>
             <translation>உடனே எடிட்டரைத் திற</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Caps Lock அல்லது Num Lock மாறும்போது செய்தியைக் காட்டு</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>திரையின் நடுவில். Caps Lock இயக்கத்தில் இருக்கும்போது உள்நுழைவுத் திரையும் பூட்டுத் திரையும் எப்போதும் தெரிவிக்கும்.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12800,10 +12808,6 @@
             <translation>விசைப்பலகை</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>அமைப்புகள், விசை மீண்டும் வருதல் மற்றும் Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>விசைப்பலகை சுருக்குவழிகள்</translation>
         </message>
@@ -13330,6 +13334,10 @@
         <message>
             <source>What it can reach</source>
             <translation>இது எதை அணுகலாம்</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>அமைப்புகள், விசை மீண்டும் வருதல், Caps Lock மற்றும் Num Lock</translation>
         </message>
     </context>
     <context>

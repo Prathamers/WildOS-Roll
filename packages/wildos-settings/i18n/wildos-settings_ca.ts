@@ -10460,6 +10460,14 @@
             <source>Open the editor straight away</source>
             <translation>Obre l'editor de seguida</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Mostra un missatge quan canvia Bloq Maj o Bloq Num</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>Al mig de la pantalla. Les pantalles d'inici de sessió i de bloqueig sempre avisen quan Bloq Maj està activat.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12800,10 +12808,6 @@
             <translation>Teclat</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>Disposicions, repetició de tecles i Bloq Num</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>Dreceres de teclat</translation>
         </message>
@@ -13330,6 +13334,10 @@
         <message>
             <source>What it can reach</source>
             <translation>A què pot accedir</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>Disposicions, repetició de tecles, Bloq Maj i Bloq Num</translation>
         </message>
     </context>
     <context>

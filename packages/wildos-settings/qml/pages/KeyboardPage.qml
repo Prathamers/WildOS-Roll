@@ -327,6 +327,27 @@ PageScroll {
                     }
                 }
 
+                // The square in the middle of the screen (LockKeys.qml in the
+                // clock, KeyState in wildos-overlays).
+                UI.SettingRow {
+                    id: lockMessageRow
+                    title: qsTr("Show a message when Caps Lock or Num Lock changes")
+                    description: qsTr("In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.")
+                    status: shown ? qsTr("On") : qsTr("Off")
+
+                    property bool shown: System.config("wildosrc", "Keyboard", "LockKeysMessage", true)
+
+                    UI.Toggle {
+                        anchors.verticalCenter: parent.verticalCenter
+                        checked: lockMessageRow.shown
+                        Accessible.name: lockMessageRow.title
+                        onToggled: {
+                            lockMessageRow.shown = checked;
+                            System.setConfig("wildosrc", "Keyboard", "LockKeysMessage", checked);
+                        }
+                    }
+                }
+
                 // Windows keeps its Print Screen choice under Accessibility >
                 // Keyboard; here it sits with the other keys.
                 UI.SettingRow {

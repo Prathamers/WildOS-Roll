@@ -10452,6 +10452,14 @@
             <source>Open the editor straight away</source>
             <translation>Düzenleyiciyi hemen aç</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Caps Lock veya Num Lock değiştiğinde ileti göster</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>Ekranın ortasında. Oturum açma ve kilit ekranları, Caps Lock açık olduğunda bunu her zaman bildirir.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12792,10 +12800,6 @@
             <translation>Klavye</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>Düzenler, tuş tekrarı ve Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>Klavye kısayolları</translation>
         </message>
@@ -13322,6 +13326,10 @@
         <message>
             <source>What it can reach</source>
             <translation>Erişebildikleri</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>Düzenler, tuş tekrarı, Caps Lock ve Num Lock</translation>
         </message>
     </context>
     <context>

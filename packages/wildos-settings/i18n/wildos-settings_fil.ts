@@ -10460,6 +10460,14 @@
             <source>Open the editor straight away</source>
             <translation>Buksan agad ang editor</translation>
         </message>
+        <message>
+            <source>Show a message when Caps Lock or Num Lock changes</source>
+            <translation>Magpakita ng mensahe kapag nagbago ang Caps Lock o Num Lock</translation>
+        </message>
+        <message>
+            <source>In the middle of the screen. The sign-in and lock screens always say when Caps Lock is on.</source>
+            <translation>Sa gitna ng screen. Laging sinasabi ng screen ng sign-in at ng lock screen kapag naka-on ang Caps Lock.</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>
@@ -12800,10 +12808,6 @@
             <translation>Keyboard</translation>
         </message>
         <message>
-            <source>Layouts, key repeat and Num Lock</source>
-            <translation>Mga layout, pag-ulit ng key at Num Lock</translation>
-        </message>
-        <message>
             <source>Keyboard shortcuts</source>
             <translation>Mga keyboard shortcut</translation>
         </message>
@@ -13330,6 +13334,10 @@
         <message>
             <source>What it can reach</source>
             <translation>Ang naaabot nito</translation>
+        </message>
+        <message>
+            <source>Layouts, key repeat, Caps Lock and Num Lock</source>
+            <translation>Mga layout, pag-ulit ng key, Caps Lock at Num Lock</translation>
         </message>
     </context>
     <context>
