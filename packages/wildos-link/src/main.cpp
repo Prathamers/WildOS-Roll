@@ -55,7 +55,7 @@ int main(int argc, char *argv[])
         new Notifications(&service);
         new Forward(&service);
         auto *clipboard = new Clipboard(&service);
-        new Share(&service);
+        new Share(&service, clipboard);
         new Media(&service);
         new FindMe(&service);
         new Hotspot(&service);

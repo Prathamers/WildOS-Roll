@@ -140,7 +140,7 @@ void Telephony::onActionInvoked(uint id, const QString &key)
     const Shown shown = it.value();
     if (shown.kind == QLatin1String("code")) {
         if (key == QLatin1String("copy")) {
-            m_clipboard->copyLocalSecret(shown.text);
+            m_clipboard->copyHere(shown.text, true);
         } else if (key == QLatin1String("show")) {
             // The same notification, now with the text and only Copy.
             notify(id, tr("Verification code"), shown.text.toHtmlEscaped(), {QStringLiteral("copy"), tr("Copy code")}, {});

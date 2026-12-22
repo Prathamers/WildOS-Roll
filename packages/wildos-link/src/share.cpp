@@ -1,5 +1,6 @@
 #include "share.h"
 
+#include "clipboard.h"
 #include "service.h"
 
 #include <QDBusConnection>
@@ -23,9 +24,10 @@ const QString Server = QStringLiteral("org.freedesktop.Notifications");
 const QString ServerPath = QStringLiteral("/org/freedesktop/Notifications");
 }
 
-Share::Share(Service *service)
+Share::Share(Service *service, Clipboard *clipboard)
     : QObject(service)
     , m_service(service)
+    , m_clipboard(clipboard)
 {
     connect(service, &Service::PacketReceived, this,
             [this](const QString &type, const QString &id, const QString &body, qint64 packetId, bool hasPayload) {
@@ -188,8 +190,7 @@ void Share::onActionInvoked(uint id, const QString &key)
                        QStringLiteral("org.freedesktop.FileManager1"))
             .call(QDBus::NoBlock, QStringLiteral("ShowItems"), QStringList{QUrl::fromLocalFile(target).toString()}, QString());
     } else if (key == QLatin1String("copy")) {
-        QDBusInterface(QStringLiteral("org.kde.klipper"), QStringLiteral("/klipper"), QStringLiteral("org.kde.klipper.klipper"))
-            .call(QDBus::NoBlock, QStringLiteral("setClipboardContents"), target);
+        m_clipboard->copyHere(target);
     }
 }
 

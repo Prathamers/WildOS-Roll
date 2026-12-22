@@ -1,6 +1,6 @@
 #include "clipboardcore.h"
+#include "linkedclipboard.h"
 #include "panelapp.h"
-#include "secretwiper.h"
 
 #include <KDBusService>
 
@@ -39,7 +39,7 @@ int main(int argc, char *argv[])
     if (!core.load(&engine)) {
         return 1;
     }
-    core.secretWiper()->exportOn(QDBusConnection::sessionBus());
+    core.linked()->exportOn(QDBusConnection::sessionBus());
     core.panel()->handle(app.arguments());
     return app.exec();
 }

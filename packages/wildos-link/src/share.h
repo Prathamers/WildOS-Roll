@@ -3,6 +3,7 @@
 #include <QHash>
 #include <QObject>
 
+class Clipboard;
 class Service;
 
 // What a linked phone shares with this computer (kdeconnect.share.request):
@@ -13,7 +14,7 @@ class Share : public QObject
     Q_OBJECT
 
 public:
-    explicit Share(Service *service);
+    Share(Service *service, Clipboard *clipboard);
 
     // A name another device sends, made safe to save as: only ever a file
     // name, no folders, no hidden files.
@@ -37,6 +38,7 @@ private:
     bool fromPhone(const QString &deviceId) const;
 
     Service *m_service;
+    Clipboard *m_clipboard;
     // Notification id to what its action opens, copies or shows.
     QHash<uint, QString> m_targets;
 };

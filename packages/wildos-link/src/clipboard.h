@@ -1,30 +1,29 @@
 #pragma once
 
+#include <QByteArray>
 #include <QObject>
+#include <QSet>
+
+#include <functional>
 
 class QTimer;
 class Service;
 
-// The shared clipboard, through Plasma's clipboard (org.kde.klipper),
-// which the desktop session runs anyway, so the daemon needs no display
-// connection of its own. Copy on one linked device and Paste gives it on
-// the others; a copy that arrives shows a small "Copied on <device>" by
-// the clock.
+// The shared clipboard: copy on one linked device and Paste gives it on the
+// others; a copy that arrives shows a small "Copied on <device>" by the
+// clock.
 //
-// Passwords and one-time codes stay on the device they were copied on.
-// Klipper leaves out what is marked x-kde-passwordManagerHint=secret (what
-// password managers and Wild OS's own password boxes, UI.SecretCopy, put
-// on the clipboard), so it should never hand one over; this does not rely
-// on that alone. Before anything is sent, the clipboard panel
-// (org.wildos.clipboard, which sees the real clipboard with its types) is
-// asked whether that text was copied as a secret; if it says yes, or does
-// not answer, nothing is sent. Codes put here by copyLocalSecret, and text
-// a device sends marked "sensitive", are never sent on either. Those are
-// cleared from the clipboard 30 seconds later, unless something else was
-// copied since.
+// The daemon has no display connection of its own. The clipboard panel,
+// which runs in every session and sees the real clipboard with its types,
+// reads and writes it for us (org.wildos.LinkedClipboard, described in
+// wildos-overlays' linkedclipboard.h). It hands over only a text an app on
+// this computer copied. A password, a code, a file and a text that came
+// from another device are never handed over, so they cannot be sent on, and
+// two computers cannot send one copy back and forth. No panel means nothing
+// is shared.
 //
-// Klipper's history has no room for where an entry came from, so only
-// the notification says which device it was.
+// The clipboard is only read while a device is there to take it, with
+// Shared clipboard on at both ends, and is not kept here.
 class Clipboard : public QObject
 {
     Q_OBJECT
@@ -32,29 +31,35 @@ class Clipboard : public QObject
 public:
     explicit Clipboard(Service *service);
 
-    // Puts text on this computer's clipboard without sending it to any
-    // phone, cleared after 30 seconds unless something else was copied:
-    // for a one-time code copied from a text.
-    void copyLocalSecret(const QString &text);
+    // Puts a text from a linked device on this computer's clipboard, for a
+    // Copy button on a notification. It goes to no other device. A secret
+    // one (a one-time code) also stays out of the clipboard history and is
+    // cleared after 30 seconds unless something else was copied.
+    void copyHere(const QString &text, bool secret = false);
 
 private Q_SLOTS:
-    void onLocalChange();
+    void onChanged();
 
 private:
     void onPacket(const QString &type, const QString &deviceId, const QString &body);
-    void onNear(const QString &deviceId);
-    QString current() const;
-    void set(const QString &text);
-    void sendAll(const QString &type, const QString &deviceId, qint64 timestamp);
-    void shareLocal(const QString &text);
+    void share();
+    void offer(const QString &deviceId);
+    void read(const std::function<void(const QByteArray &text)> &then);
+    void put(const QString &text, bool secret, qint64 when, const QString &copiedOn);
+    bool send(const QString &deviceId, const QByteArray &text, qint64 timestamp);
     void showCopiedOn(const QString &deviceId);
 
     Service *m_service;
-    QString m_last;
-    qint64 m_lastChanged = 0;
-    QString m_sensitive;
-    // Texts that must not leave this PC, as hashes: codes and the like.
-    QList<QByteArray> m_keepHere;
-    QTimer *m_expiry;
+    QTimer *m_settle;
+    // When what is on the clipboard was copied, by the clock of the device
+    // it was copied on; 0 before anything was.
+    qint64 m_changed = 0;
+    // Goes up with every change, so an answer about an earlier clipboard is
+    // known for one.
+    quint64 m_turn = 0;
+    // SHA-256 of the text last sent, and who has it: some programs announce
+    // the same copy more than once.
+    QByteArray m_sent;
+    QSet<QString> m_sentTo;
     uint m_toast = 0;
 };

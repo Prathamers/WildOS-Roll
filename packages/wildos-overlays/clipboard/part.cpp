@@ -3,8 +3,8 @@
 // stop and `wildos-clipboard --clear` reach it unchanged.
 
 #include "clipboardcore.h"
+#include "linkedclipboard.h"
 #include "panelapp.h"
-#include "secretwiper.h"
 
 #include <QDBusConnection>
 #include <QDBusAbstractAdaptor>
@@ -107,7 +107,7 @@ extern "C" __attribute__((visibility("default"))) bool wildos_part_start()
     // the latter.
     bus.registerObject(QStringLiteral("/MainApplication"), service, QDBusConnection::ExportAdaptors);
     bus.registerObject(QStringLiteral("/org/wildos/clipboard"), service, QDBusConnection::ExportAdaptors);
-    core->secretWiper()->exportOn(bus);
+    core->linked()->exportOn(bus);
     return true;
 }
 
@@ -119,7 +119,7 @@ extern "C" __attribute__((visibility("default"))) void wildos_part_stop()
     QDBusConnection bus(connectionName);
     bus.unregisterObject(QStringLiteral("/MainApplication"));
     bus.unregisterObject(QStringLiteral("/org/wildos/clipboard"));
-    bus.unregisterObject(QStringLiteral("/org/wildos/clipboard/Secrets"));
+    bus.unregisterObject(QStringLiteral("/org/wildos/clipboard/Linked"));
     bus.unregisterService(busName);
     QDBusConnection::disconnectFromBus(connectionName);
     delete service;

@@ -1,11 +1,11 @@
 #!/usr/bin/python3
 # Stand-ins for what a Wild OS session gives wildos-link, for testing two
-# daemons without a desktop: Klipper (org.kde.klipper), a notification
-# server (org.freedesktop.Notifications) and the clipboard panel's secret
-# check (org.wildos.clipboard). Every notification is logged as one JSON
-# line to the file named by FAKES_LOG. org.wildos.Test lets a test press a
-# notification's button and mark a text as copied secretly.
-import hashlib
+# daemons without a desktop: the clipboard panel (org.wildos.clipboard) and a
+# notification server (org.freedesktop.Notifications). Every notification is
+# logged as one JSON line to the file named by FAKES_LOG. org.wildos.Test
+# lets a test press a notification's button, copy and paste.
+# With --notifications it stands in for the notification server only, for
+# linked-clipboard.sh, which has the real panel in a real session.
 import json
 import os
 import sys
@@ -16,11 +16,10 @@ LOG = os.environ.get("FAKES_LOG", "/tmp/fakes.log")
 
 XML = """
 <node>
-  <interface name="org.kde.klipper.klipper">
-    <method name="getClipboardContents"><arg type="s" direction="out"/></method>
-    <method name="setClipboardContents"><arg type="s" direction="in"/></method>
-    <method name="clearClipboardContents"/>
-    <signal name="clipboardHistoryUpdated"/>
+  <interface name="org.wildos.LinkedClipboard">
+    <method name="Current"><arg type="ay" direction="out"/><arg type="s" direction="out"/></method>
+    <method name="Set"><arg type="ay" direction="in"/><arg type="b" direction="in"/><arg type="b" direction="out"/></method>
+    <signal name="Changed"/>
   </interface>
   <interface name="org.freedesktop.Notifications">
     <method name="Notify">
@@ -32,18 +31,16 @@ XML = """
     <signal name="ActionInvoked"><arg type="u"/><arg type="s"/></signal>
     <signal name="NotificationClosed"><arg type="u"/><arg type="u"/></signal>
   </interface>
-  <interface name="org.wildos.ClipboardSecrets">
-    <method name="IsSecret"><arg type="ay" direction="in"/><arg type="b" direction="out"/></method>
-  </interface>
   <interface name="org.wildos.Test">
     <method name="Press"><arg type="u" direction="in"/><arg type="s" direction="in"/></method>
-    <method name="CopySecret"><arg type="s" direction="in"/></method>
+    <method name="Copy"><arg type="s" direction="in"/><arg type="b" direction="in"/></method>
+    <method name="Paste"><arg type="s" direction="out"/></method>
   </interface>
 </node>
 """
 
 node = Gio.DBusNodeInfo.new_for_xml(XML)
-state = {"clip": "", "next": 1, "secrets": set()}
+state = {"clip": "", "from": "", "next": 1}
 conn = None
 
 
@@ -56,20 +53,24 @@ def emit(path, iface, name, args):
     conn.emit_signal(None, path, iface, name, args)
 
 
+def put(text, origin):
+    state["clip"] = text
+    state["from"] = origin
+    log({"clipboard": text})
+    emit("/org/wildos/clipboard/Linked", "org.wildos.LinkedClipboard", "Changed", None)
+
+
 def call(connection, sender, path, iface, method, params, invocation):
-    if iface == "org.kde.klipper.klipper":
-        if method == "getClipboardContents":
-            invocation.return_value(GLib.Variant("(s)", (state["clip"],)))
+    if iface == "org.wildos.LinkedClipboard":
+        if method == "Current":
+            text = state["clip"].encode() if state["from"] == "app" else b""
+            invocation.return_value(GLib.Variant("(ays)", (text, state["from"])))
             return
-        if method == "setClipboardContents":
-            state["clip"] = params.unpack()[0]
-            log({"clipboard": state["clip"]})
-        elif method == "clearClipboardContents":
-            state["clip"] = ""
-            log({"clipboard": ""})
-        invocation.return_value(None)
-        emit("/klipper", "org.kde.klipper.klipper", "clipboardHistoryUpdated", None)
-        return
+        if method == "Set":
+            text, secret = params.unpack()
+            invocation.return_value(GLib.Variant("(b)", (True,)))
+            put(bytes(text).decode(), "device")
+            return
     if iface == "org.freedesktop.Notifications":
         if method == "Notify":
             app, replaces, icon, title, body, actions, hints, timeout = params.unpack()
@@ -84,10 +85,6 @@ def call(connection, sender, path, iface, method, params, invocation):
             log({"closed": params.unpack()[0]})
             invocation.return_value(None)
             return
-    if iface == "org.wildos.ClipboardSecrets":
-        digest = bytes(params.unpack()[0])
-        invocation.return_value(GLib.Variant("(b)", (digest in state["secrets"],)))
-        return
     if iface == "org.wildos.Test":
         if method == "Press":
             nid, key = params.unpack()
@@ -95,14 +92,15 @@ def call(connection, sender, path, iface, method, params, invocation):
             emit("/org/freedesktop/Notifications", "org.freedesktop.Notifications", "ActionInvoked", GLib.Variant("(us)", (nid, key)))
             emit("/org/freedesktop/Notifications", "org.freedesktop.Notifications", "NotificationClosed", GLib.Variant("(uu)", (nid, 3)))
             return
-        if method == "CopySecret":
-            # What a password box does: the clipboard holds it, marked
-            # secret. A Klipper that kept it anyway is what this stands for.
-            text = params.unpack()[0]
-            state["secrets"].add(hashlib.sha256(text.encode()).digest())
-            state["clip"] = text
+        if method == "Copy":
+            # The real panel says nothing of a secret but that there is
+            # nothing to share.
+            text, secret = params.unpack()
             invocation.return_value(None)
-            emit("/klipper", "org.kde.klipper.klipper", "clipboardHistoryUpdated", None)
+            put(text, "" if secret else "app")
+            return
+        if method == "Paste":
+            invocation.return_value(GLib.Variant("(s)", (state["clip"],)))
             return
     invocation.return_dbus_error("org.freedesktop.DBus.Error.UnknownMethod", method)
 
@@ -110,14 +108,17 @@ def call(connection, sender, path, iface, method, params, invocation):
 def acquired(connection, name):
     global conn
     conn = connection
-    for path, iface in (("/klipper", 0), ("/org/freedesktop/Notifications", 1), ("/org/wildos/clipboard/Secrets", 2), ("/org/wildos/Test", 3)):
+    for path, iface in (("/org/wildos/clipboard/Linked", 0), ("/org/freedesktop/Notifications", 1), ("/org/wildos/Test", 2)):
         connection.register_object(path, node.interfaces[iface], call, None, None)
 
 
 def main():
     loop = GLib.MainLoop()
-    first = Gio.bus_own_name(Gio.BusType.SESSION, "org.kde.klipper", Gio.BusNameOwnerFlags.NONE, acquired, None, None)
-    for name in ("org.freedesktop.Notifications", "org.wildos.clipboard", "org.wildos.Test"):
+    names = ["org.freedesktop.Notifications", "org.wildos.Test"]
+    if "--notifications" not in sys.argv:
+        names.append("org.wildos.clipboard")
+    Gio.bus_own_name(Gio.BusType.SESSION, names[0], Gio.BusNameOwnerFlags.NONE, acquired, None, None)
+    for name in names[1:]:
         Gio.bus_own_name(Gio.BusType.SESSION, name, Gio.BusNameOwnerFlags.NONE, None, None, None)
     print("fakes up", file=sys.stderr)
     loop.run()

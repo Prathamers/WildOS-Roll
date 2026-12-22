@@ -61,6 +61,9 @@ public:
     // The UDP port for finding devices on the network (0: none).
     void setDiscoveryPort(quint16 port) { m_discoveryPort = port; }
     Store *store() const { return m_store; }
+    // Whether a feature works with that device now: it is connected and has
+    // the feature on, and so do we.
+    bool usable(const QString &id, const QString &feature) const;
     // For the daemon's own feature modules: sends when the device is
     // connected and the packet's feature is on at both ends.
     bool sendPacket(const QString &id, const Packet &packet);
@@ -147,7 +150,6 @@ private:
     void error(const QString &name, const QString &message);
     QVariantMap describe(const DeviceRecord &record) const;
     Connection *connectionFor(const QString &id) const;
-    bool usable(const QString &id, const QString &feature) const;
     // Whether packets of a feature may flow with that device: this side's
     // switch, except for notifications between two PCs, where each side's
     // switch only says whether its own go to the other.

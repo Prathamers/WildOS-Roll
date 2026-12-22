@@ -90,6 +90,7 @@ qt_add_qml_module(wildos-clipboard-core
     SOURCES
         clipboard/panelapp.cpp clipboard/panelapp.h
         clipboard/secretwiper.cpp clipboard/secretwiper.h
+        clipboard/linkedclipboard.cpp clipboard/linkedclipboard.h
         clipboard/pins.cpp clipboard/pins.h
         clipboard/history.cpp clipboard/history.h
         clipboard/filethumbs.cpp clipboard/filethumbs.h
@@ -141,6 +142,9 @@ if(WILDOS_OVERLAYS_TESTS)
         add_test(NAME ${name} COMMAND ${name}-test)
     endforeach()
     set_tests_properties(history PROPERTIES SKIP_RETURN_CODE 77)
+    # For wildos-link's tests/linked-clipboard.sh.
+    qt_add_executable(copier tests/copier.cpp)
+    target_link_libraries(copier PRIVATE Qt6::Gui KF6::GuiAddons)
 endif()
 
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by

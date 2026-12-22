@@ -1,5 +1,6 @@
 #include "clipboardcore.h"
 #include "filethumbs.h"
+#include "linkedclipboard.h"
 #include "panelapp.h"
 #include "secretwiper.h"
 
@@ -11,6 +12,7 @@ ClipboardCore::ClipboardCore(QObject *parent)
     : QObject(parent)
     , m_panel(new PanelApp(this))
     , m_wiper(new SecretWiper(this))
+    , m_linked(new LinkedClipboard(m_wiper, this))
 {
 }
 

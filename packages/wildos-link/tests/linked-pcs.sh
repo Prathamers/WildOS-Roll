@@ -10,15 +10,16 @@
 set -u
 BUILD=$(cd "$1" && pwd)
 TESTS=$(cd "$(dirname "$0")" && pwd)
-NET=wildos-link-test
+NAME=${NAME:-wl}
+NET=$NAME-net
 IMAGE=${IMAGE:-wildos-builder}
 FAILS=0
 
-x() { docker exec "wl-$1" sh -c "export HOME=/tmp/h DBUS_SESSION_BUS_ADDRESS=\$(cat /tmp/bus); $2"; }
+x() { docker exec "$NAME-$1" sh -c "export HOME=/tmp/h DBUS_SESSION_BUS_ADDRESS=\$(cat /tmp/bus); $2"; }
 link() { x "$1" "gdbus call --session --dest org.wildos.Link --object-path /org/wildos/Link --method org.wildos.Link.$2"; }
 check() { if [ "$1" = 0 ]; then echo "ok   $2"; else echo "FAIL $2"; FAILS=$((FAILS + 1)); fi; }
 cleanup() {
-    docker rm -f wl-a wl-b wl-c >/dev/null 2>&1
+    docker rm -f $NAME-a $NAME-b $NAME-c >/dev/null 2>&1
     docker network rm $NET >/dev/null 2>&1
 }
 trap cleanup EXIT
@@ -26,8 +27,8 @@ cleanup
 docker network create --subnet 172.31.77.0/24 $NET >/dev/null
 
 start() {
-    docker run -d --name "wl-$1" --hostname "pc-$1" --network $NET --ip "$2" -v "$BUILD":/b:ro -v "$TESTS":/t:ro "$IMAGE" sleep 900 >/dev/null
-    docker exec "wl-$1" sh -c 'mkdir -p /tmp/h/Downloads; dbus-daemon --session --fork --print-address=3 3>/tmp/bus'
+    docker run -d --cpus 1 --memory 1g --name "$NAME-$1" --hostname "pc-$1" --network $NET --ip "$2" -v "$BUILD":/b:ro -v "$TESTS":/t:ro "$IMAGE" sleep 900 >/dev/null
+    docker exec "$NAME-$1" sh -c 'mkdir -p /tmp/h/Downloads; dbus-daemon --session --fork --print-address=3 3>/tmp/bus'
     x "$1" "nohup python3 /t/fakes.py >/tmp/fakes.err 2>&1 &"
     sleep 1
     rundaemon "$1"
@@ -94,26 +95,26 @@ link a "Device $B" | grep -q "'features': <\['clipboard', 'share', 'presence', '
 check $? "a PC starts with clipboard, files, presence and sync on, notifications off"
 
 # Clipboard both ways.
-x a "gdbus call --session --dest org.kde.klipper --object-path /klipper --method org.kde.klipper.klipper.setClipboardContents 'copied on a'" >/dev/null
+x a "gdbus call --session --dest org.wildos.Test --object-path /org/wildos/Test --method org.wildos.Test.Copy 'copied on a' false" >/dev/null
 sleep 2
-x b "gdbus call --session --dest org.kde.klipper --object-path /klipper --method org.kde.klipper.klipper.getClipboardContents" | grep -q "copied on a"
+x b "gdbus call --session --dest org.wildos.Test --object-path /org/wildos/Test --method org.wildos.Test.Paste" | grep -q "copied on a"
 check $? "copy on pc-a, paste on pc-b"
 x b "grep -q 'Copied on pc-a' /tmp/fakes.log"
 check $? "pc-b says Copied on pc-a"
 x b "grep 'Copied on pc-a' /tmp/fakes.log | grep -q '\"urgency\": \"0\"\\|\"urgency\": 0'" || x b "grep 'Copied on pc-a' /tmp/fakes.log | grep -q 'transient'"
 check $? "that notice is low urgency and transient"
-x b "gdbus call --session --dest org.kde.klipper --object-path /klipper --method org.kde.klipper.klipper.setClipboardContents 'copied on b'" >/dev/null
+x b "gdbus call --session --dest org.wildos.Test --object-path /org/wildos/Test --method org.wildos.Test.Copy 'copied on b' false" >/dev/null
 sleep 2
-x a "gdbus call --session --dest org.kde.klipper --object-path /klipper --method org.kde.klipper.klipper.getClipboardContents" | grep -q "copied on b"
+x a "gdbus call --session --dest org.wildos.Test --object-path /org/wildos/Test --method org.wildos.Test.Paste" | grep -q "copied on b"
 check $? "copy on pc-b, paste on pc-a"
-x a "gdbus call --session --dest org.wildos.Test --object-path /org/wildos/Test --method org.wildos.Test.CopySecret 'hunter2'" >/dev/null
+x a "gdbus call --session --dest org.wildos.Test --object-path /org/wildos/Test --method org.wildos.Test.Copy 'hunter2' true" >/dev/null
 sleep 2
-x b "gdbus call --session --dest org.kde.klipper --object-path /klipper --method org.kde.klipper.klipper.getClipboardContents" | grep -q "copied on b"
+x b "gdbus call --session --dest org.wildos.Test --object-path /org/wildos/Test --method org.wildos.Test.Paste" | grep -q "copied on b"
 check $? "a password copied on pc-a stays on pc-a"
 link b "SetFeature $A clipboard false" >/dev/null
-x a "gdbus call --session --dest org.kde.klipper --object-path /klipper --method org.kde.klipper.klipper.setClipboardContents 'not for b'" >/dev/null
+x a "gdbus call --session --dest org.wildos.Test --object-path /org/wildos/Test --method org.wildos.Test.Copy 'not for b' false" >/dev/null
 sleep 2
-x b "gdbus call --session --dest org.kde.klipper --object-path /klipper --method org.kde.klipper.klipper.getClipboardContents" | grep -q "copied on b"
+x b "gdbus call --session --dest org.wildos.Test --object-path /org/wildos/Test --method org.wildos.Test.Paste" | grep -q "copied on b"
 check $? "with Shared clipboard off on pc-b, nothing arrives"
 link b "SetFeature $A clipboard true" >/dev/null
 
@@ -129,8 +130,8 @@ check $? "pc-b says photo.bin from pc-a, with Open and Show in Files"
 # query finds each other again.
 x b "pkill -f /b/wildos-link; pkill -f 'gdbus monitor'"
 x b "sed -i 's/\"address\": \"[^\"]*\"/\"address\": \"\"/' /tmp/h/.local/share/wildos-link/devices.json"
-docker network disconnect $NET wl-b
-docker network connect --ip 172.31.77.21 $NET wl-b
+docker network disconnect $NET $NAME-b
+docker network connect --ip 172.31.77.21 $NET $NAME-b
 rundaemon b
 sleep 4
 link a "Device $B" | grep -q "'address': <'172.31.77.21'>" && link a "Device $B" | grep -q "'reachable': <true>"
@@ -176,7 +177,7 @@ sleep 2
 x a "grep -q 'paired with pc-a' /tmp/phone.log"
 check $? "a phone pairs with pc-a as before"
 x a "printf 'send kdeconnect.clipboard {\"content\":\"from the phone\"}\nsendfile kdeconnect.share.request /tmp/photo.bin {\"filename\":\"shot.bin\"}\nwait 3\nquit\n' > /tmp/phone.script; timeout 20 /b/wildos-link-peer --dir /tmp/phone run /tmp/phone.script >/tmp/phone-run.log 2>&1"
-x a "gdbus call --session --dest org.kde.klipper --object-path /klipper --method org.kde.klipper.klipper.getClipboardContents" | grep -q "from the phone"
+x a "gdbus call --session --dest org.wildos.Test --object-path /org/wildos/Test --method org.wildos.Test.Paste" | grep -q "from the phone"
 check $? "the phone's clipboard reaches pc-a"
 x a "grep -q 'sent shot.bin' /tmp/fakes.log && test -e /tmp/h/Downloads/shot.bin"
 check $? "a file from the phone lands with the phone's wording"

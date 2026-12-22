@@ -1,3 +1,13 @@
+wildos-link (0.1.8) trixie; urgency=medium
+
+  * Shared clipboard works between linked devices: it asked a clipboard
+    service that Wild OS does not run. It now goes through the clipboard
+    panel, with clipboard history on or off. Copy on notifications from a
+    phone works too.
+  * Passwords, codes, files, pictures and texts over 512 KB stay on the PC.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 16:23:08 +0000
+
 wildos-link (0.1.7) trixie; urgency=medium
 
   * Two PCs link when Link is pressed on both at the same moment. One that
