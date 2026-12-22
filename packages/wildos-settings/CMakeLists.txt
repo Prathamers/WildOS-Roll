@@ -251,10 +251,12 @@ install(FILES data/org.wildos.access.desktop DESTINATION ${CMAKE_INSTALL_SYSCONF
 # How Fcitx 5 behaves once a Wild OS typing method brings it in: copied into
 # the person's own Fcitx settings then (typingfollower.cpp), never put in
 # /etc/xdg, where it took the switching keys and tray icon from anyone who
-# set up Fcitx themselves. Keeping KDE's layout list to itself (#79) helps
-# everyone, so that one is system-wide.
+# set up Fcitx themselves. Keeping KDE's layout list to itself (#79) and the
+# look of its list of words help everyone, so those are system-wide.
 install(FILES data/fcitx5/config DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos/fcitx5)
-install(FILES data/fcitx5/conf/wayland.conf DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/xdg/fcitx5/conf)
+install(FILES data/fcitx5/conf/wayland.conf data/fcitx5/conf/classicui.conf DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/xdg/fcitx5/conf)
+install(DIRECTORY data/fcitx5/themes/wildos-light data/fcitx5/themes/wildos-dark
+    DESTINATION ${CMAKE_INSTALL_DATADIR}/fcitx5/themes)
 # Lotus's own unit stays as upstream wrote it; Wild OS's limits go beside it.
 install(FILES data/fcitx5-lotus-server-hardening.conf DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system/fcitx5-lotus-server@.service.d
     RENAME 50-wildos-hardening.conf)
