@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>Her düzeyin anlamı</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>Hesabınızın parolası yok, bu yüzden bu yalnızca diğer kişilerin hesaplarını korur.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12526,6 +12530,18 @@
             <source>Delete account and data</source>
             <translation>Hesabı ve verileri sil</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>Parola olmadan oluştur</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>Parola olmadan oluştur</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Otomatik oturum açma daha güvenlidir. Parolası olan kişi bunu Ayarlar &gt; Hesaplar &gt; Oturum açma seçenekleri bölümünden kendisi açabilir.</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18267,6 +18283,10 @@
             <source>Show the screen saver</source>
             <translation>Ekran koruyucuyu göster</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Hesabınızın parolası yok, bu yüzden ekranın kilidini herkes açabilir.</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19827,6 +19847,66 @@
             <source>Remove %1</source>
             <translation>%1 öğesini kaldır</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>Hesap parolası gerekir. Önce bir parola ekleyin.</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>Parola eklendi</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>Parola kaldırıldı</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>Parola kaldırılmadı</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>Hesabınızın parolası yok. Bu bilgisayara erişebilen herkes içindeki her şeyi açabilir.</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>Parolanızı kaldırın</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>Parola ekleyin</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Hesabınızın parolası yok, bu yüzden ekranın kilidini herkes açabilir.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>Hesabınızın parolası yok, ancak kayıtlı parolalarınız hâlâ bir parola kullanıyor. Yazın, bundan sonra kendiliğinden açılırlar.</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>Bu bilgisayarı açan herkes dosyalarınıza ve kayıtlı parolalarınıza ulaşır. Hesabınızın parolası yok, bu yüzden yazılacak bir şey yok.</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>Önce geçerli parolanızı yazın.</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>Parolamı koru</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>Parolamı kaldır</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>Bu sayfanın aşağısındaki otomatik oturum açma daha güvenlidir. Bilgisayar başladığında kendiliğinden açılır ve hesabınızın parolası kalır.</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>Yeni parolayı iki kez yazın. Bundan sonra onunla oturum açarsınız ve yönetici istemleri de onu ister.</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20407,6 +20487,10 @@
         <message>
             <source>Restart now</source>
             <translation>Şimdi yeniden başlat</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>Hesabınızın istenebilecek bir parolası yok. Önce Hesaplar &gt; Oturum açma seçenekleri bölümünden bir parola ekleyin.</translation>
         </message>
     </context>
     <context>
@@ -23227,6 +23311,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>Bu kullanıcı adı alınmış.</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>Hesabınızın artık bir parolası var. Bir sonraki oturum açışınızda kullanın.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>Artık parola olmadan oturum açıyorsunuz. İstediğiniz zaman buradan bir parola ekleyebilirsiniz.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>Artık parola olmadan oturum açıyorsunuz. Kayıtlı parolalarınız hâlâ eskisiyle açılıyor, bu yüzden uygulamalar onu isteyebilir.</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>Kayıtlı parolalarınız hâlâ bir parola kullanıyor. Yazın, bundan sonra parolasız açılırlar.</translation>
         </message>
     </context>
     <context>

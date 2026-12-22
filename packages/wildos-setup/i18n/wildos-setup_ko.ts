@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>설정</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>계정에 암호가 없습니다. 하지만 저장된 암호는 아직 암호를 사용하므로 앱에서 암호를 물을 수 있습니다. 한 번 입력하면 저절로 열립니다.</translation>
+        </message>
     </context>
 </TS>

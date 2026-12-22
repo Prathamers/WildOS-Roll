@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>Turpināt</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>Turpināt bez paroles</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>Drošāk ir pierakstīties ar diska paroli. Startējot joprojām ievadāt tikai vienu paroli, un jūsu konts savu paroli saglabā.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Automātiskā pierakstīšanās ir drošāka. Iestatiet šeit paroli un pēc tam ieslēdziet to sadaļā Iestatījumi &gt; Konti &gt; Pierakstīšanās opcijas.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>O que cada nível significa</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>Sua conta não tem senha, então isso só protege as contas de outras pessoas.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12534,6 +12538,18 @@
             <source>Delete account and data</source>
             <translation>Excluir conta e dados</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>Criar sem senha</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>Criar sem senha</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>A entrada automática é mais segura. Com uma senha, a pessoa pode ativá-la em Configurações &gt; Contas &gt; Opções de entrada.</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18282,6 +18298,10 @@
             <source>Show the screen saver</source>
             <translation>Mostrar a proteção de tela</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Sua conta não tem senha, então qualquer pessoa pode desbloquear a tela.</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19842,6 +19862,66 @@
             <source>Remove %1</source>
             <translation>Remover %1</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>Precisa de uma senha da conta. Adicione uma primeiro.</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>Senha adicionada</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>Senha removida</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>A senha não foi removida</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>Sua conta não tem senha. Qualquer pessoa com acesso a este PC pode abrir tudo o que há nele.</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>Remover sua senha</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>Adicionar uma senha</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Sua conta não tem senha, então qualquer pessoa pode desbloquear a tela.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>Sua conta não tem senha, mas suas senhas salvas ainda usam uma. Digite-a e elas abrirão sozinhas de agora em diante.</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>Qualquer pessoa que ligar este computador terá acesso aos seus arquivos e às suas senhas salvas. Sua conta não tem senha, então não há nada para digitar.</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>Digite primeiro sua senha atual.</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>Manter minha senha</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>Remover minha senha</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>A entrada automática, mais abaixo nesta página, é mais segura. O PC abre sozinho ao iniciar, e sua conta mantém a senha.</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>Digite a nova senha duas vezes. De agora em diante você entra com ela, e as solicitações de administrador vão pedi-la.</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20422,6 +20502,10 @@
         <message>
             <source>Restart now</source>
             <translation>Reiniciar agora</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>Sua conta não tem senha para pedir. Adicione uma primeiro em Contas &gt; Opções de entrada.</translation>
         </message>
     </context>
     <context>
@@ -23243,6 +23327,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>Esse nome de usuário já está em uso.</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>Sua conta agora tem uma senha. Use-a na próxima vez que entrar.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>Agora você entra sem senha. Você pode adicionar uma aqui a qualquer momento.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>Agora você entra sem senha. Suas senhas salvas ainda abrem com a antiga, então os aplicativos podem pedi-la.</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>Suas senhas salvas ainda usam uma senha. Digite-a e elas abrirão sem senha.</translation>
         </message>
     </context>
     <context>

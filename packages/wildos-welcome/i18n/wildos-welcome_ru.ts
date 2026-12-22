@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>Продолжить</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>Продолжить без пароля</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>Безопаснее входить с паролем диска. При запуске вы по-прежнему вводите только один пароль, а у вашей учётной записи он остаётся.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Автоматический вход безопаснее. Задайте здесь пароль, а затем включите его в разделе Параметры &gt; Учётные записи &gt; Варианты входа.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

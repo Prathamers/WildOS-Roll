@@ -107,12 +107,15 @@ QString sddmAutoLogin()
 // system keeps passwd without setuid, so an account cannot run it on its
 // own password. The service checks the current password and applies the
 // password rules as passwd would. Returns an empty string on success,
-// otherwise the sentence to show.
-QString changeOwnPassword(const QByteArray &current, const QByteArray &next)
+// otherwise the sentence to show. `remove` leaves the account without one.
+QString changeOwnPassword(const QByteArray &current, const QByteArray &next, bool remove = false)
 {
     QDBusMessage change = QDBusMessage::createMethodCall(walletKeysName, QStringLiteral("/org/wildos/WalletKeys1"), walletKeysName,
-                                                         QStringLiteral("ChangePassword"));
-    change << QString::fromUtf8(current) << QString::fromUtf8(next);
+                                                         remove ? QStringLiteral("RemovePassword") : QStringLiteral("ChangePassword"));
+    change << QString::fromUtf8(current);
+    if (!remove) {
+        change << QString::fromUtf8(next);
+    }
     const QDBusMessage reply = QDBusConnection::systemBus().call(change, QDBus::Block, 90000);
     if (reply.type() == QDBusMessage::ReplyMessage) {
         return {};
@@ -298,6 +301,13 @@ void Users::reload()
         if (reply.type() == QDBusMessage::ReplyMessage && !reply.arguments().isEmpty()) {
             m_me.insert(QStringLiteral("hint"), reply.arguments().constFirst().value<QDBusVariant>().variant().toString());
         }
+        // 2 is an account without a password. A locked one, or an answer
+        // that never came, counts as having one.
+        auto mode = QDBusMessage::createMethodCall(accountsServiceName, userPath(), QStringLiteral("org.freedesktop.DBus.Properties"), QStringLiteral("Get"));
+        mode << userInterface << QStringLiteral("PasswordMode");
+        const QDBusMessage kind = QDBusConnection::systemBus().call(mode, QDBus::Block, 2000);
+        m_me.insert(QStringLiteral("noPassword"), kind.type() == QDBusMessage::ReplyMessage && !kind.arguments().isEmpty()
+                        && kind.arguments().constFirst().value<QDBusVariant>().variant().toInt() == 2);
         // When the password last changed, for Sign-in options. The shadow
         // file only keeps the day; 0 means it must change at next sign-in.
         auto policy = QDBusMessage::createMethodCall(accountsServiceName, userPath(), userInterface, QStringLiteral("GetPasswordExpirationPolicy"));
@@ -416,7 +426,8 @@ void Users::changePassword(const QString &current, const QString &next, const QS
     // automatically or with a PIN.
     const QString me = m_me.value(QStringLiteral("userName")).toString();
     const bool automatic = (!m_autoLogin.isEmpty() && m_autoLogin == me) || hasPin(me);
-    QThread *thread = QThread::create([self, current = current.toUtf8(), next = next.toUtf8(), hint, automatic] {
+    const bool adding = current.isEmpty();
+    QThread *thread = QThread::create([self, current = current.toUtf8(), next = next.toUtf8(), hint, automatic, adding] {
         const QString error = changeOwnPassword(current, next);
         bool walletMoved = true;
         if (error.isEmpty()) {
@@ -427,7 +438,7 @@ void Users::changePassword(const QString &current, const QString &next, const QS
                 refreshKeptKey(next);
             }
         }
-        QMetaObject::invokeMethod(qApp, [self, error, hint, walletMoved] {
+        QMetaObject::invokeMethod(qApp, [self, error, hint, walletMoved, adding] {
             if (!self) {
                 return;
             }
@@ -439,9 +450,63 @@ void Users::changePassword(const QString &current, const QString &next, const QS
             if (self->m_accountsService && hint != self->m_me.value(QStringLiteral("hint")).toString()) {
                 self->callUser(QStringLiteral("SetPasswordHint"), hint, QStringLiteral("password"));
             }
+            self->reload();
             Q_EMIT self->done(QStringLiteral("password"),
-                              walletMoved ? tr("Your password was changed. Use the new one next time you sign in.")
+                              adding && walletMoved ? tr("Your account has a password now. Use it next time you sign in.")
+                              : walletMoved ? tr("Your password was changed. Use the new one next time you sign in.")
                                           : tr("Your password was changed. Your saved passwords still open with the old one, so apps may ask "
+                                               "you for it."));
+        });
+    });
+    connect(thread, &QThread::finished, thread, &QObject::deleteLater);
+    thread->start();
+}
+
+void Users::checkPassword(const QString &current)
+{
+    setBusy(QStringLiteral("password"));
+    QDBusMessage check = QDBusMessage::createMethodCall(walletKeysName, QStringLiteral("/org/wildos/WalletKeys1"), walletKeysName, QStringLiteral("CheckPassword"));
+    check << current;
+    auto watcher = new QDBusPendingCallWatcher(QDBusConnection::systemBus().asyncCall(check, 60000), this);
+    connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, watcher] {
+        watcher->deleteLater();
+        const QDBusPendingReply<> reply = *watcher;
+        setBusy({});
+        if (!reply.isError()) {
+            Q_EMIT done(QStringLiteral("password-checked"), QString());
+        } else {
+            Q_EMIT failed(QStringLiteral("password-remove"), reply.error().name().endsWith(QLatin1String("WrongPassword"))
+                              ? tr("That password isn't right.") : tr("Wild OS could not check your password."));
+        }
+    });
+}
+
+void Users::removePassword(const QString &current)
+{
+    setBusy(QStringLiteral("password"));
+    QPointer<Users> self(this);
+    QThread *thread = QThread::create([self, current = current.toUtf8()] {
+        const QString error = changeOwnPassword(current, {}, true);
+        // The service has already forgotten the kept key, which came from
+        // the old password.
+        const bool walletMoved = !error.isEmpty() || moveWallet(current, QByteArray(""));
+        QMetaObject::invokeMethod(qApp, [self, error, walletMoved] {
+            if (!self) {
+                return;
+            }
+            self->setBusy({});
+            if (!error.isEmpty()) {
+                Q_EMIT self->failed(QStringLiteral("password-remove"), error);
+                return;
+            }
+            // A hint for a password that is gone.
+            if (self->m_accountsService && !self->m_me.value(QStringLiteral("hint")).toString().isEmpty()) {
+                self->callUser(QStringLiteral("SetPasswordHint"), QString(), QStringLiteral("hint"));
+            }
+            self->reload();
+            Q_EMIT self->done(QStringLiteral("password-remove"),
+                              walletMoved ? tr("You sign in without a password now. You can add one here at any time.")
+                                          : tr("You sign in without a password now. Your saved passwords still open with the old one, so apps may ask "
                                                "you for it."));
         });
     });
@@ -453,29 +518,32 @@ void Users::openWallet(const QString &password, const QString &walletPassword)
 {
     setBusy(QStringLiteral("wallet"));
     QPointer<Users> self(this);
-    QThread *thread = QThread::create([self, password = password.toUtf8(), walletPassword = walletPassword.toUtf8()] {
+    const bool withoutPassword = m_me.value(QStringLiteral("noPassword")).toBool();
+    QThread *thread = QThread::create([self, withoutPassword, password = withoutPassword ? QByteArray("") : password.toUtf8(),
+                                       walletPassword = walletPassword.toUtf8()] {
         // The account password first, checked by PAM: a wallet moved to a
         // mistyped password would open with nothing. Store also keeps the
         // key for the automatic sign-in and for sign-ins with the PIN or a
         // fingerprint. Only the service can see whether a finger is set up,
         // so it is asked first, and an account it keeps no key for has the
-        // password checked alone.
+        // password checked alone. An account without a password has
+        // nothing to check.
         const auto ask = [&password](const QString &method) {
             QDBusMessage call = QDBusMessage::createMethodCall(walletKeysName, QStringLiteral("/org/wildos/WalletKeys1"), walletKeysName, method);
             call << QString::fromUtf8(password);
             return QDBusConnection::systemBus().call(call, QDBus::Block, 60000);
         };
-        QDBusMessage checked = ask(QStringLiteral("Store"));
+        QDBusMessage checked = withoutPassword ? QDBusMessage() : ask(QStringLiteral("Store"));
         // Whether the key is kept, so the saved passwords open by themselves
         // from now on.
         bool automatic = true;
-        if (checked.type() != QDBusMessage::ReplyMessage && checked.errorName().endsWith(QLatin1String("NotAutoSignIn"))) {
+        if (!withoutPassword && checked.type() != QDBusMessage::ReplyMessage && checked.errorName().endsWith(QLatin1String("NotAutoSignIn"))) {
             automatic = false;
             checked = ask(QStringLiteral("CheckPassword"));
         }
         QString what = QStringLiteral("wallet");
         QString error;
-        if (checked.type() != QDBusMessage::ReplyMessage) {
+        if (!withoutPassword && checked.type() != QDBusMessage::ReplyMessage) {
             error = checked.errorName().endsWith(QLatin1String("WrongPassword")) ? tr("That password isn't right.")
                                                                                   : tr("Wild OS could not check your password.");
         } else {
@@ -483,7 +551,8 @@ void Users::openWallet(const QString &password, const QString &walletPassword)
             if (wrongWalletKey(code)) {
                 what = QStringLiteral("wallet-other");
                 error = walletPassword.isEmpty()
-                    ? tr("Your saved passwords use a different password from your account. Type that one too, and they will move to your account password.")
+                    ? withoutPassword ? tr("Your saved passwords still use a password. Type it, and they will open without one.")
+                                      : tr("Your saved passwords use a different password from your account. Type that one too, and they will move to your account password.")
                     : tr("That isn't the password your saved passwords use.");
             } else if (code != 0 && code != 1) {
                 error = tr("Wild OS could not open your saved passwords.");
@@ -531,10 +600,14 @@ void Users::helper(const QString &what, const QStringList &arguments, const QByt
     process->closeWriteChannel();
 }
 
-void Users::addUser(const QString &fullName, const QString &userName, const QString &password, bool admin)
+void Users::addUser(const QString &fullName, const QString &userName, const QString &password, bool admin, bool withoutPassword)
 {
-    helper(QStringLiteral("add"), {QStringLiteral("add"), userName, admin ? QStringLiteral("admin") : QStringLiteral("standard"), fullName.simplified()},
-           password.toUtf8() + '\n', tr("%1 can now sign in to this computer.").arg(fullName.simplified()));
+    QStringList arguments{QStringLiteral("add"), userName, admin ? QStringLiteral("admin") : QStringLiteral("standard"), fullName.simplified()};
+    if (withoutPassword) {
+        arguments << QStringLiteral("without-password");
+    }
+    helper(QStringLiteral("add"), arguments, withoutPassword ? QByteArray() : password.toUtf8() + '\n',
+           tr("%1 can now sign in to this computer.").arg(fullName.simplified()));
 }
 
 void Users::removeUser(const QString &userName)

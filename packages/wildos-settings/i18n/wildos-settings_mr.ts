@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>प्रत्येक पातळीचा अर्थ</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>तुमच्या खात्याला पासवर्ड नाही, त्यामुळे हे फक्त इतर लोकांच्या खात्यांचे संरक्षण करते.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12534,6 +12538,18 @@
             <source>Delete account and data</source>
             <translation>खाते आणि डेटा हटवा</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>ते पासवर्डशिवाय तयार करा</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>पासवर्डशिवाय तयार करा</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>आपोआप साइन इन अधिक सुरक्षित आहे. पासवर्ड असल्यास ती व्यक्ती स्वतः ते सेटिंग्ज &gt; खाती &gt; साइन इन पर्याय मध्ये चालू करू शकते.</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18282,6 +18298,10 @@
             <source>Show the screen saver</source>
             <translation>स्क्रीन सेव्हर दाखवा</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>तुमच्या खात्याला पासवर्ड नाही, त्यामुळे कोणीही स्क्रीन अनलॉक करू शकते.</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19842,6 +19862,66 @@
             <source>Remove %1</source>
             <translation>%1 काढा</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>खात्याचा पासवर्ड आवश्यक आहे. आधी एक जोडा.</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>पासवर्ड जोडला</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>पासवर्ड काढला</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>पासवर्ड काढला गेला नाही</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>तुमच्या खात्याला पासवर्ड नाही. या पीसीपर्यंत पोहोचणारी कोणतीही व्यक्ती त्यावरील सर्व काही उघडू शकते.</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>तुमचा पासवर्ड काढा</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>पासवर्ड जोडा</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>तुमच्या खात्याला पासवर्ड नाही, त्यामुळे कोणीही स्क्रीन अनलॉक करू शकते.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>तुमच्या खात्याला पासवर्ड नाही, पण तुमचे जतन केलेले पासवर्ड अजूनही एक पासवर्ड वापरतात. तो टाइप करा आणि आतापासून ते आपोआप उघडतील.</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>हा संगणक चालू करणारी कोणतीही व्यक्ती तुमच्या फायली आणि जतन केलेल्या पासवर्डपर्यंत पोहोचेल. तुमच्या खात्याला पासवर्ड नाही, त्यामुळे काहीही टाइप करायचे नाही.</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>आधी तुमचा सध्याचा पासवर्ड टाइप करा.</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>माझा पासवर्ड ठेवा</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>माझा पासवर्ड काढा</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>या पृष्ठावर खाली असलेले आपोआप साइन इन अधिक सुरक्षित आहे. पीसी सुरू होताना आपोआप उघडतो आणि तुमच्या खात्याचा पासवर्ड कायम राहतो.</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>नवीन पासवर्ड दोनदा टाइप करा. आतापासून तुम्ही त्याने साइन इन कराल आणि ॲडमिन प्रॉम्प्ट तो विचारतील.</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20422,6 +20502,10 @@
         <message>
             <source>Restart now</source>
             <translation>आता रीस्टार्ट करा</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>तुमच्या खात्याला विचारण्यासाठी पासवर्ड नाही. आधी खाती &gt; साइन इन पर्याय मध्ये एक जोडा.</translation>
         </message>
     </context>
     <context>
@@ -23243,6 +23327,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>ते वापरकर्ता नाव आधीच घेतलेले आहे.</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>तुमच्या खात्याला आता पासवर्ड आहे. पुढच्या वेळी साइन इन करताना तो वापरा.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>तुम्ही आता पासवर्डशिवाय साइन इन करता. तुम्ही येथे कधीही पासवर्ड जोडू शकता.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>तुम्ही आता पासवर्डशिवाय साइन इन करता. तुमचे जतन केलेले पासवर्ड अजूनही जुन्या पासवर्डने उघडतात, त्यामुळे ॲप्स तो विचारू शकतात.</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>तुमचे जतन केलेले पासवर्ड अजूनही एक पासवर्ड वापरतात. तो टाइप करा आणि ते त्याशिवाय उघडतील.</translation>
         </message>
     </context>
     <context>

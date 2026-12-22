@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>సెట్టింగ్‌లు</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>మీ ఖాతాకు పాస్‌వర్డ్ లేదు, కానీ మీరు సేవ్ చేసిన పాస్‌వర్డ్‌లు ఇప్పటికీ ఒకదాన్ని ఉపయోగిస్తున్నాయి, కాబట్టి యాప్‌లు దాన్ని అడగవచ్చు. ఒకసారి టైప్ చేస్తే అవి వాటంతట అవే తెరుచుకుంటాయి.</translation>
+        </message>
     </context>
 </TS>

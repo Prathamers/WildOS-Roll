@@ -10,6 +10,11 @@ import WildOS.UI as UI
 // your own password, so the system can keep the key that opens your saved
 // passwords (KWallet) when nobody types one.
 //
+// The password can be taken off, behind the current one and a warning, and
+// added again later. A PIN, a finger or a security key stands in for a
+// password, so without one those rows say so and offer nothing to set up;
+// what was set up stays and works again with the next password.
+//
 // With no fingerprint reader the Fingerprint row and "Use your fingerprint
 // for" are left out rather than greyed, and come back when one is plugged
 // in. The disk at start-up always takes the password: it is unlocked before
@@ -18,6 +23,8 @@ PageScroll {
     id: page
 
     readonly property bool autoOn: Users.autoLogin.length > 0 && Users.autoLogin === Users.me.userName
+    readonly property bool noPassword: Users.me.noPassword === true
+    readonly property string needsPassword: qsTr("Needs an account password. Add one first.")
     readonly property bool autoOther: Users.autoLogin.length > 0 && Users.autoLogin !== Users.me.userName
 
     // ksmserver's loginMode, as KDE's session settings write it. It saves
@@ -40,8 +47,15 @@ PageScroll {
             if (what === "password") {
                 if (message.length > 0) {
                     passwordDialog.close();
-                    notice.show(qsTr("Password changed"), message, false);
+                    notice.show(passwordDialog.adding ? qsTr("Password added") : qsTr("Password changed"), message, false);
                 }
+            } else if (what === "password-checked") {
+                removeDialog.close();
+                noPasswordDialog.open();
+            } else if (what === "password-remove") {
+                removeDialog.password = "";
+                noPasswordDialog.close();
+                notice.show(qsTr("Password removed"), message, false);
             } else if (what === "autologin") {
                 autoDialog.close();
                 notice.show(qsTr("Automatic sign-in"), message, false);
@@ -56,6 +70,13 @@ PageScroll {
                 walletDialog.error = reason;
             } else if (what === "password") {
                 passwordDialog.error = reason;
+            } else if (what === "password-remove") {
+                if (removeDialog.visible) {
+                    removeDialog.error = reason;
+                } else {
+                    noPasswordDialog.close();
+                    notice.show(qsTr("The password was not removed"), reason, true);
+                }
             } else if (what === "autologin") {
                 autoToggle.checked = Qt.binding(() => page.autoOn);
                 if (autoDialog.visible) {
@@ -177,11 +198,11 @@ PageScroll {
                         size: 20
                     }
                     title: qsTr("Fingerprint")
-                    description: page.fingerprintText()
+                    description: page.noPassword && Fingerprint.available ? page.needsPassword : page.fingerprintText()
 
                     UI.Button {
                         anchors.verticalCenter: parent.verticalCenter
-                        visible: Fingerprint.available && !Fingerprint.windowsKey
+                        visible: Fingerprint.available && !Fingerprint.windowsKey && (!page.noPassword || Fingerprint.fingers.length > 0)
                         text: Fingerprint.fingers.length === 0 ? qsTr("Set up") : qsTr("Manage")
                         enabled: Fingerprint.busy === ""
                         onClicked: Fingerprint.fingers.length === 0 ? setupDialog.open() : manageDialog.open()
@@ -194,12 +215,28 @@ PageScroll {
                         size: 20
                     }
                     title: qsTr("Password")
-                    description: page.changedText(Users.me.passwordChanged)
+                    description: page.noPassword ? qsTr("Your account has no password. Anyone who can touch this PC can open everything on it.")
+                        : page.changedText(Users.me.passwordChanged)
 
-                    UI.Button {
+                    Row {
                         anchors.verticalCenter: parent.verticalCenter
-                        text: qsTr("Change")
-                        onClicked: passwordDialog.open()
+                        spacing: 8
+
+                        UI.Button {
+                            // Only once the account is known to have one.
+                            visible: Users.me.noPassword === false
+                            text: qsTr("Remove")
+                            Accessible.name: qsTr("Remove your password")
+                            enabled: Users.busy !== "password"
+                            onClicked: removeDialog.open()
+                        }
+
+                        UI.Button {
+                            text: page.noPassword ? qsTr("Add") : qsTr("Change")
+                            Accessible.name: page.noPassword ? qsTr("Add a password") : qsTr("Change your password")
+                            enabled: Users.busy !== "password"
+                            onClicked: passwordDialog.open()
+                        }
                     }
                 }
 
@@ -210,7 +247,8 @@ PageScroll {
                         size: 20
                     }
                     title: qsTr("PIN")
-                    description: Pin.isSet && Advanced.available && Advanced.values.fingerprint_hours > 0
+                    description: page.noPassword ? page.needsPassword
+                        : Pin.isSet && Advanced.available && Advanced.values.fingerprint_hours > 0
                         ? qsTr("Unlocks the lock screen. The sign-in screen asks for your password while Advanced protection's \"Fingerprint and PIN need your password sometimes\" is on.")
                         : Pin.isSet ? qsTr("Signs you in, unlocks the lock screen and approves admin prompts. Your password still works.")
                         : qsTr("A short number that signs you in, unlocks the lock screen and approves admin prompts instead of your password")
@@ -227,6 +265,7 @@ PageScroll {
                         }
 
                         UI.Button {
+                            visible: !page.noPassword
                             text: Pin.isSet ? qsTr("Change") : qsTr("Set up")
                             enabled: !Pin.busy
                             onClicked: pinDialog.open()
@@ -240,7 +279,8 @@ PageScroll {
                         size: 20
                     }
                     title: qsTr("Security key")
-                    description: SecurityKeys.keys.length === 0
+                    description: page.noPassword ? page.needsPassword
+                        : SecurityKeys.keys.length === 0
                         ? qsTr("Sign in with a USB key, like a YubiKey")
                         : qsTr("Plug in your key, leave the password empty and press Enter, then touch the key. Works at sign-in, the lock screen and admin prompts.")
 
@@ -255,6 +295,7 @@ PageScroll {
                         }
 
                         UI.Button {
+                            visible: !page.noPassword
                             text: qsTr("Add")
                             enabled: SecurityKeys.busy === ""
                             onClicked: keyDialog.open()
@@ -268,7 +309,7 @@ PageScroll {
     ColumnLayout {
         Layout.fillWidth: true
         spacing: 10
-        visible: Fingerprint.available && !Fingerprint.windowsKey
+        visible: Fingerprint.available && !Fingerprint.windowsKey && !page.noPassword
 
         SectionTitle {
             text: qsTr("Use your fingerprint for")
@@ -335,7 +376,7 @@ PageScroll {
 
     RowLayout {
         Layout.fillWidth: true
-        visible: Fingerprint.available && !Fingerprint.windowsKey
+        visible: Fingerprint.available && !Fingerprint.windowsKey && !page.noPassword
         spacing: 10
 
         PathIcon {
@@ -410,7 +451,8 @@ PageScroll {
                 UI.SettingRow {
                     iconName: "clock"
                     title: qsTr("Screen lock")
-                    description: qsTr("Lock after a while and ask for your password on wake")
+                    description: page.noPassword ? qsTr("Your account has no password, so anyone can unlock the screen.")
+                        : qsTr("Lock after a while and ask for your password on wake")
                     chevron: true
                     onClicked: Navigator.open("screenlock")
                 }
@@ -477,7 +519,7 @@ PageScroll {
         buttons: [
             UI.Button {
                 text: qsTr("Add another finger")
-                visible: Fingerprint.fingers.length < 10
+                visible: Fingerprint.fingers.length < 10 && !page.noPassword
                 enabled: Fingerprint.busy === ""
                 onClicked: {
                     manageDialog.close();
@@ -638,23 +680,26 @@ PageScroll {
         property bool needsOther: false
 
         title: qsTr("Open your saved passwords")
-        text: needsOther
+        text: page.noPassword
+            ? qsTr("Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.")
+            : needsOther
             ? qsTr("Your saved passwords use a different password from your account. Type both, and Wild OS moves them to your account password so they open when you sign in.")
             : page.autoOn
                 ? qsTr("This computer signs you in automatically, so your saved passwords need your password once. After this they open by themselves at every start.")
                 : qsTr("Type your account password to open your saved passwords. They open by themselves whenever you sign in with your password.")
         onAboutToShow: {
             error = "";
-            needsOther = false;
+            needsOther = page.noPassword;
             walletPasswordField.text = "";
             walletOtherField.text = "";
-            walletPasswordField.forceActiveFocus();
+            (page.noPassword ? walletOtherField : walletPasswordField).forceActiveFocus();
         }
 
         UI.TextField {
             id: walletPasswordField
             UI.NoPaste {}
             Layout.fillWidth: true
+            visible: !page.noPassword
             placeholderText: qsTr("Your account password")
             revealable: true
             onTextChanged: walletDialog.error = ""
@@ -688,7 +733,7 @@ PageScroll {
                 text: qsTr("Continue")
                 kind: "primary"
                 busy: Users.busy === "wallet"
-                enabled: walletPasswordField.text.length > 0 && (!walletDialog.needsOther || walletOtherField.text.length > 0)
+                enabled: (page.noPassword || walletPasswordField.text.length > 0) && (!walletDialog.needsOther || walletOtherField.text.length > 0)
                     && Users.busy !== "wallet"
                 onClicked: {
                     if (!enabled) {
@@ -712,19 +757,24 @@ PageScroll {
         property string error
 
         title: qsTr("Sign in automatically")
-        text: Protection.status.encryption === "on"
+        text: page.noPassword
+            ? qsTr("Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.")
+            : Protection.status.encryption === "on"
             ? qsTr("Anyone who gets past the disk password when this computer starts will reach your files and your saved passwords, without your account password. Type your password so Wild OS can open your saved passwords for you.")
             : qsTr("Anyone who turns this computer on will reach your files and your saved passwords, without a password. Type your password so Wild OS can open your saved passwords for you.")
         onAboutToShow: {
             error = "";
             autoPasswordField.text = "";
-            autoPasswordField.forceActiveFocus();
+            if (!page.noPassword) {
+                autoPasswordField.forceActiveFocus();
+            }
         }
 
         UI.TextField {
             id: autoPasswordField
             UI.NoPaste {}
             Layout.fillWidth: true
+            visible: !page.noPassword
             placeholderText: qsTr("Your password")
             revealable: true
             onTextChanged: autoDialog.error = ""
@@ -747,7 +797,7 @@ PageScroll {
                 text: qsTr("Turn on")
                 kind: "primary"
                 busy: Users.busy === "autologin"
-                enabled: autoPasswordField.text.length > 0 && Users.busy !== "autologin"
+                enabled: (page.noPassword || autoPasswordField.text.length > 0) && Users.busy !== "autologin"
                 onClicked: {
                     if (!enabled) {
                         return;
@@ -862,6 +912,80 @@ PageScroll {
         ]
     }
 
+    // The current password first, so the warning after it is the last thing
+    // before the password goes.
+    UI.Dialog {
+        id: removeDialog
+
+        property string error
+        property string password
+
+        title: qsTr("Remove your password")
+        text: qsTr("Type your current password first.")
+        onAboutToShow: {
+            error = "";
+            password = "";
+            removeField.text = "";
+            removeField.forceActiveFocus();
+        }
+
+        UI.TextField {
+            id: removeField
+            UI.NoPaste {}
+            Layout.fillWidth: true
+            placeholderText: qsTr("Current password")
+            revealable: true
+            onTextChanged: removeDialog.error = ""
+            onAccepted: removeNext.clicked()
+        }
+
+        UI.Label {
+            Layout.fillWidth: true
+            visible: text.length > 0
+            text: removeDialog.error
+            size: 12
+            color: UI.Style.danger
+            wrapMode: Text.Wrap
+            elide: Text.ElideNone
+        }
+
+        buttons: [
+            UI.Button {
+                id: removeNext
+                text: qsTr("Continue")
+                kind: "primary"
+                busy: Users.busy === "password"
+                enabled: removeField.text.length > 0 && Users.busy !== "password"
+                onClicked: {
+                    if (!enabled) {
+                        return;
+                    }
+                    removeDialog.error = "";
+                    removeDialog.password = removeField.text;
+                    Users.checkPassword(removeField.text);
+                }
+            },
+            UI.Button {
+                text: qsTr("Cancel")
+                enabled: Users.busy !== "password"
+                onClicked: removeDialog.close()
+            }
+        ]
+    }
+
+    UI.NoPasswordDialog {
+        id: noPasswordDialog
+        keepText: qsTr("Keep my password")
+        goText: qsTr("Remove my password")
+        saferText: page.autoOn ? "" : qsTr("Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.")
+        busy: Users.busy === "password"
+        onConfirmed: Users.removePassword(removeDialog.password)
+        onClosed: {
+            removeField.text = "";
+            removeDialog.password = "";
+        }
+    }
+
     UI.Dialog {
         id: passwordDialog
 
@@ -875,11 +999,15 @@ PageScroll {
             }
             return "";
         }
-        readonly property bool ready: currentField.text.length > 0 && newField.text.length > 0
+        // Held while it is open: the account has a password before the
+        // dialog has closed.
+        property bool adding: false
+        readonly property bool ready: (adding || currentField.text.length > 0) && newField.text.length > 0
             && confirmField.text === newField.text && problem.length === 0
 
-        title: qsTr("Change your password")
-        text: Protection.status.encryption === "on"
+        title: adding ? qsTr("Add a password") : qsTr("Change your password")
+        text: adding ? qsTr("Type the new password twice. You sign in with it from now on, and admin prompts ask for it.")
+            : Protection.status.encryption === "on"
             ? qsTr("Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.")
             : qsTr("Type your current password, then the new one twice.")
         onAboutToShow: {
@@ -888,13 +1016,15 @@ PageScroll {
             newField.text = "";
             confirmField.text = "";
             hintField.text = Users.me.hint || "";
-            currentField.forceActiveFocus();
+            adding = page.noPassword;
+            (adding ? newField : currentField).forceActiveFocus();
         }
 
         UI.TextField {
             id: currentField
             UI.NoPaste {}
             Layout.fillWidth: true
+            visible: !passwordDialog.adding
             placeholderText: qsTr("Current password")
             revealable: true
             onTextChanged: passwordDialog.error = ""
@@ -950,7 +1080,7 @@ PageScroll {
         buttons: [
             UI.Button {
                 id: changeButton
-                text: qsTr("Change")
+                text: passwordDialog.adding ? qsTr("Add") : qsTr("Change")
                 kind: "primary"
                 busy: Users.busy === "password"
                 enabled: passwordDialog.ready && Users.busy !== "password"

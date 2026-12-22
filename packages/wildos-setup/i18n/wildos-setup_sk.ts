@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>Nastavenia</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>Vaše konto nemá heslo, ale uložené heslá ho stále používajú, takže ho aplikácie môžu žiadať. Zadajte ho raz a budú sa otvárať samy.</translation>
+        </message>
     </context>
 </TS>

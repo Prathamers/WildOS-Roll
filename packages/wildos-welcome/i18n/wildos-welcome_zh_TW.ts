@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>繼續</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>不使用密碼繼續</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>使用磁碟密碼登入更安全。啟動時您仍然只需輸入一個密碼，帳戶也會保留密碼。</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>自動登入更安全。請在這裡設定密碼，然後在「設定 &gt; 帳戶 &gt; 登入選項」中開啟自動登入。</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

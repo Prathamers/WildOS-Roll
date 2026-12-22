@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>ஒவ்வொரு நிலையின் பொருள்</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>உங்கள் கணக்கிற்குக் கடவுச்சொல் இல்லை, எனவே இது மற்றவர்களின் கணக்குகளை மட்டுமே பாதுகாக்கிறது.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12534,6 +12538,18 @@
             <source>Delete account and data</source>
             <translation>கணக்கையும் தரவையும் நீக்கு</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>கடவுச்சொல் இல்லாமல் உருவாக்கு</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>கடவுச்சொல் இல்லாமல் உருவாக்கு</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>தானியங்கு உள்நுழைவு பாதுகாப்பானது. கடவுச்சொல் இருந்தால், அவர்களே அமைப்புகள் &gt; கணக்குகள் &gt; உள்நுழைவு விருப்பங்கள் இல் அதை இயக்கலாம்.</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18282,6 +18298,10 @@
             <source>Show the screen saver</source>
             <translation>திரைக் காப்பானைக் காட்டு</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>உங்கள் கணக்கிற்குக் கடவுச்சொல் இல்லை, எனவே யார் வேண்டுமானாலும் திரையைத் திறக்கலாம்.</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19842,6 +19862,66 @@
             <source>Remove %1</source>
             <translation>%1 ஐ அகற்று</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>கணக்குக் கடவுச்சொல் தேவை. முதலில் ஒன்றைச் சேர்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>கடவுச்சொல் சேர்க்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>கடவுச்சொல் அகற்றப்பட்டது</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>கடவுச்சொல் அகற்றப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>உங்கள் கணக்கிற்குக் கடவுச்சொல் இல்லை. இந்த PC ஐ அணுகக்கூடிய எவரும் அதில் உள்ள அனைத்தையும் திறக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>உங்கள் கடவுச்சொல்லை அகற்று</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>கடவுச்சொல்லைச் சேர்</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>உங்கள் கணக்கிற்குக் கடவுச்சொல் இல்லை, எனவே யார் வேண்டுமானாலும் திரையைத் திறக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>உங்கள் கணக்கிற்குக் கடவுச்சொல் இல்லை, ஆனால் சேமித்த கடவுச்சொற்கள் இன்னும் ஒன்றைப் பயன்படுத்துகின்றன. அதை உள்ளிட்டால், இனி அவை தானாகவே திறக்கும்.</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>இந்தக் கணினியை இயக்கும் எவரும் உங்கள் கோப்புகளையும் சேமித்த கடவுச்சொற்களையும் அணுக முடியும். உங்கள் கணக்கிற்குக் கடவுச்சொல் இல்லை, எனவே எதையும் உள்ளிட வேண்டியதில்லை.</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>முதலில் உங்கள் தற்போதைய கடவுச்சொல்லை உள்ளிடவும்.</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>என் கடவுச்சொல்லை வைத்திரு</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>என் கடவுச்சொல்லை அகற்று</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>இந்தப் பக்கத்தின் கீழே உள்ள தானியங்கு உள்நுழைவு பாதுகாப்பானது. PC தொடங்கும்போது தானாகவே திறக்கும், உங்கள் கணக்கின் கடவுச்சொல்லும் இருக்கும்.</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>புதிய கடவுச்சொல்லை இருமுறை உள்ளிடவும். இனி அதைக் கொண்டு உள்நுழைவீர்கள், நிர்வாகிக் கோரிக்கைகளும் அதைக் கேட்கும்.</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20422,6 +20502,10 @@
         <message>
             <source>Restart now</source>
             <translation>இப்போது மறுதொடக்கம் செய்</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>கேட்பதற்கு உங்கள் கணக்கில் கடவுச்சொல் இல்லை. முதலில் கணக்குகள் &gt; உள்நுழைவு விருப்பங்கள் இல் ஒன்றைச் சேர்க்கவும்.</translation>
         </message>
     </context>
     <context>
@@ -23243,6 +23327,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>அந்தப் பயனர் பெயர் எடுக்கப்பட்டுவிட்டது.</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>உங்கள் கணக்கிற்கு இப்போது கடவுச்சொல் உள்ளது. அடுத்த முறை உள்நுழையும்போது அதைப் பயன்படுத்தவும்.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>இப்போது கடவுச்சொல் இல்லாமல் உள்நுழைகிறீர்கள். எப்போது வேண்டுமானாலும் இங்கே ஒன்றைச் சேர்க்கலாம்.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>இப்போது கடவுச்சொல் இல்லாமல் உள்நுழைகிறீர்கள். சேமித்த கடவுச்சொற்கள் இன்னும் பழையதைக் கொண்டே திறக்கின்றன, எனவே பயன்பாடுகள் அதைக் கேட்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>சேமித்த கடவுச்சொற்கள் இன்னும் ஒரு கடவுச்சொல்லைப் பயன்படுத்துகின்றன. அதை உள்ளிட்டால், அவை கடவுச்சொல் இல்லாமல் திறக்கும்.</translation>
         </message>
     </context>
     <context>

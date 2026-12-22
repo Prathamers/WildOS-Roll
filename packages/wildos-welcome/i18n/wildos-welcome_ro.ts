@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>Continuare</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>Continuă fără parolă</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>Este mai sigur să folosiți parola discului pentru conectare. Tastați în continuare o singură parolă la pornire, iar contul dvs. păstrează una.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Conectarea automată este mai sigură. Setați aici o parolă, apoi activați-o în Setări &gt; Conturi &gt; Opțiuni de conectare.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

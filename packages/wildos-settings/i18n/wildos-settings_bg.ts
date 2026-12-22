@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>Какво означава всяко ниво</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>Вашият акаунт няма парола, затова това защитава само акаунтите на други хора.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12534,6 +12538,18 @@
             <source>Delete account and data</source>
             <translation>Изтриване на акаунта и данните</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>Създаване без парола</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>Създаване без парола</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Автоматичното влизане е по-сигурно. С парола човекът може сам да го включи от Настройки &gt; Акаунти &gt; Опции за влизане.</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18282,6 +18298,10 @@
             <source>Show the screen saver</source>
             <translation>Показване на скрийнсейвъра</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Вашият акаунт няма парола, затова всеки може да отключи екрана.</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19842,6 +19862,66 @@
             <source>Remove %1</source>
             <translation>Премахване на %1</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>Нужна е парола за акаунта. Първо добавете такава.</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>Паролата е добавена</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>Паролата е премахната</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>Паролата не е премахната</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>Вашият акаунт няма парола. Всеки, който има достъп до този компютър, може да отвори всичко на него.</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>Премахване на паролата ви</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>Добавяне на парола</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Вашият акаунт няма парола, затова всеки може да отключи екрана.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>Вашият акаунт няма парола, но запазените ви пароли все още използват такава. Въведете я и отсега нататък те ще се отварят сами.</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>Всеки, който включи този компютър, ще има достъп до файловете и запазените ви пароли. Вашият акаунт няма парола, затова няма какво да въвеждате.</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>Първо въведете текущата си парола.</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>Запазване на паролата ми</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>Премахване на паролата ми</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>Автоматичното влизане по-надолу на тази страница е по-сигурно. Компютърът се отваря сам при стартиране, а акаунтът ви запазва паролата си.</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>Въведете новата парола два пъти. Отсега нататък влизате с нея и запитванията за администратор ще я искат.</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20422,6 +20502,10 @@
         <message>
             <source>Restart now</source>
             <translation>Рестартиране сега</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>Вашият акаунт няма парола, която да се поиска. Първо добавете такава от Акаунти &gt; Опции за влизане.</translation>
         </message>
     </context>
     <context>
@@ -23243,6 +23327,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>Това потребителско име е заето.</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>Вашият акаунт вече има парола. Използвайте я при следващото влизане.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>Вече влизате без парола. Можете да добавите такава тук по всяко време.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>Вече влизате без парола. Запазените ви пароли все още се отварят със старата, затова приложенията може да я поискат.</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>Запазените ви пароли все още използват парола. Въведете я и те ще се отварят без нея.</translation>
         </message>
     </context>
     <context>

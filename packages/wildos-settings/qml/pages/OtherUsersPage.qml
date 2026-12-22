@@ -17,6 +17,7 @@ PageScroll {
         target: Users
         function onDone(what, message) {
             if (what === "add") {
+                noPasswordDialog.close();
                 addDialog.close();
                 page.target = null;
                 notice.show(qsTr("Account added"), message, false);
@@ -26,6 +27,7 @@ PageScroll {
         }
         function onFailed(what, reason) {
             if (what === "add") {
+                noPasswordDialog.close();
                 addDialog.error = reason;
             } else if (what === "remove" || what === "type") {
                 notice.show(what === "remove" ? qsTr("The account was not removed") : qsTr("The account type was not changed"), reason, true);
@@ -152,7 +154,9 @@ PageScroll {
             }
             return "";
         }
-        readonly property bool ready: fullField.text.trim().length > 0 && userField.text.length > 0 && problem.length === 0
+        readonly property bool named: fullField.text.trim().length > 0 && userField.text.length > 0 && nameProblem.length === 0
+            && !/[:,]/.test(fullField.text)
+        readonly property bool ready: named && problem.length === 0
             && passwordField.text.length > 0 && confirmField.text === passwordField.text
 
         title: qsTr("Create an account")
@@ -238,6 +242,14 @@ PageScroll {
             onAccepted: createButton.clicked()
         }
 
+        UI.LinkButton {
+            Layout.leftMargin: -4
+            text: qsTr("Create it without a password")
+            enabled: addDialog.named && Users.busy.length === 0
+            opacity: enabled ? 1 : UI.Style.disabledOpacity
+            onClicked: noPasswordDialog.open()
+        }
+
         RowLayout {
             Layout.fillWidth: true
             Layout.topMargin: 6
@@ -286,6 +298,17 @@ PageScroll {
                 onClicked: addDialog.close()
             }
         ]
+    }
+
+    UI.NoPasswordDialog {
+        id: noPasswordDialog
+        goText: qsTr("Create without a password")
+        saferText: qsTr("Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings > Accounts > Sign-in options.")
+        busy: Users.busy === "add"
+        onConfirmed: {
+            addDialog.error = "";
+            Users.addUser(fullField.text, userField.text, "", typeBox.currentValue, true);
+        }
     }
 
     UI.Dialog {

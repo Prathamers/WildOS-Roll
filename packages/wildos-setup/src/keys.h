@@ -57,10 +57,22 @@ public Q_SLOTS:
      * rules (length, similarity, history) apply as they would to passwd.
      * The work happens in a child of this program (change-password), which
      * gets both passwords on its standard input. Fails with
-     * WrongPassword or Refused, with a sentence fit to show. */
+     * WrongPassword or Refused, with a sentence fit to show.
+     *
+     * An account without a password gives an empty current one, which is
+     * right only while the shadow file says it has none: PAM would take any
+     * text for it. */
     void ChangePassword(const QString &current, const QString &next);
 
+    /* Takes the password off the caller's own account, after checking it
+     * with PAM: a blank password, as passwd --delete leaves. A locked
+     * account stays locked. Settings warns the person first. Forgets the
+     * kept wallet key, which was made from that password. Fails as
+     * ChangePassword does. */
+    void RemovePassword(const QString &current);
+
 private:
+    void runAsRoot(const QString &command, uint uid, QByteArray input, const QString &failure);
     bool refuse(const QString &name, const QString &sentence);
     bool callerUid(uint *uid);
 

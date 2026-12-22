@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>การตั้งค่า</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>บัญชีของคุณไม่มีรหัสผ่าน แต่รหัสผ่านที่บันทึกไว้ยังใช้รหัสผ่านอยู่ แอปจึงอาจถามหา พิมพ์หนึ่งครั้งแล้วรหัสผ่านเหล่านั้นจะเปิดเอง</translation>
+        </message>
     </context>
 </TS>

@@ -192,6 +192,25 @@
         </message>
     </context>
     <context>
+        <name>NoPasswordDialog</name>
+        <message>
+            <source>Use a password</source>
+            <translation>கடவுச்சொல்லைப் பயன்படுத்து</translation>
+        </message>
+        <message>
+            <source>Go without a password</source>
+            <translation>கடவுச்சொல் இல்லாமல் தொடர்</translation>
+        </message>
+        <message>
+            <source>No password is very insecure</source>
+            <translation>கடவுச்சொல் இல்லாதது மிகவும் பாதுகாப்பற்றது</translation>
+        </message>
+        <message>
+            <source>This is not recommended. Anyone who can touch this PC can open everything on it, and a bad app could take full control without asking.</source>
+            <translation>இது பரிந்துரைக்கப்படவில்லை. இந்த PC ஐ அணுகக்கூடிய எவரும் அதில் உள்ள அனைத்தையும் திறக்கலாம், மேலும் தீங்கிழைக்கும் பயன்பாடு கேட்காமலேயே முழுக் கட்டுப்பாட்டையும் எடுக்கலாம்.</translation>
+        </message>
+    </context>
+    <context>
         <name>PrintDialog</name>
         <message>
             <source>Print</source>

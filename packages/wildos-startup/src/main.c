@@ -238,11 +238,32 @@ static bool check_account_password(const char *typed)
     return ok;
 }
 
+/* Whether anyone who signs in here has a password. An account can have none
+ * (an empty field), and with only such accounts there is nothing to ask
+ * for: the box would turn down every try. A disk that can't be read counts
+ * as having one, so the question stays. */
+static bool any_account_password(void)
+{
+    if (!mount_uuid(host.root_uuid, ROOT, MS_RDONLY, root_opts))
+        return true;
+    char row[1024];
+    FILE *f = fopen(ROOT "/etc/shadow", "r");
+    bool found = !f;
+    while (f && !found && fgets(row, sizeof row, f)) {
+        char *name = strtok(row, ":"), *hash = strtok(NULL, ":");
+        found = name && hash && hash[0] == '$' && strcmp(name, "root");
+    }
+    if (f)
+        fclose(f);
+    umount(ROOT);
+    return found;
+}
+
 /* "Ask for my password before starting another system". `disk` and `account`
  * are the question for an encrypted and an unencrypted PC. True to go on. */
 static bool allowed(const char *disk, const char *account, const char *name)
 {
-    if (!config.password)
+    if (!config.password || (!*host.luks_uuid && !any_account_password()))
         return true;
     char typed[256] = "", ch[8];
     int len = 0;

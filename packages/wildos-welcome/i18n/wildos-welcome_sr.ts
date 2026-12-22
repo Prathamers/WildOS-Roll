@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>Настави</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>Настави без лозинке</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>Безбедније је да се пријављујете лозинком диска. При покретању и даље уносите само једну лозинку, а ваш налог задржава своју.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Аутоматско пријављивање је безбедније. Овде поставите лозинку, а затим га укључите у одељку Подешавања &gt; Налози &gt; Опције пријављивања.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

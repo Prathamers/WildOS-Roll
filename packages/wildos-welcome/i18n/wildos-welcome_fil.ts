@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>Magpatuloy</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>Magpatuloy nang walang password</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>Mas ligtas ang paggamit ng password ng disk sa pag-sign in. Isang password pa rin lang ang ita-type mo sa pagsisimula, at may password pa rin ang account mo.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Mas ligtas ang awtomatikong pag-sign in. Maglagay ng password dito, pagkatapos ay i-on ito sa Mga Setting &gt; Mga Account &gt; Mga opsyon sa pag-sign in.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

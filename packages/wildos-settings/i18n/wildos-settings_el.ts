@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>Τι σημαίνει κάθε επίπεδο</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>Ο λογαριασμός σας δεν έχει κωδικό πρόσβασης, οπότε αυτό προστατεύει μόνο τους λογαριασμούς άλλων ατόμων.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12534,6 +12538,18 @@
             <source>Delete account and data</source>
             <translation>Διαγραφή λογαριασμού και δεδομένων</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>Δημιουργία χωρίς κωδικό πρόσβασης</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>Δημιουργία χωρίς κωδικό πρόσβασης</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Η αυτόματη είσοδος είναι ασφαλέστερη. Με κωδικό πρόσβασης, ο χρήστης μπορεί να την ενεργοποιήσει από Ρυθμίσεις &gt; Λογαριασμοί &gt; Επιλογές εισόδου.</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18282,6 +18298,10 @@
             <source>Show the screen saver</source>
             <translation>Εμφάνιση της προφύλαξης οθόνης</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Ο λογαριασμός σας δεν έχει κωδικό πρόσβασης, οπότε οποιοσδήποτε μπορεί να ξεκλειδώσει την οθόνη.</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19842,6 +19862,66 @@
             <source>Remove %1</source>
             <translation>Κατάργηση %1</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>Χρειάζεται κωδικό πρόσβασης λογαριασμού. Προσθέστε πρώτα έναν.</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>Ο κωδικός πρόσβασης προστέθηκε</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>Ο κωδικός πρόσβασης καταργήθηκε</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>Ο κωδικός πρόσβασης δεν καταργήθηκε</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>Ο λογαριασμός σας δεν έχει κωδικό πρόσβασης. Όποιος έχει πρόσβαση σε αυτόν τον υπολογιστή μπορεί να ανοίξει τα πάντα σε αυτόν.</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>Κατάργηση του κωδικού πρόσβασής σας</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>Προσθήκη κωδικού πρόσβασης</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Ο λογαριασμός σας δεν έχει κωδικό πρόσβασης, οπότε οποιοσδήποτε μπορεί να ξεκλειδώσει την οθόνη.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>Ο λογαριασμός σας δεν έχει κωδικό πρόσβασης, αλλά οι αποθηκευμένοι κωδικοί πρόσβασης χρησιμοποιούν ακόμη έναν. Πληκτρολογήστε τον και από εδώ και πέρα θα ανοίγουν μόνοι τους.</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>Όποιος ενεργοποιήσει αυτόν τον υπολογιστή θα έχει πρόσβαση στα αρχεία και στους αποθηκευμένους κωδικούς πρόσβασής σας. Ο λογαριασμός σας δεν έχει κωδικό πρόσβασης, οπότε δεν χρειάζεται να πληκτρολογήσετε κάτι.</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>Πληκτρολογήστε πρώτα τον τρέχοντα κωδικό πρόσβασης.</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>Διατήρηση του κωδικού μου</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>Κατάργηση του κωδικού μου</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>Η αυτόματη είσοδος, πιο κάτω σε αυτήν τη σελίδα, είναι ασφαλέστερη. Ο υπολογιστής ανοίγει μόνος του κατά την εκκίνηση και ο λογαριασμός σας διατηρεί τον κωδικό πρόσβασής του.</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>Πληκτρολογήστε τον νέο κωδικό πρόσβασης δύο φορές. Από εδώ και πέρα θα εισέρχεστε με αυτόν και θα τον ζητούν τα μηνύματα διαχειριστή.</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20422,6 +20502,10 @@
         <message>
             <source>Restart now</source>
             <translation>Επανεκκίνηση τώρα</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>Ο λογαριασμός σας δεν έχει κωδικό πρόσβασης για να ζητηθεί. Προσθέστε πρώτα έναν από Λογαριασμοί &gt; Επιλογές εισόδου.</translation>
         </message>
     </context>
     <context>
@@ -23243,6 +23327,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>Αυτό το όνομα χρήστη χρησιμοποιείται ήδη.</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>Ο λογαριασμός σας έχει πλέον κωδικό πρόσβασης. Χρησιμοποιήστε τον στην επόμενη είσοδο.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>Τώρα εισέρχεστε χωρίς κωδικό πρόσβασης. Μπορείτε να προσθέσετε έναν εδώ οποιαδήποτε στιγμή.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>Τώρα εισέρχεστε χωρίς κωδικό πρόσβασης. Οι αποθηκευμένοι κωδικοί πρόσβασης ανοίγουν ακόμη με τον παλιό, οπότε οι εφαρμογές ίσως τον ζητήσουν.</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>Οι αποθηκευμένοι κωδικοί πρόσβασης χρησιμοποιούν ακόμη έναν κωδικό. Πληκτρολογήστε τον και θα ανοίγουν χωρίς αυτόν.</translation>
         </message>
     </context>
     <context>

@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>Ano ang ibig sabihin ng bawat antas</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>Walang password ang account mo, kaya mga account lang ng ibang tao ang pinoprotektahan nito.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12534,6 +12538,18 @@
             <source>Delete account and data</source>
             <translation>I-delete ang account at data</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>Gawin ito nang walang password</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>Gumawa nang walang password</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Mas ligtas ang awtomatikong pag-sign in. Kapag may password, maaari nila itong i-on mismo sa Mga Setting &gt; Mga Account &gt; Mga opsyon sa pag-sign in.</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18282,6 +18298,10 @@
             <source>Show the screen saver</source>
             <translation>Ipakita ang screen saver</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Walang password ang account mo, kaya kahit sino ay maaaring mag-unlock ng screen.</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19842,6 +19862,66 @@
             <source>Remove %1</source>
             <translation>Alisin ang %1</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>Kailangan ng password ng account. Magdagdag muna.</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>Naidagdag ang password</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>Naalis ang password</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>Hindi naalis ang password</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>Walang password ang account mo. Mabubuksan ng sinumang nakakahawak sa PC na ito ang lahat ng nasa loob nito.</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>Alisin ang password mo</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>Magdagdag ng password</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Walang password ang account mo, kaya kahit sino ay maaaring mag-unlock ng screen.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>Walang password ang account mo, pero gumagamit pa rin nito ang mga naka-save na password mo. I-type ito, at kusa na silang magbubukas mula ngayon.</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>Maaabot ng sinumang magbubukas ng computer na ito ang mga file at naka-save na password mo. Walang password ang account mo, kaya walang kailangang i-type.</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>I-type muna ang kasalukuyan mong password.</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>Panatilihin ang password ko</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>Alisin ang password ko</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>Mas ligtas ang awtomatikong pag-sign in sa ibaba ng page na ito. Kusang nagbubukas ang PC kapag nagsimula ito, at nananatili ang password ng account mo.</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>I-type nang dalawang beses ang bagong password. Ito na ang gagamitin mo sa pag-sign in mula ngayon, at hihingin ito ng mga prompt ng admin.</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20422,6 +20502,10 @@
         <message>
             <source>Restart now</source>
             <translation>I-restart ngayon</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>Walang password ang account mo na mahihingi. Magdagdag muna sa Mga Account &gt; Mga opsyon sa pag-sign in.</translation>
         </message>
     </context>
     <context>
@@ -23243,6 +23327,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>Kinuha na ang user name na iyon.</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>May password na ang account mo. Gamitin ito sa susunod mong pag-sign in.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>Nagsa-sign in ka na ngayon nang walang password. Maaari kang magdagdag dito anumang oras.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>Nagsa-sign in ka na ngayon nang walang password. Nagbubukas pa rin sa luma ang mga naka-save na password mo, kaya maaaring hingin ito ng mga app.</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>Gumagamit pa rin ng password ang mga naka-save na password mo. I-type ito, at magbubukas na sila nang wala nito.</translation>
         </message>
     </context>
     <context>

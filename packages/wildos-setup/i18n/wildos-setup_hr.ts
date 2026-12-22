@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>Postavke</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>Vaš račun nema zaporku, ali je spremljene zaporke i dalje koriste, pa je aplikacije mogu tražiti. Upišite je jednom i otvarat će se same.</translation>
+        </message>
     </context>
 </TS>

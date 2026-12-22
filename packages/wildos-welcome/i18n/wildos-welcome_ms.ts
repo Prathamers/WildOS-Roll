@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>Teruskan</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>Teruskan tanpa kata laluan</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>Menggunakan kata laluan cakera untuk daftar masuk lebih selamat. Anda masih menaip satu kata laluan sahaja semasa permulaan, dan akaun anda mengekalkan kata laluannya.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Daftar masuk automatik lebih selamat. Tetapkan kata laluan di sini, kemudian hidupkannya di Tetapan &gt; Akaun &gt; Pilihan daftar masuk.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

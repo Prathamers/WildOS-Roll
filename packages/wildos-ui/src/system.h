@@ -28,6 +28,10 @@ public:
     // The hint a person set with their password (Welcome, Settings), shown
     // by the sign-in and lock screens after a wrong attempt.
     Q_INVOKABLE QString passwordHint(const QString &userName = {}) const;
+    // Whether that account has no password (Settings > Accounts > Sign-in
+    // options), so the sign-in screen shows its one button instead of a
+    // box. False for a locked one, and whenever nobody can say.
+    Q_INVOKABLE bool withoutPassword(const QString &userName) const;
     // A fingerprint reader fprintd can use. The sign-in screen runs as its
     // own user and can't see whose finger is enrolled, so it offers the
     // reader whenever there is one, unless Sign-in options has "Sign in and

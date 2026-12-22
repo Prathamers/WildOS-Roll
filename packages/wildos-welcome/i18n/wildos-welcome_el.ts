@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>Συνέχεια</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>Συνέχεια χωρίς κωδικό πρόσβασης</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>Η είσοδος με τον κωδικό πρόσβασης του δίσκου είναι ασφαλέστερη. Πληκτρολογείτε και πάλι μόνο έναν κωδικό κατά την εκκίνηση και ο λογαριασμός σας διατηρεί τον δικό του.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Η αυτόματη είσοδος είναι ασφαλέστερη. Ορίστε εδώ έναν κωδικό πρόσβασης και μετά ενεργοποιήστε την από Ρυθμίσεις &gt; Λογαριασμοί &gt; Επιλογές εισόδου.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

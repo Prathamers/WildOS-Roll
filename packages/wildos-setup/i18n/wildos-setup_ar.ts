@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>الإعدادات</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>حسابك ليس له كلمة مرور، لكن كلمات مرورك المحفوظة ما زالت تستخدم واحدة، لذا قد تطلبها التطبيقات. اكتبها مرة واحدة وستُفتح تلقائيًا.</translation>
+        </message>
     </context>
 </TS>

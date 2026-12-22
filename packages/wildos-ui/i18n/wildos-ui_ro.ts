@@ -192,6 +192,25 @@
         </message>
     </context>
     <context>
+        <name>NoPasswordDialog</name>
+        <message>
+            <source>Use a password</source>
+            <translation>Folosește o parolă</translation>
+        </message>
+        <message>
+            <source>Go without a password</source>
+            <translation>Continuă fără parolă</translation>
+        </message>
+        <message>
+            <source>No password is very insecure</source>
+            <translation>Lipsa parolei este foarte nesigură</translation>
+        </message>
+        <message>
+            <source>This is not recommended. Anyone who can touch this PC can open everything on it, and a bad app could take full control without asking.</source>
+            <translation>Nu este recomandat. Oricine are acces la acest PC poate deschide tot ce se află pe el, iar o aplicație rău intenționată ar putea prelua controlul complet fără să întrebe.</translation>
+        </message>
+    </context>
+    <context>
         <name>PrintDialog</name>
         <message>
             <source>Print</source>

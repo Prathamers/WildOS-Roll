@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>Hvad hvert niveau betyder</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>Din konto har ingen adgangskode, så dette beskytter kun andres konti.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12534,6 +12538,18 @@
             <source>Delete account and data</source>
             <translation>Slet konto og data</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>Opret den uden adgangskode</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>Opret uden adgangskode</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Automatisk logon er sikrere. Med en adgangskode kan personen selv slå det til i Indstillinger &gt; Konti &gt; Indstillinger for logon.</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18282,6 +18298,10 @@
             <source>Show the screen saver</source>
             <translation>Vis pauseskærmen</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Din konto har ingen adgangskode, så alle kan låse skærmen op.</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19842,6 +19862,66 @@
             <source>Remove %1</source>
             <translation>Fjern %1</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>Kræver en adgangskode til kontoen. Tilføj en først.</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>Adgangskode tilføjet</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>Adgangskode fjernet</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>Adgangskoden blev ikke fjernet</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>Din konto har ingen adgangskode. Alle, der har adgang til denne pc, kan åbne alt på den.</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>Fjern din adgangskode</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>Tilføj en adgangskode</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Din konto har ingen adgangskode, så alle kan låse skærmen op.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>Din konto har ingen adgangskode, men dine gemte adgangskoder bruger stadig en. Skriv den, så åbner de af sig selv fra nu af.</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>Alle, der tænder denne computer, får adgang til dine filer og dine gemte adgangskoder. Din konto har ingen adgangskode, så der er ikke noget at skrive.</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>Skriv først din nuværende adgangskode.</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>Behold min adgangskode</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>Fjern min adgangskode</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>Automatisk logon længere nede på denne side er sikrere. Pc'en åbner af sig selv, når den starter, og din konto beholder sin adgangskode.</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>Skriv den nye adgangskode to gange. Du logger på med den fra nu af, og administratorforespørgsler beder om den.</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20422,6 +20502,10 @@
         <message>
             <source>Restart now</source>
             <translation>Genstart nu</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>Din konto har ingen adgangskode at bede om. Tilføj først en i Konti &gt; Indstillinger for logon.</translation>
         </message>
     </context>
     <context>
@@ -23243,6 +23327,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>Det brugernavn er optaget.</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>Din konto har nu en adgangskode. Brug den, næste gang du logger på.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>Du logger nu på uden adgangskode. Du kan når som helst tilføje en her.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>Du logger nu på uden adgangskode. Dine gemte adgangskoder åbnes stadig med den gamle, så apps kan bede dig om den.</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>Dine gemte adgangskoder bruger stadig en adgangskode. Skriv den, så åbnes de uden.</translation>
         </message>
     </context>
     <context>

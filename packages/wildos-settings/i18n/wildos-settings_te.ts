@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>ప్రతి స్థాయి అర్థం ఏమిటి</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>మీ ఖాతాకు పాస్‌వర్డ్ లేదు, కాబట్టి ఇది ఇతరుల ఖాతాలను మాత్రమే రక్షిస్తుంది.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12534,6 +12538,18 @@
             <source>Delete account and data</source>
             <translation>ఖాతా మరియు డేటాను తొలగించు</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>పాస్‌వర్డ్ లేకుండా సృష్టించు</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>పాస్‌వర్డ్ లేకుండా సృష్టించు</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>స్వయంచాలక సైన్ ఇన్ మరింత సురక్షితం. పాస్‌వర్డ్ ఉంటే, వారే సెట్టింగ్‌లు &gt; ఖాతాలు &gt; సైన్-ఇన్ ఎంపికలులో దాన్ని ఆన్ చేసుకోవచ్చు.</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18282,6 +18298,10 @@
             <source>Show the screen saver</source>
             <translation>స్క్రీన్ సేవర్ చూపించు</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>మీ ఖాతాకు పాస్‌వర్డ్ లేదు, కాబట్టి ఎవరైనా స్క్రీన్‌ను అన్‌లాక్ చేయవచ్చు.</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19842,6 +19862,66 @@
             <source>Remove %1</source>
             <translation>%1ను తీసివేయి</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>ఖాతా పాస్‌వర్డ్ అవసరం. ముందుగా ఒకటి జోడించండి.</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>పాస్‌వర్డ్ జోడించబడింది</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>పాస్‌వర్డ్ తీసివేయబడింది</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>పాస్‌వర్డ్ తీసివేయబడలేదు</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>మీ ఖాతాకు పాస్‌వర్డ్ లేదు. ఈ PCని అందుకోగల ఎవరైనా అందులోని అన్నింటినీ తెరవగలరు.</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>మీ పాస్‌వర్డ్‌ను తీసివేయి</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>పాస్‌వర్డ్‌ను జోడించు</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>మీ ఖాతాకు పాస్‌వర్డ్ లేదు, కాబట్టి ఎవరైనా స్క్రీన్‌ను అన్‌లాక్ చేయవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>మీ ఖాతాకు పాస్‌వర్డ్ లేదు, కానీ మీరు సేవ్ చేసిన పాస్‌వర్డ్‌లు ఇప్పటికీ ఒకదాన్ని ఉపయోగిస్తున్నాయి. దాన్ని టైప్ చేస్తే, ఇకపై అవి వాటంతట అవే తెరుచుకుంటాయి.</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>ఈ కంప్యూటర్‌ను ఆన్ చేసే ఎవరైనా మీ ఫైళ్లను, మీరు సేవ్ చేసిన పాస్‌వర్డ్‌లను చేరుకోగలరు. మీ ఖాతాకు పాస్‌వర్డ్ లేదు, కాబట్టి టైప్ చేయాల్సిందేమీ లేదు.</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>ముందుగా మీ ప్రస్తుత పాస్‌వర్డ్‌ను టైప్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>నా పాస్‌వర్డ్‌ను ఉంచు</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>నా పాస్‌వర్డ్‌ను తీసివేయి</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>ఈ పేజీలో కింద ఉన్న స్వయంచాలక సైన్ ఇన్ మరింత సురక్షితం. PC ప్రారంభమైనప్పుడు దానంతట అదే తెరుచుకుంటుంది, మీ ఖాతా పాస్‌వర్డ్ అలాగే ఉంటుంది.</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>కొత్త పాస్‌వర్డ్‌ను రెండుసార్లు టైప్ చేయండి. ఇకపై మీరు దానితో సైన్ ఇన్ చేస్తారు, అడ్మిన్ ప్రాంప్ట్‌లు దాన్ని అడుగుతాయి.</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20422,6 +20502,10 @@
         <message>
             <source>Restart now</source>
             <translation>ఇప్పుడే పునఃప్రారంభించండి</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>అడగడానికి మీ ఖాతాకు పాస్‌వర్డ్ లేదు. ముందుగా ఖాతాలు &gt; సైన్-ఇన్ ఎంపికలులో ఒకటి జోడించండి.</translation>
         </message>
     </context>
     <context>
@@ -23243,6 +23327,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>ఆ వినియోగదారు పేరు తీసుకోబడింది.</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>మీ ఖాతాకు ఇప్పుడు పాస్‌వర్డ్ ఉంది. తదుపరిసారి సైన్ ఇన్ చేసేటప్పుడు దాన్ని ఉపయోగించండి.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>మీరు ఇప్పుడు పాస్‌వర్డ్ లేకుండా సైన్ ఇన్ చేస్తారు. ఎప్పుడైనా ఇక్కడ ఒకటి జోడించవచ్చు.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>మీరు ఇప్పుడు పాస్‌వర్డ్ లేకుండా సైన్ ఇన్ చేస్తారు. మీరు సేవ్ చేసిన పాస్‌వర్డ్‌లు ఇప్పటికీ పాతదానితోనే తెరుచుకుంటాయి, కాబట్టి యాప్‌లు దాన్ని అడగవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>మీరు సేవ్ చేసిన పాస్‌వర్డ్‌లు ఇప్పటికీ ఒక పాస్‌వర్డ్‌ను ఉపయోగిస్తున్నాయి. దాన్ని టైప్ చేస్తే, అవి పాస్‌వర్డ్ లేకుండా తెరుచుకుంటాయి.</translation>
         </message>
     </context>
     <context>

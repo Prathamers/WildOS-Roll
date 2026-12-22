@@ -192,6 +192,25 @@
         </message>
     </context>
     <context>
+        <name>NoPasswordDialog</name>
+        <message>
+            <source>Use a password</source>
+            <translation>Gumamit ng password</translation>
+        </message>
+        <message>
+            <source>Go without a password</source>
+            <translation>Magpatuloy nang walang password</translation>
+        </message>
+        <message>
+            <source>No password is very insecure</source>
+            <translation>Lubhang hindi ligtas ang walang password</translation>
+        </message>
+        <message>
+            <source>This is not recommended. Anyone who can touch this PC can open everything on it, and a bad app could take full control without asking.</source>
+            <translation>Hindi ito inirerekomenda. Mabubuksan ng sinumang nakakahawak sa PC na ito ang lahat ng nasa loob nito, at maaaring kunin ng masamang app ang buong kontrol nang hindi nagtatanong.</translation>
+        </message>
+    </context>
+    <context>
         <name>PrintDialog</name>
         <message>
             <source>Print</source>

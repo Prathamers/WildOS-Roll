@@ -467,6 +467,25 @@ void SetupService::removeEarlierAccount()
 QString SetupService::CreateAccount(const QString &realName, const QString &password, const QString &hostname, bool autoLogin, const QString &hint,
                                     const QString &picture)
 {
+    // Any length: the setup screen says when a password is weak and leaves
+    // the choice to the person.
+    if (password.isEmpty() || password.size() > 4096 || password.contains(QLatin1Char('\n')) || password.contains(QLatin1Char('\r'))) {
+        touch();
+        refuse(QStringLiteral("InvalidPassword"), QStringLiteral("The password can't be empty or contain a line break."));
+        return {};
+    }
+    return makeAccount(realName, password, hostname, autoLogin, hint, picture);
+}
+
+QString SetupService::CreateAccountWithoutPassword(const QString &realName, const QString &hostname, bool autoLogin, const QString &picture)
+{
+    return makeAccount(realName, QString(), hostname, autoLogin, QString(), picture);
+}
+
+// An empty password makes an account without one.
+QString SetupService::makeAccount(const QString &realName, const QString &password, const QString &hostname, bool autoLogin, const QString &hint,
+                                  const QString &picture)
+{
     touch();
     if (m_finishing || !QFile::exists(marker)) {
         refuse(QStringLiteral("Finished"), QStringLiteral("Setup has already finished."));
@@ -486,12 +505,6 @@ QString SetupService::CreateAccount(const QString &realName, const QString &pass
     static const QRegularExpression goodHost(QStringLiteral("^[A-Za-z0-9]([A-Za-z0-9-]{0,61}[A-Za-z0-9])?$"));
     if (!goodHost.match(hostname).hasMatch()) {
         refuse(QStringLiteral("InvalidHostname"), QStringLiteral("Use letters, numbers and hyphens only, up to 63, not starting or ending with a hyphen."));
-        return {};
-    }
-    // Any length: the setup screen says when a password is weak and leaves
-    // the choice to the person.
-    if (password.isEmpty() || password.size() > 4096 || password.contains(QLatin1Char('\n')) || password.contains(QLatin1Char('\r'))) {
-        refuse(QStringLiteral("InvalidPassword"), QStringLiteral("The password can't be empty or contain a line break."));
         return {};
     }
     if (hint.size() > 200 || hint.contains(QLatin1Char('\n')) || (!hint.isEmpty() && hint.contains(password))) {
@@ -532,10 +545,17 @@ QString SetupService::CreateAccount(const QString &realName, const QString &pass
         return {};
     }
 
-    const Result passworded = run(QStringLiteral("chpasswd"), {}, userName.toUtf8() + ':' + password.toUtf8() + '\n');
+    // useradd leaves the account locked until one of these.
+    const Result passworded = password.isEmpty()
+        ? run(QStringLiteral("passwd"), {QStringLiteral("--quiet"), QStringLiteral("--delete"), userName})
+        : run(QStringLiteral("chpasswd"), {}, userName.toUtf8() + ':' + password.toUtf8() + '\n');
     if (passworded.code != 0) {
-        qWarning("chpasswd failed: %s", qPrintable(passworded.error));
+        qWarning("setting the password failed: %s", qPrintable(passworded.error));
         removeEarlierAccount();
+        if (password.isEmpty()) {
+            refuse(QStringLiteral("Failed"), QStringLiteral("The account could not be created."));
+            return {};
+        }
         refuse(QStringLiteral("PasswordRefused"), QStringLiteral("That password was turned down. Try a longer one."));
         return {};
     }

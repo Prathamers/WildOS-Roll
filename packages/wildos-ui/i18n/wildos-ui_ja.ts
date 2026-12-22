@@ -192,6 +192,25 @@
         </message>
     </context>
     <context>
+        <name>NoPasswordDialog</name>
+        <message>
+            <source>Use a password</source>
+            <translation>パスワードを使用する</translation>
+        </message>
+        <message>
+            <source>Go without a password</source>
+            <translation>パスワードなしで進む</translation>
+        </message>
+        <message>
+            <source>No password is very insecure</source>
+            <translation>パスワードなしは非常に危険です</translation>
+        </message>
+        <message>
+            <source>This is not recommended. Anyone who can touch this PC can open everything on it, and a bad app could take full control without asking.</source>
+            <translation>お勧めしません。この PC に触れる人は誰でも、中のものをすべて開くことができます。また、悪意のあるアプリが確認なしに完全に制御する可能性があります。</translation>
+        </message>
+    </context>
+    <context>
         <name>PrintDialog</name>
         <message>
             <source>Print</source>

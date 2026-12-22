@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>Nustatymai</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>Jūsų paskyra neturi slaptažodžio, bet įrašyti slaptažodžiai jį vis dar naudoja, todėl programos gali jo prašyti. Įveskite jį vieną kartą ir jie atsidarys patys.</translation>
+        </message>
     </context>
 </TS>

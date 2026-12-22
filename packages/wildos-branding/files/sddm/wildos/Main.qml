@@ -34,8 +34,8 @@ Item {
     // What PAM said when it blocked the sign-in, as a plain sentence.
     property string blockedMessage: ""
     // The chosen account takes its PIN here (Settings > Accounts > Sign-in
-    // options).
-    readonly property bool pinNow: UI.System.pinSignIn !== undefined
+    // options). One without a password isn't asked for anything.
+    readonly property bool pinNow: (!hasUserList || currentNeedsPassword) && UI.System.pinSignIn !== undefined
         && UI.System.pinSignIn(hasUserList ? currentUserName : usernamePill.text.trim())
     // As on Windows, an account with a PIN is asked for the PIN alone, and
     // Sign-in options switches to the password.
@@ -88,7 +88,7 @@ Item {
         blocked = false;
         blockedMessage = "";
         busy = true;
-        triedFingerprint = fingerprintNow && passwordPill.text.length === 0;
+        triedFingerprint = fingerprintNow && passwordPill.visible && passwordPill.text.length === 0;
         sddm.login(user, passwordPill.text, sessionIndex);
     }
 
@@ -110,6 +110,10 @@ Item {
                 : root.triedFingerprint ? Messages.fingerprintFailed() : root.pinMode ? Messages.wrongPin() : Messages.wrongPassword();
             root.passwordHint = root.blocked || root.triedFingerprint || root.pinMode ? "" : UI.System.passwordHint(root.hasUserList ? root.currentUserName : usernamePill.text.trim());
             root.infoMessage = "";
+            // Turned down without a password: it has one after all (added or
+            // locked since the screen came up), so there is a box to type in.
+            if (!root.blocked)
+                root.currentNeedsPassword = true;
             passwordPill.text = "";
             passwordPill.shake();
             root.focusPassword();
@@ -176,7 +180,10 @@ Item {
                 root.currentUserName = name;
                 root.currentRealName = realName.length > 0 ? realName : name;
                 root.currentIcon = icon;
-                root.currentNeedsPassword = needsPassword;
+                // SDDM only knows the guest's kind of account, whose passwd
+                // entry is empty. A person's own account without a password
+                // (Settings, first boot setup) shows in the shadow file.
+                root.currentNeedsPassword = needsPassword && !(UI.System.withoutPassword !== undefined && UI.System.withoutPassword(name));
                 root.currentIsGuest = guest;
             }
         }

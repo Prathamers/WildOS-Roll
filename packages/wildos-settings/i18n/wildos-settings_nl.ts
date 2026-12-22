@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>Wat elk niveau betekent</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>Je account heeft geen wachtwoord, dus dit beschermt alleen de accounts van anderen.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12534,6 +12538,18 @@
             <source>Delete account and data</source>
             <translation>Account en gegevens verwijderen</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>Zonder wachtwoord maken</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>Zonder wachtwoord maken</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Automatisch aanmelden is veiliger. Met een wachtwoord kan de ander dit zelf aanzetten via Instellingen &gt; Accounts &gt; Aanmeldopties.</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18282,6 +18298,10 @@
             <source>Show the screen saver</source>
             <translation>De schermbeveiliging tonen</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Je account heeft geen wachtwoord, dus iedereen kan het scherm ontgrendelen.</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19842,6 +19862,66 @@
             <source>Remove %1</source>
             <translation>%1 verwijderen</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>Hiervoor is een accountwachtwoord nodig. Voeg er eerst een toe.</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>Wachtwoord toegevoegd</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>Wachtwoord verwijderd</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>Het wachtwoord is niet verwijderd</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>Je account heeft geen wachtwoord. Iedereen die bij deze pc kan, kan alles erop openen.</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>Je wachtwoord verwijderen</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>Een wachtwoord toevoegen</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Je account heeft geen wachtwoord, dus iedereen kan het scherm ontgrendelen.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>Je account heeft geen wachtwoord, maar je opgeslagen wachtwoorden gebruiken er nog een. Typ het, dan gaan ze voortaan vanzelf open.</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>Iedereen die deze computer aanzet, kan bij je bestanden en je opgeslagen wachtwoorden. Je account heeft geen wachtwoord, dus je hoeft niets te typen.</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>Typ eerst je huidige wachtwoord.</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>Mijn wachtwoord houden</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>Mijn wachtwoord verwijderen</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>Automatisch aanmelden, verderop op deze pagina, is veiliger. De pc gaat bij het opstarten vanzelf open en je account houdt zijn wachtwoord.</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>Typ het nieuwe wachtwoord twee keer. Je meldt je er voortaan mee aan, en beheerdersvragen vragen erom.</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20422,6 +20502,10 @@
         <message>
             <source>Restart now</source>
             <translation>Nu opnieuw opstarten</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>Je account heeft geen wachtwoord om naar te vragen. Voeg er eerst een toe via Accounts &gt; Aanmeldopties.</translation>
         </message>
     </context>
     <context>
@@ -23243,6 +23327,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>Die gebruikersnaam is al in gebruik.</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>Je account heeft nu een wachtwoord. Gebruik het de volgende keer dat je je aanmeldt.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>Je meldt je nu aan zonder wachtwoord. Je kunt er hier altijd een toevoegen.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>Je meldt je nu aan zonder wachtwoord. Je opgeslagen wachtwoorden gaan nog open met het oude, dus apps kunnen erom vragen.</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>Je opgeslagen wachtwoorden gebruiken nog een wachtwoord. Typ het, dan gaan ze voortaan zonder open.</translation>
         </message>
     </context>
     <context>

@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>প্রতিটি স্তরের মানে</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>আপনার অ্যাকাউন্টে পাসওয়ার্ড নেই, তাই এটি শুধু অন্যদের অ্যাকাউন্ট সুরক্ষিত রাখে।</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12534,6 +12538,18 @@
             <source>Delete account and data</source>
             <translation>অ্যাকাউন্ট ও ডেটা মুছুন</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>পাসওয়ার্ড ছাড়া এটি তৈরি করুন</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>পাসওয়ার্ড ছাড়া তৈরি করুন</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>স্বয়ংক্রিয় সাইন ইন বেশি নিরাপদ। পাসওয়ার্ড থাকলে তারা নিজেরাই সেটিংস &gt; অ্যাকাউন্ট &gt; সাইন ইন বিকল্প থেকে এটি চালু করতে পারবে।</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18282,6 +18298,10 @@
             <source>Show the screen saver</source>
             <translation>স্ক্রিন সেভার দেখান</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>আপনার অ্যাকাউন্টে পাসওয়ার্ড নেই, তাই যে কেউ স্ক্রিন আনলক করতে পারে।</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19842,6 +19862,66 @@
             <source>Remove %1</source>
             <translation>%1 সরান</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>অ্যাকাউন্টের পাসওয়ার্ড দরকার। আগে একটি যোগ করুন।</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>পাসওয়ার্ড যোগ হয়েছে</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>পাসওয়ার্ড সরানো হয়েছে</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>পাসওয়ার্ড সরানো হয়নি</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>আপনার অ্যাকাউন্টে পাসওয়ার্ড নেই। এই পিসি যে কেউ হাতে পেলে এর সবকিছু খুলতে পারবে।</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>আপনার পাসওয়ার্ড সরান</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>পাসওয়ার্ড যোগ করুন</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>আপনার অ্যাকাউন্টে পাসওয়ার্ড নেই, তাই যে কেউ স্ক্রিন আনলক করতে পারে।</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>আপনার অ্যাকাউন্টে পাসওয়ার্ড নেই, কিন্তু আপনার সংরক্ষিত পাসওয়ার্ডগুলো এখনও একটি পাসওয়ার্ড ব্যবহার করে। সেটি লিখুন, এখন থেকে সেগুলো নিজে থেকেই খুলবে।</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>যে কেউ এই কম্পিউটার চালু করলে আপনার ফাইল ও সংরক্ষিত পাসওয়ার্ড দেখতে পারবে। আপনার অ্যাকাউন্টে পাসওয়ার্ড নেই, তাই কিছু লেখার নেই।</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>আগে আপনার বর্তমান পাসওয়ার্ড লিখুন।</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>আমার পাসওয়ার্ড রাখুন</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>আমার পাসওয়ার্ড সরান</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>এই পৃষ্ঠার নিচের দিকের স্বয়ংক্রিয় সাইন ইন বেশি নিরাপদ। চালু হলে পিসি নিজে থেকেই খোলে, আর আপনার অ্যাকাউন্টের পাসওয়ার্ড থেকে যায়।</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>নতুন পাসওয়ার্ডটি দুবার লিখুন। এখন থেকে আপনি এটি দিয়ে সাইন ইন করবেন, আর অ্যাডমিন অনুরোধও এটি চাইবে।</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20422,6 +20502,10 @@
         <message>
             <source>Restart now</source>
             <translation>এখনই রিস্টার্ট করুন</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>আপনার অ্যাকাউন্টে চাওয়ার মতো কোনো পাসওয়ার্ড নেই। আগে অ্যাকাউন্ট &gt; সাইন ইন বিকল্প থেকে একটি যোগ করুন।</translation>
         </message>
     </context>
     <context>
@@ -23243,6 +23327,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>ওই ব্যবহারকারীর নাম নেওয়া হয়ে গেছে।</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>আপনার অ্যাকাউন্টে এখন পাসওয়ার্ড আছে। পরের বার সাইন ইন করার সময় এটি ব্যবহার করুন।</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>আপনি এখন পাসওয়ার্ড ছাড়াই সাইন ইন করেন। যেকোনো সময় এখানে একটি যোগ করতে পারেন।</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>আপনি এখন পাসওয়ার্ড ছাড়াই সাইন ইন করেন। আপনার সংরক্ষিত পাসওয়ার্ডগুলো এখনও পুরোনোটি দিয়ে খোলে, তাই অ্যাপ সেটি চাইতে পারে।</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>আপনার সংরক্ষিত পাসওয়ার্ডগুলো এখনও একটি পাসওয়ার্ড ব্যবহার করে। সেটি লিখুন, তারপর সেগুলো পাসওয়ার্ড ছাড়াই খুলবে।</translation>
         </message>
     </context>
     <context>

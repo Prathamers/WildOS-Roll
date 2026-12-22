@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>Що означає кожен рівень</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>Ваш обліковий запис не має пароля, тому це захищає лише облікові записи інших людей.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12542,6 +12546,18 @@
             <source>Delete account and data</source>
             <translation>Видалити обліковий запис і дані</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>Створити його без пароля</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>Створити без пароля</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Автоматичний вхід безпечніший. З паролем користувач може сам увімкнути його в розділі Параметри &gt; Облікові записи &gt; Параметри входу.</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18297,6 +18313,10 @@
             <source>Show the screen saver</source>
             <translation>Показувати заставку</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Ваш обліковий запис не має пароля, тому будь-хто може розблокувати екран.</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19857,6 +19877,66 @@
             <source>Remove %1</source>
             <translation>Вилучити %1</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>Потрібен пароль облікового запису. Спочатку додайте його.</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>Пароль додано</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>Пароль видалено</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>Пароль не видалено</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>Ваш обліковий запис не має пароля. Будь-хто, хто має доступ до цього комп'ютера, може відкрити все, що на ньому є.</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>Видалення пароля</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>Додавання пароля</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Ваш обліковий запис не має пароля, тому будь-хто може розблокувати екран.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>Ваш обліковий запис не має пароля, але збережені паролі досі його використовують. Введіть його, і відтепер вони відкриватимуться самі.</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>Будь-хто, хто ввімкне цей комп'ютер, матиме доступ до ваших файлів і збережених паролів. Ваш обліковий запис не має пароля, тому вводити нічого не потрібно.</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>Спочатку введіть поточний пароль.</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>Залишити мій пароль</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>Видалити мій пароль</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>Автоматичний вхід нижче на цій сторінці безпечніший. Комп'ютер відкривається сам під час запуску, а ваш обліковий запис зберігає пароль.</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>Введіть новий пароль двічі. Відтепер ви входитимете з ним, і його вимагатимуть запити адміністратора.</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20437,6 +20517,10 @@
         <message>
             <source>Restart now</source>
             <translation>Перезавантажити зараз</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>Ваш обліковий запис не має пароля, який можна запитати. Спочатку додайте його в розділі Облікові записи &gt; Параметри входу.</translation>
         </message>
     </context>
     <context>
@@ -23259,6 +23343,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>Це ім'я користувача вже зайняте.</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>Тепер ваш обліковий запис має пароль. Використайте його під час наступного входу.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>Тепер ви входите без пароля. Ви можете додати його тут будь-коли.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>Тепер ви входите без пароля. Збережені паролі досі відкриваються старим, тому програми можуть його запитувати.</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>Збережені паролі досі використовують пароль. Введіть його, і вони відкриватимуться без нього.</translation>
         </message>
     </context>
     <context>

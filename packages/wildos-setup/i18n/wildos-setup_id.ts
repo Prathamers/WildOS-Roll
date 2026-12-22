@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>Pengaturan</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>Akun Anda tidak memiliki kata sandi, tetapi kata sandi tersimpan Anda masih menggunakannya, jadi aplikasi mungkin memintanya. Ketik sekali dan semuanya akan terbuka sendiri.</translation>
+        </message>
     </context>
 </TS>

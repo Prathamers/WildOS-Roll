@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>Mga Setting</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>Walang password ang account mo, pero gumagamit pa rin nito ang mga naka-save na password mo, kaya maaaring hingin ito ng mga app. I-type ito nang isang beses at kusa na silang magbubukas.</translation>
+        </message>
     </context>
 </TS>

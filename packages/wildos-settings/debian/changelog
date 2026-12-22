@@ -1,3 +1,13 @@
+wildos-settings (0.1.303) trixie; urgency=medium
+
+  * Sign-in options can remove your password and add one again, and a
+    new account can be made without one. Each warns first that this is
+    very insecure.
+  * PIN, fingerprint, security key, automatic sign-in and Advanced
+    protection say what they do when the account has no password.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 15:00:00 +0000
+
 wildos-settings (0.1.302) trixie; urgency=medium
 
   * Windows apps: each app has a page saying what it can reach, with a

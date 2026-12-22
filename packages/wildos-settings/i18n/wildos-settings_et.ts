@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>Mida iga tase tähendab</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>Teie kontol pole parooli, seega kaitseb see ainult teiste inimeste kontosid.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12534,6 +12538,18 @@
             <source>Delete account and data</source>
             <translation>Kustuta konto ja andmed</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>Loo see ilma paroolita</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>Loo ilma paroolita</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Automaatne sisselogimine on turvalisem. Parooliga konto kasutaja saab selle ise sisse lülitada jaotises Sätted &gt; Kontod &gt; Sisselogimisvalikud.</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18282,6 +18298,10 @@
             <source>Show the screen saver</source>
             <translation>Kuva ekraanisäästja</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Teie kontol pole parooli, seega võib igaüks ekraani avada.</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19842,6 +19862,66 @@
             <source>Remove %1</source>
             <translation>Eemalda %1</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>Vajab konto parooli. Lisage see enne.</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>Parool lisatud</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>Parool eemaldatud</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>Parooli ei eemaldatud</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>Teie kontol pole parooli. Igaüks, kes sellele arvutile ligi pääseb, saab avada kõik, mis selles on.</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>Eemalda oma parool</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>Lisa parool</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Teie kontol pole parooli, seega võib igaüks ekraani avada.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>Teie kontol pole parooli, kuid salvestatud paroolid kasutavad seda endiselt. Sisestage see ja edaspidi avanevad need ise.</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>Igaüks, kes selle arvuti sisse lülitab, pääseb ligi teie failidele ja salvestatud paroolidele. Teie kontol pole parooli, seega pole midagi sisestada.</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>Sisestage enne oma praegune parool.</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>Jäta minu parool alles</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>Eemalda minu parool</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>Allpool sellel lehel olev automaatne sisselogimine on turvalisem. Arvuti avaneb käivitamisel ise ja teie konto parool jääb alles.</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>Sisestage uus parool kaks korda. Edaspidi logite sellega sisse ja seda küsivad ka administraatori päringud.</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20422,6 +20502,10 @@
         <message>
             <source>Restart now</source>
             <translation>Taaskäivita kohe</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>Teie kontol pole parooli, mida küsida. Lisage see enne jaotises Kontod &gt; Sisselogimisvalikud.</translation>
         </message>
     </context>
     <context>
@@ -23243,6 +23327,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>See kasutajanimi on võetud.</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>Teie kontol on nüüd parool. Kasutage seda järgmisel sisselogimisel.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>Logite nüüd sisse ilma paroolita. Saate parooli siin igal ajal lisada.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>Logite nüüd sisse ilma paroolita. Salvestatud paroolid avanevad endiselt vana parooliga, nii et rakendused võivad seda küsida.</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>Salvestatud paroolid kasutavad endiselt parooli. Sisestage see ja edaspidi avanevad need ilma selleta.</translation>
         </message>
     </context>
     <context>

@@ -192,6 +192,25 @@
         </message>
     </context>
     <context>
+        <name>NoPasswordDialog</name>
+        <message>
+            <source>Use a password</source>
+            <translation>استخدام كلمة مرور</translation>
+        </message>
+        <message>
+            <source>Go without a password</source>
+            <translation>المتابعة دون كلمة مرور</translation>
+        </message>
+        <message>
+            <source>No password is very insecure</source>
+            <translation>عدم وجود كلمة مرور غير آمن إطلاقًا</translation>
+        </message>
+        <message>
+            <source>This is not recommended. Anyone who can touch this PC can open everything on it, and a bad app could take full control without asking.</source>
+            <translation>لا يوصى بذلك. يمكن لأي شخص يصل إلى هذا الكمبيوتر فتح كل ما عليه، وقد يستولي تطبيق ضار على التحكم الكامل دون أن يسأل.</translation>
+        </message>
+    </context>
+    <context>
         <name>PrintDialog</name>
         <message>
             <source>Print</source>

@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>Instellingen</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>Je account heeft geen wachtwoord, maar je opgeslagen wachtwoorden gebruiken er nog een, dus apps kunnen erom vragen. Typ het één keer, dan gaan ze vanzelf open.</translation>
+        </message>
     </context>
 </TS>

@@ -387,7 +387,8 @@ PageScroll {
                     id: fingerprintRow
                     glyph: "fingerprint"
                     title: qsTr("Fingerprint and PIN need your password sometimes")
-                    description: qsTr("The fingerprint needs the password after a restart and again after this long. The sign-in screen also asks for the password instead of the PIN; the lock screen still takes it.")
+                    description: Users.me.noPassword === true ? qsTr("Your account has no password, so this only protects other people's accounts.")
+                        : qsTr("The fingerprint needs the password after a restart and again after this long. The sign-in screen also asks for the password instead of the PIN; the lock screen still takes it.")
                     on: page.values.fingerprint_hours > 0
                     onSwitched: on => Advanced.set("fingerprint_hours", on ? fingerprintBox.currentValue : 0)
 

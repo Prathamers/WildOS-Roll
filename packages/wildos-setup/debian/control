@@ -17,7 +17,7 @@ Architecture: any
 Depends:
  ${shlibs:Depends},
  ${misc:Depends},
- wildos-welcome,
+ wildos-welcome (>= 0.1.15),
  kwin-wayland,
  sddm,
  dbus-daemon | dbus,

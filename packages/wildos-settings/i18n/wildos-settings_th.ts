@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>ความหมายของแต่ละระดับ</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>บัญชีของคุณไม่มีรหัสผ่าน ตัวเลือกนี้จึงปกป้องเฉพาะบัญชีของผู้อื่น</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12526,6 +12530,18 @@
             <source>Delete account and data</source>
             <translation>ลบบัญชีและข้อมูล</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>สร้างโดยไม่มีรหัสผ่าน</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>สร้างโดยไม่มีรหัสผ่าน</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>การลงชื่อเข้าใช้อัตโนมัติปลอดภัยกว่า เมื่อมีรหัสผ่าน ผู้ใช้จะเปิดใช้เองได้ใน การตั้งค่า &gt; บัญชี &gt; ตัวเลือกการลงชื่อเข้าใช้</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18267,6 +18283,10 @@
             <source>Show the screen saver</source>
             <translation>แสดงโปรแกรมรักษาหน้าจอ</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>บัญชีของคุณไม่มีรหัสผ่าน ใครๆ จึงปลดล็อกหน้าจอได้</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19827,6 +19847,66 @@
             <source>Remove %1</source>
             <translation>เอา %1 ออก</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>ต้องมีรหัสผ่านบัญชี โปรดเพิ่มก่อน</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>เพิ่มรหัสผ่านแล้ว</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>เอารหัสผ่านออกแล้ว</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>ไม่ได้เอารหัสผ่านออก</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>บัญชีของคุณไม่มีรหัสผ่าน ใครก็ตามที่เข้าถึงพีซีเครื่องนี้ได้จะเปิดทุกอย่างในเครื่องได้</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>เอารหัสผ่านของคุณออก</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>เพิ่มรหัสผ่าน</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>บัญชีของคุณไม่มีรหัสผ่าน ใครๆ จึงปลดล็อกหน้าจอได้</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>บัญชีของคุณไม่มีรหัสผ่าน แต่รหัสผ่านที่บันทึกไว้ยังใช้รหัสผ่านอยู่ พิมพ์รหัสผ่านนั้น แล้วต่อจากนี้จะเปิดเอง</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>ใครก็ตามที่เปิดคอมพิวเตอร์เครื่องนี้จะเข้าถึงไฟล์และรหัสผ่านที่บันทึกไว้ของคุณได้ บัญชีของคุณไม่มีรหัสผ่าน จึงไม่ต้องพิมพ์อะไร</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>พิมพ์รหัสผ่านปัจจุบันของคุณก่อน</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>เก็บรหัสผ่านของฉันไว้</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>เอารหัสผ่านของฉันออก</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>การลงชื่อเข้าใช้อัตโนมัติที่ด้านล่างของหน้านี้ปลอดภัยกว่า พีซีจะเปิดเองเมื่อเริ่มทำงาน และบัญชีของคุณยังมีรหัสผ่านอยู่</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>พิมพ์รหัสผ่านใหม่สองครั้ง ต่อจากนี้คุณจะลงชื่อเข้าใช้ด้วยรหัสผ่านนี้ และพร้อมท์ผู้ดูแลระบบจะถามหา</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20407,6 +20487,10 @@
         <message>
             <source>Restart now</source>
             <translation>รีสตาร์ตเดี๋ยวนี้</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>บัญชีของคุณไม่มีรหัสผ่านให้ถาม โปรดเพิ่มใน บัญชี &gt; ตัวเลือกการลงชื่อเข้าใช้ ก่อน</translation>
         </message>
     </context>
     <context>
@@ -23227,6 +23311,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>ชื่อผู้ใช้นี้มีผู้ใช้แล้ว</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>บัญชีของคุณมีรหัสผ่านแล้ว ใช้รหัสผ่านนี้เมื่อลงชื่อเข้าใช้ครั้งถัดไป</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>ตอนนี้คุณลงชื่อเข้าใช้โดยไม่มีรหัสผ่าน คุณเพิ่มรหัสผ่านที่นี่ได้ทุกเมื่อ</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>ตอนนี้คุณลงชื่อเข้าใช้โดยไม่มีรหัสผ่าน รหัสผ่านที่บันทึกไว้ยังเปิดด้วยรหัสผ่านเดิม แอปจึงอาจถามหา</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>รหัสผ่านที่บันทึกไว้ยังใช้รหัสผ่านอยู่ พิมพ์รหัสผ่านนั้น แล้วจะเปิดได้โดยไม่ต้องใช้รหัสผ่าน</translation>
         </message>
     </context>
     <context>

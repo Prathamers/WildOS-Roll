@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>Подешавања</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>Ваш налог нема лозинку, али је сачуване лозинке и даље користе, па апликације могу да је траже. Унесите је једном и отвараће се саме.</translation>
+        </message>
     </context>
 </TS>

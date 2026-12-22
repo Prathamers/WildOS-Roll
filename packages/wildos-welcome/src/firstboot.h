@@ -1,5 +1,6 @@
 #pragma once
 
+#include <QDBusMessage>
 #include <QObject>
 #include <QQmlEngine>
 #include <QTimer>
@@ -84,6 +85,8 @@ public:
     Q_INVOKABLE bool validComputerName(const QString &name) const;
     Q_INVOKABLE void createAccount(const QString &realName, const QString &computerName, const QString &password, bool autoLogin, const QString &hint,
                                    const QString &picture);
+    /* An account that has no password, after the warning. */
+    Q_INVOKABLE void createAccountWithoutPassword(const QString &realName, const QString &computerName, bool autoLogin, const QString &picture);
     /* Hands steps 4 to 7 (plan) to the new account and signs in to it: the
      * session ends there. */
     Q_INVOKABLE void finish(const QVariantMap &plan);
@@ -100,6 +103,7 @@ Q_SIGNALS:
     void accountCreated();
 
 private:
+    void makeAccount(const QDBusMessage &call, const QString &realName);
     void readLocales();
     void readZones();
     void pickDefaults();

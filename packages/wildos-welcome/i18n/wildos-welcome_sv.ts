@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>Fortsätt</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>Fortsätt utan lösenord</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>Det är säkrare att logga in med ditt disklösenord. Du skriver fortfarande bara ett lösenord vid start, och ditt konto behåller ett.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Automatisk inloggning är säkrare. Ange ett lösenord här och aktivera den sedan i Inställningar &gt; Konton &gt; Inloggningsalternativ.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

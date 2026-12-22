@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>设置</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>你的账户没有密码，但已保存的密码仍在使用一个密码，因此应用可能会要求输入。输入一次后，它们就会自动打开。</translation>
+        </message>
     </context>
 </TS>

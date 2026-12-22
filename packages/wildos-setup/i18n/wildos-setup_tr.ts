@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>Ayarlar</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>Hesabınızın parolası yok, ancak kayıtlı parolalarınız hâlâ bir parola kullanıyor; bu yüzden uygulamalar bunu isteyebilir. Bir kez yazın, sonra kendiliğinden açılırlar.</translation>
+        </message>
     </context>
 </TS>

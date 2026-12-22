@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>தொடர்</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>கடவுச்சொல் இல்லாமல் தொடர்</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>உள்நுழைய வட்டு கடவுச்சொல்லைப் பயன்படுத்துவது பாதுகாப்பானது. தொடங்கும்போது இப்போதும் ஒரே ஒரு கடவுச்சொல்லைத்தான் உள்ளிடுவீர்கள், உங்கள் கணக்கின் கடவுச்சொல்லும் இருக்கும்.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>தானியங்கு உள்நுழைவு பாதுகாப்பானது. இங்கே கடவுச்சொல்லை அமைத்து, பிறகு அமைப்புகள் &gt; கணக்குகள் &gt; உள்நுழைவு விருப்பங்கள் இல் அதை இயக்கவும்.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

@@ -192,6 +192,25 @@
         </message>
     </context>
     <context>
+        <name>NoPasswordDialog</name>
+        <message>
+            <source>Use a password</source>
+            <translation>Použít heslo</translation>
+        </message>
+        <message>
+            <source>Go without a password</source>
+            <translation>Pokračovat bez hesla</translation>
+        </message>
+        <message>
+            <source>No password is very insecure</source>
+            <translation>Účet bez hesla je velmi nezabezpečený</translation>
+        </message>
+        <message>
+            <source>This is not recommended. Anyone who can touch this PC can open everything on it, and a bad app could take full control without asking.</source>
+            <translation>Nedoporučuje se to. Kdokoli s přístupem k tomuto počítači může otevřít vše, co v něm je, a škodlivá aplikace může bez ptaní převzít plnou kontrolu.</translation>
+        </message>
+    </context>
+    <context>
         <name>PrintDialog</name>
         <message>
             <source>Print</source>

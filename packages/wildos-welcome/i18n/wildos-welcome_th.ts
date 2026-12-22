@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>ดำเนินการต่อ</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>ดำเนินการต่อโดยไม่มีรหัสผ่าน</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>การใช้รหัสผ่านดิสก์เพื่อลงชื่อเข้าใช้ปลอดภัยกว่า คุณยังคงพิมพ์รหัสผ่านเพียงครั้งเดียวเมื่อเริ่มเครื่อง และบัญชีของคุณยังมีรหัสผ่านอยู่</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>การลงชื่อเข้าใช้อัตโนมัติปลอดภัยกว่า ตั้งรหัสผ่านที่นี่ แล้วเปิดใช้ใน การตั้งค่า &gt; บัญชี &gt; ตัวเลือกการลงชื่อเข้าใช้</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

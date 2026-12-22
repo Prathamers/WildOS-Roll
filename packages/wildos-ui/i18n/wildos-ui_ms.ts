@@ -192,6 +192,25 @@
         </message>
     </context>
     <context>
+        <name>NoPasswordDialog</name>
+        <message>
+            <source>Use a password</source>
+            <translation>Gunakan kata laluan</translation>
+        </message>
+        <message>
+            <source>Go without a password</source>
+            <translation>Teruskan tanpa kata laluan</translation>
+        </message>
+        <message>
+            <source>No password is very insecure</source>
+            <translation>Tiada kata laluan sangat tidak selamat</translation>
+        </message>
+        <message>
+            <source>This is not recommended. Anyone who can touch this PC can open everything on it, and a bad app could take full control without asking.</source>
+            <translation>Ini tidak disyorkan. Sesiapa yang boleh menyentuh PC ini boleh membuka semua yang ada padanya, dan apl berniat jahat boleh mengambil kawalan penuh tanpa bertanya.</translation>
+        </message>
+    </context>
+    <context>
         <name>PrintDialog</name>
         <message>
             <source>Print</source>

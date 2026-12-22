@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>Jätka</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>Jätka ilma paroolita</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>Kettaparooliga sisselogimine on turvalisem. Käivitamisel sisestate endiselt ainult ühe parooli ja teie kontole jääb parool alles.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Automaatne sisselogimine on turvalisem. Määrake siin parool ja lülitage see siis sisse jaotises Sätted &gt; Kontod &gt; Sisselogimisvalikud.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

@@ -192,6 +192,25 @@
         </message>
     </context>
     <context>
+        <name>NoPasswordDialog</name>
+        <message>
+            <source>Use a password</source>
+            <translation>Kasuta parooli</translation>
+        </message>
+        <message>
+            <source>Go without a password</source>
+            <translation>Jätka ilma paroolita</translation>
+        </message>
+        <message>
+            <source>No password is very insecure</source>
+            <translation>Paroolita konto on väga ebaturvaline</translation>
+        </message>
+        <message>
+            <source>This is not recommended. Anyone who can touch this PC can open everything on it, and a bad app could take full control without asking.</source>
+            <translation>See pole soovitatav. Igaüks, kes sellele arvutile ligi pääseb, saab avada kõik, mis selles on, ja pahatahtlik rakendus võib küsimata täieliku kontrolli üle võtta.</translation>
+        </message>
+    </context>
+    <context>
         <name>PrintDialog</name>
         <message>
             <source>Print</source>

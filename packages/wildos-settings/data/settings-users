@@ -5,10 +5,15 @@
 # ends with one plain sentence on stderr, which Settings shows as it is.
 #
 #   add NAME admin|standard "FULL NAME"   password on stdin
+#   add NAME admin|standard "FULL NAME" without-password
+#                                         no password at all, which the
+#                                         person asked for by name; an empty
+#                                         password on stdin is a mistake
 #   remove NAME
 #   admin NAME on|off
 #   autologin NAME                        only for the person asking; their
-#                                         own password on stdin
+#                                         own password on stdin, unless
+#                                         the account has none
 #   autologin off
 
 set -eu
@@ -50,6 +55,13 @@ existing() {
     echo "${out#,}"
 }
 
+# True only for an account that has no password. A locked one ("!" or "*" in
+# the shadow file) is not that.
+without_password() {
+    entry=$(getent shadow "$1") || return 1
+    [ -z "$(echo "$entry" | cut -d: -f2)" ]
+}
+
 admins() {
     getent group sudo | cut -d: -f4 | tr ',' '\n' | grep -c . || true
 }
@@ -68,8 +80,15 @@ case "${1:-}" in
         if getent passwd "$name" >/dev/null || getent group "$name" >/dev/null; then
             fail "That user name is taken." 3
         fi
-        IFS= read -r password || true
-        [ "${#password}" -ge 8 ] || fail "The password must be at least 8 characters." 2
+        password=
+        case "${5:-}" in
+            without-password) ;;
+            "")
+                IFS= read -r password || true
+                [ "${#password}" -ge 8 ] || fail "The password must be at least 8 characters." 2
+                ;;
+            *) fail "usage: settings-users add NAME admin|standard FULL-NAME [without-password]" 2 ;;
+        esac
         groups=$(existing "$BASE_GROUPS")
         if [ "$kind" = admin ]; then
             groups="$groups,$(existing "$ADMIN_GROUPS")"
@@ -77,7 +96,13 @@ case "${1:-}" in
         getent group console >/dev/null || fail "Wild OS is missing the console group, so a new account could not sign in." 5
         useradd --create-home --shell /bin/bash --comment "$full" --groups "${groups%,}" "$name" ||
             fail "The account could not be created."
-        if ! printf '%s:%s\n' "$name" "$password" | chpasswd; then
+        # useradd leaves the account locked until one of these.
+        if [ "${5:-}" = without-password ]; then
+            if ! passwd --quiet --delete "$name"; then
+                userdel --remove "$name" 2>/dev/null || true
+                fail "The account could not be created."
+            fi
+        elif ! printf '%s:%s\n' "$name" "$password" | chpasswd; then
             userdel --remove "$name" 2>/dev/null || true
             fail "The password was turned down, so the account was not created."
         fi
@@ -144,8 +169,10 @@ case "${1:-}" in
             # Checks the password with PAM and keeps the wallet key made from
             # it before anything changes. It reads the password itself, so
             # the password never passes through this script, and its own
-            # sentence on failure is the one Settings shows.
-            if [ -x "$KEYS" ] && ! "$KEYS" store "$target"; then
+            # sentence on failure is the one Settings shows. An account
+            # without a password has none to check, and its wallet opens
+            # without a key.
+            if [ -x "$KEYS" ] && ! without_password "$target" && ! "$KEYS" store "$target"; then
                 exit 4
             fi
             install -d -m 755 /etc/sddm.conf.d

@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>Nastavi</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>Nastavi bez zaporke</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>Sigurnije je prijavljivati se zaporkom diska. Pri pokretanju i dalje upisujete samo jednu zaporku, a vaš račun zadržava svoju.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Automatska prijava je sigurnija. Ovdje postavite zaporku, a zatim je uključite u odjeljku Postavke &gt; Računi &gt; Mogućnosti prijave.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

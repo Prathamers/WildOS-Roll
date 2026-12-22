@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>पुढे जा</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>पासवर्डशिवाय सुरू ठेवा</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>साइन इन करण्यासाठी डिस्क पासवर्ड वापरणे अधिक सुरक्षित आहे. सुरू होताना तुम्हाला अजूनही एकच पासवर्ड टाइप करावा लागतो आणि तुमच्या खात्याचा पासवर्ड कायम राहतो.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>आपोआप साइन इन अधिक सुरक्षित आहे. येथे पासवर्ड ठेवा, नंतर ते सेटिंग्ज &gt; खाती &gt; साइन इन पर्याय मध्ये चालू करा.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

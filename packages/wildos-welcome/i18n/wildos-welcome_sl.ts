@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>Nadaljuj</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>Nadaljuj brez gesla</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>Prijava z geslom diska je varnejša. Ob zagonu še vedno vnesete le eno geslo, vaš račun pa geslo obdrži.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Samodejna prijava je varnejša. Tukaj nastavite geslo, nato pa jo vklopite v razdelku Nastavitve &gt; Računi &gt; Možnosti prijave.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

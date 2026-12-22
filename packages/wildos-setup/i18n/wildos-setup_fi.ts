@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>Asetukset</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>Tililläsi ei ole salasanaa, mutta tallennetut salasanasi käyttävät vielä sellaista, joten sovellukset voivat pyytää sitä. Kirjoita se kerran, niin ne avautuvat itsestään.</translation>
+        </message>
     </context>
 </TS>

@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>Maksud setiap tahap</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>Akaun anda tiada kata laluan, jadi ini hanya melindungi akaun orang lain.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12526,6 +12530,18 @@
             <source>Delete account and data</source>
             <translation>Padam akaun dan data</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>Cipta tanpa kata laluan</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>Cipta tanpa kata laluan</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Daftar masuk automatik lebih selamat. Dengan kata laluan, pengguna itu boleh menghidupkannya sendiri di Tetapan &gt; Akaun &gt; Pilihan daftar masuk.</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18267,6 +18283,10 @@
             <source>Show the screen saver</source>
             <translation>Tunjukkan penyelamat skrin</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Akaun anda tiada kata laluan, jadi sesiapa sahaja boleh membuka kunci skrin.</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19827,6 +19847,66 @@
             <source>Remove %1</source>
             <translation>Alih keluar %1</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>Memerlukan kata laluan akaun. Tambahkannya dahulu.</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>Kata laluan ditambah</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>Kata laluan dialih keluar</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>Kata laluan tidak dialih keluar</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>Akaun anda tiada kata laluan. Sesiapa yang boleh menyentuh PC ini boleh membuka semua yang ada padanya.</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>Alih keluar kata laluan anda</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>Tambah kata laluan</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Akaun anda tiada kata laluan, jadi sesiapa sahaja boleh membuka kunci skrin.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>Akaun anda tiada kata laluan, tetapi kata laluan tersimpan anda masih menggunakannya. Taipkannya, dan mulai sekarang semuanya terbuka sendiri.</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>Sesiapa yang menghidupkan komputer ini akan dapat mencapai fail dan kata laluan tersimpan anda. Akaun anda tiada kata laluan, jadi tiada apa-apa yang perlu ditaip.</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>Taipkan kata laluan semasa anda dahulu.</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>Kekalkan kata laluan saya</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>Alih keluar kata laluan saya</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>Daftar masuk automatik, di bawah lagi pada halaman ini, lebih selamat. PC terbuka sendiri apabila bermula, dan akaun anda mengekalkan kata laluannya.</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>Taipkan kata laluan baharu dua kali. Mulai sekarang anda mendaftar masuk dengannya, dan gesaan pentadbir akan memintanya.</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20407,6 +20487,10 @@
         <message>
             <source>Restart now</source>
             <translation>Mulakan semula sekarang</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>Akaun anda tiada kata laluan untuk diminta. Tambahkannya dahulu di Akaun &gt; Pilihan daftar masuk.</translation>
         </message>
     </context>
     <context>
@@ -23227,6 +23311,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>Nama pengguna itu telah diambil.</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>Akaun anda kini mempunyai kata laluan. Gunakannya apabila anda mendaftar masuk lain kali.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>Anda kini mendaftar masuk tanpa kata laluan. Anda boleh menambahkannya di sini pada bila-bila masa.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>Anda kini mendaftar masuk tanpa kata laluan. Kata laluan tersimpan anda masih dibuka dengan yang lama, jadi apl mungkin memintanya.</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>Kata laluan tersimpan anda masih menggunakan kata laluan. Taipkannya, dan semuanya akan terbuka tanpanya.</translation>
         </message>
     </context>
     <context>

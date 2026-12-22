@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>Nastavitve</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>Vaš račun nima gesla, vendar ga shranjena gesla še vedno uporabljajo, zato ga lahko aplikacije zahtevajo. Vnesite ga enkrat in odpirala se bodo sama.</translation>
+        </message>
     </context>
 </TS>

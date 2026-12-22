@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>Tiếp tục</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>Tiếp tục không cần mật khẩu</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>Dùng mật khẩu ổ đĩa để đăng nhập an toàn hơn. Bạn vẫn chỉ nhập một mật khẩu khi khởi động, và tài khoản vẫn giữ mật khẩu.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Đăng nhập tự động an toàn hơn. Đặt mật khẩu tại đây, rồi bật tính năng này trong Cài đặt &gt; Tài khoản &gt; Tùy chọn đăng nhập.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

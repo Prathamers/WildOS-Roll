@@ -192,6 +192,25 @@
         </message>
     </context>
     <context>
+        <name>NoPasswordDialog</name>
+        <message>
+            <source>Use a password</source>
+            <translation>암호 사용</translation>
+        </message>
+        <message>
+            <source>Go without a password</source>
+            <translation>암호 없이 진행</translation>
+        </message>
+        <message>
+            <source>No password is very insecure</source>
+            <translation>암호가 없으면 매우 위험합니다</translation>
+        </message>
+        <message>
+            <source>This is not recommended. Anyone who can touch this PC can open everything on it, and a bad app could take full control without asking.</source>
+            <translation>권장하지 않습니다. 이 PC를 만질 수 있는 사람은 누구나 PC의 모든 항목을 열 수 있습니다. 또한 악성 앱이 묻지 않고 PC를 완전히 제어할 수 있습니다.</translation>
+        </message>
+    </context>
+    <context>
         <name>PrintDialog</name>
         <message>
             <source>Print</source>

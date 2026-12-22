@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>O que significa cada nível</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>A sua conta não tem palavra-passe, por isso isto só protege as contas de outras pessoas.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12534,6 +12538,18 @@
             <source>Delete account and data</source>
             <translation>Eliminar conta e dados</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>Criá-la sem palavra-passe</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>Criar sem palavra-passe</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>O início de sessão automático é mais seguro. Com uma palavra-passe, a pessoa pode ativá-lo em Definições &gt; Contas &gt; Opções de início de sessão.</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18282,6 +18298,10 @@
             <source>Show the screen saver</source>
             <translation>Mostrar a proteção de ecrã</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>A sua conta não tem palavra-passe, por isso qualquer pessoa pode desbloquear o ecrã.</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19842,6 +19862,66 @@
             <source>Remove %1</source>
             <translation>Remover %1</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>Precisa de uma palavra-passe da conta. Adicione uma primeiro.</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>Palavra-passe adicionada</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>Palavra-passe removida</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>A palavra-passe não foi removida</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>A sua conta não tem palavra-passe. Qualquer pessoa com acesso a este PC pode abrir tudo o que ele contém.</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>Remover a sua palavra-passe</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>Adicionar uma palavra-passe</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>A sua conta não tem palavra-passe, por isso qualquer pessoa pode desbloquear o ecrã.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>A sua conta não tem palavra-passe, mas as suas palavras-passe guardadas ainda utilizam uma. Escreva-a e, a partir de agora, abrem sozinhas.</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>Qualquer pessoa que ligue este computador terá acesso aos seus ficheiros e às suas palavras-passe guardadas. A sua conta não tem palavra-passe, por isso não há nada para escrever.</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>Escreva primeiro a sua palavra-passe atual.</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>Manter a minha palavra-passe</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>Remover a minha palavra-passe</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>O início de sessão automático, mais abaixo nesta página, é mais seguro. O PC abre sozinho ao arrancar, e a sua conta mantém a palavra-passe.</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>Escreva a nova palavra-passe duas vezes. A partir de agora inicia sessão com ela, e os pedidos de administrador vão pedi-la.</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20422,6 +20502,10 @@
         <message>
             <source>Restart now</source>
             <translation>Reiniciar agora</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>A sua conta não tem palavra-passe para pedir. Adicione uma primeiro em Contas &gt; Opções de início de sessão.</translation>
         </message>
     </context>
     <context>
@@ -23243,6 +23327,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>Esse nome de utilizador já está em uso.</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>A sua conta tem agora uma palavra-passe. Utilize-a no próximo início de sessão.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>Agora inicia sessão sem palavra-passe. Pode adicionar uma aqui em qualquer altura.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>Agora inicia sessão sem palavra-passe. As suas palavras-passe guardadas ainda abrem com a antiga, por isso as aplicações podem pedi-la.</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>As suas palavras-passe guardadas ainda utilizam uma palavra-passe. Escreva-a e passam a abrir sem ela.</translation>
         </message>
     </context>
     <context>

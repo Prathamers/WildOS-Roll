@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>Što znači svaka razina</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>Vaš račun nema zaporku, pa ovo štiti samo račune drugih osoba.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12542,6 +12546,18 @@
             <source>Delete account and data</source>
             <translation>Izbriši račun i podatke</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>Stvori ga bez zaporke</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>Stvori bez zaporke</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Automatska prijava je sigurnija. Sa zaporkom je osoba može sama uključiti u odjeljku Postavke &gt; Računi &gt; Mogućnosti prijave.</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18297,6 +18313,10 @@
             <source>Show the screen saver</source>
             <translation>Prikaži čuvar zaslona</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Vaš račun nema zaporku, pa svatko može otključati zaslon.</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19857,6 +19877,66 @@
             <source>Remove %1</source>
             <translation>Ukloni %1</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>Potrebna je zaporka računa. Najprije je dodajte.</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>Zaporka je dodana</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>Zaporka je uklonjena</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>Zaporka nije uklonjena</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>Vaš račun nema zaporku. Svatko tko ima pristup ovom računalu može otvoriti sve na njemu.</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>Uklonite zaporku</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>Dodajte zaporku</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Vaš račun nema zaporku, pa svatko može otključati zaslon.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>Vaš račun nema zaporku, ali je spremljene zaporke i dalje koriste. Upišite je i odsad će se otvarati same.</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>Svatko tko uključi ovo računalo doći će do vaših datoteka i spremljenih zaporki. Vaš račun nema zaporku, pa ne treba ništa upisati.</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>Najprije upišite trenutačnu zaporku.</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>Zadrži moju zaporku</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>Ukloni moju zaporku</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>Automatska prijava niže na ovoj stranici je sigurnija. Računalo se pri pokretanju otvara samo, a vaš račun zadržava zaporku.</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>Dvaput upišite novu zaporku. Odsad se prijavljujete njome, a tražit će je i upiti administratora.</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20437,6 +20517,10 @@
         <message>
             <source>Restart now</source>
             <translation>Ponovno pokreni sada</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>Vaš račun nema zaporku koja bi se mogla tražiti. Najprije je dodajte u odjeljku Računi &gt; Mogućnosti prijave.</translation>
         </message>
     </context>
     <context>
@@ -23259,6 +23343,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>To korisničko ime je zauzeto.</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>Vaš račun sada ima zaporku. Upotrijebite je pri sljedećoj prijavi.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>Sada se prijavljujete bez zaporke. Možete je dodati ovdje u bilo kojem trenutku.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>Sada se prijavljujete bez zaporke. Spremljene zaporke i dalje se otvaraju starom, pa je aplikacije mogu tražiti.</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>Spremljene zaporke i dalje koriste zaporku. Upišite je i otvarat će se bez nje.</translation>
         </message>
     </context>
     <context>

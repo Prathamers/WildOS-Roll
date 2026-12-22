@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>Kaj pomeni posamezna raven</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>Vaš račun nima gesla, zato to varuje le račune drugih ljudi.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12550,6 +12554,18 @@
             <source>Delete account and data</source>
             <translation>Izbriši račun in podatke</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>Ustvari ga brez gesla</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>Ustvari brez gesla</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Samodejna prijava je varnejša. Z geslom jo lahko oseba sama vklopi v razdelku Nastavitve &gt; Računi &gt; Možnosti prijave.</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18312,6 +18328,10 @@
             <source>Show the screen saver</source>
             <translation>Pokaži ohranjevalnik zaslona</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Vaš račun nima gesla, zato lahko zaslon odklene kdor koli.</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19872,6 +19892,66 @@
             <source>Remove %1</source>
             <translation>Odstrani %1</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>Potrebuje geslo računa. Najprej ga dodajte.</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>Geslo je dodano</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>Geslo je odstranjeno</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>Geslo ni bilo odstranjeno</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>Vaš račun nima gesla. Kdor koli ima dostop do tega računalnika, lahko odpre vse, kar je v njem.</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>Odstranite geslo</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>Dodajte geslo</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Vaš račun nima gesla, zato lahko zaslon odklene kdor koli.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>Vaš račun nima gesla, vendar ga shranjena gesla še vedno uporabljajo. Vnesite ga in odslej se bodo odpirala sama.</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>Kdor koli vklopi ta računalnik, bo imel dostop do vaših datotek in shranjenih gesel. Vaš račun nima gesla, zato ni treba ničesar vnesti.</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>Najprej vnesite trenutno geslo.</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>Obdrži moje geslo</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>Odstrani moje geslo</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>Samodejna prijava nižje na tej strani je varnejša. Računalnik se ob zagonu odpre sam, vaš račun pa obdrži geslo.</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>Dvakrat vnesite novo geslo. Odslej se prijavljate z njim, zahtevala pa ga bodo tudi skrbniška vprašanja.</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20452,6 +20532,10 @@
         <message>
             <source>Restart now</source>
             <translation>Znova zaženi zdaj</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>Vaš račun nima gesla, ki bi ga lahko zahtevali. Najprej ga dodajte v razdelku Računi &gt; Možnosti prijave.</translation>
         </message>
     </context>
     <context>
@@ -23275,6 +23359,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>To uporabniško ime je zasedeno.</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>Vaš račun ima zdaj geslo. Uporabite ga ob naslednji prijavi.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>Zdaj se prijavljate brez gesla. Kadar koli ga lahko dodate tukaj.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>Zdaj se prijavljate brez gesla. Shranjena gesla se še vedno odpirajo s starim, zato ga lahko aplikacije zahtevajo.</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>Shranjena gesla še vedno uporabljajo geslo. Vnesite ga in odpirala se bodo brez njega.</translation>
         </message>
     </context>
     <context>

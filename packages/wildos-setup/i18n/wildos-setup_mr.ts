@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>सेटिंग्ज</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>तुमच्या खात्याला पासवर्ड नाही, पण तुमचे जतन केलेले पासवर्ड अजूनही एक पासवर्ड वापरतात, त्यामुळे ॲप्स तो विचारू शकतात. तो एकदा टाइप करा आणि ते आपोआप उघडतील.</translation>
+        </message>
     </context>
 </TS>

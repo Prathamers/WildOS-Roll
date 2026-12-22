@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>Ce înseamnă fiecare nivel</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>Contul dvs. nu are parolă, așa că această opțiune protejează doar conturile altor persoane.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12542,6 +12546,18 @@
             <source>Delete account and data</source>
             <translation>Ștergere cont și date</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>Creează-l fără parolă</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>Creează fără parolă</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Conectarea automată este mai sigură. Cu o parolă, persoana o poate activa singură în Setări &gt; Conturi &gt; Opțiuni de conectare.</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18297,6 +18313,10 @@
             <source>Show the screen saver</source>
             <translation>Afișează economizorul de ecran</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Contul dvs. nu are parolă, așa că oricine poate debloca ecranul.</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19857,6 +19877,66 @@
             <source>Remove %1</source>
             <translation>Eliminare %1</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>Necesită o parolă a contului. Adăugați mai întâi una.</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>Parolă adăugată</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>Parolă eliminată</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>Parola nu a fost eliminată</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>Contul dvs. nu are parolă. Oricine are acces la acest PC poate deschide tot ce se află pe el.</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>Eliminați parola</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>Adăugați o parolă</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Contul dvs. nu are parolă, așa că oricine poate debloca ecranul.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>Contul dvs. nu are parolă, dar parolele salvate folosesc încă una. Tastați-o și de acum se vor deschide singure.</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>Oricine pornește acest computer va avea acces la fișierele și parolele dvs. salvate. Contul dvs. nu are parolă, așa că nu este nimic de tastat.</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>Tastați mai întâi parola curentă.</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>Păstrează parola</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>Elimină parola</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>Conectarea automată, mai jos pe această pagină, este mai sigură. PC-ul se deschide singur la pornire, iar contul dvs. își păstrează parola.</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>Tastați noua parolă de două ori. De acum vă conectați cu ea, iar solicitările de administrator o vor cere.</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20437,6 +20517,10 @@
         <message>
             <source>Restart now</source>
             <translation>Repornire acum</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>Contul dvs. nu are o parolă care să fie cerută. Adăugați mai întâi una în Conturi &gt; Opțiuni de conectare.</translation>
         </message>
     </context>
     <context>
@@ -23259,6 +23343,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>Acest nume de utilizator este deja folosit.</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>Contul dvs. are acum o parolă. Folosiți-o la următoarea conectare.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>Acum vă conectați fără parolă. Puteți adăuga una aici oricând.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>Acum vă conectați fără parolă. Parolele salvate se deschid încă cu cea veche, așa că aplicațiile o pot cere.</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>Parolele salvate folosesc încă o parolă. Tastați-o și se vor deschide fără ea.</translation>
         </message>
     </context>
     <context>

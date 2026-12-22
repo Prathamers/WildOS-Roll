@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>Ý nghĩa của từng mức</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>Tài khoản của bạn không có mật khẩu nên mục này chỉ bảo vệ tài khoản của người khác.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12526,6 +12530,18 @@
             <source>Delete account and data</source>
             <translation>Xóa tài khoản và dữ liệu</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>Tạo không cần mật khẩu</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>Tạo không cần mật khẩu</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Đăng nhập tự động an toàn hơn. Khi có mật khẩu, người đó có thể tự bật trong Cài đặt &gt; Tài khoản &gt; Tùy chọn đăng nhập.</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18267,6 +18283,10 @@
             <source>Show the screen saver</source>
             <translation>Hiện trình bảo vệ màn hình</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Tài khoản của bạn không có mật khẩu nên ai cũng có thể mở khóa màn hình.</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19827,6 +19847,66 @@
             <source>Remove %1</source>
             <translation>Xóa %1</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>Cần có mật khẩu tài khoản. Hãy thêm mật khẩu trước.</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>Đã thêm mật khẩu</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>Đã xóa mật khẩu</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>Chưa xóa được mật khẩu</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>Tài khoản của bạn không có mật khẩu. Bất kỳ ai chạm được vào PC này đều có thể mở mọi thứ trên đó.</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>Xóa mật khẩu của bạn</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>Thêm mật khẩu</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Tài khoản của bạn không có mật khẩu nên ai cũng có thể mở khóa màn hình.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>Tài khoản của bạn không có mật khẩu, nhưng các mật khẩu đã lưu vẫn dùng một mật khẩu. Nhập mật khẩu đó và từ nay chúng sẽ tự mở.</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>Bất kỳ ai bật máy tính này đều truy cập được tệp và mật khẩu đã lưu của bạn. Tài khoản của bạn không có mật khẩu nên không cần nhập gì.</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>Nhập mật khẩu hiện tại trước.</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>Giữ mật khẩu của tôi</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>Xóa mật khẩu của tôi</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>Đăng nhập tự động, ở phía dưới trang này, an toàn hơn. PC tự mở khi khởi động, và tài khoản vẫn giữ mật khẩu.</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>Nhập mật khẩu mới hai lần. Từ nay bạn đăng nhập bằng mật khẩu này, và các yêu cầu quản trị sẽ hỏi mật khẩu này.</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20407,6 +20487,10 @@
         <message>
             <source>Restart now</source>
             <translation>Khởi động lại ngay</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>Tài khoản của bạn không có mật khẩu để hỏi. Hãy thêm mật khẩu trước trong Tài khoản &gt; Tùy chọn đăng nhập.</translation>
         </message>
     </context>
     <context>
@@ -23227,6 +23311,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>Tên người dùng đó đã được sử dụng.</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>Tài khoản của bạn hiện đã có mật khẩu. Dùng mật khẩu này vào lần đăng nhập tới.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>Giờ đây bạn đăng nhập không cần mật khẩu. Bạn có thể thêm mật khẩu tại đây bất cứ lúc nào.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>Giờ đây bạn đăng nhập không cần mật khẩu. Các mật khẩu đã lưu vẫn mở bằng mật khẩu cũ nên ứng dụng có thể hỏi.</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>Các mật khẩu đã lưu vẫn dùng một mật khẩu. Nhập mật khẩu đó và chúng sẽ mở mà không cần mật khẩu.</translation>
         </message>
     </context>
     <context>

@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>متابعة</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>المتابعة دون كلمة مرور</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>استخدام كلمة مرور القرص لتسجيل الدخول أكثر أمانًا. ستظل تكتب كلمة مرور واحدة فقط عند بدء التشغيل، ويحتفظ حسابك بكلمة مروره.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>تسجيل الدخول التلقائي أكثر أمانًا. عيّن كلمة مرور هنا، ثم شغّله من الإعدادات &gt; الحسابات &gt; خيارات تسجيل الدخول.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>Sätted</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>Teie kontol pole parooli, kuid salvestatud paroolid kasutavad seda endiselt, nii et rakendused võivad seda küsida. Sisestage see üks kord ja need avanevad edaspidi ise.</translation>
+        </message>
     </context>
 </TS>

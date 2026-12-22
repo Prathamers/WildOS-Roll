@@ -1,3 +1,10 @@
+wildos-startup (0.1.6) trixie; urgency=medium
+
+  * "Ask for my password before starting another system" is skipped on
+    an unencrypted PC where no account has a password to ask for.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 15:00:00 +0000
+
 wildos-startup (0.1.5) trixie; urgency=medium
 
   * On a PC without UEFI, the start-up menu finds Windows again on kernels

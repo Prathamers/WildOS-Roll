@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>Fortfahren</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>Ohne Kennwort fortfahren</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>Die Anmeldung mit Ihrem Festplattenkennwort ist sicherer. Sie geben beim Start weiterhin nur ein Kennwort ein, und Ihr Konto behält eines.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Die automatische Anmeldung ist sicherer. Legen Sie hier ein Kennwort fest, und aktivieren Sie sie dann unter Einstellungen &gt; Konten &gt; Anmeldeoptionen.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

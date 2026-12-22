@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>Tęsti</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>Tęsti be slaptažodžio</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>Saugiau prisijungti naudojant disko slaptažodį. Paleisdami vis tiek įvesite tik vieną slaptažodį, o jūsų paskyra savąjį išlaikys.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Automatinis prisijungimas yra saugesnis. Nustatykite čia slaptažodį, tada įjunkite jį skiltyje Nustatymai &gt; Paskyros &gt; Prisijungimo parinktys.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

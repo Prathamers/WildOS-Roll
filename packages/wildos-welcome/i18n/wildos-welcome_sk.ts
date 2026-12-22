@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>Pokračovať</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>Pokračovať bez hesla</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>Bezpečnejšie je prihlasovať sa heslom disku. Pri spustení budete naďalej zadávať len jedno heslo a vaše konto si heslo ponechá.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Automatické prihlásenie je bezpečnejšie. Nastavte tu heslo a potom ho zapnite v časti Nastavenia &gt; Účty &gt; Možnosti prihlásenia.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

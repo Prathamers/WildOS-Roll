@@ -126,11 +126,11 @@ void System::maximizeEdge(int edges) const
     QDBusConnection::sessionBus().asyncCall(call);
 }
 
-QString System::passwordHint(const QString &userName) const
+// One property of an account from AccountsService, which the greeter has no
+// other way to reach from QML. An empty name means whoever runs this, as the
+// lock screen does.
+static QVariant accountProperty(const QString &userName, const QString &property)
 {
-    // Asked only after a failed attempt, so a short wait is fine; the
-    // greeter has no other way to reach AccountsService from QML. An empty
-    // name means whoever runs this, as the lock screen does.
     const QString service = QStringLiteral("org.freedesktop.Accounts");
     QDBusMessage find = QDBusMessage::createMethodCall(service, QStringLiteral("/org/freedesktop/Accounts"), service,
                                                        userName.isEmpty() ? QStringLiteral("FindUserById") : QStringLiteral("FindUserByName"));
@@ -144,9 +144,22 @@ QString System::passwordHint(const QString &userName) const
         return {};
     }
     QDBusMessage get = QDBusMessage::createMethodCall(service, user.value().path(), QStringLiteral("org.freedesktop.DBus.Properties"), QStringLiteral("Get"));
-    get << QStringLiteral("org.freedesktop.Accounts.User") << QStringLiteral("PasswordHint");
-    const QDBusReply<QDBusVariant> hint = QDBusConnection::systemBus().call(get, QDBus::Block, 1000);
-    return hint.isValid() ? hint.value().variant().toString().trimmed() : QString();
+    get << QStringLiteral("org.freedesktop.Accounts.User") << property;
+    const QDBusReply<QDBusVariant> value = QDBusConnection::systemBus().call(get, QDBus::Block, 1000);
+    return value.isValid() ? value.value().variant() : QVariant();
+}
+
+QString System::passwordHint(const QString &userName) const
+{
+    // Asked only after a failed attempt, so a short wait is fine.
+    return accountProperty(userName, QStringLiteral("PasswordHint")).toString().trimmed();
+}
+
+bool System::withoutPassword(const QString &userName) const
+{
+    // act_user_get_password_mode: 0 a password, 1 one chosen at the next
+    // sign-in, 2 none.
+    return !userName.isEmpty() && accountProperty(userName, QStringLiteral("PasswordMode")).toInt() == 2;
 }
 
 bool System::fingerprintReader() const

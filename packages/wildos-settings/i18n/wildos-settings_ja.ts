@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>各レベルの意味</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>アカウントにパスワードがありません。そのため、この設定が保護するのは他のユーザーのアカウントだけです。</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12526,6 +12530,18 @@
             <source>Delete account and data</source>
             <translation>アカウントとデータを削除</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>パスワードなしで作成する</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>パスワードなしで作成</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>自動サインインの方が安全です。パスワードがあれば、本人が 設定 &gt; アカウント &gt; サインイン オプション でオンにできます。</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18267,6 +18283,10 @@
             <source>Show the screen saver</source>
             <translation>スクリーン セーバーを表示</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>アカウントにパスワードがありません。そのため、誰でも画面のロックを解除できます。</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19827,6 +19847,66 @@
             <source>Remove %1</source>
             <translation>%1 を削除</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>アカウントのパスワードが必要です。先に追加してください。</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>パスワードを追加しました</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>パスワードを削除しました</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>パスワードは削除されませんでした</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>アカウントにパスワードがありません。この PC に触れる人は誰でも、中のものをすべて開くことができます。</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>パスワードの削除</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>パスワードの追加</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>アカウントにパスワードがありません。そのため、誰でも画面のロックを解除できます。</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>アカウントにパスワードがありませんが、保存されたパスワードはまだパスワードを使用しています。入力すると、以後は自動的に開きます。</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>このコンピューターの電源を入れた人は誰でも、ファイルと保存されたパスワードにアクセスできます。アカウントにパスワードがありませんので、入力は不要です。</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>先に現在のパスワードを入力してください。</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>パスワードを残す</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>パスワードを削除する</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>このページの下にある自動サインインの方が安全です。PC は起動時に自動的に開き、アカウントのパスワードも残ります。</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>新しいパスワードを 2 回入力してください。今後はこのパスワードでサインインし、管理者の確認でも求められます。</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20407,6 +20487,10 @@
         <message>
             <source>Restart now</source>
             <translation>今すぐ再起動</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>アカウントに確認できるパスワードがありません。先に アカウント &gt; サインイン オプション で追加してください。</translation>
         </message>
     </context>
     <context>
@@ -23227,6 +23311,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>そのユーザー名は既に使われています。</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>アカウントにパスワードが設定されました。次回のサインインから使用してください。</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>パスワードなしでサインインするようになりました。いつでもここで追加できます。</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>パスワードなしでサインインするようになりました。保存されたパスワードはまだ古いパスワードで開くため、アプリが入力を求めることがあります。</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>保存されたパスワードはまだパスワードを使用しています。入力すると、以後はパスワードなしで開きます。</translation>
         </message>
     </context>
     <context>

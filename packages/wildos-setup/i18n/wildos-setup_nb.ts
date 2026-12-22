@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>Innstillinger</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>Kontoen din har ikke noe passord, men de lagrede passordene dine bruker fortsatt et, så apper kan be om det. Skriv det inn én gang, så åpnes de av seg selv.</translation>
+        </message>
     </context>
 </TS>

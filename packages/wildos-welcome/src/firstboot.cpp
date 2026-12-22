@@ -387,9 +387,24 @@ void FirstBoot::createAccount(const QString &realName, const QString &computerNa
     if (m_state == QLatin1String("creating") || m_state == QLatin1String("finishing") || m_state == QLatin1String("signing-in")) {
         return;
     }
-    setState(QStringLiteral("creating"));
     QDBusMessage call = setupCall(QStringLiteral("CreateAccount"));
     call << realName.simplified() << password << computerName << autoLogin << hint.trimmed() << picture;
+    makeAccount(call, realName);
+}
+
+void FirstBoot::createAccountWithoutPassword(const QString &realName, const QString &computerName, bool autoLogin, const QString &picture)
+{
+    if (m_state == QLatin1String("creating") || m_state == QLatin1String("finishing") || m_state == QLatin1String("signing-in")) {
+        return;
+    }
+    QDBusMessage call = setupCall(QStringLiteral("CreateAccountWithoutPassword"));
+    call << realName.simplified() << computerName << autoLogin << picture;
+    makeAccount(call, realName);
+}
+
+void FirstBoot::makeAccount(const QDBusMessage &call, const QString &realName)
+{
+    setState(QStringLiteral("creating"));
     auto *watcher = new QDBusPendingCallWatcher(QDBusConnection::systemBus().asyncCall(call, 120000), this);
     const QString first = realName.simplified().section(QLatin1Char(' '), 0, 0);
     connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, watcher, first] {

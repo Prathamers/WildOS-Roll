@@ -19,6 +19,7 @@
 #include <fcntl.h>
 #include <pwd.h>
 #include <security/pam_appl.h>
+#include <shadow.h>
 #include <sys/stat.h>
 #include <unistd.h>
 
@@ -93,6 +94,19 @@ bool account(uid_t uid, Account *out)
     out->uid = uid;
     out->name = pw->pw_name;
     return true;
+}
+
+// Read from the shadow file, never asked of PAM: pam_unix takes any text for
+// an account without a password, and a locked one ("!" or "*" in front) must
+// never pass for one that has none.
+enum class PasswordState { Set, None, Locked };
+PasswordState passwordState(const QByteArray &name)
+{
+    const struct spwd *entry = ::getspnam(name.constData());
+    if (!entry || !entry->sp_pwdp || entry->sp_pwdp[0] == '!' || entry->sp_pwdp[0] == '*') {
+        return PasswordState::Locked;
+    }
+    return entry->sp_pwdp[0] == '\0' ? PasswordState::None : PasswordState::Set;
 }
 
 // Checks the password and keeps the key made from it. PAM looks accounts up
@@ -295,10 +309,16 @@ int changePassword(const QStringList &arguments)
         current.fill('\0');
         next.fill('\0');
     };
-    if (current.isEmpty() || !checkPassword(who.name, current)) {
+    const bool right = current.isEmpty() ? passwordState(who.name) == PasswordState::None : checkPassword(who.name, current);
+    if (!right) {
         forget();
         std::fputs("The current password isn't right.\n", stderr);
         return 3;
+    }
+    if (next.isEmpty()) {
+        forget();
+        std::fputs("A password can't be empty or contain a line break.\n", stderr);
+        return 4;
     }
     if (next == current) {
         forget();
@@ -327,6 +347,34 @@ int changePassword(const QStringList &arguments)
     return 4;
 }
 
+// Run by RemovePassword as a child, as root: remove-password UID, with the
+// current password on standard input. Answers as changePassword does.
+int removePassword(const QStringList &arguments)
+{
+    bool numeric = false;
+    const uint uid = arguments.value(2).toUInt(&numeric);
+    Account who;
+    if (!numeric || !account(uid, &who)) {
+        std::fputs("There is no such account.\n", stderr);
+        return 2;
+    }
+    QByteArray current = readLine();
+    const bool right = !current.isEmpty() && passwordState(who.name) == PasswordState::Set && checkPassword(who.name, current);
+    current.fill('\0');
+    if (!right) {
+        std::fputs("The current password isn't right.\n", stderr);
+        return 3;
+    }
+    QProcess passwd;
+    passwd.start(QStringLiteral("passwd"), {QStringLiteral("--quiet"), QStringLiteral("--delete"), QString::fromLocal8Bit(who.name)});
+    if (!passwd.waitForFinished(30000) || passwd.exitStatus() != QProcess::NormalExit || passwd.exitCode() != 0) {
+        std::fputs("Wild OS could not remove the password.\n", stderr);
+        return 4;
+    }
+    WalletKey::forget(who.uid);
+    return 0;
+}
+
 // settings-users runs these as root, through pkexec. The password comes on
 // standard input, never on the command line.
 int commandLine(const QStringList &arguments)
@@ -338,6 +386,9 @@ int commandLine(const QStringList &arguments)
     const QString command = arguments.value(1);
     if (command == QLatin1String("change-password") && arguments.size() == 3) {
         return changePassword(arguments);
+    }
+    if (command == QLatin1String("remove-password") && arguments.size() == 3) {
+        return removePassword(arguments);
     }
     if (command == QLatin1String("tidy") && arguments.size() == 2) {
         WalletKey::forgetOthers();
@@ -368,7 +419,7 @@ int commandLine(const QStringList &arguments)
         }
         return 0;
     }
-    std::fputs("usage: wildos-wallet-keys store NAME | tidy | change-password UID\n", stderr);
+    std::fputs("usage: wildos-wallet-keys store NAME | tidy | change-password UID | remove-password UID\n", stderr);
     return 2;
 }
 }
@@ -551,16 +602,38 @@ void WalletKeys::ChangePassword(const QString &current, const QString &next)
         refuse(QStringLiteral("NotAllowed"), QStringLiteral("This account's password can't be changed here."));
         return;
     }
-    for (const QString &password : {current, next}) {
-        if (password.isEmpty() || password.size() > 4096 || password.contains(QLatin1Char('\n')) || password.contains(QLatin1Char('\r'))
-            || password.contains(QChar(0))) {
-            refuse(QStringLiteral("Refused"), QStringLiteral("A password can't be empty or contain a line break."));
-            return;
-        }
+    const auto unusable = [](const QString &password) {
+        return password.size() > 4096 || password.contains(QLatin1Char('\n')) || password.contains(QLatin1Char('\r')) || password.contains(QChar(0));
+    };
+    if (next.isEmpty() || unusable(next) || unusable(current)) {
+        refuse(QStringLiteral("Refused"), QStringLiteral("A password can't be empty or contain a line break."));
+        return;
     }
+    runAsRoot(QStringLiteral("change-password"), uid, current.toUtf8() + '\n' + next.toUtf8() + '\n', QStringLiteral("The password was not changed."));
+}
 
-    // A child does the work (PAM's rules can take seconds, and the child
-    // changes its real user), so this replies when it is done.
+void WalletKeys::RemovePassword(const QString &current)
+{
+    uint uid = 0;
+    Account who;
+    if (!callerUid(&uid)) {
+        return;
+    }
+    if (!account(uid, &who)) {
+        refuse(QStringLiteral("NotAllowed"), QStringLiteral("This account's password can't be changed here."));
+        return;
+    }
+    if (current.isEmpty() || current.size() > 4096 || current.contains(QLatin1Char('\n')) || current.contains(QChar(0))) {
+        refuse(QStringLiteral("WrongPassword"), QStringLiteral("The current password isn't right."));
+        return;
+    }
+    runAsRoot(QStringLiteral("remove-password"), uid, current.toUtf8() + '\n', QStringLiteral("The password was not removed."));
+}
+
+// A child does the work (PAM's rules can take seconds, and the child
+// changes its real user), so this replies when it is done.
+void WalletKeys::runAsRoot(const QString &command, uint uid, QByteArray input, const QString &failure)
+{
     setDelayedReply(true);
     const QDBusMessage request = message();
     m_idle.stop();
@@ -572,7 +645,7 @@ void WalletKeys::ChangePassword(const QString &current, const QString &next)
     auto *limit = new QTimer(process);
     limit->setSingleShot(true);
     connect(limit, &QTimer::timeout, process, &QProcess::kill);
-    connect(process, &QProcess::finished, this, [this, process, request](int code, QProcess::ExitStatus status) {
+    connect(process, &QProcess::finished, this, [this, process, request, failure](int code, QProcess::ExitStatus status) {
         const QString said = QString::fromUtf8(process->readAllStandardError()).trimmed().section(QLatin1Char('\n'), -1);
         process->deleteLater();
         m_idle.start();
@@ -583,12 +656,11 @@ void WalletKeys::ChangePassword(const QString &current, const QString &next)
             reply = request.createErrorReply(QStringLiteral("org.wildos.WalletKeys1.Error.WrongPassword"), said);
         } else {
             reply = request.createErrorReply(QStringLiteral("org.wildos.WalletKeys1.Error.Refused"),
-                                             said.isEmpty() ? QStringLiteral("The password was not changed.") : said);
+                                             said.isEmpty() ? failure : said);
         }
         QDBusConnection::systemBus().send(reply);
     });
-    process->start(QStringLiteral("/usr/libexec/wildos/wildos-wallet-keys"), {QStringLiteral("change-password"), QString::number(uid)});
-    QByteArray input = current.toUtf8() + '\n' + next.toUtf8() + '\n';
+    process->start(QStringLiteral("/usr/libexec/wildos/wildos-wallet-keys"), {command, QString::number(uid)});
     process->write(input);
     input.fill('\0');
     process->closeWriteChannel();

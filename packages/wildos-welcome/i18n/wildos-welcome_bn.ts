@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>চালিয়ে যান</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>পাসওয়ার্ড ছাড়া চালিয়ে যান</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>সাইন ইনের জন্য ডিস্ক পাসওয়ার্ড ব্যবহার করা বেশি নিরাপদ। চালু হওয়ার সময় আপনাকে তখনও একটিই পাসওয়ার্ড লিখতে হবে, আর আপনার অ্যাকাউন্টে পাসওয়ার্ড থেকে যাবে।</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>স্বয়ংক্রিয় সাইন ইন বেশি নিরাপদ। এখানে একটি পাসওয়ার্ড রাখুন, তারপর সেটিংস &gt; অ্যাকাউন্ট &gt; সাইন ইন বিকল্প থেকে এটি চালু করুন।</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

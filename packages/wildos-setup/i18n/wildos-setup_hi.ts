@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>सेटिंग</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>आपके खाते में पासवर्ड नहीं है, लेकिन आपके सहेजे गए पासवर्ड अब भी एक पासवर्ड का उपयोग करते हैं, इसलिए ऐप उसे माँग सकते हैं। उसे एक बार लिखें और वे अपने आप खुलेंगे।</translation>
+        </message>
     </context>
 </TS>

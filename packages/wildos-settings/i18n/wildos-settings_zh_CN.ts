@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>每个级别的含义</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>你的账户没有密码，因此这只能保护其他人的账户。</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12526,6 +12530,18 @@
             <source>Delete account and data</source>
             <translation>删除账户和数据</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>创建时不设密码</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>不设密码并创建</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>自动登录更安全。有了密码，对方可以自行在“设置 &gt; 账户 &gt; 登录选项”中打开。</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18267,6 +18283,10 @@
             <source>Show the screen saver</source>
             <translation>显示屏幕保护程序</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>你的账户没有密码，因此任何人都可以解锁屏幕。</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19827,6 +19847,66 @@
             <source>Remove %1</source>
             <translation>移除 %1</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>需要账户密码。请先添加密码。</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>已添加密码</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>已删除密码</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>未删除密码</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>你的账户没有密码。任何能接触到这台电脑的人都可以打开其中的所有内容。</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>删除你的密码</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>添加密码</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>你的账户没有密码，因此任何人都可以解锁屏幕。</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>你的账户没有密码，但已保存的密码仍在使用一个密码。输入该密码后，它们从现在起会自动打开。</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>任何人打开这台电脑都能访问你的文件和已保存的密码。你的账户没有密码，因此无需输入任何内容。</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>请先输入当前密码。</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>保留我的密码</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>删除我的密码</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>本页下方的自动登录更安全。电脑启动时会自动打开，账户也会保留密码。</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>请输入两次新密码。从现在起你将用它登录，管理员提示也会要求输入它。</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20407,6 +20487,10 @@
         <message>
             <source>Restart now</source>
             <translation>立即重启</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>你的账户没有可供询问的密码。请先在“账户 &gt; 登录选项”中添加密码。</translation>
         </message>
     </context>
     <context>
@@ -23227,6 +23311,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>该用户名已被使用。</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>你的账户现在有密码了。下次登录时请使用它。</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>你现在无需密码即可登录。你可以随时在此处添加密码。</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>你现在无需密码即可登录。已保存的密码仍需用旧密码打开，因此应用可能会要求你输入。</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>已保存的密码仍在使用一个密码。输入该密码后，它们无需密码即可打开。</translation>
         </message>
     </context>
     <context>

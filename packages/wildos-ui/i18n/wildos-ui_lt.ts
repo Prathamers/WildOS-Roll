@@ -192,6 +192,25 @@
         </message>
     </context>
     <context>
+        <name>NoPasswordDialog</name>
+        <message>
+            <source>Use a password</source>
+            <translation>Naudoti slaptažodį</translation>
+        </message>
+        <message>
+            <source>Go without a password</source>
+            <translation>Tęsti be slaptažodžio</translation>
+        </message>
+        <message>
+            <source>No password is very insecure</source>
+            <translation>Be slaptažodžio labai nesaugu</translation>
+        </message>
+        <message>
+            <source>This is not recommended. Anyone who can touch this PC can open everything on it, and a bad app could take full control without asking.</source>
+            <translation>Tai nerekomenduojama. Kiekvienas, kas prieina prie šio kompiuterio, gali atidaryti viską, kas jame yra, o kenkėjiška programa gali neklaususi perimti visišką valdymą.</translation>
+        </message>
+    </context>
+    <context>
         <name>PrintDialog</name>
         <message>
             <source>Print</source>

@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>معنى كل مستوى</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>حسابك ليس له كلمة مرور، لذا يحمي هذا حسابات الأشخاص الآخرين فقط.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12566,6 +12570,18 @@
             <source>Delete account and data</source>
             <translation>حذف الحساب والبيانات</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>إنشاؤه دون كلمة مرور</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>الإنشاء دون كلمة مرور</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>تسجيل الدخول التلقائي أكثر أمانًا. مع وجود كلمة مرور، يمكن للمستخدم تشغيله بنفسه من الإعدادات &gt; الحسابات &gt; خيارات تسجيل الدخول.</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18342,6 +18358,10 @@
             <source>Show the screen saver</source>
             <translation>إظهار شاشة التوقف</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>حسابك ليس له كلمة مرور، لذا يمكن لأي شخص إلغاء قفل الشاشة.</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19902,6 +19922,66 @@
             <source>Remove %1</source>
             <translation>إزالة %1</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>يتطلب كلمة مرور للحساب. أضف واحدة أولاً.</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>تمت إضافة كلمة المرور</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>تمت إزالة كلمة المرور</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>لم تتم إزالة كلمة المرور</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>حسابك ليس له كلمة مرور. يمكن لأي شخص يصل إلى هذا الكمبيوتر فتح كل ما عليه.</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>إزالة كلمة مرورك</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>إضافة كلمة مرور</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>حسابك ليس له كلمة مرور، لذا يمكن لأي شخص إلغاء قفل الشاشة.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>حسابك ليس له كلمة مرور، لكن كلمات مرورك المحفوظة ما زالت تستخدم واحدة. اكتبها، وستُفتح تلقائيًا من الآن فصاعدًا.</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>سيتمكن أي شخص يشغّل هذا الكمبيوتر من الوصول إلى ملفاتك وكلمات مرورك المحفوظة. حسابك ليس له كلمة مرور، لذا لا يوجد ما تكتبه.</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>اكتب كلمة مرورك الحالية أولاً.</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>الاحتفاظ بكلمة مروري</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>إزالة كلمة مروري</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>تسجيل الدخول التلقائي، أسفل هذه الصفحة، أكثر أمانًا. يُفتح الكمبيوتر تلقائيًا عند بدء تشغيله، ويحتفظ حسابك بكلمة مروره.</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>اكتب كلمة المرور الجديدة مرتين. ستسجّل الدخول بها من الآن فصاعدًا، وستطلبها مطالبات المسؤول.</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20482,6 +20562,10 @@
         <message>
             <source>Restart now</source>
             <translation>إعادة التشغيل الآن</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>ليس لحسابك كلمة مرور يمكن طلبها. أضف واحدة أولاً من الحسابات &gt; خيارات تسجيل الدخول.</translation>
         </message>
     </context>
     <context>
@@ -23307,6 +23391,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>اسم المستخدم هذا مستخدم بالفعل.</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>أصبح لحسابك كلمة مرور الآن. استخدمها عند تسجيل الدخول في المرة القادمة.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>أنت تسجّل الدخول الآن دون كلمة مرور. يمكنك إضافة واحدة هنا في أي وقت.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>أنت تسجّل الدخول الآن دون كلمة مرور. ما زالت كلمات مرورك المحفوظة تُفتح بالكلمة القديمة، لذا قد تطلبها منك التطبيقات.</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>ما زالت كلمات مرورك المحفوظة تستخدم كلمة مرور. اكتبها، وستُفتح من دونها.</translation>
         </message>
     </context>
     <context>

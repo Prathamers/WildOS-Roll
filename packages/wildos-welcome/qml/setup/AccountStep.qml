@@ -8,6 +8,9 @@ import WildOS.UI as UI
 // Setup step 3, from FirstAccount.dc.html (3.5). The account is made by the
 // setup service as soon as Continue is pressed; steps 4 to 7 are then
 // chosen for it. Coming back and changing something makes it again.
+//
+// "Continue without a password" is the quiet way round the two password
+// fields: a link, then a warning whose main button goes back to them.
 StepPage {
     id: page
 
@@ -20,7 +23,12 @@ StepPage {
     // What the account was last made with, so Back then Continue does not
     // make it again for nothing.
     property string madeWith: ""
-    readonly property string choices: JSON.stringify([nameField.text, computerField.text, passwordField.text, diskSignIn.checked, hintField.text, picture])
+    readonly property string choices: choicesWith(passwordField.text, hintField.text)
+    function choicesWith(password, hint) {
+        return JSON.stringify([nameField.text, computerField.text, password, diskSignIn.checked, hint, picture]);
+    }
+    // What the account being made was asked for with.
+    property string making: ""
 
     readonly property bool nameOk: nameField.text.trim().length > 0 && !/[:,=\\]/.test(nameField.text)
     readonly property bool computerOk: FirstBoot.validComputerName(computerField.text)
@@ -41,7 +49,7 @@ StepPage {
     Connections {
         target: FirstBoot
         function onAccountCreated() {
-            page.madeWith = page.choices;
+            page.madeWith = page.making;
             page.next();
         }
     }
@@ -54,7 +62,25 @@ StepPage {
             next();
             return;
         }
+        making = choices;
         FirstBoot.createAccount(nameField.text, computerField.text, passwordField.text, diskSignIn.checked, hintField.text, picture);
+    }
+
+    function goWithoutPassword() {
+        if (!nameOk || !computerOk || working) {
+            return;
+        }
+        noPasswordDialog.close();
+        const wanted = choicesWith("", "");
+        if (FirstBoot.state === "created" && madeWith === wanted) {
+            next();
+            return;
+        }
+        making = wanted;
+        passwordField.text = "";
+        confirmField.text = "";
+        hintField.text = "";
+        FirstBoot.createAccountWithoutPassword(nameField.text, computerField.text, diskSignIn.checked, picture);
     }
 
     RowLayout {
@@ -195,6 +221,15 @@ StepPage {
                 hint: page.mismatch ? qsTr("The passwords don't match.") : ""
                 hintError: !confirmField.activeFocus
             }
+
+            UI.LinkButton {
+                Layout.columnSpan: 2
+                Layout.leftMargin: -4
+                text: qsTr("Continue without a password")
+                enabled: page.nameOk && page.computerOk
+                opacity: enabled ? 1 : UI.Style.disabledOpacity
+                onClicked: noPasswordDialog.open()
+            }
         }
     }
 
@@ -235,6 +270,19 @@ StepPage {
                     error: page.hintBad
                     Accessible.name: qsTr("Password hint")
                 }
+            }
+        }
+    }
+
+    UI.NoPasswordDialog {
+        id: noPasswordDialog
+        saferText: FirstBoot.encrypted
+            ? qsTr("Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.")
+            : qsTr("Automatic sign-in is safer. Keep a password here, then turn it on in Settings > Accounts > Sign-in options.")
+        onConfirmed: page.goWithoutPassword()
+        onClosed: {
+            if (!page.working) {
+                passwordField.forceActiveFocus();
             }
         }
     }

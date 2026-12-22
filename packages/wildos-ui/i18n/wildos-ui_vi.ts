@@ -192,6 +192,25 @@
         </message>
     </context>
     <context>
+        <name>NoPasswordDialog</name>
+        <message>
+            <source>Use a password</source>
+            <translation>Dùng mật khẩu</translation>
+        </message>
+        <message>
+            <source>Go without a password</source>
+            <translation>Tiếp tục không cần mật khẩu</translation>
+        </message>
+        <message>
+            <source>No password is very insecure</source>
+            <translation>Không có mật khẩu rất không an toàn</translation>
+        </message>
+        <message>
+            <source>This is not recommended. Anyone who can touch this PC can open everything on it, and a bad app could take full control without asking.</source>
+            <translation>Không nên làm vậy. Bất kỳ ai chạm được vào PC này đều có thể mở mọi thứ trên đó, và một ứng dụng độc hại có thể chiếm toàn quyền kiểm soát mà không hỏi.</translation>
+        </message>
+    </context>
+    <context>
         <name>PrintDialog</name>
         <message>
             <source>Print</source>

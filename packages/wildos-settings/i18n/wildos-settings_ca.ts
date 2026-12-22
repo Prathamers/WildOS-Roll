@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>Què vol dir cada nivell</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>El vostre compte no té contrasenya, així que això només protegeix els comptes d'altres persones.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12534,6 +12538,18 @@
             <source>Delete account and data</source>
             <translation>Suprimeix el compte i les dades</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>Crea'l sense contrasenya</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>Crea sense contrasenya</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>L'inici de sessió automàtic és més segur. Amb una contrasenya, la persona el pot activar a Configuració &gt; Comptes &gt; Opcions d'inici de sessió.</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18282,6 +18298,10 @@
             <source>Show the screen saver</source>
             <translation>Mostra l'estalvi de pantalla</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>El vostre compte no té contrasenya, així que qualsevol pot desbloquejar la pantalla.</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19842,6 +19862,66 @@
             <source>Remove %1</source>
             <translation>Treu %1</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>Necessita una contrasenya del compte. Afegiu-ne una primer.</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>Contrasenya afegida</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>Contrasenya suprimida</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>No s'ha suprimit la contrasenya</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>El vostre compte no té contrasenya. Qualsevol persona amb accés a aquest PC pot obrir tot el que hi ha.</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>Suprimeix la contrasenya</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>Afegeix una contrasenya</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>El vostre compte no té contrasenya, així que qualsevol pot desbloquejar la pantalla.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>El vostre compte no té contrasenya, però les contrasenyes desades encara en fan servir una. Escriviu-la i a partir d'ara s'obriran soles.</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>Qualsevol persona que engegui aquest ordinador tindrà accés als vostres fitxers i a les contrasenyes desades. El vostre compte no té contrasenya, així que no cal escriure res.</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>Escriviu primer la contrasenya actual.</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>Conserva la meva contrasenya</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>Suprimeix la meva contrasenya</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>L'inici de sessió automàtic, més avall en aquesta pàgina, és més segur. El PC s'obre sol en arrencar, i el vostre compte conserva la contrasenya.</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>Escriviu la contrasenya nova dues vegades. A partir d'ara hi iniciareu la sessió, i les sol·licituds d'administrador la demanaran.</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20422,6 +20502,10 @@
         <message>
             <source>Restart now</source>
             <translation>Reinicia ara</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>El vostre compte no té cap contrasenya per demanar. Afegiu-ne una primer a Comptes &gt; Opcions d'inici de sessió.</translation>
         </message>
     </context>
     <context>
@@ -23243,6 +23327,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>Aquest nom d'usuari ja està en ús.</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>El vostre compte ara té contrasenya. Utilitzeu-la el proper cop que inicieu la sessió.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>Ara inicieu la sessió sense contrasenya. Podeu afegir-ne una aquí en qualsevol moment.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>Ara inicieu la sessió sense contrasenya. Les contrasenyes desades encara s'obren amb l'antiga, i les aplicacions us la poden demanar.</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>Les contrasenyes desades encara fan servir una contrasenya. Escriviu-la i s'obriran sense.</translation>
         </message>
     </context>
     <context>

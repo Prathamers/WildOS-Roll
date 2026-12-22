@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>Настройки</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>Вашият акаунт няма парола, но запазените ви пароли все още използват такава, затова приложенията може да я поискат. Въведете я веднъж и те ще се отварят сами.</translation>
+        </message>
     </context>
 </TS>

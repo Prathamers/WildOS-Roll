@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>Cài đặt</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>Tài khoản của bạn không có mật khẩu, nhưng các mật khẩu đã lưu vẫn dùng một mật khẩu nên ứng dụng có thể hỏi. Nhập một lần và chúng sẽ tự mở.</translation>
+        </message>
     </context>
 </TS>

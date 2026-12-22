@@ -96,7 +96,9 @@ PageScroll {
 
             UI.SettingRow {
                 title: qsTr("Ask for the password")
-                description: qsTr("How soon after the screen locks your password is needed")
+                description: Users.me.noPassword === true ? qsTr("Your account has no password, so anyone can unlock the screen.")
+                    : qsTr("How soon after the screen locks your password is needed")
+                enabled: Users.me.noPassword !== true
 
                 UI.ComboBox {
                     anchors.verticalCenter: parent.verticalCenter

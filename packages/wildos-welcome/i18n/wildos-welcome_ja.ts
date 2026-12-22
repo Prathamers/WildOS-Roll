@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>続行</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>パスワードなしで続ける</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>ディスク パスワードでのサインインの方が安全です。起動時に入力するパスワードは 1 つだけのままで、アカウントのパスワードも残ります。</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>自動サインインの方が安全です。ここでパスワードを設定してから、設定 &gt; アカウント &gt; サインイン オプション でオンにしてください。</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

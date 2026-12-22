@@ -1,3 +1,10 @@
+wildos-welcome (0.1.15) trixie; urgency=medium
+
+  * First-run setup can go on without a password, after a warning that
+    this is very insecure and what is safer.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 15:00:00 +0000
+
 wildos-welcome (0.1.14) trixie; urgency=medium
 
   * Joining Wi-Fi during first setup asks whether it is your home, work or

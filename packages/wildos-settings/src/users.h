@@ -25,6 +25,10 @@
 // when no password is typed (wildos-wallet-keys, in wildos-setup). A
 // password change re-encrypts the wallet with the key from the new
 // password and refreshes the kept key, so all three keep agreeing.
+//
+// An account can have no password (me.noPassword). The wallet then uses an
+// empty one, which wildos-setup-wallet opens it with at sign-in, and
+// changing from no password to one gives no current password.
 class Users : public QObject
 {
     Q_OBJECT
@@ -55,10 +59,17 @@ public:
     Q_INVOKABLE void clearPicture();
     Q_INVOKABLE QSize pictureSize(const QString &file) const;
     Q_INVOKABLE void changePassword(const QString &current, const QString &next, const QString &hint);
-    Q_INVOKABLE void addUser(const QString &fullName, const QString &userName, const QString &password, bool admin);
+    // Checks your password and says so with done("password-checked"), so the
+    // warning about having none comes after the right password and not
+    // before a wrong one.
+    Q_INVOKABLE void checkPassword(const QString &current);
+    Q_INVOKABLE void removePassword(const QString &current);
+    // An empty password makes nothing: withoutPassword says it is meant.
+    Q_INVOKABLE void addUser(const QString &fullName, const QString &userName, const QString &password, bool admin, bool withoutPassword = false);
     Q_INVOKABLE void removeUser(const QString &userName);
     Q_INVOKABLE void setAdmin(const QString &userName, bool admin);
-    // Turning it on needs your own password, for the wallet key.
+    // Turning it on needs your own password, for the wallet key, unless
+    // you have none.
     Q_INVOKABLE void setAutoLogin(bool on, const QString &password = QString());
     // Gets your saved passwords opening by themselves again: checks your
     // account password, keeps the automatic sign-in key when that is on,

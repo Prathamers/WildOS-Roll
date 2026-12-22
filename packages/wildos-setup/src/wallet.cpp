@@ -16,6 +16,7 @@
 #include <QTranslator>
 
 #include <pwd.h>
+#include <sys/random.h>
 #include <unistd.h>
 
 /* wildos-setup-wallet: opens the KWallet of an account that signed in
@@ -72,6 +73,10 @@
  * not one with a different password either. Any app opens it without a
  * prompt, so the notice opens it too and offers to protect it with the
  * account password instead.
+ *
+ * An account without a password is the exception: its wallet has none
+ * either, by the person's own choice, so it is opened here at every sign-in
+ * and nothing is said, unless the wallet still has a password of its own.
  */
 namespace
 {
@@ -143,6 +148,35 @@ bool openWithoutPassword(QDBusConnection &session, const QString &wallet)
     return session.send(open) && walletOpen(session, wallet);
 }
 
+// Whether this account has no password (Settings > Accounts > Sign-in
+// options, or first boot setup). AccountsService reads the shadow file,
+// which the account itself can't; a locked password is not none.
+bool accountWithoutPassword()
+{
+    const QString service = QStringLiteral("org.freedesktop.Accounts");
+    QDBusMessage get = QDBusMessage::createMethodCall(service, QStringLiteral("/org/freedesktop/Accounts/User%1").arg(::getuid()),
+                                                      QStringLiteral("org.freedesktop.DBus.Properties"), QStringLiteral("Get"));
+    get << QStringLiteral("org.freedesktop.Accounts.User") << QStringLiteral("PasswordMode");
+    const QDBusReply<QDBusVariant> mode = QDBusConnection::systemBus().call(get, QDBus::Block, 10000);
+    return mode.isValid() && mode.value().variant().toInt() == 2;
+}
+
+// pam_kwallet's salt, for an account that has no wallet yet: without it
+// KWallet asks for a password the first time an app saves something.
+void makeSalt()
+{
+    const QString dir = QDir::homePath() + QStringLiteral("/.local/share/kwalletd");
+    if (QFileInfo::exists(dir + QStringLiteral("/kdewallet.salt")) || QFileInfo::exists(dir + QStringLiteral("/kdewallet.kwl")) || !QDir().mkpath(dir)) {
+        return;
+    }
+    QByteArray salt(WalletKey::saltSize, '\0');
+    QFile file(dir + QStringLiteral("/kdewallet.salt"));
+    if (::getrandom(salt.data(), size_t(salt.size()), 0) == salt.size()
+        && file.open(QIODevice::WriteOnly | QIODevice::NewOnly, QFile::ReadOwner | QFile::WriteOwner)) {
+        file.write(salt);
+    }
+}
+
 // Left by the sign-in half for the notice half, in the session's runtime
 // folder, so it goes with the session.
 QString needsKeyMarker()
@@ -176,6 +210,10 @@ int openAtSignIn()
     const QString wallet = walletName(session);
     if (walletOpen(session, wallet)) {
         return 0;
+    }
+    if (accountWithoutPassword()) {
+        makeSalt();
+        return openWithoutPassword(session, wallet) ? 0 : 1;
     }
 
     QByteArray key;
@@ -275,12 +313,16 @@ int notice()
     // typed. An app may already have asked for it and been given it.
     const struct passwd *pw = ::getpwuid(::getuid());
     const bool automatic = pw && WalletKey::autoLoginUser() == QString::fromUtf8(pw->pw_name);
+    const bool withoutPassword = accountWithoutPassword();
     const bool noPasswordTyped = !needsKey && !automatic && !qEnvironmentVariableIsSet("PAM_KWALLET5_LOGIN");
-    if (noPasswordTyped) {
+    if (noPasswordTyped || withoutPassword) {
         QEventLoop wait;
         QTimer::singleShot(5000, &wait, &QEventLoop::quit);
         wait.exec();
-        if (walletOpen(session, walletName(session))) {
+        const QString wallet = walletName(session);
+        // The person chose to have no password, so a wallet without one is
+        // as they want it, and not something to warn about.
+        if (walletOpen(session, wallet) || (withoutPassword && openWithoutPassword(session, wallet))) {
             return 0;
         }
     } else if (!needsKey) {
@@ -305,9 +347,11 @@ int notice()
         }
     }
 
-    enum class Reason { NeedsKey, NeedsKeyPin, NoPassword, OtherPassword, NoKey, Fingerprint, NoPasswordTyped };
+    enum class Reason { NeedsKey, NeedsKeyPin, NoPassword, OtherPassword, NoKey, Fingerprint, NoPasswordTyped, OwnPassword };
     Reason reason = Reason::NeedsKey;
-    if (needsKey) {
+    if (withoutPassword) {
+        reason = Reason::OwnPassword;
+    } else if (needsKey) {
         QFile marker(needsKeyMarker());
         const QByteArray kind = marker.open(QIODevice::ReadOnly) ? marker.readAll().trimmed() : QByteArray();
         if (kind == "pin") {
@@ -364,6 +408,13 @@ int notice()
         body = QCoreApplication::translate("Wallet", "They use a different password from your account, so apps may ask for it. Move them to your account password to fix it.");
         button = QCoreApplication::translate("Wallet", "Fix it");
         why = "wallet password differs";
+        break;
+    case Reason::OwnPassword:
+        summary = QCoreApplication::translate("Wallet", "Saved passwords didn't open");
+        body = QCoreApplication::translate("Wallet", "Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they "
+                              "open by themselves.");
+        button = QCoreApplication::translate("Wallet", "Fix it");
+        why = "wallet has a password, the account has none";
         break;
     case Reason::Fingerprint:
         summary = QCoreApplication::translate("Wallet", "Saved passwords are locked");

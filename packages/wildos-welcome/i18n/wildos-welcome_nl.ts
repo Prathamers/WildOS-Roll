@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>Doorgaan</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>Doorgaan zonder wachtwoord</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>Aanmelden met je schijfwachtwoord is veiliger. Je typt bij het opstarten nog steeds maar één wachtwoord, en je account houdt er een.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Automatisch aanmelden is veiliger. Stel hier een wachtwoord in en zet het daarna aan via Instellingen &gt; Accounts &gt; Aanmeldopties.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

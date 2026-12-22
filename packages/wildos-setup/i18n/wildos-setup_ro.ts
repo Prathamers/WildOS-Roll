@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>Setări</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>Contul dvs. nu are parolă, dar parolele salvate folosesc încă una, așa că aplicațiile o pot cere. Tastați-o o dată și se vor deschide singure.</translation>
+        </message>
     </context>
 </TS>

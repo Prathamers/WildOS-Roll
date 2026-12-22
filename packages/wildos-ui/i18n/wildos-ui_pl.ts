@@ -192,6 +192,25 @@
         </message>
     </context>
     <context>
+        <name>NoPasswordDialog</name>
+        <message>
+            <source>Use a password</source>
+            <translation>Użyj hasła</translation>
+        </message>
+        <message>
+            <source>Go without a password</source>
+            <translation>Kontynuuj bez hasła</translation>
+        </message>
+        <message>
+            <source>No password is very insecure</source>
+            <translation>Brak hasła jest bardzo niebezpieczny</translation>
+        </message>
+        <message>
+            <source>This is not recommended. Anyone who can touch this PC can open everything on it, and a bad app could take full control without asking.</source>
+            <translation>Nie jest to zalecane. Każdy, kto ma dostęp do tego komputera, może otworzyć wszystko, co się na nim znajduje, a złośliwa aplikacja może przejąć pełną kontrolę bez pytania.</translation>
+        </message>
+    </context>
+    <context>
         <name>PrintDialog</name>
         <message>
             <source>Print</source>

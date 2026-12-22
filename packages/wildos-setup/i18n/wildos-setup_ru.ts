@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>Параметры</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>У вашей учётной записи нет пароля, но сохранённые пароли всё ещё используют его, поэтому приложения могут его запрашивать. Введите его один раз, и они будут открываться сами.</translation>
+        </message>
     </context>
 </TS>

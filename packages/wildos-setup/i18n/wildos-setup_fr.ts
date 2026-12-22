@@ -63,5 +63,9 @@
             <source>They didn't open when you signed in. Enter your password once and they stay open until you sign out. Until then, apps may ask for it.</source>
             <translation>Ils ne se sont pas ouverts à la connexion. Entrez votre mot de passe une fois et ils restent ouverts jusqu'à votre déconnexion. D'ici là, des applications peuvent vous le demander.</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>Votre compte n'a pas de mot de passe, mais vos mots de passe enregistrés en utilisent encore un. Des applications peuvent donc le demander. Tapez-le une fois et ils s'ouvriront tout seuls.</translation>
+        </message>
     </context>
 </TS>

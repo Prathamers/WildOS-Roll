@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>각 수준의 의미</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>계정에 암호가 없습니다. 따라서 이 설정은 다른 사람의 계정만 보호합니다.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12526,6 +12530,18 @@
             <source>Delete account and data</source>
             <translation>계정 및 데이터 삭제</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>암호 없이 만들기</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>암호 없이 만들기</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>자동 로그인이 더 안전합니다. 암호가 있으면 해당 사용자가 설정 &gt; 계정 &gt; 로그인 옵션에서 직접 켤 수 있습니다.</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18267,6 +18283,10 @@
             <source>Show the screen saver</source>
             <translation>화면 보호기 표시</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>계정에 암호가 없습니다. 따라서 누구나 화면 잠금을 해제할 수 있습니다.</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19827,6 +19847,66 @@
             <source>Remove %1</source>
             <translation>%1 제거</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>계정 암호가 필요합니다. 먼저 암호를 추가하세요.</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>암호 추가됨</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>암호 제거됨</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>암호가 제거되지 않았습니다</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>계정에 암호가 없습니다. 이 PC를 만질 수 있는 사람은 누구나 PC의 모든 항목을 열 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>암호 제거</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>암호 추가</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>계정에 암호가 없습니다. 따라서 누구나 화면 잠금을 해제할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>계정에 암호가 없습니다. 하지만 저장된 암호는 아직 암호를 사용합니다. 입력하면 이제부터 저절로 열립니다.</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>이 컴퓨터를 켜는 사람은 누구나 파일과 저장된 암호에 접근할 수 있습니다. 계정에 암호가 없습니다. 따라서 입력할 내용이 없습니다.</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>먼저 현재 암호를 입력하세요.</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>내 암호 유지</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>내 암호 제거</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>이 페이지 아래쪽의 자동 로그인이 더 안전합니다. PC가 시작될 때 저절로 열리고 계정의 암호는 유지됩니다.</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>새 암호를 두 번 입력하세요. 이제부터 이 암호로 로그인하며 관리자 확인에서도 이 암호를 묻습니다.</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20407,6 +20487,10 @@
         <message>
             <source>Restart now</source>
             <translation>지금 다시 시작</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>계정에 물어볼 암호가 없습니다. 먼저 계정 &gt; 로그인 옵션에서 암호를 추가하세요.</translation>
         </message>
     </context>
     <context>
@@ -23227,6 +23311,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>이미 사용 중인 사용자 이름입니다.</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>이제 계정에 암호가 있습니다. 다음에 로그인할 때 사용하세요.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>이제 암호 없이 로그인합니다. 언제든지 여기에서 암호를 추가할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>이제 암호 없이 로그인합니다. 저장된 암호는 아직 이전 암호로 열리므로 앱에서 암호를 물을 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>저장된 암호가 아직 암호를 사용합니다. 입력하면 이후에는 암호 없이 열립니다.</translation>
         </message>
     </context>
     <context>

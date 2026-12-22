@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>Ρυθμίσεις</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>Ο λογαριασμός σας δεν έχει κωδικό πρόσβασης, αλλά οι αποθηκευμένοι κωδικοί πρόσβασης χρησιμοποιούν ακόμη έναν, οπότε οι εφαρμογές ίσως τον ζητήσουν. Πληκτρολογήστε τον μία φορά και θα ανοίγουν μόνοι τους.</translation>
+        </message>
     </context>
 </TS>

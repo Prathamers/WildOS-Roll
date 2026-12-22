@@ -33,6 +33,11 @@ public Q_SLOTS:
     QString CreateAccount(const QString &realName, const QString &password, const QString &hostname, bool autoLogin, const QString &hint,
                           const QString &picture);
 
+    /* The same for an account without a password, which the person chose
+     * after setup's warning. A call of its own, so that an empty password
+     * in CreateAccount stays a mistake. */
+    QString CreateAccountWithoutPassword(const QString &realName, const QString &hostname, bool autoLogin, const QString &picture);
+
     /* Sets the display language (LANG) and the formats (dates, numbers,
      * money, paper, measurements), making either locale first if the
      * computer does not have it yet. */
@@ -58,6 +63,8 @@ public Q_SLOTS:
 
 private:
     bool authorised(const QString &action);
+    QString makeAccount(const QString &realName, const QString &password, const QString &hostname, bool autoLogin, const QString &hint,
+                        const QString &picture);
     bool refuse(const QString &name, const QString &sentence);
     void removeEarlierAccount();
     void prepareWallet(const struct passwd *pw, const QString &password);

@@ -192,6 +192,25 @@
         </message>
     </context>
     <context>
+        <name>NoPasswordDialog</name>
+        <message>
+            <source>Use a password</source>
+            <translation>Uporabi geslo</translation>
+        </message>
+        <message>
+            <source>Go without a password</source>
+            <translation>Nadaljuj brez gesla</translation>
+        </message>
+        <message>
+            <source>No password is very insecure</source>
+            <translation>Račun brez gesla je zelo nevaren</translation>
+        </message>
+        <message>
+            <source>This is not recommended. Anyone who can touch this PC can open everything on it, and a bad app could take full control without asking.</source>
+            <translation>To ni priporočljivo. Kdor koli ima dostop do tega računalnika, lahko odpre vse, kar je v njem, zlonamerna aplikacija pa lahko brez vprašanja prevzame popoln nadzor.</translation>
+        </message>
+    </context>
+    <context>
         <name>PrintDialog</name>
         <message>
             <source>Print</source>

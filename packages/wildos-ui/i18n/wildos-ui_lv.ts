@@ -192,6 +192,25 @@
         </message>
     </context>
     <context>
+        <name>NoPasswordDialog</name>
+        <message>
+            <source>Use a password</source>
+            <translation>Izmantot paroli</translation>
+        </message>
+        <message>
+            <source>Go without a password</source>
+            <translation>Turpināt bez paroles</translation>
+        </message>
+        <message>
+            <source>No password is very insecure</source>
+            <translation>Konts bez paroles ir ļoti nedrošs</translation>
+        </message>
+        <message>
+            <source>This is not recommended. Anyone who can touch this PC can open everything on it, and a bad app could take full control without asking.</source>
+            <translation>Tas nav ieteicams. Ikviens, kam ir piekļuve šim datoram, var atvērt visu, kas tajā ir, un ļaunprātīga lietotne var bez vaicāšanas pārņemt pilnu kontroli.</translation>
+        </message>
+    </context>
+    <context>
         <name>PrintDialog</name>
         <message>
             <source>Print</source>

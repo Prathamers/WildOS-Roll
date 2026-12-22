@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>Jatka</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>Jatka ilman salasanaa</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>Levyn salasanan käyttäminen sisäänkirjautumiseen on turvallisempaa. Kirjoitat käynnistyksessä edelleen vain yhden salasanan, ja tililläsi säilyy salasana.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Automaattinen sisäänkirjautuminen on turvallisempi. Aseta tähän salasana ja ota se sitten käyttöön kohdassa Asetukset &gt; Tilit &gt; Kirjautumisvaihtoehdot.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

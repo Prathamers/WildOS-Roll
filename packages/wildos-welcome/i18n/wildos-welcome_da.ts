@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>Fortsæt</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>Fortsæt uden adgangskode</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>Det er sikrere at bruge din diskadgangskode til at logge på. Du skriver stadig kun én adgangskode ved start, og din konto beholder en.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Automatisk logon er sikrere. Vælg en adgangskode her, og slå det derefter til i Indstillinger &gt; Konti &gt; Indstillinger for logon.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>Co jednotlivé úrovně znamenají</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>Váš účet nemá heslo, takže tato možnost chrání jen účty ostatních lidí.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12542,6 +12546,18 @@
             <source>Delete account and data</source>
             <translation>Odstranit účet a data</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>Vytvořit ho bez hesla</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>Vytvořit bez hesla</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Automatické přihlášení je bezpečnější. S heslem si ho daná osoba může sama zapnout v části Nastavení &gt; Účty &gt; Možnosti přihlášení.</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18297,6 +18313,10 @@
             <source>Show the screen saver</source>
             <translation>Zobrazit spořič obrazovky</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Váš účet nemá heslo, takže obrazovku může odemknout kdokoli.</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19857,6 +19877,66 @@
             <source>Remove %1</source>
             <translation>Odebrat %1</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>Vyžaduje heslo účtu. Nejdřív ho přidejte.</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>Heslo přidáno</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>Heslo odebráno</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>Heslo nebylo odebráno</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>Váš účet nemá heslo. Kdokoli s přístupem k tomuto počítači může otevřít vše, co v něm je.</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>Odebrat heslo</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>Přidat heslo</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Váš účet nemá heslo, takže obrazovku může odemknout kdokoli.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>Váš účet nemá heslo, ale uložená hesla ho stále používají. Zadejte ho a od této chvíle se budou otevírat sama.</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>Kdokoli zapne tento počítač, dostane se k vašim souborům a uloženým heslům. Váš účet nemá heslo, takže není co zadávat.</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>Nejdřív zadejte aktuální heslo.</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>Ponechat heslo</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>Odebrat moje heslo</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>Automatické přihlášení níže na této stránce je bezpečnější. Počítač se po spuštění otevře sám a váš účet si heslo ponechá.</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>Zadejte nové heslo dvakrát. Od této chvíle se jím budete přihlašovat a budou ho vyžadovat výzvy správce.</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20437,6 +20517,10 @@
         <message>
             <source>Restart now</source>
             <translation>Restartovat hned</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>Váš účet nemá heslo, které by se dalo vyžadovat. Nejdřív ho přidejte v části Účty &gt; Možnosti přihlášení.</translation>
         </message>
     </context>
     <context>
@@ -23259,6 +23343,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>Toto uživatelské jméno je obsazené.</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>Váš účet má teď heslo. Použijte ho při příštím přihlášení.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>Teď se přihlašujete bez hesla. Kdykoli ho zde můžete přidat.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>Teď se přihlašujete bez hesla. Uložená hesla se stále otevírají tím starým, takže o něj mohou aplikace žádat.</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>Uložená hesla stále používají heslo. Zadejte ho a budou se otevírat bez něj.</translation>
         </message>
     </context>
     <context>

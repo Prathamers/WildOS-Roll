@@ -1150,6 +1150,10 @@
             <source>What each level means</source>
             <translation>Mitä kukin taso tarkoittaa</translation>
         </message>
+        <message>
+            <source>Your account has no password, so this only protects other people's accounts.</source>
+            <translation>Tililläsi ei ole salasanaa, joten tämä suojaa vain muiden tilejä.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -12534,6 +12538,18 @@
             <source>Delete account and data</source>
             <translation>Poista tili ja tiedot</translation>
         </message>
+        <message>
+            <source>Create it without a password</source>
+            <translation>Luo se ilman salasanaa</translation>
+        </message>
+        <message>
+            <source>Create without a password</source>
+            <translation>Luo ilman salasanaa</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. With a password, they can turn it on for themselves in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Automaattinen sisäänkirjautuminen on turvallisempi. Kun tilillä on salasana, sen käyttäjä voi ottaa toiminnon itse käyttöön kohdassa Asetukset &gt; Tilit &gt; Kirjautumisvaihtoehdot.</translation>
+        </message>
     </context>
     <context>
         <name>PageError</name>
@@ -18282,6 +18298,10 @@
             <source>Show the screen saver</source>
             <translation>Näytä näytönsäästäjä</translation>
         </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Tililläsi ei ole salasanaa, joten kuka tahansa voi avata näytön lukituksen.</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
@@ -19842,6 +19862,66 @@
             <source>Remove %1</source>
             <translation>Poista %1</translation>
         </message>
+        <message>
+            <source>Needs an account password. Add one first.</source>
+            <translation>Edellyttää tilin salasanaa. Lisää ensin salasana.</translation>
+        </message>
+        <message>
+            <source>Password added</source>
+            <translation>Salasana lisätty</translation>
+        </message>
+        <message>
+            <source>Password removed</source>
+            <translation>Salasana poistettu</translation>
+        </message>
+        <message>
+            <source>The password was not removed</source>
+            <translation>Salasanaa ei poistettu</translation>
+        </message>
+        <message>
+            <source>Your account has no password. Anyone who can touch this PC can open everything on it.</source>
+            <translation>Tililläsi ei ole salasanaa. Kuka tahansa, joka pääsee tämän tietokoneen ääreen, voi avata kaiken siinä olevan.</translation>
+        </message>
+        <message>
+            <source>Remove your password</source>
+            <translation>Poista salasanasi</translation>
+        </message>
+        <message>
+            <source>Add a password</source>
+            <translation>Lisää salasana</translation>
+        </message>
+        <message>
+            <source>Your account has no password, so anyone can unlock the screen.</source>
+            <translation>Tililläsi ei ole salasanaa, joten kuka tahansa voi avata näytön lukituksen.</translation>
+        </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one. Type it, and they open by themselves from now on.</source>
+            <translation>Tililläsi ei ole salasanaa, mutta tallennetut salasanasi käyttävät vielä sellaista. Kirjoita se, niin ne avautuvat tästä lähtien itsestään.</translation>
+        </message>
+        <message>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords. Your account has no password, so there is nothing to type.</source>
+            <translation>Kuka tahansa, joka käynnistää tämän tietokoneen, pääsee tiedostoihisi ja tallennettuihin salasanoihisi. Tililläsi ei ole salasanaa, joten mitään ei tarvitse kirjoittaa.</translation>
+        </message>
+        <message>
+            <source>Type your current password first.</source>
+            <translation>Kirjoita ensin nykyinen salasanasi.</translation>
+        </message>
+        <message>
+            <source>Keep my password</source>
+            <translation>Säilytä salasanani</translation>
+        </message>
+        <message>
+            <source>Remove my password</source>
+            <translation>Poista salasanani</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in, further down this page, is safer. The PC opens by itself when it starts, and your account keeps its password.</source>
+            <translation>Alempana tällä sivulla oleva automaattinen sisäänkirjautuminen on turvallisempi. Tietokone avautuu käynnistyessään itsestään, ja tilisi salasana säilyy.</translation>
+        </message>
+        <message>
+            <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
+            <translation>Kirjoita uusi salasana kahdesti. Kirjaudut sillä tästä lähtien sisään, ja järjestelmänvalvojan kehotteet pyytävät sitä.</translation>
+        </message>
     </context>
     <context>
         <name>SlowBounceKeysPage</name>
@@ -20422,6 +20502,10 @@
         <message>
             <source>Restart now</source>
             <translation>Käynnistä uudelleen nyt</translation>
+        </message>
+        <message>
+            <source>Your account has no password to ask for. Add one in Accounts &gt; Sign-in options first.</source>
+            <translation>Tililläsi ei ole salasanaa, jota pyytää. Lisää ensin salasana kohdassa Tilit &gt; Kirjautumisvaihtoehdot.</translation>
         </message>
     </context>
     <context>
@@ -23243,6 +23327,22 @@
         <message>
             <source>That user name is taken.</source>
             <translation>Käyttäjänimi on jo käytössä.</translation>
+        </message>
+        <message>
+            <source>Your account has a password now. Use it next time you sign in.</source>
+            <translation>Tililläsi on nyt salasana. Käytä sitä, kun kirjaudut seuraavan kerran sisään.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. You can add one here at any time.</source>
+            <translation>Kirjaudut nyt sisään ilman salasanaa. Voit lisätä salasanan tässä milloin tahansa.</translation>
+        </message>
+        <message>
+            <source>You sign in without a password now. Your saved passwords still open with the old one, so apps may ask you for it.</source>
+            <translation>Kirjaudut nyt sisään ilman salasanaa. Tallennetut salasanasi avautuvat vielä vanhalla, joten sovellukset voivat pyytää sitä.</translation>
+        </message>
+        <message>
+            <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
+            <translation>Tallennetut salasanasi käyttävät vielä salasanaa. Kirjoita se, niin ne avautuvat jatkossa ilman sitä.</translation>
         </message>
     </context>
     <context>

@@ -192,6 +192,25 @@
         </message>
     </context>
     <context>
+        <name>NoPasswordDialog</name>
+        <message>
+            <source>Use a password</source>
+            <translation>পাসওয়ার্ড ব্যবহার করুন</translation>
+        </message>
+        <message>
+            <source>Go without a password</source>
+            <translation>পাসওয়ার্ড ছাড়াই এগিয়ে যান</translation>
+        </message>
+        <message>
+            <source>No password is very insecure</source>
+            <translation>পাসওয়ার্ড না থাকা খুবই অনিরাপদ</translation>
+        </message>
+        <message>
+            <source>This is not recommended. Anyone who can touch this PC can open everything on it, and a bad app could take full control without asking.</source>
+            <translation>এটি সুপারিশ করা হয় না। এই পিসি যে কেউ হাতে পেলে এর সবকিছু খুলতে পারবে, আর কোনো ক্ষতিকর অ্যাপ না জিজ্ঞেস করেই পুরো নিয়ন্ত্রণ নিতে পারে।</translation>
+        </message>
+    </context>
+    <context>
         <name>PrintDialog</name>
         <message>
             <source>Print</source>

@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>அமைப்புகள்</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>உங்கள் கணக்கிற்குக் கடவுச்சொல் இல்லை, ஆனால் சேமித்த கடவுச்சொற்கள் இன்னும் ஒன்றைப் பயன்படுத்துகின்றன, எனவே பயன்பாடுகள் அதைக் கேட்கலாம். ஒருமுறை உள்ளிட்டால் அவை தானாகவே திறக்கும்.</translation>
+        </message>
     </context>
 </TS>

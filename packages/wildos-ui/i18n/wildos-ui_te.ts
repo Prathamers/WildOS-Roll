@@ -192,6 +192,25 @@
         </message>
     </context>
     <context>
+        <name>NoPasswordDialog</name>
+        <message>
+            <source>Use a password</source>
+            <translation>పాస్‌వర్డ్ ఉపయోగించు</translation>
+        </message>
+        <message>
+            <source>Go without a password</source>
+            <translation>పాస్‌వర్డ్ లేకుండా ముందుకు సాగు</translation>
+        </message>
+        <message>
+            <source>No password is very insecure</source>
+            <translation>పాస్‌వర్డ్ లేకపోవడం చాలా ప్రమాదకరం</translation>
+        </message>
+        <message>
+            <source>This is not recommended. Anyone who can touch this PC can open everything on it, and a bad app could take full control without asking.</source>
+            <translation>ఇది సిఫార్సు చేయబడదు. ఈ PCని అందుకోగల ఎవరైనా అందులోని అన్నింటినీ తెరవగలరు, అలాగే హానికరమైన యాప్ అడగకుండానే పూర్తి నియంత్రణ తీసుకోవచ్చు.</translation>
+        </message>
+    </context>
+    <context>
         <name>PrintDialog</name>
         <message>
             <source>Print</source>

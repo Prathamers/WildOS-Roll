@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>계속</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>암호 없이 계속</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>디스크 암호로 로그인하는 것이 더 안전합니다. 시작할 때 입력하는 암호는 그대로 하나이고 계정의 암호도 유지됩니다.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>자동 로그인이 더 안전합니다. 여기에서 암호를 설정한 다음 설정 &gt; 계정 &gt; 로그인 옵션에서 켜세요.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

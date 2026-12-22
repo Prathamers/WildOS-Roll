@@ -192,6 +192,25 @@
         </message>
     </context>
     <context>
+        <name>NoPasswordDialog</name>
+        <message>
+            <source>Use a password</source>
+            <translation>Χρήση κωδικού πρόσβασης</translation>
+        </message>
+        <message>
+            <source>Go without a password</source>
+            <translation>Συνέχεια χωρίς κωδικό πρόσβασης</translation>
+        </message>
+        <message>
+            <source>No password is very insecure</source>
+            <translation>Χωρίς κωδικό πρόσβασης δεν υπάρχει ασφάλεια</translation>
+        </message>
+        <message>
+            <source>This is not recommended. Anyone who can touch this PC can open everything on it, and a bad app could take full control without asking.</source>
+            <translation>Δεν συνιστάται. Όποιος έχει πρόσβαση σε αυτόν τον υπολογιστή μπορεί να ανοίξει τα πάντα σε αυτόν και μια κακόβουλη εφαρμογή θα μπορούσε να αποκτήσει πλήρη έλεγχο χωρίς να ρωτήσει.</translation>
+        </message>
+    </context>
+    <context>
         <name>PrintDialog</name>
         <message>
             <source>Print</source>

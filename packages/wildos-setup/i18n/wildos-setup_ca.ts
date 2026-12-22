@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>Configuració</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>El vostre compte no té contrasenya, però les contrasenyes desades encara en fan servir una, i les aplicacions la poden demanar. Escriviu-la una vegada i s'obriran soles.</translation>
+        </message>
     </context>
 </TS>

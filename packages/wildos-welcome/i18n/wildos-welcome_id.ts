@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>Lanjutkan</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>Lanjutkan tanpa kata sandi</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>Menggunakan kata sandi disk untuk masuk lebih aman. Anda tetap hanya mengetik satu kata sandi saat memulai, dan akun Anda tetap memilikinya.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Masuk otomatis lebih aman. Buat kata sandi di sini, lalu aktifkan di Pengaturan &gt; Akun &gt; Opsi masuk.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

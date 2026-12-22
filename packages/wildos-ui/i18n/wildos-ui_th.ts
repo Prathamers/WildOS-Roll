@@ -192,6 +192,25 @@
         </message>
     </context>
     <context>
+        <name>NoPasswordDialog</name>
+        <message>
+            <source>Use a password</source>
+            <translation>ใช้รหัสผ่าน</translation>
+        </message>
+        <message>
+            <source>Go without a password</source>
+            <translation>ดำเนินการโดยไม่มีรหัสผ่าน</translation>
+        </message>
+        <message>
+            <source>No password is very insecure</source>
+            <translation>การไม่มีรหัสผ่านไม่ปลอดภัยอย่างมาก</translation>
+        </message>
+        <message>
+            <source>This is not recommended. Anyone who can touch this PC can open everything on it, and a bad app could take full control without asking.</source>
+            <translation>ไม่แนะนำให้ทำเช่นนี้ ใครก็ตามที่เข้าถึงพีซีเครื่องนี้ได้จะเปิดทุกอย่างในเครื่องได้ และแอปที่เป็นอันตรายอาจเข้าควบคุมทั้งหมดได้โดยไม่ถาม</translation>
+        </message>
+    </context>
+    <context>
         <name>PrintDialog</name>
         <message>
             <source>Print</source>

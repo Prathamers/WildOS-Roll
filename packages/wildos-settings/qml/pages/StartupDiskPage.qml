@@ -323,7 +323,9 @@ PageScroll {
                         color: UI.Style.ink
                     }
                     title: qsTr("Ask for my password before starting another system")
-                    description: qsTr("Stops someone else starting Windows or a USB stick on this PC. The PC's own start-up menu is separate. Set a firmware password to close that too.")
+                    description: Users.me.noPassword === true && !StartupDisk.encrypted
+                        ? qsTr("Your account has no password to ask for. Add one in Accounts > Sign-in options first.")
+                        : qsTr("Stops someone else starting Windows or a USB stick on this PC. The PC's own start-up menu is separate. Set a firmware password to close that too.")
 
                     UI.Toggle {
                         anchors.verticalCenter: parent.verticalCenter

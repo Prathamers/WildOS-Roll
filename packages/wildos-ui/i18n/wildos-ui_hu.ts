@@ -192,6 +192,25 @@
         </message>
     </context>
     <context>
+        <name>NoPasswordDialog</name>
+        <message>
+            <source>Use a password</source>
+            <translation>Jelszó használata</translation>
+        </message>
+        <message>
+            <source>Go without a password</source>
+            <translation>Továbblépés jelszó nélkül</translation>
+        </message>
+        <message>
+            <source>No password is very insecure</source>
+            <translation>A jelszó hiánya nagyon veszélyes</translation>
+        </message>
+        <message>
+            <source>This is not recommended. Anyone who can touch this PC can open everything on it, and a bad app could take full control without asking.</source>
+            <translation>Ez nem ajánlott. Bárki, aki hozzáfér ehhez a számítógéphez, mindent megnyithat rajta, egy rosszindulatú alkalmazás pedig kérdés nélkül teljesen átveheti az irányítást.</translation>
+        </message>
+    </context>
+    <context>
         <name>PrintDialog</name>
         <message>
             <source>Print</source>

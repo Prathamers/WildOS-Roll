@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>Devam</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>Parola olmadan devam et</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>Oturum açmak için disk parolanızı kullanmak daha güvenlidir. Başlangıçta yine tek parola yazarsınız ve hesabınızın parolası kalır.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Otomatik oturum açma daha güvenlidir. Burada bir parola belirleyin, ardından Ayarlar &gt; Hesaplar &gt; Oturum açma seçenekleri bölümünden açın.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

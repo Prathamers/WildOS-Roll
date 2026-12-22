@@ -103,6 +103,18 @@
             <source>Continue</source>
             <translation>Folytatás</translation>
         </message>
+        <message>
+            <source>Continue without a password</source>
+            <translation>Folytatás jelszó nélkül</translation>
+        </message>
+        <message>
+            <source>Using your disk password to sign in is safer. You still type only one password at start-up, and your account keeps one.</source>
+            <translation>Biztonságosabb a lemezjelszóval bejelentkezni. Indításkor így is csak egy jelszót kell beírni, és a fiók jelszava is megmarad.</translation>
+        </message>
+        <message>
+            <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
+            <translation>Az automatikus bejelentkezés biztonságosabb. Adjon meg itt egy jelszót, majd kapcsolja be itt: Beállítások &gt; Fiókok &gt; Bejelentkezési lehetőségek.</translation>
+        </message>
     </context>
     <context>
         <name>Background</name>

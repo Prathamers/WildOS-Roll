@@ -63,5 +63,9 @@
             <source>Settings</source>
             <translation>Beállítások</translation>
         </message>
+        <message>
+            <source>Your account has no password, but your saved passwords still use one, so apps may ask for it. Type it once and they open by themselves.</source>
+            <translation>A fióknak nincs jelszava, de a mentett jelszavak még használnak egyet, ezért az alkalmazások kérhetik. Írja be egyszer, és maguktól megnyílnak.</translation>
+        </message>
     </context>
 </TS>
