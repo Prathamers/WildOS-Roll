@@ -220,14 +220,15 @@ install(PROGRAMS data/wildos-radios-idle DESTINATION ${CMAKE_INSTALL_PREFIX}/lib
 install(FILES data/wildos-usb-lock.service data/wildos-radios-idle.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system)
 install(FILES data/wildos-advanced-session.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/user)
 # Updates in the background (updates-background): installing Wild OS
-# updates by themselves when chosen, learning active hours, restarting
+# updates by themselves when chosen, checking when the screen is locked, learning active hours, restarting
 # while nobody is signed in, and a pause that apt's daily check and the
 # automatic security updates both obey.
 install(FILES data/wildos-auto-update.service data/wildos-auto-update.timer data/wildos-active-hours.service data/wildos-active-hours.timer
-    data/wildos-update-restart.service data/wildos-update-restart.timer
+    data/wildos-update-restart.service data/wildos-update-restart.timer data/wildos-away-update.service
     DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system)
 install(FILES data/updates-paused.conf DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system/apt-daily.service.d RENAME wildos-pause.conf)
 install(FILES data/updates-paused.conf DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system/apt-daily-upgrade.service.d RENAME wildos-pause.conf)
+install(FILES data/50-wildos-away-update.rules DESTINATION ${CMAKE_INSTALL_DATADIR}/polkit-1/rules.d)
 # Opened from About > Credits. Not under /usr/share/doc, which the ISO
 # leaves out.
 install(FILES data/fluent/LICENSE DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos-settings/licences RENAME fluent-ui-system-icons.txt)

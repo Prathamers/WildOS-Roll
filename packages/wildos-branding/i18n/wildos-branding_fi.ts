@@ -1691,6 +1691,25 @@
         </message>
     </context>
     <context>
+        <name>LockUpdates</name>
+        <message>
+            <source>Any updates will be installed while you're away</source>
+            <translation>Mahdolliset päivitykset asennetaan poissa ollessasi</translation>
+        </message>
+        <message>
+            <source>Any updates will be installed while you're away, with a restart if needed</source>
+            <translation>Mahdolliset päivitykset asennetaan poissa ollessasi, ja tietokone käynnistyy tarvittaessa uudelleen</translation>
+        </message>
+        <message>
+            <source>Wild OS will restart to finish updating while you're away</source>
+            <translation>Wild OS käynnistyy poissa ollessasi uudelleen päivityksen viimeistelemiseksi</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Viimeistele päivitys käynnistämällä uudelleen</translation>
+        </message>
+    </context>
+    <context>
         <name>Logout</name>
         <message>
             <source>Installing updates and restarting in 1 second</source>

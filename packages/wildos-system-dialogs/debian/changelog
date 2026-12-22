@@ -1,3 +1,10 @@
+wildos-system-dialogs (0.1.56) trixie; urgency=medium
+
+  * Locking the screen starts a check for updates, and tells the lock screen
+    whether updates will be installed while you are away.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 20:30:00 +0000
+
 wildos-system-dialogs (0.1.55) trixie; urgency=medium
 
   * An administrator without a password gets the same prompt with Yes

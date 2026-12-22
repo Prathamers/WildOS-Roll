@@ -21,7 +21,8 @@ Keys, in the order printed:
                      "current" would be a guess.
   by=you|auto|background
                      Who is installing or checking: "auto" is apt's daily
-                     refresh and the automatic security updates,
+                     refresh, the check when the screen locks and
+                     the automatic security updates,
                      "background" Wild OS updates installing by themselves
                      (Install updates automatically, in Settings).
   waiting=yes|no     The install is queued, or waiting for apt's lock or
@@ -1028,7 +1029,7 @@ def main():
         busy, by = "installing", "you"
     elif ROLE_REFRESH_CACHE in roles or checker():
         busy, by = "checking", "you"
-    elif unit_busy("apt-daily.service"):
+    elif unit_busy("apt-daily.service") or unit_busy("wildos-away-update.service"):
         busy, by = "checking", "auto"
     else:
         busy, by = "", ""

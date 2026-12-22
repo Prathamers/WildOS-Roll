@@ -1,6 +1,7 @@
 #include "prompts.h"
 
 #include "clockformat.h"
+#include "lockupdates.h"
 #include "updaterestart.h"
 
 #include <KConfigGroup>
@@ -193,6 +194,18 @@ bool quietForUpdates(const QDateTime &now)
     }
     const int hour = now.time().hour();
     return start < end ? hour >= start && hour < end : hour >= start || hour < end;
+}
+
+// Not in a session that never updates: the live one, recovery mode or a
+// restore point (the conditions of wildos-auto-update.service).
+bool updatesHere()
+{
+    QFile file(QStringLiteral("/proc/cmdline"));
+    if (!file.open(QIODevice::ReadOnly)) {
+        return false;
+    }
+    const QByteArray line = file.readAll();
+    return !line.contains("rd.live.image") && !line.contains("wildos.mode=recovery") && !line.contains("wildos.snapshot");
 }
 
 // "Tonight at 23:00", "Tomorrow at 12:00", in the regional format chosen in
@@ -443,6 +456,12 @@ void Prompts::watch()
     m_restartCheck.setInterval(30 * 1000);
     connect(&m_restartCheck, &QTimer::timeout, this, &Prompts::checkRestart);
     m_restartCheck.start();
+
+    m_lockLine.setInterval(30 * 1000);
+    connect(&m_lockLine, &QTimer::timeout, this, &Prompts::tellLockScreen);
+    QDBusConnection::sessionBus().connect(QStringLiteral("org.freedesktop.ScreenSaver"), QStringLiteral("/ScreenSaver"),
+                                          QStringLiteral("org.freedesktop.ScreenSaver"), QStringLiteral("ActiveChanged"), this,
+                                          SLOT(screenLocked(bool)));
     listen32bit();
 }
 
@@ -1055,6 +1074,43 @@ bool Prompts::checkAutoRestart(const QDateTime &now)
         startCountdown(true);
     }
     return true;
+}
+
+// Locking the PC is when most people leave it to update, so that is when to
+// look for updates (#441). The lock screen is up by the time this is heard,
+// and nothing in it waits for this.
+void Prompts::screenLocked(bool locked)
+{
+    if (!locked) {
+        m_lockLine.stop();
+        LockUpdates::write({});
+        return;
+    }
+    LockUpdates::check();
+    tellLockScreen();
+    m_lockLine.start();
+}
+
+// The answers come from what decides the restart itself, so the line and
+// what happens can't differ.
+void Prompts::tellLockScreen()
+{
+    const QDateTime now = QDateTime::currentDateTime();
+    LockUpdates::State state;
+    const KConfigGroup schedule = systemGroup(QStringLiteral("/etc/wildos/updates-schedule"), QStringLiteral("Updates"));
+    state.held = schedule.readEntry("PausedUntil", qint64(0)) > now.toSecsSinceEpoch() || !updatesHere();
+    if (!state.held) {
+        LockUpdates::read(&state);
+        state.restartPending = restartPending();
+        state.autoRestart = QFileInfo::exists(restartChoice);
+        // Time for the notice and the countdown, and for the install when
+        // that is still to come.
+        const int needed = state.restartPending ? noticeMinutes + 5 : 60;
+        state.outsideActiveHours = !quietForUpdates(now) && !quietForUpdates(now.addSecs(needed * 60));
+        state.nothingHoldsRestart = state.autoRestart && state.outsideActiveHours
+            && (!m_autoHeldUntil.isValid() || now >= m_autoHeldUntil) && !busy(true) && aloneOnPc();
+    }
+    LockUpdates::write(LockUpdates::line(state));
 }
 
 void Prompts::dropAutoRestart()

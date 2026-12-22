@@ -1692,6 +1692,25 @@
         </message>
     </context>
     <context>
+        <name>LockUpdates</name>
+        <message>
+            <source>Any updates will be installed while you're away</source>
+            <translation>Jei bus naujinimų, jie bus įdiegti, kol jūsų nėra</translation>
+        </message>
+        <message>
+            <source>Any updates will be installed while you're away, with a restart if needed</source>
+            <translation>Jei bus naujinimų, jie bus įdiegti, kol jūsų nėra, prireikus paleidžiant iš naujo</translation>
+        </message>
+        <message>
+            <source>Wild OS will restart to finish updating while you're away</source>
+            <translation>Wild OS bus paleista iš naujo, kad užbaigtų naujinimą, kol jūsų nėra</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Paleiskite iš naujo, kad baigtumėte naujinti</translation>
+        </message>
+    </context>
+    <context>
         <name>Logout</name>
         <message>
             <source>Installing updates and restarting in 1 second</source>

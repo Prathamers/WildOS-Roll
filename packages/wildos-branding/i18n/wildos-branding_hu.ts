@@ -1690,6 +1690,25 @@
         </message>
     </context>
     <context>
+        <name>LockUpdates</name>
+        <message>
+            <source>Any updates will be installed while you're away</source>
+            <translation>Az esetleges frissítések a távollétében települnek</translation>
+        </message>
+        <message>
+            <source>Any updates will be installed while you're away, with a restart if needed</source>
+            <translation>Az esetleges frissítések a távollétében települnek, szükség esetén újraindítással</translation>
+        </message>
+        <message>
+            <source>Wild OS will restart to finish updating while you're away</source>
+            <translation>A Wild OS a távollétében újraindul a frissítés befejezéséhez</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Indítsa újra a frissítés befejezéséhez</translation>
+        </message>
+    </context>
+    <context>
         <name>Logout</name>
         <message>
             <source>Installing updates and restarting in 1 second</source>

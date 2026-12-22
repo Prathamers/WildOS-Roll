@@ -1692,6 +1692,25 @@
         </message>
     </context>
     <context>
+        <name>LockUpdates</name>
+        <message>
+            <source>Any updates will be installed while you're away</source>
+            <translation>Доступна ажурирања ће се инсталирати док вас нема</translation>
+        </message>
+        <message>
+            <source>Any updates will be installed while you're away, with a restart if needed</source>
+            <translation>Доступна ажурирања ће се инсталирати док вас нема, уз поновно покретање ако је потребно</translation>
+        </message>
+        <message>
+            <source>Wild OS will restart to finish updating while you're away</source>
+            <translation>Wild OS ће се поново покренути да заврши ажурирање док вас нема</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Поново покрените да бисте завршили ажурирање</translation>
+        </message>
+    </context>
+    <context>
         <name>Logout</name>
         <message>
             <source>Installing updates and restarting in 1 second</source>

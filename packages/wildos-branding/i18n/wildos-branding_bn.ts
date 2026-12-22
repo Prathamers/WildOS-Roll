@@ -1691,6 +1691,25 @@
         </message>
     </context>
     <context>
+        <name>LockUpdates</name>
+        <message>
+            <source>Any updates will be installed while you're away</source>
+            <translation>আপনি দূরে থাকার সময় কোনো আপডেট থাকলে ইনস্টল হবে</translation>
+        </message>
+        <message>
+            <source>Any updates will be installed while you're away, with a restart if needed</source>
+            <translation>আপনি দূরে থাকার সময় কোনো আপডেট থাকলে ইনস্টল হবে, দরকার হলে রিস্টার্ট সহ</translation>
+        </message>
+        <message>
+            <source>Wild OS will restart to finish updating while you're away</source>
+            <translation>আপনি দূরে থাকার সময় আপডেট শেষ করতে Wild OS রিস্টার্ট হবে</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>আপডেট শেষ করতে রিস্টার্ট করুন</translation>
+        </message>
+    </context>
+    <context>
         <name>Logout</name>
         <message>
             <source>Installing updates and restarting in 1 second</source>

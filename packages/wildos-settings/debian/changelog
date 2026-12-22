@@ -1,3 +1,12 @@
+wildos-settings (0.1.312) trixie; urgency=medium
+
+  * Locking the screen checks for updates, at most once an hour and not on
+    battery or a metered connection. With "Install updates automatically"
+    on, what it finds is installed. When to restart is still only what
+    Settings > Updates says.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 22 Dec 2026 20:30:00 +0000
+
 wildos-settings (0.1.311) trixie; urgency=medium
 
   * Personalisation's Transparency effects switch shows whether they are

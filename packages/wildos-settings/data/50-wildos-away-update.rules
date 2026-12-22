@@ -1,0 +1,12 @@
+// The session asks for a check for updates when its screen is locked
+// (wildos-dialogs), when nobody is there to type a password. Starting this
+// one service is all it allows: it takes nothing from whoever asks, checks at
+// most once an hour, and installs only what Settings > Updates already
+// installs by itself.
+polkit.addRule(function (action, subject) {
+    if (action.id == "org.freedesktop.systemd1.manage-units" &&
+            action.lookup("unit") == "wildos-away-update.service" && action.lookup("verb") == "start" &&
+            subject.local && subject.active) {
+        return polkit.Result.YES;
+    }
+});

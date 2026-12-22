@@ -1690,6 +1690,25 @@
         </message>
     </context>
     <context>
+        <name>LockUpdates</name>
+        <message>
+            <source>Any updates will be installed while you're away</source>
+            <translation>Nếu có bản cập nhật, chúng sẽ được cài đặt khi bạn vắng mặt</translation>
+        </message>
+        <message>
+            <source>Any updates will be installed while you're away, with a restart if needed</source>
+            <translation>Nếu có bản cập nhật, chúng sẽ được cài đặt khi bạn vắng mặt, và PC khởi động lại nếu cần</translation>
+        </message>
+        <message>
+            <source>Wild OS will restart to finish updating while you're away</source>
+            <translation>Wild OS sẽ khởi động lại để hoàn tất cập nhật khi bạn vắng mặt</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Khởi động lại để hoàn tất cập nhật</translation>
+        </message>
+    </context>
+    <context>
         <name>Logout</name>
         <message>
             <source>Installing updates and restarting in 1 second</source>

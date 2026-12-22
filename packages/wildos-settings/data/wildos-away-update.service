@@ -1,0 +1,14 @@
+[Unit]
+Description=Check for updates as the screen is locked
+Documentation=file:///usr/libexec/wildos/updates-background
+ConditionKernelCommandLine=!wildos.mode=recovery
+ConditionKernelCommandLine=!wildos.snapshot
+ConditionKernelCommandLine=!rd.live.image
+
+[Service]
+Type=oneshot
+ExecCondition=/usr/libexec/wildos/updates-background allowed
+ExecStart=/usr/libexec/wildos/updates-background away
+TimeoutStartSec=20min
+Nice=10
+IOSchedulingClass=idle

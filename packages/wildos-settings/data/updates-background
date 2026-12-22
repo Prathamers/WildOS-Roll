@@ -12,6 +12,11 @@ systemd; changes only the files named below.
   updates-background install      installs waiting Wild OS updates when
                                   "Install updates automatically" is on,
                                   then asks for a restart if one is needed.
+  updates-background away         checks for updates when the screen is
+                                  locked, unless that was done within the
+                                  hour, and leaves installing to the choice
+                                  above. Started by the session
+                                  (wildos-dialogs, wildos-away-update).
   updates-background learn        notes once an hour whether someone is
                                   using the PC, for automatic active hours.
   updates-background restart      restarts to finish updating when "When a
@@ -47,6 +52,7 @@ LEARNED = "/var/lib/wildos/active-hours"
 RESTART = "/etc/apt/apt.conf.d/52wildos-restart"
 RUN_DIR = "/run/wildos-updates"
 REBOOT_REQUIRED = "/run/reboot-required"
+AWAY_STAMP = os.path.join(RUN_DIR, "away-checked")
 
 DEFAULT_HOURS = (8, 17)
 # Windows' longest span of active hours.
@@ -60,6 +66,9 @@ ENOUGH_SAMPLES = 48
 # A restart needs the PC to have been up this long, so nothing that asks
 # for one again at every start-up can keep it restarting.
 SETTLED_SECONDS = 30 * 60
+
+# Locking the PC again and again asks the update servers once an hour at most.
+AWAY_GAP = 60 * 60
 
 # What only takes effect after a restart, as Settings decides for the
 # updates it installs (updates.cpp needsRestart).
@@ -219,15 +228,79 @@ def apt_value(key):
     return match.group(1) if match else ""
 
 
+def checks_on():
+    return subprocess.run(["systemctl", "is-enabled", "--quiet", "apt-daily.timer"]).returncode == 0
+
+
+def refresh():
+    return subprocess.run(["apt-get", "update", "-q", "-o", "DPkg::Lock::Timeout=600"],
+                          stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode
+
+
+def on_battery():
+    """As unattended-upgrades asks: only a plain no is a no."""
+    try:
+        return subprocess.run(["on_ac_power"]).returncode == 1
+    except OSError:
+        return False
+
+
+def network(name):
+    try:
+        out = subprocess.run(["busctl", "--timeout=5", "get-property", "org.freedesktop.NetworkManager",
+                              "/org/freedesktop/NetworkManager", "org.freedesktop.NetworkManager", name],
+                             capture_output=True, text=True, timeout=10).stdout
+    except (OSError, subprocess.SubprocessError):
+        return 0
+    return number(out.split()[-1]) if out.split() else 0
+
+
+def metered():
+    # NetworkManager's yes and guessed yes.
+    return network("Metered") in (1, 3)
+
+
+def offline():
+    # Asleep, disconnected, disconnecting and a link-local address only.
+    return network("State") in (10, 20, 30, 50)
+
+
+def last_check():
+    """When the lists were last fetched, by anyone. apt gives the lists the
+    server's times, so the folder it downloads them into tells."""
+    newest = 0
+    for path in (AWAY_STAMP, "/var/lib/apt/periodic/update-success-stamp", "/var/lib/apt/periodic/update-stamp",
+                 "/var/lib/apt/lists/partial"):
+        try:
+            newest = max(newest, os.stat(path).st_mtime)
+        except OSError:
+            pass
+    return newest
+
+
+def away():
+    if paused() or not checks_on() or on_battery() or offline() or metered():
+        return 0
+    # A time still to come is from a clock that has been put right since.
+    if 0 <= time.time() - last_check() < AWAY_GAP:
+        return 0
+    write_file(AWAY_STAMP, "")
+    if os.path.exists(AUTO_INSTALL):
+        # Its own service, so there is one install at a time, and the next
+        # one is counted from this.
+        return subprocess.run(["systemctl", "start", "--no-block", "wildos-auto-update.service"]).returncode
+    # A check that failed is not worth a failed service: the daily one comes.
+    refresh()
+    return 0
+
+
 def install():
     if not os.path.exists(AUTO_INSTALL) or paused():
         return 0
     # The daily check stays off when it was turned off for privacy
     # (Welcome, Settings > Privacy): then only lists already fetched count.
-    checks_on = subprocess.run(["systemctl", "is-enabled", "--quiet", "apt-daily.timer"]).returncode == 0
-    if checks_on:
-        subprocess.run(["apt-get", "update", "-q", "-o", "DPkg::Lock::Timeout=600"],
-                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    if checks_on():
+        refresh()
 
     # unattended-upgrades does the installing, with everything it already
     # does safely (conffile prompts, battery, metered connections, a
@@ -323,12 +396,14 @@ def main():
             return 0
     if command == "install":
         return install()
+    if command == "away":
+        return away()
     if command == "learn":
         learn()
         return 0
     if command == "restart":
         return restart()
-    print("usage: updates-background allowed | install | learn | restart", file=sys.stderr)
+    print("usage: updates-background allowed | install | away | learn | restart", file=sys.stderr)
     return 2
 
 

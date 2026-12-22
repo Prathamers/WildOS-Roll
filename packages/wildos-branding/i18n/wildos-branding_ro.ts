@@ -1692,6 +1692,25 @@
         </message>
     </context>
     <context>
+        <name>LockUpdates</name>
+        <message>
+            <source>Any updates will be installed while you're away</source>
+            <translation>Eventualele actualizări se vor instala cât timp lipsiți</translation>
+        </message>
+        <message>
+            <source>Any updates will be installed while you're away, with a restart if needed</source>
+            <translation>Eventualele actualizări se vor instala cât timp lipsiți, cu o repornire dacă este nevoie</translation>
+        </message>
+        <message>
+            <source>Wild OS will restart to finish updating while you're away</source>
+            <translation>Wild OS va reporni cât timp lipsiți pentru a termina actualizarea</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Reporniți pentru a termina actualizarea</translation>
+        </message>
+    </context>
+    <context>
         <name>Logout</name>
         <message>
             <source>Installing updates and restarting in 1 second</source>

@@ -481,6 +481,21 @@ Item {
             anchors.bottomMargin: 96
         }
 
+        // Whether updates install while the person is away. With the
+        // notifications, as it is one, and there from the moment the screen
+        // locks, for someone about to walk off. Makes way for the sign-in
+        // block on a small screen and for the on-screen keyboard.
+        Loader {
+            id: updates
+            active: lockScreenUi.optionsRead && lockScreenUi.shown.notifications
+            source: "components/LockUpdates.qml"
+            anchors.horizontalCenter: parent.horizontalCenter
+            y: lockScreenRoot.height - 48 - Math.round(height / 2)
+            opacity: inputPanel.keyboardActive || (lockScreenRoot.uiVisible && mainBlock.contentBottom + 12 > y) ? 0 : 1
+            Behavior on opacity { NumberAnimation { duration: UI.Style.motionNormal; easing: UI.Style.easeOut } }
+            onLoaded: item.availableWidth = Qt.binding(() => lockScreenRoot.width - 2 * (footer.width + 28 + 20))
+        }
+
         Row {
             id: footer
 

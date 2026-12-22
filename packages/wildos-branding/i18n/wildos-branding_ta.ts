@@ -1691,6 +1691,25 @@
         </message>
     </context>
     <context>
+        <name>LockUpdates</name>
+        <message>
+            <source>Any updates will be installed while you're away</source>
+            <translation>நீங்கள் இல்லாதபோது புதுப்பிப்புகள் இருந்தால் நிறுவப்படும்</translation>
+        </message>
+        <message>
+            <source>Any updates will be installed while you're away, with a restart if needed</source>
+            <translation>நீங்கள் இல்லாதபோது புதுப்பிப்புகள் இருந்தால் நிறுவப்படும், தேவைப்பட்டால் மறுதொடக்கத்துடன்</translation>
+        </message>
+        <message>
+            <source>Wild OS will restart to finish updating while you're away</source>
+            <translation>நீங்கள் இல்லாதபோது புதுப்பிப்பை முடிக்க Wild OS மறுதொடக்கம் செய்யும்</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>புதுப்பிப்பை முடிக்க மறுதொடக்கம் செய்யவும்</translation>
+        </message>
+    </context>
+    <context>
         <name>Logout</name>
         <message>
             <source>Installing updates and restarting in 1 second</source>

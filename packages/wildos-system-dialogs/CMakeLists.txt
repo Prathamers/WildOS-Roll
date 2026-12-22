@@ -38,6 +38,7 @@ qt_add_qml_module(wildos-dialogs
         src/prompts.cpp src/prompts.h
         src/networkquestion.cpp src/networkquestion.h
         src/updaterestart.cpp src/updaterestart.h
+        src/lockupdates.cpp src/lockupdates.h
         src/session.cpp src/session.h
         src/devices.cpp src/devices.h
         src/installs.cpp src/installs.h
@@ -54,7 +55,8 @@ target_link_libraries(wildos-dialogs PRIVATE
 )
 
 # The update restart's browser handling against a /proc made by the test,
-# and when the network question is asked, against made-up networks.
+# when the network question is asked, against made-up networks, and what the
+# lock screen says about updates, for every combination of settings.
 # cmake -DWILDOS_DIALOGS_TESTS=ON, then ctest.
 option(WILDOS_DIALOGS_TESTS "Build the unit tests" OFF)
 if(WILDOS_DIALOGS_TESTS)
@@ -68,6 +70,10 @@ if(WILDOS_DIALOGS_TESTS)
     target_include_directories(networkquestion-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
     target_link_libraries(networkquestion-test PRIVATE Qt6::Core Qt6::DBus Qt6::Test)
     add_test(NAME networkquestion COMMAND networkquestion-test)
+    qt_add_executable(lockupdates-test tests/lockupdates_test.cpp src/lockupdates.h)
+    target_include_directories(lockupdates-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+    target_link_libraries(lockupdates-test PRIVATE Qt6::Core Qt6::Test)
+    add_test(NAME lockupdates COMMAND lockupdates-test)
 endif()
 
 # Runs inside whatever started a 32-bit program, sandboxes included, so it

@@ -1691,6 +1691,25 @@
         </message>
     </context>
     <context>
+        <name>LockUpdates</name>
+        <message>
+            <source>Any updates will be installed while you're away</source>
+            <translation>Τυχόν ενημερώσεις θα εγκατασταθούν όσο λείπετε</translation>
+        </message>
+        <message>
+            <source>Any updates will be installed while you're away, with a restart if needed</source>
+            <translation>Τυχόν ενημερώσεις θα εγκατασταθούν όσο λείπετε, με επανεκκίνηση αν χρειαστεί</translation>
+        </message>
+        <message>
+            <source>Wild OS will restart to finish updating while you're away</source>
+            <translation>Το Wild OS θα κάνει επανεκκίνηση για να ολοκληρωθεί η ενημέρωση όσο λείπετε</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>Κάντε επανεκκίνηση για να ολοκληρωθεί η ενημέρωση</translation>
+        </message>
+    </context>
+    <context>
         <name>Logout</name>
         <message>
             <source>Installing updates and restarting in 1 second</source>

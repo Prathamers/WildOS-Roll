@@ -152,6 +152,7 @@ public:
 private Q_SLOTS:
     void upowerChanged(const QString &interface, const QVariantMap &changed, const QStringList &invalidated);
     void restartNoticeAction(uint id, const QString &key);
+    void screenLocked(bool locked);
 
 Q_SIGNALS:
     void showingChanged();
@@ -178,6 +179,7 @@ private:
     bool restartPending() const;
     bool checkAutoRestart(const QDateTime &now);
     void dropAutoRestart();
+    void tellLockScreen();
     void startCountdown(bool automatic);
     bool busy(bool strict) const;
     bool aloneOnPc() const;
@@ -202,6 +204,8 @@ private:
     int m_batteryTier = 0;
 
     QTimer m_restartCheck;
+    // Keeps the lock screen's line about updates true, while locked.
+    QTimer m_lockLine;
     QTimer m_scheduleTimer;
     QTimer m_countdownTimer;
     int m_countdown = 0;

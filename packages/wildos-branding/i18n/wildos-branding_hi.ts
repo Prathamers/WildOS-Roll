@@ -1691,6 +1691,25 @@
         </message>
     </context>
     <context>
+        <name>LockUpdates</name>
+        <message>
+            <source>Any updates will be installed while you're away</source>
+            <translation>आपके दूर रहने पर जो भी अपडेट होंगे, इंस्टॉल हो जाएँगे</translation>
+        </message>
+        <message>
+            <source>Any updates will be installed while you're away, with a restart if needed</source>
+            <translation>आपके दूर रहने पर जो भी अपडेट होंगे, इंस्टॉल हो जाएँगे, ज़रूरत होने पर पुनः आरंभ के साथ</translation>
+        </message>
+        <message>
+            <source>Wild OS will restart to finish updating while you're away</source>
+            <translation>आपके दूर रहने पर अपडेट पूरा करने के लिए Wild OS पुनः आरंभ होगा</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>अपडेट पूरा करने के लिए पुनः आरंभ करें</translation>
+        </message>
+    </context>
+    <context>
         <name>Logout</name>
         <message>
             <source>Installing updates and restarting in 1 second</source>

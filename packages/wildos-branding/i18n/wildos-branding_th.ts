@@ -1690,6 +1690,25 @@
         </message>
     </context>
     <context>
+        <name>LockUpdates</name>
+        <message>
+            <source>Any updates will be installed while you're away</source>
+            <translation>หากมีการอัปเดต ระบบจะติดตั้งขณะที่คุณไม่อยู่</translation>
+        </message>
+        <message>
+            <source>Any updates will be installed while you're away, with a restart if needed</source>
+            <translation>หากมีการอัปเดต ระบบจะติดตั้งขณะที่คุณไม่อยู่ และเริ่มระบบใหม่หากจำเป็น</translation>
+        </message>
+        <message>
+            <source>Wild OS will restart to finish updating while you're away</source>
+            <translation>Wild OS จะเริ่มระบบใหม่เพื่ออัปเดตให้เสร็จขณะที่คุณไม่อยู่</translation>
+        </message>
+        <message>
+            <source>Restart to finish updating</source>
+            <translation>เริ่มระบบใหม่เพื่ออัปเดตให้เสร็จ</translation>
+        </message>
+    </context>
+    <context>
         <name>Logout</name>
         <message>
             <source>Installing updates and restarting in 1 second</source>
