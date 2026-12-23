@@ -498,12 +498,18 @@ UI.AppWindow {
         }
     }
     Shortcut {
+        enabled: !window.foldersOpen && window.section === "mail" && !window.showSettings && readingPane.visible
+            && readingPane.finding && !readingPane.previewing && !(composePane.previewing && composePane.visible)
+        sequences: ["Escape", "Alt+Left", StandardKey.Back]
+        onActivated: readingPane.closeFind()
+    }
+    Shortcut {
         enabled: window.foldersOpen
         sequence: "Escape"
         onActivated: window.foldersOpen = false
     }
     Shortcut {
-        enabled: mailArea.single && window.readingOpen && !window.composing && window.section === "mail" && !readingPane.previewing
+        enabled: mailArea.single && window.readingOpen && !window.composing && window.section === "mail" && !readingPane.previewing && !readingPane.finding
         sequences: ["Escape", "Alt+Left", StandardKey.Back]
         onActivated: window.readingOpen = false
     }
@@ -1961,6 +1967,7 @@ UI.AppWindow {
                 ...(!Focused.active ? [] : Focused.isOther(k) ? [{ text: qsTr("Always move to Focused"), run: () => Focused.alwaysMove(k, false) }]
                     : [{ text: qsTr("Always move to Other"), run: () => Focused.alwaysMove(k, true) }]),
                 { separator: true },
+                { text: qsTr("Find in this message"), shortcut: "F4", enabled: readingPane.hasMessage, run: () => readingPane.openFind() },
                 { text: qsTr("View message source"), icon: "code", run: () => sourceDialog.ask(k) },
                 { text: qsTr("Print"), icon: "printer", shortcut: "Ctrl+P", enabled: readingPane.hasMessage, run: () => readingPane.print() },
                 { separator: true },

@@ -46,6 +46,14 @@ class HtmlView : public QQuickPaintedItem, private litehtml::document_container
     Q_PROPERTY(int contentHeight READ contentHeight NOTIFY contentHeightChanged)
     Q_PROPERTY(int contentWidth READ contentWidth NOTIFY contentHeightChanged)
     Q_PROPERTY(QString hoveredLink READ hoveredLink NOTIFY hoveredLinkChanged)
+    // Words to find in the message (the pane's Find bar): how many there
+    // are, and which one is picked out from the rest, -1 for none.
+    Q_PROPERTY(QString findText READ findText WRITE setFindText NOTIFY findTextChanged)
+    Q_PROPERTY(int findCount READ findCount NOTIFY findCountChanged)
+    Q_PROPERTY(int findCurrent READ findCurrent WRITE setFindCurrent NOTIFY findCurrentChanged)
+    Q_PROPERTY(QColor findColor MEMBER m_findColor NOTIFY findCurrentChanged)
+    Q_PROPERTY(QColor findCurrentColor MEMBER m_findCurrentColor NOTIFY findCurrentChanged)
+    Q_PROPERTY(QColor findCurrentInk MEMBER m_findCurrentInk NOTIFY findCurrentChanged)
     // Text chosen with the mouse (drag, double-click for a word, three
     // clicks for a line) or Ctrl+A, for Ctrl+C and the menu's Copy.
     Q_PROPERTY(bool hasSelection READ hasSelection NOTIFY selectionChanged)
@@ -125,6 +133,22 @@ public:
     {
         return m_hoveredLink;
     }
+    QString findText() const
+    {
+        return m_findText;
+    }
+    void setFindText(const QString &text);
+    int findCount() const
+    {
+        return int(m_finds.size());
+    }
+    int findCurrent() const
+    {
+        return m_findCurrent;
+    }
+    void setFindCurrent(int index);
+    // Where a found place is in the whole message, for scrolling to it.
+    Q_INVOKABLE QRectF findRect(int index);
     bool hasSelection() const
     {
         return m_anchor != m_focus;
@@ -165,6 +189,9 @@ Q_SIGNALS:
     void hoveredLinkChanged();
     void selectionChanged();
     void dragScrollChanged();
+    void findTextChanged();
+    void findCountChanged();
+    void findCurrentChanged();
     void linkActivated(const QString &url);
     // A right click, with the link under the pointer if there is one.
     void contextRequested(const QString &link, qreal x, qreal y);
@@ -253,6 +280,39 @@ private:
     qreal xOf(const Run &run, int offset) const;
     void setSelection(const Caret &anchor, const Caret &focus);
     void drawSelection(QPainter *painter);
+
+    // A word as the message has it, in reading order, and where it is.
+    // Runs come in the order they are painted, without the spaces, which
+    // can't tell a wrapped line from a word that is bold in the middle.
+    struct Word {
+        QString text;
+        QRectF rect;
+        QFont font;
+    };
+    // The words as one line of plain small letters to search, and for each
+    // letter of it the word it came from (-1 for a space) and its place.
+    struct Letter {
+        int word;
+        int offset;
+    };
+    struct Find {
+        int from;
+        int to;
+        // The word parts it covers, worked out when it is first drawn.
+        QList<QPair<int, QRectF>> parts;
+    };
+    void collectWords(const litehtml::element::ptr &el, const QRectF &clip, QString &line);
+    void updateFind();
+    const QList<QPair<int, QRectF>> &partsOf(Find &find);
+    void drawFinds(QPainter *painter);
+    QList<Word> m_words;
+    QList<Letter> m_letters;
+    QList<Find> m_finds;
+    QString m_findText;
+    int m_findCurrent = -1;
+    QColor m_findColor = QColor(255, 200, 60, 90);
+    QColor m_findCurrentColor = QColor(255, 200, 60);
+    QColor m_findCurrentInk = QColor(Qt::black);
 
     QString m_html;
     QPointer<MessageView> m_message;

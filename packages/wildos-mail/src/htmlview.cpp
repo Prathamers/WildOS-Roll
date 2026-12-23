@@ -136,6 +136,43 @@ QString familyFor(const QString &family)
     }
     return family;
 }
+
+// Words made too small to see. Only the element around them has a size.
+bool tiny(const litehtml::element::ptr &el)
+{
+    const litehtml::element::ptr parent = el->parent();
+    return parent && parent->get_font_size() <= 1;
+}
+
+// Letters as Find compares them: small, without accents, with straight
+// quotes. A letter can become none (a soft hyphen) or two (ß).
+QString plainLetters(QChar c)
+{
+    if (c.unicode() < 0x80) {
+        return c.toLower();
+    }
+    if (c.category() == QChar::Other_Format) {
+        return {};
+    }
+    switch (c.unicode()) {
+    case 0x2018:
+    case 0x2019:
+        return QStringLiteral("'");
+    case 0x201c:
+    case 0x201d:
+        return QStringLiteral("\"");
+    default:
+        break;
+    }
+    if (c.isSurrogate()) {
+        return c;
+    }
+    QString out = QString(c).toCaseFolded().normalized(QString::NormalizationForm_D);
+    out.removeIf([](QChar mark) {
+        return mark.unicode() >= 0x300 && mark.unicode() < 0x370;
+    });
+    return out;
+}
 }
 
 HtmlView::HtmlView(QQuickItem *parent)
@@ -324,6 +361,7 @@ void HtmlView::rebuild()
     clearSelection();
     if (m_html.isEmpty()) {
         m_contentHeight = 0;
+        updateFind();
         Q_EMIT contentHeightChanged();
         update();
         return;
@@ -398,6 +436,9 @@ void HtmlView::relayout()
         m_contentWidth = cw;
         Q_EMIT contentHeightChanged();
     }
+    if (!m_findText.isEmpty()) {
+        updateFind();
+    }
     update();
 }
 
@@ -426,6 +467,7 @@ void HtmlView::paint(QPainter *painter)
     m_painter = nullptr;
     m_clips.clear();
     painter->setClipping(false);
+    drawFinds(painter);
     drawSelection(painter);
 }
 
@@ -889,6 +931,198 @@ void HtmlView::drawSelection(QPainter *painter)
         }
     }
     painter->restore();
+}
+
+void HtmlView::setFindText(const QString &text)
+{
+    if (text == m_findText) {
+        return;
+    }
+    m_findText = text;
+    Q_EMIT findTextChanged();
+    updateFind();
+}
+
+void HtmlView::setFindCurrent(int index)
+{
+    if (index != m_findCurrent) {
+        m_findCurrent = index;
+        Q_EMIT findCurrentChanged();
+        update();
+    }
+}
+
+void HtmlView::collectWords(const litehtml::element::ptr &el, const QRectF &clip, QString &line)
+{
+    // Between two blocks, where nothing found may reach across.
+    const auto stop = [&]() {
+        if (!line.isEmpty() && !line.endsWith(QLatin1Char('\n'))) {
+            line += QLatin1Char('\n');
+            m_letters.append({-1, 0});
+        }
+    };
+    const auto space = [&]() {
+        if (!line.isEmpty() && !line.endsWith(QLatin1Char('\n')) && !line.endsWith(QLatin1Char(' '))) {
+            line += QLatin1Char(' ');
+            m_letters.append({-1, 0});
+        }
+    };
+    if (el->is_break()) {
+        stop();
+        return;
+    }
+    if (el->is_white_space()) {
+        space();
+        return;
+    }
+    if (el->is_comment() || el->get_display() == litehtml::display_none || el->get_visibility() != litehtml::visibility_visible) {
+        return;
+    }
+    const litehtml::position at = el->get_placement();
+    const QRectF rect(at.x, at.y, at.width, at.height);
+    const int count = int(el->get_children_count());
+    const litehtml::style_display display = el->get_display();
+    if (count == 0 && display == litehtml::display_inline_text) {
+        // The first line of a newsletter, there for the list to show, is
+        // hidden in the message itself by being tiny or cut off.
+        if (el->skip() || tiny(el) || !rect.intersects(clip)) {
+            return;
+        }
+        litehtml::tstring raw;
+        el->get_text(raw);
+        if (const litehtml::element::ptr parent = el->parent()) {
+            const QLatin1String shown(parent->get_style_property("text-transform", true, "none"));
+            transform_text(raw, shown == QLatin1String("uppercase") ? litehtml::text_transform_uppercase
+                                    : shown == QLatin1String("lowercase") ? litehtml::text_transform_lowercase
+                                    : shown == QLatin1String("capitalize") ? litehtml::text_transform_capitalize
+                                                                           : litehtml::text_transform_none);
+        }
+        const Word word{QString::fromUtf8(raw.c_str()), rect, fontFor(el->get_font())};
+        for (int i = 0; i < word.text.size(); ++i) {
+            if (word.text.at(i).isSpace()) {
+                space();
+                continue;
+            }
+            for (const QChar c : plainLetters(word.text.at(i))) {
+                line += c;
+                m_letters.append({int(m_words.size()), i});
+            }
+        }
+        m_words.append(word);
+        return;
+    }
+    const bool block = display != litehtml::display_inline && display != litehtml::display_inline_text;
+    if (block) {
+        stop();
+    }
+    const QRectF inside = block && el->get_overflow() != litehtml::overflow_visible ? clip.intersected(rect) : clip;
+    for (int i = 0; i < count; ++i) {
+        collectWords(el->get_child(i), inside, line);
+    }
+    if (block) {
+        stop();
+    }
+}
+
+void HtmlView::updateFind()
+{
+    const qsizetype before = m_finds.size();
+    m_finds.clear();
+    m_words.clear();
+    m_letters.clear();
+    QString wanted;
+    for (const QChar c : std::as_const(m_findText)) {
+        if (!c.isSpace()) {
+            wanted += plainLetters(c);
+        } else if (!wanted.isEmpty() && !wanted.endsWith(QLatin1Char(' '))) {
+            wanted += QLatin1Char(' ');
+        }
+    }
+    if (!wanted.isEmpty() && m_document && m_document->root()) {
+        QString line;
+        collectWords(m_document->root(), QRectF(-100000, 0, 200000, m_contentHeight + 1), line);
+        for (qsizetype at = line.indexOf(wanted); at >= 0; at = line.indexOf(wanted, at + wanted.size())) {
+            m_finds.append({int(at), int(at + wanted.size()), {}});
+        }
+    }
+    if (m_finds.size() != before) {
+        Q_EMIT findCountChanged();
+    }
+    update();
+}
+
+const QList<QPair<int, QRectF>> &HtmlView::partsOf(Find &find)
+{
+    if (find.parts.isEmpty()) {
+        for (int i = find.from; i < find.to;) {
+            const int number = m_letters.at(i).word;
+            int last = i;
+            while (last + 1 < find.to && m_letters.at(last + 1).word == number) {
+                ++last;
+            }
+            if (number >= 0) {
+                const Word &word = m_words.at(number);
+                const QFontMetricsF metrics(word.font);
+                const qreal left = word.rect.x() + metrics.horizontalAdvance(word.text.left(m_letters.at(i).offset));
+                const qreal right = word.rect.x() + metrics.horizontalAdvance(word.text.left(m_letters.at(last).offset + 1));
+                find.parts.append({number, QRectF(left, word.rect.y(), right - left, word.rect.height())});
+            }
+            i = last + 1;
+        }
+    }
+    return find.parts;
+}
+
+QRectF HtmlView::findRect(int index)
+{
+    if (index < 0 || index >= m_finds.size()) {
+        return {};
+    }
+    const auto &parts = partsOf(m_finds[index]);
+    return parts.isEmpty() ? QRectF() : parts.first().second;
+}
+
+void HtmlView::drawFinds(QPainter *painter)
+{
+    const QRectF seen(0, m_contentY, width(), height());
+    for (int i = 0; i < m_finds.size(); ++i) {
+        // Measured only once it comes into view: one letter can be in a
+        // long message thousands of times.
+        const auto near = [&](int letter) {
+            const int word = m_letters.at(letter).word;
+            return word >= 0 && m_words.at(word).rect.intersects(seen);
+        };
+        if (!near(m_finds.at(i).from) && !near(m_finds.at(i).to - 1)) {
+            continue;
+        }
+        const auto &parts = partsOf(m_finds[i]);
+        const bool current = i == m_findCurrent;
+        for (int p = 0; p < parts.size(); ++p) {
+            QRectF rect = parts.at(p).second;
+            // The space to the next word on the same line belongs to it.
+            if (p + 1 < parts.size()) {
+                const QRectF next = parts.at(p + 1).second;
+                if (next.top() < rect.bottom() && next.bottom() > rect.top() && next.left() > rect.right()) {
+                    rect.setRight(next.left());
+                }
+            }
+            painter->fillRect(rect, current ? m_findCurrentColor : m_findColor);
+        }
+        if (!current) {
+            continue;
+        }
+        // The one picked out is solid, so its words are drawn over it again
+        // in a colour that reads on it.
+        for (const auto &[number, rect] : parts) {
+            const Word &word = m_words.at(number);
+            painter->save();
+            painter->setClipRect(rect);
+            painter->setFont(word.font);
+            painter->setPen(m_findCurrentInk);
+            painter->drawText(QPointF(word.rect.x(), word.rect.y() + QFontMetrics(word.font).ascent()), word.text);
+            painter->restore();
+        }
+    }
 }
 
 QString HtmlView::selectedText()

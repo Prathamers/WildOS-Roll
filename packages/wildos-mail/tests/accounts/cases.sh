@@ -159,6 +159,11 @@ m = email.message_from_bytes(open('$WORK/kept/sent-465.eml', 'rb').read(), polic
 h = m.get_body(('html',)).get_content()
 print(*['yes' if x in h else 'no' for x in ('No thanks', '#ff8800', '.big{font-size:30px}', 'open.gif')])")"
         ;;
+    find)
+        python3 "$here/mails.py" find /tmp/mails
+        for f in /tmp/mails/in-*; do doveadm -c "$WORK/dovecot.conf" save -u me@good.test <"$f"; done
+        run find
+        ;;
     esac
 done
 exit $failed

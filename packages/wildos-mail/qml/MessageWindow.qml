@@ -130,6 +130,9 @@ UI.AppWindow {
                     window.main.openLink(url);
                 }
             }
+            onMoreMenu: function (x, y, from) {
+                moreMenu.popup(from, x, y);
+            }
             onForwardInvitation: function (file, title) {
                 if (window.main) {
                     window.main.forwardInvitation(file, title);
@@ -140,6 +143,15 @@ UI.AppWindow {
             onSaved: path => printToast.show(qsTr("Saved to %1").arg(path))
             onPrintFailed: printToast.show(qsTr("The printer couldn't be reached."))
         }
+    }
+
+    // The commands above cover the rest.
+    UI.Menu {
+        id: moreMenu
+        entries: [
+            { text: qsTr("Find in this message"), shortcut: "F4", run: () => pane.openFind() },
+            { text: qsTr("Print"), icon: "printer", shortcut: "Ctrl+P", run: () => pane.print() }
+        ]
     }
 
     UI.Toast {
@@ -163,6 +175,6 @@ UI.AppWindow {
 
     Shortcut {
         sequence: "Escape"
-        onActivated: pane.previewing ? pane.previewBack() : window.close()
+        onActivated: pane.previewing ? pane.previewBack() : pane.finding ? pane.closeFind() : window.close()
     }
 }

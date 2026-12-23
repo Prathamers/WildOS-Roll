@@ -48,6 +48,43 @@ Rectangle {
         }
     }
 
+    // Find in this message (F4, as in Outlook, where Ctrl+F forwards).
+    readonly property bool finding: findBar.opened
+    readonly property bool canFind: hasMessage && !previewing && aside === 0
+    function openFind() {
+        if (!canFind) {
+            return;
+        }
+        const chosen = html.selectedText();
+        findBar.open(chosen.indexOf("\n") < 0 && chosen.length < 100 ? chosen : "");
+    }
+    function closeFind() {
+        findBar.close();
+        html.forceActiveFocus();
+    }
+    // Everything unfolded here that has words, from the top down, and where
+    // each starts.
+    function findPlaces() {
+        const list = [{ view: html, top: html.bodyTop }];
+        for (let i = 0; i < cards.count; ++i) {
+            const card = cards.itemAt(i);
+            if (card && card.body) {
+                list.push({ view: card.body, top: card.body.start });
+            }
+        }
+        return list;
+    }
+    Shortcut {
+        sequence: "F4"
+        enabled: pane.visible && pane.canFind
+        onActivated: pane.finding ? findBar.step(1) : pane.openFind()
+    }
+    Shortcut {
+        sequence: "Shift+F4"
+        enabled: pane.visible && pane.canFind
+        onActivated: pane.finding ? findBar.step(-1) : pane.openFind()
+    }
+
     // The keys Windows readers page and scroll with, eased the way the
     // mouse wheel is (220 ms, Style.easeOut).
     NumberAnimation {
@@ -211,7 +248,15 @@ Rectangle {
     function previewBack() {
         attachmentView.back();
     }
-    onPrimaryKeyChanged: closePreview()
+    onPrimaryKeyChanged: {
+        closePreview();
+        findBar.close();
+    }
+    onAsideChanged: {
+        if (aside > 0) {
+            findBar.close();
+        }
+    }
     onReplyGrowChanged: {
         if (replyGrow > 0 && previewing) {
             closePreview();
@@ -499,6 +544,10 @@ Rectangle {
             quoteColor: UI.Style.inkMuted
             selectionColor: Qt.rgba(UI.Style.accent.r, UI.Style.accent.g, UI.Style.accent.b, html.paper ? 0.28 : 0.36)
             fontSize: 14.5 * UI.Style.textScale * MailPrefs.textScale
+            findText: findBar.words
+            findColor: findBar.colour
+            findCurrentColor: findBar.currentColour
+            findCurrentInk: findBar.currentInk
             onLinkActivated: function (url) {
                 pane.openLink(url);
             }
@@ -551,11 +600,14 @@ Rectangle {
             width: flick.width
 
             Repeater {
+                id: cards
                 model: older
                 delegate: Card {
                     width: olderCards.width
                     contentTop: olderCards.y + y
                     view: flick
+                    finder: findBar
+                    onFind: pane.openFind()
                     onReply: function (mode, source) {
                         pane.reply(mode, source);
                     }
@@ -586,6 +638,7 @@ Rectangle {
             { text: qsTr("Open link"), icon: "external", enabled: bodyMenu.link.length > 0, run: () => pane.openLink(bodyMenu.link) },
             { text: qsTr("Copy link address"), icon: "link", enabled: bodyMenu.link.length > 0, run: () => message.copyToClipboard(bodyMenu.link.replace(/^mailto:/, "")) },
             { separator: true },
+            { text: qsTr("Find in this message"), shortcut: "F4", run: () => pane.openFind() },
             { text: qsTr("Copy the message's text"), icon: "copy", run: () => message.copyText() }
         ]
     }
@@ -635,6 +688,24 @@ Rectangle {
         }
     }
 
+    FindBar {
+        id: findBar
+        anchors.right: parent.right
+        anchors.top: parent.top
+        anchors.rightMargin: 18
+        anchors.topMargin: 10
+        z: 6
+        places: pane.findPlaces
+        scrolled: flick.contentY
+        onReveal: function (y, height) {
+            // Clear of the bar itself and of the bottom edge.
+            if (y < flick.contentY + 60 || y + height > flick.contentY + flick.height - 24) {
+                pane.scrollBy(y - flick.height / 3 - (keyScroll.running ? keyScroll.to : flick.contentY));
+            }
+        }
+        onClosed: pane.closeFind()
+    }
+
     AttachmentView {
         id: attachmentView
         anchors.fill: parent
@@ -652,6 +723,8 @@ Rectangle {
         id: card
         required property string key
         property Flickable view
+        property FindBar finder
+        readonly property HtmlView body: full.item ? full.item.words : null
         // Where the card starts in the pane's scrolling content.
         property real contentTop: 0
         readonly property var info: MailEngine.messages.threadRevision >= 0 ? MailEngine.messages.brief(card.key) : ({})
@@ -660,6 +733,7 @@ Rectangle {
         Component.onCompleted: unfolded = info.unread === true
         signal reply(string mode, var source)
         signal openLink(string url)
+        signal find()
         signal preview(var source, int index)
         signal forwardInvitation(url file, string title)
         signal saved(string path)
@@ -741,6 +815,7 @@ Rectangle {
             visible: card.unfolded
             sourceComponent: Item {
                 id: opened
+                readonly property HtmlView words: body
                 height: foot.y + foot.height + 16
 
                 MessageView {
@@ -801,6 +876,10 @@ Rectangle {
                     quoteColor: UI.Style.inkMuted
                     selectionColor: Qt.rgba(UI.Style.accent.r, UI.Style.accent.g, UI.Style.accent.b, body.paper ? 0.28 : 0.36)
                     fontSize: 14.5 * UI.Style.textScale * MailPrefs.textScale
+                    findText: card.finder ? card.finder.words : ""
+                    findColor: card.finder.colour
+                    findCurrentColor: card.finder.currentColour
+                    findCurrentInk: card.finder.currentInk
                     onLinkActivated: function (url) {
                         card.openLink(url);
                     }
@@ -846,6 +925,7 @@ Rectangle {
                         { text: qsTr("Open link"), icon: "external", enabled: cardMenu.link.length > 0, run: () => card.openLink(cardMenu.link) },
                         { text: qsTr("Copy link address"), icon: "link", enabled: cardMenu.link.length > 0, run: () => cardMail.copyToClipboard(cardMenu.link.replace(/^mailto:/, "")) },
                         { separator: true },
+                        { text: qsTr("Find in this message"), shortcut: "F4", run: () => card.find() },
                         { text: qsTr("Copy the message's text"), icon: "copy", run: () => cardMail.copyText() }
                     ]
                 }
