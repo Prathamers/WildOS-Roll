@@ -1,3 +1,10 @@
+wildos-settings (0.1.317) trixie; urgency=medium
+
+  * Intel laptops whose firmware leaves the processor's power limits to the
+    system get thermald, so they no longer drop to 400 MHz under load (#470).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 23 Dec 2026 19:15:00 +0000
+
 wildos-settings (0.1.316) trixie; urgency=medium
 
   * About: Credits names the people who have helped with code, translations

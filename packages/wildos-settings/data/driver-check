@@ -16,6 +16,8 @@
 #                   at every start-up after;
 #                 - an AMD graphics card that fails to start with the IOMMU
 #                   forced on gets direct memory access after a restart;
+#                 - an Intel laptop whose firmware hands its power limits
+#                   to the system gets Intel's thermal daemon;
 #                 - an NVIDIA card a driver in Settings supports, still on
 #                   the open driver, a Broadcom Wi-Fi chip with no driver,
 #                   an Xbox Wireless Adapter with no driver and a Mac's
@@ -198,6 +200,46 @@ EOF
         log "offer: $what shown"
         : > "$STATE/offered-$key"
     fi
+}
+
+# Many Intel laptops leave the processor's power limits to the system
+# (Intel's DPTF, "INT3400" in the firmware) and fall back to a very low one
+# when nothing answers: a Latitude 7420 ran at 400 MHz and 3.6 W under load
+# until thermald was installed (#470). thermald follows the power mode set
+# through power-profiles-daemon. Only laptops with that firmware interface
+# get it: desktops and AMD PCs have nothing for it to do, and it refuses to
+# run on ThinkPads that manage themselves (dytc_lapmode). Installed once,
+# so removing it lasts.
+SYS=/sys
+CPUINFO=/proc/cpuinfo
+
+wants_thermald() {
+    [ -e "$STATE/thermald" ] && return 1
+    installed thermald && return 1
+    grep -q '^vendor_id[[:space:]]*:[[:space:]]*GenuineIntel' "$CPUINFO" 2>/dev/null || return 1
+    case $(cat "$SYS/class/dmi/id/chassis_type" 2>/dev/null) in
+    8 | 9 | 10 | 14 | 30 | 31 | 32) ;;
+    *) return 1 ;;
+    esac
+    [ -e "$SYS/devices/platform/thinkpad_acpi/dytc_lapmode" ] && return 1
+    grep -qx 'INT3400 Thermal' "$SYS"/class/thermal/thermal_zone*/type 2>/dev/null
+}
+
+thermal() {
+    wants_thermald || return 0
+    log "power: this laptop leaves its power limits to the system, installing thermald"
+    trap 'stopping=1; [ -z "$child" ] || kill "$child" 2>/dev/null' TERM
+    interruptible apt-get -q -o DPkg::Lock::Timeout=600 update || true
+    # shellcheck disable=SC2086
+    if interruptible $APT --download-only install thermald && $APT install thermald >> "$LOG" 2>&1; then
+        : > "$STATE/thermald"
+        log "power: thermald installed"
+    else
+        stop_if_asked
+        log "power: installing thermald failed, trying again later"
+    fi
+    stop_if_asked
+    trap - TERM
 }
 
 # Intel's newer sound driver (SOF) runs firmware on the chip's DSP. On some
@@ -463,6 +505,7 @@ scan)
     sound
     mac_sound
     graphics
+    thermal
     offers
     ;;
 offer)
