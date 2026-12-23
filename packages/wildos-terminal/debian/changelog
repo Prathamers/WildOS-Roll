@@ -1,3 +1,10 @@
+wildos-terminal (0.1.19) trixie; urgency=medium
+
+  * Typing goes to the terminal again after a click on the title bar,
+    instead of nowhere until you clicked inside (#463).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 23 Dec 2026 10:34:19 +0000
+
 wildos-terminal (0.1.18) trixie; urgency=medium
 
   * Print sits further down the right-click menu, below New tab, so it is

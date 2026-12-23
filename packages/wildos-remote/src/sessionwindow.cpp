@@ -505,7 +505,6 @@ SessionWindow::SessionWindow()
     m_chrome->setAttribute(Qt::WA_TranslucentBackground);
     m_chrome->setClearColor(Qt::transparent);
     m_chrome->setResizeMode(QQuickWidget::SizeRootObjectToView);
-    m_chrome->setFocusPolicy(Qt::ClickFocus);
     m_chrome->rootContext()->setContextProperty(QStringLiteral("host"), this);
     m_chrome->setSource(QUrl(QStringLiteral("qrc:/qt/qml/WildOS/Remote/SessionChrome.qml")));
     if (m_chrome->status() == QQuickWidget::Error) {
@@ -755,7 +754,12 @@ void SessionWindow::updateMask()
     }
     SessionTab *tab = currentTab();
     // Files are drawn by the layer, over where the terminal would be.
-    if (m_chromeFull || (tab && (tab->filesOpen() || tab->ended()))) {
+    const bool whole = m_chromeFull || (tab && (tab->filesOpen() || tab->ended()));
+    // The title and status bars must not keep the keyboard after a click on
+    // them, or typing goes nowhere until the terminal is clicked. The
+    // snippets panel has a search box.
+    m_chrome->setFocusPolicy(whole || m_snippetsOpen ? Qt::ClickFocus : Qt::NoFocus);
+    if (whole) {
         m_chrome->clearMask();
         return;
     }

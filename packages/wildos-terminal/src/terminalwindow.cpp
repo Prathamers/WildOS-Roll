@@ -52,7 +52,6 @@ TerminalWindow::TerminalWindow(const QString &directory, const QStringList &comm
     m_chrome->setAttribute(Qt::WA_TranslucentBackground);
     m_chrome->setClearColor(Qt::transparent);
     m_chrome->setResizeMode(QQuickWidget::SizeRootObjectToView);
-    m_chrome->setFocusPolicy(Qt::ClickFocus);
     m_chrome->rootContext()->setContextProperty(QStringLiteral("host"), this);
     m_chrome->setSource(QUrl(QStringLiteral("qrc:/qt/qml/WildOS/Terminal/qml/Chrome.qml")));
     if (m_chrome->status() == QQuickWidget::Error) {
@@ -606,6 +605,9 @@ void TerminalWindow::updateMask()
 {
     const int w = width();
     const int h = height();
+    // The title bar must not keep the keyboard after a click on it, or
+    // typing goes nowhere until the terminal is clicked.
+    m_chrome->setFocusPolicy(m_chromeFull ? Qt::ClickFocus : Qt::NoFocus);
     if (m_chromeFull) {
         m_chrome->clearMask();
         return;
