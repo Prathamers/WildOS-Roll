@@ -482,6 +482,14 @@
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>Vengono mostrati i primi 200 KB. Apri il file per leggere il resto.</translation>
         </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(Nessun oggetto)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>A: %1</translation>
+        </message>
     </context>
     <context>
         <name>CalendarEngine</name>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>Apri</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>Piccole</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>Adatta</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>Dimensioni originali</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2179,6 +2199,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>Trova in questo messaggio</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Nessun risultato</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 di %2</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Precedente</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Successivo</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Chiudi</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2268,6 +2315,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Google non ha completato l'accesso. %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>"%1" non sembra un indirizzo e-mail.</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Modifica gruppo</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>Nuovo gruppo</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Nome</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>Nome del gruppo</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>Contatti</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>Digita un nome o un indirizzo e-mail</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>Salva in</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>%1 non può conservare i gruppi, quindi questo è salvato su questo PC.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annulla</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Salva</translation>
         </message>
     </context>
     <context>
@@ -2459,6 +2553,49 @@
         </message>
     </context>
     <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>Aprire questo collegamento?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annulla</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Apri</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>Questo collegamento porta altrove</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>Fai attenzione a questo collegamento</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>Mostra %1, ma porta a %2. Le truffe fanno così per rubare le password. Alcune newsletter lo fanno per contare i clic.</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>Porta a %1, un numero al posto del nome di un sito. Le aziende vere non lo fanno quasi mai.</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>Il nome del sito usa lettere di un altro alfabeto, o facili da confondere, per sembrare un altro sito. In realtà è %1.</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>Porta a %1. La parte dell'indirizzo prima della @ non è il sito.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Apri comunque</translation>
+        </message>
+    </context>
+    <context>
         <name>MailEngine</name>
         <message>
             <source>Inbox</source>
@@ -2482,7 +2619,7 @@
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Archivio</translation>
         </message>
         <message>
             <source>Outbox</source>
@@ -2972,6 +3109,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>La nuova password per ora funziona ma non è stato possibile salvarla, quindi Posta la chiederà di nuovo.</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>Ricerche salvate</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>Conversazione disattivata</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>Posta non letta</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Contrassegnati</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Con allegati</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3326,14 +3483,6 @@
             <translation>Con allegati</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>Aprire questo collegamento?</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Apri</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>Nome cartella</translation>
         </message>
@@ -3577,6 +3726,18 @@ Sposta un account su o giù: Alt+Freccia su, Alt+Freccia giù</translation>
             <source>Server settings</source>
             <translation>Impostazioni del server</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Trova in questo messaggio</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>Riattiva conversazione</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>Disattiva conversazione</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3795,6 +3956,22 @@ Sposta un account su o giù: Alt+Freccia su, Alt+Freccia giù</translation>
                 <numerusform>Sposta %n messaggi</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>Bozze</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 risultato</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>%1 risultati</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Salva questa ricerca</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3899,7 +4076,7 @@ Sposta un account su o giù: Alt+Freccia su, Alt+Freccia giù</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Archivia</translation>
         </message>
         <message>
             <source>Collapse conversation</source>
@@ -3908,6 +4085,10 @@ Sposta un account su o giù: Alt+Freccia su, Alt+Freccia giù</translation>
         <message>
             <source>Expand conversation</source>
             <translation>Espandi conversazione</translation>
+        </message>
+        <message>
+            <source>Muted</source>
+            <translation>Audio disattivato</translation>
         </message>
     </context>
     <context>
@@ -3993,6 +4174,10 @@ Inviato: %3
             <source>Saved to %1</source>
             <translation>Salvato in %1</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Trova in questo messaggio</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4053,6 +4238,25 @@ Inviato: %3
         <message>
             <source>%1 more</source>
             <translation>Altri %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>Conversazioni disattivate</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>Le nuove risposte a queste conversazioni vanno in Archivio, già lette e senza notifica, finché non rispondi o le riattivi.</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>Non ci sono conversazioni disattivate. Fai clic con il pulsante destro su un messaggio e scegli Disattiva conversazione per tenere le risposte fuori dalla Posta in arrivo.</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Riattiva audio</translation>
         </message>
     </context>
     <context>
@@ -4180,6 +4384,14 @@ Inviato: %3
         <message>
             <source>Linked</source>
             <translation>Collegato</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>Il gruppo non è stato salvato. %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>%1 non può conservare i gruppi, quindi "%2" è salvato su questo PC.</translation>
         </message>
     </context>
     <context>
@@ -4465,18 +4677,6 @@ Inviato: %3
             <translation>Annulla</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>%1 viene aggiunto subito.</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>Nome del gruppo</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>Crea</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>Mostra qui anche i contatti, il calendario e le attività di %1.</translation>
         </message>
@@ -4503,6 +4703,14 @@ Inviato: %3
         <message>
             <source>Link</source>
             <translation>Collegamento</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Modifica gruppo</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>Le persone che ne fanno parte restano nei tuoi contatti.</translation>
         </message>
     </context>
     <context>
@@ -4733,7 +4941,7 @@ Inviato: %3
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Archivia</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
@@ -4832,7 +5040,7 @@ Inviato: %3
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Archivia</translation>
         </message>
         <message>
             <source>Junk email</source>
@@ -5057,12 +5265,9 @@ Inviato: %3
             <source>Preview</source>
             <translation>Anteprima</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>Persone suggerite</translation>
+            <source>Find in this message</source>
+            <translation>Trova in questo messaggio</translation>
         </message>
     </context>
     <context>
@@ -5319,6 +5524,81 @@ Inviato: %3
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>Posta non letta</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Contrassegnati</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Con allegati</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Rinomina</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>Sposta su</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Sposta giù</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Rimuovi</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Aggiungi</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>Rinomina ricerca</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Salva questa ricerca</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>Resta nel riquadro delle cartelle e mostra sempre ciò che vi corrisponde in quel momento.</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Nome</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>Esiste già una ricerca con questo nome.</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>Aggiungi anche queste, per tutti gli account</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annulla</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Salva</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Rimuovere %1?</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>Viene rimossa solo la ricerca. I messaggi che trova restano dove sono.</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5327,6 +5607,25 @@ Inviato: %3
         <message>
             <source>Schedule send</source>
             <translation>Pianifica invio</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>Il nome mostra %1, ma questo messaggio arriva da %2.</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>Il tuo provider di posta non ha potuto confermare che questo messaggio provenga davvero da %1. Potrebbe essere una truffa, oppure è stato inoltrato da una mailing list o da un altro indirizzo.</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>Le risposte andrebbero a %1.</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>Non ricevi spesso e-mail da %1.</translation>
         </message>
     </context>
     <context>
@@ -5989,7 +6288,7 @@ Inviato: %3
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Archivia</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -6082,6 +6381,14 @@ Inviato: %3
         <message>
             <source>server port password imap smtp</source>
             <translation>server porta password imap smtp</translation>
+        </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>correzione automatica errori di battitura maiuscole</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>disattiva riattiva silenzia disattivata conversazione ignora</translation>
         </message>
     </context>
     <context>
@@ -6506,6 +6813,14 @@ Inviato: %3
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>Immagini (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>Correggi gli errori durante la digitazione</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>Errori di battitura comuni e maiuscole mancanti. Ctrl+Z ripristina ciò che hai scritto.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6774,6 +7089,13 @@ Inviato: %3
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail, iCloud e altri account IMAP</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>Persone suggerite</translation>
         </message>
     </context>
     <context>

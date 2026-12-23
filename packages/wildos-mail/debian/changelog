@@ -1,3 +1,31 @@
+wildos-mail (0.2.60) trixie; urgency=medium
+
+  * Mail warns when a link goes somewhere other than it says, when a sender's
+    name or address doesn't match, when your provider couldn't confirm who
+    sent it, and when someone writes to you for the first time.
+  * F4 finds words in the message you're reading.
+  * Mute a conversation from a message's menu. New replies go to Archive, read
+    and without a notification, until you reply or unmute it.
+  * Save a search and it stays in the folder pane with an unread count.
+  * Contact groups: type a group's name in To and everyone in it is added.
+  * Type @ and a name while writing to add someone to the message.
+  * Common typos and missing capitals are put right as you type, Ctrl+Z puts
+    back what you typed, and a switch in Settings turns it off.
+  * Drag a picture's corner to change its size while writing.
+  * Attached emails open in the preview, and attachments can be dragged out to
+    a folder or another app.
+  * Links in a previewed PDF or web page ask before opening, like the links in
+    a message.
+  * Answering a message can't fetch anything from the web, however its
+    pictures are written.
+  * Undo after Archive or Delete works on servers that move messages in one
+    step.
+  * Rules and notifications no longer wait for the Inbox to be opened when
+    Mail starts on another folder.
+  * The Archive folder has its name in your language.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 23 Dec 2026 17:50:00 +0000
+
 wildos-mail (0.2.59) trixie; urgency=medium
 
   * Click an attachment to look at it without leaving Mail: pictures, PDFs,

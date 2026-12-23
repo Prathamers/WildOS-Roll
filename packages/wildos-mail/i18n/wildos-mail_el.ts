@@ -482,6 +482,14 @@
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>Εμφανίζονται τα πρώτα 200 KB. Ανοίξτε το αρχείο για να διαβάσετε τα υπόλοιπα.</translation>
         </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(Χωρίς θέμα)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>Προς: %1</translation>
+        </message>
     </context>
     <context>
         <name>CalendarEngine</name>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>Άνοιγμα</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>Μικρό</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>Βέλτιστη προσαρμογή</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>Αρχικό μέγεθος</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2179,6 +2199,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>Εύρεση σε αυτό το μήνυμα</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Δεν βρέθηκε τίποτα</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 από %2</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Προηγούμενο</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Επόμενο</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Κλείσιμο</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2268,6 +2315,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Η Google δεν ολοκλήρωσε την είσοδό σας. %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>Το «%1» δεν μοιάζει με διεύθυνση email.</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Επεξεργασία ομάδας</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>Νέα ομάδα</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Όνομα</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>Όνομα ομάδας</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>Επαφές</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>Πληκτρολογήστε ένα όνομα ή μια διεύθυνση email</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>Αποθήκευση σε</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>Το %1 δεν μπορεί να διατηρήσει ομάδες, επομένως αυτή αποθηκεύεται σε αυτόν τον υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Άκυρο</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Αποθήκευση</translation>
         </message>
     </context>
     <context>
@@ -2459,6 +2553,49 @@
         </message>
     </context>
     <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>Άνοιγμα αυτού του συνδέσμου;</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Άκυρο</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Άνοιγμα</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>Αυτός ο σύνδεσμος οδηγεί αλλού</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>Προσοχή με αυτόν τον σύνδεσμο</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>Εμφανίζει %1, αλλά οδηγεί στο %2. Οι απατεώνες το κάνουν για να κλέψουν κωδικούς πρόσβασης. Ορισμένα ενημερωτικά δελτία το κάνουν για να μετρούν τα κλικ.</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>Οδηγεί στο %1, έναν αριθμό αντί για το όνομα ενός ιστότοπου. Οι πραγματικές εταιρείες σχεδόν ποτέ δεν το κάνουν αυτό.</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>Το όνομα του ιστότοπου χρησιμοποιεί γράμματα από άλλο αλφάβητο, ή γράμματα που διαβάζονται εύκολα λάθος, για να μοιάζει με διαφορετικό ιστότοπο. Στην πραγματικότητα είναι %1.</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>Οδηγεί στο %1. Το τμήμα της διεύθυνσης πριν από το @ δεν είναι ο ιστότοπος.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Άνοιγμα ούτως ή άλλως</translation>
+        </message>
+    </context>
+    <context>
         <name>MailEngine</name>
         <message>
             <source>Inbox</source>
@@ -2482,7 +2619,7 @@
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Αρχείο</translation>
         </message>
         <message>
             <source>Outbox</source>
@@ -2972,6 +3109,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>Ο νέος κωδικός πρόσβασης λειτουργεί προς το παρόν, αλλά δεν αποθηκεύτηκε, γι' αυτό η Αλληλογραφία θα τον ζητήσει ξανά.</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>Αποθηκευμένες αναζητήσεις</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>Η συζήτηση τέθηκε σε σίγαση</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>Μη αναγνωσμένη αλληλογραφία</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Με επισήμανση</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Με συνημμένα</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3326,14 +3483,6 @@
             <translation>Με συνημμένα</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>Να ανοίξει αυτός ο σύνδεσμος;</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Άνοιγμα</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>Όνομα φακέλου</translation>
         </message>
@@ -3577,6 +3726,18 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>Server settings</source>
             <translation>Ρυθμίσεις διακομιστή</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Εύρεση σε αυτό το μήνυμα</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>Κατάργηση σίγασης συζήτησης</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>Σίγαση συζήτησης</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3795,6 +3956,22 @@ Move an account up or down: Alt+Up, Alt+Down</source>
                 <numerusform>Μετακίνηση %n μηνυμάτων</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>Πρόχειρα</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 αποτέλεσμα</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>%1 αποτελέσματα</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Αποθήκευση αυτής της αναζήτησης</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3899,7 +4076,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Αρχειοθέτηση</translation>
         </message>
         <message>
             <source>Collapse conversation</source>
@@ -3908,6 +4085,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Expand conversation</source>
             <translation>Ανάπτυξη συνομιλίας</translation>
+        </message>
+        <message>
+            <source>Muted</source>
+            <translation>Σίγαση</translation>
         </message>
     </context>
     <context>
@@ -3993,6 +4174,10 @@ was read on %4.</source>
             <source>Saved to %1</source>
             <translation>Αποθηκεύτηκε στο %1</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Εύρεση σε αυτό το μήνυμα</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4053,6 +4238,25 @@ was read on %4.</source>
         <message>
             <source>%1 more</source>
             <translation>%1 ακόμη</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>Συζητήσεις σε σίγαση</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>Οι νέες απαντήσεις σε αυτές πηγαίνουν στο Αρχείο, ως αναγνωσμένες και χωρίς ειδοποίηση, μέχρι να απαντήσετε ή να καταργήσετε τη σίγαση.</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>Τίποτα δεν βρίσκεται σε σίγαση. Κάντε δεξί κλικ σε ένα μήνυμα και επιλέξτε Σίγαση συζήτησης για να μην εμφανίζονται οι απαντήσεις της στα Εισερχόμενα.</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Κατάργηση σίγασης</translation>
         </message>
     </context>
     <context>
@@ -4180,6 +4384,14 @@ was read on %4.</source>
         <message>
             <source>Linked</source>
             <translation>Συνδέθηκε</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>Η ομάδα δεν αποθηκεύτηκε. %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>Το %1 δεν μπορεί να διατηρήσει ομάδες, επομένως η ομάδα «%2» αποθηκεύεται σε αυτόν τον υπολογιστή.</translation>
         </message>
     </context>
     <context>
@@ -4465,18 +4677,6 @@ was read on %4.</source>
             <translation>Άκυρο</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>Το %1 μπαίνει σε αυτήν αμέσως.</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>Όνομα ομάδας</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>Δημιουργία</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>Εμφάνιση και εδώ των επαφών, του ημερολογίου και των εργασιών για %1.</translation>
         </message>
@@ -4503,6 +4703,14 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>Σύνδεσμος</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Επεξεργασία ομάδας</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>Τα άτομα που περιέχει παραμένουν στις επαφές σας.</translation>
         </message>
     </context>
     <context>
@@ -4733,7 +4941,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Αρχειοθέτηση</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
@@ -4832,7 +5040,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Αρχειοθέτηση</translation>
         </message>
         <message>
             <source>Junk email</source>
@@ -5057,12 +5265,9 @@ was read on %4.</source>
             <source>Preview</source>
             <translation>Προεπισκόπηση</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>Προτεινόμενα άτομα</translation>
+            <source>Find in this message</source>
+            <translation>Εύρεση σε αυτό το μήνυμα</translation>
         </message>
     </context>
     <context>
@@ -5319,6 +5524,81 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>Μη αναγνωσμένη αλληλογραφία</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Με επισήμανση</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Με συνημμένα</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Μετονομασία</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>Μετακίνηση προς τα πάνω</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Μετακίνηση προς τα κάτω</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Κατάργηση</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Προσθήκη</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>Μετονομασία αναζήτησης</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Αποθήκευση αυτής της αναζήτησης</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>Παραμένει στο πλαίσιο φακέλων και εμφανίζει πάντα ό,τι ταιριάζει τώρα.</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Όνομα</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>Υπάρχει ήδη αναζήτηση με αυτό το όνομα.</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>Προσθήκη και αυτών, για όλους τους λογαριασμούς</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Άκυρο</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Αποθήκευση</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Να καταργηθεί το %1;</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>Καταργείται μόνο η αναζήτηση. Τα μηνύματα που βρίσκει μένουν εκεί που είναι.</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5327,6 +5607,25 @@ was read on %4.</source>
         <message>
             <source>Schedule send</source>
             <translation>Προγραμματισμός αποστολής</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>Το όνομα δείχνει %1, αλλά αυτό το μήνυμα προήλθε από %2.</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>Ο πάροχος email σας δεν μπόρεσε να επιβεβαιώσει ότι αυτό το μήνυμα είναι πράγματι από %1. Μπορεί να είναι απάτη ή να έχει προωθηθεί από λίστα αλληλογραφίας ή άλλη διεύθυνση.</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>Οι απαντήσεις θα πήγαιναν στο %1.</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>Δεν λαμβάνετε συχνά email από %1.</translation>
         </message>
     </context>
     <context>
@@ -5989,7 +6288,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Αρχειοθέτηση</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -6082,6 +6381,14 @@ was read on %4.</source>
         <message>
             <source>server port password imap smtp</source>
             <translation>διακομιστής θύρα κωδικός πρόσβασης imap smtp</translation>
+        </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>αυτόματη διόρθωση τυπογραφικά λάθη κεφαλαία</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>σίγαση κατάργηση σε συζήτηση παράβλεψη</translation>
         </message>
     </context>
     <context>
@@ -6506,6 +6813,14 @@ was read on %4.</source>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>Εικόνες (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>Διόρθωση λαθών κατά την πληκτρολόγηση</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>Συνηθισμένα τυπογραφικά λάθη και κεφαλαία που λείπουν. Το Ctrl+Z επαναφέρει αυτό που πληκτρολογήσατε.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6774,6 +7089,13 @@ was read on %4.</source>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail, iCloud και άλλοι λογαριασμοί IMAP</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>Προτεινόμενα άτομα</translation>
         </message>
     </context>
     <context>

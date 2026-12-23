@@ -456,11 +456,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一首</translation>
+            <translation>上一個</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一首</translation>
+            <translation>下一個</translation>
         </message>
         <message>
             <source>Save to Downloads</source>
@@ -481,6 +481,14 @@
         <message>
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>顯示前 200 KB。開啟檔案即可閱讀其餘內容。</translation>
+        </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>（無主旨）</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>收件者：%1</translation>
         </message>
     </context>
     <context>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>開啟</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>小</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>最適大小</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>原始大小</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2178,6 +2198,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>在此郵件中尋找</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>找不到任何內容</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 / %2</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>上一個</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>下一個</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>關閉</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2266,6 +2313,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Google 沒有完成您的登入。%1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>「%1」看起來不像電子郵件地址。</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>編輯群組</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>新增群組</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>名稱</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>群組名稱</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>連絡人</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>輸入姓名或電子郵件地址</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>儲存到</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>%1 無法保存群組，因此這個群組儲存在這部電腦上。</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>儲存</translation>
         </message>
     </context>
     <context>
@@ -2455,6 +2549,49 @@
         </message>
     </context>
     <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>要開啟此連結嗎？</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>開啟</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>這個連結通往別處</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>請小心這個連結</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>它顯示的是 %1，實際上會前往 %2。詐騙者這麼做是為了竊取密碼。有些電子報這麼做是為了計算點擊次數。</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>它會前往 %1，是一串數字而不是網站名稱。正派的公司幾乎不會這麼做。</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>這個網站名稱使用了其他字母系統的字母或容易看錯的字元，好讓它看起來像另一個網站。它其實是 %1。</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>它會前往 %1。位址中 @ 前面的部分並不是網站。</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>仍要開啟</translation>
+        </message>
+    </context>
+    <context>
         <name>MailEngine</name>
         <message>
             <source>Inbox</source>
@@ -2478,7 +2615,7 @@
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>封存</translation>
         </message>
         <message>
             <source>Outbox</source>
@@ -2968,6 +3105,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>新密碼目前可用，但無法儲存，因此「郵件」會再次詢問。</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>已儲存的搜尋</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>交談已靜音</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>未讀郵件</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>已加旗標</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>有附件</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3322,14 +3479,6 @@
             <translation>有附件</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>要開啟此連結嗎？</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>開啟</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>資料夾名稱</translation>
         </message>
@@ -3573,6 +3722,18 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>Server settings</source>
             <translation>伺服器設定</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>在此郵件中尋找</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>取消交談靜音</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>將交談靜音</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3790,6 +3951,22 @@ Move an account up or down: Alt+Up, Alt+Down</source>
                 <numerusform>移動 %n 封郵件</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>草稿</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 個結果</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>%1 個結果</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>儲存此搜尋</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3894,7 +4071,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>封存</translation>
         </message>
         <message>
             <source>Collapse conversation</source>
@@ -3903,6 +4080,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Expand conversation</source>
             <translation>展開交談</translation>
+        </message>
+        <message>
+            <source>Muted</source>
+            <translation>已靜音</translation>
         </message>
     </context>
     <context>
@@ -3988,6 +4169,10 @@ was read on %4.</source>
             <source>Saved to %1</source>
             <translation>已儲存到 %1</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>在此郵件中尋找</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4048,6 +4233,25 @@ was read on %4.</source>
         <message>
             <source>%1 more</source>
             <translation>另外 %1 項</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>已靜音的交談</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>這些交談的新回覆會移到「封存」，標示為已讀且不通知，直到您回覆或取消靜音為止。</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>沒有已靜音的交談。在郵件上按一下滑鼠右鍵，然後選擇「將交談靜音」，回覆就不會進入收件匣。</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>取消靜音</translation>
         </message>
     </context>
     <context>
@@ -4174,6 +4378,14 @@ was read on %4.</source>
         <message>
             <source>Linked</source>
             <translation>已連結</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>群組未儲存。%1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>%1 無法保存群組，因此「%2」儲存在這部電腦上。</translation>
         </message>
     </context>
     <context>
@@ -4459,18 +4671,6 @@ was read on %4.</source>
             <translation>取消</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>%1 會立即加入其中。</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>群組名稱</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>建立</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>也在這裡顯示 %1 的連絡人、行事曆和工作。</translation>
         </message>
@@ -4497,6 +4697,14 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>連結</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>編輯群組</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>群組中的人仍會保留在您的連絡人中。</translation>
         </message>
     </context>
     <context>
@@ -4725,7 +4933,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>封存</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
@@ -4824,7 +5032,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>封存</translation>
         </message>
         <message>
             <source>Junk email</source>
@@ -5049,12 +5257,9 @@ was read on %4.</source>
             <source>Preview</source>
             <translation>預覽</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>建議的連絡人</translation>
+            <source>Find in this message</source>
+            <translation>在此郵件中尋找</translation>
         </message>
     </context>
     <context>
@@ -5311,6 +5516,81 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>未讀郵件</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>已加旗標</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>有附件</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>重新命名</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>上移</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>下移</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>移除</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>新增</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>重新命名搜尋</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>儲存此搜尋</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>它會留在資料夾窗格中，並一律顯示目前符合條件的內容。</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>名稱</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>已經有同名的搜尋。</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>也加入這些，套用到所有帳戶</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>儲存</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>要移除 %1 嗎？</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>只會移除這個搜尋。它找到的郵件仍留在原處。</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5319,6 +5599,25 @@ was read on %4.</source>
         <message>
             <source>Schedule send</source>
             <translation>排程傳送</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>名稱顯示為 %1，但此郵件來自 %2。</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>您的電子郵件提供者無法確認這封郵件確實來自 %1。它可能是詐騙郵件，也可能是透過郵寄清單或其他地址轉寄的。</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>回覆會傳送到 %1。</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>您不常收到來自 %1 的電子郵件。</translation>
         </message>
     </context>
     <context>
@@ -5981,7 +6280,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>封存</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -6074,6 +6373,14 @@ was read on %4.</source>
         <message>
             <source>server port password imap smtp</source>
             <translation>伺服器 連接埠 密碼 imap smtp</translation>
+        </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>自動校正 打字錯誤 錯字 大寫</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>靜音 取消靜音 交談 忽略</translation>
         </message>
     </context>
     <context>
@@ -6498,6 +6805,14 @@ was read on %4.</source>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>圖片 (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>輸入時修正錯誤</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>常見的打字錯誤和遺漏的大寫。按 Ctrl+Z 可復原您輸入的內容。</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6766,6 +7081,13 @@ was read on %4.</source>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail、iCloud 和其他 IMAP 帳戶</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>建議的連絡人</translation>
         </message>
     </context>
     <context>

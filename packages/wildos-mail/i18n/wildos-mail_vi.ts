@@ -482,6 +482,14 @@
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>Đang hiển thị 200 KB đầu tiên. Hãy mở tệp để đọc phần còn lại.</translation>
         </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(Không có chủ đề)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>Đến: %1</translation>
+        </message>
     </context>
     <context>
         <name>CalendarEngine</name>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>Mở</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>Nhỏ</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>Vừa khít</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>Kích thước gốc</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2178,6 +2198,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>Tìm trong thư này</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Không tìm thấy gì</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 trong %2</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Trước</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Tiếp</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Đóng</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2266,6 +2313,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Google chưa hoàn tất đăng nhập cho bạn. %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>“%1” không giống địa chỉ email.</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Sửa nhóm</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>Nhóm mới</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Tên</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>Tên nhóm</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>Danh bạ</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>Nhập tên hoặc địa chỉ email</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>Lưu vào</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>%1 không lưu được nhóm, nên nhóm này được lưu trên PC này.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hủy</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Lưu</translation>
         </message>
     </context>
     <context>
@@ -2455,6 +2549,49 @@
         </message>
     </context>
     <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>Mở liên kết này?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hủy</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Mở</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>Liên kết này dẫn đến nơi khác</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>Hãy cẩn thận với liên kết này</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>Liên kết hiện %1 nhưng lại dẫn đến %2. Kẻ lừa đảo làm vậy để đánh cắp mật khẩu. Một số bản tin làm vậy để đếm lượt nhấp.</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>Liên kết dẫn đến %1, một con số thay vì tên trang web. Công ty thật hầu như không bao giờ làm vậy.</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>Tên trang web dùng chữ cái từ bảng chữ cái khác, hoặc những chữ dễ đọc nhầm, để trông giống một trang khác. Thực ra đó là %1.</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>Liên kết dẫn đến %1. Phần địa chỉ trước dấu @ không phải là trang web.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Vẫn mở</translation>
+        </message>
+    </context>
+    <context>
         <name>MailEngine</name>
         <message>
             <source>Inbox</source>
@@ -2478,7 +2615,7 @@
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Lưu trữ</translation>
         </message>
         <message>
             <source>Outbox</source>
@@ -2968,6 +3105,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>Mật khẩu mới hiện dùng được nhưng không lưu được, nên Thư sẽ hỏi lại.</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>Tìm kiếm đã lưu</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>Đã tắt tiếng hội thoại</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>Thư chưa đọc</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Đã gắn cờ</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Có tệp đính kèm</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3322,14 +3479,6 @@
             <translation>Có tệp đính kèm</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>Mở liên kết này?</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Mở</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>Tên thư mục</translation>
         </message>
@@ -3573,6 +3722,18 @@ Di chuyển tài khoản lên hoặc xuống: Alt+Up, Alt+Down</translation>
             <source>Server settings</source>
             <translation>Cài đặt máy chủ</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Tìm trong thư này</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>Bật tiếng hội thoại</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>Tắt tiếng hội thoại</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3790,6 +3951,22 @@ Di chuyển tài khoản lên hoặc xuống: Alt+Up, Alt+Down</translation>
                 <numerusform>Di chuyển %n thư</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>Thư nháp</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 kết quả</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>%1 kết quả</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Lưu tìm kiếm này</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3894,7 +4071,7 @@ Di chuyển tài khoản lên hoặc xuống: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Lưu trữ</translation>
         </message>
         <message>
             <source>Collapse conversation</source>
@@ -3903,6 +4080,10 @@ Di chuyển tài khoản lên hoặc xuống: Alt+Up, Alt+Down</translation>
         <message>
             <source>Expand conversation</source>
             <translation>Mở rộng cuộc hội thoại</translation>
+        </message>
+        <message>
+            <source>Muted</source>
+            <translation>Đã tắt tiếng</translation>
         </message>
     </context>
     <context>
@@ -3988,6 +4169,10 @@ Chủ đề: %2
             <source>Saved to %1</source>
             <translation>Đã lưu vào %1</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Tìm trong thư này</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4048,6 +4233,25 @@ Chủ đề: %2
         <message>
             <source>%1 more</source>
             <translation>Thêm %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>Hội thoại đã tắt tiếng</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>Thư trả lời mới trong các hội thoại này sẽ vào thư mục Lưu trữ, được đánh dấu đã đọc và không có thông báo, cho đến khi bạn trả lời hoặc bật tiếng lại.</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>Chưa tắt tiếng hội thoại nào. Nhấp chuột phải vào một thư và chọn Tắt tiếng hội thoại để thư trả lời không vào Hộp thư đến.</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Bật tiếng</translation>
         </message>
     </context>
     <context>
@@ -4174,6 +4378,14 @@ Chủ đề: %2
         <message>
             <source>Linked</source>
             <translation>Đã liên kết</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>Chưa lưu được nhóm. %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>%1 không lưu được nhóm, nên “%2” được lưu trên PC này.</translation>
         </message>
     </context>
     <context>
@@ -4459,18 +4671,6 @@ Chủ đề: %2
             <translation>Hủy</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>%1 được thêm vào ngay lập tức.</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>Tên nhóm</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>Tạo</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>Hiện cả danh bạ, lịch và tác vụ của %1 ở đây.</translation>
         </message>
@@ -4497,6 +4697,14 @@ Chủ đề: %2
         <message>
             <source>Link</source>
             <translation>Liên kết</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Sửa nhóm</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>Những người trong nhóm vẫn còn trong danh bạ của bạn.</translation>
         </message>
     </context>
     <context>
@@ -4725,7 +4933,7 @@ Chủ đề: %2
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Lưu trữ</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
@@ -4824,7 +5032,7 @@ Chủ đề: %2
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Lưu trữ</translation>
         </message>
         <message>
             <source>Junk email</source>
@@ -5049,12 +5257,9 @@ Chủ đề: %2
             <source>Preview</source>
             <translation>Xem trước</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>Những người được gợi ý</translation>
+            <source>Find in this message</source>
+            <translation>Tìm trong thư này</translation>
         </message>
     </context>
     <context>
@@ -5311,6 +5516,81 @@ Chủ đề: %2
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>Thư chưa đọc</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Đã gắn cờ</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Có tệp đính kèm</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Đổi tên</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>Di chuyển lên</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Di chuyển xuống</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Xóa</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Thêm</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>Đổi tên tìm kiếm</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Lưu tìm kiếm này</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>Nó nằm trong ngăn thư mục và luôn hiện những gì khớp vào lúc này.</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Tên</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>Đã có một tìm kiếm mang tên này.</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>Thêm cả những mục này, cho mọi tài khoản</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hủy</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Lưu</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Xóa %1?</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>Chỉ tìm kiếm này bị xóa. Các thư mà nó tìm thấy vẫn ở nguyên chỗ.</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5319,6 +5599,25 @@ Chủ đề: %2
         <message>
             <source>Schedule send</source>
             <translation>Lên lịch gửi</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>Tên hiện %1, nhưng thư này đến từ %2.</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>Nhà cung cấp email của bạn không thể xác nhận thư này thực sự đến từ %1. Đây có thể là lừa đảo, hoặc thư được chuyển tiếp qua danh sách gửi thư hay một địa chỉ khác.</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>Thư trả lời sẽ được gửi đến %1.</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>Bạn không thường nhận email từ %1.</translation>
         </message>
     </context>
     <context>
@@ -5981,7 +6280,7 @@ Chủ đề: %2
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Lưu trữ</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -6074,6 +6373,14 @@ Chủ đề: %2
         <message>
             <source>server port password imap smtp</source>
             <translation>máy chủ cổng mật khẩu imap smtp</translation>
+        </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>tự động sửa lỗi gõ sai chính tả chữ hoa</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>tắt tiếng bật tiếng hội thoại bỏ qua</translation>
         </message>
     </context>
     <context>
@@ -6498,6 +6805,14 @@ Chủ đề: %2
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>Hình ảnh (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>Sửa lỗi khi bạn gõ</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>Lỗi gõ thường gặp và thiếu chữ hoa. Ctrl+Z khôi phục lại những gì bạn đã gõ.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6766,6 +7081,13 @@ Chủ đề: %2
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail, iCloud và các tài khoản IMAP khác</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>Những người được gợi ý</translation>
         </message>
     </context>
     <context>

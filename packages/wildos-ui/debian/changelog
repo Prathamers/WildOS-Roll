@@ -1,3 +1,10 @@
+wildos-ui (0.1.93) trixie; urgency=medium
+
+  * A menu closes when what you pick changes the menu itself, as archiving a
+    message did, and no longer takes its app down while its rows change.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 23 Dec 2026 17:50:00 +0000
+
 wildos-ui (0.1.92) trixie; urgency=medium
 
   * Menus, drop-down lists, hover labels, dialogs and the taskbar are solid

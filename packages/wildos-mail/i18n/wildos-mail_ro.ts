@@ -456,11 +456,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Piesa anterioară</translation>
+            <translation>Anteriorul</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Piesa următoare</translation>
+            <translation>Următorul</translation>
         </message>
         <message>
             <source>Save to Downloads</source>
@@ -481,6 +481,14 @@
         <message>
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>Se afișează primii 200 KB. Deschideți fișierul pentru a citi restul.</translation>
+        </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(Fără subiect)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>Către: %1</translation>
         </message>
     </context>
     <context>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>Deschidere</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>Mică</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>Potrivire optimă</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>Dimensiune originală</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2180,6 +2200,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>Găsire în acest mesaj</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Nu s-a găsit nimic</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 din %2</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Anteriorul</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Următorul</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Închidere</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2270,6 +2317,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Google nu a terminat conectarea. %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>„%1” nu pare a fi o adresă de e-mail.</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Editare grup</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>Grup nou</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Nume</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>Numele grupului</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>Persoane</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>Tastați un nume sau o adresă de e-mail</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>Salvare în</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>%1 nu poate păstra grupuri, așa că acesta este salvat pe acest PC.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anulare</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Salvare</translation>
         </message>
     </context>
     <context>
@@ -2463,6 +2557,49 @@
         </message>
     </context>
     <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>Deschideți acest link?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anulare</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Deschidere</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>Acest link duce în altă parte</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>Aveți grijă cu acest link</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>Afișează %1, dar duce la %2. Escrocii fac asta pentru a fura parole. Unele buletine informative o fac pentru a număra clicurile.</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>Duce la %1, un număr în locul numelui unui site. Companiile reale nu fac aproape niciodată asta.</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>Numele site-ului folosește litere din alt alfabet sau litere ușor de confundat, ca să pară un alt site. De fapt este %1.</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>Duce la %1. Partea din adresă dinaintea semnului @ nu este site-ul.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Deschide oricum</translation>
+        </message>
+    </context>
+    <context>
         <name>MailEngine</name>
         <message>
             <source>Inbox</source>
@@ -2486,7 +2623,7 @@
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arhivă</translation>
         </message>
         <message>
             <source>Outbox</source>
@@ -2976,6 +3113,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>Parola nouă funcționează deocamdată, dar nu a putut fi salvată, așa că Poștă o va cere din nou.</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>Căutări salvate</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>Conversație cu sunetul dezactivat</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>Mesaje necitite</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Marcate</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Cu atașamente</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3330,14 +3487,6 @@
             <translation>Cu atașamente</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>Deschideți această legătură?</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Deschidere</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>Nume folder</translation>
         </message>
@@ -3581,6 +3730,18 @@ Mutarea unui cont în sus sau în jos: Alt+Up, Alt+Down</translation>
             <source>Server settings</source>
             <translation>Setări server</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Găsire în acest mesaj</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>Reactivare sunet conversație</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>Dezactivare sunet conversație</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3800,6 +3961,22 @@ Mutarea unui cont în sus sau în jos: Alt+Up, Alt+Down</translation>
                 <numerusform>Mutare %n de mesaje</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>Ciorne</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 rezultat</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>Rezultate: %1</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Salvare căutare</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3904,7 +4081,7 @@ Mutarea unui cont în sus sau în jos: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arhivare</translation>
         </message>
         <message>
             <source>Collapse conversation</source>
@@ -3913,6 +4090,10 @@ Mutarea unui cont în sus sau în jos: Alt+Up, Alt+Down</translation>
         <message>
             <source>Expand conversation</source>
             <translation>Extinde conversația</translation>
+        </message>
+        <message>
+            <source>Muted</source>
+            <translation>Sunet dezactivat</translation>
         </message>
     </context>
     <context>
@@ -3998,6 +4179,10 @@ a fost citit la %4.</translation>
             <source>Saved to %1</source>
             <translation>Salvat în %1</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Găsire în acest mesaj</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4058,6 +4243,25 @@ a fost citit la %4.</translation>
         <message>
             <source>%1 more</source>
             <translation>încă %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>Conversații cu sunetul dezactivat</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>Răspunsurile noi din acestea ajung în Arhivă, citite și fără notificare, până când răspundeți sau reactivați sunetul.</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>Nu există conversații cu sunetul dezactivat. Faceți clic dreapta pe un mesaj și alegeți Dezactivare sunet conversație ca răspunsurile să nu mai ajungă în Inbox.</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Activare sunet</translation>
         </message>
     </context>
     <context>
@@ -4186,6 +4390,14 @@ a fost citit la %4.</translation>
         <message>
             <source>Linked</source>
             <translation>Asociate</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>Grupul nu a fost salvat. %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>%1 nu poate păstra grupuri, așa că „%2” este salvat pe acest PC.</translation>
         </message>
     </context>
     <context>
@@ -4471,18 +4683,6 @@ a fost citit la %4.</translation>
             <translation>Anulare</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>%1 intră imediat în el.</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>Nume grup</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>Creare</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>Afișați aici și contactele, calendarul și activitățile pentru %1.</translation>
         </message>
@@ -4509,6 +4709,14 @@ a fost citit la %4.</translation>
         <message>
             <source>Link</source>
             <translation>Legătură</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Editare grup</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>Persoanele din el rămân în contactele dvs.</translation>
         </message>
     </context>
     <context>
@@ -4741,7 +4949,7 @@ a fost citit la %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arhivare</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
@@ -4840,7 +5048,7 @@ a fost citit la %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arhivare</translation>
         </message>
         <message>
             <source>Junk email</source>
@@ -5065,12 +5273,9 @@ a fost citit la %4.</translation>
             <source>Preview</source>
             <translation>Examinare</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>Persoane sugerate</translation>
+            <source>Find in this message</source>
+            <translation>Găsire în acest mesaj</translation>
         </message>
     </context>
     <context>
@@ -5327,6 +5532,81 @@ a fost citit la %4.</translation>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>Mesaje necitite</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Marcate</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Cu atașamente</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Redenumire</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>Mutare în sus</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Mutare în jos</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Eliminare</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Adăugare</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>Redenumire căutare</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Salvare căutare</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>Rămâne în panoul de foldere și afișează întotdeauna ce se potrivește acum.</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Nume</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>Există deja o căutare cu acest nume.</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>Adăugați și acestea, pentru toate conturile</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anulare</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Salvare</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Eliminați %1?</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>Se elimină doar căutarea. Mesajele pe care le găsește rămân unde sunt.</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5335,6 +5615,25 @@ a fost citit la %4.</translation>
         <message>
             <source>Schedule send</source>
             <translation>Programare trimitere</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>Numele arată %1, dar acest mesaj a venit de la %2.</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>Furnizorul de e-mail nu a putut confirma că acest mesaj este într-adevăr de la %1. Poate fi o înșelătorie sau este posibil să fi fost redirecționat de o listă de corespondență ori de la altă adresă.</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>Răspunsurile ar ajunge la %1.</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>Nu primiți des e-mailuri de la %1.</translation>
         </message>
     </context>
     <context>
@@ -5997,7 +6296,7 @@ a fost citit la %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arhivare</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -6090,6 +6389,14 @@ a fost citit la %4.</translation>
         <message>
             <source>server port password imap smtp</source>
             <translation>server port parolă imap smtp</translation>
+        </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>autocorectare greșeli de tastare majuscule</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>dezactivare sunet reactivare silențios conversație ignorare</translation>
         </message>
     </context>
     <context>
@@ -6514,6 +6821,14 @@ a fost citit la %4.</translation>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>Imagini (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>Corectare greșeli în timp ce tastați</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>Greșeli de tastare frecvente și majuscule lipsă. Ctrl+Z readuce ce ați tastat.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6782,6 +7097,13 @@ a fost citit la %4.</translation>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail, iCloud și alte conturi IMAP</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>Persoane sugerate</translation>
         </message>
     </context>
     <context>

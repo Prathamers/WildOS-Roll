@@ -35,7 +35,7 @@ Depends:
  evolution-ews-core (>= 3.56.1-1+wildos2),
  pst-utils,
  bubblewrap,
- wildos-ui (>= 0.1.86),
+ wildos-ui (>= 0.1.93),
  evolution-data-server-common,
  dconf-gsettings-backend | gsettings-backend,
  qml6-module-qtcore,

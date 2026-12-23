@@ -482,6 +482,14 @@
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>Rodomi pirmieji 200 KB. Atidarykite failą, kad perskaitytumėte likusią dalį.</translation>
         </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(Be temos)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>Kam: %1</translation>
+        </message>
     </context>
     <context>
         <name>CalendarEngine</name>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>Atidaryti</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>Mažas</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>Geriausiai tinkantis</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>Pradinis dydis</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2180,6 +2200,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>Rasti šiame laiške</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Nieko nerasta</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 iš %2</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Ankstesnis</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Kitas</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Uždaryti</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2270,6 +2317,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Google nebaigė jūsų prijungti. %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>„%1“ neatrodo kaip el. pašto adresas.</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Redaguoti grupę</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>Nauja grupė</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Pavadinimas</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>Grupės pavadinimas</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>Žmonės</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>Įveskite vardą arba el. pašto adresą</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>Įrašyti į</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>%1 negali saugoti grupių, todėl ši įrašyta šiame kompiuteryje.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atšaukti</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Įrašyti</translation>
         </message>
     </context>
     <context>
@@ -2463,6 +2557,49 @@
         </message>
     </context>
     <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>Atidaryti šį saitą?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atšaukti</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Atidaryti</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>Šis saitas veda kitur</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>Būkite atsargūs su šiuo saitu</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>Jame rodoma %1, bet jis veda į %2. Sukčiai taip daro, kad pavogtų slaptažodžius. Kai kurie naujienlaiškiai taip skaičiuoja paspaudimus.</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>Jis veda į %1, skaičių vietoj svetainės pavadinimo. Tikros įmonės taip beveik niekada nedaro.</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>Svetainės pavadinime naudojamos kitos abėcėlės arba lengvai supainiojamos raidės, kad ji atrodytų kaip kita svetainė. Iš tikrųjų tai %1.</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>Jis veda į %1. Adreso dalis prieš @ nėra svetainė.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Vis tiek atidaryti</translation>
+        </message>
+    </context>
+    <context>
         <name>MailEngine</name>
         <message>
             <source>Inbox</source>
@@ -2486,7 +2623,7 @@
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Archyvas</translation>
         </message>
         <message>
             <source>Outbox</source>
@@ -2976,6 +3113,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>Naujasis slaptažodis kol kas veikia, bet jo nepavyko įrašyti, todėl Paštas vėl jo paprašys.</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>Įrašytos paieškos</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>Pokalbis nutildytas</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>Neskaitytas paštas</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Pažymėta vėliava</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Su priedais</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3330,14 +3487,6 @@
             <translation>Su priedais</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>Atidaryti šią nuorodą?</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Atidaryti</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>Aplanko pavadinimas</translation>
         </message>
@@ -3581,6 +3730,18 @@ Perkelti paskyrą aukštyn ar žemyn: Alt+Aukštyn, Alt+Žemyn</translation>
             <source>Server settings</source>
             <translation>Serverio nustatymai</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Rasti šiame laiške</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>Įjungti pokalbio garsą</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>Nutildyti pokalbį</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3800,6 +3961,22 @@ Perkelti paskyrą aukštyn ar žemyn: Alt+Aukštyn, Alt+Žemyn</translation>
                 <numerusform>Perkelti laiškus: %n</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>Juodraščiai</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 rezultatas</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>Rezultatų: %1</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Įrašyti šią paiešką</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3904,7 +4081,7 @@ Perkelti paskyrą aukštyn ar žemyn: Alt+Aukštyn, Alt+Žemyn</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Archyvuoti</translation>
         </message>
         <message>
             <source>Collapse conversation</source>
@@ -3913,6 +4090,10 @@ Perkelti paskyrą aukštyn ar žemyn: Alt+Aukštyn, Alt+Žemyn</translation>
         <message>
             <source>Expand conversation</source>
             <translation>Išskleisti pokalbį</translation>
+        </message>
+        <message>
+            <source>Muted</source>
+            <translation>Nutildyta</translation>
         </message>
     </context>
     <context>
@@ -3998,6 +4179,10 @@ perskaitytas %4.</translation>
             <source>Saved to %1</source>
             <translation>Įrašyta į %1</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Rasti šiame laiške</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4058,6 +4243,25 @@ perskaitytas %4.</translation>
         <message>
             <source>%1 more</source>
             <translation>Dar %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>Nutildyti pokalbiai</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>Nauji atsakymai šiuose pokalbiuose patenka į Archyvą kaip perskaityti ir be pranešimo, kol atsakysite arba įjungsite jų garsą.</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>Nėra nutildytų pokalbių. Spustelėkite laišką dešiniuoju pelės mygtuku ir pasirinkite Nutildyti pokalbį, kad atsakymai nepatektų į aplanką Gautieji.</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Įjungti garsą</translation>
         </message>
     </context>
     <context>
@@ -4186,6 +4390,14 @@ perskaitytas %4.</translation>
         <message>
             <source>Linked</source>
             <translation>Susieta</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>Grupė neįrašyta. %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>%1 negali saugoti grupių, todėl „%2“ įrašyta šiame kompiuteryje.</translation>
         </message>
     </context>
     <context>
@@ -4471,18 +4683,6 @@ perskaitytas %4.</translation>
             <translation>Atšaukti</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>%1 į ją patenka iškart.</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>Grupės pavadinimas</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>Sukurti</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>Čia rodyti ir %1 kontaktus, kalendorių bei užduotis.</translation>
         </message>
@@ -4509,6 +4709,14 @@ perskaitytas %4.</translation>
         <message>
             <source>Link</source>
             <translation>Nuoroda</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Redaguoti grupę</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>Joje esantys žmonės lieka jūsų kontaktuose.</translation>
         </message>
     </context>
     <context>
@@ -4741,7 +4949,7 @@ perskaitytas %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Archyvuoti</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
@@ -4840,7 +5048,7 @@ perskaitytas %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Archyvuoti</translation>
         </message>
         <message>
             <source>Junk email</source>
@@ -5065,12 +5273,9 @@ perskaitytas %4.</translation>
             <source>Preview</source>
             <translation>Peržiūra</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>Siūlomi žmonės</translation>
+            <source>Find in this message</source>
+            <translation>Rasti šiame laiške</translation>
         </message>
     </context>
     <context>
@@ -5327,6 +5532,81 @@ perskaitytas %4.</translation>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>Neskaitytas paštas</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Pažymėta vėliava</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Su priedais</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Pervadinti</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>Perkelti aukštyn</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Perkelti žemyn</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Pašalinti</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Pridėti</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>Pervadinti paiešką</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Įrašyti šią paiešką</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>Ji lieka aplankų srityje ir visada rodo tai, kas ją atitinka dabar.</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Pavadinimas</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>Paieška tokiu pavadinimu jau yra.</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>Taip pat pridėti šias, visoms paskyroms</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atšaukti</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Įrašyti</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Pašalinti %1?</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>Pašalinama tik paieška. Jos randami laiškai lieka ten, kur yra.</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5335,6 +5615,25 @@ perskaitytas %4.</translation>
         <message>
             <source>Schedule send</source>
             <translation>Suplanuoti siuntimą</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>Varde rodoma %1, bet šis laiškas atėjo iš %2.</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>Jūsų el. pašto teikėjas negalėjo patvirtinti, kad šis laiškas tikrai yra nuo %1. Tai gali būti sukčiavimas arba jį galėjo persiųsti adresatų sąrašas ar kitas adresas.</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>Atsakymai būtų siunčiami adresu %1.</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>Retai gaunate el. laiškų iš %1.</translation>
         </message>
     </context>
     <context>
@@ -5997,7 +6296,7 @@ perskaitytas %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Archyvuoti</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -6090,6 +6389,14 @@ perskaitytas %4.</translation>
         <message>
             <source>server port password imap smtp</source>
             <translation>serveris prievadas slaptažodis imap smtp</translation>
+        </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>automatinis taisymas rašybos klaidos didžiosios raidės</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>nutildyti įjungti garsą nutildytas pokalbis nepaisyti</translation>
         </message>
     </context>
     <context>
@@ -6514,6 +6821,14 @@ perskaitytas %4.</translation>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>Paveikslėliai (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>Taisyti klaidas renkant tekstą</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>Dažnos rašybos klaidos ir praleistos didžiosios raidės. Ctrl+Z grąžina tai, ką surinkote.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6782,6 +7097,13 @@ perskaitytas %4.</translation>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail, iCloud ir kitos IMAP paskyros</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>Siūlomi žmonės</translation>
         </message>
     </context>
     <context>

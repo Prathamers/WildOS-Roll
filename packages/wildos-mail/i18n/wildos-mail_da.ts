@@ -482,6 +482,14 @@
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>Viser de første 200 KB. Åbn filen for at læse resten.</translation>
         </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(Intet emne)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>Til: %1</translation>
+        </message>
     </context>
     <context>
         <name>CalendarEngine</name>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>Åbn</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>Lille</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>Bedste tilpasning</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>Oprindelig størrelse</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2179,6 +2199,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>Find i denne meddelelse</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Intet fundet</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 af %2</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Forrige</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Næste</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Luk</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2268,6 +2315,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Google fuldførte ikke logon. %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>»%1« ligner ikke en mailadresse.</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Rediger gruppe</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>Ny gruppe</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Navn</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>Gruppenavn</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>Personer</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>Skriv et navn eller en mailadresse</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>Gem i</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>%1 kan ikke opbevare grupper, så denne gemmes på denne pc.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuller</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Gem</translation>
         </message>
     </context>
     <context>
@@ -2459,6 +2553,49 @@
         </message>
     </context>
     <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>Vil du åbne dette link?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuller</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Åbn</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>Dette link fører et andet sted hen</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>Vær forsigtig med dette link</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>Det viser %1, men fører til %2. Svindlere gør det for at stjæle adgangskoder. Nogle nyhedsbreve gør det for at tælle klik.</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>Det fører til %1, et tal i stedet for et websteds navn. Rigtige firmaer gør næsten aldrig det.</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>Webstedets navn bruger bogstaver fra et andet alfabet, eller bogstaver der let fejllæses, for at ligne et andet websted. Det er i virkeligheden %1.</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>Det fører til %1. Den del af adressen, der står før @, er ikke webstedet.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Åbn alligevel</translation>
+        </message>
+    </context>
+    <context>
         <name>MailEngine</name>
         <message>
             <source>Inbox</source>
@@ -2482,7 +2619,7 @@
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arkiv</translation>
         </message>
         <message>
             <source>Outbox</source>
@@ -2972,6 +3109,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>Den nye adgangskode virker indtil videre, men kunne ikke gemmes, så Mail beder om den igen.</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>Gemte søgninger</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>Lyden er slået fra for samtalen</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>Ulæst mail</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Markeret med flag</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Med vedhæftede filer</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3326,14 +3483,6 @@
             <translation>Har vedhæftede filer</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>Åbn dette link?</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Åbn</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>Mappenavn</translation>
         </message>
@@ -3577,6 +3726,18 @@ Flyt en konto op eller ned: Alt+Op, Alt+Ned</translation>
             <source>Server settings</source>
             <translation>Serverindstillinger</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Find i denne meddelelse</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>Slå lyden til for samtalen</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>Slå lyden fra for samtalen</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3795,6 +3956,22 @@ Flyt en konto op eller ned: Alt+Op, Alt+Ned</translation>
                 <numerusform>Flyt %n meddelelser</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>Kladder</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 resultat</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>%1 resultater</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Gem denne søgning</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3899,7 +4076,7 @@ Flyt en konto op eller ned: Alt+Op, Alt+Ned</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arkivér</translation>
         </message>
         <message>
             <source>Collapse conversation</source>
@@ -3908,6 +4085,10 @@ Flyt en konto op eller ned: Alt+Op, Alt+Ned</translation>
         <message>
             <source>Expand conversation</source>
             <translation>Vis samtale</translation>
+        </message>
+        <message>
+            <source>Muted</source>
+            <translation>Lyden er slået fra</translation>
         </message>
     </context>
     <context>
@@ -3993,6 +4174,10 @@ blev læst %4.</translation>
             <source>Saved to %1</source>
             <translation>Gemt i %1</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Find i denne meddelelse</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4053,6 +4238,25 @@ blev læst %4.</translation>
         <message>
             <source>%1 more</source>
             <translation>%1 flere</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>Samtaler med lyden slået fra</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>Nye svar i disse går til Arkiv som læst og uden meddelelse, indtil du svarer eller slår lyden til igen.</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>Ingen samtaler har lyden slået fra. Højreklik på en meddelelse, og vælg Slå lyden fra for samtalen for at holde svarene ude af din Indbakke.</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Slå lyden til</translation>
         </message>
     </context>
     <context>
@@ -4180,6 +4384,14 @@ blev læst %4.</translation>
         <message>
             <source>Linked</source>
             <translation>Sammenkædet</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>Gruppen blev ikke gemt. %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>%1 kan ikke opbevare grupper, så »%2« gemmes på denne pc.</translation>
         </message>
     </context>
     <context>
@@ -4465,18 +4677,6 @@ blev læst %4.</translation>
             <translation>Annuller</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>%1 kommer i den med det samme.</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>Gruppenavn</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>Opret</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>Vis kontakter, kalender og opgaver for %1 her også.</translation>
         </message>
@@ -4503,6 +4703,14 @@ blev læst %4.</translation>
         <message>
             <source>Link</source>
             <translation>Link</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Rediger gruppe</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>Personerne i den bliver i dine kontakter.</translation>
         </message>
     </context>
     <context>
@@ -4733,7 +4941,7 @@ blev læst %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arkivér</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
@@ -4832,7 +5040,7 @@ blev læst %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arkivér</translation>
         </message>
         <message>
             <source>Junk email</source>
@@ -5057,12 +5265,9 @@ blev læst %4.</translation>
             <source>Preview</source>
             <translation>Eksempel</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>Foreslåede personer</translation>
+            <source>Find in this message</source>
+            <translation>Find i denne meddelelse</translation>
         </message>
     </context>
     <context>
@@ -5319,6 +5524,81 @@ blev læst %4.</translation>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>Ulæst mail</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Markeret med flag</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Med vedhæftede filer</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Omdøb</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>Flyt op</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Flyt ned</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Fjern</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Tilføj</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>Omdøb søgning</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Gem denne søgning</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>Den bliver i mapperuden og viser altid det, der passer til den nu.</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Navn</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>Der findes allerede en søgning med det navn.</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>Tilføj også disse, for alle konti</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuller</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Gem</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Fjern %1?</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>Kun søgningen fjernes. De meddelelser, den finder, bliver, hvor de er.</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5327,6 +5607,25 @@ blev læst %4.</translation>
         <message>
             <source>Schedule send</source>
             <translation>Planlæg afsendelse</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>Navnet viser %1, men denne meddelelse kom fra %2.</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>Din mailudbyder kunne ikke bekræfte, at denne meddelelse virkelig er fra %1. Det kan være svindel, eller den kan være sendt videre af en mailingliste eller en anden adresse.</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>Svar vil gå til %1.</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>Du får ikke ofte mail fra %1.</translation>
         </message>
     </context>
     <context>
@@ -5989,7 +6288,7 @@ blev læst %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arkivér</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -6082,6 +6381,14 @@ blev læst %4.</translation>
         <message>
             <source>server port password imap smtp</source>
             <translation>server port adgangskode imap smtp</translation>
+        </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>autokorrektur stavefejl tastefejl store bogstaver</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>slå lyden fra til samtale ignorer</translation>
         </message>
     </context>
     <context>
@@ -6506,6 +6813,14 @@ blev læst %4.</translation>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>Billeder (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>Ret fejl, mens du skriver</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>Almindelige tastefejl og manglende store bogstaver. Ctrl+Z gendanner det, du skrev.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6774,6 +7089,13 @@ blev læst %4.</translation>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail, iCloud og andre IMAP-konti</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>Foreslåede personer</translation>
         </message>
     </context>
     <context>

@@ -482,6 +482,14 @@
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>Kuvatakse esimesed 200 KB. Ülejäänu lugemiseks avage fail.</translation>
         </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(Teemata)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>Saaja: %1</translation>
+        </message>
     </context>
     <context>
         <name>CalendarEngine</name>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>Ava</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>Väike</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>Parim sobitus</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>Algne suurus</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2179,6 +2199,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>Otsi sellest sõnumist</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Midagi ei leitud</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 / %2</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Eelmine</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Järgmine</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sule</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2268,6 +2315,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Google ei lõpetanud sinu sisselogimist. %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>„%1“ ei näe välja nagu e-posti aadress.</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Muuda rühma</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>Uus rühm</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Nimi</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>Rühma nimi</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>Inimesed</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>Tipi nimi või e-posti aadress</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>Salvesta kausta</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>%1 ei saa rühmi hoida, seega salvestatakse see sellesse arvutisse.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Loobu</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Salvesta</translation>
         </message>
     </context>
     <context>
@@ -2456,6 +2550,49 @@
         <message>
             <source>Send</source>
             <translation>Saada</translation>
+        </message>
+    </context>
+    <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>Kas avada see link?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Loobu</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Ava</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>See link viib mujale</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>Ole selle lingiga ettevaatlik</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>See näitab %1, kuid viib aadressile %2. Petturid teevad seda paroolide varastamiseks. Mõned uudiskirjad teevad seda klõpsude loendamiseks.</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>See viib aadressile %1, mis on saidi nime asemel number. Päris ettevõtted ei tee seda peaaegu kunagi.</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>Saidi nimes on kasutatud teise tähestiku tähti või kergesti valesti loetavaid tähti, et see näeks välja nagu teine sait. Tegelikult on see %1.</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>See viib aadressile %1. Aadressi osa enne märki @ ei ole sait.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Ava ikkagi</translation>
         </message>
     </context>
     <context>
@@ -2972,6 +3109,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>Uus parool praegu töötab, kuid seda ei õnnestunud salvestada, seega küsib Meil seda uuesti.</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>Salvestatud otsingud</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>Vestlus vaigistatud</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>Lugemata meil</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Lipuga</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Manustega</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3326,14 +3483,6 @@
             <translation>Manustega</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>Kas avada see link?</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Ava</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>Kausta nimi</translation>
         </message>
@@ -3577,6 +3726,18 @@ Liiguta kontot üles või alla: Alt+Üles, Alt+Alla</translation>
             <source>Server settings</source>
             <translation>Serveri sätted</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Otsi sellest sõnumist</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>Tühista vestluse vaigistus</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>Vaigista vestlus</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3795,6 +3956,22 @@ Liiguta kontot üles või alla: Alt+Üles, Alt+Alla</translation>
                 <numerusform>Teisalda %n sõnumit</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>Mustandid</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 tulemus</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>%1 tulemust</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Salvesta see otsing</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3909,6 +4086,10 @@ Liiguta kontot üles või alla: Alt+Üles, Alt+Alla</translation>
             <source>Expand conversation</source>
             <translation>Laienda vestlus</translation>
         </message>
+        <message>
+            <source>Muted</source>
+            <translation>Vaigistatud</translation>
+        </message>
     </context>
     <context>
         <name>MessageView</name>
@@ -3993,6 +4174,10 @@ on loetud %4.</translation>
             <source>Saved to %1</source>
             <translation>Salvestatud: %1</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Otsi sellest sõnumist</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4053,6 +4238,25 @@ on loetud %4.</translation>
         <message>
             <source>%1 more</source>
             <translation>veel %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>Vaigistatud vestlused</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>Nende uued vastused lähevad loetuna ja ilma teatiseta Arhiivi, kuni vastad või tühistad vaigistuse.</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>Midagi pole vaigistatud. Paremklõpsa sõnumil ja vali Vaigista vestlus, et selle vastused ei jõuaks sinu Postkasti.</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Lülita heli sisse</translation>
         </message>
     </context>
     <context>
@@ -4180,6 +4384,14 @@ on loetud %4.</translation>
         <message>
             <source>Linked</source>
             <translation>Seotud</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>Rühma ei salvestatud. %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>%1 ei saa rühmi hoida, seega salvestatakse „%2“ sellesse arvutisse.</translation>
         </message>
     </context>
     <context>
@@ -4465,18 +4677,6 @@ on loetud %4.</translation>
             <translation>Loobu</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>%1 läheb sinna kohe.</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>Rühma nimi</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>Loo</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>Näita siin ka kontakte, kalendrit ja ülesandeid kontolt %1.</translation>
         </message>
@@ -4503,6 +4703,14 @@ on loetud %4.</translation>
         <message>
             <source>Link</source>
             <translation>Link</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Muuda rühma</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>Selles olevad inimesed jäävad sinu kontaktidesse.</translation>
         </message>
     </context>
     <context>
@@ -5057,12 +5265,9 @@ on loetud %4.</translation>
             <source>Preview</source>
             <translation>Eelvaade</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>Soovitatud inimesed</translation>
+            <source>Find in this message</source>
+            <translation>Otsi sellest sõnumist</translation>
         </message>
     </context>
     <context>
@@ -5319,6 +5524,81 @@ on loetud %4.</translation>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>Lugemata meil</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Lipuga</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Manustega</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Nimeta ümber</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>Liiguta üles</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Liiguta alla</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Eemalda</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Lisa</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>Nimeta otsing ümber</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Salvesta see otsing</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>See jääb kaustaruutu ja näitab alati seda, mis sellele praegu vastab.</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Nimi</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>Selle nimega otsing on juba olemas.</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>Lisa ka need, kõigi kontode jaoks</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Loobu</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Salvesta</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Kas eemaldada %1?</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>Eemaldatakse ainult otsing. Leitud sõnumid jäävad sinna, kus nad on.</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5327,6 +5607,25 @@ on loetud %4.</translation>
         <message>
             <source>Schedule send</source>
             <translation>Ajasta saatmine</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>Nimi näitab %1, kuid see sõnum tuli aadressilt %2.</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>Sinu e-posti teenusepakkuja ei suutnud kinnitada, et see sõnum on tõesti aadressilt %1. See võib olla pettus või selle võis edasi saata meililist või mõni muu aadress.</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>Vastused läheksid aadressile %1.</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>Sa ei saa sageli meile aadressilt %1.</translation>
         </message>
     </context>
     <context>
@@ -6083,6 +6382,14 @@ on loetud %4.</translation>
             <source>server port password imap smtp</source>
             <translation>server port parool imap smtp</translation>
         </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>automaatkorrektuur trükivead suurtähed</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>vaigista tühista vaigistus vaigistatud vestlus eira</translation>
+        </message>
     </context>
     <context>
         <name>SettingsReplies</name>
@@ -6506,6 +6813,14 @@ on loetud %4.</translation>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>Pildid (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>Paranda vead tippimise ajal</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>Levinud trükivead ja puuduvad suurtähed. Ctrl+Z taastab selle, mille tippisid.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6774,6 +7089,13 @@ on loetud %4.</translation>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmaili, iCloudi ja muud IMAP-kontod</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>Soovitatud inimesed</translation>
         </message>
     </context>
     <context>

@@ -482,6 +482,14 @@
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>முதல் 200 KB காட்டப்படுகிறது. மீதியைப் படிக்கக் கோப்பைத் திறக்கவும்.</translation>
         </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(பொருள் இல்லை)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>பெறுநர்: %1</translation>
+        </message>
     </context>
     <context>
         <name>CalendarEngine</name>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>திற</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>சிறியது</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>பொருத்தமான அளவு</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>அசல் அளவு</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2179,6 +2199,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>இந்தச் செய்தியில் கண்டுபிடி</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>எதுவும் கிடைக்கவில்லை</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%2 இல் %1</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>முந்தையது</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>அடுத்தது</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>மூடு</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2268,6 +2315,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Google உங்களை உள்நுழைப்பதை முடிக்கவில்லை. %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>“%1” மின்னஞ்சல் முகவரி போலத் தெரியவில்லை.</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>குழுவைத் திருத்து</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>புதிய குழு</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>பெயர்</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>குழுப் பெயர்</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>நபர்கள்</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>ஒரு பெயர் அல்லது மின்னஞ்சல் முகவரியைத் தட்டச்சு செய்யவும்</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>இதில் சேமி</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>%1 குழுக்களை வைத்திருக்க முடியாது, அதனால் இது இந்தக் கணினியில் சேமிக்கப்படுகிறது.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ரத்துசெய்</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>சேமி</translation>
         </message>
     </context>
     <context>
@@ -2459,6 +2553,49 @@
         </message>
     </context>
     <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>இந்த இணைப்பைத் திறக்கவா?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ரத்துசெய்</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>திற</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>இந்த இணைப்பு வேறு இடத்திற்குச் செல்கிறது</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>இந்த இணைப்பில் கவனமாக இருங்கள்</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>இது %1 எனக் காட்டுகிறது, ஆனால் %2 க்குச் செல்கிறது. கடவுச்சொற்களைத் திருட மோசடிகள் இப்படிச் செய்கின்றன. சில செய்திமடல்கள் கிளிக்குகளை எண்ண இதைச் செய்கின்றன.</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>இது %1 க்குச் செல்கிறது, தளத்தின் பெயருக்குப் பதிலாக ஒரு எண். உண்மையான நிறுவனங்கள் இப்படிச் செய்வது மிக அரிது.</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>வேறொரு தளம் போலத் தெரிவதற்காக, இந்தத் தளத்தின் பெயர் வேறொரு எழுத்துமுறையின் எழுத்துகளையோ தவறாகப் படிக்க எளிதான எழுத்துகளையோ பயன்படுத்துகிறது. உண்மையில் இது %1.</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>இது %1 க்குச் செல்கிறது. முகவரியில் @ க்கு முன்னுள்ள பகுதி தளம் அல்ல.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>இருந்தாலும் திற</translation>
+        </message>
+    </context>
+    <context>
         <name>MailEngine</name>
         <message>
             <source>Inbox</source>
@@ -2482,7 +2619,7 @@
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>காப்பகம்</translation>
         </message>
         <message>
             <source>Outbox</source>
@@ -2972,6 +3109,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>புதிய கடவுச்சொல் இப்போதைக்குச் செயல்படுகிறது, ஆனால் சேமிக்க முடியவில்லை, எனவே அஞ்சல் அதை மீண்டும் கேட்கும்.</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>சேமித்த தேடல்கள்</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>உரையாடல் ஒலியடக்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>படிக்காத அஞ்சல்</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>கொடியிடப்பட்டவை</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>இணைப்புகள் உள்ளவை</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3326,14 +3483,6 @@
             <translation>இணைப்புகள் உள்ளவை</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>இந்த இணைப்பைத் திறக்கவா?</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>திற</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>கோப்புறைப் பெயர்</translation>
         </message>
@@ -3577,6 +3726,18 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>Server settings</source>
             <translation>சேவையக அமைப்புகள்</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>இந்தச் செய்தியில் கண்டுபிடி</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>உரையாடலின் ஒலியை இயக்கு</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>உரையாடலை ஒலியடக்கு</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3795,6 +3956,22 @@ Move an account up or down: Alt+Up, Alt+Down</source>
                 <numerusform>%n செய்திகளை நகர்த்து</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>வரைவுகள்</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 முடிவு</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>%1 முடிவுகள்</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>இந்தத் தேடலைச் சேமி</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3899,7 +4076,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>காப்பகப்படுத்து</translation>
         </message>
         <message>
             <source>Collapse conversation</source>
@@ -3908,6 +4085,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Expand conversation</source>
             <translation>உரையாடலை விரி</translation>
+        </message>
+        <message>
+            <source>Muted</source>
+            <translation>ஒலியடக்கப்பட்டது</translation>
         </message>
     </context>
     <context>
@@ -3993,6 +4174,10 @@ was read on %4.</source>
             <source>Saved to %1</source>
             <translation>%1 இல் சேமிக்கப்பட்டது</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>இந்தச் செய்தியில் கண்டுபிடி</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4053,6 +4238,25 @@ was read on %4.</source>
         <message>
             <source>%1 more</source>
             <translation>மேலும் %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>ஒலியடக்கப்பட்ட உரையாடல்கள்</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>நீங்கள் பதிலளிக்கும் வரை அல்லது ஒலியை இயக்கும் வரை, இவற்றில் வரும் புதிய பதில்கள் படித்ததாகவும் அறிவிப்பு இல்லாமலும் காப்பகத்திற்குச் செல்லும்.</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>எதுவும் ஒலியடக்கப்படவில்லை. பதில்கள் உங்கள் இன்பாக்ஸுக்கு வராமல் இருக்க, ஒரு செய்தியை வலது கிளிக் செய்து உரையாடலை ஒலியடக்கு என்பதைத் தேர்வுசெய்யவும்.</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>ஒலியை இயக்கு</translation>
         </message>
     </context>
     <context>
@@ -4180,6 +4384,14 @@ was read on %4.</source>
         <message>
             <source>Linked</source>
             <translation>இணைக்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>குழு சேமிக்கப்படவில்லை. %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>%1 குழுக்களை வைத்திருக்க முடியாது, அதனால் “%2” இந்தக் கணினியில் சேமிக்கப்படுகிறது.</translation>
         </message>
     </context>
     <context>
@@ -4465,18 +4677,6 @@ was read on %4.</source>
             <translation>ரத்துசெய்</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>%1 உடனே இதில் சேர்க்கப்படுவார்.</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>குழுப் பெயர்</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>உருவாக்கு</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>%1 க்கான தொடர்புகள், நாட்காட்டி மற்றும் பணிகளை இங்கேயும் காட்டு.</translation>
         </message>
@@ -4503,6 +4703,14 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>இணைப்பு</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>குழுவைத் திருத்து</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>அதில் உள்ள நபர்கள் உங்கள் தொடர்புகளிலேயே இருப்பார்கள்.</translation>
         </message>
     </context>
     <context>
@@ -4733,7 +4941,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>காப்பகப்படுத்து</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
@@ -4832,7 +5040,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>காப்பகப்படுத்து</translation>
         </message>
         <message>
             <source>Junk email</source>
@@ -5057,12 +5265,9 @@ was read on %4.</source>
             <source>Preview</source>
             <translation>முன்னோட்டம்</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>பரிந்துரைக்கப்பட்ட நபர்கள்</translation>
+            <source>Find in this message</source>
+            <translation>இந்தச் செய்தியில் கண்டுபிடி</translation>
         </message>
     </context>
     <context>
@@ -5319,6 +5524,81 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>படிக்காத அஞ்சல்</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>கொடியிடப்பட்டவை</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>இணைப்புகள் உள்ளவை</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>மறுபெயரிடு</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>மேலே நகர்த்து</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>கீழே நகர்த்து</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>அகற்று</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>சேர்</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>தேடலுக்கு மறுபெயரிடு</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>இந்தத் தேடலைச் சேமி</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>இது கோப்புறைப் பலகத்தில் இருக்கும், இப்போது இதற்குப் பொருந்துவதை எப்போதும் காட்டும்.</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>பெயர்</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>இந்தப் பெயரில் ஏற்கனவே ஒரு தேடல் உள்ளது.</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>இவற்றையும் சேர், எல்லாக் கணக்குகளுக்கும்</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ரத்துசெய்</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>சேமி</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1 ஐ அகற்றவா?</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>தேடல் மட்டுமே அகற்றப்படும். அது கண்டுபிடிக்கும் செய்திகள் இருக்கும் இடத்திலேயே இருக்கும்.</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5327,6 +5607,25 @@ was read on %4.</source>
         <message>
             <source>Schedule send</source>
             <translation>அனுப்புவதை திட்டமிடு</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>பெயர் %1 எனக் காட்டுகிறது, ஆனால் இந்தச் செய்தி %2 இடமிருந்து வந்தது.</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>இந்தச் செய்தி உண்மையிலேயே %1 இடமிருந்து வந்ததா என உங்கள் மின்னஞ்சல் வழங்குநரால் உறுதிப்படுத்த முடியவில்லை. இது மோசடியாக இருக்கலாம், அல்லது அஞ்சல் பட்டியல் அல்லது வேறொரு முகவரி வழியாக அனுப்பப்பட்டிருக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>பதில்கள் %1 க்குச் செல்லும்.</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>%1 இடமிருந்து உங்களுக்கு அடிக்கடி மின்னஞ்சல் வருவதில்லை.</translation>
         </message>
     </context>
     <context>
@@ -5989,7 +6288,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>காப்பகப்படுத்து</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -6082,6 +6381,14 @@ was read on %4.</source>
         <message>
             <source>server port password imap smtp</source>
             <translation>சேவையகம் போர்ட் கடவுச்சொல் imap smtp</translation>
+        </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>தானியங்கித் திருத்தம் எழுத்துப்பிழை தட்டச்சுப் பிழை பெரிய எழுத்து</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>ஒலியடக்கு ஒலி இயக்கு உரையாடல் புறக்கணி மியூட்</translation>
         </message>
     </context>
     <context>
@@ -6506,6 +6813,14 @@ was read on %4.</source>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>படங்கள் (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>தட்டச்சு செய்யும்போதே பிழைகளைத் திருத்து</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>பொதுவான தட்டச்சுப் பிழைகளும் விடுபட்ட பெரிய எழுத்துகளும். நீங்கள் தட்டச்சு செய்ததை Ctrl+Z திரும்பக் கொண்டுவரும்.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6774,6 +7089,13 @@ was read on %4.</source>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail, iCloud மற்றும் பிற IMAP கணக்குகள்</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>பரிந்துரைக்கப்பட்ட நபர்கள்</translation>
         </message>
     </context>
     <context>

@@ -482,6 +482,14 @@
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>पहले 200 KB दिखाए जा रहे हैं। बाकी पढ़ने के लिए फ़ाइल खोलें।</translation>
         </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(कोई विषय नहीं)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>प्रति: %1</translation>
+        </message>
     </context>
     <context>
         <name>CalendarEngine</name>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>खोलें</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>छोटा</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>सबसे सही फ़िट</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>मूल आकार</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2179,6 +2199,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>इस संदेश में खोजें</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>कुछ नहीं मिला</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%2 में से %1</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>पिछला</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>अगला</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>बंद करें</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2268,6 +2315,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Google ने आपका साइन इन पूरा नहीं किया। %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>“%1” ईमेल पता नहीं लगता।</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>समूह संपादित करें</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>नया समूह</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>नाम</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>समूह का नाम</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>संपर्क</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>नाम या ईमेल पता लिखें</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>यहाँ सहेजें</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>%1 में समूह नहीं रखे जा सकते, इसलिए यह समूह इस PC पर सहेजा गया है।</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करें</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>सहेजें</translation>
         </message>
     </context>
     <context>
@@ -2459,6 +2553,49 @@
         </message>
     </context>
     <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>यह लिंक खोलें?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करें</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>खोलें</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>यह लिंक कहीं और जाता है</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>इस लिंक से सावधान रहें</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>इसमें %1 दिखता है, पर यह %2 पर जाता है। धोखेबाज़ पासवर्ड चुराने के लिए ऐसा करते हैं। कुछ न्यूज़लेटर क्लिक गिनने के लिए ऐसा करते हैं।</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>यह %1 पर जाता है, जो साइट के नाम की जगह एक नंबर है। असली कंपनियाँ ऐसा शायद ही कभी करती हैं।</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>साइट के नाम में किसी दूसरी लिपि के या आसानी से गलत पढ़े जाने वाले अक्षर हैं, ताकि वह कोई और साइट लगे। असल में यह %1 है।</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>यह %1 पर जाता है। पते में @ से पहले वाला हिस्सा साइट नहीं होता।</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>फिर भी खोलें</translation>
+        </message>
+    </context>
+    <context>
         <name>MailEngine</name>
         <message>
             <source>Inbox</source>
@@ -2482,7 +2619,7 @@
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>संग्रह</translation>
         </message>
         <message>
             <source>Outbox</source>
@@ -2972,6 +3109,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>नया पासवर्ड अभी काम कर रहा है लेकिन सहेजा नहीं जा सका, इसलिए मेल उसे फिर से माँगेगा।</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>सहेजी गई खोजें</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>वार्तालाप म्यूट किया गया</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>अपठित मेल</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>फ़्लैग किए गए</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>संलग्नक वाले</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3326,14 +3483,6 @@
             <translation>संलग्नक वाले</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>यह लिंक खोलें?</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>खोलें</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>फ़ोल्डर का नाम</translation>
         </message>
@@ -3577,6 +3726,18 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>Server settings</source>
             <translation>सर्वर सेटिंग</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>इस संदेश में खोजें</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>वार्तालाप अनम्यूट करें</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>वार्तालाप म्यूट करें</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3795,6 +3956,22 @@ Move an account up or down: Alt+Up, Alt+Down</source>
                 <numerusform>%n संदेश ले जाएँ</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>ड्राफ़्ट</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 परिणाम</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>%1 परिणाम</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>यह खोज सहेजें</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3899,7 +4076,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>संग्रहीत करें</translation>
         </message>
         <message>
             <source>Collapse conversation</source>
@@ -3908,6 +4085,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Expand conversation</source>
             <translation>बातचीत विस्तृत करें</translation>
+        </message>
+        <message>
+            <source>Muted</source>
+            <translation>म्यूट</translation>
         </message>
     </context>
     <context>
@@ -3993,6 +4174,10 @@ was read on %4.</source>
             <source>Saved to %1</source>
             <translation>%1 में सहेजा गया</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>इस संदेश में खोजें</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4053,6 +4238,25 @@ was read on %4.</source>
         <message>
             <source>%1 more</source>
             <translation>%1 और</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>म्यूट किए गए वार्तालाप</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>इनके नए जवाब पढ़े हुए के रूप में और बिना सूचना के संग्रह में जाते हैं, जब तक आप जवाब न दें या इन्हें अनम्यूट न करें।</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>कुछ भी म्यूट नहीं है। किसी संदेश पर राइट-क्लिक करें और वार्तालाप म्यूट करें चुनें, ताकि उसके जवाब आपके इनबॉक्स में न आएँ।</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>म्यूट हटाएँ</translation>
         </message>
     </context>
     <context>
@@ -4180,6 +4384,14 @@ was read on %4.</source>
         <message>
             <source>Linked</source>
             <translation>लिंक किया गया</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>समूह सहेजा नहीं गया। %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>%1 में समूह नहीं रखे जा सकते, इसलिए “%2” इस PC पर सहेजा गया है।</translation>
         </message>
     </context>
     <context>
@@ -4465,18 +4677,6 @@ was read on %4.</source>
             <translation>रद्द करें</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>%1 तुरंत इसमें जुड़ जाता है।</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>समूह का नाम</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>बनाएँ</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>%1 के संपर्क, कैलेंडर और कार्य यहाँ भी दिखाएँ।</translation>
         </message>
@@ -4503,6 +4703,14 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>लिंक</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>समूह संपादित करें</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>इसमें शामिल लोग आपके संपर्कों में बने रहेंगे।</translation>
         </message>
     </context>
     <context>
@@ -4733,7 +4941,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>संग्रहीत करें</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
@@ -4832,7 +5040,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>संग्रहीत करें</translation>
         </message>
         <message>
             <source>Junk email</source>
@@ -5057,12 +5265,9 @@ was read on %4.</source>
             <source>Preview</source>
             <translation>पूर्वावलोकन</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>सुझाए गए लोग</translation>
+            <source>Find in this message</source>
+            <translation>इस संदेश में खोजें</translation>
         </message>
     </context>
     <context>
@@ -5319,6 +5524,81 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>अपठित मेल</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>फ़्लैग किए गए</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>संलग्नक वाले</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>नाम बदलें</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>ऊपर ले जाएँ</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>नीचे ले जाएँ</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>हटाएँ</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>जोड़ें</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>खोज का नाम बदलें</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>यह खोज सहेजें</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>यह फ़ोल्डर पेन में बनी रहती है और हमेशा वही दिखाती है जो अभी इससे मेल खाता है।</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>नाम</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>इस नाम की खोज पहले से मौजूद है।</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>सभी खातों के लिए इन्हें भी जोड़ें</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करें</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>सहेजें</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1 हटाएँ?</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>केवल खोज हटाई जाती है। इससे मिलने वाले संदेश वहीं रहते हैं।</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5327,6 +5607,25 @@ was read on %4.</source>
         <message>
             <source>Schedule send</source>
             <translation>भेजना शेड्यूल करें</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>नाम में %1 दिखता है, पर यह संदेश %2 से आया है।</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>आपका ईमेल प्रदाता यह पुष्टि नहीं कर सका कि यह संदेश सचमुच %1 से है। यह धोखा हो सकता है, या किसी मेलिंग सूची या किसी अन्य पते से आगे भेजा गया हो सकता है।</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>जवाब %1 पर जाएँगे।</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>आपको %1 से अक्सर ईमेल नहीं आता।</translation>
         </message>
     </context>
     <context>
@@ -5989,7 +6288,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>संग्रहीत करें</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -6082,6 +6381,14 @@ was read on %4.</source>
         <message>
             <source>server port password imap smtp</source>
             <translation>सर्वर पोर्ट पासवर्ड imap smtp</translation>
+        </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>ऑटोकरेक्ट स्वतः सुधार टाइपो बड़े अक्षर</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>म्यूट अनम्यूट वार्तालाप बातचीत अनदेखा</translation>
         </message>
     </context>
     <context>
@@ -6506,6 +6813,14 @@ was read on %4.</source>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>चित्र (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>टाइप करते समय गलतियाँ सुधारें</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>आम टाइपो और छूटे हुए बड़े अक्षर। Ctrl+Z से आपका टाइप किया हुआ वापस आ जाता है।</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6774,6 +7089,13 @@ was read on %4.</source>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail, iCloud और अन्य IMAP खाते</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>सुझाए गए लोग</translation>
         </message>
     </context>
     <context>

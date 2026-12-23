@@ -482,6 +482,14 @@
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>De eerste 200 KB worden weergegeven. Open het bestand om de rest te lezen.</translation>
         </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(Geen onderwerp)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>Aan: %1</translation>
+        </message>
     </context>
     <context>
         <name>CalendarEngine</name>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>Openen</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>Klein</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>Passend maken</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>Oorspronkelijke grootte</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2179,6 +2199,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>Zoeken in dit bericht</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Niets gevonden</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 van %2</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Vorige</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Volgende</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sluiten</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2268,6 +2315,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Google heeft het aanmelden niet voltooid. %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>"%1" lijkt niet op een e-mailadres.</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Groep bewerken</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>Nieuwe groep</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Naam</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>Groepsnaam</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>Contactpersonen</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>Typ een naam of e-mailadres</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>Opslaan in</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>%1 kan geen groepen bewaren, dus deze wordt op deze pc opgeslagen.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuleren</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Opslaan</translation>
         </message>
     </context>
     <context>
@@ -2456,6 +2550,49 @@
         <message>
             <source>Send</source>
             <translation>Verzenden</translation>
+        </message>
+    </context>
+    <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>Deze link openen?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuleren</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Openen</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>Deze link gaat ergens anders heen</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>Wees voorzichtig met deze link</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>Er staat %1, maar de link gaat naar %2. Oplichters doen dit om wachtwoorden te stelen. Sommige nieuwsbrieven doen het om klikken te tellen.</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>Deze gaat naar %1, een getal in plaats van de naam van een site. Echte bedrijven doen dat bijna nooit.</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>De naam van de site gebruikt letters uit een ander alfabet, of letters die je makkelijk verkeerd leest, om op een andere site te lijken. Het is eigenlijk %1.</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>Deze gaat naar %1. Het deel van het adres vóór de @ is niet de site.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Toch openen</translation>
         </message>
     </context>
     <context>
@@ -2972,6 +3109,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>Het nieuwe wachtwoord werkt voorlopig, maar kon niet worden opgeslagen. E-mail vraagt er dus opnieuw om.</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>Opgeslagen zoekopdrachten</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>Gesprek gedempt</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>Ongelezen e-mail</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Gemarkeerd</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Met bijlagen</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3326,14 +3483,6 @@
             <translation>Met bijlagen</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>Deze link openen?</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Openen</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>Mapnaam</translation>
         </message>
@@ -3577,6 +3726,18 @@ Een account omhoog of omlaag verplaatsen: Alt+Omhoog, Alt+Omlaag</translation>
             <source>Server settings</source>
             <translation>Serverinstellingen</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Zoeken in dit bericht</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>Dempen van gesprek opheffen</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>Gesprek dempen</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3795,6 +3956,22 @@ Een account omhoog of omlaag verplaatsen: Alt+Omhoog, Alt+Omlaag</translation>
                 <numerusform>%n berichten verplaatsen</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>Concepten</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 resultaat</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>%1 resultaten</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Deze zoekopdracht opslaan</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3909,6 +4086,10 @@ Een account omhoog of omlaag verplaatsen: Alt+Omhoog, Alt+Omlaag</translation>
             <source>Expand conversation</source>
             <translation>Gesprek uitvouwen</translation>
         </message>
+        <message>
+            <source>Muted</source>
+            <translation>Gedempt</translation>
+        </message>
     </context>
     <context>
         <name>MessageView</name>
@@ -3993,6 +4174,10 @@ is gelezen op %4.</translation>
             <source>Saved to %1</source>
             <translation>Opgeslagen in %1</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Zoeken in dit bericht</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4053,6 +4238,25 @@ is gelezen op %4.</translation>
         <message>
             <source>%1 more</source>
             <translation>%1 meer</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>Gedempte gesprekken</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>Nieuwe antwoorden hierin gaan naar Archief, als gelezen en zonder melding, totdat je antwoordt of het dempen opheft.</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>Er is niets gedempt. Klik met de rechtermuisknop op een bericht en kies Gesprek dempen om antwoorden uit je Postvak IN te houden.</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Dempen opheffen</translation>
         </message>
     </context>
     <context>
@@ -4180,6 +4384,14 @@ is gelezen op %4.</translation>
         <message>
             <source>Linked</source>
             <translation>Gekoppeld</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>De groep is niet opgeslagen. %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>%1 kan geen groepen bewaren, dus "%2" wordt op deze pc opgeslagen.</translation>
         </message>
     </context>
     <context>
@@ -4465,18 +4677,6 @@ is gelezen op %4.</translation>
             <translation>Annuleren</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>%1 wordt er meteen aan toegevoegd.</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>Groepsnaam</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>Maken</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>Toon de contacten, agenda en taken voor %1 ook hier.</translation>
         </message>
@@ -4503,6 +4703,14 @@ is gelezen op %4.</translation>
         <message>
             <source>Link</source>
             <translation>Koppeling</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Groep bewerken</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>De personen erin blijven in je contactpersonen.</translation>
         </message>
     </context>
     <context>
@@ -5057,12 +5265,9 @@ is gelezen op %4.</translation>
             <source>Preview</source>
             <translation>Voorbeeld</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>Voorgestelde personen</translation>
+            <source>Find in this message</source>
+            <translation>Zoeken in dit bericht</translation>
         </message>
     </context>
     <context>
@@ -5319,6 +5524,81 @@ is gelezen op %4.</translation>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>Ongelezen e-mail</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Gemarkeerd</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Met bijlagen</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Naam wijzigen</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>Omhoog</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Omlaag</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Verwijderen</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Toevoegen</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>Naam van zoekopdracht wijzigen</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Deze zoekopdracht opslaan</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>Deze blijft in het mappenvenster staan en toont altijd wat er nu bij past.</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Naam</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>Er bestaat al een zoekopdracht met deze naam.</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>Deze ook toevoegen, voor alle accounts</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuleren</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Opslaan</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1 verwijderen?</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>Alleen de zoekopdracht wordt verwijderd. De berichten die ze vindt, blijven waar ze zijn.</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5327,6 +5607,25 @@ is gelezen op %4.</translation>
         <message>
             <source>Schedule send</source>
             <translation>Verzenden plannen</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>De naam toont %1, maar dit bericht komt van %2.</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>Je e-mailprovider kon niet bevestigen dat dit bericht echt van %1 komt. Het kan oplichting zijn, of het is doorgestuurd door een mailinglijst of een ander adres.</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>Antwoorden gaan naar %1.</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>Je krijgt niet vaak e-mail van %1.</translation>
         </message>
     </context>
     <context>
@@ -6083,6 +6382,14 @@ is gelezen op %4.</translation>
             <source>server port password imap smtp</source>
             <translation>server poort wachtwoord imap smtp</translation>
         </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>autocorrectie typfouten hoofdletters</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>dempen dempen opheffen gedempt gesprek negeren</translation>
+        </message>
     </context>
     <context>
         <name>SettingsReplies</name>
@@ -6506,6 +6813,14 @@ is gelezen op %4.</translation>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>Afbeeldingen (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>Fouten corrigeren tijdens het typen</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>Veelgemaakte typfouten en ontbrekende hoofdletters. Met Ctrl+Z zet je terug wat je typte.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6774,6 +7089,13 @@ is gelezen op %4.</translation>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail, iCloud en andere IMAP-accounts</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>Voorgestelde personen</translation>
         </message>
     </context>
     <context>

@@ -482,6 +482,14 @@
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>Ipinapakita ang unang 200 KB. Buksan ang file para basahin ang iba pa.</translation>
         </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(Walang paksa)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>Para kay: %1</translation>
+        </message>
     </context>
     <context>
         <name>CalendarEngine</name>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>Buksan</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>Maliit</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>Pinakaangkop na sukat</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>Orihinal na laki</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2179,6 +2199,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>Maghanap sa mensaheng ito</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Walang nakita</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 sa %2</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Nauna</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Susunod</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Isara</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2268,6 +2315,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Hindi natapos ng Google ang pag-sign in mo. %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>Mukhang hindi email address ang “%1”.</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>I-edit ang grupo</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>Bagong grupo</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Pangalan</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>Pangalan ng grupo</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>People</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>Mag-type ng pangalan o email address</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>I-save sa</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>Hindi makapagtago ng mga grupo ang %1, kaya naka-save sa PC na ito ang isang ito.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>I-save</translation>
         </message>
     </context>
     <context>
@@ -2456,6 +2550,49 @@
         <message>
             <source>Send</source>
             <translation>Ipadala</translation>
+        </message>
+    </context>
+    <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>Buksan ang link na ito?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Buksan</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>Sa iba napupunta ang link na ito</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>Mag-ingat sa link na ito</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>%1 ang ipinapakita nito, pero papunta ito sa %2. Ginagawa ito ng mga scam para magnakaw ng password. Ginagawa rin ito ng ilang newsletter para bilangin ang mga click.</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>Papunta ito sa %1, isang numero sa halip na pangalan ng site. Halos hindi ito ginagawa ng mga totoong kumpanya.</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>Gumagamit ang pangalan ng site ng mga titik mula sa ibang alpabeto, o mga titik na madaling mapagkamalan, para magmukhang ibang site. Ang totoo, %1 ito.</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>Papunta ito sa %1. Hindi ang site ang bahagi ng address bago ang @.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Buksan pa rin</translation>
         </message>
     </context>
     <context>
@@ -2972,6 +3109,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>Gumagana sa ngayon ang bagong password pero hindi ito na-save, kaya hihingin ulit ito ng Mail.</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>Mga naka-save na paghahanap</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>Na-mute ang pag-uusap</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>Hindi pa nababasang mail</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>May flag</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>May mga attachment</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3326,14 +3483,6 @@
             <translation>May mga attachment</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>Buksan ang link na ito?</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Buksan</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>Pangalan ng folder</translation>
         </message>
@@ -3577,6 +3726,18 @@ Maglipat ng account pataas o pababa: Alt+Up, Alt+Down</translation>
             <source>Server settings</source>
             <translation>Mga setting ng server</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Maghanap sa mensaheng ito</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>I-unmute ang pag-uusap</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>I-mute ang pag-uusap</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3795,6 +3956,22 @@ Maglipat ng account pataas o pababa: Alt+Up, Alt+Down</translation>
                 <numerusform>Ilipat ang %n mensahe</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>Mga Draft</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 resulta</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>%1 resulta</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>I-save ang paghahanap na ito</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3899,7 +4076,7 @@ Maglipat ng account pataas o pababa: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>I-archive</translation>
         </message>
         <message>
             <source>Collapse conversation</source>
@@ -3908,6 +4085,10 @@ Maglipat ng account pataas o pababa: Alt+Up, Alt+Down</translation>
         <message>
             <source>Expand conversation</source>
             <translation>I-expand ang pag-uusap</translation>
+        </message>
+        <message>
+            <source>Muted</source>
+            <translation>Naka-mute</translation>
         </message>
     </context>
     <context>
@@ -3993,6 +4174,10 @@ ay nabasa noong %4.</translation>
             <source>Saved to %1</source>
             <translation>Na-save sa %1</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Maghanap sa mensaheng ito</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4053,6 +4238,25 @@ ay nabasa noong %4.</translation>
         <message>
             <source>%1 more</source>
             <translation>%1 pa</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>Mga naka-mute na pag-uusap</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>Ang mga bagong sagot sa mga ito ay napupunta sa Archive, nabasa na at walang notification, hanggang sumagot ka o i-unmute mo ang mga ito.</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>Walang naka-mute. Mag-right-click sa mensahe at piliin ang I-mute ang pag-uusap para hindi pumasok sa Inbox mo ang mga sagot nito.</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>I-unmute</translation>
         </message>
     </context>
     <context>
@@ -4180,6 +4384,14 @@ ay nabasa noong %4.</translation>
         <message>
             <source>Linked</source>
             <translation>Naiugnay</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>Hindi na-save ang grupo. %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>Hindi makapagtago ng mga grupo ang %1, kaya naka-save sa PC na ito ang “%2”.</translation>
         </message>
     </context>
     <context>
@@ -4465,18 +4677,6 @@ ay nabasa noong %4.</translation>
             <translation>Kanselahin</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>Agad na mapupunta rito ang %1.</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>Pangalan ng grupo</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>Gumawa</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>Ipakita rin dito ang mga contact, calendar at gawain para sa %1.</translation>
         </message>
@@ -4503,6 +4703,14 @@ ay nabasa noong %4.</translation>
         <message>
             <source>Link</source>
             <translation>Link</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>I-edit ang grupo</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>Mananatili sa mga contact mo ang mga tao rito.</translation>
         </message>
     </context>
     <context>
@@ -4733,7 +4941,7 @@ ay nabasa noong %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>I-archive</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
@@ -4832,7 +5040,7 @@ ay nabasa noong %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>I-archive</translation>
         </message>
         <message>
             <source>Junk email</source>
@@ -5057,12 +5265,9 @@ ay nabasa noong %4.</translation>
             <source>Preview</source>
             <translation>Preview</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>Mga iminungkahing tao</translation>
+            <source>Find in this message</source>
+            <translation>Maghanap sa mensaheng ito</translation>
         </message>
     </context>
     <context>
@@ -5319,6 +5524,81 @@ ay nabasa noong %4.</translation>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>Hindi pa nababasang mail</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>May flag</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>May mga attachment</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Palitan ang pangalan</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>Ilipat pataas</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Ilipat pababa</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Alisin</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Idagdag</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>Palitan ang pangalan ng paghahanap</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>I-save ang paghahanap na ito</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>Mananatili ito sa folder pane at laging ipinapakita ang tumutugma rito sa ngayon.</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Pangalan</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>May paghahanap na sa pangalang ito.</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>Idagdag din ang mga ito, para sa lahat ng account</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>I-save</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Alisin ang %1?</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>Ang paghahanap lang ang aalisin. Mananatili kung nasaan ang mga mensaheng nahahanap nito.</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5327,6 +5607,25 @@ ay nabasa noong %4.</translation>
         <message>
             <source>Schedule send</source>
             <translation>I-schedule ang pagpapadala</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>%1 ang ipinapakita ng pangalan, pero galing sa %2 ang mensaheng ito.</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>Hindi nakumpirma ng email provider mo na galing talaga sa %1 ang mensaheng ito. Maaaring scam ito, o ipinasa ito ng isang mailing list o ibang address.</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>Mapupunta sa %1 ang mga sagot.</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>Hindi ka madalas makatanggap ng email mula sa %1.</translation>
         </message>
     </context>
     <context>
@@ -5989,7 +6288,7 @@ ay nabasa noong %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>I-archive</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -6082,6 +6381,14 @@ ay nabasa noong %4.</translation>
         <message>
             <source>server port password imap smtp</source>
             <translation>server port password imap smtp</translation>
+        </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>autocorrect mga typo malaking titik</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>mute unmute naka-mute pag-uusap balewalain</translation>
         </message>
     </context>
     <context>
@@ -6506,6 +6813,14 @@ ay nabasa noong %4.</translation>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>Mga larawan (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>Itama ang mga mali habang nagta-type ka</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>Mga karaniwang typo at kulang na malaking titik. Ibinabalik ng Ctrl+Z ang na-type mo.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6774,6 +7089,13 @@ ay nabasa noong %4.</translation>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail, iCloud at iba pang IMAP account</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>Mga iminungkahing tao</translation>
         </message>
     </context>
     <context>

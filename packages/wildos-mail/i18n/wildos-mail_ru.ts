@@ -456,11 +456,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Предыдущий трек</translation>
+            <translation>Назад</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Следующий трек</translation>
+            <translation>Далее</translation>
         </message>
         <message>
             <source>Save to Downloads</source>
@@ -481,6 +481,14 @@
         <message>
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>Показаны первые 200 КБ. Откройте файл, чтобы прочитать остальное.</translation>
+        </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(Без темы)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>Кому: %1</translation>
         </message>
     </context>
     <context>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>Открыть</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>Маленький</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>Оптимальный размер</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>Исходный размер</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2180,6 +2200,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>Найти в этом сообщении</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Ничего не найдено</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 из %2</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Назад</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Далее</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Закрыть</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2270,6 +2317,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Google не завершил вход. %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>«%1» не похоже на адрес электронной почты.</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Изменить группу</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>Новая группа</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Имя</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>Имя группы</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>Люди</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>Введите имя или адрес электронной почты</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>Сохранить в</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>%1 не может хранить группы, поэтому эта группа сохранена на этом компьютере.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отмена</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Сохранить</translation>
         </message>
     </context>
     <context>
@@ -2463,6 +2557,49 @@
         </message>
     </context>
     <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>Открыть эту ссылку?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отмена</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Открыть</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>Эта ссылка ведёт в другое место</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>Будьте осторожны с этой ссылкой</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>Показано %1, а ведёт она на %2. Мошенники делают так, чтобы красть пароли. Некоторые рассылки делают так, чтобы считать переходы.</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>Она ведёт на %1, то есть на число вместо имени сайта. Настоящие компании почти никогда так не делают.</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>В имени сайта используются буквы из другого алфавита или такие, которые легко перепутать, чтобы он выглядел как другой сайт. На самом деле это %1.</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>Она ведёт на %1. Часть адреса перед @ не является сайтом.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Всё равно открыть</translation>
+        </message>
+    </context>
+    <context>
         <name>MailEngine</name>
         <message>
             <source>Inbox</source>
@@ -2486,7 +2623,7 @@
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Архив</translation>
         </message>
         <message>
             <source>Outbox</source>
@@ -2976,6 +3113,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>Новый пароль пока работает, но сохранить его не удалось, поэтому Почта запросит его снова.</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>Сохранённые поиски</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>Уведомления беседы отключены</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>Непрочитанная почта</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>С флажком</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>С вложениями</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3330,14 +3487,6 @@
             <translation>С вложениями</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>Открыть эту ссылку?</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Открыть</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>Имя папки</translation>
         </message>
@@ -3581,6 +3730,18 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>Server settings</source>
             <translation>Параметры сервера</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Найти в этом сообщении</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>Включить уведомления беседы</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>Отключить уведомления беседы</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3800,6 +3961,22 @@ Move an account up or down: Alt+Up, Alt+Down</source>
                 <numerusform>Переместить %n сообщений</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>Черновики</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 результат</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>Результатов: %1</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Сохранить этот поиск</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3904,7 +4081,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>В архив</translation>
         </message>
         <message>
             <source>Collapse conversation</source>
@@ -3913,6 +4090,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Expand conversation</source>
             <translation>Развернуть беседу</translation>
+        </message>
+        <message>
+            <source>Muted</source>
+            <translation>Звук отключён</translation>
         </message>
     </context>
     <context>
@@ -3998,6 +4179,10 @@ was read on %4.</source>
             <source>Saved to %1</source>
             <translation>Сохранено в «%1»</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Найти в этом сообщении</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4058,6 +4243,25 @@ was read on %4.</source>
         <message>
             <source>%1 more</source>
             <translation>Ещё %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>Беседы без уведомлений</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>Новые ответы в этих беседах попадают в «Архив» прочитанными и без уведомлений, пока вы не ответите или не включите уведомления.</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>Бесед без уведомлений нет. Щёлкните сообщение правой кнопкой мыши и выберите «Отключить уведомления беседы», чтобы ответы не попадали во «Входящие».</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Включить звук</translation>
         </message>
     </context>
     <context>
@@ -4186,6 +4390,14 @@ was read on %4.</source>
         <message>
             <source>Linked</source>
             <translation>Связано</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>Группа не сохранена. %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>%1 не может хранить группы, поэтому «%2» сохранена на этом компьютере.</translation>
         </message>
     </context>
     <context>
@@ -4471,18 +4683,6 @@ was read on %4.</source>
             <translation>Отмена</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>%1 сразу попадает в неё.</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>Имя группы</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>Создать</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>Показывать здесь также контакты, календарь и задачи для %1.</translation>
         </message>
@@ -4509,6 +4709,14 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>Ссылка</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Изменить группу</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>Входящие в неё люди остаются в ваших контактах.</translation>
         </message>
     </context>
     <context>
@@ -4741,7 +4949,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>В архив</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
@@ -4840,7 +5048,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>В архив</translation>
         </message>
         <message>
             <source>Junk email</source>
@@ -5065,12 +5273,9 @@ was read on %4.</source>
             <source>Preview</source>
             <translation>Просмотр</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>Предлагаемые контакты</translation>
+            <source>Find in this message</source>
+            <translation>Найти в этом сообщении</translation>
         </message>
     </context>
     <context>
@@ -5327,6 +5532,81 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>Непрочитанная почта</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>С флажком</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>С вложениями</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Переименовать</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>Переместить вверх</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Переместить вниз</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Удалить</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Добавить</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>Переименовать поиск</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Сохранить этот поиск</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>Он остаётся в области папок и всегда показывает то, что подходит под него сейчас.</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Имя</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>Поиск с таким именем уже есть.</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>Добавить также эти, для всех учётных записей</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отмена</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Сохранить</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Удалить %1?</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>Удаляется только поиск. Найденные им сообщения остаются на своих местах.</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5335,6 +5615,25 @@ was read on %4.</source>
         <message>
             <source>Schedule send</source>
             <translation>Отложенная отправка</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>В имени указано %1, но это сообщение пришло от %2.</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>Ваш поставщик электронной почты не смог подтвердить, что это сообщение действительно от %1. Возможно, это мошенничество, или его переслал список рассылки или другой адрес.</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>Ответы будут отправлены на %1.</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>Вы нечасто получаете письма от %1.</translation>
         </message>
     </context>
     <context>
@@ -5997,7 +6296,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>В архив</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -6090,6 +6389,14 @@ was read on %4.</source>
         <message>
             <source>server port password imap smtp</source>
             <translation>сервер порт пароль imap smtp</translation>
+        </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>автозамена автоисправление опечатки заглавные буквы</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>отключить включить уведомления звук беседа игнорировать</translation>
         </message>
     </context>
     <context>
@@ -6514,6 +6821,14 @@ was read on %4.</source>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>Изображения (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>Исправлять ошибки при вводе</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>Частые опечатки и пропущенные заглавные буквы. Ctrl+Z возвращает то, что вы набрали.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6782,6 +7097,13 @@ was read on %4.</source>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail, iCloud и другие учётные записи IMAP</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>Предлагаемые люди</translation>
         </message>
     </context>
     <context>

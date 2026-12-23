@@ -482,6 +482,14 @@
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>Es mostren els primers 200 KB. Obre el fitxer per llegir la resta.</translation>
         </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(Sense assumpte)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>A: %1</translation>
+        </message>
     </context>
     <context>
         <name>CalendarEngine</name>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>Obre</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>Petita</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>Millor ajust</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>Mida original</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2179,6 +2199,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>Cerca en aquest missatge</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>No s'ha trobat res</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 de %2</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Anterior</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Següent</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Tanca</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2268,6 +2315,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Google no ha acabat d'iniciar-te la sessió. %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>«%1» no sembla una adreça de correu electrònic.</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Edita el grup</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>Grup nou</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Nom</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>Nom del grup</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>Contactes</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>Escriu un nom o una adreça de correu electrònic</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>Desa a</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>%1 no pot conservar grups, així que aquest es desa en aquest PC.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancel·la</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Desa</translation>
         </message>
     </context>
     <context>
@@ -2459,6 +2553,49 @@
         </message>
     </context>
     <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>Vols obrir aquest enllaç?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancel·la</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Obre</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>Aquest enllaç porta a un altre lloc</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>Ves amb compte amb aquest enllaç</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>Mostra %1, però porta a %2. Les estafes ho fan per robar contrasenyes. Alguns butlletins ho fan per comptar els clics.</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>Porta a %1, un número en lloc del nom d'un lloc web. Les empreses de debò gairebé mai no ho fan.</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>El nom del lloc web fa servir lletres d'un altre alfabet, o lletres fàcils de confondre, per semblar un lloc diferent. En realitat és %1.</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>Porta a %1. La part de l'adreça anterior a @ no és el lloc web.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Obre igualment</translation>
+        </message>
+    </context>
+    <context>
         <name>MailEngine</name>
         <message>
             <source>Inbox</source>
@@ -2482,7 +2619,7 @@
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arxiu</translation>
         </message>
         <message>
             <source>Outbox</source>
@@ -2972,6 +3109,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>La contrasenya nova funciona de moment, però no s'ha pogut desar, de manera que Correu la tornarà a demanar.</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>Cerques desades</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>Conversa silenciada</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>Correu no llegit</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Marcats</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Amb fitxers adjunts</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3326,14 +3483,6 @@
             <translation>Amb fitxers adjunts</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>Vols obrir aquest enllaç?</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Obre</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>Nom de la carpeta</translation>
         </message>
@@ -3577,6 +3726,18 @@ Mou un compte amunt o avall: Alt+Amunt, Alt+Avall</translation>
             <source>Server settings</source>
             <translation>Configuració del servidor</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Cerca en aquest missatge</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>Deixa de silenciar la conversa</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>Silencia la conversa</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3795,6 +3956,22 @@ Mou un compte amunt o avall: Alt+Amunt, Alt+Avall</translation>
                 <numerusform>Mou %n missatges</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>Esborranys</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 resultat</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>%1 resultats</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Desa aquesta cerca</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3899,7 +4076,7 @@ Mou un compte amunt o avall: Alt+Amunt, Alt+Avall</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arxiva</translation>
         </message>
         <message>
             <source>Collapse conversation</source>
@@ -3908,6 +4085,10 @@ Mou un compte amunt o avall: Alt+Amunt, Alt+Avall</translation>
         <message>
             <source>Expand conversation</source>
             <translation>Desplega la conversa</translation>
+        </message>
+        <message>
+            <source>Muted</source>
+            <translation>Silenciat</translation>
         </message>
     </context>
     <context>
@@ -3993,6 +4174,10 @@ s'ha llegit el %4.</translation>
             <source>Saved to %1</source>
             <translation>Desat a %1</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Cerca en aquest missatge</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4053,6 +4238,25 @@ s'ha llegit el %4.</translation>
         <message>
             <source>%1 more</source>
             <translation>%1 més</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>Converses silenciades</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>Les respostes noves d'aquestes converses van a Arxiu, llegides i sense notificació, fins que hi responguis o deixis de silenciar-les.</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>No hi ha res silenciat. Fes clic amb el botó dret en un missatge i tria Silencia la conversa perquè les respostes no arribin a la Safata d'entrada.</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Deixa de silenciar</translation>
         </message>
     </context>
     <context>
@@ -4180,6 +4384,14 @@ s'ha llegit el %4.</translation>
         <message>
             <source>Linked</source>
             <translation>Enllaçat</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>No s'ha desat el grup. %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>%1 no pot conservar grups, així que «%2» es desa en aquest PC.</translation>
         </message>
     </context>
     <context>
@@ -4465,18 +4677,6 @@ s'ha llegit el %4.</translation>
             <translation>Cancel·la</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>%1 hi entra de seguida.</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>Nom del grup</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>Crea</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>Mostra aquí també els contactes, el calendari i les tasques de %1.</translation>
         </message>
@@ -4503,6 +4703,14 @@ s'ha llegit el %4.</translation>
         <message>
             <source>Link</source>
             <translation>Enllaç</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Edita el grup</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>Les persones que hi ha continuen als teus contactes.</translation>
         </message>
     </context>
     <context>
@@ -4733,7 +4941,7 @@ s'ha llegit el %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arxiva</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
@@ -4832,7 +5040,7 @@ s'ha llegit el %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arxiva</translation>
         </message>
         <message>
             <source>Junk email</source>
@@ -5057,12 +5265,9 @@ s'ha llegit el %4.</translation>
             <source>Preview</source>
             <translation>Visualització prèvia</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>Persones suggerides</translation>
+            <source>Find in this message</source>
+            <translation>Cerca en aquest missatge</translation>
         </message>
     </context>
     <context>
@@ -5319,6 +5524,81 @@ s'ha llegit el %4.</translation>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>Correu no llegit</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Marcats</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Amb fitxers adjunts</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Canvia el nom</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>Mou amunt</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Mou avall</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Elimina</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Afegeix</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>Canvia el nom de la cerca</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Desa aquesta cerca</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>Es queda al tauler de carpetes i sempre mostra el que hi coincideix ara.</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Nom</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>Ja hi ha una cerca amb aquest nom.</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>Afegeix també aquestes, per a tots els comptes</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancel·la</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Desa</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Vols eliminar %1?</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>Només s'elimina la cerca. Els missatges que troba es queden on són.</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5327,6 +5607,25 @@ s'ha llegit el %4.</translation>
         <message>
             <source>Schedule send</source>
             <translation>Programa l'enviament</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>El nom mostra %1, però aquest missatge ve de %2.</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>El teu proveïdor de correu no ha pogut confirmar que aquest missatge sigui realment de %1. Pot ser una estafa, o pot haver-lo reenviat una llista de correu o una altra adreça.</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>Les respostes anirien a %1.</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>No sols rebre correu de %1.</translation>
         </message>
     </context>
     <context>
@@ -5989,7 +6288,7 @@ s'ha llegit el %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arxiva</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -6082,6 +6381,14 @@ s'ha llegit el %4.</translation>
         <message>
             <source>server port password imap smtp</source>
             <translation>servidor port contrasenya imap smtp</translation>
+        </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>correcció automàtica errors de tecleig majúscules</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>silenciar deixar silenciada conversa ignorar</translation>
         </message>
     </context>
     <context>
@@ -6506,6 +6813,14 @@ s'ha llegit el %4.</translation>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>Imatges (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>Corregeix els errors mentre escrius</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>Errors de tecleig habituals i majúscules que falten. Ctrl+Z recupera el que havies escrit.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6774,6 +7089,13 @@ s'ha llegit el %4.</translation>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail, iCloud i altres comptes IMAP</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>Persones suggerides</translation>
         </message>
     </context>
     <context>

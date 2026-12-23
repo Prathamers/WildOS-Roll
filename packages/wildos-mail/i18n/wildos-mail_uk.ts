@@ -482,6 +482,14 @@
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>Показано перші 200 КБ. Відкрийте файл, щоб прочитати решту.</translation>
         </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(Без теми)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>Кому: %1</translation>
+        </message>
     </context>
     <context>
         <name>CalendarEngine</name>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>Відкрити</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>Малий</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>За розміром вікна</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>Оригінальний розмір</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2180,6 +2200,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>Знайти в цьому повідомленні</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Нічого не знайдено</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 із %2</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Попередня</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Наступна</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Закрити</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2270,6 +2317,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Google не завершив вхід. %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>«%1» не схоже на адресу електронної пошти.</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Змінити групу</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>Нова група</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Назва</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>Назва групи</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>Контакти</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>Введіть ім'я або адресу електронної пошти</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>Зберегти в</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>%1 не може зберігати групи, тому цю збережено на цьому ПК.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Скасувати</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Зберегти</translation>
         </message>
     </context>
     <context>
@@ -2460,6 +2554,49 @@
         <message>
             <source>Send</source>
             <translation>Надіслати</translation>
+        </message>
+    </context>
+    <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>Відкрити це посилання?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Скасувати</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Відкрити</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>Це посилання веде в інше місце</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>Будьте обережні з цим посиланням</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>Показано %1, але посилання веде на %2. Так роблять шахраї, щоб викрасти паролі. Деякі розсилки роблять це, щоб рахувати переходи.</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>Воно веде на %1, тобто на число замість назви сайту. Справжні компанії майже ніколи так не роблять.</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>Назва сайту містить літери з іншої абетки або такі, які легко сплутати, щоб бути схожою на інший сайт. Насправді це %1.</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>Воно веде на %1. Частина адреси перед знаком @ не є сайтом.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Усе одно відкрити</translation>
         </message>
     </context>
     <context>
@@ -2976,6 +3113,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>Новий пароль поки що працює, але зберегти його не вдалося, тому Пошта запитає його знову.</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>Збережені пошуки</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>Сповіщення бесіди вимкнено</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>Непрочитана пошта</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Позначені</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>З вкладеннями</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3330,14 +3487,6 @@
             <translation>Із вкладеннями</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>Відкрити це посилання?</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Відкрити</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>Назва папки</translation>
         </message>
@@ -3581,6 +3730,18 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>Server settings</source>
             <translation>Параметри сервера</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Знайти в цьому повідомленні</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>Увімкнути сповіщення бесіди</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>Вимкнути сповіщення бесіди</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3800,6 +3961,22 @@ Move an account up or down: Alt+Up, Alt+Down</source>
                 <numerusform>Перемістити %n повідомлень</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>Чернетки</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 результат</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>Результатів: %1</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Зберегти цей пошук</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3914,6 +4091,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>Expand conversation</source>
             <translation>Розгорнути розмову</translation>
         </message>
+        <message>
+            <source>Muted</source>
+            <translation>Без звуку</translation>
+        </message>
     </context>
     <context>
         <name>MessageView</name>
@@ -3998,6 +4179,10 @@ was read on %4.</source>
             <source>Saved to %1</source>
             <translation>Збережено в %1</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Знайти в цьому повідомленні</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4058,6 +4243,25 @@ was read on %4.</source>
         <message>
             <source>%1 more</source>
             <translation>Ще %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>Бесіди з вимкненими сповіщеннями</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>Нові відповіді в них потрапляють до папки «Архів» прочитаними й без сповіщення, доки ви не відповісте або не ввімкнете сповіщення.</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>Бесід із вимкненими сповіщеннями немає. Клацніть повідомлення правою кнопкою миші та виберіть «Вимкнути сповіщення бесіди», щоб відповіді не потрапляли до Вхідних.</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Увімкнути звук</translation>
         </message>
     </context>
     <context>
@@ -4186,6 +4390,14 @@ was read on %4.</source>
         <message>
             <source>Linked</source>
             <translation>Пов'язано</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>Групу не збережено. %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>%1 не може зберігати групи, тому «%2» збережено на цьому ПК.</translation>
         </message>
     </context>
     <context>
@@ -4471,18 +4683,6 @@ was read on %4.</source>
             <translation>Скасувати</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>%1 одразу потрапляє в неї.</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>Назва групи</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>Створити</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>Показувати контакти, календар і завдання для %1 також тут.</translation>
         </message>
@@ -4509,6 +4709,14 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>Посилання</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Змінити групу</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>Люди з неї залишаться у ваших контактах.</translation>
         </message>
     </context>
     <context>
@@ -5065,12 +5273,9 @@ was read on %4.</source>
             <source>Preview</source>
             <translation>Попередній перегляд</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>Запропоновані люди</translation>
+            <source>Find in this message</source>
+            <translation>Знайти в цьому повідомленні</translation>
         </message>
     </context>
     <context>
@@ -5327,6 +5532,81 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>Непрочитана пошта</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Позначені</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>З вкладеннями</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Перейменувати</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>Перемістити вгору</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Перемістити вниз</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Вилучити</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Додати</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>Перейменувати пошук</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Зберегти цей пошук</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>Він залишається в області папок і завжди показує те, що відповідає йому зараз.</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Назва</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>Пошук із такою назвою вже є.</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>Додати й ці, для всіх облікових записів</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Скасувати</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Зберегти</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Вилучити %1?</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>Вилучається лише пошук. Знайдені ним повідомлення залишаються на місці.</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5335,6 +5615,25 @@ was read on %4.</source>
         <message>
             <source>Schedule send</source>
             <translation>Запланована відправка</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>В імені вказано %1, але це повідомлення надійшло від %2.</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>Ваш постачальник електронної пошти не зміг підтвердити, що це повідомлення справді від %1. Можливо, це шахрайство, або його переслала поштова розсилка чи інша адреса.</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>Відповіді надійдуть на %1.</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>Ви нечасто отримуєте листи від %1.</translation>
         </message>
     </context>
     <context>
@@ -6091,6 +6390,14 @@ was read on %4.</source>
             <source>server port password imap smtp</source>
             <translation>сервер порт пароль imap smtp</translation>
         </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>автовиправлення друкарські помилки великі літери</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>вимкнути увімкнути звук сповіщення приглушити бесіда ігнорувати</translation>
+        </message>
     </context>
     <context>
         <name>SettingsReplies</name>
@@ -6514,6 +6821,14 @@ was read on %4.</source>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>Зображення (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>Виправляти помилки під час введення</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>Поширені друкарські помилки та пропущені великі літери. Ctrl+Z поверне те, що ви ввели.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6782,6 +7097,13 @@ was read on %4.</source>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail, iCloud та інші облікові записи IMAP</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>Запропоновані люди</translation>
         </message>
     </context>
     <context>

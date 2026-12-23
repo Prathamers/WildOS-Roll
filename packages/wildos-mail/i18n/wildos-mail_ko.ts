@@ -482,6 +482,14 @@
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>처음 200KB를 표시하는 중입니다. 나머지를 읽으려면 파일을 여세요.</translation>
         </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(제목 없음)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>받는 사람: %1</translation>
+        </message>
     </context>
     <context>
         <name>CalendarEngine</name>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>열기</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>작게</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>최적 크기</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>원래 크기</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2178,6 +2198,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>이 메시지에서 찾기</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>결과 없음</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%2 중 %1</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>이전</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>다음</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>닫기</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2266,6 +2313,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Google에서 로그인을 완료하지 못했습니다. %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>"%1"은(는) 메일 주소처럼 보이지 않습니다.</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>그룹 편집</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>새 그룹</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>이름</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>그룹 이름</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>연락처</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>이름 또는 메일 주소 입력</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>저장 위치</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>%1에서는 그룹을 보관할 수 없으므로 이 그룹은 이 PC에 저장됩니다.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>저장</translation>
         </message>
     </context>
     <context>
@@ -2455,6 +2549,49 @@
         </message>
     </context>
     <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>이 링크를 열까요?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>열기</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>이 링크는 다른 곳으로 연결됩니다</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>이 링크에 주의하세요</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>%1(으)로 표시되지만 실제로는 %2(으)로 연결됩니다. 사기범은 암호를 훔치려고 이렇게 합니다. 일부 뉴스레터는 클릭 수를 세려고 이렇게 합니다.</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>이 링크는 %1(으)로 연결되는데, 사이트 이름이 아니라 숫자입니다. 정상적인 회사는 이렇게 하는 일이 거의 없습니다.</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>다른 문자 체계의 글자나 잘못 읽기 쉬운 글자를 사이트 이름에 써서 다른 사이트처럼 보이게 합니다. 실제로는 %1입니다.</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>이 링크는 %1(으)로 연결됩니다. 주소에서 @ 앞부분은 사이트가 아닙니다.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>그래도 열기</translation>
+        </message>
+    </context>
+    <context>
         <name>MailEngine</name>
         <message>
             <source>Inbox</source>
@@ -2478,7 +2615,7 @@
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>보관함</translation>
         </message>
         <message>
             <source>Outbox</source>
@@ -2968,6 +3105,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>새 암호가 지금은 작동하지만 저장할 수 없어서 메일이 다시 물어봅니다.</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>저장된 검색</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>대화 알림이 꺼졌습니다</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>읽지 않은 메일</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>플래그 지정됨</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>첨부 파일 있음</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3322,14 +3479,6 @@
             <translation>첨부 파일 있음</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>이 링크를 여시겠습니까?</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>열기</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>폴더 이름</translation>
         </message>
@@ -3573,6 +3722,18 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>Server settings</source>
             <translation>서버 설정</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>이 메시지에서 찾기</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>대화 알림 켜기</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>대화 알림 끄기</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3790,6 +3951,22 @@ Move an account up or down: Alt+Up, Alt+Down</source>
                 <numerusform>메시지 %n개 이동</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>임시 보관함</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>결과 1개</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>결과 %1개</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>이 검색 저장</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3894,7 +4071,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>보관</translation>
         </message>
         <message>
             <source>Collapse conversation</source>
@@ -3903,6 +4080,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Expand conversation</source>
             <translation>대화 펼치기</translation>
+        </message>
+        <message>
+            <source>Muted</source>
+            <translation>음소거됨</translation>
         </message>
     </context>
     <context>
@@ -3988,6 +4169,10 @@ was read on %4.</source>
             <source>Saved to %1</source>
             <translation>%1에 저장되었습니다</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>이 메시지에서 찾기</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4048,6 +4233,25 @@ was read on %4.</source>
         <message>
             <source>%1 more</source>
             <translation>%1개 더</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>알림을 끈 대화</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>이 대화에 오는 새 답장은 회신하거나 알림을 다시 켤 때까지 알림 없이 읽음 상태로 보관함으로 이동합니다.</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>알림을 끈 대화가 없습니다. 메시지를 마우스 오른쪽 단추로 클릭하고 대화 알림 끄기를 선택하면 답장이 받은 편지함에 들어오지 않습니다.</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>음소거 해제</translation>
         </message>
     </context>
     <context>
@@ -4174,6 +4378,14 @@ was read on %4.</source>
         <message>
             <source>Linked</source>
             <translation>연결됨</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>그룹을 저장하지 못했습니다. %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>%1에서는 그룹을 보관할 수 없으므로 "%2" 그룹은 이 PC에 저장됩니다.</translation>
         </message>
     </context>
     <context>
@@ -4459,18 +4671,6 @@ was read on %4.</source>
             <translation>취소</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>%1이(가) 바로 추가됩니다.</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>그룹 이름</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>만들기</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>%1의 연락처, 캘린더, 할 일도 여기에 표시합니다.</translation>
         </message>
@@ -4497,6 +4697,14 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>링크</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>그룹 편집</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>그룹에 있는 사람은 연락처에 그대로 남습니다.</translation>
         </message>
     </context>
     <context>
@@ -4725,7 +4933,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>보관</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
@@ -4824,7 +5032,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>보관</translation>
         </message>
         <message>
             <source>Junk email</source>
@@ -5049,12 +5257,9 @@ was read on %4.</source>
             <source>Preview</source>
             <translation>미리 보기</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>추천 사용자</translation>
+            <source>Find in this message</source>
+            <translation>이 메시지에서 찾기</translation>
         </message>
     </context>
     <context>
@@ -5311,6 +5516,81 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>읽지 않은 메일</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>플래그 지정됨</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>첨부 파일 있음</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>이름 바꾸기</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>위로 이동</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>아래로 이동</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>제거</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>추가</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>검색 이름 바꾸기</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>이 검색 저장</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>폴더 창에 남아 있으며 항상 지금 조건에 맞는 항목을 표시합니다.</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>이름</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>같은 이름의 검색이 이미 있습니다.</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>모든 계정에 다음 항목도 추가</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>저장</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1을(를) 제거하시겠습니까?</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>검색만 제거됩니다. 검색에서 찾은 메시지는 그대로 있습니다.</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5319,6 +5599,25 @@ was read on %4.</source>
         <message>
             <source>Schedule send</source>
             <translation>보내기 예약</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>이름은 %1(으)로 표시되지만 이 메시지는 %2에서 왔습니다.</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>메일 공급자가 이 메시지가 실제로 %1에서 보낸 것인지 확인하지 못했습니다. 사기일 수도 있고, 메일 그룹이나 다른 주소를 거쳐 전달되었을 수도 있습니다.</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>회신은 %1(으)로 전송됩니다.</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>%1에서 메일을 자주 받지 않습니다.</translation>
         </message>
     </context>
     <context>
@@ -5981,7 +6280,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>보관</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -6074,6 +6373,14 @@ was read on %4.</source>
         <message>
             <source>server port password imap smtp</source>
             <translation>서버 포트 암호 비밀번호 imap smtp</translation>
+        </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>자동 고침 자동 수정 오타 대문자</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>알림 끄기 켜기 음소거 대화 무시</translation>
         </message>
     </context>
     <context>
@@ -6498,6 +6805,14 @@ was read on %4.</source>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>사진 (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>입력할 때 오류 고치기</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>흔한 오타와 빠진 대문자를 고칩니다. Ctrl+Z를 누르면 입력한 대로 되돌립니다.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6766,6 +7081,13 @@ was read on %4.</source>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail, iCloud 및 기타 IMAP 계정</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>추천 연락처</translation>
         </message>
     </context>
     <context>

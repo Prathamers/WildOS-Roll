@@ -456,11 +456,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Prejšnja skladba</translation>
+            <translation>Nazaj</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Naslednja skladba</translation>
+            <translation>Naprej</translation>
         </message>
         <message>
             <source>Save to Downloads</source>
@@ -481,6 +481,14 @@
         <message>
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>Prikazanih je prvih 200 KB. Odprite datoteko, če želite prebrati preostanek.</translation>
+        </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(Brez zadeve)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>Za: %1</translation>
         </message>
     </context>
     <context>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>Odpri</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>Majhna</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>Najboljše prileganje</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>Izvirna velikost</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2181,6 +2201,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>Najdi v tem sporočilu</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Nič ni najdenega</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 od %2</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Nazaj</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Naprej</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zapri</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2272,6 +2319,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Google ni dokončal prijave. %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>„%1“ ni videti kot e-poštni naslov.</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Uredi skupino</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>Nova skupina</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Ime</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>Ime skupine</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>Osebe</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>Vnesite ime ali e-poštni naslov</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>Shrani v</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>%1 ne more hraniti skupin, zato je ta shranjena v tem računalniku.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Prekliči</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Shrani</translation>
         </message>
     </context>
     <context>
@@ -2467,6 +2561,49 @@
         </message>
     </context>
     <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>Želite odpreti to povezavo?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Prekliči</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Odpri</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>Ta povezava vodi drugam</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>Bodite previdni s to povezavo</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>Prikazuje %1, vodi pa na %2. Goljufi to počnejo, da kradejo gesla. Nekatere e-novice to počnejo, da štejejo klike.</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>Vodi na %1, na številko namesto na ime spletnega mesta. Prava podjetja tega skoraj nikoli ne počnejo.</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>Ime spletnega mesta uporablja črke iz druge abecede ali take, ki jih je lahko napačno prebrati, da je videti kot drugo spletno mesto. V resnici je %1.</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>Vodi na %1. Del naslova pred znakom @ ni spletno mesto.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Vseeno odpri</translation>
+        </message>
+    </context>
+    <context>
         <name>MailEngine</name>
         <message>
             <source>Inbox</source>
@@ -2490,7 +2627,7 @@
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arhiv</translation>
         </message>
         <message>
             <source>Outbox</source>
@@ -2980,6 +3117,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>Novo geslo za zdaj deluje, vendar ga ni bilo mogoče shraniti, zato ga bo Pošta znova zahtevala.</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>Shranjena iskanja</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>Pogovor je utišan</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>Neprebrana pošta</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Z zastavico</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>S prilogami</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3334,14 +3491,6 @@
             <translation>Ima priloge</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>Želite odpreti to povezavo?</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Odpri</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>Ime mape</translation>
         </message>
@@ -3585,6 +3734,18 @@ Premakni račun navzgor ali navzdol: Alt+Up, Alt+Down</translation>
             <source>Server settings</source>
             <translation>Nastavitve strežnika</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Najdi v tem sporočilu</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>Prekliči utišanje pogovora</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>Utišaj pogovor</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3805,6 +3966,22 @@ Premakni račun navzgor ali navzdol: Alt+Up, Alt+Down</translation>
                 <numerusform>Premakni %n sporočil</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>Osnutki</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 rezultat</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>Rezultati: %1</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Shrani to iskanje</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3909,7 +4086,7 @@ Premakni račun navzgor ali navzdol: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arhiviraj</translation>
         </message>
         <message>
             <source>Collapse conversation</source>
@@ -3918,6 +4095,10 @@ Premakni račun navzgor ali navzdol: Alt+Up, Alt+Down</translation>
         <message>
             <source>Expand conversation</source>
             <translation>Razširi pogovor</translation>
+        </message>
+        <message>
+            <source>Muted</source>
+            <translation>Izklopljen zvok</translation>
         </message>
     </context>
     <context>
@@ -4003,6 +4184,10 @@ je bilo prebrano %4.</translation>
             <source>Saved to %1</source>
             <translation>Shranjeno v %1</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Najdi v tem sporočilu</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4063,6 +4248,25 @@ je bilo prebrano %4.</translation>
         <message>
             <source>%1 more</source>
             <translation>Še %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>Utišani pogovori</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>Novi odgovori v teh pogovorih gredo v Arhiv, prebrani in brez obvestila, dokler ne odgovorite ali prekličete utišanja.</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>Nič ni utišano. Z desno tipko miške kliknite sporočilo in izberite Utišaj pogovor, da odgovori ne bodo prihajali v Prejeto.</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Vklopi zvok</translation>
         </message>
     </context>
     <context>
@@ -4192,6 +4396,14 @@ je bilo prebrano %4.</translation>
         <message>
             <source>Linked</source>
             <translation>Povezano</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>Skupina ni bila shranjena. %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>%1 ne more hraniti skupin, zato je „%2“ shranjena v tem računalniku.</translation>
         </message>
     </context>
     <context>
@@ -4477,18 +4689,6 @@ je bilo prebrano %4.</translation>
             <translation>Prekliči</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>%1 se takoj doda vanjo.</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>Ime skupine</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>Ustvari</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>Pokaži tudi tukaj stike, koledar in opravila za %1.</translation>
         </message>
@@ -4515,6 +4715,14 @@ je bilo prebrano %4.</translation>
         <message>
             <source>Link</source>
             <translation>Povezava</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Uredi skupino</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>Osebe v njej ostanejo med vašimi stiki.</translation>
         </message>
     </context>
     <context>
@@ -4749,7 +4957,7 @@ je bilo prebrano %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arhiviraj</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
@@ -4848,7 +5056,7 @@ je bilo prebrano %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arhiviraj</translation>
         </message>
         <message>
             <source>Junk email</source>
@@ -5073,12 +5281,9 @@ je bilo prebrano %4.</translation>
             <source>Preview</source>
             <translation>Predogled</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>Predlagane osebe</translation>
+            <source>Find in this message</source>
+            <translation>Najdi v tem sporočilu</translation>
         </message>
     </context>
     <context>
@@ -5335,6 +5540,81 @@ je bilo prebrano %4.</translation>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>Neprebrana pošta</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Z zastavico</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>S prilogami</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Preimenuj</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>Premakni navzgor</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Premakni navzdol</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Odstrani</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Dodaj</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>Preimenuj iskanje</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Shrani to iskanje</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>Ostane v podoknu map in vedno prikazuje, kar mu trenutno ustreza.</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Ime</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>Iskanje s tem imenom že obstaja.</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>Dodaj še te, za vse račune</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Prekliči</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Shrani</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Želite odstraniti %1?</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>Odstrani se samo iskanje. Sporočila, ki jih najde, ostanejo, kjer so.</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5343,6 +5623,25 @@ je bilo prebrano %4.</translation>
         <message>
             <source>Schedule send</source>
             <translation>Načrtuj pošiljanje</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>Ime prikazuje %1, to sporočilo pa je prišlo od %2.</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>Vaš ponudnik e-pošte ni mogel potrditi, da je to sporočilo res od %1. Lahko gre za prevaro ali pa ga je posredoval poštni seznam ali drug naslov.</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>Odgovori bi šli na %1.</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>Od %1 ne prejemate pogosto e-pošte.</translation>
         </message>
     </context>
     <context>
@@ -6005,7 +6304,7 @@ je bilo prebrano %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arhiviraj</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -6098,6 +6397,14 @@ je bilo prebrano %4.</translation>
         <message>
             <source>server port password imap smtp</source>
             <translation>strežnik vrata geslo imap smtp</translation>
+        </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>samopopravki tipkarske napake velike začetnice</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>utišaj prekliči utišanje utišan pogovor prezri</translation>
         </message>
     </context>
     <context>
@@ -6522,6 +6829,14 @@ je bilo prebrano %4.</translation>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>Slike (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>Popravljaj napake med tipkanjem</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>Pogoste tipkarske napake in manjkajoče velike začetnice. Ctrl+Z povrne, kar ste vnesli.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6790,6 +7105,13 @@ je bilo prebrano %4.</translation>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail, iCloud in drugi računi IMAP</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>Predlagane osebe</translation>
         </message>
     </context>
     <context>

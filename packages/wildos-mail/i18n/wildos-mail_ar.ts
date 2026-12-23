@@ -482,6 +482,14 @@
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>يتم عرض أول 200 KB. افتح الملف لقراءة الباقي.</translation>
         </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(بلا موضوع)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>إلى: %1</translation>
+        </message>
     </context>
     <context>
         <name>CalendarEngine</name>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>فتح</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>صغير</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>أفضل ملاءمة</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>الحجم الأصلي</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2183,6 +2203,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>البحث في هذه الرسالة</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>لم يتم العثور على شيء</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 من %2</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>السابق</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>التالي</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>إغلاق</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2276,6 +2323,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>لم يكمل Google تسجيل دخولك. %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>«%1» لا يبدو عنوان بريد إلكتروني.</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>تحرير المجموعة</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>مجموعة جديدة</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>الاسم</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>اسم المجموعة</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>الأشخاص</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>اكتب اسمًا أو عنوان بريد إلكتروني</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>حفظ في</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>لا يمكن لـ %1 حفظ المجموعات، لذلك تُحفظ هذه المجموعة على هذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>إلغاء الأمر</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>حفظ</translation>
         </message>
     </context>
     <context>
@@ -2475,6 +2569,49 @@
         </message>
     </context>
     <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>هل تريد فتح هذا الرابط؟</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>إلغاء الأمر</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>فتح</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>هذا الرابط يؤدي إلى مكان آخر</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>توخَّ الحذر من هذا الرابط</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>يعرض %1، لكنه يؤدي إلى %2. يفعل المحتالون ذلك لسرقة كلمات المرور. وتفعله بعض النشرات الإخبارية لإحصاء النقرات.</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>يؤدي إلى %1، وهو رقم بدلًا من اسم موقع. نادرًا ما تفعل الشركات الحقيقية ذلك.</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>يستخدم اسم الموقع أحرفًا من أبجدية أخرى، أو أحرفًا يسهل الخلط في قراءتها، ليبدو كموقع مختلف. إنه في الحقيقة %1.</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>يؤدي إلى %1. الجزء الذي يسبق الرمز @ من العنوان ليس هو الموقع.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>فتح على أي حال</translation>
+        </message>
+    </context>
+    <context>
         <name>MailEngine</name>
         <message>
             <source>Inbox</source>
@@ -2498,7 +2635,7 @@
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>الأرشيف</translation>
         </message>
         <message>
             <source>Outbox</source>
@@ -2988,6 +3125,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>تعمل كلمة المرور الجديدة الآن لكن تعذر حفظها، لذلك سيطلبها البريد مرة أخرى.</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>عمليات البحث المحفوظة</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>تم كتم المحادثة</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>البريد غير المقروء</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>مميّز بإشارة</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>ذات المرفقات</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3342,14 +3499,6 @@
             <translation>يحتوي على مرفقات</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>هل تريد فتح هذا الرابط؟</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>فتح</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>اسم المجلد</translation>
         </message>
@@ -3593,6 +3742,18 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>Server settings</source>
             <translation>إعدادات الخادم</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>البحث في هذه الرسالة</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>إلغاء كتم المحادثة</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>كتم المحادثة</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3815,6 +3976,22 @@ Move an account up or down: Alt+Up, Alt+Down</source>
                 <numerusform>نقل %n رسالة</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>المسودات</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>نتيجة واحدة</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>%1 من النتائج</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>حفظ هذا البحث</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3919,7 +4096,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>أرشفة</translation>
         </message>
         <message>
             <source>Collapse conversation</source>
@@ -3928,6 +4105,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Expand conversation</source>
             <translation>توسيع المحادثة</translation>
+        </message>
+        <message>
+            <source>Muted</source>
+            <translation>مكتوم</translation>
         </message>
     </context>
     <context>
@@ -4013,6 +4194,10 @@ was read on %4.</source>
             <source>Saved to %1</source>
             <translation>تم الحفظ في %1</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>البحث في هذه الرسالة</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4073,6 +4258,25 @@ was read on %4.</source>
         <message>
             <source>%1 more</source>
             <translation>%1 أخرى</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>المحادثات المكتومة</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>تنتقل الردود الجديدة في هذه المحادثات إلى الأرشيف، مقروءة ودون إشعار، إلى أن ترد عليها أو تلغي كتمها.</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>لا يوجد شيء مكتوم. انقر بزر الماوس الأيمن على رسالة واختر كتم المحادثة لإبعاد ردودها عن البريد الوارد.</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>إلغاء كتم الصوت</translation>
         </message>
     </context>
     <context>
@@ -4204,6 +4408,14 @@ was read on %4.</source>
         <message>
             <source>Linked</source>
             <translation>مرتبطة</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>لم يتم حفظ المجموعة. %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>لا يمكن لـ %1 حفظ المجموعات، لذلك تُحفظ «%2» على هذا الكمبيوتر.</translation>
         </message>
     </context>
     <context>
@@ -4489,18 +4701,6 @@ was read on %4.</source>
             <translation>إلغاء الأمر</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>يُضاف %1 إليها فورًا.</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>اسم المجموعة</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>إنشاء</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>اعرض جهات الاتصال والتقويم والمهام لـ %1 هنا أيضًا.</translation>
         </message>
@@ -4527,6 +4727,14 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>رابط</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>تحرير المجموعة</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>يبقى الأشخاص الموجودون فيها ضمن جهات الاتصال.</translation>
         </message>
     </context>
     <context>
@@ -4765,7 +4973,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>أرشفة</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
@@ -4864,7 +5072,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>أرشفة</translation>
         </message>
         <message>
             <source>Junk email</source>
@@ -5089,12 +5297,9 @@ was read on %4.</source>
             <source>Preview</source>
             <translation>معاينة</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>الأشخاص المقترحون</translation>
+            <source>Find in this message</source>
+            <translation>البحث في هذه الرسالة</translation>
         </message>
     </context>
     <context>
@@ -5351,6 +5556,81 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>البريد غير المقروء</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>مميّز بإشارة</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>ذات المرفقات</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>إعادة التسمية</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>نقل لأعلى</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>نقل لأسفل</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>إزالة</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>إضافة</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>إعادة تسمية البحث</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>حفظ هذا البحث</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>يبقى في جزء المجلدات ويعرض دائمًا ما يطابقه الآن.</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>الاسم</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>يوجد بالفعل بحث بهذا الاسم.</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>إضافة هذه أيضًا، لكل الحسابات</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>إلغاء الأمر</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>حفظ</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>هل تريد إزالة %1؟</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>تتم إزالة البحث فقط. تبقى الرسائل التي يعثر عليها في مكانها.</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5359,6 +5639,25 @@ was read on %4.</source>
         <message>
             <source>Schedule send</source>
             <translation>جدولة الإرسال</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>يعرض الاسم %1، لكن هذه الرسالة جاءت من %2.</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>لم يتمكن مزوّد بريدك الإلكتروني من تأكيد أن هذه الرسالة من %1 فعلًا. قد تكون احتيالية، أو ربما أعادت إرسالها قائمة بريدية أو عنوان آخر.</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>ستُرسل الردود إلى %1.</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>لا تصلك رسائل من %1 كثيرًا.</translation>
         </message>
     </context>
     <context>
@@ -6021,7 +6320,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>أرشفة</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -6114,6 +6413,14 @@ was read on %4.</source>
         <message>
             <source>server port password imap smtp</source>
             <translation>خادم منفذ كلمة المرور imap smtp</translation>
+        </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>تصحيح تلقائي أخطاء إملائية أحرف كبيرة</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>كتم إلغاء مكتومة محادثة تجاهل</translation>
         </message>
     </context>
     <context>
@@ -6538,6 +6845,14 @@ was read on %4.</source>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>الصور (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>تصحيح الأخطاء أثناء الكتابة</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>الأخطاء الإملائية الشائعة والأحرف الكبيرة الناقصة. يعيد Ctrl+Z ما كتبته.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6806,6 +7121,13 @@ was read on %4.</source>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>حسابات Gmail وiCloud وحسابات IMAP الأخرى</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>الأشخاص المقترحون</translation>
         </message>
     </context>
     <context>

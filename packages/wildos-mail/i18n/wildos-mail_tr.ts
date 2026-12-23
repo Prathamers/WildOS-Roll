@@ -482,6 +482,14 @@
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>İlk 200 KB gösteriliyor. Kalanını okumak için dosyayı açın.</translation>
         </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(Konu yok)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>Kime: %1</translation>
+        </message>
     </context>
     <context>
         <name>CalendarEngine</name>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>Aç</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>Küçük</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>En iyi sığdır</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>Özgün boyut</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2178,6 +2198,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>Bu iletide bul</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Hiçbir şey bulunamadı</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 / %2</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Önceki</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Sonraki</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Kapat</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2266,6 +2313,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Google oturum açmanızı tamamlamadı. %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>“%1” bir e-posta adresine benzemiyor.</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Grubu düzenle</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>Yeni grup</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Ad</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>Grup adı</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>Kişiler</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>Bir ad ya da e-posta adresi yazın</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>Kaydedileceği yer</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>%1 grupları tutamıyor, bu yüzden bu grup bu bilgisayara kaydedildi.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>İptal</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Kaydet</translation>
         </message>
     </context>
     <context>
@@ -2455,6 +2549,49 @@
         </message>
     </context>
     <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>Bu bağlantı açılsın mı?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>İptal</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Aç</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>Bu bağlantı başka bir yere gidiyor</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>Bu bağlantıya dikkat edin</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>Bağlantı %1 gösteriyor ama %2 adresine gidiyor. Dolandırıcılar parola çalmak için bunu yapar. Bazı bültenler de tıklamaları saymak için yapar.</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>Bağlantı %1 adresine gidiyor, yani site adı yerine bir sayıya. Gerçek şirketler bunu neredeyse hiç yapmaz.</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>Sitenin adı, başka bir site gibi görünmek için başka bir alfabeden harfler ya da kolayca yanlış okunan harfler kullanıyor. Aslında %1.</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>Bağlantı %1 adresine gidiyor. Adresin @ işaretinden önceki kısmı site değildir.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Yine de aç</translation>
+        </message>
+    </context>
+    <context>
         <name>MailEngine</name>
         <message>
             <source>Inbox</source>
@@ -2478,7 +2615,7 @@
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arşiv</translation>
         </message>
         <message>
             <source>Outbox</source>
@@ -2968,6 +3105,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>Yeni parola şimdilik çalışıyor ama kaydedilemedi, bu yüzden Posta onu yeniden soracak.</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>Kayıtlı aramalar</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>Konuşma sessize alındı</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>Okunmamış posta</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Bayraklı</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Eki olanlar</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3322,14 +3479,6 @@
             <translation>Ekleri var</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>Bu bağlantı açılsın mı?</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Aç</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>Klasör adı</translation>
         </message>
@@ -3573,6 +3722,18 @@ Hesabı yukarı ya da aşağı taşı: Alt+Yukarı, Alt+Aşağı</translation>
             <source>Server settings</source>
             <translation>Sunucu ayarları</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Bu iletide bul</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>Konuşmanın sesini aç</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>Konuşmayı sessize al</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3790,6 +3951,22 @@ Hesabı yukarı ya da aşağı taşı: Alt+Yukarı, Alt+Aşağı</translation>
                 <numerusform>%n iletiyi taşı</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>Taslaklar</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 sonuç</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>%1 sonuç</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Bu aramayı kaydet</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3894,7 +4071,7 @@ Hesabı yukarı ya da aşağı taşı: Alt+Yukarı, Alt+Aşağı</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arşivle</translation>
         </message>
         <message>
             <source>Collapse conversation</source>
@@ -3903,6 +4080,10 @@ Hesabı yukarı ya da aşağı taşı: Alt+Yukarı, Alt+Aşağı</translation>
         <message>
             <source>Expand conversation</source>
             <translation>Konuşmayı genişlet</translation>
+        </message>
+        <message>
+            <source>Muted</source>
+            <translation>Sessiz</translation>
         </message>
     </context>
     <context>
@@ -3988,6 +4169,10 @@ Gönderilme: %3
             <source>Saved to %1</source>
             <translation>%1 konumuna kaydedildi</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Bu iletide bul</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4048,6 +4233,25 @@ Gönderilme: %3
         <message>
             <source>%1 more</source>
             <translation>%1 tane daha</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>Sessize alınan konuşmalar</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>Siz yanıtlayana ya da sesi açana kadar bunlara gelen yeni yanıtlar okunmuş olarak ve bildirim olmadan Arşiv klasörüne gider.</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>Sessize alınmış konuşma yok. Yanıtların Gelen Kutusu'na gelmemesi için bir iletiye sağ tıklayıp Konuşmayı sessize al'ı seçin.</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Sesi aç</translation>
         </message>
     </context>
     <context>
@@ -4174,6 +4378,14 @@ Gönderilme: %3
         <message>
             <source>Linked</source>
             <translation>Bağlandı</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>Grup kaydedilmedi. %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>%1 grupları tutamıyor, bu yüzden “%2” bu bilgisayara kaydedildi.</translation>
         </message>
     </context>
     <context>
@@ -4459,18 +4671,6 @@ Gönderilme: %3
             <translation>İptal</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>%1 hemen buna eklenir.</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>Grup adı</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>Oluştur</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>%1 için kişileri, takvimi ve görevleri burada da göster.</translation>
         </message>
@@ -4497,6 +4697,14 @@ Gönderilme: %3
         <message>
             <source>Link</source>
             <translation>Bağlantı</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Grubu düzenle</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>İçindeki kişiler kişilerinizde kalır.</translation>
         </message>
     </context>
     <context>
@@ -4725,7 +4933,7 @@ Gönderilme: %3
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arşivle</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
@@ -4824,7 +5032,7 @@ Gönderilme: %3
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arşivle</translation>
         </message>
         <message>
             <source>Junk email</source>
@@ -5049,12 +5257,9 @@ Gönderilme: %3
             <source>Preview</source>
             <translation>Önizleme</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>Önerilen kişiler</translation>
+            <source>Find in this message</source>
+            <translation>Bu iletide bul</translation>
         </message>
     </context>
     <context>
@@ -5311,6 +5516,81 @@ Gönderilme: %3
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>Okunmamış posta</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Bayraklı</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Eki olanlar</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Yeniden adlandır</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>Yukarı taşı</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Aşağı taşı</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Kaldır</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Ekle</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>Aramayı yeniden adlandır</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Bu aramayı kaydet</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>Klasör bölmesinde kalır ve her zaman şu anda ona uyanları gösterir.</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Ad</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>Bu adda bir arama zaten var.</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>Bunları da ekle, tüm hesaplar için</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>İptal</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Kaydet</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1 kaldırılsın mı?</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>Yalnızca arama kaldırılır. Bulduğu iletiler oldukları yerde kalır.</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5319,6 +5599,25 @@ Gönderilme: %3
         <message>
             <source>Schedule send</source>
             <translation>Gönderimi zamanla</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>Adda %1 görünüyor ama bu ileti %2 adresinden geldi.</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>E-posta sağlayıcınız bu iletinin gerçekten %1 adresinden geldiğini doğrulayamadı. Bir dolandırıcılık olabilir ya da bir e-posta listesi veya başka bir adres tarafından aktarılmış olabilir.</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>Yanıtlar %1 adresine gider.</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>%1 adresinden sık e-posta almıyorsunuz.</translation>
         </message>
     </context>
     <context>
@@ -5981,7 +6280,7 @@ Gönderilme: %3
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Arşivle</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -6074,6 +6373,14 @@ Gönderilme: %3
         <message>
             <source>server port password imap smtp</source>
             <translation>sunucu bağlantı noktası parola imap smtp</translation>
+        </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>otomatik düzeltme yazım hatası büyük harf</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>sessize al sesi aç sessiz konuşma yoksay</translation>
         </message>
     </context>
     <context>
@@ -6498,6 +6805,14 @@ Gönderilme: %3
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>Resimler (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>Yazarken hataları düzelt</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>Sık yapılan yazım hataları ve eksik büyük harfler. Ctrl+Z yazdığınızı geri getirir.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6766,6 +7081,13 @@ Gönderilme: %3
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail, iCloud ve diğer IMAP hesapları</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>Önerilen kişiler</translation>
         </message>
     </context>
     <context>

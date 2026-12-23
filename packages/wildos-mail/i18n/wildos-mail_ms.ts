@@ -482,6 +482,14 @@
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>Menunjukkan 200 KB pertama. Buka fail untuk membaca selebihnya.</translation>
         </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(Tiada subjek)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>Kepada: %1</translation>
+        </message>
     </context>
     <context>
         <name>CalendarEngine</name>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>Buka</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>Kecil</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>Muat terbaik</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>Saiz asal</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2178,6 +2198,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>Cari dalam mesej ini</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Tiada apa-apa ditemui</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 daripada %2</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Sebelumnya</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Seterusnya</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Tutup</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2266,6 +2313,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Google tidak selesai mendaftarkan anda masuk. %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>“%1” tidak kelihatan seperti alamat e-mel.</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Edit kumpulan</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>Kumpulan baharu</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Nama</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>Nama kumpulan</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>Orang</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>Taip nama atau alamat e-mel</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>Simpan dalam</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>%1 tidak dapat menyimpan kumpulan, jadi yang ini disimpan pada PC ini.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Simpan</translation>
         </message>
     </context>
     <context>
@@ -2452,6 +2546,49 @@
         <message>
             <source>Send</source>
             <translation>Hantar</translation>
+        </message>
+    </context>
+    <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>Buka pautan ini?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Buka</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>Pautan ini pergi ke tempat lain</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>Berhati-hati dengan pautan ini</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>Ia menunjukkan %1, tetapi pergi ke %2. Penipu berbuat begini untuk mencuri kata laluan. Sesetengah surat berita berbuat begini untuk mengira klik.</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>Ia pergi ke %1, iaitu nombor, bukan nama tapak. Syarikat sebenar hampir tidak pernah berbuat demikian.</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>Nama tapak ini menggunakan huruf daripada abjad lain, atau huruf yang mudah tersalah baca, supaya kelihatan seperti tapak lain. Sebenarnya ia ialah %1.</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>Ia pergi ke %1. Bahagian alamat sebelum @ bukan tapak itu.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Buka juga</translation>
         </message>
     </context>
     <context>
@@ -2968,6 +3105,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>Kata laluan baharu berfungsi buat masa ini tetapi tidak dapat disimpan, jadi Mel akan memintanya lagi.</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>Carian tersimpan</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>Perbualan diredam</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>Mel belum dibaca</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Berbendera</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Dengan lampiran</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3322,14 +3479,6 @@
             <translation>Ada lampiran</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>Buka pautan ini?</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Buka</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>Nama folder</translation>
         </message>
@@ -3573,6 +3722,18 @@ Alih akaun ke atas atau bawah: Alt+Up, Alt+Down</translation>
             <source>Server settings</source>
             <translation>Tetapan pelayan</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Cari dalam mesej ini</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>Nyahredam perbualan</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>Redam perbualan</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3790,6 +3951,22 @@ Alih akaun ke atas atau bawah: Alt+Up, Alt+Down</translation>
                 <numerusform>Alih %n mesej</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>Draf</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 hasil</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>%1 hasil</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Simpan carian ini</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3904,6 +4081,10 @@ Alih akaun ke atas atau bawah: Alt+Up, Alt+Down</translation>
             <source>Expand conversation</source>
             <translation>Kembangkan perbualan</translation>
         </message>
+        <message>
+            <source>Muted</source>
+            <translation>Dibisukan</translation>
+        </message>
     </context>
     <context>
         <name>MessageView</name>
@@ -3988,6 +4169,10 @@ telah dibaca pada %4.</translation>
             <source>Saved to %1</source>
             <translation>Disimpan ke %1</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Cari dalam mesej ini</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4048,6 +4233,25 @@ telah dibaca pada %4.</translation>
         <message>
             <source>%1 more</source>
             <translation>%1 lagi</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>Perbualan yang diredam</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>Balasan baharu dalam perbualan ini pergi ke Arkib, ditanda dibaca dan tanpa pemberitahuan, sehingga anda membalas atau menyahredamnya.</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>Tiada apa-apa yang diredam. Klik kanan mesej dan pilih Redam perbualan supaya balasannya tidak masuk ke Peti Masuk anda.</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Nyahbisu</translation>
         </message>
     </context>
     <context>
@@ -4174,6 +4378,14 @@ telah dibaca pada %4.</translation>
         <message>
             <source>Linked</source>
             <translation>Dipautkan</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>Kumpulan tidak disimpan. %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>%1 tidak dapat menyimpan kumpulan, jadi “%2” disimpan pada PC ini.</translation>
         </message>
     </context>
     <context>
@@ -4459,18 +4671,6 @@ telah dibaca pada %4.</translation>
             <translation>Batal</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>%1 dimasukkan ke dalamnya serta-merta.</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>Nama kumpulan</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>Buat</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>Tunjukkan kenalan, kalendar dan tugas untuk %1 di sini juga.</translation>
         </message>
@@ -4497,6 +4697,14 @@ telah dibaca pada %4.</translation>
         <message>
             <source>Link</source>
             <translation>Pautan</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Edit kumpulan</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>Orang di dalamnya kekal dalam kenalan anda.</translation>
         </message>
     </context>
     <context>
@@ -5049,12 +5257,9 @@ telah dibaca pada %4.</translation>
             <source>Preview</source>
             <translation>Pratonton</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>Orang yang dicadangkan</translation>
+            <source>Find in this message</source>
+            <translation>Cari dalam mesej ini</translation>
         </message>
     </context>
     <context>
@@ -5311,6 +5516,81 @@ telah dibaca pada %4.</translation>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>Mel belum dibaca</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Berbendera</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Dengan lampiran</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Namakan semula</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>Alih ke atas</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Alih ke bawah</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Alih keluar</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Tambah</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>Namakan semula carian</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Simpan carian ini</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>Ia kekal dalam anak tetingkap folder dan sentiasa menunjukkan apa yang sepadan dengannya sekarang.</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Nama</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>Sudah ada carian dengan nama ini.</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>Tambah yang ini juga, untuk semua akaun</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Simpan</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Alih keluar %1?</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>Hanya carian yang dialih keluar. Mesej yang ditemuinya kekal di tempatnya.</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5319,6 +5599,25 @@ telah dibaca pada %4.</translation>
         <message>
             <source>Schedule send</source>
             <translation>Jadualkan penghantaran</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>Nama itu menunjukkan %1, tetapi mesej ini datang daripada %2.</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>Pembekal e-mel anda tidak dapat mengesahkan bahawa mesej ini benar-benar daripada %1. Ia mungkin penipuan, atau mungkin telah dimajukan oleh senarai mel atau alamat lain.</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>Balasan akan dihantar ke %1.</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>Anda jarang menerima e-mel daripada %1.</translation>
         </message>
     </context>
     <context>
@@ -6075,6 +6374,14 @@ telah dibaca pada %4.</translation>
             <source>server port password imap smtp</source>
             <translation>pelayan port kata laluan imap smtp</translation>
         </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>autobetul pembetulan automatik kesilapan taip huruf besar</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>redam nyahredam diredam perbualan abaikan</translation>
+        </message>
     </context>
     <context>
         <name>SettingsReplies</name>
@@ -6498,6 +6805,14 @@ telah dibaca pada %4.</translation>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>Gambar (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>Betulkan kesilapan semasa anda menaip</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>Kesilapan taip biasa dan huruf besar yang tertinggal. Ctrl+Z mengembalikan apa yang anda taip.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6766,6 +7081,13 @@ telah dibaca pada %4.</translation>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail, iCloud dan akaun IMAP lain</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>Orang yang dicadangkan</translation>
         </message>
     </context>
     <context>

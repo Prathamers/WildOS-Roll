@@ -482,6 +482,14 @@
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>最初の 200 KB を表示しています。残りを読むにはファイルを開いてください。</translation>
         </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(件名なし)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>宛先: %1</translation>
+        </message>
     </context>
     <context>
         <name>CalendarEngine</name>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>開く</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>小</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>最適なサイズ</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>元のサイズ</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2178,6 +2198,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>このメッセージ内を検索</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>見つかりませんでした</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%2 中 %1</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>前へ</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>次へ</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>閉じる</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2266,6 +2313,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Google のサインインが完了しませんでした。%1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>「%1」はメール アドレスではないようです。</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>グループの編集</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>新しいグループ</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>名前</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>グループ名</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>連絡先</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>名前またはメール アドレスを入力</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>保存先</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>%1 ではグループを保存できないため、このグループはこの PC に保存されています。</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>キャンセル</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>保存</translation>
         </message>
     </context>
     <context>
@@ -2455,6 +2549,49 @@
         </message>
     </context>
     <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>このリンクを開きますか?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>キャンセル</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>開く</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>このリンクの移動先は表示と異なります</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>このリンクに注意してください</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>表示は %1 ですが、移動先は %2 です。詐欺ではパスワードを盗むためにこの手口が使われます。クリック数を数えるためにこうするニュースレターもあります。</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>このリンクの移動先は %1 で、サイト名ではなく数字です。まともな企業がこうすることはほとんどありません。</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>サイト名に別の文字体系の文字や読み間違えやすい文字を使って、別のサイトに見せかけています。実際は %1 です。</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>このリンクの移動先は %1 です。アドレスの @ より前の部分はサイトではありません。</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>このまま開く</translation>
+        </message>
+    </context>
+    <context>
         <name>MailEngine</name>
         <message>
             <source>Inbox</source>
@@ -2478,7 +2615,7 @@
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>アーカイブ</translation>
         </message>
         <message>
             <source>Outbox</source>
@@ -2968,6 +3105,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>新しいパスワードは今は使えますが、保存できませんでした。メールで後ほどもう一度入力が必要になります。</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>保存した検索</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>会話をミュートしました</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>未読メール</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>フラグあり</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>添付ファイルあり</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3322,14 +3479,6 @@
             <translation>添付ファイルあり</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>このリンクを開きますか?</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>開く</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>フォルダー名</translation>
         </message>
@@ -3573,6 +3722,18 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>Server settings</source>
             <translation>サーバーの設定</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>このメッセージ内を検索</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>会話のミュートを解除</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>会話をミュート</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3790,6 +3951,22 @@ Move an account up or down: Alt+Up, Alt+Down</source>
                 <numerusform>%n 件のメッセージを移動</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>下書き</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 件の結果</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>%1 件の結果</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>この検索を保存</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3894,7 +4071,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>アーカイブ</translation>
         </message>
         <message>
             <source>Collapse conversation</source>
@@ -3903,6 +4080,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Expand conversation</source>
             <translation>会話を展開する</translation>
+        </message>
+        <message>
+            <source>Muted</source>
+            <translation>ミュート中</translation>
         </message>
     </context>
     <context>
@@ -3988,6 +4169,10 @@ was read on %4.</source>
             <source>Saved to %1</source>
             <translation>%1 に保存しました</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>このメッセージ内を検索</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4048,6 +4233,25 @@ was read on %4.</source>
         <message>
             <source>%1 more</source>
             <translation>ほか %1 件</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>ミュートした会話</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>これらの会話への新しい返信は、返信するかミュートを解除するまで、通知なしで既読として アーカイブに移動されます。</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>ミュートしている会話はありません。メッセージを右クリックして [会話をミュート] を選ぶと、返信が受信トレイに届かなくなります。</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>ミュート解除</translation>
         </message>
     </context>
     <context>
@@ -4174,6 +4378,14 @@ was read on %4.</source>
         <message>
             <source>Linked</source>
             <translation>リンク済み</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>グループを保存できませんでした。%1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>%1 ではグループを保存できないため、「%2」はこの PC に保存されています。</translation>
         </message>
     </context>
     <context>
@@ -4459,18 +4671,6 @@ was read on %4.</source>
             <translation>キャンセル</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>%1 はすぐにここに追加されます。</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>グループ名</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>作成</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>%1 の連絡先、カレンダー、タスクもここに表示します。</translation>
         </message>
@@ -4497,6 +4697,14 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>リンク</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>グループの編集</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>グループのメンバーは連絡先に残ります。</translation>
         </message>
     </context>
     <context>
@@ -4725,7 +4933,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>アーカイブ</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
@@ -4824,7 +5032,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>アーカイブ</translation>
         </message>
         <message>
             <source>Junk email</source>
@@ -5049,12 +5257,9 @@ was read on %4.</source>
             <source>Preview</source>
             <translation>プレビュー</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>候補の連絡先</translation>
+            <source>Find in this message</source>
+            <translation>このメッセージ内を検索</translation>
         </message>
     </context>
     <context>
@@ -5311,6 +5516,81 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>未読メール</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>フラグあり</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>添付ファイルあり</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>名前の変更</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>上へ移動</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>下へ移動</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>削除</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>追加</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>検索の名前を変更</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>この検索を保存</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>フォルダー ウィンドウに残り、常にその時点で条件に合うものを表示します。</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>名前</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>同じ名前の検索が既にあります。</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>次のものもすべてのアカウントに追加する</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>キャンセル</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>保存</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1 を削除しますか?</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>削除されるのは検索だけです。検索で見つかるメッセージはそのまま残ります。</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5319,6 +5599,25 @@ was read on %4.</source>
         <message>
             <source>Schedule send</source>
             <translation>送信日時を指定</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>名前には %1 と表示されていますが、このメッセージの送信元は %2 です。</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>お使いのメール プロバイダーは、このメッセージが本当に %1 から送られたものか確認できませんでした。詐欺の可能性もあれば、メーリング リストや別のアドレスを経由して転送された可能性もあります。</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>返信は %1 に送られます。</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>%1 からのメールはあまり受け取っていません。</translation>
         </message>
     </context>
     <context>
@@ -5981,7 +6280,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>アーカイブ</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -6074,6 +6373,14 @@ was read on %4.</source>
         <message>
             <source>server port password imap smtp</source>
             <translation>サーバー ポート パスワード imap smtp</translation>
+        </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>自動修正 オートコレクト 誤字 タイプミス 大文字</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>ミュート ミュート解除 会話 無視</translation>
         </message>
     </context>
     <context>
@@ -6498,6 +6805,14 @@ was read on %4.</source>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>画像 (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>入力中に誤りを修正する</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>よくある打ち間違いと大文字の抜けを直します。Ctrl+Z で入力したとおりに戻せます。</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6766,6 +7081,13 @@ was read on %4.</source>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail、iCloud、その他の IMAP アカウント</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>候補の連絡先</translation>
         </message>
     </context>
     <context>

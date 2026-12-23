@@ -482,6 +482,14 @@
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>กำลังแสดง 200 KB แรก เปิดไฟล์เพื่ออ่านส่วนที่เหลือ</translation>
         </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(ไม่มีหัวเรื่อง)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>ถึง: %1</translation>
+        </message>
     </context>
     <context>
         <name>CalendarEngine</name>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>เปิด</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>เล็ก</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>พอดีที่สุด</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>ขนาดต้นฉบับ</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2178,6 +2198,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>ค้นหาในข้อความนี้</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>ไม่พบสิ่งใด</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 จาก %2</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>ก่อนหน้า</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>ถัดไป</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>ปิด</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2266,6 +2313,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Google ลงชื่อเข้าใช้ให้คุณไม่เสร็จ %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>“%1” ดูไม่เหมือนที่อยู่อีเมล</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>แก้ไขกลุ่ม</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>กลุ่มใหม่</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>ชื่อ</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>ชื่อกลุ่ม</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>บุคคล</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>พิมพ์ชื่อหรือที่อยู่อีเมล</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>บันทึกใน</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>%1 เก็บกลุ่มไม่ได้ กลุ่มนี้จึงถูกบันทึกไว้ในพีซีเครื่องนี้</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ยกเลิก</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>บันทึก</translation>
         </message>
     </context>
     <context>
@@ -2455,6 +2549,49 @@
         </message>
     </context>
     <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>เปิดลิงก์นี้หรือไม่</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ยกเลิก</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>เปิด</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>ลิงก์นี้พาไปที่อื่น</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>โปรดระวังลิงก์นี้</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>ลิงก์แสดง %1 แต่ไปยัง %2 มิจฉาชีพทำแบบนี้เพื่อขโมยรหัสผ่าน จดหมายข่าวบางฉบับทำเพื่อนับจำนวนคลิก</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>ลิงก์นี้ไปยัง %1 ซึ่งเป็นตัวเลขแทนชื่อไซต์ บริษัทจริงแทบไม่ทำแบบนี้</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>ชื่อไซต์ใช้ตัวอักษรจากภาษาอื่น หรือตัวอักษรที่อ่านผิดได้ง่าย เพื่อให้ดูเหมือนอีกไซต์หนึ่ง ที่จริงคือ %1</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>ลิงก์นี้ไปยัง %1 ส่วนของที่อยู่ก่อนเครื่องหมาย @ ไม่ใช่ไซต์</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>เปิดต่อไป</translation>
+        </message>
+    </context>
+    <context>
         <name>MailEngine</name>
         <message>
             <source>Inbox</source>
@@ -2478,7 +2615,7 @@
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>ที่เก็บถาวร</translation>
         </message>
         <message>
             <source>Outbox</source>
@@ -2968,6 +3105,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>รหัสผ่านใหม่ใช้ได้ในตอนนี้แต่บันทึกไม่ได้ จดหมายจึงจะถามอีกครั้ง</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>การค้นหาที่บันทึกไว้</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>ปิดเสียงการสนทนาแล้ว</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>จดหมายที่ยังไม่ได้อ่าน</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>ติดธงแล้ว</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>มีไฟล์แนบ</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3322,14 +3479,6 @@
             <translation>มีไฟล์แนบ</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>เปิดลิงก์นี้หรือไม่</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>เปิด</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>ชื่อโฟลเดอร์</translation>
         </message>
@@ -3573,6 +3722,18 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>Server settings</source>
             <translation>การตั้งค่าเซิร์ฟเวอร์</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>ค้นหาในข้อความนี้</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>เปิดเสียงการสนทนา</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>ปิดเสียงการสนทนา</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3790,6 +3951,22 @@ Move an account up or down: Alt+Up, Alt+Down</source>
                 <numerusform>ย้าย %n ข้อความ</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>ฉบับร่าง</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 ผลลัพธ์</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>%1 ผลลัพธ์</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>บันทึกการค้นหานี้</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3894,7 +4071,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>เก็บถาวร</translation>
         </message>
         <message>
             <source>Collapse conversation</source>
@@ -3903,6 +4080,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Expand conversation</source>
             <translation>ขยายการสนทนา</translation>
+        </message>
+        <message>
+            <source>Muted</source>
+            <translation>ปิดเสียงแล้ว</translation>
         </message>
     </context>
     <context>
@@ -3988,6 +4169,10 @@ was read on %4.</source>
             <source>Saved to %1</source>
             <translation>บันทึกไปที่ %1 แล้ว</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>ค้นหาในข้อความนี้</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4048,6 +4233,25 @@ was read on %4.</source>
         <message>
             <source>%1 more</source>
             <translation>อีก %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>การสนทนาที่ปิดเสียง</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>การตอบกลับใหม่ในการสนทนาเหล่านี้จะไปยังที่เก็บถาวรโดยทำเครื่องหมายว่าอ่านแล้วและไม่มีการแจ้งเตือน จนกว่าคุณจะตอบกลับหรือเปิดเสียง</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>ไม่มีการสนทนาที่ปิดเสียง คลิกขวาที่ข้อความแล้วเลือกปิดเสียงการสนทนา เพื่อไม่ให้การตอบกลับเข้ามาในกล่องจดหมายเข้า</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>เปิดเสียง</translation>
         </message>
     </context>
     <context>
@@ -4174,6 +4378,14 @@ was read on %4.</source>
         <message>
             <source>Linked</source>
             <translation>เชื่อมโยงแล้ว</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>ไม่ได้บันทึกกลุ่ม %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>%1 เก็บกลุ่มไม่ได้ “%2” จึงถูกบันทึกไว้ในพีซีเครื่องนี้</translation>
         </message>
     </context>
     <context>
@@ -4459,18 +4671,6 @@ was read on %4.</source>
             <translation>ยกเลิก</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>%1 จะเข้าไปอยู่ในกลุ่มทันที</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>ชื่อกลุ่ม</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>สร้าง</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>แสดงรายชื่อติดต่อ ปฏิทิน และงานของ %1 ที่นี่ด้วย</translation>
         </message>
@@ -4497,6 +4697,14 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>ลิงก์</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>แก้ไขกลุ่ม</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>บุคคลในกลุ่มยังคงอยู่ในรายชื่อติดต่อของคุณ</translation>
         </message>
     </context>
     <context>
@@ -4725,7 +4933,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>เก็บถาวร</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
@@ -4824,7 +5032,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>เก็บถาวร</translation>
         </message>
         <message>
             <source>Junk email</source>
@@ -5049,12 +5257,9 @@ was read on %4.</source>
             <source>Preview</source>
             <translation>แสดงตัวอย่าง</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>บุคคลที่แนะนำ</translation>
+            <source>Find in this message</source>
+            <translation>ค้นหาในข้อความนี้</translation>
         </message>
     </context>
     <context>
@@ -5311,6 +5516,81 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>จดหมายที่ยังไม่ได้อ่าน</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>ติดธงแล้ว</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>มีไฟล์แนบ</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>เปลี่ยนชื่อ</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>ย้ายขึ้น</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>ย้ายลง</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>เอาออก</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>เพิ่ม</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>เปลี่ยนชื่อการค้นหา</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>บันทึกการค้นหานี้</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>การค้นหานี้จะอยู่ในบานหน้าต่างโฟลเดอร์ และแสดงรายการที่ตรงในตอนนี้เสมอ</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>ชื่อ</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>มีการค้นหาชื่อนี้อยู่แล้ว</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>เพิ่มรายการเหล่านี้ด้วย สำหรับทุกบัญชี</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ยกเลิก</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>บันทึก</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>เอา %1 ออกหรือไม่</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>ลบเฉพาะการค้นหาเท่านั้น ข้อความที่พบยังอยู่ที่เดิม</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5319,6 +5599,25 @@ was read on %4.</source>
         <message>
             <source>Schedule send</source>
             <translation>กำหนดเวลาส่ง</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>ชื่อแสดงว่า %1 แต่ข้อความนี้มาจาก %2</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>ผู้ให้บริการอีเมลของคุณยืนยันไม่ได้ว่าข้อความนี้มาจาก %1 จริง อาจเป็นการหลอกลวง หรืออาจถูกส่งต่อมาโดยรายชื่อผู้รับจดหมายหรือที่อยู่อื่น</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>การตอบกลับจะส่งไปที่ %1</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>คุณไม่ได้รับอีเมลจาก %1 บ่อยนัก</translation>
         </message>
     </context>
     <context>
@@ -5981,7 +6280,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>เก็บถาวร</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -6074,6 +6373,14 @@ was read on %4.</source>
         <message>
             <source>server port password imap smtp</source>
             <translation>เซิร์ฟเวอร์ พอร์ต รหัสผ่าน imap smtp</translation>
+        </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>แก้คำอัตโนมัติ พิมพ์ผิด สะกดผิด ตัวพิมพ์ใหญ่</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>ปิดเสียง เปิดเสียง การสนทนา ละเว้น</translation>
         </message>
     </context>
     <context>
@@ -6498,6 +6805,14 @@ was read on %4.</source>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>รูปภาพ (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>แก้คำผิดขณะพิมพ์</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>คำที่พิมพ์ผิดบ่อยและตัวพิมพ์ใหญ่ที่ตกหล่น กด Ctrl+Z เพื่อคืนสิ่งที่คุณพิมพ์</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6766,6 +7081,13 @@ was read on %4.</source>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>บัญชี Gmail, iCloud และ IMAP อื่นๆ</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>บุคคลที่แนะนำ</translation>
         </message>
     </context>
     <context>

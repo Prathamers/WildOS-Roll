@@ -456,11 +456,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Претходна песма</translation>
+            <translation>Претходно</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Следећа песма</translation>
+            <translation>Следеће</translation>
         </message>
         <message>
             <source>Save to Downloads</source>
@@ -481,6 +481,14 @@
         <message>
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>Приказује се првих 200 KB. Отворите датотеку да бисте прочитали остатак.</translation>
+        </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(Без теме)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>За: %1</translation>
         </message>
     </context>
     <context>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>Отвори</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>Мала</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>Уклопи</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>Оригинална величина</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2180,6 +2200,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>Пронађи у овој поруци</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Ништа није пронађено</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 од %2</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Претходно</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Следеће</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Затвори</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2270,6 +2317,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Google није завршио вашу пријаву. %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>„%1“ не личи на адресу е-поште.</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Уреди групу</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>Нова група</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Име</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>Име групе</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>Људи</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>Унесите име или адресу е-поште</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>Сачувај у</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>%1 не може да чува групе, па је ова сачувана на овом рачунару.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Откажи</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Сачувај</translation>
         </message>
     </context>
     <context>
@@ -2463,6 +2557,49 @@
         </message>
     </context>
     <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>Отворити ову везу?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Откажи</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Отвори</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>Ова веза води негде другде</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>Будите опрезни са овом везом</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>Приказује %1, а води на %2. Преваре то раде да би украле лозинке. Неки билтени то раде да би бројали кликове.</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>Води на %1, на број уместо на име сајта. Праве компаније то готово никад не раде.</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>Име сајта користи слова из другог писма, или она која се лако погрешно прочитају, да би личило на други сајт. Заправо је %1.</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>Води на %1. Део адресе испред знака @ није сајт.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Ипак отвори</translation>
+        </message>
+    </context>
+    <context>
         <name>MailEngine</name>
         <message>
             <source>Inbox</source>
@@ -2486,7 +2623,7 @@
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Архива</translation>
         </message>
         <message>
             <source>Outbox</source>
@@ -2976,6 +3113,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>Нова лозинка за сада ради, али није могла да се сачува, па ће је Пошта поново тражити.</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>Сачуване претраге</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>Звук разговора је искључен</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>Непрочитана пошта</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Означено</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Са прилозима</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3330,14 +3487,6 @@
             <translation>Има прилоге</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>Отворити ову везу?</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Отвори</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>Име фасцикле</translation>
         </message>
@@ -3581,6 +3730,18 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>Server settings</source>
             <translation>Подешавања сервера</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Пронађи у овој поруци</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>Укључи звук разговора</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>Искључи звук разговора</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3800,6 +3961,22 @@ Move an account up or down: Alt+Up, Alt+Down</source>
                 <numerusform>Премести %n порука</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>Нацрти</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 резултат</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>Резултата: %1</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Сачувај ову претрагу</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3904,7 +4081,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Архивирај</translation>
         </message>
         <message>
             <source>Collapse conversation</source>
@@ -3913,6 +4090,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Expand conversation</source>
             <translation>Proširi razgovor</translation>
+        </message>
+        <message>
+            <source>Muted</source>
+            <translation>Утишано</translation>
         </message>
     </context>
     <context>
@@ -3998,6 +4179,10 @@ was read on %4.</source>
             <source>Saved to %1</source>
             <translation>Сачувано у %1</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Пронађи у овој поруци</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4058,6 +4243,25 @@ was read on %4.</source>
         <message>
             <source>%1 more</source>
             <translation>Још %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>Разговори са искљученим звуком</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>Нови одговори у њима иду у Архиву, као прочитани и без обавештења, док не одговорите или не укључите звук.</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>Ниједном разговору није искључен звук. Кликните десним тастером миша на поруку и изаберите „Искључи звук разговора“ да одговори не би стизали у Пријемно сандуче.</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Укључи звук</translation>
         </message>
     </context>
     <context>
@@ -4186,6 +4390,14 @@ was read on %4.</source>
         <message>
             <source>Linked</source>
             <translation>Повезано</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>Група није сачувана. %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>%1 не може да чува групе, па је „%2“ сачувана на овом рачунару.</translation>
         </message>
     </context>
     <context>
@@ -4471,18 +4683,6 @@ was read on %4.</source>
             <translation>Откажи</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>%1 одмах улази у њу.</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>Име групе</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>Направи</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>Прикажи и овде контакте, календар и задатке за %1.</translation>
         </message>
@@ -4509,6 +4709,14 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>Веза</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Уреди групу</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>Особе из ње остају у вашим контактима.</translation>
         </message>
     </context>
     <context>
@@ -4741,7 +4949,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Архивирај</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
@@ -4840,7 +5048,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Архивирај</translation>
         </message>
         <message>
             <source>Junk email</source>
@@ -5065,12 +5273,9 @@ was read on %4.</source>
             <source>Preview</source>
             <translation>Преглед</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>Предложене особе</translation>
+            <source>Find in this message</source>
+            <translation>Пронађи у овој поруци</translation>
         </message>
     </context>
     <context>
@@ -5327,6 +5532,81 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>Непрочитана пошта</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Означено</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Са прилозима</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Преименуј</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>Помери нагоре</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Помери надоле</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Уклони</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Додај</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>Преименуј претрагу</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Сачувај ову претрагу</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>Остаје у окну фасцикли и увек приказује оно што јој тренутно одговара.</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Име</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>Већ постоји претрага с овим именом.</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>Додај и ове, за све налоге</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Откажи</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Сачувај</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Уклонити %1?</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>Уклања се само претрага. Поруке које она проналази остају где јесу.</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5335,6 +5615,25 @@ was read on %4.</source>
         <message>
             <source>Schedule send</source>
             <translation>Закажи слање</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>У имену стоји %1, а ова порука је стигла од %2.</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>Ваш провајдер е-поште није могао да потврди да је ова порука заиста од %1. Можда је превара, а можда ју је проследила листа за слање или друга адреса.</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>Одговори би ишли на %1.</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>Не добијате често е-пошту од %1.</translation>
         </message>
     </context>
     <context>
@@ -5997,7 +6296,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Архивирај</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -6090,6 +6389,14 @@ was read on %4.</source>
         <message>
             <source>server port password imap smtp</source>
             <translation>сервер порт лозинка imap smtp</translation>
+        </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>аутоматска исправка грешке у куцању велика слова</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>искључи звук укључи утишај разговор занемари игнориши</translation>
         </message>
     </context>
     <context>
@@ -6514,6 +6821,14 @@ was read on %4.</source>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>Слике (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>Исправљај грешке док куцате</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>Честе грешке у куцању и изостављена велика слова. Ctrl+Z враћа оно што сте откуцали.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6782,6 +7097,13 @@ was read on %4.</source>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail, iCloud и други IMAP налози</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>Предложене особе</translation>
         </message>
     </context>
     <context>

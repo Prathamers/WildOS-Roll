@@ -482,6 +482,14 @@
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>Zobrazuje se prvních 200 KB. Zbytek si přečtete po otevření souboru.</translation>
         </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(Bez předmětu)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>Komu: %1</translation>
+        </message>
     </context>
     <context>
         <name>CalendarEngine</name>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>Otevřít</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>Malá</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>Nejlepší přizpůsobení</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>Původní velikost</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2180,6 +2200,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>Najít v této zprávě</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Nic nenalezeno</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 z %2</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Předchozí</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Další</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zavřít</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2270,6 +2317,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Google nedokončil vaše přihlášení. %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>„%1“ nevypadá jako e-mailová adresa.</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Upravit skupinu</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>Nová skupina</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Název</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>Název skupiny</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>Kontakty</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>Zadejte jméno nebo e-mailovou adresu</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>Uložit do</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>%1 neumí uchovávat skupiny, takže tato je uložena v tomto počítači.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušit</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Uložit</translation>
         </message>
     </context>
     <context>
@@ -2463,6 +2557,49 @@
         </message>
     </context>
     <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>Otevřít tento odkaz?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušit</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Otevřít</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>Tento odkaz vede jinam</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>S tímto odkazem buďte opatrní</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>Zobrazuje %1, ale vede na %2. Podvodníci to dělají, aby ukradli hesla. Některé newslettery to dělají kvůli počítání kliknutí.</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>Vede na %1, což je číslo místo názvu webu. Skutečné firmy to skoro nikdy nedělají.</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>Název webu používá písmena z jiné abecedy nebo snadno zaměnitelná písmena, aby vypadal jako jiný web. Ve skutečnosti je to %1.</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>Vede na %1. Část adresy před znakem @ není web.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Přesto otevřít</translation>
+        </message>
+    </context>
+    <context>
         <name>MailEngine</name>
         <message>
             <source>Inbox</source>
@@ -2486,7 +2623,7 @@
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Archiv</translation>
         </message>
         <message>
             <source>Outbox</source>
@@ -2976,6 +3113,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>Nové heslo zatím funguje, ale nepodařilo se ho uložit, takže si ho Pošta vyžádá znovu.</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>Uložená hledání</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>Konverzace ztlumena</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>Nepřečtená pošta</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>S příznakem</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>S přílohami</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3330,14 +3487,6 @@
             <translation>S přílohami</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>Otevřít tento odkaz?</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Otevřít</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>Název složky</translation>
         </message>
@@ -3581,6 +3730,18 @@ Posunout účet nahoru nebo dolů: Alt+šipka nahoru, Alt+šipka dolů</translat
             <source>Server settings</source>
             <translation>Nastavení serveru</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Najít v této zprávě</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>Zrušit ztlumení konverzace</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>Ztlumit konverzaci</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3800,6 +3961,22 @@ Posunout účet nahoru nebo dolů: Alt+šipka nahoru, Alt+šipka dolů</translat
                 <numerusform>Přesunout %n zpráv</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>Koncepty</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 výsledek</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>Výsledky: %1</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Uložit toto hledání</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3904,7 +4081,7 @@ Posunout účet nahoru nebo dolů: Alt+šipka nahoru, Alt+šipka dolů</translat
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Archivovat</translation>
         </message>
         <message>
             <source>Collapse conversation</source>
@@ -3913,6 +4090,10 @@ Posunout účet nahoru nebo dolů: Alt+šipka nahoru, Alt+šipka dolů</translat
         <message>
             <source>Expand conversation</source>
             <translation>Rozbalit konverzaci</translation>
+        </message>
+        <message>
+            <source>Muted</source>
+            <translation>Ztlumeno</translation>
         </message>
     </context>
     <context>
@@ -3998,6 +4179,10 @@ byla přečtena %4.</translation>
             <source>Saved to %1</source>
             <translation>Uloženo do %1</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Najít v této zprávě</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4058,6 +4243,25 @@ byla přečtena %4.</translation>
         <message>
             <source>%1 more</source>
             <translation>Dalších: %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>Ztlumené konverzace</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>Nové odpovědi v nich jdou do Archivu jako přečtené a bez oznámení, dokud neodpovíte nebo jejich ztlumení nezrušíte.</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>Nic není ztlumené. Klikněte pravým tlačítkem na zprávu a zvolte Ztlumit konverzaci, aby odpovědi nechodily do Doručené pošty.</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Zapnout zvuk</translation>
         </message>
     </context>
     <context>
@@ -4186,6 +4390,14 @@ byla přečtena %4.</translation>
         <message>
             <source>Linked</source>
             <translation>Propojeno</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>Skupina nebyla uložena. %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>%1 neumí uchovávat skupiny, takže skupina „%2“ je uložena v tomto počítači.</translation>
         </message>
     </context>
     <context>
@@ -4471,18 +4683,6 @@ byla přečtena %4.</translation>
             <translation>Zrušit</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>%1 se do ní přidá hned.</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>Název skupiny</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>Vytvořit</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>Zobrazit zde také kontakty, kalendář a úkoly pro %1.</translation>
         </message>
@@ -4509,6 +4709,14 @@ byla přečtena %4.</translation>
         <message>
             <source>Link</source>
             <translation>Odkaz</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Upravit skupinu</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>Lidé v ní zůstanou ve vašich kontaktech.</translation>
         </message>
     </context>
     <context>
@@ -4741,7 +4949,7 @@ byla přečtena %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Archivovat</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
@@ -4840,7 +5048,7 @@ byla přečtena %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Archivovat</translation>
         </message>
         <message>
             <source>Junk email</source>
@@ -5065,12 +5273,9 @@ byla přečtena %4.</translation>
             <source>Preview</source>
             <translation>Náhled</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>Navrhovaní lidé</translation>
+            <source>Find in this message</source>
+            <translation>Najít v této zprávě</translation>
         </message>
     </context>
     <context>
@@ -5327,6 +5532,81 @@ byla přečtena %4.</translation>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>Nepřečtená pošta</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>S příznakem</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>S přílohami</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Přejmenovat</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>Posunout nahoru</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Posunout dolů</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Odebrat</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Přidat</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>Přejmenovat hledání</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Uložit toto hledání</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>Zůstane v podokně složek a vždy zobrazuje, co mu právě odpovídá.</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Název</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>Hledání s tímto názvem už existuje.</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>Přidat i tyto, pro všechny účty</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušit</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Uložit</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Odebrat %1?</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>Odebere se jen hledání. Zprávy, které najde, zůstanou tam, kde jsou.</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5335,6 +5615,25 @@ byla přečtena %4.</translation>
         <message>
             <source>Schedule send</source>
             <translation>Naplánovat odeslání</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>Jméno ukazuje %1, ale tato zpráva přišla od %2.</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>Váš poskytovatel e-mailu nemohl potvrdit, že tato zpráva opravdu pochází od %1. Může jít o podvod, nebo ji mohla přeposlat e-mailová konference či jiná adresa.</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>Odpovědi by šly na adresu %1.</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>Od odesílatele %1 nedostáváte e-maily často.</translation>
         </message>
     </context>
     <context>
@@ -5997,7 +6296,7 @@ byla přečtena %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Archivovat</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -6090,6 +6389,14 @@ byla přečtena %4.</translation>
         <message>
             <source>server port password imap smtp</source>
             <translation>server port heslo imap smtp</translation>
+        </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>automatické opravy překlepy velká písmena</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>ztlumit zrušit ztlumení ztlumená konverzace ignorovat</translation>
         </message>
     </context>
     <context>
@@ -6514,6 +6821,14 @@ byla přečtena %4.</translation>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>Obrázky (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>Opravovat chyby při psaní</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>Běžné překlepy a chybějící velká písmena. Ctrl+Z vrátí, co jste napsali.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6782,6 +7097,13 @@ byla přečtena %4.</translation>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail, iCloud a další účty IMAP</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>Navrhovaní lidé</translation>
         </message>
     </context>
     <context>

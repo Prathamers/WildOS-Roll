@@ -482,6 +482,14 @@
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>Показани са първите 200 KB. Отворете файла, за да прочетете останалото.</translation>
         </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(Без тема)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>До: %1</translation>
+        </message>
     </context>
     <context>
         <name>CalendarEngine</name>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>Отваряне</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>Малък</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>Най-добро побиране</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>Оригинален размер</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2179,6 +2199,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>Търсене в това съобщение</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Нищо не е намерено</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 от %2</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Предишен</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Следващ</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Затваряне</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2268,6 +2315,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Google не завърши влизането ви. %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>„%1“ не прилича на имейл адрес.</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Редактиране на групата</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>Нова група</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Име</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>Име на групата</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>Хора</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>Въведете име или имейл адрес</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>Запазване в</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>%1 не може да пази групи, затова тази се запазва на този компютър.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отказ</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Запазване</translation>
         </message>
     </context>
     <context>
@@ -2459,6 +2553,49 @@
         </message>
     </context>
     <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>Да се отвори ли тази връзка?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отказ</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Отваряне</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>Тази връзка води другаде</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>Внимавайте с тази връзка</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>Показва %1, но води към %2. Измамниците правят това, за да крадат пароли. Някои бюлетини го правят, за да броят щракванията.</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>Води към %1, число вместо име на сайт. Истинските фирми почти никога не правят така.</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>Името на сайта използва букви от друга азбука или такива, които лесно се объркват, за да прилича на друг сайт. Всъщност е %1.</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>Води към %1. Частта от адреса преди @ не е сайтът.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Отваряне въпреки това</translation>
+        </message>
+    </context>
+    <context>
         <name>MailEngine</name>
         <message>
             <source>Inbox</source>
@@ -2482,7 +2619,7 @@
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Архив</translation>
         </message>
         <message>
             <source>Outbox</source>
@@ -2972,6 +3109,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>Новата парола работи засега, но не можа да бъде запазена, затова Поща ще я поиска отново.</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>Запазени търсения</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>Разговорът е заглушен</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>Непрочетена поща</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>С флаг</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>С прикачени файлове</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3326,14 +3483,6 @@
             <translation>С прикачени файлове</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>Да се отвори ли тази връзка?</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Отваряне</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>Име на папката</translation>
         </message>
@@ -3577,6 +3726,18 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>Server settings</source>
             <translation>Настройки на сървъра</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Търсене в това съобщение</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>Включване на звука на разговора</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>Заглушаване на разговора</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3795,6 +3956,22 @@ Move an account up or down: Alt+Up, Alt+Down</source>
                 <numerusform>Преместване на %n съобщения</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>Чернови</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 резултат</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>%1 резултата</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Запазване на това търсене</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3899,7 +4076,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Архивиране</translation>
         </message>
         <message>
             <source>Collapse conversation</source>
@@ -3908,6 +4085,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Expand conversation</source>
             <translation>Разгъване на разговора</translation>
+        </message>
+        <message>
+            <source>Muted</source>
+            <translation>Заглушено</translation>
         </message>
     </context>
     <context>
@@ -3993,6 +4174,10 @@ was read on %4.</source>
             <source>Saved to %1</source>
             <translation>Запазено в %1</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Търсене в това съобщение</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4053,6 +4238,25 @@ was read on %4.</source>
         <message>
             <source>%1 more</source>
             <translation>Още %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>Заглушени разговори</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>Новите отговори в тях отиват в Архив, прочетени и без известие, докато не отговорите или не включите отново звука.</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>Няма заглушени разговори. Щракнете с десния бутон върху съобщение и изберете Заглушаване на разговора, за да не попадат отговорите в него във Входяща поща.</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Включване на звука</translation>
         </message>
     </context>
     <context>
@@ -4180,6 +4384,14 @@ was read on %4.</source>
         <message>
             <source>Linked</source>
             <translation>Свързани</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>Групата не беше запазена. %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>%1 не може да пази групи, затова „%2“ се запазва на този компютър.</translation>
         </message>
     </context>
     <context>
@@ -4465,18 +4677,6 @@ was read on %4.</source>
             <translation>Отказ</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>%1 влиза в нея веднага.</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>Име на групата</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>Създаване</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>Показване на контактите, календара и задачите за %1 и тук.</translation>
         </message>
@@ -4503,6 +4703,14 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>Връзка</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Редактиране на групата</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>Хората в нея остават във вашите контакти.</translation>
         </message>
     </context>
     <context>
@@ -4733,7 +4941,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Архивиране</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
@@ -4832,7 +5040,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Архивиране</translation>
         </message>
         <message>
             <source>Junk email</source>
@@ -5057,12 +5265,9 @@ was read on %4.</source>
             <source>Preview</source>
             <translation>Визуализация</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>Предложени хора</translation>
+            <source>Find in this message</source>
+            <translation>Търсене в това съобщение</translation>
         </message>
     </context>
     <context>
@@ -5319,6 +5524,81 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>Непрочетена поща</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>С флаг</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>С прикачени файлове</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Преименуване</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>Нагоре</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Надолу</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Премахване</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Добавяне</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>Преименуване на търсенето</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Запазване на това търсене</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>Остава в екрана с папките и винаги показва това, което отговаря на него в момента.</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Име</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>Вече има търсене с това име.</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>Добавяне и на тези, за всички акаунти</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отказ</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Запазване</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Да се премахне ли %1?</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>Премахва се само търсенето. Съобщенията, които намира, остават където са.</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5327,6 +5607,25 @@ was read on %4.</source>
         <message>
             <source>Schedule send</source>
             <translation>Планиране на изпращането</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>Името показва %1, но това съобщение е дошло от %2.</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>Доставчикът ви на имейл не успя да потвърди, че това съобщение наистина е от %1. Може да е измама или да е препратено от пощенски списък или друг адрес.</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>Отговорите ще отидат до %1.</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>Не получавате често имейли от %1.</translation>
         </message>
     </context>
     <context>
@@ -5989,7 +6288,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Архивиране</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -6082,6 +6381,14 @@ was read on %4.</source>
         <message>
             <source>server port password imap smtp</source>
             <translation>сървър порт парола imap smtp</translation>
+        </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>автокорекция правописни грешки главни букви</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>заглушаване включване звук заглушен разговор игнориране</translation>
         </message>
     </context>
     <context>
@@ -6506,6 +6813,14 @@ was read on %4.</source>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>Изображения (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>Коригиране на грешките, докато пишете</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>Чести правописни грешки и липсващи главни букви. Ctrl+Z връща написаното от вас.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6774,6 +7089,13 @@ was read on %4.</source>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail, iCloud и други IMAP акаунти</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>Предложени хора</translation>
         </message>
     </context>
     <context>

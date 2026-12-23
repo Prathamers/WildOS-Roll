@@ -482,6 +482,14 @@
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>প্রথম 200 KB দেখানো হচ্ছে। বাকিটা পড়তে ফাইলটি খুলুন।</translation>
         </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(কোনো বিষয় নেই)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>প্রাপক: %1</translation>
+        </message>
     </context>
     <context>
         <name>CalendarEngine</name>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>খুলুন</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>ছোট</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>সবচেয়ে ভালো মাপ</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>আসল আকার</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2179,6 +2199,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>এই বার্তায় খুঁজুন</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>কিছু পাওয়া যায়নি</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%2-এর মধ্যে %1</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>আগেরটি</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>পরেরটি</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>বন্ধ করুন</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2268,6 +2315,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>Google আপনার সাইন ইন শেষ করেনি। %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>“%1” ইমেইল ঠিকানার মতো দেখাচ্ছে না।</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>গ্রুপ সম্পাদনা করুন</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>নতুন গ্রুপ</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>নাম</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>গ্রুপের নাম</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>পিপল</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>একটি নাম বা ইমেইল ঠিকানা লিখুন</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>এখানে সংরক্ষণ করুন</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>%1 গ্রুপ রাখতে পারে না, তাই এটি এই পিসিতে সংরক্ষিত হয়।</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>বাতিল</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>সংরক্ষণ করুন</translation>
         </message>
     </context>
     <context>
@@ -2459,6 +2553,49 @@
         </message>
     </context>
     <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>এই লিংকটি খুলবেন?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>বাতিল</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>খুলুন</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>এই লিংকটি অন্য জায়গায় যায়</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>এই লিংকটি নিয়ে সাবধান থাকুন</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>এটি %1 দেখায়, কিন্তু যায় %2-এ। প্রতারকরা পাসওয়ার্ড চুরি করতে এমন করে। কিছু নিউজলেটার ক্লিক গোনার জন্যও এটি করে।</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>এটি %1-এ যায়, যা সাইটের নামের বদলে একটি সংখ্যা। আসল কোম্পানিগুলো প্রায় কখনোই এমন করে না।</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>সাইটের নামটিতে অন্য বর্ণমালার অক্ষর, বা সহজে ভুল পড়া যায় এমন অক্ষর ব্যবহার করা হয়েছে, যাতে এটি অন্য সাইটের মতো দেখায়। এটি আসলে %1।</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>এটি %1-এ যায়। ঠিকানার @-এর আগের অংশটি সাইট নয়।</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>তবুও খুলুন</translation>
+        </message>
+    </context>
+    <context>
         <name>MailEngine</name>
         <message>
             <source>Inbox</source>
@@ -2482,7 +2619,7 @@
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>আর্কাইভ</translation>
         </message>
         <message>
             <source>Outbox</source>
@@ -2972,6 +3109,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>নতুন পাসওয়ার্ড আপাতত কাজ করছে কিন্তু সেভ করা যায়নি, তাই মেইল আবার এটি চাইবে।</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>সংরক্ষিত অনুসন্ধান</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>কথোপকথন মিউট করা হয়েছে</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>না পড়া মেইল</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>ফ্ল্যাগ করা</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>সংযুক্তি সহ</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3326,14 +3483,6 @@
             <translation>সংযুক্তি আছে</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>এই লিংক খুলবেন?</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>খুলুন</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>ফোল্ডারের নাম</translation>
         </message>
@@ -3577,6 +3726,18 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>Server settings</source>
             <translation>সার্ভার সেটিং</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>এই বার্তায় খুঁজুন</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>কথোপকথন আনমিউট করুন</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>কথোপকথন মিউট করুন</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3795,6 +3956,22 @@ Move an account up or down: Alt+Up, Alt+Down</source>
                 <numerusform>%nটি বার্তা সরান</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>খসড়া</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>১টি ফলাফল</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>%1টি ফলাফল</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>এই অনুসন্ধান সংরক্ষণ করুন</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3899,7 +4076,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>আর্কাইভ</translation>
         </message>
         <message>
             <source>Collapse conversation</source>
@@ -3908,6 +4085,10 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Expand conversation</source>
             <translation>কথোপকথন প্রসারিত করুন</translation>
+        </message>
+        <message>
+            <source>Muted</source>
+            <translation>নীরব</translation>
         </message>
     </context>
     <context>
@@ -3993,6 +4174,10 @@ was read on %4.</source>
             <source>Saved to %1</source>
             <translation>%1-এ সংরক্ষিত হয়েছে</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>এই বার্তায় খুঁজুন</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4053,6 +4238,25 @@ was read on %4.</source>
         <message>
             <source>%1 more</source>
             <translation>আরও %1টি</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>মিউট করা কথোপকথন</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>আপনি উত্তর না দেওয়া বা আনমিউট না করা পর্যন্ত এগুলোর নতুন উত্তর পড়া হিসেবে, কোনো বিজ্ঞপ্তি ছাড়াই আর্কাইভে যায়।</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>কিছুই মিউট করা নেই। কোনো কথোপকথনের উত্তর ইনবক্সের বাইরে রাখতে বার্তায় রাইট-ক্লিক করে কথোপকথন মিউট করুন বেছে নিন।</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>শব্দ চালু করুন</translation>
         </message>
     </context>
     <context>
@@ -4180,6 +4384,14 @@ was read on %4.</source>
         <message>
             <source>Linked</source>
             <translation>সংযুক্ত</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>গ্রুপটি সংরক্ষিত হয়নি। %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>%1 গ্রুপ রাখতে পারে না, তাই “%2” এই পিসিতে সংরক্ষিত হয়।</translation>
         </message>
     </context>
     <context>
@@ -4465,18 +4677,6 @@ was read on %4.</source>
             <translation>বাতিল</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>%1 সঙ্গে সঙ্গে এতে যায়।</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>গ্রুপের নাম</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>তৈরি করুন</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>%1-এর পরিচিতি, ক্যালেন্ডার ও টাস্কও এখানে দেখান।</translation>
         </message>
@@ -4503,6 +4703,14 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>লিংক</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>গ্রুপ সম্পাদনা করুন</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>এতে থাকা ব্যক্তিরা আপনার পরিচিতিতে থেকে যাবেন।</translation>
         </message>
     </context>
     <context>
@@ -4733,7 +4941,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>আর্কাইভ</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
@@ -4832,7 +5040,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>আর্কাইভ</translation>
         </message>
         <message>
             <source>Junk email</source>
@@ -5057,12 +5265,9 @@ was read on %4.</source>
             <source>Preview</source>
             <translation>পূর্বরূপ</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>প্রস্তাবিত ব্যক্তি</translation>
+            <source>Find in this message</source>
+            <translation>এই বার্তায় খুঁজুন</translation>
         </message>
     </context>
     <context>
@@ -5319,6 +5524,81 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>না পড়া মেইল</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>ফ্ল্যাগ করা</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>সংযুক্তি সহ</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>নাম পরিবর্তন করুন</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>উপরে সরান</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>নিচে সরান</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>সরান</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>যোগ করুন</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>অনুসন্ধানের নাম পরিবর্তন করুন</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>এই অনুসন্ধান সংরক্ষণ করুন</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>এটি ফোল্ডার প্যানে থাকে এবং এখন যা এর সাথে মেলে সবসময় তা দেখায়।</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>নাম</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>এই নামে ইতিমধ্যে একটি অনুসন্ধান আছে।</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>সব অ্যাকাউন্টের জন্য এগুলোও যোগ করুন</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>বাতিল</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>সংরক্ষণ করুন</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1 সরাবেন?</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>শুধু অনুসন্ধানটি সরানো হয়। এটি যে বার্তাগুলো খুঁজে পায় সেগুলো যেখানে আছে সেখানেই থাকে।</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5327,6 +5607,25 @@ was read on %4.</source>
         <message>
             <source>Schedule send</source>
             <translation>পাঠানো নির্ধারণ করুন</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>নামে %1 দেখাচ্ছে, কিন্তু এই বার্তাটি এসেছে %2 থেকে।</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>এই বার্তাটি সত্যিই %1 থেকে এসেছে কিনা আপনার ইমেইল প্রদানকারী তা নিশ্চিত করতে পারেনি। এটি প্রতারণা হতে পারে, অথবা কোনো মেইলিং লিস্ট বা অন্য ঠিকানা থেকে ফরওয়ার্ড হয়ে থাকতে পারে।</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>উত্তর %1-এ যাবে।</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>আপনি %1 থেকে প্রায়ই ইমেইল পান না।</translation>
         </message>
     </context>
     <context>
@@ -5989,7 +6288,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>আর্কাইভ</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -6082,6 +6381,14 @@ was read on %4.</source>
         <message>
             <source>server port password imap smtp</source>
             <translation>সার্ভার পোর্ট পাসওয়ার্ড imap smtp</translation>
+        </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>অটোকারেক্ট স্বয়ংক্রিয় সংশোধন বানান ভুল বড় হাতের অক্ষর</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>মিউট আনমিউট নিঃশব্দ কথোপকথন উপেক্ষা</translation>
         </message>
     </context>
     <context>
@@ -6506,6 +6813,14 @@ was read on %4.</source>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>ছবি (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>লেখার সময় ভুল সংশোধন করুন</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>সাধারণ বানান ভুল ও বাদ পড়া বড় হাতের অক্ষর। Ctrl+Z চাপলে আপনি যা লিখেছিলেন তা ফিরে আসে।</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6774,6 +7089,13 @@ was read on %4.</source>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail, iCloud ও অন্যান্য IMAP অ্যাকাউন্ট</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>প্রস্তাবিত ব্যক্তি</translation>
         </message>
     </context>
     <context>

@@ -482,6 +482,14 @@
             <source>Showing the first 200 KB. Open the file to read the rest.</source>
             <translation>Az első 200 KB látható. A többi elolvasásához nyissa meg a fájlt.</translation>
         </message>
+        <message>
+            <source>(No subject)</source>
+            <translation>(Nincs tárgy)</translation>
+        </message>
+        <message>
+            <source>To: %1</source>
+            <translation>Címzett: %1</translation>
+        </message>
     </context>
     <context>
         <name>CalendarEngine</name>
@@ -1527,6 +1535,18 @@
             <source>Open</source>
             <translation>Megnyitás</translation>
         </message>
+        <message>
+            <source>Small</source>
+            <translation>Kicsi</translation>
+        </message>
+        <message>
+            <source>Best fit</source>
+            <translation>Legjobb illesztés</translation>
+        </message>
+        <message>
+            <source>Original size</source>
+            <translation>Eredeti méret</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -2178,6 +2198,33 @@
         </message>
     </context>
     <context>
+        <name>FindBar</name>
+        <message>
+            <source>Find in this message</source>
+            <translation>Keresés ebben az üzenetben</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Nincs találat</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 / %2</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Előző</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Következő</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Bezárás</translation>
+        </message>
+    </context>
+    <context>
         <name>FocusedPivot</name>
         <message>
             <source>Focused</source>
@@ -2266,6 +2313,53 @@
         <message>
             <source>Google didn't finish signing you in. %1</source>
             <translation>A Google nem fejezte be a bejelentkezést. %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>GroupEditor</name>
+        <message>
+            <source>"%1" doesn't look like an email address.</source>
+            <translation>A(z) „%1” nem tűnik e-mail-címnek.</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Csoport szerkesztése</translation>
+        </message>
+        <message>
+            <source>New group</source>
+            <translation>Új csoport</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Név</translation>
+        </message>
+        <message>
+            <source>Group name</source>
+            <translation>Csoport neve</translation>
+        </message>
+        <message>
+            <source>People</source>
+            <translation>Személyek</translation>
+        </message>
+        <message>
+            <source>Type a name or an email address</source>
+            <translation>Írjon be egy nevet vagy e-mail-címet</translation>
+        </message>
+        <message>
+            <source>Save in</source>
+            <translation>Mentés ide</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so this one is saved on this PC.</source>
+            <translation>A(z) %1 nem tud csoportokat tárolni, ezért ez ezen a számítógépen van mentve.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Mégse</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Mentés</translation>
         </message>
     </context>
     <context>
@@ -2455,6 +2549,49 @@
         </message>
     </context>
     <context>
+        <name>LinkConfirm</name>
+        <message>
+            <source>Open this link?</source>
+            <translation>Megnyitja ezt a hivatkozást?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Mégse</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Megnyitás</translation>
+        </message>
+        <message>
+            <source>This link goes somewhere else</source>
+            <translation>Ez a hivatkozás máshová vezet</translation>
+        </message>
+        <message>
+            <source>Be careful with this link</source>
+            <translation>Legyen óvatos ezzel a hivatkozással</translation>
+        </message>
+        <message>
+            <source>It shows %1, but it goes to %2. Scams do this to steal passwords. Some newsletters do it to count clicks.</source>
+            <translation>Ezt mutatja: %1, de ide vezet: %2. A csalók így lopnak jelszavakat. Egyes hírlevelek a kattintások számlálására teszik ezt.</translation>
+        </message>
+        <message>
+            <source>It goes to %1, a number instead of a site's name. Real companies hardly ever do that.</source>
+            <translation>Ide vezet: %1, ami egy szám a webhely neve helyett. Valódi cégek szinte soha nem tesznek ilyet.</translation>
+        </message>
+        <message>
+            <source>The site's name uses letters from another alphabet, or ones that are easy to misread, to look like a different site. It is really %1.</source>
+            <translation>A webhely neve másik ábécé betűit vagy könnyen félreolvasható betűket használ, hogy másik webhelynek tűnjön. Valójában ez: %1.</translation>
+        </message>
+        <message>
+            <source>It goes to %1. The part of the address before the @ is not the site.</source>
+            <translation>Ide vezet: %1. A cím @ előtti része nem a webhely.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Megnyitás mégis</translation>
+        </message>
+    </context>
+    <context>
         <name>MailEngine</name>
         <message>
             <source>Inbox</source>
@@ -2478,7 +2615,7 @@
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Archívum</translation>
         </message>
         <message>
             <source>Outbox</source>
@@ -2968,6 +3105,26 @@
             <source>The new password works for now but couldn't be saved, so Mail will ask for it again.</source>
             <translation>Az új jelszó egyelőre működik, de nem sikerült menteni, ezért a Levelezés újra kérni fogja.</translation>
         </message>
+        <message>
+            <source>Saved searches</source>
+            <translation>Mentett keresések</translation>
+        </message>
+        <message>
+            <source>Conversation muted</source>
+            <translation>Beszélgetés elnémítva</translation>
+        </message>
+        <message>
+            <source>Unread mail</source>
+            <translation>Olvasatlan levelek</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Megjelölt</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Melléklettel</translation>
+        </message>
     </context>
     <context>
         <name>MailSession</name>
@@ -3322,14 +3479,6 @@
             <translation>Van melléklete</translation>
         </message>
         <message>
-            <source>Open this link?</source>
-            <translation>Megnyitja ezt a hivatkozást?</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Megnyitás</translation>
-        </message>
-        <message>
             <source>Folder name</source>
             <translation>Mappa neve</translation>
         </message>
@@ -3573,6 +3722,18 @@ Fiók mozgatása fel vagy le: Alt+Fel, Alt+Le</translation>
             <source>Server settings</source>
             <translation>Kiszolgáló beállításai</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Keresés ebben az üzenetben</translation>
+        </message>
+        <message>
+            <source>Unmute conversation</source>
+            <translation>Beszélgetés némításának feloldása</translation>
+        </message>
+        <message>
+            <source>Mute conversation</source>
+            <translation>Beszélgetés elnémítása</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3790,6 +3951,22 @@ Fiók mozgatása fel vagy le: Alt+Fel, Alt+Le</translation>
                 <numerusform>%n üzenet áthelyezése</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Drafts</source>
+            <translation>Piszkozatok</translation>
+        </message>
+        <message>
+            <source>1 result</source>
+            <translation>1 találat</translation>
+        </message>
+        <message>
+            <source>%1 results</source>
+            <translation>%1 találat</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Keresés mentése</translation>
+        </message>
     </context>
     <context>
         <name>MessageModel</name>
@@ -3894,7 +4071,7 @@ Fiók mozgatása fel vagy le: Alt+Fel, Alt+Le</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Archiválás</translation>
         </message>
         <message>
             <source>Collapse conversation</source>
@@ -3903,6 +4080,10 @@ Fiók mozgatása fel vagy le: Alt+Fel, Alt+Le</translation>
         <message>
             <source>Expand conversation</source>
             <translation>Beszélgetés kibontása</translation>
+        </message>
+        <message>
+            <source>Muted</source>
+            <translation>Némítva</translation>
         </message>
     </context>
     <context>
@@ -3988,6 +4169,10 @@ elolvasva: %4.</translation>
             <source>Saved to %1</source>
             <translation>Mentve ide: %1</translation>
         </message>
+        <message>
+            <source>Find in this message</source>
+            <translation>Keresés ebben az üzenetben</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4048,6 +4233,25 @@ elolvasva: %4.</translation>
         <message>
             <source>%1 more</source>
             <translation>még %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>MutedList</name>
+        <message>
+            <source>Muted conversations</source>
+            <translation>Elnémított beszélgetések</translation>
+        </message>
+        <message>
+            <source>New replies in these go to Archive, read and without a notification, until you reply or unmute them.</source>
+            <translation>Az ezekre érkező új válaszok olvasottként, értesítés nélkül az Archívum mappába kerülnek, amíg nem válaszol, vagy fel nem oldja a némítást.</translation>
+        </message>
+        <message>
+            <source>Nothing is muted. Right-click a message and choose Mute conversation to keep its replies out of your Inbox.</source>
+            <translation>Nincs elnémított beszélgetés. Kattintson a jobb gombbal egy üzenetre, és válassza a Beszélgetés elnémítása lehetőséget, hogy a válaszok ne kerüljenek a Beérkezett üzenetek közé.</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Némítás feloldása</translation>
         </message>
     </context>
     <context>
@@ -4174,6 +4378,14 @@ elolvasva: %4.</translation>
         <message>
             <source>Linked</source>
             <translation>Összekapcsolva</translation>
+        </message>
+        <message>
+            <source>The group wasn't saved. %1</source>
+            <translation>A csoport nem lett mentve. %1</translation>
+        </message>
+        <message>
+            <source>%1 can't keep groups, so "%2" is saved on this PC.</source>
+            <translation>A(z) %1 nem tud csoportokat tárolni, ezért a(z) „%2” ezen a számítógépen van mentve.</translation>
         </message>
     </context>
     <context>
@@ -4459,18 +4671,6 @@ elolvasva: %4.</translation>
             <translation>Mégse</translation>
         </message>
         <message>
-            <source>%1 goes in it straight away.</source>
-            <translation>A(z) %1 azonnal bekerül.</translation>
-        </message>
-        <message>
-            <source>Group name</source>
-            <translation>Csoport neve</translation>
-        </message>
-        <message>
-            <source>Create</source>
-            <translation>Létrehozás</translation>
-        </message>
-        <message>
             <source>Show the contacts, calendar and tasks for %1 here too.</source>
             <translation>A(z) %1 névjegyeinek, naptárának és feladatainak megjelenítése itt is.</translation>
         </message>
@@ -4497,6 +4697,14 @@ elolvasva: %4.</translation>
         <message>
             <source>Link</source>
             <translation>Hivatkozás</translation>
+        </message>
+        <message>
+            <source>Edit group</source>
+            <translation>Csoport szerkesztése</translation>
+        </message>
+        <message>
+            <source>The people in it stay in your contacts.</source>
+            <translation>A tagjai megmaradnak a névjegyek között.</translation>
         </message>
     </context>
     <context>
@@ -4725,7 +4933,7 @@ elolvasva: %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Archiválás</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
@@ -4824,7 +5032,7 @@ elolvasva: %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Archiválás</translation>
         </message>
         <message>
             <source>Junk email</source>
@@ -5049,12 +5257,9 @@ elolvasva: %4.</translation>
             <source>Preview</source>
             <translation>Előnézet</translation>
         </message>
-    </context>
-    <context>
-        <name>RecipientField</name>
         <message>
-            <source>Suggested people</source>
-            <translation>Javasolt személyek</translation>
+            <source>Find in this message</source>
+            <translation>Keresés ebben az üzenetben</translation>
         </message>
     </context>
     <context>
@@ -5311,6 +5516,81 @@ elolvasva: %4.</translation>
         </message>
     </context>
     <context>
+        <name>SavedSearches</name>
+        <message>
+            <source>Unread mail</source>
+            <translation>Olvasatlan levelek</translation>
+        </message>
+        <message>
+            <source>Flagged</source>
+            <translation>Megjelölt</translation>
+        </message>
+        <message>
+            <source>With attachments</source>
+            <translation>Melléklettel</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Átnevezés</translation>
+        </message>
+        <message>
+            <source>Move up</source>
+            <translation>Feljebb</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Lejjebb</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Eltávolítás</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Hozzáadás</translation>
+        </message>
+        <message>
+            <source>Rename search</source>
+            <translation>Keresés átnevezése</translation>
+        </message>
+        <message>
+            <source>Save this search</source>
+            <translation>Keresés mentése</translation>
+        </message>
+        <message>
+            <source>It stays in the folder pane and always shows what fits it now.</source>
+            <translation>A mappaablakban marad, és mindig azt mutatja, ami éppen megfelel neki.</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Név</translation>
+        </message>
+        <message>
+            <source>There's already a search with this name.</source>
+            <translation>Már van ilyen nevű keresés.</translation>
+        </message>
+        <message>
+            <source>Add these too, for all accounts</source>
+            <translation>Ezek hozzáadása is, minden fiókhoz</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Mégse</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Mentés</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Eltávolítja: %1?</translation>
+        </message>
+        <message>
+            <source>Only the search is removed. The messages it finds stay where they are.</source>
+            <translation>Csak a keresés törlődik. A talált üzenetek a helyükön maradnak.</translation>
+        </message>
+    </context>
+    <context>
         <name>SendButton</name>
         <message>
             <source>Send</source>
@@ -5319,6 +5599,25 @@ elolvasva: %4.</translation>
         <message>
             <source>Schedule send</source>
             <translation>Küldés ütemezése</translation>
+        </message>
+    </context>
+    <context>
+        <name>SenderCheck</name>
+        <message>
+            <source>The name shows %1, but this message came from %2.</source>
+            <translation>A név ezt mutatja: %1, de az üzenet innen érkezett: %2.</translation>
+        </message>
+        <message>
+            <source>Your email provider couldn't confirm this message is really from %1. It may be a scam, or it may have been passed on by a mailing list or another address.</source>
+            <translation>Az e-mail-szolgáltatója nem tudta megerősíteni, hogy ez az üzenet valóban innen származik: %1. Lehet, hogy csalás, de az is lehet, hogy egy levelezőlista vagy egy másik cím továbbította.</translation>
+        </message>
+        <message>
+            <source>Replies would go to %1.</source>
+            <translation>A válaszok ide mennének: %1.</translation>
+        </message>
+        <message>
+            <source>You don't often get email from %1.</source>
+            <translation>Nem gyakran kap e-mailt innen: %1.</translation>
         </message>
     </context>
     <context>
@@ -5981,7 +6280,7 @@ elolvasva: %4.</translation>
         </message>
         <message>
             <source>Archive</source>
-            <translation>Archive</translation>
+            <translation>Archiválás</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -6074,6 +6373,14 @@ elolvasva: %4.</translation>
         <message>
             <source>server port password imap smtp</source>
             <translation>kiszolgáló szerver port jelszó imap smtp</translation>
+        </message>
+        <message>
+            <source>autocorrect typos capitals</source>
+            <translation>automatikus javítás elírás gépelési hiba nagybetű</translation>
+        </message>
+        <message>
+            <source>mute unmute muted conversation ignore</source>
+            <translation>némítás feloldás elnémított beszélgetés mellőzés</translation>
         </message>
     </context>
     <context>
@@ -6498,6 +6805,14 @@ elolvasva: %4.</translation>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp)</source>
             <translation>Képek (*.png *.jpg *.jpeg *.gif *.webp)</translation>
         </message>
+        <message>
+            <source>Correct mistakes as you type</source>
+            <translation>Hibák javítása gépelés közben</translation>
+        </message>
+        <message>
+            <source>Common typos and missing capitals. Ctrl+Z puts back what you typed.</source>
+            <translation>Gyakori elírások és hiányzó nagybetűk. A Ctrl+Z visszaállítja, amit beírt.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsTransfer</name>
@@ -6766,6 +7081,13 @@ elolvasva: %4.</translation>
         <message>
             <source>Gmail, iCloud and other IMAP accounts</source>
             <translation>Gmail, iCloud és más IMAP-fiókok</translation>
+        </message>
+    </context>
+    <context>
+        <name>SuggestionList</name>
+        <message>
+            <source>Suggested people</source>
+            <translation>Javasolt személyek</translation>
         </message>
     </context>
     <context>
