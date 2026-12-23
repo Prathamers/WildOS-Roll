@@ -408,6 +408,8 @@ void PeopleEngine::rebuildBooks()
         }
         EBookClient *c = m_clients.value(b.uid);
         b.readOnly = c && e_client_is_readonly(E_CLIENT(c));
+        // Google keeps a list as a contact with many addresses.
+        b.lists = c && !b.readOnly && !b.google && e_client_check_capability(E_CLIENT(c), "contact-lists");
         if (!b.account.isEmpty()) {
             ++perAccount[b.account];
         }
@@ -554,6 +556,7 @@ void PeopleEngine::dropClient(const QString &uid)
         g_object_unref(client);
     }
     m_perBook.remove(uid);
+    m_listsPerBook.remove(uid);
     SenderImages::instance()->setContactPhotos(uid, {});
 }
 
@@ -641,9 +644,10 @@ void PeopleEngine::reload(const QString &uid)
     }
     g_object_ref(client);
     auto result = std::make_shared<QList<Person>>();
+    auto lists = std::make_shared<QList<ContactList>>();
     auto photos = std::make_shared<QHash<QString, QString>>();
     const QString sexp = everyone();
-    run([client, uid, sexp, result, photos]() {
+    run([client, uid, sexp, result, lists, photos]() {
         GSList *contacts = nullptr;
         GError *error = nullptr;
         if (!e_book_client_get_contacts_sync(client, sexp.toUtf8().constData(), &contacts, nullptr, &error)) {
@@ -653,8 +657,14 @@ void PeopleEngine::reload(const QString &uid)
         const QString favourite = favouriteCategory();
         for (GSList *l = contacts; l; l = l->next) {
             auto *contact = E_CONTACT(l->data);
-            // Contact lists are groups in Evolution; here a group is a category.
-            if (e_contact_get(contact, E_CONTACT_IS_LIST)) {
+            if (isList(contact)) {
+                ContactList group;
+                group.bookUid = uid;
+                group.uid = str(static_cast<const gchar *>(e_contact_get_const(contact, E_CONTACT_UID)));
+                group.key = keyOf(uid, group.uid);
+                group.name = displayName(contact);
+                group.members = membersOf(contact);
+                lists->append(group);
                 continue;
             }
             Person p;
@@ -683,11 +693,12 @@ void PeopleEngine::reload(const QString &uid)
         }
         g_slist_free_full(contacts, g_object_unref);
         g_object_unref(client);
-    }, [this, uid, result, photos]() {
+    }, [this, uid, result, lists, photos]() {
         if (!m_clients.value(uid)) {
             return;
         }
         m_perBook.insert(uid, *result);
+        m_listsPerBook.insert(uid, *lists);
         SenderImages::instance()->setContactPhotos(uid, *photos);
         flatten();
     });
@@ -697,6 +708,7 @@ void PeopleEngine::flatten()
 {
     m_contacts.clear();
     m_byKey.clear();
+    m_byAddress.clear();
     for (const QList<Person> &list : std::as_const(m_perBook)) {
         m_contacts << list;
     }
@@ -708,6 +720,13 @@ void PeopleEngine::flatten()
     });
     for (int i = 0; i < m_contacts.size(); ++i) {
         m_byKey.insert(m_contacts[i].key, i);
+        for (const QString &email : std::as_const(m_contacts[i].emails)) {
+            m_byAddress.insert(email.toLower(), i);
+        }
+    }
+    m_lists.clear();
+    for (const QList<ContactList> &lists : std::as_const(m_listsPerBook)) {
+        m_lists << lists;
     }
     ++m_revision;
     Q_EMIT contactsChanged();
@@ -738,6 +757,7 @@ QVariantList PeopleEngine::books() const
             {QStringLiteral("account"), b.account},
             {QStringLiteral("readOnly"), b.readOnly},
             {QStringLiteral("count"), counts.value(b.uid)},
+            {QStringLiteral("lists"), b.lists},
         };
     }
     return out;
@@ -763,8 +783,30 @@ QVariantList PeopleEngine::groups() const
     }
     QVariantList out;
     for (auto it = counts.cbegin(); it != counts.cend(); ++it) {
-        out << QVariantMap{{QStringLiteral("name"), spelling.value(it.key())}, {QStringLiteral("count"), it.value()}};
+        const QString name = spelling.value(it.key());
+        out << QVariantMap{
+            {QStringLiteral("kind"), QStringLiteral("group")},
+            {QStringLiteral("value"), name},
+            {QStringLiteral("name"), name},
+            {QStringLiteral("count"), it.value()},
+            {QStringLiteral("readOnly"), false},
+        };
     }
+    for (const ContactList &l : m_lists) {
+        const EBookClient *c = client(l.bookUid);
+        out << QVariantMap{
+            {QStringLiteral("kind"), QStringLiteral("list")},
+            {QStringLiteral("value"), l.key},
+            {QStringLiteral("name"), l.name},
+            {QStringLiteral("count"), int(list(QStringLiteral("list"), l.key, {}).size())},
+            {QStringLiteral("readOnly"), !c || e_client_is_readonly(E_CLIENT(c)) != FALSE},
+        };
+    }
+    QCollator byName(RegionLocale::collation());
+    byName.setCaseSensitivity(Qt::CaseInsensitive);
+    std::stable_sort(out.begin(), out.end(), [&byName](const QVariant &a, const QVariant &b) {
+        return byName.compare(a.toMap().value(QStringLiteral("name")).toString(), b.toMap().value(QStringLiteral("name")).toString()) < 0;
+    });
     return out;
 }
 
@@ -789,7 +831,33 @@ QVariantList PeopleEngine::list(const QString &kind, const QString &value, const
 {
     const QString needle = text.trimmed();
     QVariantList out;
-    for (const Person &p : m_contacts) {
+    QList<Person> members;
+    if (kind == QLatin1String("list")) {
+        if (const ContactList *group = findList(value)) {
+            QSet<QString> seen;
+            for (const Member &m : group->members) {
+                const QString address = addressOf(*group, m);
+                if (address.isEmpty() || seen.contains(address.toLower())) {
+                    continue;
+                }
+                seen.insert(address.toLower());
+                const Person *known = personOf(*group, m);
+                Person p = known ? *known : Person();
+                if (!known) {
+                    p.name = m.name.isEmpty() ? address : m.name;
+                }
+                p.emails.removeAll(address);
+                p.emails.prepend(address);
+                members << p;
+            }
+            QCollator collator(RegionLocale::collation());
+            collator.setCaseSensitivity(Qt::CaseInsensitive);
+            std::stable_sort(members.begin(), members.end(), [&collator](const Person &a, const Person &b) {
+                return collator.compare(a.name, b.name) < 0;
+            });
+        }
+    }
+    for (const Person &p : kind == QLatin1String("list") ? std::as_const(members) : m_contacts) {
         if (kind == QLatin1String("favourites") && !p.favourite) {
             continue;
         }
@@ -864,6 +932,15 @@ QVariantMap PeopleEngine::contact(const QString &key) const
             groups << g;
         }
     }
+    QStringList lists;
+    for (const ContactList &l : m_lists) {
+        for (const auto &e : emails) {
+            if (inList(l.key, e.toMap().value(QStringLiteral("value")).toString())) {
+                lists << l.name;
+                break;
+            }
+        }
+    }
     QString bookName;
     for (const Book &b : m_books) {
         if (b.uid == bookUid) {
@@ -883,6 +960,7 @@ QVariantMap PeopleEngine::contact(const QString &key) const
         {QStringLiteral("birthday"), birthdayOf(contact)},
         {QStringLiteral("notes"), str(static_cast<const gchar *>(e_contact_get_const(contact, E_CONTACT_NOTE)))},
         {QStringLiteral("groups"), groups},
+        {QStringLiteral("lists"), lists},
         {QStringLiteral("favourite"), categories.contains(favouriteCategory(), Qt::CaseInsensitive)},
         {QStringLiteral("bookUid"), bookUid},
         {QStringLiteral("bookName"), bookName},
@@ -1127,19 +1205,442 @@ void PeopleEngine::removeFromGroup(const QString &key, const QString &group)
     });
 }
 
-void PeopleEngine::addGroup(const QString &name)
+void PeopleEngine::changeCategories(const QString &group, std::function<void(QStringList &)> edit)
 {
-    const QString g = name.trimmed();
-    if (g.isEmpty() || g.compare(favouriteCategory(), Qt::CaseInsensitive) == 0) {
+    QStringList empty = QSettings().value(QStringLiteral("people/emptyGroups")).toStringList();
+    if (empty.contains(group, Qt::CaseInsensitive)) {
+        edit(empty);
+        QSettings().setValue(QStringLiteral("people/emptyGroups"), empty);
+        ++m_revision;
+        Q_EMIT contactsChanged();
+    }
+    QHash<QString, QStringList> perBook;
+    for (const Person &p : std::as_const(m_contacts)) {
+        if (p.groups.contains(group, Qt::CaseInsensitive) && client(p.bookUid)) {
+            perBook[p.bookUid] << p.uid;
+        }
+    }
+    for (auto it = perBook.cbegin(); it != perBook.cend(); ++it) {
+        const QString bookUid = it.key();
+        const QStringList uids = it.value();
+        EBookClient *c = client(bookUid);
+        g_object_ref(c);
+        auto error = std::make_shared<QString>();
+        run([c, uids, edit, error]() {
+            for (const QString &uid : uids) {
+                EContact *contact = nullptr;
+                GError *err = nullptr;
+                if (e_book_client_get_contact_sync(c, uid.toUtf8().constData(), &contact, nullptr, &err)) {
+                    QStringList categories = categoriesOf(contact);
+                    edit(categories);
+                    setCategories(contact, categories);
+                    e_book_client_modify_contact_sync(c, contact, E_BOOK_OPERATION_FLAG_NONE, nullptr, &err);
+                    g_object_unref(contact);
+                }
+                if (err) {
+                    *error = str(err->message);
+                    g_clear_error(&err);
+                }
+            }
+            g_object_unref(c);
+        }, [this, bookUid, error]() {
+            if (!error->isEmpty()) {
+                Q_EMIT notice(tr("The group wasn't saved. %1").arg(*error));
+            }
+            scheduleReload(bookUid);
+        });
+    }
+}
+
+void PeopleEngine::renameGroup(const QString &group, const QString &name)
+{
+    const QString to = name.trimmed();
+    if (to.isEmpty() || to == group || to.compare(favouriteCategory(), Qt::CaseInsensitive) == 0) {
         return;
     }
-    QStringList empty = QSettings().value(QStringLiteral("people/emptyGroups")).toStringList();
-    if (!empty.contains(g, Qt::CaseInsensitive)) {
-        empty << g;
-        QSettings().setValue(QStringLiteral("people/emptyGroups"), empty);
+    changeCategories(group, [group, to](QStringList &categories) {
+        categories.removeIf([&](const QString &c) {
+            return c.compare(group, Qt::CaseInsensitive) == 0 || c.compare(to, Qt::CaseInsensitive) == 0;
+        });
+        categories << to;
+    });
+}
+
+void PeopleEngine::removeGroup(const QString &group)
+{
+    changeCategories(group, [group](QStringList &categories) {
+        categories.removeIf([&group](const QString &c) {
+            return c.compare(group, Qt::CaseInsensitive) == 0;
+        });
+    });
+}
+
+namespace
+{
+// Apple's address book servers keep groups this way, others as vCard 4 does.
+const char *const appleKind = "X-ADDRESSBOOKSERVER-KIND";
+const char *const appleMember = "X-ADDRESSBOOKSERVER-MEMBER";
+const char *const kind = "KIND";
+const char *const member = "MEMBER";
+
+bool saysGroup(EContact *contact, const char *name)
+{
+    EVCardAttribute *attr = e_vcard_get_attribute(E_VCARD(contact), name);
+    return attr && takeStr(e_vcard_attribute_get_value(attr)).trimmed().compare(QLatin1String("group"), Qt::CaseInsensitive) == 0;
+}
+
+QString paramOf(EVCardAttribute *attr, const char *name)
+{
+    GList *values = e_vcard_attribute_get_param(attr, name);
+    return values ? str(static_cast<const gchar *>(values->data)).trimmed() : QString();
+}
+
+// "Ann <ann@example.com>" in its two parts.
+void splitAddress(const QString &text, QString *name, QString *address)
+{
+    static const QRegularExpression named(QStringLiteral("^\\s*\"?([^\"<]*?)\"?\\s*<([^>]+)>\\s*$"));
+    const auto m = named.match(text);
+    *name = m.hasMatch() ? m.captured(1).trimmed() : QString();
+    *address = m.hasMatch() ? m.captured(2).trimmed() : text.trimmed();
+}
+
+QString withoutUrn(const QString &uid)
+{
+    return uid.startsWith(QLatin1String("urn:uuid:"), Qt::CaseInsensitive) ? uid.mid(9) : uid;
+}
+}
+
+bool PeopleEngine::isList(EContact *contact)
+{
+    return e_contact_get(contact, E_CONTACT_IS_LIST) || saysGroup(contact, appleKind) || saysGroup(contact, kind);
+}
+
+QList<PeopleEngine::Member> PeopleEngine::membersOf(EContact *contact)
+{
+    QList<Member> out;
+    for (GList *l = e_vcard_get_attributes(E_VCARD(contact)); l; l = l->next) {
+        auto *attr = static_cast<EVCardAttribute *>(l->data);
+        const QString name = str(e_vcard_attribute_get_name(attr)).toUpper();
+        Member m;
+        if (name == QLatin1String(EVC_EMAIL)) {
+            splitAddress(takeStr(e_vcard_attribute_get_value(attr)), &m.name, &m.address);
+            if (const QString address = paramOf(attr, EVC_X_DEST_EMAIL); !address.isEmpty()) {
+                m.address = address;
+            }
+            if (const QString named = paramOf(attr, EVC_X_DEST_NAME); !named.isEmpty()) {
+                m.name = named;
+            }
+            m.uid = paramOf(attr, EVC_X_DEST_CONTACT_UID);
+            m.source = paramOf(attr, EVC_X_DEST_SOURCE_UID);
+            // A list inside this one has no address of its own.
+            if (!m.address.contains(QLatin1Char('@'))) {
+                continue;
+            }
+        } else if (name == QLatin1String(appleMember) || name == QLatin1String(member)) {
+            const QString value = takeStr(e_vcard_attribute_get_value(attr)).trimmed();
+            if (value.startsWith(QLatin1String("mailto:"), Qt::CaseInsensitive)) {
+                m.address = QUrl::fromPercentEncoding(value.mid(7).toUtf8());
+            } else {
+                m.uid = withoutUrn(value);
+            }
+        } else {
+            continue;
+        }
+        out << m;
     }
-    ++m_revision;
-    Q_EMIT contactsChanged();
+    return out;
+}
+
+void PeopleEngine::editMembers(EContact *contact, const QString &bookUid, const QList<Member> &drop, const QList<Member> &add)
+{
+    EVCard *card = E_VCARD(contact);
+    // One at a time from the start again: taking one off changes the list.
+    const auto dropOne = [card, &drop]() {
+        for (GList *l = e_vcard_get_attributes(card); l; l = l->next) {
+            auto *attr = static_cast<EVCardAttribute *>(l->data);
+            const QString name = str(e_vcard_attribute_get_name(attr)).toUpper();
+            const bool email = name == QLatin1String(EVC_EMAIL);
+            if (!email && name != QLatin1String(appleMember) && name != QLatin1String(member)) {
+                continue;
+            }
+            const QString value = takeStr(e_vcard_attribute_get_value(attr)).trimmed();
+            QString who, address;
+            splitAddress(value, &who, &address);
+            if (const QString given = paramOf(attr, EVC_X_DEST_EMAIL); !given.isEmpty()) {
+                address = given;
+            }
+            for (const Member &m : drop) {
+                const bool same = email ? !m.address.isEmpty() && address.compare(m.address, Qt::CaseInsensitive) == 0
+                    : m.address.isEmpty() ? withoutUrn(value) == m.uid
+                                          : value.startsWith(QLatin1String("mailto:"), Qt::CaseInsensitive)
+                            && QUrl::fromPercentEncoding(value.mid(7).toUtf8()).compare(m.address, Qt::CaseInsensitive) == 0;
+                if (same) {
+                    e_vcard_remove_attribute(card, attr);
+                    return true;
+                }
+            }
+        }
+        return false;
+    };
+    while (dropOne()) { }
+
+    const char *names = saysGroup(contact, appleKind) ? appleMember : saysGroup(contact, kind) ? member : nullptr;
+    for (const Member &m : add) {
+        if (names && m.source == bookUid) {
+            EVCardAttribute *attr = e_vcard_attribute_new(nullptr, names);
+            e_vcard_append_attribute_with_value(card, attr, QStringLiteral("urn:uuid:%1").arg(m.uid).toUtf8().constData());
+            continue;
+        }
+        EVCardAttribute *attr = e_vcard_attribute_new(nullptr, EVC_EMAIL);
+        const auto say = [attr](const char *param, const QString &value) {
+            if (!value.isEmpty()) {
+                e_vcard_attribute_add_param_with_value(attr, e_vcard_attribute_param_new(param), value.toUtf8().constData());
+            }
+        };
+        say(EVC_X_DEST_CONTACT_UID, m.uid);
+        say(EVC_X_DEST_SOURCE_UID, m.source);
+        say(EVC_X_DEST_NAME, m.name);
+        say(EVC_X_DEST_EMAIL, m.address);
+        say(EVC_X_DEST_HTML_MAIL, QStringLiteral("TRUE"));
+        e_vcard_append_attribute_with_value(card, attr, (m.name.isEmpty() ? m.address : QStringLiteral("%1 <%2>").arg(m.name, m.address)).toUtf8().constData());
+    }
+}
+
+const PeopleEngine::ContactList *PeopleEngine::findList(const QString &key) const
+{
+    for (const ContactList &l : m_lists) {
+        if (l.key == key) {
+            return &l;
+        }
+    }
+    return nullptr;
+}
+
+const PeopleEngine::Person *PeopleEngine::personAt(const QString &address, const QString &bookUid) const
+{
+    const QList<int> found = m_byAddress.values(address.toLower());
+    for (const int i : found) {
+        if (m_contacts[i].bookUid == bookUid) {
+            return &m_contacts[i];
+        }
+    }
+    return found.isEmpty() ? nullptr : &m_contacts[found.last()];
+}
+
+const PeopleEngine::Person *PeopleEngine::personOf(const ContactList &list, const Member &m) const
+{
+    const Person *p = nullptr;
+    if (!m.uid.isEmpty()) {
+        const QString book = m.source.isEmpty() ? list.bookUid : m.source;
+        p = find(keyOf(book, m.uid));
+        if (!p) {
+            p = find(keyOf(book, QStringLiteral("urn:uuid:") + m.uid));
+        }
+    }
+    return p || m.address.isEmpty() ? p : personAt(m.address, list.bookUid);
+}
+
+// The address in the list, unless the contact it came from has changed theirs.
+QString PeopleEngine::addressOf(const ContactList &list, const Member &m) const
+{
+    const Person *p = personOf(list, m);
+    return !p || p->emails.isEmpty() || p->emails.contains(m.address, Qt::CaseInsensitive) ? m.address : p->emails.first();
+}
+
+QStringList PeopleEngine::recipients(const QString &kind, const QString &value) const
+{
+    QStringList out;
+    for (const QVariant &row : list(kind, value, {})) {
+        const QVariantMap person = row.toMap();
+        if (!person.value(QStringLiteral("hasEmail")).toBool()) {
+            continue;
+        }
+        const QString address = person.value(QStringLiteral("detail")).toString();
+        // A comma in a name would split it in two at the next read.
+        static const QRegularExpression marks(QStringLiteral("[,;\"<>]"));
+        const QString name = person.value(QStringLiteral("name")).toString().replace(marks, QStringLiteral(" ")).simplified();
+        out << (name.isEmpty() || name == address ? address : QStringLiteral("%1 <%2>").arg(name, address));
+    }
+    return out;
+}
+
+bool PeopleEngine::inList(const QString &key, const QString &address) const
+{
+    const ContactList *l = findList(key);
+    return l && std::any_of(l->members.cbegin(), l->members.cend(), [&](const Member &m) {
+        return addressOf(*l, m).compare(address, Qt::CaseInsensitive) == 0;
+    });
+}
+
+QString PeopleEngine::listBook(const QString &bookUid) const
+{
+    for (const Book &b : m_books) {
+        if (b.uid == bookUid && b.lists) {
+            return b.uid;
+        }
+    }
+    return QStringLiteral("system-address-book");
+}
+
+void PeopleEngine::saveList(const QVariantMap &data)
+{
+    const QString key = data.value(QStringLiteral("key")).toString();
+    const ContactList *now = findList(key);
+    const QString name = data.value(QStringLiteral("name")).toString().simplified();
+    if (name.isEmpty() || (!key.isEmpty() && !now)) {
+        return;
+    }
+    const QString local = QStringLiteral("system-address-book");
+    const QString asked = data.value(QStringLiteral("bookUid")).toString();
+    const QString wantedBook = now ? now->bookUid : asked.isEmpty() ? defaultBook() : asked;
+    const QString target = now ? now->bookUid : listBook(wantedBook);
+
+    QList<Member> drop, add;
+    QStringList wanted;
+    for (const QString &text : data.value(QStringLiteral("members")).toStringList()) {
+        Member m;
+        splitAddress(text, &m.name, &m.address);
+        if (!m.address.contains(QLatin1Char('@')) || wanted.contains(m.address, Qt::CaseInsensitive)) {
+            continue;
+        }
+        wanted << m.address;
+        if (now && inList(key, m.address)) {
+            continue;
+        }
+        if (const Person *p = personAt(m.address, target)) {
+            m.name = p->name;
+            m.uid = p->uid;
+            m.source = p->bookUid;
+        }
+        add << m;
+    }
+    if (now) {
+        for (const Member &m : now->members) {
+            const QString address = addressOf(*now, m);
+            if (!address.isEmpty() && !wanted.contains(address, Qt::CaseInsensitive)) {
+                drop << m;
+            }
+        }
+    }
+
+    EBookClient *c = client(target);
+    if (!c) {
+        Q_EMIT notice(tr("That address book isn't open yet. Try again in a moment."));
+        return;
+    }
+    // Where a list goes that its account turns down after all.
+    EBookClient *spare = target != local && !now ? client(local) : nullptr;
+    g_object_ref(c);
+    if (spare) {
+        g_object_ref(spare);
+    }
+    const QString uid = now ? now->uid : QString();
+    auto savedUid = std::make_shared<QString>(uid);
+    auto savedIn = std::make_shared<QString>(target);
+    auto error = std::make_shared<QString>();
+    run([c, spare, uid, name, drop, add, target, local, savedUid, savedIn, error]() {
+        const auto fill = [&](EContact *contact, const QString &bookUid) {
+            e_contact_set(contact, E_CONTACT_FULL_NAME, name.toUtf8().constData());
+            e_contact_set(contact, E_CONTACT_FILE_AS, name.toUtf8().constData());
+            editMembers(contact, bookUid, drop, add);
+        };
+        const auto create = [&](EBookClient *book, const QString &bookUid, GError **err) {
+            EContact *contact = e_contact_new();
+            e_contact_set(contact, E_CONTACT_IS_LIST, GINT_TO_POINTER(TRUE));
+            fill(contact, bookUid);
+            gchar *added = nullptr;
+            const bool ok = e_book_client_add_contact_sync(book, contact, E_BOOK_OPERATION_FLAG_NONE, &added, nullptr, err);
+            g_object_unref(contact);
+            if (!ok) {
+                return false;
+            }
+            *savedUid = takeStr(added);
+            *savedIn = bookUid;
+            // Some servers take the card and drop what makes it a list.
+            EContact *kept = nullptr;
+            if (book == spare || !spare || !e_book_client_get_contact_sync(book, savedUid->toUtf8().constData(), &kept, nullptr, nullptr)) {
+                return true;
+            }
+            const bool whole = isList(kept) && membersOf(kept).size() == add.size();
+            g_object_unref(kept);
+            if (!whole) {
+                e_book_client_remove_contact_by_uid_sync(book, savedUid->toUtf8().constData(), E_BOOK_OPERATION_FLAG_NONE, nullptr, nullptr);
+            }
+            return whole;
+        };
+        GError *err = nullptr;
+        bool ok = false;
+        if (uid.isEmpty()) {
+            ok = create(c, target, &err);
+            if (!ok && spare) {
+                g_clear_error(&err);
+                ok = create(spare, local, &err);
+            }
+        } else {
+            EContact *contact = nullptr;
+            if (e_book_client_get_contact_sync(c, uid.toUtf8().constData(), &contact, nullptr, &err)) {
+                fill(contact, target);
+                ok = e_book_client_modify_contact_sync(c, contact, E_BOOK_OPERATION_FLAG_NONE, nullptr, &err);
+                g_object_unref(contact);
+            }
+        }
+        if (!ok) {
+            *error = str(err ? err->message : "");
+            savedUid->clear();
+        }
+        g_clear_error(&err);
+        g_object_unref(c);
+        if (spare) {
+            g_object_unref(spare);
+        }
+    }, [this, name, wantedBook, savedUid, savedIn, error]() {
+        if (savedUid->isEmpty()) {
+            Q_EMIT notice(tr("The group wasn't saved. %1").arg(*error));
+            return;
+        }
+        scheduleReload(*savedIn);
+        if (*savedIn != wantedBook) {
+            QString account;
+            for (const Book &b : std::as_const(m_books)) {
+                if (b.uid == wantedBook) {
+                    account = b.name;
+                }
+            }
+            Q_EMIT notice(tr("%1 can't keep groups, so \"%2\" is saved on this PC.").arg(account, name));
+        }
+        Q_EMIT listSaved(keyOf(*savedIn, *savedUid));
+    });
+}
+
+void PeopleEngine::removeList(const QString &key)
+{
+    if (const ContactList *l = findList(key)) {
+        auto &lists = m_listsPerBook[l->bookUid];
+        lists.removeIf([&key](const ContactList &other) {
+            return other.key == key;
+        });
+        removeContacts({key});
+    }
+}
+
+void PeopleEngine::setInList(const QString &key, const QString &member, bool in)
+{
+    const ContactList *l = findList(key);
+    if (!l) {
+        return;
+    }
+    QStringList members = recipients(QStringLiteral("list"), key);
+    QString name, address;
+    splitAddress(member, &name, &address);
+    members.removeIf([&address](const QString &other) {
+        QString who, theirs;
+        splitAddress(other, &who, &theirs);
+        return theirs.compare(address, Qt::CaseInsensitive) == 0;
+    });
+    if (in) {
+        members << member;
+    }
+    saveList({{QStringLiteral("key"), key}, {QStringLiteral("name"), l->name}, {QStringLiteral("members"), members}});
 }
 
 QString PeopleEngine::vcard(const QString &key) const

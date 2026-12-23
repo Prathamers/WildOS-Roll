@@ -180,6 +180,18 @@ http.server.HTTPServer(('127.0.0.1', 8088), H).serve_forever()" &
         for f in /tmp/mails/in-*; do doveadm -c "$WORK/dovecot.conf" save -u me@good.test <"$f"; done
         run find
         ;;
+    groups)
+        # A second address book, looking like Google's, which can't keep lists.
+        # The address book service was started with root's own home.
+        mkdir -p /root/.config/evolution/sources
+        printf '[Data Source]\nDisplayName=Shared book\nEnabled=true\nParent=\n\n[Address Book]\nBackendName=local\n\n[Authentication]\nHost=www.googleapis.com\n' >/root/.config/evolution/sources/shared.source
+        run groups
+        cp "$WORK"/kept/* /out/ 2>/dev/null
+        check "a message to the group reaches everyone in it" "ann@good.test bob@typed.test cat@good.test" "$(python3 -c "
+import email, email.policy
+m = email.message_from_bytes(open('$WORK/kept/sent-465.eml', 'rb').read(), policy=email.policy.default)
+print(*sorted(a.addr_spec for a in m['To'].addresses))")"
+        ;;
     esac
 done
 exit $failed

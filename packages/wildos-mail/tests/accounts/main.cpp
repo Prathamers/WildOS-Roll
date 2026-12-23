@@ -1,6 +1,7 @@
 #include <QApplication>
 #include <QClipboard>
 #include <QDesktopServices>
+#include <QFile>
 #include <QImage>
 #include <QQmlContext>
 #include <QQmlEngine>
@@ -55,6 +56,19 @@ private:
     QStringList m_opened;
 };
 
+class FileTest : public QObject
+{
+    Q_OBJECT
+
+public:
+    using QObject::QObject;
+    Q_INVOKABLE bool write(const QString &path, const QString &words)
+    {
+        QFile file(path);
+        return file.open(QIODevice::WriteOnly) && file.write(words.toUtf8()) >= 0;
+    }
+};
+
 class Setup : public QObject
 {
     Q_OBJECT
@@ -64,6 +78,7 @@ public Q_SLOTS:
     {
         engine->rootContext()->setContextProperty(QStringLiteral("ClipboardTest"), new ClipboardTest(engine));
         engine->rootContext()->setContextProperty(QStringLiteral("BrowserTest"), new BrowserTest(engine));
+        engine->rootContext()->setContextProperty(QStringLiteral("FileTest"), new FileTest(engine));
     }
 };
 

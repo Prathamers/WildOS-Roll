@@ -6021,15 +6021,7 @@ QVariantList MailEngine::suggestRecipients(const QString &text, int limit)
             if (out.size() >= limit || !name.contains(needle, Qt::CaseInsensitive)) {
                 continue;
             }
-            QStringList members;
-            for (const QVariant &m : people->list(QStringLiteral("group"), name, {})) {
-                const QVariantMap person = m.toMap();
-                if (person.value(QStringLiteral("hasEmail")).toBool()) {
-                    const QString address = person.value(QStringLiteral("detail")).toString();
-                    const QString who = person.value(QStringLiteral("name")).toString();
-                    members << (who.isEmpty() || who == address ? address : QStringLiteral("%1 <%2>").arg(who, address));
-                }
-            }
+            const QStringList members = people->recipients(group.value(QStringLiteral("kind")).toString(), group.value(QStringLiteral("value")).toString());
             if (members.isEmpty()) {
                 continue;
             }

@@ -29,7 +29,8 @@ class QJSEngine;
 //
 // vCard has no field for a favourite, so a favourite carries the category
 // "Favourites" (favouriteCategory), which CardDAV servers keep with the
-// card. Groups are categories too, as Evolution and Thunderbird make them.
+// card. A group is a contact list, a card of its own that names its members,
+// as Evolution makes them; categories on contacts show as groups too.
 class PeopleEngine : public QObject
 {
     Q_OBJECT
@@ -44,9 +45,12 @@ class PeopleEngine : public QObject
     // Sync has something to check; this PC's own book has nothing.
     Q_PROPERTY(bool canSync READ canSync NOTIFY contactsChanged)
     Q_PROPERTY(QString problem READ problem NOTIFY readyChanged)
-    // [{uid, name, account, readOnly, count}]: one per address book.
+    // [{uid, name, account, readOnly, count, lists}]: one per address book;
+    // lists is whether it can keep a contact list.
     Q_PROPERTY(QVariantList books READ books NOTIFY contactsChanged)
-    // [{name, count}]: every category but the favourites one, A to Z.
+    // Contact lists and every category but the favourites one, A to Z:
+    // [{kind, value, name, count, readOnly}]. kind and value are what list()
+    // takes, "list" and the list's key or "group" and the category.
     Q_PROPERTY(QVariantList groups READ groups NOTIFY contactsChanged)
     Q_PROPERTY(int total READ total NOTIFY contactsChanged)
     Q_PROPERTY(int favourites READ favourites NOTIFY contactsChanged)
@@ -83,16 +87,16 @@ public:
     }
     QString defaultBook() const;
 
-    // The middle list: kind is all, favourites, group or book, value the
-    // group's name or the book's uid; text narrows it to names, addresses
-    // and numbers containing it. A to Z, each row with its letter:
-    // [{key, name, initials, colour, detail, favourite, letter, hasEmail,
-    // hasPhone}].
+    // The middle list: kind is all, favourites, group, list or book, value
+    // the category, the list's key or the book's uid; text narrows it to
+    // names, addresses and numbers containing it. A to Z, each row with its
+    // letter: [{key, name, initials, colour, detail, favourite, letter,
+    // hasEmail, hasPhone}]. Somebody in a list who isn't in People has no key.
     Q_INVOKABLE QVariantList list(const QString &kind, const QString &value, const QString &text) const;
     // One contact in full: name, given, family, emails [{type, value}],
     // phones [{type, value}], birthday ("yyyy-MM-dd", "--MM-dd" without a
     // year, or empty), notes, groups,
-    // favourite, bookUid, bookName, readOnly, company.
+    // lists [name], favourite, bookUid, bookName, readOnly, company.
     Q_INVOKABLE QVariantMap contact(const QString &key) const;
     // Creates or changes a contact; data as contact() gives it, key empty
     // for a new one. Answered with saved(key).
@@ -109,8 +113,22 @@ public:
     Q_INVOKABLE void setFavourite(const QString &key, bool favourite);
     Q_INVOKABLE void addToGroup(const QString &key, const QString &group);
     Q_INVOKABLE void removeFromGroup(const QString &key, const QString &group);
-    // A group with nobody in it yet is remembered here until someone is.
-    Q_INVOKABLE void addGroup(const QString &name);
+    // Renames a category on everyone who has it, or takes it off them all.
+    Q_INVOKABLE void renameGroup(const QString &group, const QString &name);
+    Q_INVOKABLE void removeGroup(const QString &group);
+
+    // Everyone with an address in a list or category, "Name <address>".
+    Q_INVOKABLE QStringList recipients(const QString &kind, const QString &value) const;
+    // The address book a new list would go in when bookUid is asked for:
+    // that one, or this PC's where it can't keep lists.
+    Q_INVOKABLE QString listBook(const QString &bookUid) const;
+    // Creates or changes a contact list: {key, name, members, bookUid}, key
+    // empty for a new one, members as recipients() gives them. Answered with
+    // listSaved(key).
+    Q_INVOKABLE void saveList(const QVariantMap &data);
+    Q_INVOKABLE void removeList(const QString &key);
+    Q_INVOKABLE void setInList(const QString &key, const QString &member, bool in);
+    Q_INVOKABLE bool inList(const QString &key, const QString &address) const;
 
     // vCard 3.0 files: one card per contact, several to a file.
     Q_INVOKABLE QString vcard(const QString &key) const;
@@ -144,6 +162,7 @@ Q_SIGNALS:
     void syncingChanged();
     void notice(const QString &text);
     void saved(const QString &key);
+    void listSaved(const QString &key);
 
 private:
     explicit PeopleEngine(QObject *parent = nullptr);
@@ -159,6 +178,21 @@ private:
         QStringList groups;
         bool favourite = false;
     };
+    // Somebody in a contact list: their address as the list has it, or only
+    // the contact they are (Apple's groups name nothing else).
+    struct Member {
+        QString name;
+        QString address;
+        QString uid;
+        QString source;
+    };
+    struct ContactList {
+        QString key;
+        QString bookUid;
+        QString uid;
+        QString name;
+        QList<Member> members;
+    };
     struct Book {
         QString uid;
         QString name;
@@ -167,6 +201,7 @@ private:
         bool google = false;
         // Kept somewhere other than this PC (any backend but "local").
         bool remote = false;
+        bool lists = false;
     };
 
     static void onRegistryReady(GObject *, GAsyncResult *result, gpointer self);
@@ -191,6 +226,17 @@ private:
     void change(const QString &key, std::function<void(EContact *)> edit);
     EBookClient *client(const QString &uid) const;
     const Person *find(const QString &key) const;
+    const ContactList *findList(const QString &key) const;
+    static bool isList(EContact *contact);
+    static QList<Member> membersOf(EContact *contact);
+    // Takes members off the card and puts others on it, leaving everything
+    // else about it, groups inside it included, as it was.
+    static void editMembers(EContact *contact, const QString &bookUid, const QList<Member> &drop, const QList<Member> &add);
+    // The contact a member is, if they are in People, and their address now.
+    const Person *personOf(const ContactList &list, const Member &member) const;
+    QString addressOf(const ContactList &list, const Member &member) const;
+    const Person *personAt(const QString &address, const QString &bookUid) const;
+    void changeCategories(const QString &group, std::function<void(QStringList &)> edit);
 
     ESourceRegistry *m_registry = nullptr;
     GCancellable *m_cancel = nullptr;
@@ -199,8 +245,11 @@ private:
     QHash<QString, EBookClientView *> m_views;
     QList<Book> m_books;
     QHash<QString, QList<Person>> m_perBook;
+    QHash<QString, QList<ContactList>> m_listsPerBook;
+    QList<ContactList> m_lists;
     QList<Person> m_contacts;
     QHash<QString, int> m_byKey;
+    QMultiHash<QString, int> m_byAddress;
     QSet<QString> m_pending;
     QTimer m_reloadTimer;
     // Google contacts are pulled on this schedule while People is open.

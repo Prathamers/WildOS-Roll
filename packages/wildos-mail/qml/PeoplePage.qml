@@ -26,7 +26,7 @@ Item {
     signal shareByEmail(url file, string name)
     signal manageAccounts()
 
-    // What the middle list shows: all, favourites, group or book.
+    // What the middle list shows: all, favourites, group, list or book.
     property string kind: "all"
     property string value: ""
     property string filterText: ""
@@ -44,12 +44,14 @@ Item {
         const shown = show === "email" ? all.filter(r => r.hasEmail) : show === "phone" ? all.filter(r => r.hasPhone) : all;
         return sortOrder === "za" ? shown.slice().reverse() : shown;
     }
+    // The group in the middle list, as PeopleEngine.groups has it.
+    readonly property var group: PeopleEngine.groups.find(g => g.kind === kind && g.value === value)
     readonly property string listTitle: {
         if (kind === "favourites") {
             return qsTr("Favourites");
         }
-        if (kind === "group") {
-            return value;
+        if (group) {
+            return group.name;
         }
         if (kind === "book") {
             const b = PeopleEngine.books.find(x => x.uid === value);
@@ -113,6 +115,12 @@ Item {
     function newContact() {
         editor.start({});
     }
+    function emailTheGroup(g) {
+        page.emailGroup(PeopleEngine.recipients(g.kind, g.value));
+    }
+    function editGroup(g) {
+        groupEditor.start(g, PeopleEngine.recipients(g.kind, g.value));
+    }
     function editCurrent() {
         if (current.key && !current.readOnly) {
             editor.start(current);
@@ -122,6 +130,9 @@ Item {
     Connections {
         target: PeopleEngine
         function onContactsChanged() {
+            if ((page.kind === "group" || page.kind === "list") && !page.group && !groupSettles.running) {
+                page.pick("all");
+            }
             if (page.openKey) {
                 const was = page.current;
                 const now = PeopleEngine.contact(page.openKey);
@@ -138,9 +149,18 @@ Item {
                 page.open(key);
             }
         }
+        function onListSaved(key) {
+            // Shown once the book has been read again with it in.
+            groupSettles.restart();
+            page.pick("list", key);
+        }
         function onNotice(text) {
             toast.show(text);
         }
+    }
+    Timer {
+        id: groupSettles
+        interval: 3000
     }
     Connections {
         target: MailEngine
@@ -166,7 +186,7 @@ Item {
     }
     Shortcut {
         sequence: StandardKey.Delete
-        enabled: page.visible && page.current.key !== undefined && !page.current.readOnly
+        enabled: page.visible && page.current.key !== undefined && !page.current.readOnly && !groupEditor.visible
         onActivated: deleteConfirm.open()
     }
 
@@ -447,14 +467,33 @@ Item {
                                     iconName: "group"
                                     text: modelData.name
                                     count: modelData.count
-                                    current: page.kind === "group" && page.value === modelData.name
-                                    onClicked: page.pick("group", modelData.name)
+                                    current: page.kind === modelData.kind && page.value === modelData.value
+                                    onClicked: page.pick(modelData.kind, modelData.value)
+                                    onMenuRequested: keyboard => groupActions.openFor(modelData, keyboard ? this : null)
                                 }
                             }
                             Item {
+                                id: newGroup
                                 visible: groupsHeading.expanded
                                 Layout.fillWidth: true
                                 implicitHeight: 30
+                                activeFocusOnTab: true
+                                Accessible.role: Accessible.Button
+                                Accessible.name: qsTr("New group")
+                                Accessible.onPressAction: groupEditor.start({})
+                                Keys.onReturnPressed: groupEditor.start({})
+                                Keys.onEnterPressed: groupEditor.start({})
+                                Keys.onSpacePressed: groupEditor.start({})
+                                Item {
+                                    anchors.fill: parent
+                                    anchors.leftMargin: 6
+                                    anchors.rightMargin: 6
+                                    visible: newGroup.activeFocus
+                                    UI.FocusRing {
+                                        anchors.margins: 0
+                                        targetRadius: UI.Style.radiusXs - 4
+                                    }
+                                }
                                 UI.Label {
                                     anchors.verticalCenter: parent.verticalCenter
                                     x: 44
@@ -467,7 +506,7 @@ Item {
                                     anchors.fill: parent
                                     hoverEnabled: true
                                     cursorShape: Qt.PointingHandCursor
-                                    onClicked: groupDialog.ask("")
+                                    onClicked: groupEditor.start({})
                                 }
                             }
 
@@ -527,16 +566,6 @@ Item {
                             Item {
                                 Layout.fillWidth: true
                             }
-                            MailButton {
-                                readonly property var addresses: page.rows.filter(r => r.hasEmail).map(r => r.detail)
-                                visible: page.kind === "group"
-                                kind: "primary"
-                                size: "small"
-                                text: qsTr("Email group")
-                                iconName: "sent"
-                                enabled: addresses.length > 0
-                                onClicked: page.emailGroup(addresses)
-                            }
                             CommandButton {
                                 iconOnly: true
                                 iconName: "sort-down"
@@ -551,6 +580,39 @@ Item {
                                 iconColor: page.show === "all" ? UI.Style.iconMuted : UI.Style.iconInk
                                 tip: qsTr("Show")
                                 onClicked: showMenu.popup(filterButton, 0, filterButton.height + 4)
+                            }
+                        }
+                        RowLayout {
+                            visible: page.group !== undefined
+                            Layout.fillWidth: true
+                            Layout.leftMargin: 16
+                            Layout.rightMargin: 10
+                            Layout.bottomMargin: 10
+                            spacing: 6
+                            MailButton {
+                                kind: "primary"
+                                size: "small"
+                                text: qsTr("Email group")
+                                iconName: "sent"
+                                enabled: page.rows.some(r => r.hasEmail)
+                                onClicked: page.emailTheGroup(page.group)
+                            }
+                            CommandButton {
+                                text: qsTr("Edit group")
+                                iconName: "new-mail"
+                                enabled: page.group !== undefined && !page.group.readOnly
+                                onClicked: page.editGroup(page.group)
+                            }
+                            Item {
+                                Layout.fillWidth: true
+                            }
+                            CommandButton {
+                                iconOnly: true
+                                iconName: "trash"
+                                iconColor: UI.Style.iconMuted
+                                tip: qsTr("Delete")
+                                enabled: page.group !== undefined && !page.group.readOnly
+                                onClicked: groupDelete.ask(page.group)
                             }
                         }
                         Rectangle {
@@ -578,7 +640,7 @@ Item {
                                     id: person
                                     required property var modelData
                                     required property int index
-                                    readonly property bool current: page.openKey === modelData.key
+                                    readonly property bool current: modelData.key.length > 0 && page.openKey === modelData.key
                                     readonly property bool firstOfLetter: index === 0 || page.rows[index - 1].letter !== modelData.letter
                                     width: ListView.view.width
                                     height: 50 + (firstOfLetter ? 28 : 0)
@@ -649,7 +711,7 @@ Item {
                                         acceptedButtons: Qt.LeftButton | Qt.RightButton
                                         onClicked: function (event) {
                                             page.open(person.modelData.key);
-                                            if (event.button === Qt.RightButton) {
+                                            if (event.button === Qt.RightButton && person.modelData.key) {
                                                 contactMenu.popup();
                                             }
                                         }
@@ -666,7 +728,7 @@ Item {
                                 wrapMode: Text.WordWrap
                                 text: page.filterText ? qsTr("Nobody here matches \"%1\".").arg(page.filterText)
                                     : page.kind === "favourites" ? qsTr("Star someone to keep them here.")
-                                    : page.kind === "group" ? qsTr("Nobody in this group yet. Choose someone, then Add to group.")
+                                    : page.group ? qsTr("Nobody in this group yet. Choose someone, then Add to group.")
                                     : qsTr("No contacts yet. Add one, import a file, or add an account in Calendar's accounts to bring yours in.")
                                 size: 13
                                 color: UI.Style.inkMuted
@@ -737,7 +799,7 @@ Item {
                                         Layout.fillWidth: true
                                         spacing: 6
                                         Repeater {
-                                            model: page.current.groups || []
+                                            model: (page.current.lists || []).concat(page.current.groups || [])
                                             delegate: Rectangle {
                                                 required property string modelData
                                                 implicitWidth: chipLabel.implicitWidth + 18
@@ -756,7 +818,7 @@ Item {
                                         UI.Label {
                                             height: 22
                                             verticalAlignment: Text.AlignVCenter
-                                            leftPadding: (page.current.groups || []).length > 0 ? 4 : 0
+                                            leftPadding: (page.current.groups || []).length + (page.current.lists || []).length > 0 ? 4 : 0
                                             text: page.current.bookName ? qsTr("Saved in %1").arg(page.current.bookName) : ""
                                             size: 12
                                             color: UI.Style.inkMuted
@@ -1095,15 +1157,39 @@ Item {
     UI.Menu {
         id: groupMenu
         function openFor(item) {
-            const groups = PeopleEngine.groups.map(g => g.name);
-            const mine = page.current.groups || [];
-            entries = groups.map(g => ({
-                text: g,
-                checked: mine.indexOf(g) >= 0,
-                run: () => mine.indexOf(g) >= 0 ? PeopleEngine.removeFromGroup(page.current.key, g) : PeopleEngine.addToGroup(page.current.key, g)
-            })).concat(groups.length > 0 ? [{ separator: true }] : []).concat([
-                { text: qsTr("New group"), icon: "plus", run: () => groupDialog.ask(page.current.key) }
+            const groups = PeopleEngine.groups;
+            const key = page.current.key;
+            const address = page.currentEmail;
+            const person = page.current.name ? page.current.name.replace(/[,;"<>]/g, " ").trim() + " <" + address + ">" : address;
+            entries = groups.map(g => {
+                if (g.kind === "group") {
+                    const labelled = (page.current.groups || []).indexOf(g.name) >= 0;
+                    return { text: g.name, checked: labelled, run: () => labelled ? PeopleEngine.removeFromGroup(key, g.name) : PeopleEngine.addToGroup(key, g.name) };
+                }
+                // A list holds addresses, whichever of theirs it was given.
+                const theirs = (page.current.emails || []).map(e => e.value).filter(a => PeopleEngine.inList(g.value, a));
+                return { text: g.name, checked: theirs.length > 0, enabled: !g.readOnly && address.length > 0,
+                    run: () => theirs.length > 0 ? PeopleEngine.setInList(g.value, theirs[0], false) : PeopleEngine.setInList(g.value, person, true) };
+            }).concat(groups.length > 0 ? [{ separator: true }] : []).concat([
+                { text: qsTr("New group"), icon: "plus", run: () => groupEditor.start({}, address ? [person] : []) }
             ]);
+            if (item) {
+                popup(item, 0, item.height + 4);
+            } else {
+                popup();
+            }
+        }
+    }
+
+    UI.Menu {
+        id: groupActions
+        function openFor(g, item) {
+            entries = [
+                { text: qsTr("Email group"), icon: "send", enabled: g.count > 0, run: () => page.emailTheGroup(g) },
+                { separator: true },
+                { text: qsTr("Edit group"), icon: "pencil", enabled: !g.readOnly, run: () => page.editGroup(g) },
+                { text: qsTr("Delete"), icon: "delete", danger: true, enabled: !g.readOnly, run: () => groupDelete.ask(g) }
+            ];
             if (item) {
                 popup(item, 0, item.height + 4);
             } else {
@@ -1143,7 +1229,7 @@ Item {
         nameFilters: [qsTr("Contact cards (*.vcf)")]
         currentFolder: StandardPaths.writableLocation(StandardPaths.DocumentsLocation)
         selectedFile: currentFolder + "/" + page.listTitle + ".vcf"
-        onAccepted: PeopleEngine.exportTo(page.rows.map(r => r.key), selectedFile)
+        onAccepted: PeopleEngine.exportTo(page.rows.map(r => r.key).filter(k => k.length > 0), selectedFile)
     }
     FileDialog {
         id: saveCardDialog
@@ -1181,43 +1267,46 @@ Item {
     }
 
     UI.Dialog {
-        id: groupDialog
-        property string contactKey
-        function ask(key) {
-            contactKey = key;
-            groupName.text = "";
+        id: groupDelete
+        property var group: ({})
+        function ask(g) {
+            group = g;
             open();
-            groupName.forceActiveFocus();
         }
-        title: qsTr("New group")
-        text: contactKey ? qsTr("%1 goes in it straight away.").arg(page.current.name || "") : ""
-        UI.TextField {
-            id: groupName
-            Layout.fillWidth: true
-            placeholderText: qsTr("Group name")
-            onAccepted: groupCreate.clicked()
-        }
+        title: qsTr("Delete %1?").arg(group.name || "")
+        text: qsTr("The people in it stay in your contacts.")
+        iconName: "warning"
         buttons: [
             UI.Button {
                 text: qsTr("Cancel")
-                onClicked: groupDialog.close()
+                onClicked: groupDelete.close()
             },
             UI.Button {
-                id: groupCreate
                 kind: "primary"
-                text: qsTr("Create")
-                enabled: groupName.text.trim().length > 0
+                danger: true
+                text: qsTr("Delete")
                 onClicked: {
-                    const name = groupName.text.trim();
-                    if (groupDialog.contactKey) {
-                        PeopleEngine.addToGroup(groupDialog.contactKey, name);
+                    if (groupDelete.group.kind === "list") {
+                        PeopleEngine.removeList(groupDelete.group.value);
                     } else {
-                        PeopleEngine.addGroup(name);
+                        PeopleEngine.removeGroup(groupDelete.group.value);
                     }
-                    groupDialog.close();
+                    groupDelete.close();
                 }
             }
         ]
+    }
+
+    GroupEditor {
+        id: groupEditor
+        books: PeopleEngine.books.filter(b => !b.readOnly)
+        defaultBook: page.kind === "book" ? page.value : PeopleEngine.defaultBook
+        onRenamed: (was, name) => {
+            if (page.kind === "group" && page.value === was) {
+                groupSettles.restart();
+                page.pick("group", name);
+            }
+        }
     }
 
     // Link contacts: the same person saved twice (on two accounts, or once
