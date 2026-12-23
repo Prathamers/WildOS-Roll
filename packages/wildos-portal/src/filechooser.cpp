@@ -8,6 +8,7 @@
 #include <QDBusMetaType>
 #include <QFile>
 #include <QFileInfo>
+#include <QGuiApplication>
 #include <QQuickWindow>
 
 namespace
@@ -148,11 +149,16 @@ void FileChooserPortal::start(int mode, const QDBusObjectPath &handle, const QSt
     connect(window, &QObject::destroyed, chooser, &QObject::deleteLater);
     QPointer<QQuickWindow> guard(window);
     connect(chooser, &Chooser::finished, this, [call, guard](uint response, const QVariantMap &results) {
-        QDBusConnection::sessionBus().send(call.createReply({response, results}));
+        // Off the screen before the app hears back. The app takes back its
+        // window's handle with the answer, and KWin stops dimming a modal
+        // dialog's parent only if the two are still attached when the dialog
+        // closes. Firefox stayed dark after Cancel.
         if (guard) {
             guard->hide();
             guard->deleteLater();
+            QGuiApplication::sync();
         }
+        QDBusConnection::sessionBus().send(call.createReply({response, results}));
     });
 }
 

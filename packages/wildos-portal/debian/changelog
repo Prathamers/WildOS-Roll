@@ -1,3 +1,10 @@
+wildos-portal (0.1.26) trixie; urgency=medium
+
+  * The app behind an Open or Save dialog no longer stays dark after the
+    dialog closes, as Firefox did after Cancel (#449).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 23 Dec 2026 10:45:02 +0000
+
 wildos-portal (0.1.25) trixie; urgency=medium
 
   * "No preview" in the Open and Save windows is translated.
