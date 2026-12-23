@@ -12230,6 +12230,22 @@
             <source>For every Wi-Fi network. Some home routers run out of addresses with this on.</source>
             <translation>För alla Wi-Fi-nätverk. Vissa hemroutrar får slut på adresser när det här är på.</translation>
         </message>
+        <message>
+            <source>Remove</source>
+            <translation>Ta bort</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Ta bort %1</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Ta bort %1?</translation>
+        </message>
+        <message>
+            <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
+            <translation>Om den är på kopplas den från. För att lägga till den igen behöver du filen eller uppgifterna från din VPN-leverantör.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12475,6 +12491,10 @@
         <message>
             <source>The private address choice was not changed</source>
             <translation>Valet av privat adress ändrades inte</translation>
+        </message>
+        <message>
+            <source>The VPN was not removed</source>
+            <translation>VPN-anslutningen togs inte bort</translation>
         </message>
     </context>
     <context>

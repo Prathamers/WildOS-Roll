@@ -12230,6 +12230,22 @@
             <source>For every Wi-Fi network. Some home routers run out of addresses with this on.</source>
             <translation>Para todas las redes Wi-Fi. Algunos routers domésticos se quedan sin direcciones con esto activado.</translation>
         </message>
+        <message>
+            <source>Remove</source>
+            <translation>Quitar</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Quitar %1</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>¿Quitar %1?</translation>
+        </message>
+        <message>
+            <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
+            <translation>Si está activada, se desconecta. Para volver a añadirla necesitas el archivo o los datos de tu proveedor de VPN.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12475,6 +12491,10 @@
         <message>
             <source>The private address choice was not changed</source>
             <translation>No se cambió la opción de dirección privada</translation>
+        </message>
+        <message>
+            <source>The VPN was not removed</source>
+            <translation>No se quitó la VPN</translation>
         </message>
     </context>
     <context>

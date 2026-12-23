@@ -12222,6 +12222,22 @@
             <source>For every Wi-Fi network. Some home routers run out of addresses with this on.</source>
             <translation>Untuk setiap rangkaian Wi-Fi. Sesetengah penghala rumah kehabisan alamat apabila ini dihidupkan.</translation>
         </message>
+        <message>
+            <source>Remove</source>
+            <translation>Alih keluar</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Alih keluar %1</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Alih keluar %1?</translation>
+        </message>
+        <message>
+            <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
+            <translation>Jika ia dihidupkan, sambungannya diputuskan. Untuk menambahnya semula, anda memerlukan fail atau butiran daripada penyedia VPN anda.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12467,6 +12483,10 @@
         <message>
             <source>The private address choice was not changed</source>
             <translation>Pilihan alamat peribadi tidak diubah</translation>
+        </message>
+        <message>
+            <source>The VPN was not removed</source>
+            <translation>VPN tidak dialih keluar</translation>
         </message>
     </context>
     <context>

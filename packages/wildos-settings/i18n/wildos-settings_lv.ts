@@ -12238,6 +12238,22 @@
             <source>For every Wi-Fi network. Some home routers run out of addresses with this on.</source>
             <translation>Visiem Wi-Fi tīkliem. Dažiem mājas maršrutētājiem, kad tas ir ieslēgts, beidzas adreses.</translation>
         </message>
+        <message>
+            <source>Remove</source>
+            <translation>Noņemt</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Noņemt %1</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Vai noņemt %1?</translation>
+        </message>
+        <message>
+            <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
+            <translation>Ja tas ir ieslēgts, savienojums tiek pārtraukts. Lai to pievienotu vēlreiz, vajadzīgs fails vai informācija no jūsu VPN pakalpojumu sniedzēja.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12483,6 +12499,10 @@
         <message>
             <source>The private address choice was not changed</source>
             <translation>Privātās adreses izvēle netika mainīta</translation>
+        </message>
+        <message>
+            <source>The VPN was not removed</source>
+            <translation>VPN netika noņemts</translation>
         </message>
     </context>
     <context>

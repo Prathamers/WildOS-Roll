@@ -12238,6 +12238,22 @@
             <source>For every Wi-Fi network. Some home routers run out of addresses with this on.</source>
             <translation>Pro všechny sítě Wi-Fi. Některým domácím routerům s tímto zapnutým dojdou adresy.</translation>
         </message>
+        <message>
+            <source>Remove</source>
+            <translation>Odebrat</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Odebrat %1</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Odebrat %1?</translation>
+        </message>
+        <message>
+            <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
+            <translation>Pokud je zapnutá, odpojí se. K opětovnému přidání potřebujete soubor nebo údaje od poskytovatele VPN.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12483,6 +12499,10 @@
         <message>
             <source>The private address choice was not changed</source>
             <translation>Volba soukromé adresy nebyla změněna</translation>
+        </message>
+        <message>
+            <source>The VPN was not removed</source>
+            <translation>VPN nebyla odebrána</translation>
         </message>
     </context>
     <context>

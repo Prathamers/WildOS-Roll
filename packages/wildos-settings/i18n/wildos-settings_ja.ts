@@ -12222,6 +12222,22 @@
             <source>For every Wi-Fi network. Some home routers run out of addresses with this on.</source>
             <translation>すべての Wi-Fi ネットワークが対象です。オンにすると、家庭用ルーターによってはアドレスが足りなくなります。</translation>
         </message>
+        <message>
+            <source>Remove</source>
+            <translation>削除</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 を削除</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1 を削除しますか?</translation>
+        </message>
+        <message>
+            <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
+            <translation>オンの場合は切断されます。もう一度追加するには、VPN プロバイダーのファイルまたは詳細が必要です。</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12467,6 +12483,10 @@
         <message>
             <source>The private address choice was not changed</source>
             <translation>プライベート アドレスの設定は変更されませんでした</translation>
+        </message>
+        <message>
+            <source>The VPN was not removed</source>
+            <translation>VPN は削除されませんでした</translation>
         </message>
     </context>
     <context>

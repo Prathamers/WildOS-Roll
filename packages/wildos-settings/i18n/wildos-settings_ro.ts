@@ -12238,6 +12238,22 @@
             <source>For every Wi-Fi network. Some home routers run out of addresses with this on.</source>
             <translation>Pentru toate rețelele Wi-Fi. Unele routere de acasă rămân fără adrese când aceasta este activată.</translation>
         </message>
+        <message>
+            <source>Remove</source>
+            <translation>Eliminare</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Eliminare %1</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Eliminați %1?</translation>
+        </message>
+        <message>
+            <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
+            <translation>Dacă este activat, se deconectează. Pentru a-l adăuga din nou aveți nevoie de fișierul sau detaliile de la furnizorul de VPN.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12483,6 +12499,10 @@
         <message>
             <source>The private address choice was not changed</source>
             <translation>Alegerea adresei private nu a fost modificată</translation>
+        </message>
+        <message>
+            <source>The VPN was not removed</source>
+            <translation>VPN-ul nu a fost eliminat</translation>
         </message>
     </context>
     <context>

@@ -12238,6 +12238,22 @@
             <source>For every Wi-Fi network. Some home routers run out of addresses with this on.</source>
             <translation>За сваку Wi-Fi мрежу. Неким кућним рутерима понестане адреса када је ово укључено.</translation>
         </message>
+        <message>
+            <source>Remove</source>
+            <translation>Уклони</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Уклони %1</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Уклонити %1?</translation>
+        </message>
+        <message>
+            <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
+            <translation>Ако је укључен, веза се прекида. Да бисте га поново додали, потребна вам је датотека или детаљи од VPN провајдера.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12483,6 +12499,10 @@
         <message>
             <source>The private address choice was not changed</source>
             <translation>Избор приватне адресе није промењен</translation>
+        </message>
+        <message>
+            <source>The VPN was not removed</source>
+            <translation>VPN није уклоњен</translation>
         </message>
     </context>
     <context>

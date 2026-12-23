@@ -12230,6 +12230,22 @@
             <source>For every Wi-Fi network. Some home routers run out of addresses with this on.</source>
             <translation>Για κάθε δίκτυο Wi-Fi. Σε ορισμένους οικιακούς δρομολογητές τελειώνουν οι διευθύνσεις όταν είναι ενεργό.</translation>
         </message>
+        <message>
+            <source>Remove</source>
+            <translation>Κατάργηση</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Αφαίρεση του %1</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Να καταργηθεί το %1;</translation>
+        </message>
+        <message>
+            <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
+            <translation>Αν είναι ενεργό, αποσυνδέεται. Για να το προσθέσετε ξανά, χρειάζεστε το αρχείο ή τις λεπτομέρειες από τον πάροχο VPN.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12475,6 +12491,10 @@
         <message>
             <source>The private address choice was not changed</source>
             <translation>Η επιλογή ιδιωτικής διεύθυνσης δεν άλλαξε</translation>
+        </message>
+        <message>
+            <source>The VPN was not removed</source>
+            <translation>Το VPN δεν καταργήθηκε</translation>
         </message>
     </context>
     <context>

@@ -12222,6 +12222,22 @@
             <source>For every Wi-Fi network. Some home routers run out of addresses with this on.</source>
             <translation>適用於所有 Wi-Fi 網路。開啟後，部分家用路由器會出現位址不夠用的情況。</translation>
         </message>
+        <message>
+            <source>Remove</source>
+            <translation>移除</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>移除 %1</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>要移除 %1 嗎？</translation>
+        </message>
+        <message>
+            <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
+            <translation>如果已開啟，將會中斷連線。若要重新新增，您需要 VPN 提供者給您的檔案或詳細資料。</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12467,6 +12483,10 @@
         <message>
             <source>The private address choice was not changed</source>
             <translation>私人位址設定未變更</translation>
+        </message>
+        <message>
+            <source>The VPN was not removed</source>
+            <translation>未移除 VPN</translation>
         </message>
     </context>
     <context>

@@ -12222,6 +12222,22 @@
             <source>For every Wi-Fi network. Some home routers run out of addresses with this on.</source>
             <translation>Cho mọi mạng Wi-Fi. Một số bộ định tuyến gia đình bị hết địa chỉ khi bật tùy chọn này.</translation>
         </message>
+        <message>
+            <source>Remove</source>
+            <translation>Xóa</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Xóa %1</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Xóa %1?</translation>
+        </message>
+        <message>
+            <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
+            <translation>Nếu đang bật, VPN sẽ bị ngắt kết nối. Để thêm lại, bạn cần tệp hoặc thông tin từ nhà cung cấp VPN.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12467,6 +12483,10 @@
         <message>
             <source>The private address choice was not changed</source>
             <translation>Lựa chọn địa chỉ riêng tư chưa được thay đổi</translation>
+        </message>
+        <message>
+            <source>The VPN was not removed</source>
+            <translation>VPN chưa được xóa</translation>
         </message>
     </context>
     <context>

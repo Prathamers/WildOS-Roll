@@ -12230,6 +12230,22 @@
             <source>For every Wi-Fi network. Some home routers run out of addresses with this on.</source>
             <translation>ప్రతి Wi-Fi నెట్‌వర్క్‌కు. ఇది ఆన్‌లో ఉన్నప్పుడు కొన్ని ఇంటి రౌటర్లకు చిరునామాలు అయిపోతాయి.</translation>
         </message>
+        <message>
+            <source>Remove</source>
+            <translation>తీసివేయి</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1ని తీసివేయి</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1ను తీసివేయాలా?</translation>
+        </message>
+        <message>
+            <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
+            <translation>ఇది ఆన్‌లో ఉంటే, డిస్‌కనెక్ట్ అవుతుంది. దీన్ని మళ్లీ జోడించడానికి మీ VPN ప్రొవైడర్ ఇచ్చిన ఫైల్ లేదా వివరాలు అవసరం.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12475,6 +12491,10 @@
         <message>
             <source>The private address choice was not changed</source>
             <translation>ప్రైవేట్ చిరునామా ఎంపిక మార్చబడలేదు</translation>
+        </message>
+        <message>
+            <source>The VPN was not removed</source>
+            <translation>VPN తీసివేయబడలేదు</translation>
         </message>
     </context>
     <context>

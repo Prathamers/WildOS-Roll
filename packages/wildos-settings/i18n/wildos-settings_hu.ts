@@ -12222,6 +12222,22 @@
             <source>For every Wi-Fi network. Some home routers run out of addresses with this on.</source>
             <translation>Minden Wi-Fi-hálózatra. Egyes otthoni routereknek elfogynak a címeik, ha ez be van kapcsolva.</translation>
         </message>
+        <message>
+            <source>Remove</source>
+            <translation>Eltávolítás</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 eltávolítása</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Eltávolítja: %1?</translation>
+        </message>
+        <message>
+            <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
+            <translation>Ha be van kapcsolva, bontja a kapcsolatot. Az ismételt hozzáadáshoz a VPN-szolgáltatótól kapott fájlra vagy adatokra van szükség.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12467,6 +12483,10 @@
         <message>
             <source>The private address choice was not changed</source>
             <translation>A privát cím beállítása nem változott</translation>
+        </message>
+        <message>
+            <source>The VPN was not removed</source>
+            <translation>A VPN nem lett eltávolítva</translation>
         </message>
     </context>
     <context>

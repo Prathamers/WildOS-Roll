@@ -12238,6 +12238,22 @@
             <source>For every Wi-Fi network. Some home routers run out of addresses with this on.</source>
             <translation>Для всех сетей Wi-Fi. Некоторым домашним роутерам при этом не хватает адресов.</translation>
         </message>
+        <message>
+            <source>Remove</source>
+            <translation>Удалить</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Удалить «%1»</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Удалить %1?</translation>
+        </message>
+        <message>
+            <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
+            <translation>Если он включён, соединение будет разорвано. Чтобы добавить его снова, понадобится файл или данные от поставщика VPN.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12483,6 +12499,10 @@
         <message>
             <source>The private address choice was not changed</source>
             <translation>Выбор частного адреса не был изменён</translation>
+        </message>
+        <message>
+            <source>The VPN was not removed</source>
+            <translation>VPN не был удалён</translation>
         </message>
     </context>
     <context>

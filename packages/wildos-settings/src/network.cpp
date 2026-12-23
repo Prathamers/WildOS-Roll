@@ -659,6 +659,33 @@ void NetworkSettings::forget(const QString &uuid)
     });
 }
 
+void NetworkSettings::removeVpn(const QString &uuid)
+{
+    if (!m_busy.isEmpty()) {
+        return;
+    }
+    setBusy(QStringLiteral("forget:") + uuid);
+    nmcli({QStringLiteral("connection"), QStringLiteral("delete"), QStringLiteral("uuid"), uuid}, [this, uuid](bool ok, const QString &) {
+        setBusy(QString());
+        if (ok) {
+            // Only once it is gone, so a VPN that could not be removed is
+            // still covered by the kill switch.
+            releaseKillSwitch(uuid);
+        } else {
+            Q_EMIT failed(tr("The VPN was not removed"), tr("NetworkManager did not remove it. Try again."));
+        }
+        scheduleRefresh();
+    });
+}
+
+void NetworkSettings::releaseKillSwitch(const QString &uuid)
+{
+    QDBusMessage release = QDBusMessage::createMethodCall(QStringLiteral("org.wildos.Network"), QStringLiteral("/org/wildos/Network"),
+                                                          QStringLiteral("org.wildos.Network"), QStringLiteral("Release"));
+    release << uuid;
+    QDBusConnection::systemBus().asyncCall(release);
+}
+
 void NetworkSettings::setVpnActive(const QString &uuid, bool on)
 {
     const auto connection = NetworkManager::findConnectionByUuid(uuid);
@@ -681,10 +708,7 @@ void NetworkSettings::setVpnActive(const QString &uuid, bool on)
     }
     // Switched off on purpose, so the kill switch stops holding the
     // internet back for it, whether it was up or had dropped.
-    QDBusMessage release = QDBusMessage::createMethodCall(QStringLiteral("org.wildos.Network"), QStringLiteral("/org/wildos/Network"),
-                                                          QStringLiteral("org.wildos.Network"), QStringLiteral("Release"));
-    release << uuid;
-    QDBusConnection::systemBus().asyncCall(release);
+    releaseKillSwitch(uuid);
     for (const auto &ac : NetworkManager::activeConnections()) {
         if (ac->uuid() == uuid) {
             NetworkManager::deactivateConnection(ac->path());

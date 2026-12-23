@@ -12230,6 +12230,22 @@
             <source>For every Wi-Fi network. Some home routers run out of addresses with this on.</source>
             <translation>প্রতিটি Wi-Fi নেটওয়ার্কের জন্য। এটি চালু থাকলে কিছু বাড়ির রাউটারের ঠিকানা ফুরিয়ে যায়।</translation>
         </message>
+        <message>
+            <source>Remove</source>
+            <translation>সরান</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 সরান</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1 সরাবেন?</translation>
+        </message>
+        <message>
+            <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
+            <translation>চালু থাকলে এটি সংযোগ বিচ্ছিন্ন হবে। আবার যোগ করতে আপনার VPN প্রদানকারীর ফাইল বা বিবরণ লাগবে।</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12475,6 +12491,10 @@
         <message>
             <source>The private address choice was not changed</source>
             <translation>ব্যক্তিগত ঠিকানার পছন্দ বদলানো হয়নি</translation>
+        </message>
+        <message>
+            <source>The VPN was not removed</source>
+            <translation>VPN সরানো হয়নি</translation>
         </message>
     </context>
     <context>

@@ -227,7 +227,6 @@ PageScroll {
                                 title: modelData.name
                                 description: page.vpnDescription(modelData)
                                 descriptionColor: modelData.state === "dropped" ? UI.Style.warning : UI.Style.inkMuted
-                                status: wanted ? qsTr("On") : qsTr("Off")
                                 leading: Rectangle {
                                     width: 34
                                     height: 34
@@ -241,6 +240,27 @@ PageScroll {
                                         strokeWidth: 1.8
                                         color: vpnRow.up ? UI.Style.success : UI.Style.iconInk
                                     }
+                                }
+
+                                UI.LinkButton {
+                                    anchors.verticalCenter: parent.verticalCenter
+                                    text: qsTr("Remove")
+                                    enabled: page.busy.length === 0
+                                    Accessible.name: qsTr("Remove %1").arg(vpnRow.modelData.name)
+                                    onClicked: {
+                                        removeVpnDialog.uuid = vpnRow.modelData.uuid;
+                                        removeVpnDialog.name = vpnRow.modelData.name;
+                                        removeVpnDialog.open();
+                                    }
+                                }
+
+                                // Here rather than in the row's status, which
+                                // would put Remove between On and its switch.
+                                UI.Label {
+                                    anchors.verticalCenter: parent.verticalCenter
+                                    text: vpnRow.wanted ? qsTr("On") : qsTr("Off")
+                                    size: 12
+                                    color: UI.Style.inkMuted
                                 }
 
                                 UI.Toggle {
@@ -733,6 +753,30 @@ PageScroll {
             Accessible.name: qsTr("Forget %1").arg(savedRow.network.name)
             onClicked: NetworkSettings.forget(savedRow.network.uuid)
         }
+    }
+
+    UI.Dialog {
+        id: removeVpnDialog
+
+        property string uuid: ""
+        property string name: ""
+
+        title: qsTr("Remove %1?").arg(name)
+        text: qsTr("If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.")
+        buttons: [
+            UI.Button {
+                text: qsTr("Remove")
+                kind: "primary"
+                onClicked: {
+                    removeVpnDialog.close();
+                    NetworkSettings.removeVpn(removeVpnDialog.uuid);
+                }
+            },
+            UI.Button {
+                text: qsTr("Cancel")
+                onClicked: removeVpnDialog.close()
+            }
+        ]
     }
 
     UI.Dialog {

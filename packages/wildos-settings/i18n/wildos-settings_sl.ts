@@ -12246,6 +12246,22 @@
             <source>For every Wi-Fi network. Some home routers run out of addresses with this on.</source>
             <translation>Za vsa omrežja Wi-Fi. Nekaterim domačim usmerjevalnikom ob vklopu zmanjka naslovov.</translation>
         </message>
+        <message>
+            <source>Remove</source>
+            <translation>Odstrani</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Odstrani %1</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Želite odstraniti %1?</translation>
+        </message>
+        <message>
+            <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
+            <translation>Če je vklopljen, se povezava prekine. Za ponovno dodajanje potrebujete datoteko ali podrobnosti ponudnika VPN.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12491,6 +12507,10 @@
         <message>
             <source>The private address choice was not changed</source>
             <translation>Izbira zasebnega naslova ni bila spremenjena</translation>
+        </message>
+        <message>
+            <source>The VPN was not removed</source>
+            <translation>VPN ni bil odstranjen</translation>
         </message>
     </context>
     <context>

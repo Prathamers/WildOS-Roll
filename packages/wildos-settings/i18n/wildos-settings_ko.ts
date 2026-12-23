@@ -12222,6 +12222,22 @@
             <source>For every Wi-Fi network. Some home routers run out of addresses with this on.</source>
             <translation>모든 Wi-Fi 네트워크에 적용됩니다. 이 기능을 켜면 일부 가정용 공유기의 주소가 부족해집니다.</translation>
         </message>
+        <message>
+            <source>Remove</source>
+            <translation>제거</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 제거</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1을(를) 제거하시겠습니까?</translation>
+        </message>
+        <message>
+            <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
+            <translation>켜져 있으면 연결이 끊어집니다. 다시 추가하려면 VPN 공급자가 제공한 파일이나 세부 정보가 필요합니다.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12467,6 +12483,10 @@
         <message>
             <source>The private address choice was not changed</source>
             <translation>개인 주소 설정이 변경되지 않았습니다</translation>
+        </message>
+        <message>
+            <source>The VPN was not removed</source>
+            <translation>VPN을 제거하지 못했습니다</translation>
         </message>
     </context>
     <context>

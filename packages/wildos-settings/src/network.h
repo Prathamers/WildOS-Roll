@@ -86,6 +86,7 @@ public:
     Q_INVOKABLE void setWifiNewAddress(bool on);
 
     Q_INVOKABLE void forget(const QString &uuid);
+    Q_INVOKABLE void removeVpn(const QString &uuid);
 
     // choice: automatic, quad9, cloudflare, mullvad or custom (servers
     // separated by commas or spaces, each optionally "address#tls-name").
@@ -129,6 +130,7 @@ private:
     void importFile(const QString &path, const QString &type, const QString &name);
     QVariantMap readCurrent();
     void readKillSwitch();
+    void releaseKillSwitch(const QString &uuid);
     void readProxy();
 
     QVariantList m_vpns;

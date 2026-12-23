@@ -12238,6 +12238,22 @@
             <source>For every Wi-Fi network. Some home routers run out of addresses with this on.</source>
             <translation>Для всіх мереж Wi-Fi. Деяким домашнім роутерам при цьому бракує адрес.</translation>
         </message>
+        <message>
+            <source>Remove</source>
+            <translation>Вилучити</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Вилучити %1</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Вилучити %1?</translation>
+        </message>
+        <message>
+            <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
+            <translation>Якщо він увімкнений, з'єднання буде розірвано. Щоб додати його знову, потрібен файл або дані від постачальника VPN.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12483,6 +12499,10 @@
         <message>
             <source>The private address choice was not changed</source>
             <translation>Вибір приватної адреси не змінено</translation>
+        </message>
+        <message>
+            <source>The VPN was not removed</source>
+            <translation>VPN не вилучено</translation>
         </message>
     </context>
     <context>

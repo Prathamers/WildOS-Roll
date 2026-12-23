@@ -12230,6 +12230,22 @@
             <source>For every Wi-Fi network. Some home routers run out of addresses with this on.</source>
             <translation>ஒவ்வொரு Wi-Fi நெட்வொர்க்குக்கும். இது இயக்கத்தில் இருக்கும்போது சில வீட்டு ரூட்டர்களில் முகவரிகள் தீர்ந்துவிடும்.</translation>
         </message>
+        <message>
+            <source>Remove</source>
+            <translation>அகற்று</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 ஐ நீக்கு</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1 ஐ அகற்றவா?</translation>
+        </message>
+        <message>
+            <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
+            <translation>இது இயக்கத்தில் இருந்தால், துண்டிக்கப்படும். மீண்டும் சேர்க்க, உங்கள் VPN வழங்குநரின் கோப்பு அல்லது விவரங்கள் தேவை.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12475,6 +12491,10 @@
         <message>
             <source>The private address choice was not changed</source>
             <translation>தனிப்பட்ட முகவரித் தேர்வு மாற்றப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>The VPN was not removed</source>
+            <translation>VPN அகற்றப்படவில்லை</translation>
         </message>
     </context>
     <context>

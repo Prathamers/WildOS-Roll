@@ -12230,6 +12230,22 @@
             <source>For every Wi-Fi network. Some home routers run out of addresses with this on.</source>
             <translation>За всяка Wi-Fi мрежа. Някои домашни рутери остават без свободни адреси, когато това е включено.</translation>
         </message>
+        <message>
+            <source>Remove</source>
+            <translation>Премахване</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Премахване на %1</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Да се премахне ли %1?</translation>
+        </message>
+        <message>
+            <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
+            <translation>Ако е включена, връзката се прекъсва. За да я добавите отново, ви трябва файлът или данните от доставчика на VPN.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12475,6 +12491,10 @@
         <message>
             <source>The private address choice was not changed</source>
             <translation>Изборът за частен адрес не е променен</translation>
+        </message>
+        <message>
+            <source>The VPN was not removed</source>
+            <translation>VPN не е премахната</translation>
         </message>
     </context>
     <context>

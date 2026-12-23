@@ -12222,6 +12222,22 @@
             <source>For every Wi-Fi network. Some home routers run out of addresses with this on.</source>
             <translation>Tüm Wi-Fi ağları için. Bu açıkken bazı ev modemlerinin adresleri tükenir.</translation>
         </message>
+        <message>
+            <source>Remove</source>
+            <translation>Kaldır</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 öğesini kaldır</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1 kaldırılsın mı?</translation>
+        </message>
+        <message>
+            <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
+            <translation>Açıksa bağlantısı kesilir. Yeniden eklemek için VPN sağlayıcınızdan aldığınız dosya veya ayrıntılar gerekir.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12467,6 +12483,10 @@
         <message>
             <source>The private address choice was not changed</source>
             <translation>Özel adres seçimi değiştirilmedi</translation>
+        </message>
+        <message>
+            <source>The VPN was not removed</source>
+            <translation>VPN kaldırılmadı</translation>
         </message>
     </context>
     <context>
