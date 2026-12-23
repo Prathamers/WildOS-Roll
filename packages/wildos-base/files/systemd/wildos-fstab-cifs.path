@@ -1,0 +1,12 @@
+[Unit]
+Description=Notice Windows shares added to fstab
+# So "sudo mount -a" works straight after adding a line. A path unit comes
+# before the service it starts, so it can't have the default dependencies
+# either.
+DefaultDependencies=no
+Conflicts=shutdown.target
+Before=shutdown.target
+
+[Path]
+PathChanged=/etc/fstab
+Unit=wildos-fstab-cifs.service

@@ -1,0 +1,47 @@
+#!/bin/sh
+# Lets Windows shares that someone added to /etc/fstab mount (#465).
+#
+# security-misc keeps the kernel's SMB client from loading (an "install cifs"
+# line that fails), as few PCs use it. A line in /etc/fstab, which only root
+# can write, says this PC does, so the client is loaded here and the block
+# stays as it is for every other PC, and for this one from the next start
+# after the line is gone. Nothing but that file is asked, or anyone who can
+# try to mount something could have the module loaded.
+#
+# Files does the same for its own mapped drives (network-drive, ensure_cifs).
+
+set -u
+: "${PATH:=/usr/sbin:/usr/bin:/sbin:/bin}"
+fstab=${1:-/etc/fstab}
+
+# The third field is the type, and may be a list to try in turn. A space
+# inside a name is written \040 there, so fields never hold one. A noauto
+# line counts: it is there to be mounted by hand.
+has_share() {
+    awk '
+        $1 ~ /^#/ || NF < 3 { next }
+        {
+            n = split($3, types, ",")
+            for (i = 1; i <= n; i++)
+                if (types[i] == "cifs" || types[i] == "smb3") { found = 1; exit }
+        }
+        END { exit !found }' "$1"
+}
+
+# The block is on cifs and on modules it needs, and --ignore-install only
+# covers the one named, so each is loaded on its own, the needed ones first.
+seen=" "
+load() {
+    case $seen in *" $1 "*) return 0 ;; esac
+    seen="$seen$1 "
+    for dep in $(modinfo -F depends "$1" 2>/dev/null | tr ',' ' '); do
+        load "$dep"
+    done
+    modprobe --ignore-install "$1"
+}
+
+[ -r "$fstab" ] && has_share "$fstab" || exit 0
+if ! load cifs; then
+    echo "a Windows share is listed in $fstab, but the cifs module did not load on $(uname -r)" >&2
+    exit 1
+fi

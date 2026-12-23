@@ -27,6 +27,7 @@ files/performance/90-wildos-initramfs.conf usr/lib/dracut/dracut.conf.d/
 files/libexec/crypttab-speed usr/libexec/wildos/
 files/libexec/windows-clock usr/libexec/wildos/
 files/libexec/memory-mode usr/libexec/wildos/
+files/libexec/fstab-cifs usr/libexec/wildos/
 files/libexec/live-mode-apparmor-needed usr/libexec/wildos/
 files/libexec/update-grub usr/libexec/wildos/
 files/udev/60-wildos-io-scheduler.rules usr/lib/udev/rules.d/

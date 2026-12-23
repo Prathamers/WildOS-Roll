@@ -1,0 +1,25 @@
+[Unit]
+Description=Allow the Windows shares listed in fstab
+# Also run by wildos-fstab-cifs.path whenever fstab changes.
+#
+# Without the default dependencies, which would put this after sysinit.target:
+# a share mounted under /var is needed before that, and would make a loop.
+DefaultDependencies=no
+Conflicts=shutdown.target
+Before=shutdown.target
+# Network mounts order themselves after remote-fs-pre.target, but only wait
+# for it when something asks for it.
+Wants=remote-fs-pre.target
+Before=remote-fs-pre.target
+# Off by default; where it's on, nothing can be loaded after it.
+Before=harden-module-loading.service
+ConditionPathExists=/etc/fstab
+ConditionCapability=CAP_SYS_MODULE
+# An editor that saves often must not get this, and the path unit with it,
+# stopped for starting too many times.
+StartLimitIntervalSec=0
+
+[Service]
+Type=oneshot
+ExecStart=/usr/libexec/wildos/fstab-cifs
+TimeoutStartSec=30s

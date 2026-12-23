@@ -1,3 +1,12 @@
+wildos-base (0.1.45) trixie; urgency=medium
+
+  * Windows shares (cifs or smb3) added to /etc/fstab mount at start-up and
+    with "sudo mount -a", where they said "cifs filesystem not supported by
+    the system" before (#465, #430). The kernel's SMB client stays off on
+    PCs without such a line.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 23 Dec 2026 11:30:00 +0000
+
 wildos-base (0.1.44) trixie; urgency=medium
 
   * The huge page setting for the Best performance power mode is applied at
