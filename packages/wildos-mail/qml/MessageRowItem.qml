@@ -36,6 +36,7 @@ Item {
     required property bool otherFolder
     required property var categories
     required property bool isSelected
+    required property bool muted
 
     property bool showFolder: false
     property string highlight
@@ -101,6 +102,7 @@ Item {
     implicitHeight: content.implicitHeight + row.gap * 2
     Accessible.role: Accessible.ListItem
     Accessible.name: unread ? qsTr("Unread, %1, %2, %3").arg(from).arg(subject).arg(time) : qsTr("%1, %2, %3").arg(from).arg(subject).arg(time)
+    Accessible.description: muted ? qsTr("Muted") : ""
     Accessible.selected: current
 
     Rectangle {
@@ -353,6 +355,12 @@ Item {
                     visible: row.threadCount > 1 && !row.threadOpen
                     text: row.threadCount
                     size: 11.5
+                    color: UI.Style.inkMuted
+                }
+                MailIcon {
+                    visible: row.muted && !actions.visible
+                    name: "bell-off"
+                    size: 14
                     color: UI.Style.inkMuted
                 }
                 MailIcon {

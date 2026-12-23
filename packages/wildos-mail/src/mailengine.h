@@ -19,6 +19,7 @@
 
 #include "accounts.h"
 #include "models.h"
+#include "muted.h"
 
 #include <QLoggingCategory>
 
@@ -107,6 +108,9 @@ public:
     // Junk email; mail from a safe sender is never left there.
     Q_PROPERTY(QStringList blockedSenders READ blockedSenders NOTIFY junkListsChanged)
     Q_PROPERTY(QStringList safeSenders READ safeSenders NOTIFY junkListsChanged)
+    // Conversations whose replies skip the Inbox, newest first: [{id,
+    // subject, account, since}].
+    Q_PROPERTY(QVariantList mutedConversations READ mutedConversations NOTIFY mutedChanged)
     // The account new mail is sent from unless another is chosen ("Send new
     // mail from this account"); the first account when none is set.
     Q_PROPERTY(QString defaultAccount READ defaultAccount WRITE setDefaultAccount NOTIFY accountsChanged)
@@ -355,6 +359,18 @@ public:
     Q_INVOKABLE void blockSender(const QString &key);
     Q_INVOKABLE void neverBlockSender(const QString &key);
 
+    // Muting archives what the Inbox has of a message's conversation, and
+    // does the same, read and without a notification, with what comes in it
+    // later. It ends when the person replies.
+    QVariantList mutedConversations() const;
+    Q_INVOKABLE bool isMuted(const QString &key) const;
+    // False for a message that says nothing of which conversation it is in.
+    Q_INVOKABLE bool canMute(const QString &key) const;
+    Q_INVOKABLE void muteConversation(const QString &key);
+    Q_INVOKABLE void unmuteConversation(const QString &key);
+    // By the id in mutedConversations.
+    Q_INVOKABLE void unmute(const QString &id);
+
     // Outlook's dated flags: the message is flagged and shows in Tasks on
     // that day. An invalid date flags without one.
     Q_INVOKABLE void flagFor(const QStringList &keys, const QDateTime &due);
@@ -516,6 +532,7 @@ Q_SIGNALS:
     void foundWith(const QString &address, const QVariantList &messages);
     void flaggedFound(const QVariantList &messages);
     void junkListsChanged();
+    void mutedChanged();
     void sourceReady(const QString &key, const QString &text);
 
 private Q_SLOTS:
@@ -589,6 +606,8 @@ private:
         QList<Moved> moved;
         bool done = false;
         bool undone = false;
+        // The conversation muted with it, unmuted again by Undo.
+        QString muted;
     };
     QList<UndoBatch> m_undoStack;
     QList<UndoBatch> m_undoing;
@@ -596,6 +615,21 @@ private:
     // Rows put back by Undo, shown until the server has them again.
     QHash<QString, MessageRow> m_pendingBack;
     void moveBack(const UndoBatch &batch);
+    // Muted conversations (muted.cpp).
+    MutedConversations m_muted;
+    // Set while muting archives what the Inbox has.
+    QString m_muteToUndo;
+    // New messages of muted conversations being looked at.
+    QSet<QString> m_mutedBusy;
+    QSet<QString> ownAddresses() const;
+    void mutedMoved();
+    // Puts "Conversation muted" with Undo on screen when nothing moved.
+    void offerUndo();
+    // The person sent a message answering these.
+    void personReplied(const QList<quint64> &references, const QDateTime &when);
+    // The messages in the Inbox that a muted conversation keeps quiet; new
+    // ones are read and archived, unless the person has replied meanwhile.
+    QSet<QString> holdMuted(const QString &accountId, const QList<MessageRow> &inboxRows);
     QStringList m_selection;
     QString m_anchor;
     void setFlags(const QString &key, guint32 mask, guint32 set);
@@ -618,6 +652,8 @@ private:
     void wake();
     void refreshIfStale(int seconds);
     void checkNewMail(const QString &accountId, const QList<MessageRow> &inboxRows);
+    // Looks inside new mail for the rules that ask, then processArrived.
+    void takeArrived(const QString &accountId, const QList<MessageRow> &arrived);
     // What new mail goes through once it is known: rules, auto replies and
     // the notification.
     void processArrived(const QString &accountId, const QList<MessageRow> &arrived);

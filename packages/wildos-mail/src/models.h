@@ -174,6 +174,7 @@ public:
         ThreadOpenRole,
         // A message from Sent shown in a conversation of another folder.
         OtherFolderRole,
+        MutedRole,
     };
 
     explicit MessageModel(QObject *parent = nullptr);
@@ -287,6 +288,10 @@ public:
     std::function<QString(const QString &accountId, const QString &folder)> folderName;
     // Rows the list shows besides the filter's choice: Focused or Other.
     std::function<bool(const MessageRow &)> pivot;
+    // Whether a message is in a muted conversation.
+    std::function<bool(const MessageRow &)> muted;
+    // A conversation was muted or unmuted: rows ask again.
+    void mutedMoved();
     // Applies the filter and pivot again after the pivot changed.
     void refilter();
 

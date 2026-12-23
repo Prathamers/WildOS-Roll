@@ -605,6 +605,8 @@ QVariant MessageModel::data(const QModelIndex &index, int role) const
         return head && m_open.contains(r->thread);
     case OtherFolderRole:
         return r->companion;
+    case MutedRole:
+        return muted && muted(*r);
     case CategoriesRole:
         return categoriesFor(*r);
     case SizeRole:
@@ -641,6 +643,7 @@ QHash<int, QByteArray> MessageModel::roleNames() const
         {ThreadLevelRole, "threadLevel"},
         {ThreadOpenRole, "threadOpen"},
         {OtherFolderRole, "otherFolder"},
+        {MutedRole, "muted"},
     };
 }
 
@@ -655,6 +658,13 @@ void MessageModel::setFilter(const QString &filter)
     endResetModel();
     Q_EMIT filterChanged();
     Q_EMIT countChanged();
+}
+
+void MessageModel::mutedMoved()
+{
+    if (!m_visible.isEmpty()) {
+        Q_EMIT dataChanged(index(0), index(m_visible.size() - 1), {MutedRole});
+    }
 }
 
 void MessageModel::refilter()

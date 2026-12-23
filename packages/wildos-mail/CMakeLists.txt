@@ -51,6 +51,7 @@ qt_add_qml_module(wildos-mail
         src/accounts.cpp src/accounts.h
         src/models.cpp src/models.h
         src/threads.cpp src/threads.h
+        src/muted.cpp src/muted.h
         src/mailengine.cpp src/mailengine.h
         src/messageview.cpp src/messageview.h
         src/attachmentpreview.cpp src/attachmentpreview.h

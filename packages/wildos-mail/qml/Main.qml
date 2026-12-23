@@ -1956,6 +1956,7 @@ UI.AppWindow {
                 { text: qsTr("Flag"), submenu: flagEntries([k]) },
                 { text: qsTr("Snooze"), icon: "clock", submenu: snoozeEntries() },
                 { text: qsTr("Pin"), icon: "pin", run: () => MailEngine.togglePin(k) },
+                window.muteEntry(k),
                 { separator: true },
                 { text: qsTr("Archive"), run: () => MailEngine.archiveKeys([k]) },
                 { text: qsTr("Move to"), submenu: moveEntries() },
@@ -1976,6 +1977,14 @@ UI.AppWindow {
         }
     }
 
+    // Asked again when mutedConversations changes. Run once the menu has
+    // closed: that change makes its rows anew, and a menu whose row went
+    // while being clicked stayed open.
+    function muteEntry(key) {
+        return MailEngine.mutedConversations.length > 0 && MailEngine.isMuted(key)
+            ? { text: qsTr("Unmute conversation"), run: () => Qt.callLater(MailEngine.unmuteConversation, key) }
+            : { text: qsTr("Mute conversation"), enabled: MailEngine.canMute(key), run: () => Qt.callLater(MailEngine.muteConversation, key) };
+    }
     function snoozeEntries() {
         const at = choice => Formats.time(snoozeUntil(choice));
         return [

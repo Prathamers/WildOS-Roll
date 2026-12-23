@@ -286,6 +286,11 @@ ColumnLayout {
         wrapMode: Text.WordWrap
     }
 
+    MutedList {
+        Layout.fillWidth: true
+        Layout.topMargin: 10
+    }
+
     UI.Menu {
         id: ruleMenu
         property string ruleId

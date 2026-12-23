@@ -11,6 +11,26 @@ deliver() {
     printf 'From: Ann <ann@good.test>\r\nTo: me@good.test\r\nSubject: Letter %s\r\nDate: Tue, 22 Dec 2026 11:0%s:00 +0000\r\nMessage-ID: <%s@good.test>\r\n\r\nWords %s\r\n' "$1" "$1" "$1" "$1" |
         doveadm -c "$WORK/dovecot.conf" save -u me@good.test
 }
+# letter ID SUBJECT FROM ANSWERS: a message, written now or at $WHEN.
+letter() {
+    printf 'From: %s\r\nTo: me@good.test\r\nSubject: %s\r\nDate: %s\r\nMessage-ID: <%s@good.test>\r\n' "$3" "$2" "$(date -R -d "${WHEN:-now}")" "$1"
+    if [ -n "$4" ]; then printf 'In-Reply-To: <%s@good.test>\r\nReferences: <%s@good.test>\r\n' "$4" "$4"; fi
+    printf '\r\nWords of %s\r\n' "$1"
+}
+save() { doveadm -c "$WORK/dovecot.conf" save -u me@good.test "$@"; }
+# Delivers /tmp/post/NAME, or runs it when it is a script, each time the test
+# running says "POST NAME".
+courier() {
+    : >"/out/$1.txt"
+    tail -n +1 -F "/out/$1.txt" 2>/dev/null | grep --line-buffered -o "POST [a-z0-9]*" | while read -r _ name; do
+        if [ -f "/tmp/post/$name.sh" ]; then . "/tmp/post/$name.sh"; else save <"/tmp/post/$name"; fi
+    done &
+}
+# Where the server has a message, and whether it is read.
+place() {
+    doveadm -c "$WORK/dovecot.conf" -f tab fetch -u me@good.test "mailbox flags" header message-id "<$1@good.test>" | tail -n +2 |
+        awk -F '\t' '{ print $1, ($2 ~ /Seen/ ? "read" : "unread") }' | sort | paste -sd,
+}
 # The files of mail downloaded so far, by inode: a file fetched again is a new one.
 kept() { find "$HOME/.cache" "$HOME/.local/share" -path '*/cur/*' -type f -printf '%i %p\n' 2>/dev/null | sort; }
 settings() { (cd "$HOME" && find .config .local/share -name '*.json' -exec md5sum {} + | sort -k2); }
@@ -113,6 +133,51 @@ P
         run preview
         check "nothing is fetched from the web while previewing" "" "$(cat /tmp/fetched)"
         check "no copies stay behind" "" "$(find "$HOME/.cache" -path '*preview-*')"
+        ;;
+    mute)
+        mkdir -p /tmp/post
+        cd /tmp/post
+        letter plan1 Plan 'Ann <ann@good.test>' | save
+        letter plan2 'Re: Plan' 'Bob <bob@good.test>' plan1 | save
+        letter mine 'Re: Plan' 'Me <me@good.test>' plan1 | save
+        letter apart Plan 'Cat <cat@good.test>' | save
+        letter plan3 'Re: Plan' 'Ann <ann@good.test>' plan2 >plan3
+        letter plan4 'Something else' 'Bob <bob@good.test>' plan3 >plan4
+        letter apart2 'Re: Plan' 'Cat <cat@good.test>' >apart2
+        letter plan5 'Re: Plan' 'Ann <ann@good.test>' plan4 >plan5
+        letter trip1 Trip 'Ann <ann@good.test>' | save
+        letter trip2 'Re: Trip' 'Ann <ann@good.test>' trip1 >trip2
+        echo 'letter phone "Re: Trip" "Me <me@good.test>" trip1 | save -m Sent' >phone.sh
+        echo 'place plan3 >/tmp/plan3' >note3.sh
+        echo 'place plan5 >/tmp/plan5' >note5.sh
+        courier mute1
+        run mute1
+        check "with no Archive the reply stays in the Inbox, read" "INBOX read" "$(cat /tmp/plan3)"
+        check "what the Inbox had is archived" "Archive unread" "$(place plan1)"
+        check "and so is a reply under another subject, read" "Archive read" "$(place plan4)"
+        check "the person's own message stays" "INBOX unread" "$(place mine)"
+        check "the same subject alone moves nothing" "INBOX unread INBOX unread" "$(place apart) $(place apart2)"
+        check "after answering from Mail replies arrive as usual" "INBOX unread" "$(cat /tmp/plan5)"
+        check "and after answering on a phone" "INBOX unread" "$(place trip2)"
+        # While Mail is closed: a reply, one that is older than the muting,
+        # and one the person puts back in the Inbox.
+        letter plan7 'Re: Plan' 'Ann <ann@good.test>' plan1 | save
+        WHEN='-1 hour' letter early 'Re: Plan' 'Ann <ann@good.test>' plan1 | save
+        doveadm -c "$WORK/dovecot.conf" move -u me@good.test INBOX mailbox Archive header message-id "<plan4@good.test>"
+        letter plan8 'Re: Plan' 'Ann <ann@good.test>' plan1 >plan8
+        courier mute2
+        run mute2
+        check "a reply that came while Mail was closed is archived" "Archive read" "$(place plan7)"
+        check "with another folder open too" "Archive read" "$(place plan8)"
+        check "an older one is left where it is" "INBOX unread" "$(place early)"
+        check "and so is one put back in the Inbox" "INBOX read" "$(place plan4)"
+        everything=$(for id in 1 2 3 plan1 plan2 plan3 plan4 plan5 trip1 trip2 plan7 plan8 mine apart apart2 early; do echo "$id $(place $id)"; done)
+        mv "$(find "$HOME/.cache" -type d -name wildos-mail | head -1)" /tmp/cache-before
+        run mute3
+        check "fetching the whole mailbox again moves nothing" "$everything" "$(for id in 1 2 3 plan1 plan2 plan3 plan4 plan5 trip1 trip2 plan7 plan8 mine apart apart2 early; do echo "$id $(place $id)"; done)"
+        run mute4
+        check "muting from the menu archives it" "Archive" "$(place 3 | cut -d' ' -f1)"
+        cd /
         ;;
     reply)
         # Anything Mail fetches from the web lands here.

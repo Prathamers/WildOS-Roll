@@ -396,6 +396,10 @@ MailEngine::MailEngine(QObject *parent)
     loadRules();
     loadJunkLists();
     loadSignatures();
+    m_muted.load();
+    m_messageModel->muted = [this](const MessageRow &r) {
+        return m_muted.find(r.accountId, r.messageId, r.references) != nullptr;
+    };
     m_messageModel->folderName = [this](const QString &accountId, const QString &folder) {
         return folderLabel(accountId, folder);
     };
@@ -1202,6 +1206,23 @@ void MailEngine::listFolders(const QString &id)
                 });
             }
         }
+        // With another folder open the Inbox is still read, or new mail in
+        // it would get no notification, rule or muting until it is opened.
+        const QString inbox = roleFullName(id, QStringLiteral("inbox"));
+        if (fetch && !inbox.isEmpty() && !onView(id, inbox) && !m_folderRows.contains(id + keySep + inbox)) {
+            run([this, id, inbox]() {
+                // Nothing kept here yet: fetched first, so that what was
+                // there already doesn't look new.
+                CamelFolder *folder = folderSync(id, inbox, nullptr);
+                if (folder && camel_folder_get_message_count(folder) <= 0) {
+                    camel_folder_refresh_info_sync(folder, nullptr, nullptr);
+                }
+            }, [this, id, inbox]() {
+                if (m_live.contains(id) && !m_folderRows.contains(id + keySep + inbox)) {
+                    readFolder(id, inbox, -1);
+                }
+            });
+        }
         // The first folder list after start-up: open the Inbox, or whichever
         // of Favourites was open last time. Later lists only read it again
         // if this account's folder for it changed.
@@ -1750,8 +1771,8 @@ void MailEngine::countFolder(const QString &accountId, const QString &full)
     if (rows == m_folderRows.cend()) {
         return;
     }
-    const int unread = int(std::count_if(rows->cbegin(), rows->cend(), [](const MessageRow &r) {
-        return r.unread;
+    const int unread = int(std::count_if(rows->cbegin(), rows->cend(), [this](const MessageRow &r) {
+        return r.unread && (m_mutedBusy.isEmpty() || !m_mutedBusy.contains(r.key()));
     }));
     setFolderCounts(accountId, full, unread, int(rows->size()));
 }
@@ -2130,11 +2151,26 @@ void MailEngine::checkNewMail(const QString &accountId, const QList<MessageRow> 
     live.knownInboxUids.unite(now);
     live.inboxPrimed = live.connected || live.inboxPrimed;
     applyJunkLists(QStringLiteral("inbox"), inboxRows);
-    applySweeps(accountId, inboxRows);
-    if (arrived.isEmpty()) {
-        return;
+    // Muting comes before the rules and Sweep, which leave those alone.
+    if (const QSet<QString> held = holdMuted(accountId, inboxRows); held.isEmpty()) {
+        applySweeps(accountId, inboxRows);
+    } else {
+        arrived.removeIf([&held](const MessageRow &r) {
+            return held.contains(r.key());
+        });
+        QList<MessageRow> rest = inboxRows;
+        rest.removeIf([this](const MessageRow &r) {
+            return m_mutedBusy.contains(r.key());
+        });
+        applySweeps(accountId, rest);
     }
+    if (!arrived.isEmpty()) {
+        takeArrived(accountId, arrived);
+    }
+}
 
+void MailEngine::takeArrived(const QString &accountId, const QList<MessageRow> &arrived)
+{
     // Rules that look inside the message need its text, which Camel searches
     // off the main thread; the rest of the arrival waits for that answer so
     // the rules still run in their order.
@@ -2629,7 +2665,8 @@ void MailEngine::transfer(const QStringList &keys, const QString &targetRole, co
     const bool quiet = m_quiet;
     int undoId = 0;
 
-    if (!quiet) {
+    // Muting from the menu may take none of what is being read.
+    if (!quiet && (m_muteToUndo.isEmpty() || movedSet.contains(m_selected))) {
         select(next);
     }
 
@@ -2638,7 +2675,8 @@ void MailEngine::transfer(const QStringList &keys, const QString &targetRole, co
         return i.permanent;
     });
     const QString what = count == 1 ? tr("1 message") : tr("%1 messages").arg(count);
-    const QString label = permanentAll                          ? tr("Deleted %1 for good").arg(what)
+    const QString label = !m_muteToUndo.isEmpty()               ? tr("Conversation muted")
+        : permanentAll                                          ? tr("Deleted %1 for good").arg(what)
         : targetRole == QLatin1String("archive")                ? tr("Archived %1").arg(what)
         : targetRole == QLatin1String("trash")                  ? tr("Deleted %1").arg(what)
         : targetRole == QLatin1String("junk")                   ? tr("Moved %1 to Junk email").arg(what)
@@ -2652,6 +2690,7 @@ void MailEngine::transfer(const QStringList &keys, const QString &targetRole, co
         UndoBatch batch;
         batch.id = undoId = m_nextUndoId++;
         batch.rows = movedRows;
+        batch.muted = m_muteToUndo;
         m_undoStack.append(batch);
         while (m_undoStack.size() > 10) {
             m_undoStack.removeFirst();
@@ -2767,6 +2806,20 @@ void MailEngine::transfer(const QStringList &keys, const QString &targetRole, co
     });
 }
 
+void MailEngine::offerUndo()
+{
+    UndoBatch batch;
+    batch.id = m_nextUndoId++;
+    batch.muted = m_muteToUndo;
+    batch.done = true;
+    m_undoStack.append(batch);
+    while (m_undoStack.size() > 10) {
+        m_undoStack.removeFirst();
+    }
+    Q_EMIT undoChanged();
+    Q_EMIT undoable(tr("Conversation muted"));
+}
+
 void MailEngine::undo()
 {
     if (m_undoStack.isEmpty()) {
@@ -2774,6 +2827,12 @@ void MailEngine::undo()
     }
     UndoBatch batch = m_undoStack.takeLast();
     Q_EMIT undoChanged();
+    if (!batch.muted.isEmpty()) {
+        unmute(batch.muted);
+        if (batch.done && batch.moved.isEmpty()) {
+            return;
+        }
+    }
     // On screen again straight away.
     for (const MessageRow &r : std::as_const(batch.rows)) {
         m_pendingBack.insert(r.key(), r);
@@ -4172,6 +4231,9 @@ void MailEngine::removeAccount(const QString &id)
     stopAccount(id);
     m_store.remove(id);
     SearchIndex::instance().forgetAccount(id);
+    if (m_muted.removeAccount(id)) {
+        mutedMoved();
+    }
     // What was kept on this PC for the account goes with it.
     QDir(QStandardPaths::writableLocation(QStandardPaths::CacheLocation) + QStringLiteral("/") + id).removeRecursively();
     QDir(QStandardPaths::writableLocation(QStandardPaths::AppDataLocation) + QStringLiteral("/") + id).removeRecursively();
@@ -6159,8 +6221,10 @@ void MailEngine::sendOutbox()
         auto failure = std::make_shared<QString>();
         auto failedFiles = std::make_shared<QStringList>();
         auto sentFiles = std::make_shared<QStringList>();
+        // What each message sent answers, and when it was written.
+        auto answered = std::make_shared<QList<QPair<QList<quint64>, qint64>>>();
         const ConnectionCheck::Server server = outgoingOf(a);
-        run([this, smtp, server, files = due, id, filesItself, failed, failure, failedFiles, sentFiles]() {
+        run([this, smtp, server, files = due, id, filesItself, failed, failure, failedFiles, sentFiles, answered]() {
             for (const QFileInfo &file : files) {
                 // Claimed by renaming: Undo send and a second send of the
                 // Outbox both leave a claimed message alone.
@@ -6194,6 +6258,17 @@ void MailEngine::sendOutbox()
                     }
                     g_clear_error(&error);
                     g_object_unref(recipients);
+                    if (sent && !camel_medium_get_header(CAMEL_MEDIUM(message), "Auto-Submitted")) {
+                        CamelMessageInfo *info = camel_message_info_new_from_message(nullptr, message);
+                        QList<quint64> references;
+                        if (const GArray *refs = info ? camel_message_info_get_references(info) : nullptr) {
+                            for (guint i = 0; i < refs->len; ++i) {
+                                references.append(g_array_index(refs, guint64, i));
+                            }
+                        }
+                        answered->append({references, qint64(camel_mime_message_get_date(message, nullptr))});
+                        g_clear_object(&info);
+                    }
                     if (sent && !filesItself && !saved) {
                         if (CamelFolder *folder = roleFolderSync(id, QStringLiteral("sent"), nullptr)) {
                             CamelMessageInfo *info = camel_message_info_new(nullptr);
@@ -6220,7 +6295,10 @@ void MailEngine::sendOutbox()
                 QFile::remove(claimed);
             }
             g_object_unref(smtp);
-        }, [this, failed, failure, failedFiles, sentFiles]() {
+        }, [this, failed, failure, failedFiles, sentFiles, answered]() {
+            for (const auto &[references, when] : std::as_const(*answered)) {
+                personReplied(references, QDateTime::fromSecsSinceEpoch(when));
+            }
             for (const QString &f : std::as_const(*sentFiles)) {
                 m_outboxFailures.remove(f);
             }
