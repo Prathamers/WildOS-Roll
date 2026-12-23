@@ -223,6 +223,22 @@
             <source>OS build</source>
             <translation>OS darinys</translation>
         </message>
+        <message>
+            <source>Code and translations</source>
+            <translation>Kodas ir vertimai</translation>
+        </message>
+        <message>
+            <source>Testing and reports</source>
+            <translation>Testavimas ir pranešimai</translation>
+        </message>
+        <message>
+            <source>Everyone else who reported a problem</source>
+            <translation>Visi kiti, pranešę apie problemą</translation>
+        </message>
+        <message>
+            <source>Thank you. See the closed reports on GitHub.</source>
+            <translation>Ačiū. Peržiūrėkite uždarytus pranešimus „GitHub“.</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

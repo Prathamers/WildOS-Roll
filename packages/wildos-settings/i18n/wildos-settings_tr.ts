@@ -223,6 +223,22 @@
             <source>OS build</source>
             <translation>İşletim sistemi derlemesi</translation>
         </message>
+        <message>
+            <source>Code and translations</source>
+            <translation>Kod ve çeviriler</translation>
+        </message>
+        <message>
+            <source>Testing and reports</source>
+            <translation>Test ve bildirimler</translation>
+        </message>
+        <message>
+            <source>Everyone else who reported a problem</source>
+            <translation>Sorun bildiren diğer herkes</translation>
+        </message>
+        <message>
+            <source>Thank you. See the closed reports on GitHub.</source>
+            <translation>Teşekkürler. Kapatılan bildirimleri GitHub'da görün.</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

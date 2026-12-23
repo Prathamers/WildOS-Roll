@@ -223,6 +223,22 @@
             <source>OS build</source>
             <translation>OS 組建</translation>
         </message>
+        <message>
+            <source>Code and translations</source>
+            <translation>程式碼與翻譯</translation>
+        </message>
+        <message>
+            <source>Testing and reports</source>
+            <translation>測試與回報</translation>
+        </message>
+        <message>
+            <source>Everyone else who reported a problem</source>
+            <translation>其他所有回報問題的人</translation>
+        </message>
+        <message>
+            <source>Thank you. See the closed reports on GitHub.</source>
+            <translation>謝謝。在 GitHub 上查看已關閉的回報。</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

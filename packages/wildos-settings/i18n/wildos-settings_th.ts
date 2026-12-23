@@ -223,6 +223,22 @@
             <source>OS build</source>
             <translation>บิลด์ OS</translation>
         </message>
+        <message>
+            <source>Code and translations</source>
+            <translation>โค้ดและการแปล</translation>
+        </message>
+        <message>
+            <source>Testing and reports</source>
+            <translation>การทดสอบและรายงาน</translation>
+        </message>
+        <message>
+            <source>Everyone else who reported a problem</source>
+            <translation>ทุกคนที่เหลือที่รายงานปัญหา</translation>
+        </message>
+        <message>
+            <source>Thank you. See the closed reports on GitHub.</source>
+            <translation>ขอบคุณ ดูรายงานที่ปิดแล้วบน GitHub</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

@@ -223,6 +223,22 @@
             <source>OS build</source>
             <translation>Käyttöjärjestelmän koontiversio</translation>
         </message>
+        <message>
+            <source>Code and translations</source>
+            <translation>Koodi ja käännökset</translation>
+        </message>
+        <message>
+            <source>Testing and reports</source>
+            <translation>Testaus ja ilmoitukset</translation>
+        </message>
+        <message>
+            <source>Everyone else who reported a problem</source>
+            <translation>Kaikki muut, jotka ilmoittivat ongelmasta</translation>
+        </message>
+        <message>
+            <source>Thank you. See the closed reports on GitHub.</source>
+            <translation>Kiitos. Katso suljetut ilmoitukset GitHubissa.</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

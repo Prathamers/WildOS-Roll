@@ -223,6 +223,22 @@
             <source>OS build</source>
             <translation>OS బిల్డ్</translation>
         </message>
+        <message>
+            <source>Code and translations</source>
+            <translation>కోడ్ మరియు అనువాదాలు</translation>
+        </message>
+        <message>
+            <source>Testing and reports</source>
+            <translation>పరీక్ష మరియు నివేదికలు</translation>
+        </message>
+        <message>
+            <source>Everyone else who reported a problem</source>
+            <translation>సమస్యను నివేదించిన మిగతా అందరూ</translation>
+        </message>
+        <message>
+            <source>Thank you. See the closed reports on GitHub.</source>
+            <translation>ధన్యవాదాలు. మూసివేసిన నివేదికలను GitHubలో చూడండి.</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

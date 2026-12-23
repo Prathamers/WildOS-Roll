@@ -223,6 +223,22 @@
             <source>OS build</source>
             <translation>OS-i järk</translation>
         </message>
+        <message>
+            <source>Code and translations</source>
+            <translation>Kood ja tõlked</translation>
+        </message>
+        <message>
+            <source>Testing and reports</source>
+            <translation>Testimine ja teated</translation>
+        </message>
+        <message>
+            <source>Everyone else who reported a problem</source>
+            <translation>Kõik teised, kes on probleemist teatanud</translation>
+        </message>
+        <message>
+            <source>Thank you. See the closed reports on GitHub.</source>
+            <translation>Aitäh. Vaata suletud teateid GitHubis.</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

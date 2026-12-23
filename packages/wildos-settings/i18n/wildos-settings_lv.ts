@@ -223,6 +223,22 @@
             <source>OS build</source>
             <translation>OS būvējums</translation>
         </message>
+        <message>
+            <source>Code and translations</source>
+            <translation>Kods un tulkojumi</translation>
+        </message>
+        <message>
+            <source>Testing and reports</source>
+            <translation>Testēšana un ziņojumi</translation>
+        </message>
+        <message>
+            <source>Everyone else who reported a problem</source>
+            <translation>Visi pārējie, kas ziņoja par problēmu</translation>
+        </message>
+        <message>
+            <source>Thank you. See the closed reports on GitHub.</source>
+            <translation>Paldies. Skatiet slēgtos ziņojumus vietnē GitHub.</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

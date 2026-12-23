@@ -223,6 +223,22 @@
             <source>OS build</source>
             <translation>OS 빌드</translation>
         </message>
+        <message>
+            <source>Code and translations</source>
+            <translation>코드 및 번역</translation>
+        </message>
+        <message>
+            <source>Testing and reports</source>
+            <translation>테스트 및 신고</translation>
+        </message>
+        <message>
+            <source>Everyone else who reported a problem</source>
+            <translation>문제를 신고해 주신 그 외 모든 분</translation>
+        </message>
+        <message>
+            <source>Thank you. See the closed reports on GitHub.</source>
+            <translation>감사합니다. GitHub에서 종료된 신고를 확인하세요.</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

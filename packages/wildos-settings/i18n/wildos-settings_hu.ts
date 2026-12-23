@@ -223,6 +223,22 @@
             <source>OS build</source>
             <translation>Operációs rendszer buildje</translation>
         </message>
+        <message>
+            <source>Code and translations</source>
+            <translation>Kód és fordítások</translation>
+        </message>
+        <message>
+            <source>Testing and reports</source>
+            <translation>Tesztelés és bejelentések</translation>
+        </message>
+        <message>
+            <source>Everyone else who reported a problem</source>
+            <translation>Mindenki más, aki problémát jelentett</translation>
+        </message>
+        <message>
+            <source>Thank you. See the closed reports on GitHub.</source>
+            <translation>Köszönjük. Tekintse meg a lezárt bejelentéseket a GitHubon.</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

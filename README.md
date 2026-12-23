@@ -426,6 +426,14 @@ Help is welcome, and so are reports of how Wild OS runs on your hardware.
 - Chat with other Wild OS users, share your setup and talk games on [Discord](https://discord.gg/N58PBYKJDv). Bugs aren't tracked or fixed there, so report them through Issues.
 - Found a security problem? Please don't open a public issue. [Report it privately](https://github.com/wildorigins/wildos/security/advisories/new) instead.
 
+## Contributors
+
+**Code and translations:** [stevedat](https://github.com/stevedat)
+
+**Testing and reports:** [tonystorcke](https://github.com/tonystorcke), [stevenabeyta](https://github.com/stevenabeyta), [xela-ai](https://github.com/xela-ai), [deepakeeeeeey](https://github.com/deepakeeeeeey), [lightla](https://github.com/lightla), [gonewild8](https://github.com/gonewild8), [atenttai](https://github.com/atenttai), [falcones2401](https://github.com/falcones2401), [toilinh237](https://github.com/toilinh237), [luciamcardozo-lab](https://github.com/luciamcardozo-lab), [BartB25](https://github.com/BartB25), [PauloSlayer666](https://github.com/PauloSlayer666), [Fabioribeirodahora](https://github.com/Fabioribeirodahora), [jlwallen](https://github.com/jlwallen), [tiagomta](https://github.com/tiagomta), [Coal-public](https://github.com/Coal-public), [Noriju](https://github.com/Noriju), [phongleo1107](https://github.com/phongleo1107), [batmanzz-web](https://github.com/batmanzz-web), [czarneckijanusz23-tech](https://github.com/czarneckijanusz23-tech)
+
+Thank you to them, and to [everyone else who reported a problem](https://github.com/wildorigins/wildos/issues?q=is%3Aissue+is%3Aclosed). If you're listed here and would rather not be, say so in [Discussions](https://github.com/wildorigins/wildos/discussions) and your name comes off.
+
 ## Credits
 
 Wild OS stands on the work of [Kicksecure](https://www.kicksecure.com) and the [Whonix](https://www.whonix.org) project, whose security packages it installs from their repository, with one fix to security-misc's emergency shutdown helper. Wild OS is an independent project and is not affiliated with or endorsed by them; Kicksecure is a trademark of its owners. It is built on [Debian](https://www.debian.org), [KDE](https://kde.org), [Calamares](https://calamares.io), [LibreOffice](https://www.libreoffice.org), [QEMU and KVM](https://www.qemu.org), [libvirt](https://libvirt.org), [FreeRDP](https://www.freerdp.com), [Evolution Data Server](https://gitlab.gnome.org/GNOME/evolution-data-server), [whisper.cpp](https://github.com/ggml-org/whisper.cpp) and [restic](https://restic.net). Thank you.

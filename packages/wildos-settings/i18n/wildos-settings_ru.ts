@@ -223,6 +223,22 @@
             <source>OS build</source>
             <translation>Сборка ОС</translation>
         </message>
+        <message>
+            <source>Code and translations</source>
+            <translation>Код и переводы</translation>
+        </message>
+        <message>
+            <source>Testing and reports</source>
+            <translation>Тестирование и сообщения</translation>
+        </message>
+        <message>
+            <source>Everyone else who reported a problem</source>
+            <translation>Все остальные, кто сообщил о проблеме</translation>
+        </message>
+        <message>
+            <source>Thank you. See the closed reports on GitHub.</source>
+            <translation>Спасибо. Посмотрите закрытые сообщения на GitHub.</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

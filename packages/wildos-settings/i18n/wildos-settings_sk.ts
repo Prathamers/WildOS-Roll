@@ -223,6 +223,22 @@
             <source>OS build</source>
             <translation>Zostava OS</translation>
         </message>
+        <message>
+            <source>Code and translations</source>
+            <translation>Kód a preklady</translation>
+        </message>
+        <message>
+            <source>Testing and reports</source>
+            <translation>Testovanie a hlásenia</translation>
+        </message>
+        <message>
+            <source>Everyone else who reported a problem</source>
+            <translation>Všetci ostatní, ktorí nahlásili problém</translation>
+        </message>
+        <message>
+            <source>Thank you. See the closed reports on GitHub.</source>
+            <translation>Ďakujeme. Pozrite si uzavreté hlásenia na GitHube.</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

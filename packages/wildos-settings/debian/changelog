@@ -1,3 +1,10 @@
+wildos-settings (0.1.316) trixie; urgency=medium
+
+  * About: Credits names the people who have helped with code, translations
+    and testing.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 23 Dec 2026 13:00:00 +0000
+
 wildos-settings (0.1.315) trixie; urgency=medium
 
   * Network and internet > Advanced network settings: a VPN can be removed.

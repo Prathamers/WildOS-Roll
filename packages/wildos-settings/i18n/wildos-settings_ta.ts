@@ -223,6 +223,22 @@
             <source>OS build</source>
             <translation>OS பில்ட்</translation>
         </message>
+        <message>
+            <source>Code and translations</source>
+            <translation>குறியீடும் மொழிபெயர்ப்புகளும்</translation>
+        </message>
+        <message>
+            <source>Testing and reports</source>
+            <translation>சோதனையும் புகார்களும்</translation>
+        </message>
+        <message>
+            <source>Everyone else who reported a problem</source>
+            <translation>சிக்கலைப் புகாரளித்த மற்ற அனைவரும்</translation>
+        </message>
+        <message>
+            <source>Thank you. See the closed reports on GitHub.</source>
+            <translation>நன்றி. மூடப்பட்ட புகார்களை GitHub இல் பாருங்கள்.</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

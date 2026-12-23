@@ -223,6 +223,22 @@
             <source>OS build</source>
             <translation>Δομή λειτουργικού συστήματος</translation>
         </message>
+        <message>
+            <source>Code and translations</source>
+            <translation>Κώδικας και μεταφράσεις</translation>
+        </message>
+        <message>
+            <source>Testing and reports</source>
+            <translation>Δοκιμές και αναφορές</translation>
+        </message>
+        <message>
+            <source>Everyone else who reported a problem</source>
+            <translation>Όλοι οι άλλοι που ανέφεραν κάποιο πρόβλημα</translation>
+        </message>
+        <message>
+            <source>Thank you. See the closed reports on GitHub.</source>
+            <translation>Ευχαριστούμε. Δείτε τις κλειστές αναφορές στο GitHub.</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

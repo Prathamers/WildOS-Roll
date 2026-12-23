@@ -391,6 +391,27 @@ PageScroll {
         Column {
             width: parent.width
 
+            // GitHub usernames, the same people as Contributors in README.md.
+            UI.SettingRow {
+                iconName: "code"
+                title: qsTr("Code and translations")
+                description: "stevedat"
+            }
+
+            UI.SettingRow {
+                iconName: "people"
+                title: qsTr("Testing and reports")
+                description: "tonystorcke, stevenabeyta, xela-ai, deepakeeeeeey, lightla, gonewild8, atenttai, falcones2401, toilinh237, luciamcardozo-lab, BartB25, PauloSlayer666, Fabioribeirodahora, jlwallen, tiagomta, Coal-public, Noriju, phongleo1107, batmanzz-web, czarneckijanusz23-tech"
+            }
+
+            UI.SettingRow {
+                iconName: "globe"
+                title: qsTr("Everyone else who reported a problem")
+                description: qsTr("Thank you. See the closed reports on GitHub.")
+                external: true
+                onClicked: Qt.openUrlExternally("https://github.com/wildorigins/wildos/issues?q=is%3Aissue+is%3Aclosed")
+            }
+
             // GPL-3.0 asks for the licence to travel with the icons, so the
             // row opens the copy the theme package installs.
             UI.SettingRow {

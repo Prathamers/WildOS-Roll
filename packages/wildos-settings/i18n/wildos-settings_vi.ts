@@ -223,6 +223,22 @@
             <source>OS build</source>
             <translation>Bản dựng hệ điều hành</translation>
         </message>
+        <message>
+            <source>Code and translations</source>
+            <translation>Mã và bản dịch</translation>
+        </message>
+        <message>
+            <source>Testing and reports</source>
+            <translation>Thử nghiệm và báo cáo</translation>
+        </message>
+        <message>
+            <source>Everyone else who reported a problem</source>
+            <translation>Tất cả những người khác đã báo cáo sự cố</translation>
+        </message>
+        <message>
+            <source>Thank you. See the closed reports on GitHub.</source>
+            <translation>Cảm ơn bạn. Xem các báo cáo đã đóng trên GitHub.</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

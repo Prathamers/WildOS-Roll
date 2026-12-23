@@ -223,6 +223,22 @@
             <source>OS build</source>
             <translation>OS बिल्ड</translation>
         </message>
+        <message>
+            <source>Code and translations</source>
+            <translation>कोड और अनुवाद</translation>
+        </message>
+        <message>
+            <source>Testing and reports</source>
+            <translation>परीक्षण और रिपोर्ट</translation>
+        </message>
+        <message>
+            <source>Everyone else who reported a problem</source>
+            <translation>समस्या की रिपोर्ट करने वाले बाकी सभी लोग</translation>
+        </message>
+        <message>
+            <source>Thank you. See the closed reports on GitHub.</source>
+            <translation>धन्यवाद। GitHub पर बंद हो चुकी रिपोर्ट देखें।</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

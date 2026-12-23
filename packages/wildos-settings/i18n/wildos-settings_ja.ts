@@ -223,6 +223,22 @@
             <source>OS build</source>
             <translation>OS ビルド</translation>
         </message>
+        <message>
+            <source>Code and translations</source>
+            <translation>コードと翻訳</translation>
+        </message>
+        <message>
+            <source>Testing and reports</source>
+            <translation>テストと報告</translation>
+        </message>
+        <message>
+            <source>Everyone else who reported a problem</source>
+            <translation>問題を報告してくださったその他の皆さま</translation>
+        </message>
+        <message>
+            <source>Thank you. See the closed reports on GitHub.</source>
+            <translation>ありがとうございます。クローズ済みの報告は GitHub で確認できます。</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>
