@@ -3177,6 +3177,50 @@
             <source>Off</source>
             <translation>Desactivat</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>Aquest PC no fa servir cap targeta gràfica, de manera que el teu vídeo es mostra com una imatge fixa.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>El teu vídeo es mostra com una imatge fixa perquè les animacions estan desactivades.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>El teu vídeo es reprodueix sense so i s'atura quan no el pots veure.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Aquest vídeo és en una carpeta de xarxa</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Copia'l primer a aquest PC i torna'l a triar.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Aquest vídeo no es pot reproduir</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>El teu fons es queda com estava. Un vídeo MP4 o WebM acostuma a funcionar.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Tria un vídeo</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>Posa en pausa amb bateria</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>El teu vídeo també s'atura amb l'estalvi de bateria</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Vídeos</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19360,6 +19404,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>L'Arrencada segura està activada, així que aquest PC ha de confiar en la clau que ha signat el controlador.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Aquest vídeo és en una carpeta de xarxa</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Copia'l primer a aquest PC i torna'l a triar.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Aquest vídeo no es pot reproduir</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>El teu fons es queda com estava. Un vídeo MP4 o WebM acostuma a funcionar.</translation>
         </message>
     </context>
     <context>

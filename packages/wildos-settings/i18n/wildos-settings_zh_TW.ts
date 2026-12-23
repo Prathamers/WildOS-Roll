@@ -3175,6 +3175,50 @@
             <source>Off</source>
             <translation>關</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>這部電腦沒有使用顯示卡，因此您的影片會顯示為靜態圖片。</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>由於動畫已關閉，您的影片會顯示為靜態圖片。</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>您的影片會以靜音播放，並在您看不到時暫停。</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>這部影片位於網路資料夾中</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>請先將它複製到這部電腦，然後重新選擇。</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>無法播放這部影片</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>您的背景維持不變。MP4 或 WebM 影片通常可以使用。</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>選擇影片</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>使用電池時暫停</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>開啟省電模式時，您的影片也會停止</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>影片</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19345,6 +19389,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>安全開機已開啟，因此這部電腦必須信任為驅動程式簽署的金鑰。</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>這部影片位於網路資料夾中</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>請先將它複製到這部電腦，然後重新選擇。</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>無法播放這部影片</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>您的背景維持不變。MP4 或 WebM 影片通常可以使用。</translation>
         </message>
     </context>
     <context>

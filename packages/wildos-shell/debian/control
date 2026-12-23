@@ -5,7 +5,8 @@ Maintainer: Wild OS Developers <dev@wildos.io>
 Build-Depends: debhelper-compat (= 13), cmake, qt6-base-dev, qt6-declarative-dev,
  extra-cmake-modules, kwin-dev (>= 4:6.3), kwin-dev (<< 4:6.4), libkf6config-dev,
  libkf6screen-dev, libkf6windowsystem-dev, libkf6kio-dev, libkf6globalaccel-dev, libinput-dev (>= 1.27), pkgconf,
- qt6-tools-dev, qt6-l10n-tools, qt6-shadertools-dev
+ qt6-tools-dev, qt6-l10n-tools, qt6-shadertools-dev, qt6-multimedia-dev,
+ libavutil-dev
 Standards-Version: 4.7.0
 Rules-Requires-Root: no
 
@@ -24,6 +25,8 @@ Depends:
  qml6-module-qtqml-models,
  qml6-module-qtquick-shapes,
  qml6-module-qtquick-templates,
+# A video as the wallpaper.
+ qml6-module-qtmultimedia,
  wildos-ui (>= 0.1.71),
 # The sticky keys shortcut shows its prompt (StickyKeysShortcut on D-Bus).
  wildos-system-dialogs (>= 0.1.28),
@@ -60,6 +63,8 @@ Description: Wild OS changes to Plasma and KWin
     glowing line along the top edge of the docked taskbar;
   * a wallpaper plugin for the Overclock theme's Warp picture that draws
     the W at its centre, lit by the underglow's flowing spectrum;
+  * a video as the wallpaper: a module that plays it over the picture
+    wallpaper, and the tool that tries it and makes its still picture;
   * a KWin effect for docked windows, off until turned on in Settings:
     windows side by side in tab rows, groups shown live at reduced size
     and stepped into with a zoom, and the trail out of a group on the

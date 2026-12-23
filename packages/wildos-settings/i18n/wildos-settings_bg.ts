@@ -3177,6 +3177,50 @@
             <source>Off</source>
             <translation>Изкл.</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>Този компютър не използва видеокарта, затова видеото ви се показва като неподвижна картина.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>Видеото ви се показва като неподвижна картина, защото анимациите са изключени.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>Видеото ви се възпроизвежда без звук и спира на пауза, когато не го виждате.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Това видео е в мрежова папка</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Първо го копирайте на този компютър, след което го изберете отново.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Това видео не може да се възпроизведе</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Фонът ви остава какъвто беше. Видео във формат MP4 или WebM обикновено работи.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Избор на видеоклип</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>Пауза при работа на батерия</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>Видеото ви спира и при икономия на батерията</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Видеоклипове</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19360,6 +19404,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>Secure Boot е включен, затова този компютър трябва да се довери на ключа, с който е подписан драйверът.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Това видео е в мрежова папка</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Първо го копирайте на този компютър, след което го изберете отново.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Това видео не може да се възпроизведе</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Фонът ви остава какъвто беше. Видео във формат MP4 или WebM обикновено работи.</translation>
         </message>
     </context>
     <context>

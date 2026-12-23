@@ -3175,6 +3175,50 @@
             <source>Off</source>
             <translation>オフ</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>この PC ではグラフィックス カードが使われていないため、動画は静止画として表示されます。</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>アニメーションがオフになっているため、動画は静止画として表示されます。</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>動画は音声なしで再生され、見えないときは一時停止します。</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>この動画はネットワーク フォルダーにあります</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>先にこの PC にコピーしてから、もう一度選んでください。</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>この動画は再生できません</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>背景は元のままです。通常、MP4 または WebM の動画なら使えます。</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>動画を選択</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>バッテリー使用時は一時停止する</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>バッテリー節約機能がオンのときも動画は止まります</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>ビデオ</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19345,6 +19389,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>セキュア ブートがオンのため、この PC はドライバーに署名したキーを信頼する必要があります。</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>この動画はネットワーク フォルダーにあります</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>先にこの PC にコピーしてから、もう一度選んでください。</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>この動画は再生できません</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>背景は元のままです。通常、MP4 または WebM の動画なら使えます。</translation>
         </message>
     </context>
     <context>

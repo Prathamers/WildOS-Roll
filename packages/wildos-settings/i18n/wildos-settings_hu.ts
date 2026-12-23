@@ -3175,6 +3175,50 @@
             <source>Off</source>
             <translation>Ki</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>Ez a számítógép nem használ videokártyát, ezért a videó állóképként jelenik meg.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>A videó állóképként jelenik meg, mert az animációk ki vannak kapcsolva.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>A videó hang nélkül megy, és szünetel, amikor nem látható.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Ez a videó hálózati mappában van</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Először másolja erre a számítógépre, majd válassza ki újra.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Ez a videó nem játszható le</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>A háttér változatlan marad. Az MP4 vagy WebM videók általában működnek.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Videó kiválasztása</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>Szüneteltetés akkumulátorról</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>A videó akkumulátorkímélő módban is megáll</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videók</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19345,6 +19389,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>A biztonságos rendszerindítás be van kapcsolva, ezért ennek a PC-nek meg kell bíznia az illesztőprogramot aláíró kulcsban.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Ez a videó hálózati mappában van</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Először másolja erre a számítógépre, majd válassza ki újra.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Ez a videó nem játszható le</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>A háttér változatlan marad. Az MP4 vagy WebM videók általában működnek.</translation>
         </message>
     </context>
     <context>

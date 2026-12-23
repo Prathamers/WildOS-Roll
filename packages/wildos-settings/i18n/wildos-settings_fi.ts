@@ -3177,6 +3177,50 @@
             <source>Off</source>
             <translation>Ei käytössä</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>Tämä tietokone ei käytä näytönohjainta, joten videosi näkyy pysäytyskuvana.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>Videosi näkyy pysäytyskuvana, koska animaatiot on poistettu käytöstä.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>Videosi toistetaan ilman ääntä, ja se keskeytyy, kun et näe sitä.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Tämä video on verkkokansiossa</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Kopioi se ensin tälle tietokoneelle ja valitse se sitten uudelleen.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Tätä videota ei voi toistaa</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Taustasi pysyy ennallaan. MP4- tai WebM-video toimii yleensä.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Valitse video</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>Keskeytä akkukäytössä</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>Videosi pysähtyy myös virransäästön aikana</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videot</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19360,6 +19404,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>Suojattu käynnistys on käytössä, joten tämän tietokoneen on luotettava avaimeen, jolla ajuri on allekirjoitettu.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Tämä video on verkkokansiossa</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Kopioi se ensin tälle tietokoneelle ja valitse se sitten uudelleen.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Tätä videota ei voi toistaa</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Taustasi pysyy ennallaan. MP4- tai WebM-video toimii yleensä.</translation>
         </message>
     </context>
     <context>

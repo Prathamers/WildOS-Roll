@@ -3177,6 +3177,50 @@
             <source>Off</source>
             <translation>Naka-off</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>Walang ginagamit na graphics card ang PC na ito, kaya hindi gumagalaw na larawan ang ipinapakita para sa iyong video.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>Hindi gumagalaw na larawan ang ipinapakita para sa iyong video dahil naka-off ang mga animation.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>Nagpe-play ang iyong video nang walang tunog at humihinto kapag hindi mo ito nakikita.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Nasa network folder ang video na ito</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Kopyahin muna ito sa PC na ito, pagkatapos ay piliin itong muli.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Hindi ma-play ang video na ito</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Nananatili ang iyong background sa dati. Karaniwang gumagana ang MP4 o WebM na video.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Pumili ng video</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>Ihinto kapag naka-baterya</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>Humihinto rin ang iyong video sa battery saver</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Mga Video</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19360,6 +19404,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>Naka-on ang Secure Boot, kaya kailangang pagkatiwalaan ng PC na ito ang key na nag-sign sa driver.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Nasa network folder ang video na ito</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Kopyahin muna ito sa PC na ito, pagkatapos ay piliin itong muli.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Hindi ma-play ang video na ito</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Nananatili ang iyong background sa dati. Karaniwang gumagana ang MP4 o WebM na video.</translation>
         </message>
     </context>
     <context>

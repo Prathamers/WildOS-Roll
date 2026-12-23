@@ -3177,6 +3177,50 @@
             <source>Off</source>
             <translation>Uit</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>Deze pc gebruikt geen grafische kaart, dus je video wordt als stilstaand beeld weergegeven.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>Je video wordt als stilstaand beeld weergegeven omdat animaties zijn uitgeschakeld.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>Je video speelt af zonder geluid en pauzeert wanneer je hem niet kunt zien.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Deze video staat in een netwerkmap</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Kopieer hem eerst naar deze pc en kies hem daarna opnieuw.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Deze video kan niet worden afgespeeld</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Je achtergrond blijft zoals hij was. Een MP4- of WebM-video werkt meestal wel.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Een video kiezen</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>Pauzeren op batterijvoeding</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>Je video staat ook stil bij batterijbesparing</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Video's</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19360,6 +19404,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>Secure Boot staat aan, dus deze pc moet de sleutel vertrouwen waarmee het stuurprogramma is ondertekend.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Deze video staat in een netwerkmap</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Kopieer hem eerst naar deze pc en kies hem daarna opnieuw.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Deze video kan niet worden afgespeeld</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Je achtergrond blijft zoals hij was. Een MP4- of WebM-video werkt meestal wel.</translation>
         </message>
     </context>
     <context>

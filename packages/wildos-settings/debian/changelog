@@ -1,3 +1,10 @@
+wildos-settings (0.1.318) trixie; urgency=medium
+
+  * Personalisation > Background has Choose a video, with a Pause on battery
+    switch, and videos in Files have Set as Wallpaper (#458).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 23 Dec 2026 11:00:00 +0000
+
 wildos-settings (0.1.317) trixie; urgency=medium
 
   * Intel laptops whose firmware leaves the processor's power limits to the

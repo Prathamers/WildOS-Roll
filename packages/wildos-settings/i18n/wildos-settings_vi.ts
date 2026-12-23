@@ -3175,6 +3175,50 @@
             <source>Off</source>
             <translation>Tắt</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>PC này không dùng card đồ họa, nên video của bạn hiển thị dưới dạng ảnh tĩnh.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>Video của bạn hiển thị dưới dạng ảnh tĩnh vì hiệu ứng chuyển động đang tắt.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>Video của bạn phát không có tiếng và tạm dừng khi bạn không nhìn thấy.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Video này nằm trong thư mục mạng</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Hãy sao chép video vào PC này trước, rồi chọn lại.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Không thể phát video này</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Hình nền của bạn vẫn như cũ. Video MP4 hoặc WebM thường dùng được.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Chọn video</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>Tạm dừng khi dùng pin</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>Video của bạn cũng dừng khi bật tiết kiệm pin</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Video</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19345,6 +19389,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>Secure Boot đang bật nên PC này phải tin cậy khóa đã ký trình điều khiển.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Video này nằm trong thư mục mạng</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Hãy sao chép video vào PC này trước, rồi chọn lại.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Không thể phát video này</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Hình nền của bạn vẫn như cũ. Video MP4 hoặc WebM thường dùng được.</translation>
         </message>
     </context>
     <context>

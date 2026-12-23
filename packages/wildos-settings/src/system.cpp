@@ -23,6 +23,9 @@
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QLocale>
+#include <QOffscreenSurface>
+#include <QOpenGLContext>
+#include <QOpenGLFunctions>
 #include <QProcess>
 #include <QRegularExpression>
 #include <QScreen>
@@ -817,6 +820,67 @@ void System::setModeWallpaper(bool light, const QString &path)
     (light ? m_wallpaperPair.light : m_wallpaperPair.dark) = WallpaperPair::plainPath(path);
     WallpaperPair::write(m_wallpaperPair);
     Q_EMIT wallpaperChanged();
+}
+
+void System::setVideoWallpaper(bool light, const QString &video)
+{
+    if (m_preparingVideo) {
+        return;
+    }
+    const QUrl url(video);
+    if (!url.isLocalFile()) {
+        Q_EMIT videoRefused(true);
+        return;
+    }
+    m_preparingVideo = true;
+    Q_EMIT preparingVideoChanged();
+    auto process = new QProcess(this);
+    const auto finish = [this, process, light](int code) {
+        process->deleteLater();
+        const QString picture = QString::fromUtf8(process->readAllStandardOutput()).trimmed();
+        m_preparingVideo = false;
+        Q_EMIT preparingVideoChanged();
+        if (code != 0 || picture.isEmpty()) {
+            Q_EMIT videoRefused(code == 4);
+        } else if (m_wallpaperPair.on) {
+            setModeWallpaper(light, picture);
+        } else {
+            setWallpaper(picture);
+        }
+    };
+    connect(process, &QProcess::finished, this, [finish](int code, QProcess::ExitStatus status) {
+        finish(status == QProcess::NormalExit ? code : -1);
+    });
+    connect(process, &QProcess::errorOccurred, this, [finish](QProcess::ProcessError error) {
+        if (error == QProcess::FailedToStart) {
+            finish(-1);
+        }
+    });
+    // It gives up by itself well before this, unless the video hung it.
+    QTimer::singleShot(30000, process, &QProcess::kill);
+    process->start(QStringLiteral("/usr/libexec/wildos/live-wallpaper"), {QStringLiteral("prepare"), url.toLocalFile()});
+}
+
+bool System::isVideoWallpaper(const QString &path) const
+{
+    return path.contains(QLatin1String("/wildos/live-wallpapers/")) && QFileInfo(QFileInfo(path).path() + QStringLiteral("/video")).isSymLink();
+}
+
+bool System::softwareGraphics() const
+{
+    static const bool software = [] {
+        QOpenGLContext context;
+        QOffscreenSurface surface;
+        surface.create();
+        if (!context.create() || !context.makeCurrent(&surface)) {
+            return true;
+        }
+        const auto *name = reinterpret_cast<const char *>(context.functions()->glGetString(GL_RENDERER));
+        const QByteArray renderer = QByteArray(name ? name : "").toLower();
+        context.doneCurrent();
+        return renderer.contains("llvmpipe") || renderer.contains("softpipe") || renderer.contains("swiftshader") || renderer.contains("software");
+    }();
+    return software;
 }
 
 void System::readLockWallpaper()

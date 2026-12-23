@@ -3177,6 +3177,50 @@
             <source>Off</source>
             <translation>बंद</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>हा PC ग्राफिक्स कार्ड वापरत नाही, त्यामुळे तुमचा व्हिडिओ स्थिर चित्र म्हणून दिसतो.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>अ‍ॅनिमेशन बंद असल्यामुळे तुमचा व्हिडिओ स्थिर चित्र म्हणून दिसतो.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>तुमचा व्हिडिओ आवाजाशिवाय चालतो आणि तुम्हाला तो दिसत नसताना थांबतो.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>हा व्हिडिओ नेटवर्क फोल्डरमध्ये आहे</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>आधी तो या PC वर कॉपी करा, नंतर पुन्हा निवडा.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>हा व्हिडिओ चालवता येत नाही</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>तुमची पार्श्वभूमी होती तशीच आहे. MP4 किंवा WebM व्हिडिओ सहसा चालतो.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>व्हिडिओ निवडा</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>बॅटरीवर असताना थांबवा</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>बॅटरी सेव्हरमध्येही तुमचा व्हिडिओ थांबतो</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>व्हिडिओ</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19360,6 +19404,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>Secure Boot चालू आहे, त्यामुळे ज्या की ने ड्रायव्हरवर स्वाक्षरी केली आहे तिच्यावर या PC ने विश्वास ठेवणे आवश्यक आहे.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>हा व्हिडिओ नेटवर्क फोल्डरमध्ये आहे</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>आधी तो या PC वर कॉपी करा, नंतर पुन्हा निवडा.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>हा व्हिडिओ चालवता येत नाही</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>तुमची पार्श्वभूमी होती तशीच आहे. MP4 किंवा WebM व्हिडिओ सहसा चालतो.</translation>
         </message>
     </context>
     <context>

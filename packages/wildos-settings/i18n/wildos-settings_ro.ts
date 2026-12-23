@@ -3179,6 +3179,50 @@
             <source>Off</source>
             <translation>Dezactivat</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>Acest PC nu folosește o placă grafică, așa că videoclipul dvs. apare ca imagine statică.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>Videoclipul dvs. apare ca imagine statică deoarece animațiile sunt dezactivate.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>Videoclipul dvs. rulează fără sunet și se oprește temporar când nu îl puteți vedea.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Acest videoclip se află într-un folder de rețea</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Copiați-l mai întâi pe acest PC, apoi alegeți-l din nou.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Acest videoclip nu poate fi redat</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Fundalul dvs. rămâne așa cum era. Un videoclip MP4 sau WebM funcționează de obicei.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Alegere videoclip</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>Pauză pe baterie</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>Videoclipul dvs. se oprește și cu economizorul de baterie</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videoclipuri</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19375,6 +19419,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>Bootul securizat este activat, așa că acest PC trebuie să aibă încredere în cheia care a semnat driverul.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Acest videoclip se află într-un folder de rețea</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Copiați-l mai întâi pe acest PC, apoi alegeți-l din nou.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Acest videoclip nu poate fi redat</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Fundalul dvs. rămâne așa cum era. Un videoclip MP4 sau WebM funcționează de obicei.</translation>
         </message>
     </context>
     <context>

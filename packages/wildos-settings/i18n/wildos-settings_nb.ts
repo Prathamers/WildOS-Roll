@@ -3177,6 +3177,50 @@
             <source>Off</source>
             <translation>Av</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>Denne PC-en bruker ikke noe grafikkort, så videoen din vises som et stillbilde.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>Videoen din vises som et stillbilde fordi animasjoner er slått av.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>Videoen din spilles av uten lyd og settes på pause når du ikke kan se den.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Denne videoen ligger i en nettverksmappe</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Kopier den til denne PC-en først, og velg den på nytt.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Denne videoen kan ikke spilles av</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Bakgrunnen din er som før. En MP4- eller WebM-video fungerer vanligvis.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Velg en video</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>Sett på pause ved batteridrift</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>Videoen din står også stille ved batterisparing</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videoer</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19360,6 +19404,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>Sikker oppstart er på, så denne PC-en må stole på nøkkelen driveren er signert med.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Denne videoen ligger i en nettverksmappe</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Kopier den til denne PC-en først, og velg den på nytt.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Denne videoen kan ikke spilles av</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Bakgrunnen din er som før. En MP4- eller WebM-video fungerer vanligvis.</translation>
         </message>
     </context>
     <context>

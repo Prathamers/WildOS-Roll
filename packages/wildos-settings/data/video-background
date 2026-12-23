@@ -1,0 +1,19 @@
+#!/bin/sh
+# "Set as Wallpaper" on a video in Files (org.wildos.video-background.desktop).
+# Settings > Personalisation > Background does the same with its own words.
+set -u
+
+# In the person's language (wildos-ui), or in English without it.
+say() {
+    wildos-text "$1" 2>/dev/null || printf '%s\n' "$1"
+}
+
+/usr/libexec/wildos/live-wallpaper set "$1" >/dev/null 2>&1
+case $? in
+0) exit 0 ;;
+4) notify-send --app-name="Wild OS" --icon=dialog-warning \
+    "$(say "This video is in a network folder")" "$(say "Copy it to this PC first, then choose it again.")" ;;
+*) notify-send --app-name="Wild OS" --icon=dialog-warning \
+    "$(say "This video can't be played")" "$(say "Your background stays as it was. An MP4 or WebM video usually works.")" ;;
+esac
+exit 1

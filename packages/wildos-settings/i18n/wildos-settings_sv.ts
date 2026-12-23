@@ -3177,6 +3177,50 @@
             <source>Off</source>
             <translation>Av</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>Den här datorn använder inget grafikkort, så din video visas som en stillbild.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>Din video visas som en stillbild eftersom animeringar är avstängda.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>Din video spelas upp utan ljud och pausas när du inte kan se den.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Den här videon ligger i en nätverksmapp</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Kopiera den till den här datorn först och välj den sedan igen.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Det går inte att spela upp den här videon</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Din bakgrund är som den var. En MP4- eller WebM-video brukar fungera.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Välj en video</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>Pausa vid batteridrift</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>Din video står också stilla i batterisparläge</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videoklipp</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19360,6 +19404,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>Säker start är på, så den här datorn måste lita på nyckeln som drivrutinen är signerad med.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Den här videon ligger i en nätverksmapp</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Kopiera den till den här datorn först och välj den sedan igen.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Det går inte att spela upp den här videon</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Din bakgrund är som den var. En MP4- eller WebM-video brukar fungera.</translation>
         </message>
     </context>
     <context>

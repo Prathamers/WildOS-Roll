@@ -3175,6 +3175,50 @@
             <source>Off</source>
             <translation>ปิด</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>พีซีเครื่องนี้ไม่ได้ใช้การ์ดแสดงผล วิดีโอของคุณจึงแสดงเป็นภาพนิ่ง</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>วิดีโอของคุณแสดงเป็นภาพนิ่งเพราะปิดภาพเคลื่อนไหวไว้</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>วิดีโอของคุณเล่นโดยไม่มีเสียงและหยุดชั่วคราวเมื่อคุณมองไม่เห็น</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>วิดีโอนี้อยู่ในโฟลเดอร์เครือข่าย</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>คัดลอกมาไว้ในพีซีเครื่องนี้ก่อน แล้วเลือกอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>เล่นวิดีโอนี้ไม่ได้</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>พื้นหลังของคุณยังเหมือนเดิม โดยทั่วไปวิดีโอ MP4 หรือ WebM จะใช้ได้</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>เลือกวิดีโอ</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>หยุดชั่วคราวเมื่อใช้แบตเตอรี่</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>วิดีโอของคุณจะหยุดในโหมดประหยัดแบตเตอรี่ด้วย</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>วิดีโอ</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19345,6 +19389,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>Secure Boot เปิดอยู่ พีซีเครื่องนี้จึงต้องเชื่อถือคีย์ที่ใช้ลงนามไดรเวอร์</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>วิดีโอนี้อยู่ในโฟลเดอร์เครือข่าย</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>คัดลอกมาไว้ในพีซีเครื่องนี้ก่อน แล้วเลือกอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>เล่นวิดีโอนี้ไม่ได้</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>พื้นหลังของคุณยังเหมือนเดิม โดยทั่วไปวิดีโอ MP4 หรือ WebM จะใช้ได้</translation>
         </message>
     </context>
     <context>

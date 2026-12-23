@@ -1,3 +1,13 @@
+wildos-shell (0.1.122) trixie; urgency=medium
+
+  * A video can be the wallpaper (#458). It loops without sound over a still
+    picture made from it, decoded once however many screens show it, and
+    pauses while nobody can see it, in games and on battery. The still
+    picture is what shows without a graphics card, or when the video is
+    gone or can't be played.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 23 Dec 2026 11:00:00 +0000
+
 wildos-shell (0.1.121) trixie; urgency=medium
 
   * Five more screen savers, beside the ones there are: Sunset, Drift, Night

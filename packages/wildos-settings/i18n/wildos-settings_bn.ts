@@ -3177,6 +3177,50 @@
             <source>Off</source>
             <translation>বন্ধ</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>এই PC-তে কোনো গ্রাফিক্স কার্ড ব্যবহার হচ্ছে না, তাই আপনার ভিডিও স্থির ছবি হিসেবে দেখায়।</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>অ্যানিমেশন বন্ধ থাকায় আপনার ভিডিও স্থির ছবি হিসেবে দেখায়।</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>আপনার ভিডিও শব্দ ছাড়া চলে এবং আপনি দেখতে না পেলে থেমে থাকে।</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>এই ভিডিওটি একটি নেটওয়ার্ক ফোল্ডারে আছে</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>আগে এটি এই PC-তে কপি করুন, তারপর আবার বেছে নিন।</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>এই ভিডিওটি চালানো যাচ্ছে না</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>আপনার ব্যাকগ্রাউন্ড আগের মতোই আছে। MP4 বা WebM ভিডিও সাধারণত কাজ করে।</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>ভিডিও বেছে নিন</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>ব্যাটারিতে চললে থামান</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>ব্যাটারি সেভারেও আপনার ভিডিও থেমে থাকে</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>ভিডিও</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19360,6 +19404,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>সিকিউর বুট চালু আছে, তাই যে কী দিয়ে ড্রাইভারটি সাইন করা হয়েছে, এই পিসিকে সেটি বিশ্বাস করতে হবে।</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>এই ভিডিওটি একটি নেটওয়ার্ক ফোল্ডারে আছে</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>আগে এটি এই PC-তে কপি করুন, তারপর আবার বেছে নিন।</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>এই ভিডিওটি চালানো যাচ্ছে না</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>আপনার ব্যাকগ্রাউন্ড আগের মতোই আছে। MP4 বা WebM ভিডিও সাধারণত কাজ করে।</translation>
         </message>
     </context>
     <context>

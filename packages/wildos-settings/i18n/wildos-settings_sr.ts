@@ -3179,6 +3179,50 @@
             <source>Off</source>
             <translation>Искључено</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>Овај рачунар не користи графичку картицу, па се ваш видео приказује као непокретна слика.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>Ваш видео се приказује као непокретна слика јер су анимације искључене.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>Ваш видео се репродукује без звука и паузира када га не видите.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Овај видео је у мрежној фасцикли</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Прво га копирајте на овај рачунар, па га поново изаберите.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Овај видео не може да се репродукује</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Ваша позадина остаје каква је била. MP4 или WebM видео обично ради.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Изабери видео</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>Паузирај при раду на батерију</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>Ваш видео мирује и уз штедњу батерије</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Видео снимци</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19375,6 +19419,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>Secure Boot је укључен, па овај рачунар мора да верује кључу којим је потписан драјвер.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Овај видео је у мрежној фасцикли</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Прво га копирајте на овај рачунар, па га поново изаберите.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Овај видео не може да се репродукује</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Ваша позадина остаје каква је била. MP4 или WebM видео обично ради.</translation>
         </message>
     </context>
     <context>

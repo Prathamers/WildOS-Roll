@@ -3177,6 +3177,50 @@
             <source>Off</source>
             <translation>முடக்கத்தில்</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>இந்த PC கிராபிக்ஸ் கார்டைப் பயன்படுத்தவில்லை, எனவே உங்கள் வீடியோ நிலையான படமாகக் காட்டப்படுகிறது.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>அனிமேஷன்கள் முடக்கப்பட்டுள்ளதால் உங்கள் வீடியோ நிலையான படமாகக் காட்டப்படுகிறது.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>உங்கள் வீடியோ ஒலியின்றி இயங்கும், நீங்கள் அதைப் பார்க்க முடியாதபோது இடைநிற்கும்.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>இந்த வீடியோ நெட்வொர்க் கோப்புறையில் உள்ளது</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>முதலில் இதை இந்த PC-க்கு நகலெடுத்து, பிறகு மீண்டும் தேர்ந்தெடுக்கவும்.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>இந்த வீடியோவை இயக்க முடியவில்லை</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>உங்கள் பின்னணி முன்பு இருந்தபடியே உள்ளது. MP4 அல்லது WebM வீடியோ பொதுவாக வேலை செய்யும்.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>வீடியோவைத் தேர்ந்தெடு</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>பேட்டரியில் இயங்கும்போது இடைநிறுத்து</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>பேட்டரி சேமிப்பானிலும் உங்கள் வீடியோ நின்றுவிடும்</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>வீடியோக்கள்</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19360,6 +19404,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>Secure Boot இயக்கத்தில் உள்ளது, எனவே இயக்கியில் கையொப்பமிட்ட விசையை இந்தக் கணினி நம்ப வேண்டும்.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>இந்த வீடியோ நெட்வொர்க் கோப்புறையில் உள்ளது</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>முதலில் இதை இந்த PC-க்கு நகலெடுத்து, பிறகு மீண்டும் தேர்ந்தெடுக்கவும்.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>இந்த வீடியோவை இயக்க முடியவில்லை</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>உங்கள் பின்னணி முன்பு இருந்தபடியே உள்ளது. MP4 அல்லது WebM வீடியோ பொதுவாக வேலை செய்யும்.</translation>
         </message>
     </context>
     <context>

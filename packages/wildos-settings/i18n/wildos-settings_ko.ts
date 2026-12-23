@@ -3175,6 +3175,50 @@
             <source>Off</source>
             <translation>꺼짐</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>이 PC에서 그래픽 카드를 사용하고 있지 않아 동영상이 정지 이미지로 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>애니메이션이 꺼져 있어 동영상이 정지 이미지로 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>동영상은 소리 없이 재생되며 보이지 않을 때는 일시 중지됩니다.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>이 동영상은 네트워크 폴더에 있습니다</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>먼저 이 PC에 복사한 다음 다시 선택하세요.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>이 동영상을 재생할 수 없습니다</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>배경은 그대로 유지됩니다. MP4 또는 WebM 동영상은 대부분 사용할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>동영상 선택</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>배터리 사용 시 일시 중지</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>배터리 절약 모드에서도 동영상이 멈춥니다</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>비디오</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19345,6 +19389,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>보안 부팅이 켜져 있으므로 이 PC가 드라이버에 서명한 키를 신뢰해야 합니다.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>이 동영상은 네트워크 폴더에 있습니다</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>먼저 이 PC에 복사한 다음 다시 선택하세요.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>이 동영상을 재생할 수 없습니다</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>배경은 그대로 유지됩니다. MP4 또는 WebM 동영상은 대부분 사용할 수 있습니다.</translation>
         </message>
     </context>
     <context>

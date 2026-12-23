@@ -2,22 +2,61 @@ import QtQuick
 import QtCore
 import QtQuick.Dialogs
 import QtQuick.Layouts
+import org.kde.plasma.private.battery
 import WildOS.Settings
 import WildOS.UI as UI
 
-// Background: every installed wallpaper, or a photo of your own. Changes
-// apply straight away. With a different wallpaper in dark mode, the two
+// Background: every installed wallpaper, or a photo or video of your own.
+// Changes apply straight away. With a different wallpaper in dark mode, the two
 // cards at the top say which one the pictures below are for.
 PageScroll {
     id: page
 
     property bool forLight: System.lightMode
 
+    readonly property bool videoShown: System.modeWallpapers
+        ? System.isVideoWallpaper(System.lightWallpaper) || System.isVideoWallpaper(System.darkWallpaper)
+        : System.isVideoWallpaper(System.wallpaper)
+    // What to expect of a video, or why it stands still.
+    readonly property string videoNote: !videoShown ? "" : System.softwareGraphics()
+        ? qsTr("This PC has no graphics card in use, so your video shows as a still picture.")
+        : UI.Style.reducedMotion ? qsTr("Your video shows as a still picture because animations are turned off.")
+        : qsTr("Your video plays without sound and pauses when you can't see it.")
+
     function choose(path) {
         if (System.modeWallpapers) {
             System.setModeWallpaper(forLight, path);
         } else {
             System.setWallpaper(path);
+        }
+    }
+
+    BatteryControlModel {
+        id: battery
+    }
+
+    Notice {
+        id: notice
+
+        Connections {
+            target: System
+            function onVideoRefused(onNetwork) {
+                if (onNetwork) {
+                    notice.show(qsTr("This video is in a network folder"), qsTr("Copy it to this PC first, then choose it again."), true);
+                } else {
+                    notice.show(qsTr("This video can't be played"), qsTr("Your background stays as it was. An MP4 or WebM video usually works."), true);
+                }
+                page.contentY = 0;
+            }
+            function onWallpaperChanged() {
+                notice.hide();
+            }
+            // Another video is being tried.
+            function onPreparingVideoChanged() {
+                if (System.preparingVideo) {
+                    notice.hide();
+                }
+            }
         }
     }
 
@@ -45,17 +84,30 @@ PageScroll {
 
             UI.Label {
                 Layout.fillWidth: true
-                text: qsTr("Pictures look best when they are darker at the bottom, so the taskbar sits comfortably.")
+                text: page.videoShown ? page.videoNote
+                    : qsTr("Pictures look best when they are darker at the bottom, so the taskbar sits comfortably.")
                 color: UI.Style.inkMuted
                 wrapMode: Text.Wrap
                 elide: Text.ElideNone
             }
 
-            UI.Button {
+            Flow {
+                Layout.fillWidth: true
                 Layout.topMargin: 6
-                text: qsTr("Choose a photo")
-                iconName: "image"
-                onClicked: photoDialog.open()
+                spacing: 8
+
+                UI.Button {
+                    text: qsTr("Choose a photo")
+                    iconName: "image"
+                    onClicked: photoDialog.open()
+                }
+
+                UI.Button {
+                    text: qsTr("Choose a video")
+                    iconName: "video"
+                    busy: System.preparingVideo
+                    onClicked: videoDialog.open()
+                }
             }
         }
     }
@@ -90,6 +142,35 @@ PageScroll {
                     sketch: false
                     Accessible.ignored: true
                 }
+            }
+        }
+    }
+
+    UI.Label {
+        Layout.fillWidth: true
+        visible: System.modeWallpapers && page.videoShown
+        text: page.videoNote
+        color: UI.Style.inkMuted
+        wrapMode: Text.Wrap
+        elide: Text.ElideNone
+    }
+
+    UI.Card {
+        Layout.fillWidth: true
+        visible: page.videoShown && battery.hasInternalBatteries && battery.hasCumulative
+
+        UI.SettingRow {
+            width: parent.width
+            title: qsTr("Pause on battery")
+            description: qsTr("Your video also stands still in battery saver")
+            status: pauseToggle.checked ? qsTr("On") : qsTr("Off")
+
+            UI.Toggle {
+                id: pauseToggle
+                anchors.verticalCenter: parent.verticalCenter
+                checked: System.config("wildosrc", "LiveWallpaper", "PauseOnBattery", true)
+                Accessible.name: qsTr("Pause on battery")
+                onToggled: System.setConfig("wildosrc", "LiveWallpaper", "PauseOnBattery", checked)
             }
         }
     }
@@ -134,6 +215,14 @@ PageScroll {
                 iconName: "image"
                 onClicked: photoDialog.open()
             }
+
+            UI.Button {
+                visible: System.modeWallpapers
+                text: qsTr("Choose a video")
+                iconName: "video"
+                busy: System.preparingVideo
+                onClicked: videoDialog.open()
+            }
         }
 
         WallpaperGrid {
@@ -148,5 +237,13 @@ PageScroll {
         nameFilters: [qsTr("Pictures (*.jpg *.jpeg *.png *.webp)")]
         currentFolder: StandardPaths.writableLocation(StandardPaths.PicturesLocation)
         onAccepted: page.choose(selectedFile.toString())
+    }
+
+    FileDialog {
+        id: videoDialog
+        title: qsTr("Choose a video")
+        nameFilters: [qsTr("Videos") + " (*.mp4 *.m4v *.mov *.webm *.mkv *.avi *.mpg *.mpeg *.ogv *.wmv)"]
+        currentFolder: StandardPaths.writableLocation(StandardPaths.MoviesLocation)
+        onAccepted: System.setVideoWallpaper(page.forLight, selectedFile.toString())
     }
 }

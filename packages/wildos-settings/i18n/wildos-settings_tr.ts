@@ -3175,6 +3175,50 @@
             <source>Off</source>
             <translation>Kapalı</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>Bu bilgisayar bir ekran kartı kullanmıyor, bu nedenle videonuz sabit bir resim olarak gösteriliyor.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>Animasyonlar kapalı olduğu için videonuz sabit bir resim olarak gösteriliyor.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>Videonuz sessiz oynatılır ve siz göremediğinizde duraklar.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Bu video bir ağ klasöründe</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Önce bu bilgisayara kopyalayın, sonra yeniden seçin.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Bu video oynatılamıyor</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Arka planınız olduğu gibi kalıyor. MP4 veya WebM videolar genellikle çalışır.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Video seç</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>Pildeyken duraklat</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>Videonuz pil tasarrufunda da durur</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videolar</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19345,6 +19389,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>Güvenli Önyükleme açık, bu yüzden bu bilgisayarın sürücüyü imzalayan anahtara güvenmesi gerekir.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Bu video bir ağ klasöründe</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Önce bu bilgisayara kopyalayın, sonra yeniden seçin.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Bu video oynatılamıyor</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Arka planınız olduğu gibi kalıyor. MP4 veya WebM videolar genellikle çalışır.</translation>
         </message>
     </context>
     <context>

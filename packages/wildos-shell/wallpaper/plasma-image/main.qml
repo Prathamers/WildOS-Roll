@@ -129,6 +129,39 @@ WallpaperItem {
         }
     }
 
+    // Wild OS: a picture made from a video has the video played over it
+    // (WildOS.LiveWallpaper). Asked for only then, so nobody else's
+    // plasmashell loads what plays videos.
+    Loader {
+        id: live
+        anchors.fill: parent
+        active: root.pluginName === "org.kde.image" && String(root.configuration.Image).indexOf("/wildos/live-wallpapers/") !== -1
+        onActiveChanged: load()
+        Component.onCompleted: load()
+
+        function load(): void {
+            if (active && sourceComponent === null) {
+                sourceComponent = Qt.createComponent("WildOS.LiveWallpaper", "LiveVideo");
+            }
+        }
+
+        Binding {
+            target: live.item
+            property: "picture"
+            value: String(root.configuration.Image)
+        }
+        Binding {
+            target: live.item
+            property: "fit"
+            value: root.configuration.FillMode
+        }
+        Binding {
+            target: live.item
+            property: "ratio"
+            value: root.pixels && root.pixels.ratio > 0 ? root.pixels.ratio : Screen.devicePixelRatio
+        }
+    }
+
     Component.onDestruction: {
         if (root.pluginName === "org.kde.slideshow") {
             root.configuration.writeConfig(); // Save the last position

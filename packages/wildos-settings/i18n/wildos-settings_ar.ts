@@ -3185,6 +3185,50 @@
             <source>Off</source>
             <translation>إيقاف</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>لا تُستخدم بطاقة رسومات في هذا الكمبيوتر، لذلك يظهر الفيديو كصورة ثابتة.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>يظهر الفيديو كصورة ثابتة لأن الحركات متوقفة.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>يعمل الفيديو بلا صوت ويتوقف مؤقتًا عندما لا يمكنك رؤيته.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>هذا الفيديو في مجلد على الشبكة</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>انسخه إلى هذا الكمبيوتر أولاً، ثم اختره مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>لا يمكن تشغيل هذا الفيديو</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>بقيت خلفيتك كما كانت. عادةً ما يعمل فيديو بتنسيق MP4 أو WebM.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>اختيار فيديو</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>إيقاف مؤقت عند استخدام البطارية</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>يتوقف الفيديو أيضًا عند تشغيل توفير البطارية</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>مقاطع الفيديو</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19420,6 +19464,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>التمهيد الآمن قيد التشغيل، لذلك يجب أن يثق هذا الكمبيوتر بالمفتاح الذي وُقّع به برنامج التشغيل.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>هذا الفيديو في مجلد على الشبكة</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>انسخه إلى هذا الكمبيوتر أولاً، ثم اختره مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>لا يمكن تشغيل هذا الفيديو</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>بقيت خلفيتك كما كانت. عادةً ما يعمل فيديو بتنسيق MP4 أو WebM.</translation>
         </message>
     </context>
     <context>

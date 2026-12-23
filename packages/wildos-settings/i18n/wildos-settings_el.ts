@@ -3177,6 +3177,50 @@
             <source>Off</source>
             <translation>Ανενεργό</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>Αυτός ο υπολογιστής δεν χρησιμοποιεί κάρτα γραφικών, γι' αυτό το βίντεό σας εμφανίζεται ως ακίνητη εικόνα.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>Το βίντεό σας εμφανίζεται ως ακίνητη εικόνα επειδή οι κινήσεις είναι απενεργοποιημένες.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>Το βίντεό σας παίζει χωρίς ήχο και σταματά προσωρινά όταν δεν μπορείτε να το δείτε.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Αυτό το βίντεο βρίσκεται σε φάκελο δικτύου</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Αντιγράψτε το πρώτα σε αυτόν τον υπολογιστή και μετά επιλέξτε το ξανά.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Δεν είναι δυνατή η αναπαραγωγή αυτού του βίντεο</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Το φόντο σας παραμένει όπως ήταν. Ένα βίντεο MP4 ή WebM συνήθως λειτουργεί.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Επιλογή βίντεο</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>Παύση με μπαταρία</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>Το βίντεό σας σταματά και στην εξοικονόμηση μπαταρίας</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Βίντεο</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19360,6 +19404,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>Η Ασφαλής εκκίνηση είναι ενεργή, οπότε αυτός ο υπολογιστής πρέπει να εμπιστευτεί το κλειδί που υπέγραψε το πρόγραμμα οδήγησης.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Αυτό το βίντεο βρίσκεται σε φάκελο δικτύου</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Αντιγράψτε το πρώτα σε αυτόν τον υπολογιστή και μετά επιλέξτε το ξανά.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Δεν είναι δυνατή η αναπαραγωγή αυτού του βίντεο</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Το φόντο σας παραμένει όπως ήταν. Ένα βίντεο MP4 ή WebM συνήθως λειτουργεί.</translation>
         </message>
     </context>
     <context>

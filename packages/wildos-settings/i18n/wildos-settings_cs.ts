@@ -3179,6 +3179,50 @@
             <source>Off</source>
             <translation>Vypnuto</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>Tento počítač nepoužívá grafickou kartu, proto se vaše video zobrazuje jako nehybný obrázek.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>Vaše video se zobrazuje jako nehybný obrázek, protože jsou vypnuté animace.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>Vaše video se přehrává bez zvuku a pozastaví se, když ho nevidíte.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Toto video je v síťové složce</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Nejprve ho zkopírujte do tohoto počítače a pak ho vyberte znovu.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Toto video nelze přehrát</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Vaše pozadí zůstává, jak bylo. Video MP4 nebo WebM obvykle funguje.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Vybrat video</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>Pozastavit při napájení z baterie</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>Vaše video se zastaví i v režimu spořiče baterie</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videa</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19375,6 +19419,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>Zabezpečené spuštění je zapnuté, takže tento počítač musí důvěřovat klíči, kterým je ovladač podepsaný.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Toto video je v síťové složce</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Nejprve ho zkopírujte do tohoto počítače a pak ho vyberte znovu.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Toto video nelze přehrát</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Vaše pozadí zůstává, jak bylo. Video MP4 nebo WebM obvykle funguje.</translation>
         </message>
     </context>
     <context>

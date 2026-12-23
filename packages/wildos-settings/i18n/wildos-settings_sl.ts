@@ -3181,6 +3181,50 @@
             <source>Off</source>
             <translation>Izklopljeno</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>Ta računalnik ne uporablja grafične kartice, zato je vaš videoposnetek prikazan kot mirujoča slika.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>Vaš videoposnetek je prikazan kot mirujoča slika, ker so animacije izklopljene.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>Vaš videoposnetek se predvaja brez zvoka in se začasno ustavi, ko ga ne vidite.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Ta videoposnetek je v omrežni mapi</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Najprej ga kopirajte v ta računalnik in ga nato znova izberite.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Tega videoposnetka ni mogoče predvajati</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Vaše ozadje ostane, kot je bilo. Videoposnetek MP4 ali WebM običajno deluje.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Izberi videoposnetek</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>Začasno ustavi pri napajanju iz baterije</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>Vaš videoposnetek miruje tudi pri varčevanju z baterijo</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videoposnetki</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19390,6 +19434,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>Varni zagon je vklopljen, zato mora ta računalnik zaupati ključu, s katerim je podpisan gonilnik.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Ta videoposnetek je v omrežni mapi</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Najprej ga kopirajte v ta računalnik in ga nato znova izberite.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Tega videoposnetka ni mogoče predvajati</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Vaše ozadje ostane, kot je bilo. Videoposnetek MP4 ali WebM običajno deluje.</translation>
         </message>
     </context>
     <context>

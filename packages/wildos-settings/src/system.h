@@ -107,6 +107,10 @@ class System : public QObject
     Q_PROPERTY(bool modeWallpapers READ modeWallpapers NOTIFY wallpaperChanged)
     Q_PROPERTY(QString lightWallpaper READ lightWallpaper NOTIFY wallpaperChanged)
     Q_PROPERTY(QString darkWallpaper READ darkWallpaper NOTIFY wallpaperChanged)
+    // A video chosen as the wallpaper is a still picture made from it, and
+    // the desktop plays the video over that (wildos-shell's livepicture.h).
+    // One is being made.
+    Q_PROPERTY(bool preparingVideo READ preparingVideo NOTIFY preparingVideoChanged)
     Q_PROPERTY(bool lightMode READ lightMode NOTIFY colourSchemeChanged)
     Q_PROPERTY(bool transparency READ transparency NOTIFY transparencyChanged)
     Q_PROPERTY(int textScale READ textScale NOTIFY textScaleChanged)
@@ -207,6 +211,7 @@ public:
     bool modeWallpapers() const { return m_wallpaperPair.on; }
     QString lightWallpaper() const { return m_wallpaperPair.light; }
     QString darkWallpaper() const { return m_wallpaperPair.dark; }
+    bool preparingVideo() const { return m_preparingVideo; }
     bool lightMode() const;
     QString slideshowFolder() const { return m_slideshowFolder; }
     bool transparency() const;
@@ -267,6 +272,12 @@ public:
     Q_INVOKABLE void setWallpaper(const QString &path);
     Q_INVOKABLE void setModeWallpapers(bool on);
     Q_INVOKABLE void setModeWallpaper(bool light, const QString &path);
+    // Tries the video, then sets it like a picture. videoRefused says why
+    // not, and the wallpaper stays as it was.
+    Q_INVOKABLE void setVideoWallpaper(bool light, const QString &video);
+    Q_INVOKABLE bool isVideoWallpaper(const QString &path) const;
+    // The processor draws the screen, so a video stays a still picture.
+    Q_INVOKABLE bool softwareGraphics() const;
     Q_INVOKABLE void setLockWallpaper(const QString &path);
     Q_INVOKABLE void setAccent(const QColor &colour);
     // Light or dark: WildOS or WildOSLight, once that scheme is installed.
@@ -332,6 +343,9 @@ Q_SIGNALS:
     void colourSchemeChanged();
     void wallpaperChanged();
     void lockWallpaperChanged();
+    void preparingVideoChanged();
+    // `onNetwork`: it is in a folder on another computer.
+    void videoRefused(bool onNetwork);
     void taskbarHidingChanged();
     void taskbarCentredChanged();
     void taskbarFloatingChanged();
@@ -406,6 +420,7 @@ private:
     bool m_taskbarWinModeStatus = true;
     bool m_slideshow = false;
     WallpaperPair::Pair m_wallpaperPair;
+    bool m_preparingVideo = false;
     QString m_slideshowFolder;
     int m_textScale = 100;
     QString m_fontFamily;

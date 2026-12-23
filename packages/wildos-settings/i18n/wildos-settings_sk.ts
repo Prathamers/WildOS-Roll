@@ -3179,6 +3179,50 @@
             <source>Off</source>
             <translation>Vypnuté</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>Tento počítač nepoužíva grafickú kartu, preto sa vaše video zobrazuje ako nehybný obrázok.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>Vaše video sa zobrazuje ako nehybný obrázok, pretože sú vypnuté animácie.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>Vaše video sa prehráva bez zvuku a pozastaví sa, keď ho nevidíte.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Toto video je v sieťovom priečinku</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Najprv ho skopírujte do tohto počítača a potom ho vyberte znova.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Toto video sa nedá prehrať</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Vaše pozadie zostáva, ako bolo. Video MP4 alebo WebM zvyčajne funguje.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Vybrať video</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>Pozastaviť pri napájaní z batérie</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>Vaše video sa zastaví aj v režime šetriča batérie</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videá</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19375,6 +19419,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>Zabezpečené spustenie je zapnuté, takže tento počítač musí dôverovať kľúču, ktorým je ovládač podpísaný.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Toto video je v sieťovom priečinku</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Najprv ho skopírujte do tohto počítača a potom ho vyberte znova.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Toto video sa nedá prehrať</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Vaše pozadie zostáva, ako bolo. Video MP4 alebo WebM zvyčajne funguje.</translation>
         </message>
     </context>
     <context>

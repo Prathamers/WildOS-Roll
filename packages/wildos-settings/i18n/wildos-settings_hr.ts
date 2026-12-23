@@ -3179,6 +3179,50 @@
             <source>Off</source>
             <translation>Isključeno</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>Ovo računalo ne koristi grafičku karticu, pa se vaš videozapis prikazuje kao nepomična slika.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>Vaš videozapis prikazuje se kao nepomična slika jer su animacije isključene.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>Vaš videozapis reproducira se bez zvuka i pauzira kada ga ne vidite.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Ovaj videozapis nalazi se u mrežnoj mapi</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Najprije ga kopirajte na ovo računalo, a zatim ga ponovno odaberite.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Ovaj videozapis nije moguće reproducirati</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Vaša pozadina ostaje kakva je bila. Videozapis u formatu MP4 ili WebM obično radi.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Odaberi videozapis</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>Pauziraj pri radu na bateriju</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>Vaš videozapis miruje i uz štednju baterije</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videozapisi</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19375,6 +19419,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>Secure Boot je uključen, pa ovo računalo mora vjerovati ključu kojim je potpisan upravljački program.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Ovaj videozapis nalazi se u mrežnoj mapi</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Najprije ga kopirajte na ovo računalo, a zatim ga ponovno odaberite.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Ovaj videozapis nije moguće reproducirati</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Vaša pozadina ostaje kakva je bila. Videozapis u formatu MP4 ili WebM obično radi.</translation>
         </message>
     </context>
     <context>

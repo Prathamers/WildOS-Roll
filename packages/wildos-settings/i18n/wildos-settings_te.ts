@@ -3177,6 +3177,50 @@
             <source>Off</source>
             <translation>ఆఫ్</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>ఈ PC గ్రాఫిక్స్ కార్డ్‌ను ఉపయోగించడం లేదు, కాబట్టి మీ వీడియో నిశ్చల చిత్రంగా కనిపిస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>యానిమేషన్‌లు ఆఫ్‌లో ఉన్నందున మీ వీడియో నిశ్చల చిత్రంగా కనిపిస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>మీ వీడియో శబ్దం లేకుండా ప్లే అవుతుంది, మీకు కనిపించనప్పుడు పాజ్ అవుతుంది.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>ఈ వీడియో నెట్‌వర్క్ ఫోల్డర్‌లో ఉంది</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>ముందుగా దీన్ని ఈ PCకి కాపీ చేసి, ఆపై మళ్లీ ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>ఈ వీడియోను ప్లే చేయడం సాధ్యం కాదు</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>మీ నేపథ్యం ఇంతకు ముందు ఉన్నట్లే ఉంది. MP4 లేదా WebM వీడియో సాధారణంగా పని చేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>వీడియో ఎంచుకో</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>బ్యాటరీపై ఉన్నప్పుడు పాజ్ చేయి</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>బ్యాటరీ సేవర్‌లో కూడా మీ వీడియో ఆగిపోతుంది</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>వీడియోలు</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19360,6 +19404,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>సెక్యూర్ బూట్ ఆన్‌లో ఉంది, కాబట్టి డ్రైవర్‌పై సంతకం చేసిన కీని ఈ PC విశ్వసించాలి.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>ఈ వీడియో నెట్‌వర్క్ ఫోల్డర్‌లో ఉంది</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>ముందుగా దీన్ని ఈ PCకి కాపీ చేసి, ఆపై మళ్లీ ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>ఈ వీడియోను ప్లే చేయడం సాధ్యం కాదు</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>మీ నేపథ్యం ఇంతకు ముందు ఉన్నట్లే ఉంది. MP4 లేదా WebM వీడియో సాధారణంగా పని చేస్తుంది.</translation>
         </message>
     </context>
     <context>

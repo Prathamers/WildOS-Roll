@@ -3177,6 +3177,50 @@
             <source>Off</source>
             <translation>Aus</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>Dieser PC nutzt keine Grafikkarte, daher wird Ihr Video als Standbild angezeigt.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>Ihr Video wird als Standbild angezeigt, weil Animationen ausgeschaltet sind.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>Ihr Video läuft ohne Ton und hält an, wenn Sie es nicht sehen können.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Dieses Video liegt in einem Netzwerkordner</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Kopieren Sie es zuerst auf diesen PC und wählen Sie es dann erneut aus.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Dieses Video kann nicht wiedergegeben werden</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Ihr Hintergrund bleibt, wie er war. Ein MP4- oder WebM-Video funktioniert in der Regel.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Video auswählen</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>Im Akkubetrieb anhalten</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>Ihr Video steht auch im Energiesparmodus still</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videos</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19360,6 +19404,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>Secure Boot ist eingeschaltet, daher muss dieser PC dem Schlüssel vertrauen, mit dem der Treiber signiert wurde.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Dieses Video liegt in einem Netzwerkordner</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Kopieren Sie es zuerst auf diesen PC und wählen Sie es dann erneut aus.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Dieses Video kann nicht wiedergegeben werden</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Ihr Hintergrund bleibt, wie er war. Ein MP4- oder WebM-Video funktioniert in der Regel.</translation>
         </message>
     </context>
     <context>

@@ -3179,6 +3179,50 @@
             <source>Off</source>
             <translation>Izslēgts</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>Šis dators neizmanto grafikas karti, tāpēc jūsu video tiek rādīts kā nekustīgs attēls.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>Jūsu video tiek rādīts kā nekustīgs attēls, jo animācijas ir izslēgtas.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>Jūsu video tiek atskaņots bez skaņas un tiek pauzēts, kad to nevarat redzēt.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Šis video ir tīkla mapē</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Vispirms nokopējiet to šajā datorā un pēc tam izvēlieties vēlreiz.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Šo video nevar atskaņot</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Jūsu fons paliek tāds, kāds bija. MP4 vai WebM video parasti darbojas.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Izvēlēties video</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>Pauzēt, darbojoties ar akumulatoru</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>Jūsu video apstājas arī akumulatora taupītāja režīmā</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Video</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19375,6 +19419,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>Secure Boot ir ieslēgts, tāpēc šim datoram ir jāuzticas atslēgai, ar kuru parakstīts draiveris.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Šis video ir tīkla mapē</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Vispirms nokopējiet to šajā datorā un pēc tam izvēlieties vēlreiz.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Šo video nevar atskaņot</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Jūsu fons paliek tāds, kāds bija. MP4 vai WebM video parasti darbojas.</translation>
         </message>
     </context>
     <context>

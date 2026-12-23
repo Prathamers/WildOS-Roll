@@ -3175,6 +3175,50 @@
             <source>Off</source>
             <translation>Nonaktif</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>PC ini tidak menggunakan kartu grafis, jadi video Anda ditampilkan sebagai gambar diam.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>Video Anda ditampilkan sebagai gambar diam karena animasi dimatikan.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>Video Anda diputar tanpa suara dan dijeda saat Anda tidak dapat melihatnya.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Video ini ada di folder jaringan</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Salin dulu ke PC ini, lalu pilih lagi.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Video ini tidak dapat diputar</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Latar belakang Anda tetap seperti semula. Video MP4 atau WebM biasanya bisa digunakan.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Pilih video</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>Jeda saat memakai baterai</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>Video Anda juga berhenti saat penghemat baterai aktif</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Video</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19345,6 +19389,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>Secure Boot aktif, jadi PC ini harus memercayai kunci yang menandatangani driver.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Video ini ada di folder jaringan</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Salin dulu ke PC ini, lalu pilih lagi.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Video ini tidak dapat diputar</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Latar belakang Anda tetap seperti semula. Video MP4 atau WebM biasanya bisa digunakan.</translation>
         </message>
     </context>
     <context>

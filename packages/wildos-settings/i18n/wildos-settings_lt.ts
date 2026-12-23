@@ -3179,6 +3179,50 @@
             <source>Off</source>
             <translation>Išjungta</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>Šis kompiuteris nenaudoja vaizdo plokštės, todėl jūsų vaizdo įrašas rodomas kaip nejudantis paveikslėlis.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>Jūsų vaizdo įrašas rodomas kaip nejudantis paveikslėlis, nes animacijos išjungtos.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>Jūsų vaizdo įrašas leidžiamas be garso ir pristabdomas, kai jo nematote.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Šis vaizdo įrašas yra tinklo aplanke</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Pirmiausia nukopijuokite jį į šį kompiuterį, tada pasirinkite dar kartą.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Šio vaizdo įrašo paleisti nepavyksta</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Jūsų fonas liko toks, koks buvo. MP4 arba WebM vaizdo įrašas paprastai tinka.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Pasirinkti vaizdo įrašą</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>Pristabdyti naudojant akumuliatorių</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>Jūsų vaizdo įrašas sustoja ir taupant akumuliatorių</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Vaizdo įrašai</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19375,6 +19419,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>Saugusis įkrovimas įjungtas, todėl šis kompiuteris turi pasitikėti raktu, kuriuo pasirašyta tvarkyklė.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>Šis vaizdo įrašas yra tinklo aplanke</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Pirmiausia nukopijuokite jį į šį kompiuterį, tada pasirinkite dar kartą.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Šio vaizdo įrašo paleisti nepavyksta</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Jūsų fonas liko toks, koks buvo. MP4 arba WebM vaizdo įrašas paprastai tinka.</translation>
         </message>
     </context>
     <context>

@@ -103,8 +103,8 @@ Depends:
  wildos-ui (>= 0.1.90),
 # Shift pressed five times is counted by its KWin plugin, which follows
 # the Accessibility switch for it. The border round Windows apps is one of
-# its KWin effects.
- wildos-shell (>= 0.1.119),
+# its KWin effects, and it plays a video chosen as the background.
+ wildos-shell (>= 0.1.122),
  kio6,
  packagekit,
  pkexec,

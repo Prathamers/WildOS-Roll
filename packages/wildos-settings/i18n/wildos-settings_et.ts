@@ -3177,6 +3177,50 @@
             <source>Off</source>
             <translation>Väljas</translation>
         </message>
+        <message>
+            <source>This PC has no graphics card in use, so your video shows as a still picture.</source>
+            <translation>See arvuti ei kasuta graafikakaarti, seega kuvatakse sinu video liikumatu pildina.</translation>
+        </message>
+        <message>
+            <source>Your video shows as a still picture because animations are turned off.</source>
+            <translation>Sinu video kuvatakse liikumatu pildina, sest animatsioonid on välja lülitatud.</translation>
+        </message>
+        <message>
+            <source>Your video plays without sound and pauses when you can't see it.</source>
+            <translation>Sinu video mängib ilma helita ja peatub, kui sa seda ei näe.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>See video on võrgukaustas</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Kopeeri see kõigepealt sellesse arvutisse ja vali siis uuesti.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Seda videot ei saa esitada</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Sinu taust jääb selliseks, nagu see oli. MP4- või WebM-video tavaliselt töötab.</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Vali video</translation>
+        </message>
+        <message>
+            <source>Pause on battery</source>
+            <translation>Peata akutoitel</translation>
+        </message>
+        <message>
+            <source>Your video also stands still in battery saver</source>
+            <translation>Sinu video seisab ka akusäästja ajal</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videod</translation>
+        </message>
     </context>
     <context>
         <name>BackupRewind</name>
@@ -19360,6 +19404,22 @@
         <message>
             <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
             <translation>Secure Boot on sisse lülitatud, seega peab see arvuti usaldama võtit, millega draiver allkirjastati.</translation>
+        </message>
+        <message>
+            <source>This video is in a network folder</source>
+            <translation>See video on võrgukaustas</translation>
+        </message>
+        <message>
+            <source>Copy it to this PC first, then choose it again.</source>
+            <translation>Kopeeri see kõigepealt sellesse arvutisse ja vali siis uuesti.</translation>
+        </message>
+        <message>
+            <source>This video can't be played</source>
+            <translation>Seda videot ei saa esitada</translation>
+        </message>
+        <message>
+            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
+            <translation>Sinu taust jääb selliseks, nagu see oli. MP4- või WebM-video tavaliselt töötab.</translation>
         </message>
     </context>
     <context>
