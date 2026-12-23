@@ -424,6 +424,11 @@ UI.AppWindow {
 
     Connections {
         target: MailEngine
+        function onSearchWordsChanged(words) {
+            search.suggestionsDismissed = true;
+            search.text = words;
+            searchTimer.stop();
+        }
         function onNotice(text) {
             toast.show(text);
         }

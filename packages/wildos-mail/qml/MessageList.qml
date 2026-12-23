@@ -62,7 +62,7 @@ Rectangle {
     readonly property var options: MailEngine.searchOptions
     readonly property string scope: options.scope || "all"
     readonly property string scopeText: scope === "current" ? qsTr("Current folder") : scope === "inbox" ? qsTr("Inbox")
-        : scope === "sent" ? qsTr("Sent items") : qsTr("All folders")
+        : scope === "sent" ? qsTr("Sent items") : scope === "drafts" ? qsTr("Drafts") : qsTr("All folders")
     // "2026-11-03" as that day here, not as midnight in UTC.
     function day(text) {
         const p = String(text || "").split("-");
@@ -383,18 +383,31 @@ Rectangle {
                 }
             }
         }
-        UI.Label {
+        RowLayout {
             visible: pane.inSearch
             Layout.fillWidth: true
             Layout.leftMargin: 16
             Layout.rightMargin: 16
             Layout.topMargin: 12
             Layout.bottomMargin: 2
-            text: MailEngine.messages.count === 1 ? qsTr("1 result, searching subjects and message text")
-                : qsTr("%1 results, searching subjects and message text").arg(MailEngine.messages.count)
-            size: 13
-            color: UI.Style.inkMuted
-            elide: Text.ElideRight
+            spacing: 8
+
+            UI.Label {
+                Layout.fillWidth: true
+                readonly property int count: MailEngine.messages.count
+                // A saved search such as Unread mail has no words to look for.
+                text: MailEngine.searchText.length === 0 ? (count === 1 ? qsTr("1 result") : qsTr("%1 results").arg(count))
+                    : count === 1 ? qsTr("1 result, searching subjects and message text")
+                    : qsTr("%1 results, searching subjects and message text").arg(count)
+                size: 13
+                color: UI.Style.inkMuted
+                wrapMode: Text.WordWrap
+            }
+            UI.LinkButton {
+                visible: !MailEngine.searchIsSaved
+                text: qsTr("Save this search")
+                onClicked: savedSearches.askSave()
+            }
         }
 
         // Filtering keeps a chip on show, so a filtered list is never
@@ -647,7 +660,7 @@ Rectangle {
         }
         UI.Label {
             Layout.alignment: Qt.AlignHCenter
-            text: pane.inSearch ? qsTr("Nothing found") : MailEngine.messages.filter !== "all" ? qsTr("Nothing here") : MailEngine.folderRole === "inbox" ? qsTr("You're all caught up") : qsTr("This folder is empty")
+            text: pane.inSearch && MailEngine.searchText.length > 0 ? qsTr("Nothing found") : pane.inSearch || MailEngine.messages.filter !== "all" ? qsTr("Nothing here") : MailEngine.folderRole === "inbox" ? qsTr("You're all caught up") : qsTr("This folder is empty")
             size: 15
             font.weight: UI.Style.weightSemiBold
         }
@@ -655,11 +668,15 @@ Rectangle {
             Layout.fillWidth: true
             horizontalAlignment: Text.AlignHCenter
             wrapMode: Text.WordWrap
-            text: pane.inSearch ? qsTr("Try another word, or part of a name or address.") : MailEngine.folderRole === "inbox" && MailEngine.messages.filter === "all" ? qsTr("No new mail. Enjoy the quiet.") : ""
+            text: pane.inSearch ? (MailEngine.searchText.length > 0 ? qsTr("Try another word, or part of a name or address.") : "") : MailEngine.folderRole === "inbox" && MailEngine.messages.filter === "all" ? qsTr("No new mail. Enjoy the quiet.") : ""
             visible: text.length > 0
             size: 13
             color: UI.Style.inkMuted
         }
+    }
+
+    SavedSearches {
+        id: savedSearches
     }
 
     UI.Menu {

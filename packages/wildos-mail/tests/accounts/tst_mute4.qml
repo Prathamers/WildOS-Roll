@@ -84,4 +84,25 @@ TestCase {
         mouseClick(shown("Unmute"));
         tryCompare(MailEngine.mutedConversations, "length", 0);
     }
+    // The search box keeps up with the saved searches.
+    function test_3box() {
+        MailEngine.addReadySearch("unread");
+        MailEngine.openSavedSearch(MailEngine.savedSearches[0].id);
+        wait(1500);
+        verify(MailEngine.searching);
+        const box = find(whole(), i => i.visible && i.suggestionsDismissed !== undefined);
+        compare(box.text, "");
+        MailEngine.clearSearch();
+        MailEngine.search("Letter 2");
+        MailEngine.saveSearch("Second");
+        MailEngine.openSavedSearch(MailEngine.savedSearches[0].id);
+        MailEngine.openSavedSearch(MailEngine.savedSearches[1].id);
+        compare(box.text, "Letter 2");
+        wait(1500);
+        compare(MailEngine.messages.count, 1);
+        MailEngine.openFolder("", "inbox");
+        compare(box.text, "");
+        wait(1000);
+        verify(!MailEngine.searching);
+    }
 }

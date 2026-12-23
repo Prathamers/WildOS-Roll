@@ -4,8 +4,8 @@ import QtQuick.Layouts
 import WildOS.Mail
 import WildOS.UI as UI
 
-// The folder pane (MailMicrosoft.dc, 236px): Favourites, then each account
-// with its folders and "Create new folder".
+// The folder pane (MailMicrosoft.dc, 236px): Favourites, any saved
+// searches, then each account with its folders and "Create new folder".
 Item {
     id: pane
 
@@ -97,6 +97,20 @@ Item {
         }
         return "folder";
     }
+    function searchIcon(ready) {
+        return ready === "unread" ? "mail" : ready === "flagged" ? "flag" : ready === "attachments" ? "paperclip" : "search";
+    }
+    function moveSearchBy(id, step) {
+        const at = searches.indexOf(id);
+        const row = list.currentIndex;
+        MailEngine.moveSavedSearch(id, at + step);
+        list.currentIndex = row + searches.indexOf(id) - at;
+    }
+
+    SavedSearches {
+        id: searches
+    }
+    Component.onCompleted: MailEngine.countSavedSearches()
 
     ColumnLayout {
         anchors.fill: parent
@@ -132,15 +146,20 @@ Item {
                 if (!item) {
                     return;
                 }
-                const account = item.kind === "header" && item.accountId.length > 0;
+                const account = item.account;
+                const alt = (event.modifiers & Qt.AltModifier) !== 0;
                 if (event.key === Qt.Key_Return || event.key === Qt.Key_Enter || event.key === Qt.Key_Space) {
                     item.activate();
                 } else if (event.key === Qt.Key_Menu || (event.key === Qt.Key_F10 && (event.modifiers & Qt.ShiftModifier))) {
                     item.openMenu(item);
-                } else if (account && (event.modifiers & Qt.AltModifier) && event.key === Qt.Key_Up) {
+                } else if (account && alt && event.key === Qt.Key_Up) {
                     pane.moveAccountBy(item.accountId, -1);
-                } else if (account && (event.modifiers & Qt.AltModifier) && event.key === Qt.Key_Down) {
+                } else if (account && alt && event.key === Qt.Key_Down) {
                     pane.moveAccountBy(item.accountId, 1);
+                } else if (item.kind === "search" && alt && event.key === Qt.Key_Up) {
+                    pane.moveSearchBy(item.fullName, -1);
+                } else if (item.kind === "search" && alt && event.key === Qt.Key_Down) {
+                    pane.moveSearchBy(item.fullName, 1);
                 } else if (item.kind === "header" && ((event.key === Qt.Key_Left && item.expanded) || (event.key === Qt.Key_Right && !item.expanded))) {
                     item.activate();
                 } else {
@@ -162,11 +181,15 @@ Item {
                 required property int count
                 required property bool expanded
 
-                readonly property bool current: kind === "folder" && !MailEngine.searching
+                // The heading over the saved searches isn't an account.
+                readonly property bool account: kind === "header" && accountId.length > 0 && accountId !== ":searches"
+                readonly property bool opens: kind === "folder" || kind === "search"
+                readonly property bool current: kind === "search" ? MailEngine.savedSearch === fullName
+                    : kind === "folder" && !MailEngine.searching
                     && (accountId === "" ? MailEngine.folderAccount === "" && MailEngine.folderRole === fullName
                                          : MailEngine.folderAccount === accountId && MailEngine.folderName === fullName)
 
-                readonly property bool movable: kind === "header" && accountId.length > 0 && MailEngine.accounts.length > 1
+                readonly property bool movable: account && MailEngine.accounts.length > 1
                 readonly property bool lastOfAccount: kind === "create" || (kind === "header" && !expanded)
 
                 function activate() {
@@ -174,6 +197,8 @@ Item {
                         MailEngine.toggleExpanded(accountId);
                     } else if (kind === "create") {
                         pane.createFolder(accountId);
+                    } else if (kind === "search") {
+                        MailEngine.openSavedSearch(fullName);
                     } else {
                         MailEngine.openFolder(accountId, fullName);
                     }
@@ -181,6 +206,10 @@ Item {
                 function openMenu(from) {
                     if (kind === "folder" && accountId.length > 0 && folderRole !== "outbox") {
                         pane.folderMenu(accountId, fullName, name, folderRole, from);
+                    } else if (kind === "search") {
+                        searches.openMenu(fullName, from);
+                    } else if (kind === "header" && accountId.length > 0 && !account) {
+                        searches.openReadyMenu(from);
                     } else if (movable) {
                         accountMenu.accountId = accountId;
                         if (from) {
@@ -194,7 +223,7 @@ Item {
                 width: list.width
                 height: kind === "header" ? 36 : kind === "create" ? 30 : 32
                 Accessible.role: kind === "create" ? Accessible.Button : Accessible.ListItem
-                Accessible.name: kind === "folder" && count > 0 ? qsTr("%1, %2").arg(name).arg(count) : name
+                Accessible.name: opens && count > 0 ? qsTr("%1, %2").arg(name).arg(count) : name
                 Accessible.selected: current
 
                 Component.onDestruction: {
@@ -209,7 +238,7 @@ Item {
                     anchors.rightMargin: 6
                     anchors.topMargin: row.kind === "header" ? 4 : 0
                     radius: UI.Style.radiusXs
-                    visible: row.kind === "folder"
+                    visible: row.opens
                     // The folder open carries the accent with a pill, as
                     // Fluent's navigation does; hover stays neutral and
                     // fainter. It fades in and clears at once, so moving
@@ -387,14 +416,14 @@ Item {
                 }
 
                 RowLayout {
-                    visible: row.kind === "folder"
+                    visible: row.opens
                     anchors.fill: parent
                     anchors.leftMargin: 16 + 18 + Math.max(0, row.depth - 1) * 14
                     anchors.rightMargin: 16
                     spacing: 10
 
                     MailIcon {
-                        name: pane.iconFor(row.folderRole)
+                        name: row.kind === "search" ? pane.searchIcon(row.folderRole) : pane.iconFor(row.folderRole)
                         size: 16
                         color: row.current ? UI.Style.iconInk : UI.Style.iconMuted
                     }

@@ -179,6 +179,24 @@ P
         check "muting from the menu archives it" "Archive" "$(place 3 | cut -d' ' -f1)"
         cd /
         ;;
+    searches)
+        mkdir -p /tmp/post
+        cd /tmp/post
+        python3 -c "
+from email.message import EmailMessage
+import sys
+m = EmailMessage()
+m['From'] = 'Ann <ann@good.test>'; m['To'] = 'me@good.test'; m['Subject'] = 'Drawing'
+m['Date'] = 'Tue, 22 Dec 2026 12:00:00 +0000'; m['Message-ID'] = '<drawing@good.test>'
+m.set_content('The harbour is on it.')
+m.add_attachment(b'words', maintype='text', subtype='plain', filename='plan.txt')
+sys.stdout.buffer.write(m.as_bytes())" | save
+        letter boat Boat 'Bob <bob@good.test>' >boat
+        letter late Harbour 'Bob <bob@good.test>' >late
+        courier searches
+        run searches
+        cd /
+        ;;
     reply)
         # Anything Mail fetches from the web lands here.
         python3 -c "

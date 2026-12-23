@@ -20,7 +20,8 @@ QVariant FolderModel::data(const QModelIndex &index, int role) const
     const FolderEntry &e = m_entries.at(index.row());
     switch (role) {
     case KindRole:
-        return e.kind == FolderEntry::Header ? QStringLiteral("header") : e.kind == FolderEntry::Create ? QStringLiteral("create") : QStringLiteral("folder");
+        return e.kind == FolderEntry::Header ? QStringLiteral("header") : e.kind == FolderEntry::Create ? QStringLiteral("create")
+            : e.kind == FolderEntry::Search ? QStringLiteral("search") : QStringLiteral("folder");
     case AccountRole:
         return e.accountId;
     case FullNameRole:

@@ -12,9 +12,10 @@
 #include <QtQml/qqmlregistration.h>
 
 // One line of the folder pane: an account (or Favourites) heading, a folder
-// under it, or the "Create new folder" link at the end of an account.
+// under it, a saved search (its id as fullName), or the "Create new folder"
+// link at the end of an account.
 struct FolderEntry {
-    enum Kind { Header, Folder, Create };
+    enum Kind { Header, Folder, Create, Search };
     Kind kind = Folder;
     // Empty for Favourites, which gather the same folder from every account.
     QString accountId;

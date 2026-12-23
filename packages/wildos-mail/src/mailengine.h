@@ -20,6 +20,7 @@
 #include "accounts.h"
 #include "models.h"
 #include "muted.h"
+#include "savedsearches.h"
 
 #include <QLoggingCategory>
 
@@ -111,6 +112,13 @@ public:
     // Conversations whose replies skip the Inbox, newest first: [{id,
     // subject, account, since}].
     Q_PROPERTY(QVariantList mutedConversations READ mutedConversations NOTIFY mutedChanged)
+    // Searches kept under a name, in the folder pane's order: [{id, name,
+    // ready}], ready naming one of those Mail offers (unread, flagged or
+    // attachments). savedSearch is the one on show, and searchIsSaved
+    // whether it is on show as it was saved.
+    Q_PROPERTY(QVariantList savedSearches READ savedSearches NOTIFY savedSearchesChanged)
+    Q_PROPERTY(QString savedSearch READ savedSearch NOTIFY searchChanged)
+    Q_PROPERTY(bool searchIsSaved READ searchIsSaved NOTIFY searchChanged)
     // The account new mail is sent from unless another is chosen ("Send new
     // mail from this account"); the first account when none is set.
     Q_PROPERTY(QString defaultAccount READ defaultAccount WRITE setDefaultAccount NOTIFY accountsChanged)
@@ -185,7 +193,7 @@ public:
     }
     bool searching() const
     {
-        return !m_searchText.isEmpty();
+        return !m_searchText.isEmpty() || !m_savedSearch.isEmpty();
     }
     QVariantMap searchOptions() const
     {
@@ -371,6 +379,24 @@ public:
     // By the id in mutedConversations.
     Q_INVOKABLE void unmute(const QString &id);
 
+    QVariantList savedSearches() const;
+    QString savedSearch() const
+    {
+        return m_savedSearch;
+    }
+    bool searchIsSaved() const;
+    // Keeps the search on show, with everything that narrows it.
+    Q_INVOKABLE void saveSearch(const QString &name);
+    // One of those Mail offers: unread, flagged or attachments.
+    Q_INVOKABLE void addReadySearch(const QString &ready);
+    Q_INVOKABLE void openSavedSearch(const QString &id);
+    Q_INVOKABLE void renameSavedSearch(const QString &id, const QString &name);
+    Q_INVOKABLE void removeSavedSearch(const QString &id);
+    Q_INVOKABLE void moveSavedSearch(const QString &id, int to);
+    // Called by the folder pane, the one place the counts show: the copy
+    // without a window never opens every folder to count them.
+    Q_INVOKABLE void countSavedSearches();
+
     // Outlook's dated flags: the message is flagged and shows in Tasks on
     // that day. An invalid date flags without one.
     Q_INVOKABLE void flagFor(const QStringList &keys, const QDateTime &due);
@@ -533,6 +559,9 @@ Q_SIGNALS:
     void flaggedFound(const QVariantList &messages);
     void junkListsChanged();
     void mutedChanged();
+    void savedSearchesChanged();
+    // A saved search opened or left: what the search box should say.
+    void searchWordsChanged(const QString &words);
     void sourceReady(const QString &key, const QString &text);
 
 private Q_SLOTS:
@@ -764,8 +793,45 @@ private:
     std::shared_ptr<std::atomic_bool> m_searchCancel;
     int m_searchPasses = 0;
     bool m_searchFresh = false;
-    QList<QPair<QString, QString>> searchFolderList() const;
-    QByteArray searchRefiners() const;
+    QList<QPair<QString, QString>> searchFolderList(const QVariantMap &options) const;
+    QByteArray searchRefiners(const QVariantMap &options) const;
+    void startSearch(const QString &query);
+    // The passes over what this PC has. `again` looks once more for a saved
+    // search on show and changes the list only when everything is found.
+    void runSearch(bool again);
+    // Saved searches (savedsearches.cpp).
+    SavedSearches m_saved;
+    QString m_savedSearch;
+    // Results are on screen, or on their way there.
+    bool m_searchShown = false;
+    // Where search looked before a saved search was opened.
+    QVariantMap m_optionsBefore;
+    // The message being read stays listed when it no longer fits.
+    bool m_searchKept = false;
+    bool m_searchingAgain = false;
+    QSet<QString> m_serverKeys;
+    QTimer m_searchAgain;
+    void searchedAgain(int generation, QList<MessageRow> rows);
+    void leaveSavedSearch();
+    void savedSearchesMayChange(const QString &accountId, const QString &full);
+    // Unread messages of each saved search in each folder, so a change in
+    // one folder counts only that folder again.
+    QHash<QString, QHash<QString, QSet<quint64>>> m_savedUnread;
+    QSet<QString> m_savedStale;
+    QDate m_savedDay;
+    bool m_countSaved = false;
+    bool m_countingSaved = false;
+    QTimer m_savedTimer;
+    // Its own worker, low in priority: counting never holds up the list.
+    QThreadPool m_savedPool;
+    void countSaved();
+    void savedMoved();
+    // Folders with new messages whose words are still on their way.
+    QSet<QString> m_savedLate;
+    QTimer m_lateTimer;
+    // Unread messages that fit these options and, given any, these words in
+    // their subject or names.
+    QByteArray unreadExpression(const QString &words, const QVariantMap &options) const;
     void addSearchRows(int generation, const QList<MessageRow> &rows);
     void searchPassDone(int generation);
     void searchServer(int generation);
