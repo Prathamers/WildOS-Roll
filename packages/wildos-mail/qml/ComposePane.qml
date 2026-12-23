@@ -307,6 +307,13 @@ Rectangle {
     // every text box offers. A click has to be on the word itself: the place
     // nearest a click in empty space doesn't count.
     function writingMenu(position, x, y, clicked) {
+        const chosen = clicked ? pictureFrame.at(x, y) : pictureFrame.chosen ? pictureFrame.picture.position : -1;
+        if (chosen >= 0) {
+            pictureFrame.choose(chosen);
+            writeMenu.entries = pane.pictureEntries(chosen);
+            writeMenu.popup(editor, x, y);
+            return;
+        }
         let found = spelling.wordAt(position);
         if (found.word !== undefined && clicked) {
             const from = editor.positionToRectangle(found.start);
@@ -319,6 +326,15 @@ Rectangle {
         writeMenu.entries = pane.writingEntries(found);
         editor.forceActiveFocus(Qt.PopupFocusReason);
         writeMenu.popup(editor, x, y);
+    }
+    function pictureEntries(position) {
+        return [
+            { text: qsTr("Small"), run: () => pictureFrame.fit(position, 240) },
+            { text: qsTr("Best fit"), run: () => pictureFrame.fit(position, Math.floor(pictureFrame.room)) },
+            { text: qsTr("Original size"), run: () => pictureFrame.fit(position, Infinity) },
+            { separator: true },
+            { text: qsTr("Remove"), icon: "delete", shortcut: "Del", run: () => editor.remove(position, position + 1) }
+        ];
     }
     function lookForMention() {
         mentions.originalAt = spelling.originalAt();
@@ -1221,6 +1237,12 @@ Rectangle {
                         event.accepted = true;
                         if (mentions.key(event)) {
                             return;
+                        } else if (event.key === Qt.Key_Escape && pictureFrame.chosen) {
+                            if (pictureFrame.dragging) {
+                                pictureFrame.cancel();
+                            } else {
+                                editor.deselect();
+                            }
                         } else if (event.matches(StandardKey.Undo)) {
                             pane.undo();
                         } else if (ctrl && (event.key === Qt.Key_Return || event.key === Qt.Key_Enter)) {
@@ -1271,6 +1293,25 @@ Rectangle {
                             width: from.y === until.y ? Math.abs(until.x - from.x) : Math.max(0, editor.width - editor.rightPadding - from.x)
                             height: 4
                             color: UI.Style.danger
+                        }
+                    }
+
+                    PictureFrame {
+                        id: pictureFrame
+                        editor: editor
+                        formatter: formatter
+                        onResized: {
+                            pane.written = true;
+                            composer.touch();
+                        }
+                    }
+                    TapHandler {
+                        onTapped: eventPoint => {
+                            const picture = pictureFrame.at(eventPoint.position.x, eventPoint.position.y);
+                            if (picture >= 0) {
+                                // The same click has yet to move the caret.
+                                Qt.callLater(pictureFrame.choose, picture);
+                            }
                         }
                     }
 

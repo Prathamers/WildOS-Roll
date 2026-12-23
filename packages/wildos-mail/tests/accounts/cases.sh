@@ -192,6 +192,42 @@ import email, email.policy
 m = email.message_from_bytes(open('$WORK/kept/sent-465.eml', 'rb').read(), policy=email.policy.default)
 print(*sorted(a.addr_spec for a in m['To'].addresses))")"
         ;;
+    writing)
+        # A list as LibreOffice installs them, and a German dictionary with
+        # the few words the test uses.
+        python3 - <<'P'
+import os, zipfile
+folder = '/usr/lib/libreoffice/share/autocorr'
+os.makedirs(folder, exist_ok=True)
+def lists(name, typos, abbreviations, initials):
+    def xml(rows):
+        return '<?xml version="1.0" encoding="UTF-8"?>\n<block-list:block-list xmlns:block-list="http://openoffice.org/2001/block-list">' + ''.join(
+            '<block-list:block block-list:abbreviated-name="%s"%s/>' % (r[0], ' block-list:name="%s"' % r[1] if len(r) > 1 else '') for r in rows) + '</block-list:block-list>'
+    with zipfile.ZipFile(f'{folder}/acor_{name}.dat', 'w', zipfile.ZIP_DEFLATED) as z:
+        z.writestr('mimetype', '', zipfile.ZIP_STORED)
+        z.writestr('DocumentList.xml', xml(typos))
+        z.writestr('SentenceExceptList.xml', xml([(a,) for a in abbreviations]))
+        z.writestr('WordExceptList.xml', xml([(i,) for i in initials]))
+lists('en-GB', [('smiel', 'smile'), ('1/2', '&#xBD;'), (':smile:', 'x')], ['approx.'], ['CDs'])
+lists('de', [('adneres', 'anderes')], ['z.B.'], [])
+open('/usr/share/hunspell/de_DE.aff', 'w').write('SET UTF-8\n')
+words = ['ich', 'denke', 'anderes', 'Hallo', 'Anna']
+open('/usr/share/hunspell/de_DE.dic', 'w').write('%d\n%s\n' % (len(words), '\n'.join(words)))
+P
+        mkdir -p "$HOME/.config/KDE"
+        run writing
+        cp "$WORK"/kept/* /out/ 2>/dev/null
+        check "the message sent has the words, the person and the picture's size" "The yes 300x150 1200x600 Bob Bell <bob@else.test>" "$(python3 -c "
+import email, email.policy, re, struct
+m = email.message_from_bytes(open('$WORK/kept/sent-465.eml', 'rb').read(), policy=email.policy.default)
+h = m.get_body(('html',)).get_content()
+img = re.search(r'<img [^>]*>', h)[0]
+part = next(p for p in m.walk() if p.get_content_type() == 'image/png')
+assert 'cid:' + part['Content-ID'].strip('<>') in img
+print(m.get_body(('plain',)).get_content().split()[0], 'yes' if re.search(r'<a href=\"mailto:bob@else.test\">.*?@Bob Bell', h) else h,
+      '%sx%s' % (re.search(r'width=\"(\d+)\"', img)[1], re.search(r'height=\"(\d+)\"', img)[1]),
+      '%dx%d' % struct.unpack('>II', part.get_payload(decode=True)[16:24]), m['To'])")"
+        ;;
     esac
 done
 exit $failed

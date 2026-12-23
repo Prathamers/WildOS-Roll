@@ -13,6 +13,7 @@
 #include <QTextCursor>
 #include <QTextDocument>
 #include <QTextDocumentFragment>
+#include <QTextLayout>
 #include <QTextList>
 #include <QTextTable>
 
@@ -452,6 +453,71 @@ int Formatter::insertMention(int start, int end, const QString &name, const QStr
     }
     c.endEditBlock();
     return c.position();
+}
+
+QVariantMap Formatter::pictureAt(int position) const
+{
+    QTextDocument *doc = m_document ? m_document->textDocument() : nullptr;
+    if (!doc || position < 0 || position + 1 >= doc->characterCount() || doc->characterAt(position) != QChar::ObjectReplacementCharacter) {
+        return {};
+    }
+    QTextCursor c(doc);
+    c.setPosition(position + 1);
+    const QTextImageFormat format = c.charFormat().toImageFormat();
+    // One left on the web shows nothing here to take hold of.
+    if (!format.isValid() || !format.name().startsWith(QLatin1String("data:"))) {
+        return {};
+    }
+    if (m_pictureName != format.name()) {
+        m_pictureName = format.name();
+        const QByteArray data = QByteArray::fromBase64(m_pictureName.mid(m_pictureName.indexOf(QLatin1Char(',')) + 1).toLatin1());
+        m_pictureSize = QImage::fromData(data).size();
+    }
+    if (m_pictureSize.isEmpty()) {
+        return {};
+    }
+    qreal width = format.width();
+    qreal height = format.height();
+    if (width <= 0) {
+        width = height > 0 ? height * m_pictureSize.width() / m_pictureSize.height() : m_pictureSize.width();
+    }
+    if (height <= 0) {
+        height = width * m_pictureSize.height() / m_pictureSize.width();
+    }
+    const QTextBlock block = doc->findBlock(position);
+    const QTextLine line = block.layout()->lineForTextPosition(position - block.position());
+    return {
+        {QStringLiteral("position"), position},
+        {QStringLiteral("width"), qRound(width)},
+        {QStringLiteral("height"), qRound(height)},
+        {QStringLiteral("naturalWidth"), m_pictureSize.width()},
+        {QStringLiteral("naturalHeight"), m_pictureSize.height()},
+        {QStringLiteral("drop"), line.isValid() ? line.ascent() - qRound(height) : 0},
+        {QStringLiteral("rightToLeft"), block.textDirection() == Qt::RightToLeft},
+    };
+}
+
+void Formatter::sizePicture(int position, int width, int height, bool more)
+{
+    if (width < 1 || height < 1 || pictureAt(position).isEmpty()) {
+        return;
+    }
+    QTextCursor c(m_document->textDocument());
+    c.setPosition(position);
+    c.setPosition(position + 1, QTextCursor::KeepAnchor);
+    QTextImageFormat format = c.charFormat().toImageFormat();
+    if (qRound(format.width()) == width && qRound(format.height()) == height) {
+        return;
+    }
+    format.setWidth(width);
+    format.setHeight(height);
+    if (more) {
+        c.joinPreviousEditBlock();
+    } else {
+        c.beginEditBlock();
+    }
+    c.setCharFormat(format);
+    c.endEditBlock();
 }
 
 QString Formatter::html() const

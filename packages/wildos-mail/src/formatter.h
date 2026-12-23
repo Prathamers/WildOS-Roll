@@ -3,6 +3,7 @@
 #include <QObject>
 #include <QPointer>
 #include <QQuickTextDocument>
+#include <QSize>
 #include <QTextCharFormat>
 #include <QTextFormat>
 #include <QVariantMap>
@@ -96,6 +97,13 @@ public:
     // Puts a link to someone over the "@ann" typed, with a space after it,
     // and says where the caret goes.
     Q_INVOKABLE int insertMention(int start, int end, const QString &name, const QString &address);
+    // The picture at a place in the text, as {position, width, height,
+    // naturalWidth, naturalHeight, drop, rightToLeft}: drop is how far its
+    // top is below its line's. Empty for anything else.
+    Q_INVOKABLE QVariantMap pictureAt(int position) const;
+    // more joins this size to the one before as one step to undo, for a
+    // corner being dragged.
+    Q_INVOKABLE void sizePicture(int position, int width, int height, bool more = false);
     // The words as HTML for sending, without Qt's document boilerplate
     // and with Albert Sans as the font.
     Q_INVOKABLE QString html() const;
@@ -114,4 +122,10 @@ private:
     void list(QTextListFormat::Style style);
 
     QPointer<QQuickTextDocument> m_document;
+    // The last picture asked about, which is megabytes to read.
+    mutable QString m_pictureName;
+    mutable QSize m_pictureSize;
+    int m_start = 0;
+    int m_end = 0;
+    int m_cursor = 0;
 };
