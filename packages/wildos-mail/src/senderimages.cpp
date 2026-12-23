@@ -559,6 +559,11 @@ SenderImages::SenderImages(QObject *parent)
     loadIndex();
 }
 
+bool SenderImages::freeMail(const QString &domain)
+{
+    return isFree(domain);
+}
+
 QString SenderImages::photoDir()
 {
     return cacheRoot() + QStringLiteral("/photos");

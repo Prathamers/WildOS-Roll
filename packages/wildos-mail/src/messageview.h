@@ -10,6 +10,8 @@
 #include <QVariantList>
 #include <QtQml/qqmlregistration.h>
 
+#include "sendercheck.h"
+
 // The message in the reading pane: who sent it, its body ready for
 // HtmlView, its attachments and what was kept out of it. Set key to load a
 // message; everything else follows. The address of a file (file:...) shows a
@@ -71,9 +73,15 @@ class MessageView : public QObject
     Q_PROPERTY(QString calendarData READ calendarData NOTIFY loaded)
     // The sender asked for a read receipt and hasn't been answered yet.
     Q_PROPERTY(bool receiptRequested READ receiptRequested NOTIFY receiptChanged)
+    // Why the message may not be from who it says, and a quieter line when
+    // it is the first from its sender, which comes a moment after the
+    // message as every folder is asked. Empty for nearly all mail.
+    Q_PROPERTY(QString senderWarning READ senderWarning NOTIFY loaded)
+    Q_PROPERTY(QString senderNote READ senderNote NOTIFY senderNoteChanged)
 
 public:
     explicit MessageView(QObject *parent = nullptr);
+    ~MessageView() override;
 
     QString key() const
     {
@@ -222,6 +230,11 @@ public:
     // is marked ($MDNSent, as other mail apps mark it) so it isn't asked
     // again here or in them.
     Q_INVOKABLE void answerReceipt(bool send);
+    QString senderWarning() const
+    {
+        return SenderCheck::warning(m_sender);
+    }
+    QString senderNote() const;
     Q_INVOKABLE static void copyToClipboard(const QString &text);
 
     static QString plainToHtml(const QString &text);
@@ -237,8 +250,10 @@ Q_SIGNALS:
     void attachmentSaved(const QString &path);
     void thumbnailsChanged();
     void receiptChanged();
+    void senderNoteChanged();
 
 private:
+    void askAboutSender();
     QVariantList attachedFiles() const;
     QString carriedHtml() const;
     QString quotable() const;
@@ -287,6 +302,9 @@ private:
     QDateTime m_date;
     QString m_receiptTo;
     bool m_receiptAnswered = false;
+    SenderCheck::Facts m_sender;
+    bool m_stranger = false;
+    std::shared_ptr<std::atomic_bool> m_stopAsking;
     QString m_accountName;
     QString m_html;
     QString m_plain;

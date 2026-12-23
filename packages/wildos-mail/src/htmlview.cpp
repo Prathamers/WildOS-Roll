@@ -144,6 +144,34 @@ bool tiny(const litehtml::element::ptr &el)
     return parent && parent->get_font_size() <= 1;
 }
 
+// What a person reads of an element: its words, without what is hidden.
+QString visibleText(const litehtml::element::ptr &el)
+{
+    if (el->is_white_space() || el->is_break()) {
+        return QStringLiteral(" ");
+    }
+    if (el->get_display() == litehtml::display_none || el->get_visibility() != litehtml::visibility_visible) {
+        return {};
+    }
+    const int count = int(el->get_children_count());
+    if (count == 0) {
+        if (tiny(el)) {
+            return {};
+        }
+        litehtml::tstring text;
+        el->get_text(text);
+        return QString::fromUtf8(text.c_str());
+    }
+    QString out;
+    for (int i = 0; i < count; ++i) {
+        const litehtml::element::ptr child = el->get_child(i);
+        const litehtml::style_display display = child->get_display();
+        const bool apart = display != litehtml::display_inline && display != litehtml::display_inline_text && display != litehtml::display_none;
+        out += apart ? QLatin1Char(' ') + visibleText(child) + QLatin1Char(' ') : visibleText(child);
+    }
+    return out;
+}
+
 // Letters as Find compares them: small, without accents, with straight
 // quotes. A letter can become none (a soft hyphen) or two (ß).
 QString plainLetters(QChar c)
@@ -1687,11 +1715,11 @@ void HtmlView::link(const std::shared_ptr<litehtml::document> &, const litehtml:
 {
 }
 
-void HtmlView::on_anchor_click(const litehtml::tchar_t *url, const litehtml::element::ptr &)
+void HtmlView::on_anchor_click(const litehtml::tchar_t *url, const litehtml::element::ptr &el)
 {
     const QString target = resolve(utf8(url));
     if (!target.isEmpty() && !target.startsWith(QLatin1Char('#'))) {
-        Q_EMIT linkActivated(target);
+        Q_EMIT linkActivated(target, el ? visibleText(el).simplified() : QString());
     }
 }
 
@@ -1702,6 +1730,7 @@ void HtmlView::set_cursor(const litehtml::tchar_t *cursor)
     // litehtml only says "pointer" over a link; the address itself comes
     // from the element under the mouse.
     QString link;
+    QString words;
     if (pointer && m_document) {
         // The status line shows where a link really goes, the way a browser
         // does, which is how a disguised link gives itself away.
@@ -1710,13 +1739,15 @@ void HtmlView::set_cursor(const litehtml::tchar_t *cursor)
         while (el) {
             if (const char *tag = el->get_tagName(); tag && qstricmp(tag, "a") == 0) {
                 link = resolve(utf8(el->get_attr("href")));
+                words = visibleText(el).simplified();
                 break;
             }
             el = el->parent();
         }
     }
-    if (link != m_hoveredLink) {
+    if (link != m_hoveredLink || words != m_hoveredLinkText) {
         m_hoveredLink = link;
+        m_hoveredLinkText = words;
         Q_EMIT hoveredLinkChanged();
     }
 }

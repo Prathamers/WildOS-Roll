@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Writes the messages for the find test, one file each.
+"""Writes the messages for the warnings and find tests, one file each.
 
-mails.py <find> <folder>
+mails.py <warnings|find> <folder>
 
-in-* go to the Inbox. Headers are written out by hand, as
+in-* go to the Inbox and sent-* to Sent. Headers are written out by hand, as
 their order matters: a server puts its own above the ones already there.
 """
 import os
@@ -31,7 +31,46 @@ Content-Type: text/{'html' if html else 'plain'}; charset=utf-8
         f.write(lines.replace('\n', '\r\n').encode())
 
 
-if part == 'find':
+def results(server, said):
+    return f'Authentication-Results: {server}; {said}\n'
+
+
+hop = 'Received: from out.sender.test by mx.good.test; Tue, 22 Dec 2026 12:00:00 +0000\n'
+
+if part == 'warnings':
+    for n in range(22):
+        mail(f'Filler {n}', f'Person {n} <person{n}@filler.test>', 'Words', html=False)
+    mail('Newsletter', 'The Shop <news@shop.co.uk>',
+         '<html><body bgcolor="#ffffff"><p><a href="https://click.tracker.com/x1">See the offers</a></p>'
+         '<p><a href="https://www.shop.co.uk/new?utm=1">shop.co.uk</a></p></body></html>',
+         top=results('mx.good.test', 'spf=pass; dkim=pass; dmarc=pass (p=REJECT) header.from=shop.co.uk') + hop,
+         extra='List-Unsubscribe: <https://click.tracker.com/u>\nReply-To: answers@helpdesk.com\n')
+    mail('Your account', 'My Bank <help@bank.com>',
+         '<html><body><p><a href="https://login.evil.net/a">https://www.bank.com/login</a></p><p><a href="https://www.bank.com/">Our site</a></p></body></html>',
+         top=results('mx.good.test', 'spf=fail; dkim=none; dmarc=fail (p=REJECT sp=REJECT dis=NONE) header.from=bank.com') + hop
+         + results('mx.good.test', 'dmarc=pass header.from=bank.com'))
+    mail('Lower down', 'Shop <hello@lower.com>', 'Hello',
+         top=results('mx.good.test', 'spf=pass; dmarc=pass header.from=lower.com') + hop + results('elsewhere.test', 'dmarc=fail (p=REJECT) header.from=lower.com'),
+         extra='List-Unsubscribe: <https://lower.com/u>\n')
+    mail('In a comment', 'Shop <hello@comment.com>', 'Hello',
+         top=results('mx.good.test', 'spf=pass (says dmarc=fail (p=REJECT)) reason="; dmarc=fail"; dmarc=pass header.from=comment.com') + hop,
+         extra='List-Unsubscribe: <https://comment.com/u>\n')
+    mail('Split', 'Split <hello@split.com>', 'Hello',
+         top=results('spf.good.test', 'spf=pass') + results('dmarc.good.test', 'dmarc=fail (p=QUARANTINE) header.from=split.com') + hop)
+    mail('Open list', 'Ann Other <ann@members.com>', 'Hello',
+         top=results('mx.good.test', 'dmarc=fail (p=NONE sp=NONE dis=NONE) header.from=members.com') + hop, extra='List-Id: <talk.lists.test>\n')
+    mail('Named', '"PayPal support@paypal.com" <x91@gmail.com>', 'Hello', extra='Reply-To: collect@evil.net\n')
+    mail('Same firm', '"sales@shop.co.uk" <no-reply@mail.shop.co.uk>', 'Hello')
+    mail('Group', '"\'bob@firm.com\' via Team" <team@groups.org>', 'Hello', extra='List-Id: <team.groups.org>\n')
+    mail('Stranger', 'Nina New <nina@newplace.org>', 'Hello, we have not met.')
+    mail('Stranger with a catch', 'Prince <prince@gmail.com>', 'Hello', extra='Reply-To: prince@lawyers.net\n')
+    mail('Second letter', 'Pat <pat@twice.org>', 'Hello')
+    mail('Second letter again', 'Pat <pat@twice.org>', 'Hello')
+    mail('Answer', 'Zoe <zoe@written.org>', 'Hello')
+    mail('Friend', 'Fay <fay@contact.org>', 'Hello')
+    mail('Colleague', 'Col <col@good.test>', 'Hello')
+    mail('To Zoe', 'Me <me@good.test>', 'Hello', to='Zoe <zoe@written.org>', box='sent')
+else:
     filler = ''.join(f'<p>Line {n} with nothing much in it.</p>' for n in range(60))
     mail('Plain', 'Ann <ann@good.test>',
          f'<html><body><p>The <b>zeb</b>ra and a ZEBRA.</p>{filler}<p>A z\u00e9bra, far down, in a long line that goes on and on until it has to wrap '

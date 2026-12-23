@@ -62,9 +62,9 @@ UI.AppWindow {
                     window.close();
                 }
             }
-            onFollowLink: function (url) {
+            onFollowLink: function (url, text) {
                 if (window.main) {
-                    window.main.openLink(url);
+                    window.main.openLink(url, text);
                     window.main.raise();
                     window.main.requestActivate();
                 }

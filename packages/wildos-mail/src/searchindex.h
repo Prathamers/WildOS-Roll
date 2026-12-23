@@ -55,6 +55,9 @@ public:
     // start of a word, in any order. Called on a worker thread.
     QList<Hit> match(const QString &accountId, const QString &fullName, const QByteArray &ftsQuery);
     QString text(qint64 textId);
+    // Whether any message but this one (Camel's hash of its Message-ID) is
+    // from the address.
+    bool hasOtherFrom(const QString &address, quint64 messageId);
     // The UIDs of a folder the index holds.
     QSet<QString> indexed(const QString &accountId, const QString &fullName);
     // Reads and stores one message now, on the caller's thread, and returns

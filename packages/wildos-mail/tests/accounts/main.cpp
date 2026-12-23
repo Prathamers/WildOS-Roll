@@ -1,9 +1,11 @@
 #include <QApplication>
 #include <QClipboard>
+#include <QDesktopServices>
 #include <QImage>
 #include <QQmlContext>
 #include <QQmlEngine>
 #include <QTranslator>
+#include <QUrl>
 #include <QtQuickTest/quicktest.h>
 
 // Puts things on the clipboard for the tests, as a screenshot or Copy would.
@@ -25,6 +27,34 @@ public:
     }
 };
 
+// Takes the links Mail would hand to the browser.
+class BrowserTest : public QObject
+{
+    Q_OBJECT
+    Q_PROPERTY(QStringList opened MEMBER m_opened NOTIFY openedChanged)
+
+public:
+    explicit BrowserTest(QObject *parent = nullptr)
+        : QObject(parent)
+    {
+        QDesktopServices::setUrlHandler(QStringLiteral("http"), this, "open");
+        QDesktopServices::setUrlHandler(QStringLiteral("https"), this, "open");
+    }
+
+public Q_SLOTS:
+    void open(const QUrl &url)
+    {
+        m_opened << url.toString();
+        Q_EMIT openedChanged();
+    }
+
+Q_SIGNALS:
+    void openedChanged();
+
+private:
+    QStringList m_opened;
+};
+
 class Setup : public QObject
 {
     Q_OBJECT
@@ -33,6 +63,7 @@ public Q_SLOTS:
     void qmlEngineAvailable(QQmlEngine *engine)
     {
         engine->rootContext()->setContextProperty(QStringLiteral("ClipboardTest"), new ClipboardTest(engine));
+        engine->rootContext()->setContextProperty(QStringLiteral("BrowserTest"), new BrowserTest(engine));
     }
 };
 

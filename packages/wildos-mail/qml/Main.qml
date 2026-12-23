@@ -326,11 +326,11 @@ UI.AppWindow {
         }
         compose(readingPane.view.draftData());
     }
-    function openLink(url) {
+    function openLink(url, text) {
         if (url.startsWith("mailto:")) {
             window.compose({ to: [url.substring(7).split("?")[0]] });
         } else {
-            linkConfirm.ask(url);
+            linkConfirm.ask(url, text);
         }
     }
     // The account's signature where the cursor is, or Settings to make one.
@@ -1594,8 +1594,8 @@ UI.AppWindow {
                             onMoreMenu: function (x, y, from) {
                                 messageMenu.popup(from, x, y);
                             }
-                            onOpenLink: function (url) {
-                                window.openLink(url);
+                            onOpenLink: function (url, text) {
+                                window.openLink(url, text);
                             }
                             onForwardInvitation: function (file, title) {
                                 window.forwardInvitation(file, title);
@@ -1617,7 +1617,7 @@ UI.AppWindow {
 
                             ComposePane {
                                 id: composePane
-                                onFollowLink: url => window.openLink(url)
+                                onFollowLink: (url, text) => window.openLink(url, text)
                                 parent: window.inlineReply ? readingPane.replySlot : composeHome
                                 width: parent ? parent.width : 0
                                 height: window.inlineReply ? readingPane.replyHeight : parent ? parent.height : 0
@@ -2185,32 +2185,8 @@ UI.AppWindow {
         ]
     }
 
-    // A link in a message opens in the browser after one look at where it
-    // really goes: the words of a link and its address can disagree.
-    UI.Dialog {
+    LinkConfirm {
         id: linkConfirm
-        property string url
-        function ask(u) {
-            url = u;
-            open();
-        }
-        title: qsTr("Open this link?")
-        text: url
-        iconName: "external"
-        buttons: [
-            UI.Button {
-                text: qsTr("Cancel")
-                onClicked: linkConfirm.close()
-            },
-            UI.Button {
-                kind: "primary"
-                text: qsTr("Open")
-                onClicked: {
-                    Qt.openUrlExternally(linkConfirm.url);
-                    linkConfirm.close();
-                }
-            }
-        ]
     }
 
     UI.Dialog {

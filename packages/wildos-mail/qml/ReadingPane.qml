@@ -213,7 +213,8 @@ Rectangle {
     // A draft opened from Drafts: carry on writing it.
     signal editDraft()
     signal moreMenu(real x, real y, Item from)
-    signal openLink(string url)
+    // text is what the message shows for the link.
+    signal openLink(string url, string text)
     // An invitation's Forward: the .ics to attach to a new message.
     signal forwardInvitation(url file, string title)
     signal saved(string path)
@@ -548,11 +549,12 @@ Rectangle {
             findColor: findBar.colour
             findCurrentColor: findBar.currentColour
             findCurrentInk: findBar.currentInk
-            onLinkActivated: function (url) {
-                pane.openLink(url);
+            onLinkActivated: function (url, text) {
+                pane.openLink(url, text);
             }
             onContextRequested: function (link, x, y) {
                 bodyMenu.link = link;
+                bodyMenu.linkText = html.hoveredLinkText;
                 bodyMenu.popup(html, x, y);
             }
         }
@@ -611,8 +613,8 @@ Rectangle {
                     onReply: function (mode, source) {
                         pane.reply(mode, source);
                     }
-                    onOpenLink: function (url) {
-                        pane.openLink(url);
+                    onOpenLink: function (url, text) {
+                        pane.openLink(url, text);
                     }
                     onForwardInvitation: function (file, title) {
                         pane.forwardInvitation(file, title);
@@ -631,11 +633,12 @@ Rectangle {
     UI.Menu {
         id: bodyMenu
         property string link
+        property string linkText
         entries: [
             { text: qsTr("Copy"), icon: "copy", enabled: html.hasSelection, run: () => html.copy() },
             { text: qsTr("Select all"), run: () => html.selectAll() },
             { separator: true },
-            { text: qsTr("Open link"), icon: "external", enabled: bodyMenu.link.length > 0, run: () => pane.openLink(bodyMenu.link) },
+            { text: qsTr("Open link"), icon: "external", enabled: bodyMenu.link.length > 0, run: () => pane.openLink(bodyMenu.link, bodyMenu.linkText) },
             { text: qsTr("Copy link address"), icon: "link", enabled: bodyMenu.link.length > 0, run: () => message.copyToClipboard(bodyMenu.link.replace(/^mailto:/, "")) },
             { separator: true },
             { text: qsTr("Find in this message"), shortcut: "F4", run: () => pane.openFind() },
@@ -711,8 +714,8 @@ Rectangle {
         anchors.fill: parent
         z: 10
         onSaved: path => pane.saved(path)
-        onOpenLink: function (url) {
-            pane.openLink(url);
+        onOpenLink: function (url, text) {
+            pane.openLink(url, text);
         }
     }
 
@@ -732,7 +735,7 @@ Rectangle {
         property bool unfolded: false
         Component.onCompleted: unfolded = info.unread === true
         signal reply(string mode, var source)
-        signal openLink(string url)
+        signal openLink(string url, string text)
         signal find()
         signal preview(var source, int index)
         signal forwardInvitation(url file, string title)
@@ -880,11 +883,12 @@ Rectangle {
                     findColor: card.finder.colour
                     findCurrentColor: card.finder.currentColour
                     findCurrentInk: card.finder.currentInk
-                    onLinkActivated: function (url) {
-                        card.openLink(url);
+                    onLinkActivated: function (url, text) {
+                        card.openLink(url, text);
                     }
                     onContextRequested: function (link, x, y) {
                         cardMenu.link = link;
+                        cardMenu.linkText = body.hoveredLinkText;
                         cardMenu.popup(body, x, y);
                     }
                 }
@@ -918,11 +922,12 @@ Rectangle {
                 UI.Menu {
                     id: cardMenu
                     property string link
+                    property string linkText
                     entries: [
                         { text: qsTr("Copy"), icon: "copy", enabled: body.hasSelection, run: () => body.copy() },
                         { text: qsTr("Select all"), run: () => body.selectAll() },
                         { separator: true },
-                        { text: qsTr("Open link"), icon: "external", enabled: cardMenu.link.length > 0, run: () => card.openLink(cardMenu.link) },
+                        { text: qsTr("Open link"), icon: "external", enabled: cardMenu.link.length > 0, run: () => card.openLink(cardMenu.link, cardMenu.linkText) },
                         { text: qsTr("Copy link address"), icon: "link", enabled: cardMenu.link.length > 0, run: () => cardMail.copyToClipboard(cardMenu.link.replace(/^mailto:/, "")) },
                         { separator: true },
                         { text: qsTr("Find in this message"), shortcut: "F4", run: () => card.find() },
@@ -1096,6 +1101,16 @@ Rectangle {
                     }
                 }
             }
+        }
+
+        SenderNotice {
+            visible: warning.length > 0 || note.length > 0
+            Layout.fillWidth: true
+            Layout.leftMargin: 14
+            Layout.rightMargin: 14
+            Layout.topMargin: visible ? 10 : 0
+            warning: details.mail.senderWarning
+            note: details.mail.senderNote
         }
 
         InvitationCard {

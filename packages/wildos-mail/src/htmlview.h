@@ -46,6 +46,8 @@ class HtmlView : public QQuickPaintedItem, private litehtml::document_container
     Q_PROPERTY(int contentHeight READ contentHeight NOTIFY contentHeightChanged)
     Q_PROPERTY(int contentWidth READ contentWidth NOTIFY contentHeightChanged)
     Q_PROPERTY(QString hoveredLink READ hoveredLink NOTIFY hoveredLinkChanged)
+    // The words the message shows for that link.
+    Q_PROPERTY(QString hoveredLinkText READ hoveredLinkText NOTIFY hoveredLinkChanged)
     // Words to find in the message (the pane's Find bar): how many there
     // are, and which one is picked out from the rest, -1 for none.
     Q_PROPERTY(QString findText READ findText WRITE setFindText NOTIFY findTextChanged)
@@ -133,6 +135,10 @@ public:
     {
         return m_hoveredLink;
     }
+    QString hoveredLinkText() const
+    {
+        return m_hoveredLinkText;
+    }
     QString findText() const
     {
         return m_findText;
@@ -192,7 +198,8 @@ Q_SIGNALS:
     void findTextChanged();
     void findCountChanged();
     void findCurrentChanged();
-    void linkActivated(const QString &url);
+    // text is what the message shows for the link.
+    void linkActivated(const QString &url, const QString &text);
     // A right click, with the link under the pointer if there is one.
     void contextRequested(const QString &link, qreal x, qreal y);
 
@@ -330,6 +337,7 @@ private:
     int m_contentWidth = 0;
     int m_renderedWidth = -1;
     QString m_hoveredLink;
+    QString m_hoveredLinkText;
     QString m_pressedLink;
     QColor m_selectionColor = QColor(143, 180, 255, 90);
     QList<Run> m_runs;

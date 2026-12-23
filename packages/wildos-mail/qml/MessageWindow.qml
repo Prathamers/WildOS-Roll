@@ -125,9 +125,11 @@ UI.AppWindow {
                     window.close();
                 }
             }
-            onOpenLink: function (url) {
-                if (window.main) {
-                    window.main.openLink(url);
+            onOpenLink: function (url, text) {
+                if (!url.startsWith("mailto:")) {
+                    linkConfirm.ask(url, text);
+                } else if (window.main) {
+                    window.main.openLink(url, text);
                 }
             }
             onMoreMenu: function (x, y, from) {
@@ -145,6 +147,9 @@ UI.AppWindow {
         }
     }
 
+    LinkConfirm {
+        id: linkConfirm
+    }
     // The commands above cover the rest.
     UI.Menu {
         id: moreMenu

@@ -596,6 +596,26 @@ QString SearchIndex::text(qint64 textId)
     return q.step() ? q.text(0) : QString();
 }
 
+bool SearchIndex::hasOtherFrom(const QString &address, quint64 messageId)
+{
+    QMutexLocker lock(&m_lock);
+    if (!open()) {
+        return false;
+    }
+    // The words of the address in a row, which finds bob.ann@good.test for
+    // ann@good.test too, so what is found is looked at again.
+    Statement q(m_db, "SELECT t.mid, t.sender FROM fts JOIN texts t ON t.tid = fts.rowid WHERE fts MATCH ?1");
+    q.bind(1, "sender : \"" + QString(address).remove(QLatin1Char('"')).toUtf8() + "\"");
+    while (q.step()) {
+        const QString sender = q.text(1);
+        if (quint64(q.integer(0)) != messageId
+            && (sender.compare(address, Qt::CaseInsensitive) == 0 || sender.contains(QLatin1Char('<') + address + QLatin1Char('>'), Qt::CaseInsensitive))) {
+            return true;
+        }
+    }
+    return false;
+}
+
 QList<SearchIndex::Top> SearchIndex::top(const QString &typed, int limit)
 {
     QList<Top> out;

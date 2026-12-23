@@ -32,6 +32,7 @@
 #include <camel/camel.h>
 
 #include "mailengine.h"
+#include "peopleengine.h"
 
 namespace
 {
@@ -353,6 +354,13 @@ MessageView::MessageView(QObject *parent)
     });
 }
 
+MessageView::~MessageView()
+{
+    if (m_stopAsking) {
+        *m_stopAsking = true;
+    }
+}
+
 void MessageView::setKey(const QString &key)
 {
     if (key == m_key) {
@@ -501,6 +509,15 @@ void MessageView::clearContent()
     m_unsubscribeWeb.clear();
     m_oneClick = false;
     m_receiptTo.clear();
+    m_sender = {};
+    if (m_stopAsking) {
+        *m_stopAsking = true;
+        m_stopAsking.reset();
+    }
+    if (m_stranger) {
+        m_stranger = false;
+        Q_EMIT senderNoteChanged();
+    }
     m_subject.clear();
     m_fromName.clear();
     m_fromAddress.clear();
@@ -515,6 +532,28 @@ void MessageView::clearContent()
     m_inReplyTo.clear();
     m_importance.clear();
     m_date = QDateTime();
+}
+
+QString MessageView::senderNote() const
+{
+    return m_stranger && !SenderCheck::isContact(m_sender.address) ? SenderCheck::note(m_sender) : QString();
+}
+
+void MessageView::askAboutSender()
+{
+    QPointer<MessageView> self(this);
+    const QString key = m_shownKey;
+    m_stopAsking = SenderCheck::ifStranger(MailEngine::instance(), key, m_sender, [self, key]() {
+        if (!self || self->m_shownKey != key) {
+            return;
+        }
+        self->m_stranger = true;
+        // The address books may still be on their way.
+        PeopleEngine *people = PeopleEngine::instance();
+        connect(people, &PeopleEngine::readyChanged, self, &MessageView::senderNoteChanged, Qt::UniqueConnection);
+        connect(people, &PeopleEngine::contactsChanged, self, &MessageView::senderNoteChanged, Qt::UniqueConnection);
+        Q_EMIT self->senderNoteChanged();
+    });
 }
 
 // What the list already knows (sender, subject, date), for a message whose
@@ -588,6 +627,7 @@ void MessageView::load()
         QString unsubscribeMail;
         QString unsubscribeWeb;
         bool oneClick = false;
+        SenderCheck::Facts sender;
     };
     auto result = std::make_shared<Result>();
     const bool outbox = folderName == QLatin1String(".outbox");
@@ -657,6 +697,9 @@ void MessageView::load()
             // RFC 8058 one-click is only for https.
             result->oneClick = post.contains(QLatin1String("List-Unsubscribe=One-Click"), Qt::CaseInsensitive)
                 && result->unsubscribeWeb.startsWith(QLatin1String("https://"), Qt::CaseInsensitive);
+        }
+        if (!outbox) {
+            result->sender = SenderCheck::read(message);
         }
         gint offset = 0;
         const gint64 when = camel_mime_message_get_date(message, &offset);
@@ -754,6 +797,7 @@ void MessageView::load()
         view->m_unsubscribeMail = result->unsubscribeMail;
         view->m_unsubscribeWeb = result->unsubscribeWeb;
         view->m_oneClick = result->oneClick;
+        view->m_sender = result->sender;
         if (view->m_ready && !attached) {
             MailEngine::instance()->countTrackers(view->m_trackers, view->m_messageId.isEmpty() ? view->m_key : view->m_messageId);
         }
@@ -775,6 +819,7 @@ void MessageView::load()
         Q_EMIT view->unsubscribedChanged();
         Q_EMIT view->loaded();
         view->makeThumbnails();
+        view->askAboutSender();
     };
     loadPool()->start([work, done]() {
         work();

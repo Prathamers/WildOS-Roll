@@ -59,6 +59,9 @@ public:
     // One address book's photos, address to file; empty once it's gone.
     void setContactPhotos(const QString &book, const QHash<QString, QString> &photos);
 
+    // A domain that gives an address to anybody, such as gmail.com.
+    static bool freeMail(const QString &domain);
+
     static QString photoDir();
     static QString logoPath(const QString &domain);
     // The finished badges, round with clear corners so QML needs no mask:

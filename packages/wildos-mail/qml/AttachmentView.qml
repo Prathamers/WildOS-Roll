@@ -22,12 +22,12 @@ Rectangle {
     readonly property var file: place >= 0 ? files[place] : ({ name: "", size: "", type: "" })
     property url source
 
-    signal openLink(string url)
+    signal openLink(string url, string text)
     // A PDF can point at files and programs on this PC; only the web and
-    // email addresses are followed.
-    function follow(url) {
+    // email addresses are followed. text is the link's words, if known.
+    function follow(url, text) {
         if (/^(https?|mailto):/i.test(url)) {
-            openLink(url);
+            openLink(url, text || "");
         }
     }
 
@@ -495,7 +495,7 @@ Rectangle {
                     linkColor: UI.Style.accent
                     quoteColor: UI.Style.inkMuted
                     fontSize: 14.5 * UI.Style.textScale * MailPrefs.textScale
-                    onLinkActivated: url => view.follow(url)
+                    onLinkActivated: (url, text) => view.follow(url, text)
                 }
             }
             Loader {
@@ -511,8 +511,8 @@ Rectangle {
                 onLoaded: item.closed.connect(() => Qt.callLater(letter.closeDeeper))
                 Connections {
                     target: inner.item
-                    function onOpenLink(url) {
-                        view.openLink(url);
+                    function onOpenLink(url, text) {
+                        view.openLink(url, text);
                     }
                 }
             }
@@ -545,7 +545,7 @@ Rectangle {
                     allowRemote: false
                     surfaceColor: "#ffffff"
                     fontSize: 14.5 * UI.Style.textScale * MailPrefs.textScale
-                    onLinkActivated: url => view.follow(url)
+                    onLinkActivated: (url, text) => view.follow(url, text)
                 }
             }
         }

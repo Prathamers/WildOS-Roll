@@ -18,6 +18,8 @@ TestCase {
     ReadingPane {
         id: pane
         anchors.fill: parent
+        property var asked: []
+        onOpenLink: (url, text) => asked = [url, text]
     }
     Component {
         id: ownWindow
@@ -171,6 +173,13 @@ TestCase {
         compare(pane.findPlaces()[0].view.findCurrent, -1);
         tryVerify(() => inView());
         picture("conversation");
+        // A link in a card says what it shows, for the warning about it.
+        look("bank.com");
+        tryCompare(bar, "total", 1);
+        const r = card.body.findRect(0);
+        mouseClick(card.body, r.x + 8, r.y - card.body.contentY + r.height / 2);
+        compare(pane.asked, ["https://evil.net/", "www.bank.com"]);
+        bar.forceActiveFocus();
         pane.closeFind();
         MailEngine.messages.conversations = false;
     }

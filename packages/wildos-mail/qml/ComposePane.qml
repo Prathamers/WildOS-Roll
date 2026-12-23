@@ -1369,7 +1369,7 @@ Rectangle {
     }
 
     // A link in a previewed file, which the window asks about before opening.
-    signal followLink(string url)
+    signal followLink(string url, string text)
     readonly property bool previewing: attachmentView.opened
     function previewBack() {
         attachmentView.back();
@@ -1378,8 +1378,8 @@ Rectangle {
         id: attachmentView
         anchors.fill: parent
         canSave: false
-        onOpenLink: function (url) {
-            pane.followLink(url);
+        onOpenLink: function (url, text) {
+            pane.followLink(url, text);
         }
     }
 

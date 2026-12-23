@@ -159,6 +159,22 @@ m = email.message_from_bytes(open('$WORK/kept/sent-465.eml', 'rb').read(), polic
 h = m.get_body(('html',)).get_content()
 print(*['yes' if x in h else 'no' for x in ('No thanks', '#ff8800', '.big{font-size:30px}', 'open.gif')])")"
         ;;
+    warnings)
+        # Anything Mail fetches from the web lands here.
+        python3 -c "
+import http.server
+class H(http.server.BaseHTTPRequestHandler):
+    def do_GET(self):
+        open('/tmp/fetched', 'a').write(self.path + '\\n'); self.send_response(404); self.end_headers()
+    def log_message(self, *a): pass
+http.server.HTTPServer(('127.0.0.1', 8088), H).serve_forever()" &
+        : >/tmp/fetched
+        python3 "$here/mails.py" warnings /tmp/mails
+        for f in /tmp/mails/in-*; do doveadm -c "$WORK/dovecot.conf" save -u me@good.test <"$f"; done
+        for f in /tmp/mails/sent-*; do doveadm -c "$WORK/dovecot.conf" save -u me@good.test -m Sent <"$f"; done
+        run warnings
+        check "nothing is fetched from the web while checking" "" "$(cat /tmp/fetched)"
+        ;;
     find)
         python3 "$here/mails.py" find /tmp/mails
         for f in /tmp/mails/in-*; do doveadm -c "$WORK/dovecot.conf" save -u me@good.test <"$f"; done
