@@ -8,10 +8,13 @@
 // app-update or runtime-update itself, from whether the ref is installed,
 // and it imports only commits signed by the remote's own key, so an
 // unsigned remote cannot be used to swap an app. Flatpak's policy has
-// app-update imply runtime-install, so a runtime an updated app now needs
-// comes along, signed and from a remote already set up. Installing an app
-// or a bundle, removing anything, and adding or changing a remote still
-// ask.
+// app-update imply runtime-install, so new runtimes come along, signed and
+// from a remote already set up. But a runtime installed because an updated
+// app now needs it is asked about as app-install, so that Flatpak only has
+// to ask once for the strongest step, and that was turned down. The helper
+// says what it is about to install, so app-install goes through for a
+// runtime or an extension only. Installing an app or a bundle, removing
+// anything, and adding or changing a remote still ask.
 // The rest are the steps an update takes on the way: the download area
 // (modify-repo), each remote's signed metadata (update-remote), and the
 // app lists (metadata-update, appstream-update). polkit can't tell which
@@ -26,7 +29,12 @@ polkit.addRule(function (action, subject) {
         "org.freedesktop.Flatpak.metadata-update",
         "org.freedesktop.Flatpak.appstream-update"
     ];
-    if (updates.indexOf(action.id) >= 0 && subject.local && subject.active && subject.isInGroup("sudo")) {
+    var allowed = updates.indexOf(action.id) >= 0;
+    if (action.id == "org.freedesktop.Flatpak.app-install") {
+        var ref = action.lookup("ref");
+        allowed = !!ref && ref.indexOf("runtime/") === 0;
+    }
+    if (allowed && subject.local && subject.active && subject.isInGroup("sudo")) {
         return polkit.Result.YES;
     }
 });
