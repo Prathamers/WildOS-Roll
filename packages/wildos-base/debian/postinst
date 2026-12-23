@@ -126,10 +126,18 @@ if [ "$1" = "configure" ]; then
     # The image build has no grub.cfg and makes its own.
     if [ -e /boot/grub/grub.cfg ]; then
         speed=$(/usr/libexec/wildos/crypttab-speed || true)
-        if [ "$speed" = changed ] || [ ! -e /var/lib/wildos/initramfs-zstd ]; then
+        # A TPM the firmware lists but the kernel didn't start: the start-up
+        # image needs the shorter wait for it now, not at the next kernel.
+        tpm=
+        if [ -e /sys/firmware/acpi/tables/TPM2 ] && ! ls -d /sys/class/tpmrm/tpmrm* >/dev/null 2>&1 &&
+            [ ! -e /var/lib/wildos/initramfs-tpm-wait ]; then
+            tpm=missing
+        fi
+        if [ "$speed" = changed ] || [ -n "$tpm" ] || [ ! -e /var/lib/wildos/initramfs-zstd ]; then
             if command -v dracut >/dev/null && dracut --force --regenerate-all >/dev/null 2>&1; then
                 mkdir -p /var/lib/wildos
                 : > /var/lib/wildos/initramfs-zstd
+                : > /var/lib/wildos/initramfs-tpm-wait
             else
                 echo "wildos-base: rebuilding the start-up image failed; it is rebuilt on the next update" >&2
             fi
