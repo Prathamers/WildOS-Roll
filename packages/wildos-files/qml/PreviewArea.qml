@@ -104,20 +104,36 @@ Item {
         id: pagesItem
         property url source
 
+        // The view lays pages out in a column wider than itself by its scroll
+        // bar and a little more, and centres them on that, so they sit too far
+        // right. It starts this far left of the edge to put them back in the
+        // middle of the room beside the scroll bar.
+        property real bar: 0
+        readonly property Item table: pages.children.find(c => c.contentWidth !== undefined && c.forceLayout !== undefined) ?? null
+
         // The first page fills the width, and keeps doing so as the pane or
         // window is resized.
         function fit() {
-            if (pdf.status === PdfDocument.Ready && pages.width > 0) {
-                pages.scaleToWidth(Math.max(1, pages.width - 14), pages.height);
-                // The view lays its pages out as the scale changes, before
-                // its page width has caught up with the new scale, which
-                // leaves the pages off to one side. A second, near equal
-                // scale lays them out again with the right width.
-                const scale = pages.renderScale;
-                pages.renderScale = scale * 0.999;
-                pages.renderScale = scale;
+            if (pdf.status !== PdfDocument.Ready || width <= 0) {
+                return;
             }
+            if (table) {
+                table.forceLayout();
+                const extra = table.contentWidth - pages.width - 2;
+                if (extra >= 0 && extra < 40) {
+                    bar = extra;
+                }
+            }
+            pages.scaleToWidth(Math.max(1, width - bar - 12), height);
+            // The view lays its pages out as the scale changes, before its
+            // page width has caught up. A second, near equal scale lays them
+            // out again right.
+            const scale = pages.renderScale;
+            pages.renderScale = scale * 0.999;
+            pages.renderScale = scale;
         }
+        onWidthChanged: Qt.callLater(fit)
+        clip: true
 
         PdfDocument {
             id: pdf
@@ -127,9 +143,9 @@ Item {
         PdfMultiPageView {
             id: pages
             anchors.fill: parent
+            anchors.leftMargin: -(2 * pagesItem.bar + 6)
             document: pdf
             visible: pdf.status === PdfDocument.Ready
-            onWidthChanged: Qt.callLater(pagesItem.fit)
             Component.onCompleted: Qt.callLater(pagesItem.fit)
         }
         UI.Spinner {
