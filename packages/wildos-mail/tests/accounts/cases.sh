@@ -148,8 +148,15 @@ m['From'] = 'me@good.test'; m['To'] = 'ann@good.test'; m['Subject'] = 'Kept draf
 m['Date'] = 'Tue, 22 Dec 2026 12:30:00 +0000'; m['Message-ID'] = '<draft@good.test>'
 m.set_content('My words')
 m.add_alternative('<html><body><p>My words</p><div id=\"appendonsend\"></div><hr><table bgcolor=\"#ff8800\"><tr><td>Half price</td></tr></table></body></html>', subtype='html')
-open('/tmp/m3', 'wb').write(m.as_bytes())"
-        for n in 1 2 3; do doveadm -c "$WORK/dovecot.conf" save -u me@good.test <"/tmp/m$n"; done
+open('/tmp/m3', 'wb').write(m.as_bytes())
+m = EmailMessage()
+m['From'] = 'Eve <eve@good.test>'; m['To'] = 'me@good.test'; m['Subject'] = 'Sly pictures'
+m['Date'] = 'Tue, 22 Dec 2026 12:05:00 +0000'; m['Message-ID'] = '<sly@good.test>'
+m.set_content('Sly words')
+sly = 'http:&#47;&#47;127.0.0.1:8088&#47;'
+m.add_alternative('<html><body><p>Sly words</p><img source=\"' + web + '/sly1.png\"><img src=\"data:image/png;base64,AA\" src=\"' + sly + 'sly2.png\"><img alt=\">\" src=\"' + sly + 'sly3.png\"></body></html>', subtype='html')
+open('/tmp/m4', 'wb').write(m.as_bytes())"
+        for n in 1 2 3 4; do doveadm -c "$WORK/dovecot.conf" save -u me@good.test <"/tmp/m$n"; done
         run reply
         check "nothing is fetched from the web while replying" "" "$(cat /tmp/fetched)"
         cp "$WORK"/kept/* /out/ 2>/dev/null

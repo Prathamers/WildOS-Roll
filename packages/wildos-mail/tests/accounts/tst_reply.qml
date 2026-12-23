@@ -82,6 +82,13 @@ TestCase {
         verify(pane.composer.send());
         tryCompare(MailEngine, "outboxCount", 0, 20000);
     }
+    // Pictures written in ways only the editor's own reading would find.
+    function test_2sly() {
+        open("Sly pictures");
+        pane.start(view.replyData("reply"));
+        verify(editor.getText(0, editor.length).indexOf("Sly words") > 0);
+        wait(1000);
+    }
     function test_3designed() {
         open("Offer");
         pane.start(view.replyData("reply"));

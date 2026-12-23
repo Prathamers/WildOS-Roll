@@ -1,3 +1,4 @@
+#include "nowebloads.h"
 #include <QApplication>
 #include <QClipboard>
 #include <QDesktopServices>
@@ -76,6 +77,9 @@ class Setup : public QObject
 public Q_SLOTS:
     void qmlEngineAvailable(QQmlEngine *engine)
     {
+        if (!qEnvironmentVariableIsSet("MAIL_TEST_WEB")) {
+            NoWebLoads::guard(engine);
+        }
         engine->rootContext()->setContextProperty(QStringLiteral("ClipboardTest"), new ClipboardTest(engine));
         engine->rootContext()->setContextProperty(QStringLiteral("BrowserTest"), new BrowserTest(engine));
         engine->rootContext()->setContextProperty(QStringLiteral("FileTest"), new FileTest(engine));

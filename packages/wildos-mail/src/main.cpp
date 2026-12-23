@@ -17,6 +17,7 @@
 
 #include <memory>
 
+#include "nowebloads.h"
 #include "accounts.h"
 #include "composer.h"
 #include "dataservice.h"
@@ -455,6 +456,7 @@ int runCalendar(int argc, char *argv[])
     }
 
     QQmlApplicationEngine engine;
+    NoWebLoads::guard(&engine);
     QObject::connect(&engine, &QQmlApplicationEngine::objectCreationFailed, &app, []() {
         QCoreApplication::exit(1);
     }, Qt::QueuedConnection);
@@ -564,6 +566,7 @@ public:
     void build(bool calendarSplash, bool first)
     {
         m_engine = std::make_unique<QQmlApplicationEngine>();
+        NoWebLoads::guard(m_engine.get());
         QObject::connect(m_engine.get(), &QQmlApplicationEngine::objectCreationFailed, this, []() {
             QCoreApplication::exit(1);
         }, Qt::QueuedConnection);
