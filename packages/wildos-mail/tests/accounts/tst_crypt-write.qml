@@ -137,16 +137,16 @@ TestCase {
         compare(prompts(), 0);
     }
     function test_2missing() {
-        begin({ to: ["dan@good.test"], subject: "Never" }, "Quokka secret");
+        begin({ to: ["don@good.test"], subject: "Never" }, "Quokka secret");
         compare(pane.composer.sign, false);
         compare(pane.composer.encrypt, false);
         pane.composer.encrypt = true;
         tryVerify(() => pane.composer.missingKeys.length === 1, 10000);
-        compare(pane.composer.missingKeys[0], "dan@good.test");
+        compare(pane.composer.missingKeys[0], "don@good.test");
         picture("missing");
         pane.send(true);
         tryVerify(() => pane.said.length > 0, 10000);
-        verify(pane.said.indexOf("dan@good.test") > 0, pane.said);
+        verify(pane.said.indexOf("don@good.test") > 0, pane.said);
         compare(MailEngine.outboxCount, 0);
         verify(editor.getText(0, editor.length).indexOf("Quokka secret") === 0);
         // The way round protect() is shut.
@@ -276,7 +276,7 @@ TestCase {
         compare(pane.composer.uncheckedKeys.length, 0);
         find(pane, i => i.label === "To" && i.setText !== undefined).setText("ann@good.test");
         tryVerify(() => pane.composer.uncheckedKeys.length === 1, 5000);
-        find(pane, i => i.label === "To" && i.setText !== undefined).setText("dan@good.test");
+        find(pane, i => i.label === "To" && i.setText !== undefined).setText("don@good.test");
         tryVerify(() => pane.composer.missingKeys.length === 1, 5000);
         hide("bob@good.test");
         tryVerify(() => pane.composer.uncheckedKeys.length === 1 && pane.composer.uncheckedKeys[0] === "bob@good.test", 5000);

@@ -132,7 +132,7 @@ TestCase {
         replyTo("Don", "Quokka two");
         tryVerify(() => DesktopTest.shown.length > before, 20000);
         const said = DesktopTest.shown[DesktopTest.shown.length - 1];
-        verify(said.startsWith("Your reply wasn't sent|") && said.indexOf("dan@good.test") > 0 && said.indexOf("Quokka two") > 0, said);
+        verify(said.startsWith("Your reply wasn't sent|") && said.indexOf("don@good.test") > 0 && said.indexOf("Quokka two") > 0, said);
         compare(MailEngine.outboxCount, 0);
     }
     // A reply to an encrypted message is encrypted whatever the default is,
@@ -147,8 +147,8 @@ TestCase {
     function test_6program() {
         verify(send({ to: ["ann@good.test"], subject: "Quokka four", text: "Quokka four" }).startsWith("{"), DesktopTest.answer);
         arrived(3);
-        const no = send({ to: ["dan@good.test"], cc: ["ann@good.test"], subject: "Quokka five", text: "Quokka five" });
-        verify(no.startsWith("error: ") && no.indexOf("dan@good.test") > 0, no);
+        const no = send({ to: ["don@good.test"], cc: ["ann@good.test"], subject: "Quokka five", text: "Quokka five" });
+        verify(no.startsWith("error: ") && no.indexOf("don@good.test") > 0, no);
         // Reading an encrypted message gives the program nothing.
         DesktopTest.call("mail.read", JSON.stringify({ key: keyOf("From Bob") }));
         tryVerify(() => DesktopTest.answer.length > 0, 30000);

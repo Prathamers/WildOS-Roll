@@ -398,7 +398,7 @@ S
         check "the saved key is the person's own, public" "pub me@good.test" "$(shown /tmp/saved.asc | awk -F: '$1=="pub"||$1=="sec"{k=$1} $1=="uid"{sub(/.*</,"",$10);sub(/>/,"",$10);print k,$10}')"
         check "with no private part" "" "$(gpg --batch --list-packets /tmp/saved.asc 2>/dev/null | grep -i secret)"
         check "another person can encrypt with it" yes "$(mkdir -p -m 700 /tmp/new; gpg --homedir /tmp/new --batch -q --import /tmp/saved.asc; echo hi | gpg --homedir /tmp/new --batch -q --trust-model always -r me@good.test -e >/tmp/hi && echo yes)"
-        check "the bad files left nothing in the keyring" "ann bob bob dan eve mallory me me stranger" "$(gpg --batch --with-colons --list-keys 2>/dev/null | awk -F: '$1=="uid"{sub(/.*</,"",$10);sub(/@.*/,"",$10);print $10}' | sort | paste -sd' ')"
+        check "the bad files left nothing in the keyring" "ann bob bob don eve mallory me me stranger" "$(gpg --batch --with-colons --list-keys 2>/dev/null | awk -F: '$1=="uid"{sub(/.*</,"",$10);sub(/@.*/,"",$10);print $10}' | sort | paste -sd' ')"
         ;;
     crypt-auto)
         crypt_setup

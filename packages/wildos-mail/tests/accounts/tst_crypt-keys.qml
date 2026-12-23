@@ -139,7 +139,7 @@ TestCase {
         settings.accountId = MailEngine.accounts[0].id;
         settings.expanded = true;
         tryVerify(() => count("Save public key") === 1, 10000);
-        compare(count("dan@good.test"), 0);
+        compare(count("don@good.test"), 0);
     }
     function test_2bad_data() {
         return [{ tag: "words.asc" }, { tag: "empty.asc" }, { tag: "cut.asc" }, { tag: "bent.asc" }, { tag: "bent-private.asc" }, { tag: "renamed.asc" }, { tag: "grafted.asc" }];
@@ -156,7 +156,7 @@ TestCase {
         verify(settings.said !== "Added.");
         wait(500);
         compare(count("Save public key"), 1);
-        compare(count("dan@good.test"), 0);
+        compare(count("don@good.test"), 0);
         verify(settings.said.indexOf(["words.asc", "empty.asc"].indexOf(d.tag) >= 0 ? "no OpenPGP key" : "damaged") > 0, settings.said);
         settings.said = "";
     }
@@ -182,17 +182,17 @@ TestCase {
         verify(!anywhere(i => i.visible && i.text === "Checked for bob@good.test" && i.toggled !== undefined).checked);
     }
     function test_3public() {
-        pick("Add a key", "/tmp/keyfiles/dan.asc");
+        pick("Add a key", "/tmp/keyfiles/don.asc");
         tryVerify(() => anywhere(i => i.visible && i.text === "Add this key?") !== null, 10000);
         picture("public");
         // Not before a yes.
-        compare(count("dan@good.test"), 0);
+        compare(count("don@good.test"), 0);
         press("Cancel");
         wait(500);
-        compare(count("dan@good.test"), 0);
-        pick("Add a key", "/tmp/keyfiles/dan.asc");
+        compare(count("don@good.test"), 0);
+        pick("Add a key", "/tmp/keyfiles/don.asc");
         press("Add");
-        tryVerify(() => count("dan@good.test") === 1, 10000);
+        tryVerify(() => count("don@good.test") === 1, 10000);
         compare(settings.said, "Added.");
     }
     function test_4private() {

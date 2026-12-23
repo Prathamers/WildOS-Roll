@@ -30,15 +30,15 @@ def gpg(home, *args, data=None, fine=(0,)):
 
 
 def keys():
-    for name in ('ann', 'eve', 'stranger', 'bob', 'dan'):
+    for name in ('ann', 'eve', 'stranger', 'bob', 'don'):
         os.makedirs(f'/tmp/{name}', mode=0o700, exist_ok=True)
         gpg(f'/tmp/{name}', '--quick-gen-key', f'{name.title()} <{name}@good.test>', 'default', 'default', 'never')
     os.makedirs(MINE, mode=0o700, exist_ok=True)
     gpg(MINE, '--quick-gen-key', 'Me <me@good.test>', 'default', 'default', 'never')
     mine = gpg(MINE, '--armor', '--export').stdout
-    for name in ('ann', 'eve', 'stranger', 'bob', 'dan'):
+    for name in ('ann', 'eve', 'stranger', 'bob', 'don'):
         gpg(f'/tmp/{name}', '--import', data=mine)
-        if name != 'stranger' and name != 'dan':
+        if name != 'stranger' and name != 'don':
             gpg(MINE, '--import', data=gpg(f'/tmp/{name}', '--armor', '--export', f'{name}@good.test').stdout)
     gpg('/tmp/ann', '--import', data=gpg('/tmp/bob', '--armor', '--export', 'bob@good.test').stdout)
     # What follows asks for the passphrase every time, through the prompt.
@@ -193,7 +193,7 @@ def keyfiles(folder):
                     'Me elsewhere <me@good.test>', 'default', 'default', 'never'], check=True, capture_output=True)
     private = subprocess.run(['gpg', '--homedir', '/tmp/spare', '--batch', '--pinentry-mode', 'loopback', '--passphrase', 'open sesame', '--armor',
                               '--export-secret-keys'], check=True, capture_output=True).stdout
-    public = gpg('/tmp/dan', '--armor', '--export', 'dan@good.test').stdout
+    public = gpg('/tmp/don', '--armor', '--export', 'don@good.test').stdout
 
     def bent(armour, at, kind):
         raw = bytearray(gpg('/tmp/ann', '--dearmor', data=armour).stdout)
@@ -224,7 +224,7 @@ def keyfiles(folder):
     name = b'Eve <grafted@good.test>'
     sub = next(i for i, p in enumerate(theirs) if p[0] == 14)
     grafted = gpg('/tmp/ann', '--enarmor', data=b''.join(p[1] for p in theirs[:sub]) + bytes([0xCD, len(name)]) + name + b''.join(p[1] for p in theirs[sub:])).stdout.replace(b'ARMORED FILE', b'PUBLIC KEY BLOCK')
-    for name, data in (('grafted.asc', grafted), ('two.asc', two), ('renamed.asc', renamed(public, b'dan@good.test', b'ann@good.test')), ('dan.asc', public), ('mine.asc', private), ('words.asc', b'Not a key at all\n'), ('empty.asc', b''),
+    for name, data in (('grafted.asc', grafted), ('two.asc', two), ('renamed.asc', renamed(public, b'don@good.test', b'ann@good.test')), ('don.asc', public), ('mine.asc', private), ('words.asc', b'Not a key at all\n'), ('empty.asc', b''),
                        ('cut.asc', public[:200]), ('bent.asc', bent(public, 20, b'PUBLIC KEY BLOCK')), ('bent-private.asc', bent(private, 3, b'PRIVATE KEY BLOCK'))):
         with open(f'{folder}/{name}', 'wb') as f:
             f.write(data)
