@@ -917,7 +917,7 @@ Item {
                                             onClicked: TasksEngine.setDone(page.current.key, !page.current.done)
                                         }
                                     }
-                                    QQC.TextArea {
+                                    WritingBox {
                                         id: titleEdit
                                         Layout.fillWidth: true
                                         readOnly: page.current.readOnly === true
@@ -1150,7 +1150,7 @@ Item {
                                         onClicked: fileDialog.open()
                                     }
 
-                                    QQC.TextArea {
+                                    WritingBox {
                                         id: notesEdit
                                         Layout.fillWidth: true
                                         Layout.topMargin: 4

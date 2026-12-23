@@ -289,6 +289,16 @@ void Composer::start(const QVariantMap &data)
     }
     newDraft();
     m_started = true;
+    // What a draft or the message being forwarded carries.
+    for (const QVariant &v : data.value(QStringLiteral("files")).toList()) {
+        const QVariantMap f = v.toMap();
+        auto a = std::make_shared<Attachment>();
+        a->name = f.value(QStringLiteral("name")).toString();
+        a->mimeType = f.value(QStringLiteral("mimeType")).toString();
+        a->data = f.value(QStringLiteral("data")).toByteArray();
+        a->ready = true;
+        m_attachments.append(a);
+    }
     if (data.value(QStringLiteral("draft")).toBool()) {
         // A draft carried on: its own words, signature and quote already in
         // them, and saving or sending replaces it in Drafts.
@@ -312,15 +322,6 @@ void Composer::start(const QVariantMap &data)
             } else {
                 ++it;
             }
-        }
-        for (const QVariant &v : data.value(QStringLiteral("files")).toList()) {
-            const QVariantMap f = v.toMap();
-            auto a = std::make_shared<Attachment>();
-            a->name = f.value(QStringLiteral("name")).toString();
-            a->mimeType = f.value(QStringLiteral("mimeType")).toString();
-            a->data = f.value(QStringLiteral("data")).toByteArray();
-            a->ready = true;
-            m_attachments.append(a);
         }
         Q_EMIT changed();
         Q_EMIT attachmentsChanged();

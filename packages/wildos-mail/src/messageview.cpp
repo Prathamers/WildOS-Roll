@@ -1030,9 +1030,19 @@ QVariantMap MessageView::replyData(const QString &mode) const
     data.insert(QStringLiteral("quoteHeader"), header);
     data.insert(QStringLiteral("quote"), m_plain.trimmed());
     if (mode == QLatin1String("forward")) {
-        data.insert(QStringLiteral("forwardKey"), m_shownKey);
+        data.insert(QStringLiteral("files"), attachedFiles());
     }
     return data;
+}
+
+// The message's files, for a composer to carry on.
+QVariantList MessageView::attachedFiles() const
+{
+    QVariantList files;
+    for (const Attachment &a : m_attachmentData) {
+        files.append(QVariantMap{{QStringLiteral("name"), a.name}, {QStringLiteral("mimeType"), a.mimeType}, {QStringLiteral("data"), a.data}});
+    }
+    return files;
 }
 
 QVariantMap MessageView::draftData() const
@@ -1070,11 +1080,7 @@ QVariantMap MessageView::draftData() const
     }
     data.insert(QStringLiteral("body"), html);
     data.insert(QStringLiteral("plain"), m_plain);
-    QVariantList files;
-    for (const Attachment &a : m_attachmentData) {
-        files.append(QVariantMap{{QStringLiteral("name"), a.name}, {QStringLiteral("mimeType"), a.mimeType}, {QStringLiteral("data"), a.data}});
-    }
-    data.insert(QStringLiteral("files"), files);
+    data.insert(QStringLiteral("files"), attachedFiles());
     return data;
 }
 

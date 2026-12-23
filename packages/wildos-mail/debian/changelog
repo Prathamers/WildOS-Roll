@@ -1,3 +1,12 @@
+wildos-mail (0.2.58) trixie; urgency=medium
+
+  * Forwarding a message takes its attachments along.
+  * Right-clicking while writing opens one menu, not two on top of each
+    other. The same in signatures, automatic replies, and the notes of
+    events, contacts and tasks.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 23 Dec 2026 14:20:00 +0000
+
 wildos-mail (0.2.57) trixie; urgency=medium
 
   * Settings, Accounts has Server settings, to see and change an account's

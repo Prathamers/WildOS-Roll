@@ -38,6 +38,24 @@ for part in "$@"; do
         check "the rules file is unchanged" "$(echo "$before" | grep rules.json)" "$(settings | grep rules.json)"
         check "the signatures are unchanged" "$(echo "$before" | grep signatures.json)" "$(settings | grep signatures.json)"
         ;;
+    forward)
+        printf 'just some words\n' >/tmp/plan.txt
+        head -c 3000 /dev/urandom >/tmp/small.png
+        python3 -c "
+from email.message import EmailMessage
+m = EmailMessage()
+m['From'] = 'Ann <ann@good.test>'; m['To'] = 'me@good.test'; m['Subject'] = 'Files'
+m['Date'] = 'Tue, 22 Dec 2026 12:00:00 +0000'; m['Message-ID'] = '<files@good.test>'
+m.set_content('Two files.')
+m.add_attachment(open('/tmp/plan.txt', 'rb').read(), maintype='text', subtype='plain', filename='plan.txt')
+m.add_attachment(open('/tmp/small.png', 'rb').read(), maintype='image', subtype='png', filename='small.png')
+print(m.as_bytes().decode(), end='')" | doveadm -c "$WORK/dovecot.conf" save -u me@good.test
+        run forward
+        check "the forwarded files arrive as they were" "$(cd /tmp && md5sum plan.txt small.png)" "$(python3 -c "
+import email, email.policy, hashlib
+m = email.message_from_bytes(open('$WORK/kept/sent-465.eml', 'rb').read(), policy=email.policy.default)
+for a in m.iter_attachments(): print(hashlib.md5(a.get_payload(decode=True)).hexdigest() + '  ' + a.get_filename())")"
+        ;;
     esac
 done
 exit $failed

@@ -227,6 +227,7 @@ Q_SIGNALS:
     void receiptChanged();
 
 private:
+    QVariantList attachedFiles() const;
     struct Attachment {
         QString name;
         QString mimeType;

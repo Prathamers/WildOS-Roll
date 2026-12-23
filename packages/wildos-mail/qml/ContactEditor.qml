@@ -299,7 +299,7 @@ UI.Dialog {
                 size: 12
                 color: UI.Style.inkMuted
             }
-            QQC.TextArea {
+            WritingBox {
                 id: notesField
                 Layout.fillWidth: true
                 Layout.minimumHeight: 80

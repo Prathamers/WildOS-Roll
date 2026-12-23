@@ -1,6 +1,5 @@
 import QtCore
 import QtQuick
-import QtQuick.Controls as QQC
 import QtQuick.Dialogs
 import QtQuick.Layouts
 import WildOS.Mail
@@ -205,7 +204,7 @@ ColumnLayout {
                         onClicked: picturePicker.open()
                     }
                 }
-                QQC.TextArea {
+                WritingBox {
                     id: editor
                     Layout.fillWidth: true
                     Layout.preferredHeight: 150
@@ -222,6 +221,16 @@ ColumnLayout {
                         color: UI.Style.surfaceSunken
                         border.width: 1
                         border.color: editor.activeFocus ? UI.Style.accent : UI.Style.borderField
+                    }
+                    Keys.onPressed: event => {
+                        if (textMenu.isMenuKey(event)) {
+                            textMenu.openAtCaret();
+                            event.accepted = true;
+                        }
+                    }
+
+                    UI.TextMenu {
+                        id: textMenu
                     }
                 }
             }

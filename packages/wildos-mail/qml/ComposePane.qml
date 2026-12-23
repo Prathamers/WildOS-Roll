@@ -1005,7 +1005,7 @@ Rectangle {
                 width: pane.width
                 spacing: 0
 
-                QQC.TextArea {
+                WritingBox {
                     id: editor
                     Layout.fillWidth: true
                     Layout.minimumHeight: 100

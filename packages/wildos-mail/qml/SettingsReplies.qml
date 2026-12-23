@@ -1,5 +1,4 @@
 import QtQuick
-import QtQuick.Controls as QQC
 import QtQuick.Layouts
 import WildOS.Mail
 import WildOS.UI as UI
@@ -228,7 +227,7 @@ ColumnLayout {
                     placeholderText: qsTr("Automatic reply")
                 }
             }
-            QQC.TextArea {
+            WritingBox {
                 id: messageText
                 Layout.fillWidth: true
                 Layout.preferredHeight: 130
@@ -244,6 +243,16 @@ ColumnLayout {
                     color: UI.Style.surfaceSunken
                     border.width: 1
                     border.color: messageText.activeFocus ? UI.Style.accent : UI.Style.borderField
+                }
+                Keys.onPressed: event => {
+                    if (textMenu.isMenuKey(event)) {
+                        textMenu.openAtCaret();
+                        event.accepted = true;
+                    }
+                }
+
+                UI.TextMenu {
+                    id: textMenu
                 }
             }
         }

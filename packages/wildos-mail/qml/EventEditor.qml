@@ -1,6 +1,7 @@
 import QtCore
 import QtQuick
 import QtQuick.Dialogs
+import QtQuick.Templates as T
 import QtQuick.Controls as QQC
 import QtQuick.Layouts
 import WildOS.Mail
@@ -271,8 +272,13 @@ Rectangle {
                     color: UI.Style.inkMuted
                     Layout.bottomMargin: -9
                 }
-                QQC.TextField {
+                // The template, not KDE's field, which has a menu of its own.
+                T.TextField {
                     id: title
+                    implicitHeight: contentHeight + topPadding + bottomPadding
+                    topPadding: 6
+                    selectionColor: UI.Style.textSelection
+                    selectedTextColor: UI.Style.ink
                     Layout.fillWidth: true
                     placeholderText: qsTr("Add a title")
                     placeholderTextColor: UI.Style.inkPlaceholder
@@ -288,6 +294,14 @@ Rectangle {
                         width: parent.width
                         height: title.activeFocus ? 2 : 1
                         color: title.activeFocus ? UI.Style.accent : UI.Style.borderSubtle
+                    }
+                    UI.Label {
+                        y: title.topPadding
+                        visible: title.length === 0 && title.preeditText.length === 0
+                        text: title.placeholderText
+                        size: 20
+                        font.weight: UI.Style.weightSemiBold
+                        color: UI.Style.inkPlaceholder
                     }
                     Keys.onReturnPressed: editor.save(true)
                     Keys.onPressed: event => {
@@ -684,7 +698,7 @@ Rectangle {
                         Layout.fillWidth: true
                         Layout.fillHeight: true
                         Layout.minimumHeight: 90
-                        QQC.TextArea {
+                        WritingBox {
                             id: notes
                             wrapMode: TextEdit.Wrap
                             color: UI.Style.ink
