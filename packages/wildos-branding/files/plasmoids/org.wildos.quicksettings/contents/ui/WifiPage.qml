@@ -313,33 +313,48 @@ FocusScope {
                 }
             }
 
-            // EmptyStates.dc: why in one line, what to do, and one button.
-            Placeholder {
-                anchors.centerIn: parent
-                width: Math.min(parent.width - 24, 320)
+            // EmptyStates.dc: why in one line, what to do, and one button. The
+            // cable ports above can leave less height than that takes, so it
+            // scrolls rather than run over them and the links below (#476).
+            Flickable {
+                id: emptyArea
+                anchors.fill: parent
                 visible: !list.visible && !page.joiningHidden
-                iconPath: page.network !== null && page.network.flightMode && !page.network.wifiEnabled ? Icons.flight : Icons.wifi
-                iconFill: page.network !== null && page.network.flightMode && !page.network.wifiEnabled ? "" : Icons.wifiDot
-                heading: page.network === null ? qsTr("Wi-Fi is not available")
-                    : !page.network.wifiEnabled && page.network.flightMode ? qsTr("Flight mode is on")
-                    : !page.network.wifiEnabled ? qsTr("Wi-Fi is off")
-                    : page.network.scanning ? qsTr("Looking for networks") : qsTr("No networks found")
-                explanation: page.network === null ? qsTr("Network management isn't running, so Wi-Fi can't be used right now.")
-                    : !page.network.wifiEnabled && page.network.flightMode ? qsTr("Wireless connections are off. Turn off flight mode to use Wi-Fi.")
-                    : !page.network.wifiEnabled ? qsTr("Turn it on to see networks nearby.")
-                    : qsTr("Move closer to your router, or check it's switched on. You can also plug in a network cable.")
-                actionText: page.network === null ? ""
-                    : !page.network.wifiEnabled && page.network.flightMode ? qsTr("Turn off flight mode")
-                    : !page.network.wifiEnabled ? qsTr("Turn on Wi-Fi")
-                    : qsTr("Search again")
-                busy: page.network !== null && page.network.wifiEnabled && page.network.scanning
-                onAction: {
-                    if (!page.network.wifiEnabled && page.network.flightMode) {
-                        page.network.setFlightMode(false);
-                    } else if (!page.network.wifiEnabled) {
-                        page.network.setWifiEnabled(true);
-                    } else {
-                        page.network.requestScan();
+                contentWidth: width
+                contentHeight: Math.max(height, empty.implicitHeight)
+                interactive: contentHeight > height
+                clip: interactive
+                boundsBehavior: Flickable.StopAtBounds
+                T.ScrollBar.vertical: UI.ScrollBar {}
+
+                Placeholder {
+                    id: empty
+                    anchors.centerIn: parent
+                    width: Math.min(emptyArea.width - 24, 320)
+                    room: emptyArea.height
+                    iconPath: page.network !== null && page.network.flightMode && !page.network.wifiEnabled ? Icons.flight : Icons.wifi
+                    iconFill: page.network !== null && page.network.flightMode && !page.network.wifiEnabled ? "" : Icons.wifiDot
+                    heading: page.network === null ? qsTr("Wi-Fi is not available")
+                        : !page.network.wifiEnabled && page.network.flightMode ? qsTr("Flight mode is on")
+                        : !page.network.wifiEnabled ? qsTr("Wi-Fi is off")
+                        : page.network.scanning ? qsTr("Looking for networks") : qsTr("No networks found")
+                    explanation: page.network === null ? qsTr("Network management isn't running, so Wi-Fi can't be used right now.")
+                        : !page.network.wifiEnabled && page.network.flightMode ? qsTr("Wireless connections are off. Turn off flight mode to use Wi-Fi.")
+                        : !page.network.wifiEnabled ? qsTr("Turn it on to see networks nearby.")
+                        : qsTr("Move closer to your router, or check it's switched on. You can also plug in a network cable.")
+                    actionText: page.network === null ? ""
+                        : !page.network.wifiEnabled && page.network.flightMode ? qsTr("Turn off flight mode")
+                        : !page.network.wifiEnabled ? qsTr("Turn on Wi-Fi")
+                        : qsTr("Search again")
+                    busy: page.network !== null && page.network.wifiEnabled && page.network.scanning
+                    onAction: {
+                        if (!page.network.wifiEnabled && page.network.flightMode) {
+                            page.network.setFlightMode(false);
+                        } else if (!page.network.wifiEnabled) {
+                            page.network.setWifiEnabled(true);
+                        } else {
+                            page.network.requestScan();
+                        }
                     }
                 }
             }

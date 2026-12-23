@@ -1,3 +1,10 @@
+wildos-branding (0.1.292) trixie; urgency=medium
+
+  * The Wi-Fi page in quick settings keeps "Wi-Fi is off" and "No networks
+    found" clear of the cable ports above and the links below (#476).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 23 Dec 2026 18:45:00 +0000
+
 wildos-branding (0.1.291) trixie; urgency=medium
 
   * Start, the flyouts, hover labels and the top bar are solid while

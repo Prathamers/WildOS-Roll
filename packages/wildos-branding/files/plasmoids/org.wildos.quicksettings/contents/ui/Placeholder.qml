@@ -13,13 +13,19 @@ ColumnLayout {
     property string iconFill
     property string actionText
     property bool busy: false
+    // The height there is for it. Where that is short the disc goes and the
+    // rest sits closer.
+    property real room: Number.POSITIVE_INFINITY
+    readonly property real wordsHeight: headingLabel.implicitHeight
+        + (explanationLabel.visible ? spacing + explanationLabel.implicitHeight : 0)
+        + (actionButton.visible ? spacing + actionButton.implicitHeight : 0)
 
     signal action()
 
-    spacing: 12
+    spacing: room < 160 ? 8 : 12
 
     Rectangle {
-        visible: empty.iconPath.length > 0
+        visible: empty.iconPath.length > 0 && empty.wordsHeight + empty.spacing + 64 <= empty.room
         Layout.alignment: Qt.AlignHCenter
         Layout.preferredWidth: 64
         Layout.preferredHeight: 64
@@ -38,6 +44,7 @@ ColumnLayout {
     }
 
     UI.Label {
+        id: headingLabel
         Layout.fillWidth: true
         horizontalAlignment: Text.AlignHCenter
         text: empty.heading
@@ -46,6 +53,7 @@ ColumnLayout {
     }
 
     UI.Label {
+        id: explanationLabel
         Layout.alignment: Qt.AlignHCenter
         Layout.preferredWidth: Math.min(280, empty.width)
         horizontalAlignment: Text.AlignHCenter
@@ -58,6 +66,7 @@ ColumnLayout {
     }
 
     UI.Button {
+        id: actionButton
         visible: empty.actionText.length > 0
         Layout.alignment: Qt.AlignHCenter
         text: empty.actionText
