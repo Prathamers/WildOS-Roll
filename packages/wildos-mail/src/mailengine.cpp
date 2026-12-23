@@ -2709,15 +2709,23 @@ void MailEngine::transfer(const QStringList &keys, const QString &targetRole, co
                     camel_folder_set_message_flags(source, u.constData(), CAMEL_MESSAGE_JUNK | CAMEL_MESSAGE_NOTJUNK, junkFlag ? CAMEL_MESSAGE_JUNK : 0);
                     g_ptr_array_add(uids, u.data());
                 }
+                QList<quint64> messageIds;
+                for (const QByteArray &u : std::as_const(keep)) {
+                    CamelMessageInfo *mi = camel_folder_get_message_info(source, u.constData());
+                    messageIds << (mi ? camel_message_info_get_message_id(mi) : 0);
+                    g_clear_object(&mi);
+                }
                 GPtrArray *newUids = nullptr;
                 if (!camel_folder_transfer_messages_to_sync(source, uids, dest, TRUE, &newUids, nullptr, &gerror)) {
                     *error = plainError(gerror, tr("Those messages couldn't be moved. Try again in a moment."));
                     g_clear_error(&gerror);
-                } else if (newUids) {
-                    for (guint i = 0; i < newUids->len; ++i) {
-                        const char *n = static_cast<const char *>(newUids->pdata[i]);
-                        if (n && *n) {
-                            done->append({accountId, it.key().second, t.key(), QString::fromUtf8(n)});
+                } else {
+                    // Camel doesn't read the new uids from a server that has
+                    // the MOVE command: Undo then goes by Message-ID.
+                    for (guint i = 0; i < uids->len; ++i) {
+                        const char *n = newUids && i < newUids->len ? static_cast<const char *>(newUids->pdata[i]) : nullptr;
+                        if ((n && *n) || messageIds.at(i) != 0) {
+                            done->append({accountId, it.key().second, t.key(), QString::fromUtf8(n), messageIds.at(i)});
                         }
                     }
                 }
@@ -2789,6 +2797,32 @@ void MailEngine::undo()
     }
 }
 
+// The message with this Message-ID added to a folder last: a message just
+// moved there is among the newest.
+static QByteArray newestWithId(CamelFolder *folder, quint64 messageId)
+{
+    GPtrArray *uids = camel_folder_get_uids(folder);
+    QList<QByteArray> all;
+    for (guint i = 0; uids && i < uids->len; ++i) {
+        all << QByteArray(static_cast<const char *>(uids->pdata[i]));
+    }
+    if (uids) {
+        camel_folder_free_uids(folder, uids);
+    }
+    std::sort(all.begin(), all.end(), [](const QByteArray &a, const QByteArray &b) {
+        return a.toULongLong() > b.toULongLong();
+    });
+    for (const QByteArray &uid : all.first(qMin(all.size(), 1000))) {
+        CamelMessageInfo *mi = camel_folder_get_message_info(folder, uid.constData());
+        const bool same = mi && camel_message_info_get_message_id(mi) == messageId && !(camel_message_info_get_flags(mi) & CAMEL_MESSAGE_DELETED);
+        g_clear_object(&mi);
+        if (same) {
+            return uid;
+        }
+    }
+    return {};
+}
+
 void MailEngine::moveBack(const UndoBatch &batch)
 {
     const QList<Moved> moves = batch.moved;
@@ -2809,8 +2843,13 @@ void MailEngine::moveBack(const UndoBatch &batch)
             }
             camel_folder_refresh_info_sync(from, nullptr, nullptr);
             GPtrArray *uids = g_ptr_array_new();
-            QByteArray u = m.uid.toUtf8();
-            g_ptr_array_add(uids, u.data());
+            const QByteArray u = m.uid.isEmpty() ? newestWithId(from, m.messageId) : m.uid.toUtf8();
+            if (u.isEmpty()) {
+                g_ptr_array_free(uids, TRUE);
+                *error = tr("That couldn't be put back. Try again in a moment.");
+                continue;
+            }
+            g_ptr_array_add(uids, const_cast<char *>(u.constData()));
             camel_folder_set_message_flags(from, u.constData(), CAMEL_MESSAGE_JUNK, 0);
             if (!camel_folder_transfer_messages_to_sync(from, uids, back, TRUE, nullptr, nullptr, &gerror)) {
                 *error = plainError(gerror, tr("That couldn't be put back. Try again in a moment."));

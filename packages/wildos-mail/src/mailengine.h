@@ -576,7 +576,9 @@ private:
         QString accountId;
         QString from;
         QString to;
+        // Empty when the server moved it without Camel seeing the new uid.
         QString uid;
+        quint64 messageId = 0;
     };
     // The last ten moves, newest last. Each can be undone the moment it is
     // made: its rows come back on screen at once, and if the server is still
