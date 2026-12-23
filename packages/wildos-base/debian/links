@@ -14,5 +14,5 @@ dev/null etc/systemd/system/rpcbind.socket
 # Turned on for every installed system; it only acts where the installer
 # found Windows on the same computer.
 usr/lib/systemd/system/wildos-windows-clock.service usr/lib/systemd/system/multi-user.target.wants/wildos-windows-clock.service
-usr/lib/systemd/system/wildos-memory-mode.service usr/lib/systemd/system/multi-user.target.wants/wildos-memory-mode.service
+usr/lib/systemd/system/wildos-memory-mode.service usr/lib/systemd/system/graphical.target.wants/wildos-memory-mode.service
 usr/lib/systemd/system/wildos-memory-mode.path usr/lib/systemd/system/paths.target.wants/wildos-memory-mode.path

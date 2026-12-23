@@ -1,3 +1,10 @@
+wildos-base (0.1.44) trixie; urgency=medium
+
+  * The huge page setting for the Best performance power mode is applied at
+    every start again; systemd could leave it out to break a loop (#450).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 23 Dec 2026 10:20:00 +0000
+
 wildos-base (0.1.43) trixie; urgency=medium
 
   * Wild OS's Flatpak, which starts apps reliably at sign-in, gives way to a

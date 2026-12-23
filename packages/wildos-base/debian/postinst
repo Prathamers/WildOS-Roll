@@ -230,3 +230,13 @@ if [ "$1" = "configure" ] && [ -f /etc/fwupd/fwupd.conf ] &&
 fi
 
 #DEBHELPER#
+
+# wildos-memory-mode.service moved from multi-user.target to graphical.target
+# in 0.1.44. debhelper takes the new target for one the person switched off,
+# so it neither makes the new link nor removes the old one, which is what made
+# systemd drop the service at start-up.
+if [ "$1" = "configure" ] && [ -L /etc/systemd/system/multi-user.target.wants/wildos-memory-mode.service ]; then
+    rm -f /etc/systemd/system/multi-user.target.wants/wildos-memory-mode.service
+    systemctl enable wildos-memory-mode.service >/dev/null 2>&1 || true
+    [ -d /run/systemd/system ] && systemctl daemon-reload || true
+fi

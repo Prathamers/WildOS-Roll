@@ -8,4 +8,6 @@ Type=oneshot
 ExecStart=/usr/libexec/wildos/memory-mode
 
 [Install]
-WantedBy=multi-user.target
+# Not multi-user.target: power-profiles-daemon starts after that, and systemd
+# drops this service to get out of the loop.
+WantedBy=graphical.target
