@@ -7,6 +7,8 @@
 #include <QTextFormat>
 #include <QtQml/qqmlregistration.h>
 
+#include "htmlview.h"
+
 // Bold, italic, lists and links for the message being written: QML's
 // TextArea edits rich text but has no buttons' worth of API, so this works
 // on its document through a text cursor.
@@ -28,6 +30,9 @@ class Formatter : public QObject
     Q_PROPERTY(int pointSize READ pointSize NOTIFY formatChanged)
     Q_PROPERTY(bool bulleted READ bulleted NOTIFY formatChanged)
     Q_PROPERTY(bool numbered READ numbered NOTIFY formatChanged)
+    Q_PROPERTY(bool strikeOut READ strikeOut NOTIFY formatChanged)
+    // "left", "center" or "right".
+    Q_PROPERTY(QString alignment READ alignment NOTIFY formatChanged)
 
 public:
     using QObject::QObject;
@@ -44,6 +49,8 @@ public:
     int pointSize() const;
     bool bulleted() const;
     bool numbered() const;
+    bool strikeOut() const;
+    QString alignment() const;
 
     Q_INVOKABLE void toggleBold();
     Q_INVOKABLE void toggleItalic();
@@ -58,6 +65,25 @@ public:
     Q_INVOKABLE void bullets();
     Q_INVOKABLE void numbering();
     Q_INVOKABLE void indent(int step);
+    Q_INVOKABLE void toggleStrikeOut();
+    Q_INVOKABLE void align(const QString &to);
+    // Space after "*", "-" or "1." at the start of a line begins a list, as
+    // in Outlook. True when it did, and the space is not wanted.
+    Q_INVOKABLE bool startList();
+    // Enter or Backspace on an empty line of a list ends the list there.
+    Q_INVOKABLE bool endList();
+    // A picture on the clipboard and no words with it (a screenshot, or Copy
+    // picture in a browser), put in the message.
+    Q_INVOKABLE bool canPastePicture() const;
+    Q_INVOKABLE bool pastePicture();
+    // HTML made safe to show in the editor, which would fetch pictures from
+    // the web by itself, telling their sender the mail was opened: only
+    // pictures in the HTML itself are left. html() puts the addresses back.
+    Q_INVOKABLE static QString safe(const QString &html);
+    // Puts the message answered under the words, to be edited with them, and
+    // says where it starts. shown is the view it was drawn in, whose
+    // pictures carry over.
+    Q_INVOKABLE int appendOriginal(const QString &html, HtmlView *shown);
     Q_INVOKABLE void insertLink(const QString &url, const QString &text);
     Q_INVOKABLE void insertText(const QString &text);
     // A picture from a file, kept in the text itself (a signature's logo),
@@ -77,6 +103,7 @@ private:
     QTextCursor cursor() const;
     void merge(const QTextCharFormat &format);
     QTextCharFormat current() const;
+    void putPicture(const QImage &image, int width);
     void list(QTextListFormat::Style style);
 
     QPointer<QQuickTextDocument> m_document;

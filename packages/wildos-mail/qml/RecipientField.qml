@@ -175,7 +175,9 @@ FocusScope {
         TextInput {
             id: input
             focus: true
-            width: 200
+            // Only as wide as what is typed once there are people, so it
+            // doesn't take a line of its own.
+            width: Math.min(flow.width, Math.max(field.people.length > 0 ? 24 : 200, contentWidth + 16))
             height: 26
             verticalAlignment: TextInput.AlignVCenter
             color: UI.Style.ink

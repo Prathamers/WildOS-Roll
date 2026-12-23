@@ -1,14 +1,18 @@
 #include "formatter.h"
 
 #include <QBuffer>
+#include <QClipboard>
 #include <QFile>
+#include <QGuiApplication>
 #include <QImage>
+#include <QMimeData>
 #include <QMimeDatabase>
 #include <QRegularExpression>
 #include <QUrl>
 #include <QTextBlock>
 #include <QTextCursor>
 #include <QTextDocument>
+#include <QTextDocumentFragment>
 #include <QTextList>
 #include <QTextTable>
 
@@ -364,14 +368,20 @@ void Formatter::insertPicture(const QUrl &file, int width)
     if (c.isNull() || image.isNull()) {
         return;
     }
-    if (image.width() > 640) {
-        image = image.scaledToWidth(640, Qt::SmoothTransformation);
-    }
+    putPicture(image, width);
+}
+
+void Formatter::putPicture(const QImage &given, int width)
+{
+    QTextCursor c = cursor();
+    // Sharp on a dense screen and for reading a screenshot, without sending
+    // more than anyone will see.
+    const QImage image = given.width() > 1920 ? given.scaledToWidth(1920, Qt::SmoothTransformation) : given;
     QByteArray data;
     QBuffer buffer(&data);
     buffer.open(QIODevice::WriteOnly);
     image.save(&buffer, "PNG");
-    const int shown = qMin(width, image.width());
+    const int shown = qMin(width, qRound(given.width() / given.devicePixelRatio()));
     c.insertHtml(QStringLiteral("<img src=\"data:image/png;base64,%1\" width=\"%2\">").arg(QString::fromLatin1(data.toBase64())).arg(shown));
 }
 
@@ -400,6 +410,11 @@ QString Formatter::html() const
     // Qt's own style properties mean nothing to other mail programs.
     static const QRegularExpression qtStyle(QStringLiteral(R"(\s*-qt-[a-z-]+:[^;"]*;?)"));
     body.remove(qtStyle);
+    static const QRegularExpression held(QStringLiteral(R"re(src="wildos-remote:([A-Za-z0-9_-]*)")re"));
+    for (auto m = held.match(body); m.hasMatch(); m = held.match(body, m.capturedStart() + 5)) {
+        const QString address = QString::fromUtf8(QByteArray::fromBase64(m.captured(1).toLatin1(), QByteArray::Base64UrlEncoding));
+        body.replace(m.capturedStart(), m.capturedLength(), QStringLiteral("src=\"%1\"").arg(address.toHtmlEscaped()));
+    }
     return QStringLiteral("<html><head><meta charset=\"utf-8\"></head><body style=\"font-family: 'Albert Sans', 'Segoe UI', Arial, sans-serif; font-size: 11pt;\">")
         + body + QStringLiteral("</body></html>");
 }
@@ -407,4 +422,156 @@ QString Formatter::html() const
 QString Formatter::plainText() const
 {
     return m_document ? m_document->textDocument()->toPlainText() : QString();
+}
+
+bool Formatter::strikeOut() const
+{
+    return current().fontStrikeOut();
+}
+
+void Formatter::toggleStrikeOut()
+{
+    QTextCharFormat f;
+    f.setFontStrikeOut(!strikeOut());
+    merge(f);
+}
+
+QString Formatter::alignment() const
+{
+    const QTextCursor c = cursor();
+    const Qt::Alignment a = c.isNull() ? Qt::AlignLeft : c.blockFormat().alignment();
+    return a & Qt::AlignHCenter ? QStringLiteral("center") : a & Qt::AlignRight ? QStringLiteral("right") : QStringLiteral("left");
+}
+
+void Formatter::align(const QString &to)
+{
+    QTextCursor c = cursor();
+    if (c.isNull()) {
+        return;
+    }
+    QTextBlockFormat f;
+    f.setAlignment(to == QLatin1String("center") ? Qt::AlignHCenter : to == QLatin1String("right") ? Qt::AlignRight : Qt::AlignLeft);
+    c.mergeBlockFormat(f);
+    Q_EMIT formatChanged();
+}
+
+bool Formatter::startList()
+{
+    QTextCursor c = cursor();
+    if (c.isNull() || c.hasSelection() || c.currentList()) {
+        return false;
+    }
+    const QString before = c.block().text().left(c.positionInBlock());
+    const bool number = before == QLatin1String("1.");
+    if (!number && before != QLatin1String("*") && before != QLatin1String("-")) {
+        return false;
+    }
+    c.beginEditBlock();
+    c.movePosition(QTextCursor::StartOfBlock, QTextCursor::KeepAnchor);
+    c.removeSelectedText();
+    QTextListFormat format;
+    format.setStyle(number ? QTextListFormat::ListDecimal : QTextListFormat::ListDisc);
+    c.createList(format);
+    c.endEditBlock();
+    Q_EMIT formatChanged();
+    return true;
+}
+
+bool Formatter::endList()
+{
+    QTextCursor c = cursor();
+    if (c.isNull() || c.hasSelection() || !c.currentList() || c.block().length() > 1) {
+        return false;
+    }
+    c.beginEditBlock();
+    c.currentList()->remove(c.block());
+    QTextBlockFormat block = c.blockFormat();
+    block.setIndent(0);
+    c.setBlockFormat(block);
+    c.endEditBlock();
+    Q_EMIT formatChanged();
+    return true;
+}
+
+bool Formatter::canPastePicture() const
+{
+    const QMimeData *data = QGuiApplication::clipboard()->mimeData();
+    if (!data || !data->hasImage()) {
+        return false;
+    }
+    if (data->hasHtml()) {
+        return QTextDocumentFragment::fromHtml(data->html()).toPlainText().remove(QChar::ObjectReplacementCharacter).trimmed().isEmpty();
+    }
+    return !data->hasText() || data->text().trimmed().isEmpty();
+}
+
+bool Formatter::pastePicture()
+{
+    if (!canPastePicture() || cursor().isNull()) {
+        return false;
+    }
+    const QImage image = QGuiApplication::clipboard()->image();
+    if (image.isNull()) {
+        return false;
+    }
+    putPicture(image, 600);
+    return true;
+}
+
+QString Formatter::safe(const QString &html)
+{
+    constexpr auto options = QRegularExpression::CaseInsensitiveOption | QRegularExpression::DotMatchesEverythingOption;
+    static const QRegularExpression picture(QStringLiteral(R"((<img\b[^>]*?\bsrc\s*=\s*)("[^"]*"|'[^']*'|[^\s"'>]+))"), options);
+    // Style sheets and backgrounds can name addresses too.
+    static const QRegularExpression sheets(QStringLiteral(R"(<link\b[^>]*>|@import\b[^;<]*;?)"), options);
+    static const QRegularExpression background(QStringLiteral(R"(\bbackground\s*=\s*("[^"]*"|'[^']*'|[^\s"'>]+))"), options);
+    static const QRegularExpression address(QStringLiteral(R"(\burl\s*\([^)]*\))"), options);
+    QString out;
+    qsizetype done = 0;
+    const auto rest = [](QString text) {
+        return text.remove(sheets).remove(background).remove(address);
+    };
+    for (auto it = picture.globalMatch(html); it.hasNext();) {
+        const auto m = it.next();
+        out += rest(html.mid(done, m.capturedStart(2) - done));
+        QString src = m.captured(2);
+        if (src.startsWith(QLatin1Char('"')) || src.startsWith(QLatin1Char('\''))) {
+            src = src.mid(1, src.size() - 2);
+        }
+        if (src.startsWith(QLatin1String("data:image/"), Qt::CaseInsensitive) || src.startsWith(QLatin1String("wildos-remote:"))) {
+            out += QLatin1Char('"') + src + QLatin1Char('"');
+        } else {
+            src.replace(QLatin1String("&amp;"), QLatin1String("&"));
+            out += QStringLiteral("\"wildos-remote:%1\"").arg(QString::fromLatin1(src.toUtf8().toBase64(QByteArray::Base64UrlEncoding | QByteArray::OmitTrailingEquals)));
+        }
+        done = m.capturedEnd(2);
+    }
+    return out + rest(html.mid(done));
+}
+
+int Formatter::appendOriginal(const QString &html, HtmlView *shown)
+{
+    if (!m_document) {
+        return -1;
+    }
+    QTextDocument *doc = m_document->textDocument();
+    const QString ready = safe(html);
+    static const QRegularExpression held(QStringLiteral(R"re("(wildos-remote:([A-Za-z0-9_-]*))")re"));
+    const QHash<QString, QImage> pictures = shown ? shown->pictures() : QHash<QString, QImage>();
+    QImage none(1, 1, QImage::Format_ARGB32_Premultiplied);
+    none.fill(Qt::transparent);
+    for (auto it = held.globalMatch(ready); it.hasNext();) {
+        const auto m = it.next();
+        const QString address = QString::fromUtf8(QByteArray::fromBase64(m.captured(2).toLatin1(), QByteArray::Base64UrlEncoding));
+        const QImage image = pictures.value(address);
+        doc->addResource(QTextDocument::ImageResource, QUrl(m.captured(1)), image.isNull() ? none : image);
+    }
+    QTextCursor c(doc);
+    c.movePosition(QTextCursor::End);
+    c.insertBlock(QTextBlockFormat(), QTextCharFormat());
+    const int start = c.position();
+    c.insertHtml(ready);
+    // Ctrl+Z steps back through what was typed, not through this.
+    doc->clearUndoRedoStacks();
+    return start;
 }

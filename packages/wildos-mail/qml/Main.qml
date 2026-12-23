@@ -67,6 +67,15 @@ UI.AppWindow {
             }
         }
     }
+    // "Show pictures" on the message being answered shows them in the reply.
+    Connections {
+        target: readingPane.view
+        function onShowPicturesChanged() {
+            if (window.composing && window.inlineReply && MailEngine.selected === window.replyingTo) {
+                composePane.originalPictures = readingPane.view.showPictures;
+            }
+        }
+    }
     property bool showSettings: false
     // Which tab the rail shows: mail, calendar, people or tasks.
     property string section: "mail"
@@ -1394,7 +1403,7 @@ UI.AppWindow {
                             CommandButton {
                                 text: qsTr("Link")
                                 iconName: "link"
-                                onClicked: linkDialog.open()
+                                onClicked: composePane.openLink()
                             }
                             CommandButton {
                                 text: qsTr("Signature")
@@ -1541,7 +1550,7 @@ UI.AppWindow {
                             Layout.fillHeight: true
                             visible: MailEngine.hasAccounts && !(window.composeShown && !window.inlineReply) && !window.showSettings
                                 && (mailArea.single ? window.readingOpen : prefs.readingPane !== "off" || MailEngine.selected.length > 0)
-                            replyHeight: Math.max(320, Math.min(composePane.naturalHeight, height - 96))
+                            replyHeight: stacked ? Math.max(380, Math.min(composePane.naturalHeight, height - 96)) : replyRoom
                             // Back after the message being written has faded out.
                             NumberAnimation {
                                 id: readingIn
@@ -2268,36 +2277,6 @@ UI.AppWindow {
                     MailEngine.signInAgain(signInDialog.accountId, signInPassword.text);
                     signInPassword.text = "";
                     signInDialog.close();
-                }
-            }
-        ]
-    }
-
-    UI.Dialog {
-        id: linkDialog
-        title: qsTr("Insert link")
-        UI.TextField {
-            id: linkUrl
-            Layout.fillWidth: true
-            placeholderText: "https://"
-        }
-        buttons: [
-            UI.Button {
-                text: qsTr("Cancel")
-                onClicked: linkDialog.close()
-            },
-            UI.Button {
-                kind: "primary"
-                text: qsTr("Insert")
-                enabled: linkUrl.text.trim().length > 0
-                onClicked: {
-                    let u = linkUrl.text.trim();
-                    if (!/^[a-z]+:/i.test(u)) {
-                        u = "https://" + u;
-                    }
-                    composePane.formatter.insertLink(u, "");
-                    linkUrl.text = "";
-                    linkDialog.close();
                 }
             }
         ]

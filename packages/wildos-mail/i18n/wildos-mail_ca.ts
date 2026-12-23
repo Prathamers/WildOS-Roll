@@ -1358,10 +1358,6 @@
             <translation>Imatges (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>Missatge nou</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>Obre en una finestra nova</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>Més opcions</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>Ratllat</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>Alineació</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Esquerra</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>Centre</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>Dreta</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>Augmenta el sagnat</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>Redueix el sagnat</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>No hi ha res adjunt</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>El missatge menciona un fitxer adjunt, però no n'hi ha cap. El vols enviar igualment?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>Envia igualment</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>Edita el missatge original</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>No l'incloguis</translation>
         </message>
     </context>
     <context>
@@ -3260,14 +3304,6 @@
             <translation>Inicia la sessió</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>Insereix un enllaç</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>Insereix</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Tanca</translation>
         </message>
@@ -3843,10 +3879,6 @@ Subject: %4</source>
 Enviat: %2
 A: %3
 Assumpte: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>El %1, %2 va escriure:</translation>
         </message>
         <message>
             <source>Read: %1</source>

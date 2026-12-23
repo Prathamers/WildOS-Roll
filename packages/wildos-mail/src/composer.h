@@ -70,6 +70,9 @@ class Composer : public QObject
     Q_PROPERTY(QString bodyText MEMBER m_bodyText NOTIFY changed)
     Q_PROPERTY(QString quoteHeader MEMBER m_quoteHeader NOTIFY changed)
     Q_PROPERTY(QString quote MEMBER m_quote NOTIFY changed)
+    // The message answered with its own formatting (quoted.h), kept as it was
+    // sent. Empty once it is part of the words, where it can be edited.
+    Q_PROPERTY(QString originalHtml MEMBER m_originalHtml NOTIFY changed)
     Q_PROPERTY(QString inReplyTo MEMBER m_inReplyTo NOTIFY changed)
     Q_PROPERTY(QString references MEMBER m_references NOTIFY changed)
     // An answer to an invitation, as iCalendar (METHOD:REPLY), sent as a
@@ -99,6 +102,10 @@ public:
     Q_INVOKABLE void start(const QVariantMap &data);
     Q_INVOKABLE void addAttachment(const QUrl &file);
     Q_INVOKABLE void removeAttachment(int index);
+    // Whether any file goes with the message, counting one still being read.
+    Q_INVOKABLE bool carriesFiles() const;
+    // Whether these words speak of an attached file.
+    Q_INVOKABLE static bool mentionsFiles(const QString &words);
     // Checks the addresses first; answers through problem() when one won't
     // do.
     Q_INVOKABLE bool send();
@@ -171,7 +178,7 @@ private:
     // Everything building the message needs, copied on the GUI thread.
     struct Parts {
         QString accountId, accountName, accountEmail, fromAddress, replyTo, importance, to, cc, bcc, subject, bodyHtml, bodyText,
-            quoteHeader, quote, inReplyTo, references, calendarReply;
+            quoteHeader, quote, originalHtml, inReplyTo, references, calendarReply;
         bool fromAllowed = false;
         bool readReceipt = false;
         bool deliveryReceipt = false;
@@ -225,7 +232,7 @@ private:
     bool m_deliveryReceipt = false;
     // What was sent with Undo, to put back if asked.
     struct Snapshot {
-        QString accountId, fromAddress, replyTo, importance, to, cc, bcc, subject, bodyHtml, bodyText, quoteHeader, quote, inReplyTo,
+        QString accountId, fromAddress, replyTo, importance, to, cc, bcc, subject, bodyHtml, bodyText, quoteHeader, quote, originalHtml, inReplyTo,
             references;
         bool readReceipt = false;
         bool deliveryReceipt = false;
@@ -235,7 +242,7 @@ private:
     bool takeBack();
     std::optional<Snapshot> m_undo;
     void applySnapshot(const Snapshot &snap);
-    QString m_to, m_cc, m_bcc, m_subject, m_bodyHtml, m_bodyText, m_quoteHeader, m_quote, m_inReplyTo, m_references;
+    QString m_to, m_cc, m_bcc, m_subject, m_bodyHtml, m_bodyText, m_quoteHeader, m_quote, m_originalHtml, m_inReplyTo, m_references;
     QString m_calendarReply;
     Attachments m_attachments;
     QString m_savedAt;

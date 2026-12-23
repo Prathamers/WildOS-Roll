@@ -1167,8 +1167,10 @@ void HtmlView::load_image(const litehtml::tchar_t *src, const litehtml::tchar_t 
     if (url.isEmpty() || m_images.contains(url)) {
         return;
     }
-    if (m_message) {
-        const QImage image = m_message->inlineImage(url);
+    // With no message behind it (the original under a reply), only pictures
+    // in the HTML itself.
+    {
+        const QImage image = m_message ? m_message->inlineImage(url) : MessageView::dataImage(url);
         if (!image.isNull()) {
             m_images.insert(url, image);
             return;

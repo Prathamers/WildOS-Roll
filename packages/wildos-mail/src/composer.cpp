@@ -1,4 +1,6 @@
 #include "composer.h"
+
+#include "quoted.h"
 #include "formats.h"
 
 #include <QTextDocumentFragment>
@@ -115,6 +117,7 @@ QString quotePlain(const QString &header, const QString &quote)
         return {};
     }
     QString out = QStringLiteral("\n\n") + header + QLatin1Char('\n');
+    // A draft carried on has its header among the words already.
     for (const QString &line : quote.split(QLatin1Char('\n'))) {
         out += QStringLiteral("> ") + line + QLatin1Char('\n');
     }
@@ -275,6 +278,7 @@ void Composer::start(const QVariantMap &data)
     m_subject = data.value(QStringLiteral("subject")).toString();
     m_quoteHeader = data.value(QStringLiteral("quoteHeader")).toString();
     m_quote = data.value(QStringLiteral("quote")).toString();
+    m_originalHtml = data.value(QStringLiteral("original")).toString();
     m_inReplyTo = data.value(QStringLiteral("inReplyTo")).toString();
     m_references = data.value(QStringLiteral("references")).toString();
     m_calendarReply = data.value(QStringLiteral("calendarReply")).toString();
@@ -308,6 +312,13 @@ void Composer::start(const QVariantMap &data)
         m_importance = importance == QLatin1String("high") || importance == QLatin1String("low") ? importance : QString();
         m_bodyHtml = data.value(QStringLiteral("body")).toString();
         m_bodyText = data.value(QStringLiteral("plain")).toString();
+        if (const qsizetype at = Quoted::startIn(m_bodyHtml); at >= 0) {
+            m_originalHtml = m_bodyHtml.mid(at);
+            m_originalHtml.remove(QRegularExpression(QStringLiteral(R"(</(?:body|html)\s*>)"), QRegularExpression::CaseInsensitiveOption));
+            m_bodyHtml.truncate(at);
+            m_bodyText = QTextDocumentFragment::fromHtml(m_bodyHtml).toPlainText();
+            m_quote = QTextDocumentFragment::fromHtml(m_originalHtml).toPlainText().trimmed();
+        }
         m_draft->uid = data.value(QStringLiteral("draftUid")).toString();
         m_draft->uidAccount = m_accountId;
         // Opened from Drafts while also set aside: this copy carries on, so
@@ -463,6 +474,7 @@ void Composer::takeOver(Composer *from)
     m_bodyText = from->m_bodyText;
     m_quoteHeader = from->m_quoteHeader;
     m_quote = from->m_quote;
+    m_originalHtml = from->m_originalHtml;
     m_inReplyTo = from->m_inReplyTo;
     m_references = from->m_references;
     m_calendarReply = from->m_calendarReply;
@@ -553,6 +565,7 @@ Composer::Parts Composer::parts() const
     p.bodyText = m_bodyText;
     p.quoteHeader = m_quoteHeader;
     p.quote = m_quote;
+    p.originalHtml = m_originalHtml;
     p.inReplyTo = m_inReplyTo;
     p.references = m_references;
     p.calendarReply = m_calendarReply;
@@ -628,9 +641,16 @@ QByteArray Composer::build(const Parts &p, bool draft, int *cleanedPhotos)
     camel_multipart_set_boundary(alternative, nullptr);
     CamelMimePart *plain = textPart(p.bodyText + quotePlain(p.quoteHeader, p.quote), "plain");
     QString html = p.bodyHtml;
-    const QString quote = quoteHtml(p.quoteHeader, p.quote);
-    if (html.contains(QLatin1String("</body>"))) {
-        html.replace(QLatin1String("</body>"), quote + QStringLiteral("</body>"));
+    QString quote = quoteHtml(p.quoteHeader, p.quote);
+    if (!p.originalHtml.isEmpty()) {
+        quote = p.originalHtml;
+        // The original's style sheet reaches the whole message, so the
+        // paragraphs written here name their own look.
+        static const QRegularExpression ours(QStringLiteral(R"re(<(p|li)\b([^>]*?)\bstyle="([^"]*)")re"));
+        html.replace(ours, QStringLiteral("<\\1\\2style=\"color:#1c1e24; font-family:'Albert Sans','Segoe UI',Arial,sans-serif; font-size:11pt; \\3\""));
+    }
+    if (const qsizetype end = html.lastIndexOf(QLatin1String("</body>")); end >= 0) {
+        html.insert(end, quote);
     } else {
         html += quote;
     }
@@ -727,6 +747,27 @@ QByteArray Composer::build(const Parts &p, bool draft, int *cleanedPhotos)
     return out;
 }
 
+bool Composer::carriesFiles() const
+{
+    return std::any_of(m_attachments.cbegin(), m_attachments.cend(), [](const auto &a) {
+        return !a->failed;
+    });
+}
+
+// The words people say a file is attached with, in the languages Wild OS
+// speaks: whichever one the message is in, not the one Mail is shown in.
+bool Composer::mentionsFiles(const QString &words)
+{
+    static const QRegularExpression said(
+        QStringLiteral(R"((?<!\pL)(?:attached(?!\s+to\b)|attachments?\b|attaching|i(?:'ve| have) enclosed|enclosed (?:is|are|please)|anbei|angehängt|im anhang|beigefügt|adjunt[oa]s?\b|adjuntamos|)"
+                       R"(pièces? jointes?|ci-joint|en pj\b|allegat[oaie]\b|in allegato|em anexo|anex[oa]s?\b|anexei|bijlagen?\b|bijgevoegd|bifoga[dtr]|vedhæft|vedlagt|vedlegg|liitteenä|oheisena|)"
+                       R"(załącz|w załączeniu|v příloze|přilože|přikládám|v prílohe|prilože|prikladám|mellékel|csatol(?:t|va|om)|ataşat|atașat|atașez|во вложении|вложени|прикреп|прилага|прикаче|вкладенн|у вкладенні|долуча|)"
+                       R"(v prilogi|u privitku|u prilogu|συνημμέν|επισυνάπτ|ekte\b|ekteki|ilişikte|đính kèm|terlampir|lampiran|dilampirkan|مرفق|المرفق|پیوست|ضمیمه|מצורף|מצורפ|संलग्न|সংযুক্ত|இணைக்கப்பட்ட))"
+                       R"(|附件|附上|附檔|添付|첨부|แนบ)"),
+        QRegularExpression::CaseInsensitiveOption | QRegularExpression::UseUnicodePropertiesOption);
+    return said.match(words).hasMatch();
+}
+
 bool Composer::check()
 {
     if (m_to.trimmed().isEmpty() && m_cc.trimmed().isEmpty() && m_bcc.trimmed().isEmpty()) {
@@ -821,7 +862,7 @@ bool Composer::sendWithUndo(int delaySeconds)
         return send();
     }
     Snapshot snap{m_accountId, m_fromAddress, m_replyTo, m_importance, m_to, m_cc, m_bcc, m_subject, m_bodyHtml, m_bodyText, m_quoteHeader,
-                  m_quote, m_inReplyTo, m_references, m_readReceipt, m_deliveryReceipt, m_attachments, {}};
+                  m_quote, m_originalHtml, m_inReplyTo, m_references, m_readReceipt, m_deliveryReceipt, m_attachments, {}};
     if (!queue(QDateTime::currentDateTime().addSecs(delaySeconds), &snap.ticket)) {
         return false;
     }
@@ -845,6 +886,7 @@ void Composer::applySnapshot(const Snapshot &snap)
     m_bodyText = snap.bodyText;
     m_quoteHeader = snap.quoteHeader;
     m_quote = snap.quote;
+    m_originalHtml = snap.originalHtml;
     m_inReplyTo = snap.inReplyTo;
     m_references = snap.references;
     m_attachments = snap.attachments;

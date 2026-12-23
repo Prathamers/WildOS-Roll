@@ -11,9 +11,8 @@ import "Formats.js" as Formats
 // Writing a message, in the reading pane's place (MailMsCompose.dc and the
 // Mail additions board): New message and its close, From, To, Cc, Bcc and
 // Reply to with suggestions as an address is typed, Subject, the formatting
-// bar, the words, the message being answered under them, the
-// photo-location promise, and Send (with Schedule send on its arrow) and
-// Discard at the foot.
+// bar, and the words with the message being answered under them. Send (with
+// Schedule send on its arrow) is at the top beside To, as in Outlook.
 Rectangle {
     id: pane
 
@@ -37,6 +36,18 @@ Rectangle {
     property bool showCc: false
     property bool showBcc: false
     property bool showReplyTo: false
+    property bool askedFrom: false
+    property bool askedSubject: false
+    // Answers or passes on a message, for which signature goes in.
+    property bool replying: false
+    // How the message answered was being read: its pictures shown or not, and
+    // whether it brings a white page of its own. Unknown for a draft, where
+    // its pictures stay off and the page is taken to be white.
+    property bool originalPictures: false
+    property bool originalPaper: true
+    // Where the message answered starts among the words, while a message
+    // sent with Undo may still come back.
+    property int sentOriginalAt: -1
     // The colours the text colour and highlight buttons show and put on
     // next, as Outlook's remember the last one picked.
     property color textColour: "#d9534f"
@@ -44,8 +55,8 @@ Rectangle {
 
     // In the main window the message can move to a window of its own.
     property bool canPopOut: false
-    // A reply written inside the reading pane, over the message it answers,
-    // which stays in view under it: no title and no quoted copy.
+    // A reply written inside the reading pane, which keeps to what a reply
+    // needs: From and Subject only when asked for.
     property bool inlineMode: false
     // The height everything needs with the words written so far, for the
     // reading pane to give it.
@@ -100,13 +111,15 @@ Rectangle {
         showBcc = composer.bcc.length > 0;
         showReplyTo = composer.replyTo.length > 0;
         subject.text = composer.subject;
-        editor.text = "";
-        if (data && data.body) {
-            editor.text = data.body;
-        } else if (composer.bodyHtml.length > 0) {
-            editor.text = composer.bodyHtml;
-        } else if (composer.bodyText.length > 0) {
-            editor.text = composer.bodyText.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/\n/g, "<br>");
+        askedFrom = false;
+        askedSubject = false;
+        replying = composer.inReplyTo.length > 0 || composer.quote.length > 0;
+        originalPictures = !!(data && data.originalPictures);
+        originalPaper = !(data && data.originalPaper === false);
+        sentOriginalAt = -1;
+        fill(-1);
+        if (data && data.originalEditable) {
+            mergeOriginal();
         }
         openedWith = formatter.plainText();
         written = false;
@@ -118,6 +131,26 @@ Rectangle {
             editor.forceActiveFocus();
             editor.cursorPosition = 0;
         }
+    }
+    // The words into the editor, never fetching a picture from the web.
+    function fill(originalAt) {
+        spelling.setOriginalAt(-1);
+        editor.text = "";
+        editor.text = composer.bodyHtml.length > 0 ? formatter.safe(composer.bodyHtml)
+            : composer.bodyText.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/\n/g, "<br>");
+        spelling.setOriginalAt(originalAt);
+    }
+    // The message answered becomes part of the words, to be edited or cut
+    // down like any other text.
+    function mergeOriginal() {
+        const at = formatter.appendOriginal(composer.originalHtml.replace(";font-size:11pt", ""), originalLoader.item ? originalLoader.item.view : null);
+        dropOriginal();
+        spelling.setOriginalAt(at);
+    }
+    function dropOriginal() {
+        composer.originalHtml = "";
+        composer.quoteHeader = "";
+        composer.quote = "";
     }
     // Takes over what another pane was writing, as Pop out moves it here:
     // the words where they were, the draft carrying on.
@@ -134,7 +167,12 @@ Rectangle {
         showBcc = other.showBcc || composer.bcc.length > 0;
         showReplyTo = other.showReplyTo || composer.replyTo.length > 0;
         subject.text = composer.subject;
-        editor.text = composer.bodyHtml;
+        askedFrom = other.askedFrom;
+        askedSubject = other.askedSubject;
+        replying = other.replying;
+        originalPictures = other.originalPictures;
+        originalPaper = other.originalPaper;
+        fill(other.originalAt());
         openedWith = other.written ? "" : formatter.plainText();
         written = other.written;
         filling = false;
@@ -143,6 +181,9 @@ Rectangle {
         editor.cursorPosition = Math.min(at, editor.length);
     }
     readonly property int cursorAt: editor.cursorPosition
+    function originalAt() {
+        return spelling.originalAt();
+    }
     function sync() {
         composer.to = to.text;
         composer.cc = cc.text;
@@ -152,8 +193,20 @@ Rectangle {
         composer.bodyHtml = formatter.html();
         composer.bodyText = formatter.plainText();
     }
-    function send() {
+    // The message says something is attached and nothing is: Outlook asks
+    // before it goes. Only the writer's own words count.
+    function forgotFiles() {
+        const original = spelling.originalAt();
+        const own = editor.getText(0, original >= 0 ? original : editor.length);
+        return !composer.carriesFiles() && own.indexOf("\ufffc") < 0 && composer.mentionsFiles(own);
+    }
+    function send(asked) {
+        if (!asked && forgotFiles()) {
+            forgotDialog.ask(() => pane.send(true));
+            return;
+        }
         sync();
+        sentOriginalAt = spelling.originalAt();
         const seconds = sendPrefs.undoSend;
         const name = pane.firstRecipient();
         if (seconds > 0 ? composer.sendWithUndo(seconds) : composer.send()) {
@@ -165,7 +218,11 @@ Rectangle {
             pane.closed();
         }
     }
-    function sendAt(when) {
+    function sendAt(when, asked) {
+        if (!asked && forgotFiles()) {
+            forgotDialog.ask(() => pane.sendAt(when, true));
+            return;
+        }
         sync();
         if (composer.sendAt(when)) {
             pane.scheduled(Formats.dayAndShortDate(when) + " " + Formats.time(when));
@@ -183,8 +240,9 @@ Rectangle {
         showBcc = composer.bcc.length > 0;
         showReplyTo = composer.replyTo.length > 0;
         subject.text = composer.subject;
-        editor.text = composer.bodyHtml.length > 0 ? composer.bodyHtml
-            : composer.bodyText.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/\n/g, "<br>");
+        replying = composer.inReplyTo.length > 0 || composer.quote.length > 0;
+        fill(sentOriginalAt);
+        sentOriginalAt = -1;
         written = true;
         filling = false;
         editor.forceActiveFocus();
@@ -213,8 +271,10 @@ Rectangle {
     }
     // Another message picked while replying: the reply is filed in Drafts
     // and set aside under the message it answers, until that is picked again.
+    property var parkedAt: ({})
     function park(key) {
         sync();
+        parkedAt[key] = spelling.originalAt();
         composer.park(key);
         pane.closed();
     }
@@ -222,31 +282,79 @@ Rectangle {
         if (!composer.resume(key)) {
             return false;
         }
+        askedFrom = false;
+        askedSubject = false;
+        originalPictures = false;
+        originalPaper = true;
+        const kept = parkedAt[key];
+        sentOriginalAt = kept === undefined ? -1 : kept;
         restore();
         return true;
     }
     function attach() {
         fileDialog.open();
     }
-    // Opens the spelling menu for a misspelt word at this place in the
-    // text, and says whether there was one. A click has to be on the word
-    // itself: the place nearest a click in empty space doesn't count.
-    function spellingMenu(position, x, y, clicked) {
-        const found = spelling.wordAt(position);
-        if (found.word === undefined) {
-            return false;
-        }
-        if (clicked) {
+    // Text menu words come from Wild OS's own text menu, already translated.
+    function menuWord(word) {
+        return qsTranslate("TextMenu", word);
+    }
+    // The right-click menu: on a misspelt word its suggestions, then what
+    // every text box offers. A click has to be on the word itself: the place
+    // nearest a click in empty space doesn't count.
+    function writingMenu(position, x, y, clicked) {
+        let found = spelling.wordAt(position);
+        if (found.word !== undefined && clicked) {
             const from = editor.positionToRectangle(found.start);
             const until = editor.positionToRectangle(found.end);
-            if (y < from.y || y > until.y + until.height || (from.y === until.y && (x < from.x - 2 || x > until.x + 2))) {
-                return false;
+            if (y < from.y || y > until.y + until.height
+                || (from.y === until.y && (x < Math.min(from.x, until.x) - 2 || x > Math.max(from.x, until.x) + 2))) {
+                found = {};
             }
         }
-        spellMenu.found = found;
+        writeMenu.entries = pane.writingEntries(found);
         editor.forceActiveFocus(Qt.PopupFocusReason);
-        spellMenu.popup(editor, x, y);
-        return true;
+        writeMenu.popup(editor, x, y);
+    }
+    function writingEntries(found) {
+        const f = found;
+        const list = [];
+        if (f.word !== undefined) {
+            for (const s of f.suggestions) {
+                list.push({ text: s, bold: true, run: () => spelling.replace(f.start, f.end, s) });
+            }
+            if (list.length === 0) {
+                list.push({ text: qsTr("No suggestions"), enabled: false });
+            }
+            list.push({ separator: true },
+                { text: qsTr("Add to dictionary"), icon: "plus", run: () => spelling.learn(f.word) },
+                { text: qsTr("Ignore"), run: () => spelling.ignore(f.word) },
+                { separator: true });
+        } else {
+            list.push({ text: pane.menuWord("Undo"), icon: "undo", shortcut: "Ctrl+Z", enabled: editor.canUndo, run: () => editor.undo() },
+                { separator: true });
+        }
+        const chosen = editor.selectedText.length > 0;
+        list.push({ text: pane.menuWord("Cut"), icon: "menu-cut", shortcut: "Ctrl+X", enabled: chosen, run: () => editor.cut() },
+            { text: pane.menuWord("Copy"), icon: "menu-copy", shortcut: "Ctrl+C", enabled: chosen, run: () => editor.copy() },
+            { text: pane.menuWord("Paste"), icon: "menu-paste", shortcut: "Ctrl+V", enabled: editor.canPaste || formatter.canPastePicture(), run: () => pane.paste() },
+            { text: pane.menuWord("Paste as plain text"), icon: "menu-paste", shortcut: "Ctrl+Shift+V", enabled: editor.canPaste, run: () => editorMenu.pastePlain() },
+            { separator: true },
+            { text: pane.menuWord("Select all"), icon: "select-all", shortcut: "Ctrl+A", enabled: editor.length > 0, run: () => editor.selectAll() });
+        if (f.word === undefined) {
+            list.push({ text: qsTr("Link"), icon: "link", shortcut: "Ctrl+K", run: () => pane.openLink() },
+                { text: pane.menuWord("Emoji"), icon: "emoji", run: () => emojiPicker.open() });
+        }
+        return list;
+    }
+    function paste() {
+        if (!formatter.pastePicture()) {
+            editor.paste();
+        }
+    }
+    function openLink() {
+        linkUrl.text = "";
+        linkDialog.open();
+        linkUrl.forceActiveFocus();
     }
 
     Composer {
@@ -273,8 +381,7 @@ Rectangle {
 
     // The account's signature with its formatting where the cursor is.
     function insertSignature() {
-        const reply = composer.inReplyTo.length > 0 || composer.quote.length > 0;
-        const html = MailEngine.signatureHtml(composer.accountId, reply);
+        const html = MailEngine.signatureHtml(composer.accountId, pane.replying);
         if (html.trim().length === 0) {
             pane.needsSignature();
             return;
@@ -348,11 +455,10 @@ Rectangle {
         entries: colours.map(c => ({ text: c.text, run: () => { pane.highlightColour = c.value; formatter.setHighlight(c.value); editor.forceActiveFocus(); } }))
             .concat([{ separator: true }, { text: qsTr("No highlight"), run: () => { formatter.setHighlight("transparent"); editor.forceActiveFocus(); } }])
     }
-    UI.Menu {
-        id: tableMenu
-        minimumWidth: 160
-        entries: [[2, 2], [2, 3], [3, 3], [4, 3], [5, 4]].map(t => ({ text: qsTr("%1 by %2").arg(t[1]).arg(t[0]), run: () => { formatter.insertTable(t[0], t[1]); editor.forceActiveFocus(); } }))
-    }
+    readonly property var tableEntries: [[2, 2], [2, 3], [3, 3], [4, 3], [5, 4]].map(t => ({ text: qsTr("%1 by %2").arg(t[1]).arg(t[0]), run: () => { formatter.insertTable(t[0], t[1]); editor.forceActiveFocus(); } }))
+    readonly property bool fromShown: !inlineMode || askedFrom
+    readonly property bool subjectShown: !inlineMode || askedSubject
+    readonly property Item afterPeople: subjectShown ? subject : editor
     UI.Menu {
         id: templateMenu
         minimumWidth: 240
@@ -370,8 +476,25 @@ Rectangle {
     }
     UI.Menu {
         id: optionsMenu
-        minimumWidth: 240
-        entries: [
+        minimumWidth: 250
+    }
+    // Made as the menu opens: rebuilding it, submenus and all, each time the
+    // cursor lands on other formatting is wasted work, and Qt can crash
+    // taking a submenu's rows away.
+    function optionEntries() {
+        return [
+            { text: qsTr("Strikethrough"), icon: "strike", checked: formatter.strikeOut, run: () => { formatter.toggleStrikeOut(); editor.forceActiveFocus(); } },
+            { text: qsTr("Alignment"), icon: "align-" + formatter.alignment, submenu: [
+                { text: qsTr("Left"), icon: "align-left", shortcut: "Ctrl+L", run: () => { formatter.align("left"); editor.forceActiveFocus(); } },
+                { text: qsTr("Centre"), icon: "align-center", shortcut: "Ctrl+E", run: () => { formatter.align("center"); editor.forceActiveFocus(); } },
+                { text: qsTr("Right"), icon: "align-right", shortcut: "Ctrl+R", run: () => { formatter.align("right"); editor.forceActiveFocus(); } }
+            ] },
+            { text: qsTr("Increase indent"), icon: "indent", shortcut: "Ctrl+M", run: () => { formatter.indent(1); editor.forceActiveFocus(); } },
+            { text: qsTr("Decrease indent"), icon: "outdent", shortcut: "Ctrl+Shift+M", run: () => { formatter.indent(-1); editor.forceActiveFocus(); } },
+            { separator: true },
+            { text: qsTr("Table"), icon: "table", submenu: pane.tableEntries, submenuWidth: 160 },
+            { text: qsTr("Templates"), icon: "template", run: () => templateMenu.popup(moreButton, 0, moreButton.height + 4) },
+            { text: qsTr("Signature"), icon: "signature", run: () => pane.insertSignature() },
             { header: qsTr("Importance") },
             { text: qsTr("High importance"), icon: "importance-high", checked: composer.importance === "high", run: () => { composer.importance = composer.importance === "high" ? "" : "high"; composer.touch(); } },
             { text: qsTr("Low importance"), icon: "importance-low", checked: composer.importance === "low", run: () => { composer.importance = composer.importance === "low" ? "" : "low"; composer.touch(); } },
@@ -379,8 +502,10 @@ Rectangle {
             { text: qsTr("Request a read receipt"), checked: composer.readReceipt, run: () => { composer.readReceipt = !composer.readReceipt; composer.touch(); } },
             { text: qsTr("Request a delivery receipt"), checked: composer.deliveryReceipt, run: () => { composer.deliveryReceipt = !composer.deliveryReceipt; composer.touch(); } },
             { separator: true },
+            { text: qsTr("From"), checked: pane.fromShown, enabled: pane.inlineMode, run: () => pane.askedFrom = !pane.askedFrom },
+            { text: qsTr("Subject"), checked: pane.subjectShown, enabled: pane.inlineMode, run: () => { pane.askedSubject = !pane.askedSubject; if (pane.askedSubject) subject.forceActiveFocus(); } },
             { text: qsTr("Show Reply to"), checked: pane.showReplyTo, run: () => { pane.showReplyTo = !pane.showReplyTo; if (pane.showReplyTo) replyToField.forceActiveFocus(); } }
-        ]
+        ];
     }
 
     function useTemplate(t) {
@@ -422,6 +547,34 @@ Rectangle {
                     composer.saveTemplate(templateName.text, subject.text, formatter.html());
                     templateDialog.close();
                     editor.forceActiveFocus();
+                }
+            }
+        ]
+    }
+
+    UI.Dialog {
+        id: forgotDialog
+        title: qsTr("Nothing is attached")
+        text: qsTr("Your message mentions an attachment, but there isn't one. Send it anyway?")
+        property var go: null
+        function ask(then) {
+            go = then;
+            open();
+        }
+        buttons: [
+            UI.Button {
+                text: qsTr("Send anyway")
+                onClicked: {
+                    forgotDialog.close();
+                    forgotDialog.go();
+                }
+            },
+            UI.Button {
+                kind: "primary"
+                text: qsTr("Attach file")
+                onClicked: {
+                    forgotDialog.close();
+                    pane.attach();
                 }
             }
         ]
@@ -495,24 +648,13 @@ Rectangle {
         id: spelling
         document: editor.textDocument
         cursorPosition: editor.cursorPosition
-        color: UI.Style.danger
+        ink: UI.Style.ink
+        surface: MailStyle.paneSolid
     }
 
     UI.Menu {
-        id: spellMenu
-        property var found: ({})
-        entries: {
-            const f = spellMenu.found;
-            const list = (f.suggestions || []).map(s => ({ text: s, bold: true, run: () => spelling.replace(f.start, f.end, s) }));
-            if (list.length === 0) {
-                list.push({ text: qsTr("No suggestions"), enabled: false });
-            }
-            return list.concat([
-                { separator: true },
-                { text: qsTr("Add to dictionary"), icon: "plus", run: () => spelling.learn(f.word) },
-                { text: qsTr("Ignore"), run: () => spelling.ignore(f.word) }
-            ]);
-        }
+        id: writeMenu
+        minimumWidth: 236
         // Typing carries on where it was, unless the click that closed the
         // menu went to another field.
         onClosed: {
@@ -549,18 +691,212 @@ Rectangle {
 
             RowLayout {
                 Layout.fillWidth: true
-                Layout.bottomMargin: 4
                 spacing: 8
 
-                UI.Label {
+                SendButton {
+                    Layout.alignment: Qt.AlignTop
+                    Layout.topMargin: 5
+                    busy: composer.sending
+                    menu: scheduleMenu
+                    onSend: pane.send()
+                }
+                ColumnLayout {
                     Layout.fillWidth: true
-                    text: pane.inlineMode ? "" : qsTr("New message")
-                    size: 15
-                    font.weight: UI.Style.weightMedium
-                    elide: Text.ElideRight
+                    spacing: 0
+
+                    RecipientField {
+                        id: to
+                        Layout.fillWidth: true
+                        label: qsTr("To")
+                        next: pane.showCc ? cc : pane.showBcc ? bcc : pane.showReplyTo ? replyToField : pane.afterPeople
+                        onEdited: composer.touch()
+        
+                        UI.LinkButton {
+                            visible: !pane.showCc
+                            text: qsTr("Cc")
+                            onClicked: {
+                                pane.showCc = true;
+                                cc.forceActiveFocus();
+                            }
+                        }
+                        UI.LinkButton {
+                            visible: !pane.showBcc
+                            text: qsTr("Bcc")
+                            onClicked: {
+                                pane.showBcc = true;
+                                bcc.forceActiveFocus();
+                            }
+                        }
+                    }
+
+                    // From, with a choice when there is more than one account.
+                    Item {
+                        visible: pane.fromShown
+                        Layout.fillWidth: true
+                        implicitHeight: 40
+
+                        Rectangle {
+                            anchors.left: parent.left
+                            anchors.right: parent.right
+                            anchors.bottom: parent.bottom
+                            height: 1
+                            color: UI.Style.borderSubtle
+                        }
+                        UI.Label {
+                            x: 4
+                            width: 56
+                            anchors.verticalCenter: parent.verticalCenter
+                            text: qsTr("From")
+                            size: 13
+                            color: UI.Style.inkMuted
+                        }
+                        MouseArea {
+                            id: fromArea
+                            x: 70
+                            width: Math.min(fromRow.implicitWidth + 8, parent.width - 74)
+                            height: parent.height
+                            enabled: pane.fromChoices.length > 1
+                            activeFocusOnTab: enabled
+                            cursorShape: enabled ? Qt.PointingHandCursor : Qt.ArrowCursor
+                            Accessible.role: Accessible.ComboBox
+                            Accessible.name: qsTr("From, %1").arg(fromLabel.text)
+                            onClicked: fromMenu.popup(fromArea, 0, fromArea.height)
+                            Keys.onSpacePressed: fromMenu.popup(fromArea, 0, fromArea.height)
+                            Keys.onReturnPressed: fromMenu.popup(fromArea, 0, fromArea.height)
+                            Keys.onDownPressed: fromMenu.popup(fromArea, 0, fromArea.height)
+
+                            Rectangle {
+                                anchors.fill: parent
+                                anchors.topMargin: 6
+                                anchors.bottomMargin: 6
+                                anchors.leftMargin: -6
+                                radius: UI.Style.radiusXs
+                                color: fromArea.pressed ? UI.Style.surfacePressed : fromArea.containsMouse && fromArea.enabled ? MailStyle.paneHover : "transparent"
+                                UI.FocusRing {
+                                    visible: fromArea.activeFocus
+                                    targetRadius: parent.radius
+                                }
+                            }
+                            hoverEnabled: true
+
+                            Row {
+                                id: fromRow
+                                anchors.verticalCenter: parent.verticalCenter
+                                spacing: 6
+                                UI.Label {
+                                    id: fromLabel
+                                    width: Math.min(implicitWidth, fromArea.parent.width - 74 - 30)
+                                    text: pane.shownFrom
+                                    size: 13
+                                    elide: Text.ElideRight
+                                }
+                                MailIcon {
+                                    visible: fromArea.enabled
+                                    anchors.verticalCenter: parent.verticalCenter
+                                    name: "chevron-down"
+                                    size: 13
+                                    color: UI.Style.inkMuted
+                                }
+                            }
+                        }
+                        UI.Menu {
+                            id: fromMenu
+                            minimumWidth: 260
+                            entries: pane.fromChoices.map(c => ({ text: c.text, radio: true, checked: c.accountId === composer.accountId && c.address === pane.currentFrom, run: () => { composer.accountId = c.accountId; composer.fromAddress = c.index === 0 ? "" : c.address; composer.touch(); } }))
+                        }
+                    }
+
+                    RecipientField {
+                        id: cc
+                        visible: pane.showCc
+                        Layout.fillWidth: true
+                        label: qsTr("Cc")
+                        next: pane.showBcc ? bcc : pane.showReplyTo ? replyToField : pane.afterPeople
+                        onEdited: composer.touch()
+                    }
+                    RecipientField {
+                        id: bcc
+                        visible: pane.showBcc
+                        Layout.fillWidth: true
+                        label: qsTr("Bcc")
+                        next: pane.showReplyTo ? replyToField : pane.afterPeople
+                        onEdited: composer.touch()
+                    }
+                    RecipientField {
+                        id: replyToField
+                        visible: pane.showReplyTo
+                        Layout.fillWidth: true
+                        label: qsTr("Reply to")
+                        next: pane.afterPeople
+                        onEdited: composer.touch()
+                    }
+
+                    Item {
+                        visible: pane.subjectShown
+                        Layout.fillWidth: true
+                        implicitHeight: 40
+
+                        Rectangle {
+                            anchors.left: parent.left
+                            anchors.right: parent.right
+                            anchors.bottom: parent.bottom
+                            height: 1
+                            color: UI.Style.borderSubtle
+                        }
+                        UI.Label {
+                            x: 4
+                            width: 56
+                            anchors.verticalCenter: parent.verticalCenter
+                            text: qsTr("Subject")
+                            size: 13
+                            color: UI.Style.inkMuted
+                        }
+                        TextInput {
+                            id: subject
+                            x: 70
+                            width: parent.width - 74
+                            anchors.verticalCenter: parent.verticalCenter
+                            color: UI.Style.ink
+                            selectionColor: UI.Style.textSelection
+                            selectedTextColor: UI.Style.ink
+                            font.family: UI.Style.fontFamily
+                            font.letterSpacing: UI.Style.tracking(UI.Style.px(14))
+                            font.pixelSize: UI.Style.px(14)
+                            font.weight: UI.Style.weightMedium
+                            clip: true
+                            onTextEdited: composer.touch()
+                            KeyNavigation.tab: editor
+                            Keys.onPressed: event => {
+                                if (subjectMenu.isMenuKey(event)) {
+                                    subjectMenu.openAtCaret();
+                                    event.accepted = true;
+                                }
+                            }
+
+                            UI.TextMenu {
+                                id: subjectMenu
+                            }
+                        }
+                    }
+                }
+                UI.IconButton {
+                    Layout.alignment: Qt.AlignTop
+                    Layout.topMargin: 5
+                    iconName: "trash"
+                    iconSize: 14
+                    tip: qsTr("Discard")
+                    implicitWidth: 30
+                    implicitHeight: 30
+                    onClicked: {
+                        composer.discard();
+                        pane.closed();
+                    }
                 }
                 UI.IconButton {
                     visible: pane.canPopOut
+                    Layout.leftMargin: -6
+                    Layout.alignment: Qt.AlignTop
+                    Layout.topMargin: 5
                     iconName: "external"
                     iconSize: 14
                     tip: qsTr("Pop out")
@@ -569,184 +905,15 @@ Rectangle {
                     onClicked: pane.popOut()
                 }
                 UI.IconButton {
+                    Layout.leftMargin: -6
+                    Layout.alignment: Qt.AlignTop
+                    Layout.topMargin: 5
                     iconName: "close"
                     iconSize: 14
                     tip: qsTr("Close and keep the draft")
                     implicitWidth: 30
                     implicitHeight: 30
                     onClicked: pane.close()
-                }
-            }
-
-            // From, with a choice when there is more than one account.
-            Item {
-                Layout.fillWidth: true
-                implicitHeight: 40
-
-                Rectangle {
-                    anchors.left: parent.left
-                    anchors.right: parent.right
-                    anchors.bottom: parent.bottom
-                    height: 1
-                    color: UI.Style.borderSubtle
-                }
-                UI.Label {
-                    x: 4
-                    width: 56
-                    anchors.verticalCenter: parent.verticalCenter
-                    text: qsTr("From")
-                    size: 13
-                    color: UI.Style.inkMuted
-                }
-                MouseArea {
-                    id: fromArea
-                    x: 70
-                    width: Math.min(fromRow.implicitWidth + 8, parent.width - 74)
-                    height: parent.height
-                    enabled: pane.fromChoices.length > 1
-                    activeFocusOnTab: enabled
-                    cursorShape: enabled ? Qt.PointingHandCursor : Qt.ArrowCursor
-                    Accessible.role: Accessible.ComboBox
-                    Accessible.name: qsTr("From, %1").arg(fromLabel.text)
-                    onClicked: fromMenu.popup(fromArea, 0, fromArea.height)
-                    Keys.onSpacePressed: fromMenu.popup(fromArea, 0, fromArea.height)
-                    Keys.onReturnPressed: fromMenu.popup(fromArea, 0, fromArea.height)
-                    Keys.onDownPressed: fromMenu.popup(fromArea, 0, fromArea.height)
-
-                    Rectangle {
-                        anchors.fill: parent
-                        anchors.topMargin: 6
-                        anchors.bottomMargin: 6
-                        anchors.leftMargin: -6
-                        radius: UI.Style.radiusXs
-                        color: fromArea.pressed ? UI.Style.surfacePressed : fromArea.containsMouse && fromArea.enabled ? MailStyle.paneHover : "transparent"
-                        UI.FocusRing {
-                            visible: fromArea.activeFocus
-                            targetRadius: parent.radius
-                        }
-                    }
-                    hoverEnabled: true
-
-                    Row {
-                        id: fromRow
-                        anchors.verticalCenter: parent.verticalCenter
-                        spacing: 6
-                        UI.Label {
-                            id: fromLabel
-                            width: Math.min(implicitWidth, fromArea.parent.width - 74 - 30)
-                            text: pane.shownFrom
-                            size: 13
-                            elide: Text.ElideRight
-                        }
-                        MailIcon {
-                            visible: fromArea.enabled
-                            anchors.verticalCenter: parent.verticalCenter
-                            name: "chevron-down"
-                            size: 13
-                            color: UI.Style.inkMuted
-                        }
-                    }
-                }
-                UI.Menu {
-                    id: fromMenu
-                    minimumWidth: 260
-                    entries: pane.fromChoices.map(c => ({ text: c.text, radio: true, checked: c.accountId === composer.accountId && c.address === pane.currentFrom, run: () => { composer.accountId = c.accountId; composer.fromAddress = c.index === 0 ? "" : c.address; composer.touch(); } }))
-                }
-            }
-
-            RecipientField {
-                id: to
-                Layout.fillWidth: true
-                label: qsTr("To")
-                next: pane.showCc ? cc : pane.showBcc ? bcc : pane.showReplyTo ? replyToField : subject
-                onEdited: composer.touch()
-
-                UI.LinkButton {
-                    visible: !pane.showCc
-                    text: qsTr("Cc")
-                    onClicked: {
-                        pane.showCc = true;
-                        cc.forceActiveFocus();
-                    }
-                }
-                UI.LinkButton {
-                    visible: !pane.showBcc
-                    text: qsTr("Bcc")
-                    onClicked: {
-                        pane.showBcc = true;
-                        bcc.forceActiveFocus();
-                    }
-                }
-            }
-            RecipientField {
-                id: cc
-                visible: pane.showCc
-                Layout.fillWidth: true
-                label: qsTr("Cc")
-                next: pane.showBcc ? bcc : pane.showReplyTo ? replyToField : subject
-                onEdited: composer.touch()
-            }
-            RecipientField {
-                id: bcc
-                visible: pane.showBcc
-                Layout.fillWidth: true
-                label: qsTr("Bcc")
-                next: pane.showReplyTo ? replyToField : subject
-                onEdited: composer.touch()
-            }
-            RecipientField {
-                id: replyToField
-                visible: pane.showReplyTo
-                Layout.fillWidth: true
-                label: qsTr("Reply to")
-                next: subject
-                onEdited: composer.touch()
-            }
-
-            Item {
-                Layout.fillWidth: true
-                implicitHeight: 40
-
-                Rectangle {
-                    anchors.left: parent.left
-                    anchors.right: parent.right
-                    anchors.bottom: parent.bottom
-                    height: 1
-                    color: UI.Style.borderSubtle
-                }
-                UI.Label {
-                    x: 4
-                    width: 56
-                    anchors.verticalCenter: parent.verticalCenter
-                    text: qsTr("Subject")
-                    size: 13
-                    color: UI.Style.inkMuted
-                }
-                TextInput {
-                    id: subject
-                    x: 70
-                    width: parent.width - 74
-                    anchors.verticalCenter: parent.verticalCenter
-                    color: UI.Style.ink
-                    selectionColor: UI.Style.textSelection
-                    selectedTextColor: UI.Style.ink
-                    font.family: UI.Style.fontFamily
-                    font.letterSpacing: UI.Style.tracking(UI.Style.px(14))
-                    font.pixelSize: UI.Style.px(14)
-                    font.weight: UI.Style.weightMedium
-                    clip: true
-                    onTextEdited: composer.touch()
-                    KeyNavigation.tab: editor
-                    Keys.onPressed: event => {
-                        if (subjectMenu.isMenuKey(event)) {
-                            subjectMenu.openAtCaret();
-                            event.accepted = true;
-                        }
-                    }
-
-                    UI.TextMenu {
-                        id: subjectMenu
-                    }
                 }
             }
         }
@@ -819,6 +986,9 @@ Rectangle {
             }
 
             RowLayout {
+                id: bar
+                // The font and size step aside where there is no room.
+                readonly property bool roomy: pane.width >= 640
                 anchors.left: parent.left
                 anchors.right: parent.right
                 anchors.leftMargin: 22
@@ -827,15 +997,19 @@ Rectangle {
                 spacing: 4
 
                 FormatSelect {
+                    visible: bar.roomy
                     Layout.preferredWidth: 124
                     text: formatter.fontFamily || "Albert Sans"
                     menu: fontMenu
                 }
                 FormatSelect {
                     text: String(formatter.pointSize || 11)
+                    visible: bar.roomy
                     menu: sizeMenu
                 }
-                BarDivider {}
+                BarDivider {
+                    visible: bar.roomy
+                }
                 FormatButton {
                     iconName: "bold"
                     tip: qsTr("Bold (Ctrl+B)")
@@ -883,12 +1057,8 @@ Rectangle {
                 BarDivider {}
                 FormatButton {
                     iconName: "link"
-                    tip: qsTr("Link")
-                    onClicked: {
-                        linkUrl.text = "";
-                        linkDialog.open();
-                        linkUrl.forceActiveFocus();
-                    }
+                    tip: qsTr("Link") + " (Ctrl+K)"
+                    onClicked: pane.openLink()
                 }
                 FormatButton {
                     iconName: "picture"
@@ -896,27 +1066,11 @@ Rectangle {
                     onClicked: pictureDialog.open()
                 }
                 FormatButton {
-                    iconName: "table"
-                    tip: qsTr("Table")
-                    menu: tableMenu
-                }
-                FormatButton {
                     id: emojiButton
                     iconName: "emoji"
                     tip: qsTr("Emoji")
                     on: emojiPicker.visible
                     onClicked: emojiPicker.visible ? emojiPicker.close() : emojiPicker.open()
-                }
-                FormatButton {
-                    iconName: "template"
-                    tip: qsTr("Templates")
-                    on: templateMenu.visible
-                    menu: templateMenu
-                }
-                FormatButton {
-                    iconName: "signature"
-                    tip: qsTr("Signature")
-                    onClicked: pane.insertSignature()
                 }
                 FormatButton {
                     iconName: "paperclip"
@@ -927,10 +1081,14 @@ Rectangle {
                     Layout.fillWidth: true
                 }
                 FormatButton {
+                    id: moreButton
                     iconName: "more"
                     tip: qsTr("More options")
                     on: composer.importance.length > 0 || composer.readReceipt || composer.deliveryReceipt
-                    menu: optionsMenu
+                    onClicked: {
+                        optionsMenu.entries = pane.optionEntries();
+                        optionsMenu.popup(moreButton, 0, moreButton.height + 4);
+                    }
                 }
             }
         }
@@ -995,6 +1153,7 @@ Rectangle {
         }
 
         QQC.ScrollView {
+            id: scroller
             Layout.fillWidth: true
             Layout.fillHeight: true
             Layout.topMargin: 8
@@ -1029,29 +1188,63 @@ Rectangle {
                         Qt.openUrlExternally(link);
                     }
                     Keys.onPressed: function (event) {
-                        if ((event.modifiers & Qt.ControlModifier) && (event.key === Qt.Key_Return || event.key === Qt.Key_Enter)) {
+                        const chord = event.modifiers & (Qt.ControlModifier | Qt.ShiftModifier | Qt.AltModifier | Qt.MetaModifier);
+                        const ctrl = chord === Qt.ControlModifier;
+                        const inList = formatter.bulleted || formatter.numbered;
+                        event.accepted = true;
+                        if (ctrl && (event.key === Qt.Key_Return || event.key === Qt.Key_Enter)) {
                             pane.send();
-                            event.accepted = true;
-                        } else if ((event.modifiers & Qt.ControlModifier) && event.key === Qt.Key_B) {
+                        } else if (ctrl && event.key === Qt.Key_B) {
                             formatter.toggleBold();
-                            event.accepted = true;
-                        } else if ((event.modifiers & Qt.ControlModifier) && event.key === Qt.Key_I) {
+                        } else if (ctrl && event.key === Qt.Key_I) {
                             formatter.toggleItalic();
-                            event.accepted = true;
-                        } else if ((event.modifiers & Qt.ControlModifier) && event.key === Qt.Key_U) {
+                        } else if (ctrl && event.key === Qt.Key_U) {
                             formatter.toggleUnderline();
-                            event.accepted = true;
+                        } else if (ctrl && event.key === Qt.Key_K) {
+                            pane.openLink();
+                        } else if (ctrl && event.key === Qt.Key_L) {
+                            formatter.align("left");
+                        } else if (ctrl && event.key === Qt.Key_E) {
+                            formatter.align("center");
+                        } else if (ctrl && event.key === Qt.Key_R) {
+                            formatter.align("right");
+                        } else if (event.key === Qt.Key_M && (ctrl || chord === (Qt.ControlModifier | Qt.ShiftModifier))) {
+                            formatter.indent(ctrl ? 1 : -1);
+                        } else if (inList && ((event.key === Qt.Key_Tab && !chord) || event.key === Qt.Key_Backtab)) {
+                            formatter.indent(event.key === Qt.Key_Tab ? 1 : -1);
+                        } else if (event.matches(StandardKey.Paste) && formatter.pastePicture()) {
+                            return;
+                        } else if (event.key === Qt.Key_Space && !chord && formatter.startList()) {
+                            return;
+                        } else if ((event.key === Qt.Key_Return || event.key === Qt.Key_Backspace) && !chord && formatter.endList()) {
+                            return;
                         } else if (editorMenu.isMenuKey(event)) {
                             const caret = editor.cursorRectangle;
-                            if (!pane.spellingMenu(editor.cursorPosition, caret.x, caret.y + caret.height, false)) {
-                                editorMenu.openAtCaret();
-                            }
-                            event.accepted = true;
+                            pane.writingMenu(editor.cursorPosition, caret.x, caret.y + caret.height, false);
+                        } else {
+                            event.accepted = false;
                         }
                     }
 
-                    // Opened by the handler under it, which shows the
-                    // spelling menu instead on a misspelt word.
+                    // Misspelt words, underlined as Outlook does it.
+                    Repeater {
+                        model: spelling.marks
+                        delegate: Squiggle {
+                            required property var modelData
+                            // Read so the line moves when the text is laid out again.
+                            readonly property real laidOut: editor.contentHeight + editor.width
+                            readonly property rect from: laidOut >= 0 ? editor.positionToRectangle(modelData.start) : Qt.rect(0, 0, 0, 0)
+                            readonly property rect until: laidOut >= 0 ? editor.positionToRectangle(modelData.end) : Qt.rect(0, 0, 0, 0)
+                            x: Math.min(from.x, until.x)
+                            y: from.y + from.height - 3
+                            width: from.y === until.y ? Math.abs(until.x - from.x) : Math.max(0, editor.width - editor.rightPadding - from.x)
+                            height: 4
+                            color: UI.Style.danger
+                        }
+                    }
+
+                    // Keeps the selection for the handler under it, which
+                    // opens one menu with the spelling suggestions in it.
                     UI.TextMenu {
                         id: editorMenu
                         enabled: false
@@ -1064,125 +1257,115 @@ Rectangle {
                         onTapped: function (eventPoint) {
                             editorMenu.restoreSelection();
                             const p = eventPoint.position;
-                            if (!pane.spellingMenu(editor.positionAt(p.x, p.y), p.x, p.y, true)) {
-                                editorMenu.open(p.x, p.y);
-                            }
+                            pane.writingMenu(editor.positionAt(p.x, p.y), p.x, p.y, true);
                         }
                     }
                 }
 
-                // The message being answered, under the reply.
-                ColumnLayout {
-                    visible: composer.quote.length > 0 && !pane.inlineMode
+                // The message being answered as its sender made it, until
+                // someone chooses to edit it.
+                Loader {
+                    id: originalLoader
+                    active: composer.originalHtml.length > 0
+                    visible: active
                     Layout.fillWidth: true
-                    Layout.leftMargin: 26
-                    Layout.rightMargin: 26
                     Layout.topMargin: 6
-                    Layout.bottomMargin: 16
-                    spacing: 3
+                    Layout.preferredHeight: item ? item.implicitHeight : 0
+                    sourceComponent: Item {
+                        id: original
+                        readonly property bool sheet: pane.originalPaper && !UI.Style.dark
+                        readonly property alias view: originalHtml
+                        implicitHeight: originalHtml.bodyTop + originalHtml.contentHeight + 24
 
-                    Rectangle {
-                        Layout.fillWidth: true
-                        implicitHeight: quoteColumn.implicitHeight
-                        color: "transparent"
-
-                        Rectangle {
-                            width: 2
-                            height: parent.height
-                            color: UI.Style.borderSubtle
-                        }
-                        ColumnLayout {
-                            id: quoteColumn
-                            x: 12
-                            width: parent.width - 12
-                            spacing: 3
-                            UI.Label {
-                                Layout.fillWidth: true
-                                text: composer.quoteHeader
+                        Row {
+                            x: 22
+                            spacing: 10
+                            UI.LinkButton {
+                                text: qsTr("Edit the original message")
                                 size: 12
-                                color: UI.Style.inkMuted
-                                wrapMode: Text.WordWrap
+                                onClicked: {
+                                    pane.mergeOriginal();
+                                    pane.written = true;
+                                    composer.touch();
+                                    editor.forceActiveFocus();
+                                }
                             }
-                            UI.Label {
-                                id: quoteText
-                                property bool expanded: false
-                                Layout.fillWidth: true
-                                text: composer.quote
-                                size: 13
-                                color: UI.Style.inkMuted
-                                wrapMode: Text.WordWrap
-                                maximumLineCount: expanded ? 100000 : 2
-                                elide: Text.ElideRight
-                                MouseArea {
-                                    anchors.fill: parent
-                                    cursorShape: Qt.PointingHandCursor
-                                    onClicked: quoteText.expanded = !quoteText.expanded
+                            UI.LinkButton {
+                                text: qsTr("Leave it out")
+                                size: 12
+                                onClicked: {
+                                    pane.dropOriginal();
+                                    pane.written = true;
+                                    composer.touch();
+                                    editor.forceActiveFocus();
                                 }
                             }
                         }
+                        Rectangle {
+                            visible: original.sheet
+                            x: 14
+                            y: originalHtml.bodyTop - 8
+                            width: parent.width - 28
+                            height: originalHtml.contentHeight + 20
+                            radius: UI.Style.radiusSm
+                            color: "#ffffff"
+                        }
+                        // Draws only the part on screen, as the reading pane does.
+                        HtmlView {
+                            id: originalHtml
+                            readonly property real bodyTop: 34
+                            readonly property Flickable flick: scroller.contentItem
+                            readonly property real above: {
+                                const moved = editor.height + original.y;
+                                return moved >= 0 ? flick.contentY - originalLoader.y - bodyTop : 0;
+                            }
+                            readonly property real skipped: Math.max(0, Math.min(above, contentHeight))
+                            x: 26
+                            y: bodyTop + skipped
+                            width: parent.width - 52
+                            height: Math.max(0, Math.min(contentHeight - skipped, flick.height + Math.min(0, above)))
+                            contentY: skipped
+                            // At the editor's own size, like the words above it.
+                            html: composer.originalHtml.replace(";font-size:11pt", "")
+                            paper: original.sheet
+                            darken: pane.originalPaper && UI.Style.dark
+                            surfaceColor: MailStyle.paneSolid
+                            allowRemote: pane.originalPictures
+                            textColor: UI.Style.ink
+                            linkColor: UI.Style.accent
+                            quoteColor: UI.Style.inkMuted
+                            selectionColor: Qt.alpha(UI.Style.accent, 0.3)
+                            fontSize: 14.5 * UI.Style.textScale * MailPrefs.textScale
+                        }
                     }
                 }
             }
         }
 
-        Rectangle {
-            Layout.fillWidth: true
-            Layout.leftMargin: 14
-            Layout.rightMargin: 14
-            Layout.bottomMargin: 14
-            implicitHeight: promise.implicitHeight + 20
-            radius: UI.Style.radiusSm
-            color: UI.Style.successSoft
-            border.width: 1
-            border.color: Qt.alpha(UI.Style.success, 0.25)
-
-            RowLayout {
-                id: promise
-                anchors.fill: parent
-                anchors.leftMargin: 12
-                anchors.rightMargin: 12
-                spacing: 10
-                MailIcon {
-                    name: "shield-check"
-                    size: 16
-                    color: UI.Style.success
-                }
-                UI.Label {
-                    Layout.fillWidth: true
-                    text: qsTr("Photos you attach have their location removed before sending.")
-                    size: 12.5
-                    wrapMode: Text.WordWrap
-                }
-            }
-        }
-
-        Rectangle {
-            Layout.fillWidth: true
-            implicitHeight: 1
-            color: UI.Style.borderSubtle
-        }
         RowLayout {
             Layout.fillWidth: true
-            Layout.leftMargin: 22
+            Layout.leftMargin: 26
             Layout.rightMargin: 22
-            Layout.topMargin: 12
-            Layout.bottomMargin: 12
+            Layout.preferredHeight: 30
             spacing: 8
 
-            SendButton {
-                busy: composer.sending
-                menu: scheduleMenu
-                onSend: pane.send()
+            MailIcon {
+                visible: promise.visible
+                name: "shield-check"
+                size: 14
+                color: UI.Style.success
             }
-            UI.Button {
-                size: "small"
-                text: qsTr("Discard")
-                onClicked: {
-                    composer.discard();
-                    pane.closed();
-                }
+            UI.Label {
+                id: promise
+                visible: composer.attachments.some(a => a.type.startsWith("image/"))
+                Layout.fillWidth: true
+                text: qsTr("Photos you attach have their location removed before sending.")
+                size: 12
+                color: UI.Style.inkMuted
+                elide: Text.ElideRight
             }
             Item {
+                visible: !promise.visible
                 Layout.fillWidth: true
             }
             UI.Label {

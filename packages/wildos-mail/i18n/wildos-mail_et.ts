@@ -1358,10 +1358,6 @@
             <translation>Pildid (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>Uus sõnum</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>Ava uues aknas</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>Rohkem suvandeid</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>Läbikriipsutus</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>Joondus</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Vasak</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>Keskele</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>Parem</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>Suurenda taanet</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>Vähenda taanet</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>Midagi pole manustatud</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>Sõnumis mainitakse manust, kuid seda pole. Kas saata ikkagi?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>Saada ikkagi</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>Muuda algset sõnumit</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>Jäta välja</translation>
         </message>
     </context>
     <context>
@@ -3260,14 +3304,6 @@
             <translation>Logi sisse</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>Lisa link</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>Lisa</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Sule</translation>
         </message>
@@ -3843,10 +3879,6 @@ Subject: %4</source>
 Saadetud: %2
 Saaja: %3
 Teema: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>%2 kirjutas %1:</translation>
         </message>
         <message>
             <source>Read: %1</source>

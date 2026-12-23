@@ -1358,10 +1358,6 @@
             <translation>Paveikslėliai (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>Naujas laiškas</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>Atidaryti naujame lange</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>Daugiau parinkčių</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>Perbrauktas</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>Lygiuotė</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Kairėn</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>Centre</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>Dešinėn</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>Didinti įtrauką</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>Mažinti įtrauką</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>Nieko nepridėta</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>Laiške minimas priedas, bet jo nėra. Vis tiek siųsti?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>Vis tiek siųsti</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>Redaguoti pradinį laišką</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>Neįtraukti</translation>
         </message>
     </context>
     <context>
@@ -3264,14 +3308,6 @@
             <translation>Prisijungti</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>Įterpti nuorodą</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>Įterpti</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Uždaryti</translation>
         </message>
@@ -3848,10 +3884,6 @@ Subject: %4</source>
 Išsiųsta: %2
 Kam: %3
 Tema: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>%1, %2 rašė:</translation>
         </message>
         <message>
             <source>Read: %1</source>

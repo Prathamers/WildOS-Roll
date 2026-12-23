@@ -6,14 +6,14 @@
 #include <QSet>
 #include <QSyntaxHighlighter>
 #include <QTextCharFormat>
+#include <QTextCursor>
 #include <QVariantMap>
 #include <QtQml/qqmlregistration.h>
 
 #include <Sonnet/Speller>
 
-// Spell checking for the message being written. Misspelt words get a
-// coloured underline that is drawn over the text and never becomes part of
-// it, so nothing of it is sent. What to check comes from Settings > Typing,
+// Spell checking for the message being written. Misspelt words are marked
+// over the text and never in it, so nothing of it is sent. What to check comes from Settings > Typing,
 // which keeps it where KDE's Sonnet does (~/.config/KDE/Sonnet.conf):
 // whether to check at all, the language, capitals and your own words.
 class SpellCheck : public QSyntaxHighlighter
@@ -25,7 +25,13 @@ class SpellCheck : public QSyntaxHighlighter
     // Where the person is typing: the word that ends there isn't finished,
     // so it isn't marked yet.
     Q_PROPERTY(int cursorPosition READ cursorPosition WRITE setCursorPosition NOTIFY cursorPositionChanged)
-    Q_PROPERTY(QColor color READ color WRITE setColor NOTIFY colorChanged)
+    // What the text is drawn in and on. Colours a message brought along that
+    // can't be read there (black in a dark window) are drawn in one that can,
+    // on screen only.
+    Q_PROPERTY(QColor ink MEMBER m_ink NOTIFY paperChanged)
+    Q_PROPERTY(QColor surface MEMBER m_surface NOTIFY paperChanged)
+    // The misspelt words, as [{start, end}], for SpellingMarks to underline.
+    Q_PROPERTY(QVariantList marks READ marks NOTIFY marksChanged)
 
 public:
     explicit SpellCheck(QObject *parent = nullptr);
@@ -40,11 +46,11 @@ public:
         return m_cursor;
     }
     void setCursorPosition(int position);
-    QColor color() const
-    {
-        return m_color;
-    }
-    void setColor(const QColor &color);
+    QVariantList marks() const;
+    // Where the message being answered starts in the text, or -1. Its words
+    // are someone else's, so they aren't checked.
+    Q_INVOKABLE void setOriginalAt(int position);
+    Q_INVOKABLE int originalAt() const;
 
     // Reads Settings > Typing again. Sonnet has no way to tell another app
     // its settings changed, so Mail looks each time a message is started.
@@ -61,7 +67,8 @@ public:
 Q_SIGNALS:
     void documentChanged();
     void cursorPositionChanged();
-    void colorChanged();
+    void paperChanged();
+    void marksChanged();
 
 protected:
     void highlightBlock(const QString &text) override;
@@ -70,11 +77,15 @@ private:
     bool wrong(const QString &word) const;
     void recheckAroundCursor();
     void recheckAll();
+    void legible(const QTextBlock &block);
+    void queueMarks();
 
     QPointer<QQuickTextDocument> m_quick;
     Sonnet::Speller m_speller;
-    QTextCharFormat m_format;
-    QColor m_color;
+    QColor m_ink;
+    QColor m_surface;
+    QTextCursor m_original;
+    bool m_marksQueued = false;
     QSet<QString> m_own;
     QSet<QString> m_session;
     bool m_active = false;

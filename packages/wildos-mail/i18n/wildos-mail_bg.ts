@@ -1358,10 +1358,6 @@
             <translation>Картини (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>Ново съобщение</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>Отваряне в отделен прозорец</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>Още опции</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>Зачертан</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>Подравняване</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Наляво</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>Център</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>Надясно</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>Увеличаване на отстъпа</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>Намаляване на отстъпа</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>Няма прикачен файл</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>В съобщението ви се споменава прикачен файл, но такъв няма. Да се изпрати ли въпреки това?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>Изпращане въпреки това</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>Редактиране на първоначалното съобщение</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>Без него</translation>
         </message>
     </context>
     <context>
@@ -3260,14 +3304,6 @@
             <translation>Влизане</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>Вмъкване на връзка</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>Вмъкване</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Затваряне</translation>
         </message>
@@ -3843,10 +3879,6 @@ Subject: %4</source>
 Изпратено: %2
 До: %3
 Тема: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>На %1, %2 написа:</translation>
         </message>
         <message>
             <source>Read: %1</source>

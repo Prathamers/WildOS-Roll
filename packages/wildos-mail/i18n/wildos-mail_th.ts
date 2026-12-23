@@ -1358,10 +1358,6 @@
             <translation>รูปภาพ (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>ข้อความใหม่</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>เปิดในหน้าต่างใหม่</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>ตัวเลือกเพิ่มเติม</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>ขีดทับ</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>การจัดแนว</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>ซ้าย</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>กึ่งกลาง</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>ขวา</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>เพิ่มการเยื้อง</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>ลดการเยื้อง</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>ไม่ได้แนบอะไรไว้</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>ข้อความของคุณพูดถึงไฟล์แนบ แต่ไม่มีไฟล์แนบ ส่งต่อไปหรือไม่</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>ส่งต่อไป</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>แก้ไขข้อความต้นฉบับ</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>ไม่ใส่ข้อความนี้</translation>
         </message>
     </context>
     <context>
@@ -3256,14 +3300,6 @@
             <translation>ลงชื่อเข้าใช้</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>แทรกลิงก์</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>แทรก</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>ปิด</translation>
         </message>
@@ -3838,10 +3874,6 @@ Subject: %4</source>
 ส่งเมื่อ: %2
 ถึง: %3
 หัวเรื่อง: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>เมื่อ %1 %2 เขียนว่า:</translation>
         </message>
         <message>
             <source>Read: %1</source>

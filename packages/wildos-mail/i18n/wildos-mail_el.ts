@@ -1358,10 +1358,6 @@
             <translation>Εικόνες (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>Νέο μήνυμα</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>Άνοιγμα σε νέο παράθυρο</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>Περισσότερες επιλογές</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>Διακριτή διαγραφή</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>Στοίχιση</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Αριστερά</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>Στο κέντρο</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>Δεξιά</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>Αύξηση εσοχής</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>Μείωση εσοχής</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>Δεν έχει επισυναφθεί τίποτα</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>Το μήνυμά σας αναφέρει ένα συνημμένο, αλλά δεν υπάρχει κανένα. Να σταλεί ούτως ή άλλως;</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>Αποστολή ούτως ή άλλως</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>Επεξεργασία του αρχικού μηνύματος</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>Να μη συμπεριληφθεί</translation>
         </message>
     </context>
     <context>
@@ -3260,14 +3304,6 @@
             <translation>Είσοδος</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>Εισαγωγή συνδέσμου</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>Εισαγωγή</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Κλείσιμο</translation>
         </message>
@@ -3843,10 +3879,6 @@ Subject: %4</source>
 Απεστάλη: %2
 Προς: %3
 Θέμα: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>Στις %1, %2 έγραψε:</translation>
         </message>
         <message>
             <source>Read: %1</source>

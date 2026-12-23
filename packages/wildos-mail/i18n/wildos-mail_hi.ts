@@ -1358,10 +1358,6 @@
             <translation>चित्र (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>नया संदेश</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>नई विंडो में खोलें</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>और विकल्प</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>स्ट्राइकथ्रू</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>संरेखण</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>बाएँ</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>बीच में</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>दाएँ</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>इंडेंट बढ़ाएँ</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>इंडेंट घटाएँ</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>कुछ भी संलग्न नहीं है</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>आपके संदेश में अटैचमेंट का ज़िक्र है, लेकिन कोई अटैचमेंट नहीं है। फिर भी भेजें?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>फिर भी भेजें</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>मूल संदेश संपादित करें</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>इसे छोड़ दें</translation>
         </message>
     </context>
     <context>
@@ -3260,14 +3304,6 @@
             <translation>साइन इन करें</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>लिंक डालें</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>डालें</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>बंद करें</translation>
         </message>
@@ -3843,10 +3879,6 @@ Subject: %4</source>
 भेजा गया: %2
 प्रति: %3
 विषय: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>%1 को, %2 ने लिखा:</translation>
         </message>
         <message>
             <source>Read: %1</source>

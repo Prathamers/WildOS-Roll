@@ -172,6 +172,8 @@ public:
 
     // An image the message carries itself (cid: or data:), for HtmlView.
     QImage inlineImage(const QString &src) const;
+    // A picture written into the HTML itself.
+    static QImage dataImage(const QString &src);
     // Whether a picture from the web looks like a tracker: so small or
     // hidden it can only be there to report the opening.
     bool isTracker(const QString &src) const
@@ -228,6 +230,8 @@ Q_SIGNALS:
 
 private:
     QVariantList attachedFiles() const;
+    QString carriedHtml() const;
+    QString quotable() const;
     struct Attachment {
         QString name;
         QString mimeType;

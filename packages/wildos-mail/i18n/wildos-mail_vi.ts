@@ -1358,10 +1358,6 @@
             <translation>Hình ảnh (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>Thư mới</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>Mở trong cửa sổ mới</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>Tùy chọn khác</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>Gạch ngang</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>Căn chỉnh</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Trái</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>Giữa</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>Phải</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>Tăng thụt lề</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>Giảm thụt lề</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>Chưa đính kèm gì</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>Thư của bạn có nhắc đến tệp đính kèm, nhưng không có tệp nào. Vẫn gửi chứ?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>Vẫn gửi</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>Sửa thư gốc</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>Không đưa vào</translation>
         </message>
     </context>
     <context>
@@ -3256,14 +3300,6 @@
             <translation>Đăng nhập</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>Chèn liên kết</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>Chèn</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Đóng</translation>
         </message>
@@ -3838,10 +3874,6 @@ Subject: %4</source>
 Đã gửi: %2
 Đến: %3
 Chủ đề: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>Vào %1, %2 đã viết:</translation>
         </message>
         <message>
             <source>Read: %1</source>

@@ -1358,10 +1358,6 @@
             <translation>Slike (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>Novo sporočilo</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>Odpri v novem oknu</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>Več možnosti</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>Prečrtano</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>Poravnava</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Levo</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>Na sredino</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>Desno</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>Povečaj zamik</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>Zmanjšaj zamik</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>Nič ni priloženo</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>Sporočilo omenja prilogo, vendar je ni. Ga želite vseeno poslati?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>Vseeno pošlji</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>Uredi izvirno sporočilo</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>Izpusti</translation>
         </message>
     </context>
     <context>
@@ -3268,14 +3312,6 @@
             <translation>Prijava</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>Vstavi povezavo</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>Vstavi</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Zapri</translation>
         </message>
@@ -3853,10 +3889,6 @@ Subject: %4</source>
 Poslano: %2
 Za: %3
 Zadeva: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>Dne %1 je %2 napisal(a):</translation>
         </message>
         <message>
             <source>Read: %1</source>

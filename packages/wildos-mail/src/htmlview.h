@@ -135,6 +135,12 @@ public:
     }
     void setSelectionColor(const QColor &c);
 
+    // The pictures from the web that have arrived, by address.
+    QHash<QString, QImage> pictures() const
+    {
+        return m_images;
+    }
+
     Q_INVOKABLE QString selectedText();
     Q_INVOKABLE void copy();
     Q_INVOKABLE void selectAll();

@@ -1358,10 +1358,6 @@
             <translation>Attēli (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>Jauns ziņojums</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>Atvērt jaunā logā</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>Citas opcijas</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>Pārsvītrojums</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>Līdzinājums</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Pa kreisi</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>Centrā</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>Pa labi</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>Palielināt atkāpi</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>Samazināt atkāpi</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>Nekas nav pievienots</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>Ziņojumā ir minēts pielikums, bet tā nav. Vai tomēr sūtīt?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>Tomēr sūtīt</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>Rediģēt sākotnējo ziņojumu</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>Neiekļaut</translation>
         </message>
     </context>
     <context>
@@ -3264,14 +3308,6 @@
             <translation>Pierakstīties</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>Ievietot saiti</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>Ievietot</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Aizvērt</translation>
         </message>
@@ -3848,10 +3884,6 @@ Subject: %4</source>
 Nosūtīts: %2
 Kam: %3
 Tēma: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>%1, %2 rakstīja:</translation>
         </message>
         <message>
             <source>Read: %1</source>

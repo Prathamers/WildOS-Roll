@@ -1358,10 +1358,6 @@
             <translation>படங்கள் (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>புதிய செய்தி</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>புதிய சாளரத்தில் திற</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>மேலும் விருப்பங்கள்</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>நடுக்கோடு</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>சீரமைப்பு</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>இடது</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>மையம்</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>வலது</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>உள்தள்ளலை அதிகரி</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>உள்தள்ளலைக் குறை</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>எதுவும் இணைக்கப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>உங்கள் செய்தியில் இணைப்பு பற்றிக் குறிப்பிடப்பட்டுள்ளது, ஆனால் இணைப்பு எதுவும் இல்லை. இருந்தாலும் அனுப்பவா?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>இருந்தாலும் அனுப்பு</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>அசல் செய்தியைத் திருத்து</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>சேர்க்க வேண்டாம்</translation>
         </message>
     </context>
     <context>
@@ -3260,14 +3304,6 @@
             <translation>உள்நுழை</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>இணைப்பைச் செருகு</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>செருகு</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>மூடு</translation>
         </message>
@@ -3843,10 +3879,6 @@ Subject: %4</source>
 அனுப்பியது: %2
 பெறுநர்: %3
 பொருள்: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>%1 அன்று, %2 எழுதியது:</translation>
         </message>
         <message>
             <source>Read: %1</source>

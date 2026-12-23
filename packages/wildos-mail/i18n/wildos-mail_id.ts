@@ -1358,10 +1358,6 @@
             <translation>Gambar (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>Pesan baru</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>Buka di jendela baru</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>Opsi lainnya</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>Coret</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>Perataan</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Kiri</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>Tengah</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>Kanan</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>Tambah inden</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>Kurangi inden</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>Tidak ada lampiran</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>Pesan Anda menyebutkan lampiran, tetapi tidak ada lampirannya. Tetap kirim?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>Tetap kirim</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>Edit pesan asli</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>Jangan sertakan</translation>
         </message>
     </context>
     <context>
@@ -3256,14 +3300,6 @@
             <translation>Masuk</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>Sisipkan tautan</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>Sisipkan</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Tutup</translation>
         </message>
@@ -3838,10 +3874,6 @@ Subject: %4</source>
 Dikirim: %2
 Kepada: %3
 Subjek: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>Pada %1, %2 menulis:</translation>
         </message>
         <message>
             <source>Read: %1</source>

@@ -1358,10 +1358,6 @@
             <translation>Obrázky (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>Nová správa</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>Otvoriť v novom okne</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>Ďalšie možnosti</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>Prečiarknutie</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>Zarovnanie</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Vľavo</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>Na stred</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>Vpravo</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>Zväčšiť odsadenie</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>Zmenšiť odsadenie</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>Nič nie je priložené</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>V správe spomínate prílohu, ale žiadna tu nie je. Chcete ju aj tak odoslať?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>Aj tak odoslať</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>Upraviť pôvodnú správu</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>Vynechať</translation>
         </message>
     </context>
     <context>
@@ -3264,14 +3308,6 @@
             <translation>Prihlásiť sa</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>Vložiť odkaz</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>Vložiť</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Zavrieť</translation>
         </message>
@@ -3848,10 +3884,6 @@ Subject: %4</source>
 Odoslané: %2
 Komu: %3
 Predmet: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>%1, %2 napísal(a):</translation>
         </message>
         <message>
             <source>Read: %1</source>

@@ -56,6 +56,51 @@ import email, email.policy, hashlib
 m = email.message_from_bytes(open('$WORK/kept/sent-465.eml', 'rb').read(), policy=email.policy.default)
 for a in m.iter_attachments(): print(hashlib.md5(a.get_payload(decode=True)).hexdigest() + '  ' + a.get_filename())")"
         ;;
+    reply)
+        # Anything Mail fetches from the web lands here.
+        python3 -c "
+import http.server
+class H(http.server.BaseHTTPRequestHandler):
+    def do_GET(self):
+        open('/tmp/fetched', 'a').write(self.path + '\\n'); self.send_response(404); self.end_headers()
+    def log_message(self, *a): pass
+http.server.HTTPServer(('127.0.0.1', 8088), H).serve_forever()" &
+        : >/tmp/fetched
+        python3 -c "
+import base64, struct, sys, zlib
+from email.message import EmailMessage
+def chunk(t, d): return struct.pack('>I', len(d)) + t + d + struct.pack('>I', zlib.crc32(t + d))
+png = b'\\x89PNG\\r\\n\\x1a\\n' + chunk(b'IHDR', struct.pack('>IIBBBBB', 20, 20, 8, 2, 0, 0, 0)) + chunk(b'IDAT', zlib.compress((b'\\0' + b'\\x20\\x60\\xd0' * 20) * 20)) + chunk(b'IEND', b'')
+m = EmailMessage()
+m['From'] = 'Ann <ann@good.test>'; m['To'] = 'me@good.test'; m['Cc'] = 'Cat <cat@good.test>'; m['Subject'] = 'Numbers'
+m['Date'] = 'Tue, 22 Dec 2026 12:10:00 +0000'; m['Message-ID'] = '<numbers@good.test>'
+m.set_content('Second quarter')
+m.add_alternative('<html><body><p>The sheet is attached.</p><table border=1><tr><td><b>Second quarter</b></td><td>42</td></tr></table><img src=\"cid:pic\" width=20></body></html>', subtype='html')
+m.get_payload()[1].add_related(png, 'image', 'png', cid='<pic>')
+open('/tmp/m1', 'wb').write(m.as_bytes())
+m = EmailMessage()
+m['From'] = 'Shop <shop@good.test>'; m['To'] = 'me@good.test'; m['Subject'] = 'Offer'
+m['Date'] = 'Tue, 22 Dec 2026 12:20:00 +0000'; m['Message-ID'] = '<offer@good.test>'
+m.set_content('Offer')
+web = 'http://127.0.0.1:8088'
+m.add_alternative('<html><head><style>.big{font-size:30px}</style></head><body bgcolor=\"#ffffff\"><table width=400 bgcolor=\"#ff8800\"><tr><td class=big background=\"' + web + '/back.png\">Half price</td></tr></table><img src=\"' + web + '/logo.png\" width=100 height=40><img src=\"' + web + '/open.gif\" width=1 height=1></body></html>', subtype='html')
+open('/tmp/m2', 'wb').write(m.as_bytes())
+m = EmailMessage()
+m['From'] = 'me@good.test'; m['To'] = 'ann@good.test'; m['Subject'] = 'Kept draft'
+m['Date'] = 'Tue, 22 Dec 2026 12:30:00 +0000'; m['Message-ID'] = '<draft@good.test>'
+m.set_content('My words')
+m.add_alternative('<html><body><p>My words</p><div id=\"appendonsend\"></div><hr><table bgcolor=\"#ff8800\"><tr><td>Half price</td></tr></table></body></html>', subtype='html')
+open('/tmp/m3', 'wb').write(m.as_bytes())"
+        for n in 1 2 3; do doveadm -c "$WORK/dovecot.conf" save -u me@good.test <"/tmp/m$n"; done
+        run reply
+        check "nothing is fetched from the web while replying" "" "$(cat /tmp/fetched)"
+        cp "$WORK"/kept/* /out/ 2>/dev/null
+        check "the last reply sent has the original's design and no tracker" "yes yes yes no" "$(python3 -c "
+import email, email.policy
+m = email.message_from_bytes(open('$WORK/kept/sent-465.eml', 'rb').read(), policy=email.policy.default)
+h = m.get_body(('html',)).get_content()
+print(*['yes' if x in h else 'no' for x in ('No thanks', '#ff8800', '.big{font-size:30px}', 'open.gif')])")"
+        ;;
     esac
 done
 exit $failed

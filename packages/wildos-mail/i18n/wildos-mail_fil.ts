@@ -1358,10 +1358,6 @@
             <translation>Mga larawan (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>Bagong mensahe</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>Buksan sa bagong window</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>Higit pang opsyon</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>Strikethrough</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>Pagkakahanay</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Kaliwa</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>Gitna</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>Kanan</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>Dagdagan ang indent</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>Bawasan ang indent</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>Walang naka-attach</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>May binabanggit na attachment ang mensahe mo, pero wala namang naka-attach. Ipadala pa rin?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>Ipadala pa rin</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>I-edit ang orihinal na mensahe</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>Huwag isama</translation>
         </message>
     </context>
     <context>
@@ -3260,14 +3304,6 @@
             <translation>Mag-sign in</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>Magpasok ng link</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>Ipasok</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Isara</translation>
         </message>
@@ -3843,10 +3879,6 @@ Subject: %4</source>
 Ipinadala: %2
 Para kay: %3
 Paksa: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>Noong %1, nagsulat si %2:</translation>
         </message>
         <message>
             <source>Read: %1</source>

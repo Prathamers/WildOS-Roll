@@ -1358,10 +1358,6 @@
             <translation>Bilder (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>Nytt meddelande</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>Öppna i nytt fönster</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>Fler alternativ</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>Genomstruken</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>Justering</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Vänster</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>Centrerat</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>Höger</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>Öka indrag</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>Minska indrag</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>Inget är bifogat</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>I meddelandet nämns en bifogad fil, men det finns ingen. Vill du skicka det ändå?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>Skicka ändå</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>Redigera det ursprungliga meddelandet</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>Utelämna det</translation>
         </message>
     </context>
     <context>
@@ -3260,14 +3304,6 @@
             <translation>Logga in</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>Infoga länk</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>Infoga</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Stäng</translation>
         </message>
@@ -3843,10 +3879,6 @@ Subject: %4</source>
 Skickat: %2
 Till: %3
 Ämne: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>Den %1 skrev %2:</translation>
         </message>
         <message>
             <source>Read: %1</source>

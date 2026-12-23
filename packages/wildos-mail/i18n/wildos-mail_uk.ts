@@ -1358,10 +1358,6 @@
             <translation>Зображення (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>Нове повідомлення</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>Відкрити в новому вікні</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>Більше параметрів</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>Закреслений</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>Вирівнювання</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Вліво</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>По центру</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>Вправо</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>Збільшити відступ</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>Зменшити відступ</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>Нічого не вкладено</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>У листі згадано вкладення, але його немає. Усе одно надіслати?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>Усе одно надіслати</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>Редагувати початковий лист</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>Не включати</translation>
         </message>
     </context>
     <context>
@@ -3264,14 +3308,6 @@
             <translation>Увійти</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>Вставити посилання</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>Вставити</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Закрити</translation>
         </message>
@@ -3848,10 +3884,6 @@ Subject: %4</source>
 Надіслано: %2
 Кому: %3
 Тема: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>%1, %2 написав(-ла):</translation>
         </message>
         <message>
             <source>Read: %1</source>

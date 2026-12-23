@@ -1,4 +1,7 @@
 #include "messageview.h"
+
+#include "htmlview.h"
+#include "quoted.h"
 #include "mailnetwork.h"
 #include "formats.h"
 #include "searchindex.h"
@@ -779,13 +782,18 @@ QImage MessageView::inlineImage(const QString &src) const
         return it == m_inlineImages.cend() ? QImage() : it.value();
     }
     if (src.startsWith(QLatin1String("data:image/"), Qt::CaseInsensitive)) {
-        if (const auto it = m_inlineImages.constFind(src); it != m_inlineImages.cend()) {
-            return it.value();
-        }
-        const int comma = src.indexOf(QLatin1Char(','));
-        if (comma > 0 && src.left(comma).endsWith(QLatin1String(";base64"), Qt::CaseInsensitive)) {
-            return QImage::fromData(QByteArray::fromBase64(src.mid(comma + 1).toLatin1()));
-        }
+        const auto it = m_inlineImages.constFind(src);
+        return it != m_inlineImages.cend() ? it.value() : dataImage(src);
+    }
+    return {};
+}
+
+QImage MessageView::dataImage(const QString &src)
+{
+    const int comma = src.indexOf(QLatin1Char(','));
+    if (comma > 0 && src.startsWith(QLatin1String("data:image/"), Qt::CaseInsensitive)
+        && src.left(comma).endsWith(QLatin1String(";base64"), Qt::CaseInsensitive)) {
+        return QImage::fromData(QByteArray::fromBase64(src.mid(comma + 1).toLatin1()));
     }
     return {};
 }
@@ -1024,11 +1032,34 @@ QVariantMap MessageView::replyData(const QString &mode) const
         data.insert(QStringLiteral("references"), (m_references + QLatin1Char(' ') + QLatin1Char('<') + m_messageId + QLatin1Char('>')).trimmed());
     }
     const QString when = date();
-    const QString header = mode == QLatin1String("forward")
-        ? tr("From: %1\nSent: %2\nTo: %3\nSubject: %4").arg(m_fromName.isEmpty() ? m_fromAddress : QStringLiteral("%1 <%2>").arg(m_fromName, m_fromAddress), when, m_to, m_subject)
-        : tr("On %1, %2 wrote:").arg(when, m_fromName.isEmpty() ? m_fromAddress : m_fromName);
-    data.insert(QStringLiteral("quoteHeader"), header);
+    const QString from = m_fromName.isEmpty() || m_fromName == m_fromAddress ? m_fromAddress : QStringLiteral("%1 <%2>").arg(m_fromName, m_fromAddress);
+    QStringList lines = tr("From: %1\nSent: %2\nTo: %3\nSubject: %4").split(QLatin1Char('\n'));
+    if (!m_cc.isEmpty() && lines.size() == 4) {
+        lines.insert(3, HtmlView::tr("Cc: %1").replace(QLatin1String("%1"), QLatin1String("%5")));
+    }
+    const QStringList values{from, when, m_to, m_subject, m_cc};
+    QStringList plainLines, richLines;
+    for (const QString &line : std::as_const(lines)) {
+        const qsizetype at = line.indexOf(QLatin1Char('%'));
+        const int which = at >= 0 && at + 1 < line.size() ? line.at(at + 1).digitValue() : 0;
+        if (which < 1 || which > values.size()) {
+            continue;
+        }
+        const QString &value = values.at(which - 1);
+        plainLines << line.left(at) + value + line.mid(at + 2);
+        richLines << QStringLiteral("<b>%1</b>%2%3").arg(line.left(at).toHtmlEscaped(), value.toHtmlEscaped(), line.mid(at + 2).toHtmlEscaped());
+    }
+    data.insert(QStringLiteral("quoteHeader"), plainLines.join(QLatin1Char('\n')));
     data.insert(QStringLiteral("quote"), m_plain.trimmed());
+    if (m_ready) {
+        data.insert(QStringLiteral("original"), Quoted::frame(richLines.join(QStringLiteral("<br>")), quotable()));
+        // Ordinary mail goes into the text being written. Designed mail, and
+        // mail with pictures kept elsewhere, is shown as it was sent until
+        // someone edits it, because the editor knows less HTML.
+        data.insert(QStringLiteral("originalEditable"), !m_paper && m_remoteImages == 0);
+        data.insert(QStringLiteral("originalPictures"), m_showPictures);
+        data.insert(QStringLiteral("originalPaper"), m_paper);
+    }
     if (mode == QLatin1String("forward")) {
         data.insert(QStringLiteral("files"), attachedFiles());
     }
@@ -1043,6 +1074,39 @@ QVariantList MessageView::attachedFiles() const
         files.append(QVariantMap{{QStringLiteral("name"), a.name}, {QStringLiteral("mimeType"), a.mimeType}, {QStringLiteral("data"), a.data}});
     }
     return files;
+}
+
+// The message's HTML with the pictures it carries in it as data, for a
+// composer, which files them as parts of their own again.
+QString MessageView::carriedHtml() const
+{
+    QString html = m_html;
+    static const QRegularExpression cid(QStringLiteral(R"(src\s*=\s*["']cid:([^"']+)["'])"), QRegularExpression::CaseInsensitiveOption);
+    for (auto m = cid.match(html); m.hasMatch(); m = cid.match(html, m.capturedStart() + 1)) {
+        const QString id = QUrl::fromPercentEncoding(m.captured(1).toUtf8());
+        const QByteArray bytes = m_inline.value(id);
+        if (bytes.isEmpty()) {
+            continue;
+        }
+        const QString type = QMimeDatabase().mimeTypeForData(bytes).name();
+        html.replace(m.capturedStart(), m.capturedLength(), QStringLiteral("src=\"data:%1;base64,%2\"").arg(type, QString::fromLatin1(bytes.toBase64())));
+    }
+    return html;
+}
+
+// The same without its tracking pictures: a reply passes nobody's on.
+QString MessageView::quotable() const
+{
+    QString html = carriedHtml();
+    for (auto m = remoteImageRe().match(html); m.hasMatch();) {
+        if (m_trackerUrls.contains(m.captured(1))) {
+            html.remove(m.capturedStart(), m.capturedLength());
+            m = remoteImageRe().match(html, m.capturedStart());
+        } else {
+            m = remoteImageRe().match(html, m.capturedEnd());
+        }
+    }
+    return html;
 }
 
 QVariantMap MessageView::draftData() const
@@ -1065,20 +1129,7 @@ QVariantMap MessageView::draftData() const
     data.insert(QStringLiteral("subject"), m_subject);
     data.insert(QStringLiteral("inReplyTo"), m_inReplyTo);
     data.insert(QStringLiteral("references"), m_references);
-    // Pictures in the words come back as data: the composer files them as
-    // parts of their own again when it saves or sends.
-    QString html = m_html;
-    static const QRegularExpression cid(QStringLiteral(R"(src\s*=\s*["']cid:([^"']+)["'])"), QRegularExpression::CaseInsensitiveOption);
-    for (auto m = cid.match(html); m.hasMatch(); m = cid.match(html, m.capturedStart() + 1)) {
-        const QString id = QUrl::fromPercentEncoding(m.captured(1).toUtf8());
-        const QByteArray bytes = m_inline.value(id);
-        if (bytes.isEmpty()) {
-            continue;
-        }
-        const QString type = QMimeDatabase().mimeTypeForData(bytes).name();
-        html.replace(m.capturedStart(), m.capturedLength(), QStringLiteral("src=\"data:%1;base64,%2\"").arg(type, QString::fromLatin1(bytes.toBase64())));
-    }
-    data.insert(QStringLiteral("body"), html);
+    data.insert(QStringLiteral("body"), carriedHtml());
     data.insert(QStringLiteral("plain"), m_plain);
     data.insert(QStringLiteral("files"), attachedFiles());
     return data;

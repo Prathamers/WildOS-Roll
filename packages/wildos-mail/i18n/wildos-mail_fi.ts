@@ -1358,10 +1358,6 @@
             <translation>Kuvat (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>Uusi viesti</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>Avaa uuteen ikkunaan</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>Lisää asetuksia</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>Yliviivaus</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>Tasaus</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Vasemmalle</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>Keskelle</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>Oikealle</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>Suurenna sisennystä</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>Pienennä sisennystä</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>Liitettä ei ole</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>Viestissäsi mainitaan liite, mutta sitä ei ole. Lähetetäänkö silti?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>Lähetä silti</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>Muokkaa alkuperäistä viestiä</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>Jätä pois</translation>
         </message>
     </context>
     <context>
@@ -3260,14 +3304,6 @@
             <translation>Kirjaudu sisään</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>Lisää linkki</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>Lisää</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Sulje</translation>
         </message>
@@ -3843,10 +3879,6 @@ Subject: %4</source>
 Lähetetty: %2
 Vastaanottaja: %3
 Aihe: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>%1 %2 kirjoitti:</translation>
         </message>
         <message>
             <source>Read: %1</source>

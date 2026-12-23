@@ -1358,10 +1358,6 @@
             <translation>Afbeeldingen (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>Nieuw bericht</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>Openen in nieuw venster</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>Meer opties</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>Doorhalen</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>Uitlijning</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Links</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>Midden</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>Rechts</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>Inspringing vergroten</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>Inspringing verkleinen</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>Er is niets bijgevoegd</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>In je bericht noem je een bijlage, maar die is er niet. Toch verzenden?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>Toch verzenden</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>Oorspronkelijk bericht bewerken</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>Weglaten</translation>
         </message>
     </context>
     <context>
@@ -3260,14 +3304,6 @@
             <translation>Aanmelden</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>Link invoegen</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>Invoegen</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Sluiten</translation>
         </message>
@@ -3843,10 +3879,6 @@ Subject: %4</source>
 Verzonden: %2
 Aan: %3
 Onderwerp: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>Op %1 schreef %2:</translation>
         </message>
         <message>
             <source>Read: %1</source>

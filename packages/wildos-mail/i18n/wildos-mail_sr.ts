@@ -1358,10 +1358,6 @@
             <translation>Слике (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>Нова порука</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>Отвори у новом прозору</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>Још опција</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>Прецртано</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>Поравнање</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Лево</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>По средини</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>Десно</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>Повећај увлачење</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>Смањи увлачење</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>Ништа није приложено</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>У поруци се помиње прилог, али га нема. Желите ли ипак да је пошаљете?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>Ипак пошаљи</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>Уреди изворну поруку</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>Изостави</translation>
         </message>
     </context>
     <context>
@@ -3264,14 +3308,6 @@
             <translation>Пријава</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>Уметни везу</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>Уметни</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Затвори</translation>
         </message>
@@ -3848,10 +3884,6 @@ Subject: %4</source>
 Послато: %2
 За: %3
 Тема: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>Дана %1, %2 је написао/ла:</translation>
         </message>
         <message>
             <source>Read: %1</source>

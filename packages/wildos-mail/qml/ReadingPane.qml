@@ -160,6 +160,10 @@ Rectangle {
     readonly property Item replySlot: stacked ? topSlot : bodySlot
     property real replyHeight: 0
     property real replyGrow: 0
+    // A reply takes the place of the message it answers, which is under its
+    // words already; in a conversation the messages stay below it.
+    readonly property real replyRoom: Math.max(380, flick.height - bodySlot.y - 44)
+    readonly property real aside: stacked ? 0 : replyGrow
     // Brings the reply into view as it opens.
     function revealReply() {
         keyScroll.stop();
@@ -269,7 +273,7 @@ Rectangle {
         anchors.fill: parent
         visible: pane.showing
         contentWidth: width
-        contentHeight: pane.stacked ? olderCards.y + olderCards.height + 24 : header.height + html.contentHeight + footer.height + 24
+        contentHeight: pane.stacked ? olderCards.y + olderCards.height + 24 : header.height + (html.contentHeight + footer.height + 24) * (1 - pane.aside)
         boundsBehavior: Flickable.StopAtBounds
         clip: true
         QQC.ScrollBar.vertical: UI.ScrollBar {}
@@ -437,8 +441,8 @@ Rectangle {
 
         // Designed mail sits on white paper, as its sender saw it.
         Rectangle {
-            visible: message.paper && !pane.darkSheet && html.contentHeight > 0
-            opacity: pane.bodyOpacity
+            visible: message.paper && !pane.darkSheet && html.contentHeight > 0 && pane.aside < 1
+            opacity: pane.bodyOpacity * (1 - pane.aside)
             x: 14
             y: header.height - 6
             width: flick.width - 28
@@ -460,7 +464,8 @@ Rectangle {
             y: shownTop
             height: Math.max(0, Math.min(bodyTop + contentHeight, flick.contentY + flick.height) - shownTop)
             contentY: Math.max(0, flick.contentY - bodyTop)
-            opacity: pane.bodyOpacity
+            visible: pane.aside < 1
+            opacity: pane.bodyOpacity * (1 - pane.aside)
             message: message
             html: message.html
             paper: message.paper && !pane.darkSheet
@@ -494,8 +499,8 @@ Rectangle {
             y: html.bodyTop + html.contentHeight + (html.paper ? 34 : 6)
             x: 26
             spacing: 8
-            visible: pane.hasMessage
-            opacity: pane.bodyOpacity
+            visible: pane.hasMessage && pane.aside < 1
+            opacity: pane.bodyOpacity * (1 - pane.aside)
 
             UI.Button {
                 text: qsTr("Reply")

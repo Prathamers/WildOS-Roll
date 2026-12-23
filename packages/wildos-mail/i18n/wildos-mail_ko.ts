@@ -1358,10 +1358,6 @@
             <translation>그림 (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>새 메시지</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>새 창에서 열기</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>옵션 더 보기</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>취소선</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>맞춤</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>왼쪽</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>가운데</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>오른쪽</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>들여쓰기 늘리기</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>들여쓰기 줄이기</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>첨부된 파일이 없습니다</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>메시지에 첨부 파일이 언급되어 있지만 첨부된 파일이 없습니다. 그래도 보낼까요?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>그래도 보내기</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>원본 메시지 편집</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>포함하지 않기</translation>
         </message>
     </context>
     <context>
@@ -3256,14 +3300,6 @@
             <translation>로그인</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>링크 삽입</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>삽입</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>닫기</translation>
         </message>
@@ -3838,10 +3874,6 @@ Subject: %4</source>
 보낸 날짜: %2
 받는 사람: %3
 제목: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>%1에 %2님이 작성:</translation>
         </message>
         <message>
             <source>Read: %1</source>

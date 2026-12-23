@@ -1358,10 +1358,6 @@
             <translation>Bilder (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>Neue Nachricht</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>In neuem Fenster öffnen</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>Weitere Optionen</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>Durchgestrichen</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>Ausrichtung</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Links</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>Zentriert</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>Rechts</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>Einzug vergrößern</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>Einzug verkleinern</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>Nichts angehängt</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>In Ihrer Nachricht ist von einem Anhang die Rede, es gibt aber keinen. Trotzdem senden?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>Trotzdem senden</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>Ursprüngliche Nachricht bearbeiten</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>Weglassen</translation>
         </message>
     </context>
     <context>
@@ -3260,14 +3304,6 @@
             <translation>Anmelden</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>Link einfügen</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>Einfügen</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Schließen</translation>
         </message>
@@ -3843,10 +3879,6 @@ Subject: %4</source>
 Gesendet: %2
 An: %3
 Betreff: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>Am %1 schrieb %2:</translation>
         </message>
         <message>
             <source>Read: %1</source>

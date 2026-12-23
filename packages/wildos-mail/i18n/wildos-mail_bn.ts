@@ -1358,10 +1358,6 @@
             <translation>ছবি (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>নতুন বার্তা</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>আলাদা উইন্ডোতে খুলুন</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>আরও বিকল্প</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>অবচ্ছেদন</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>প্রান্তিককরণ</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>বামে</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>মাঝে</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>ডানে</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>ইন্ডেন্ট বাড়ান</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>ইন্ডেন্ট কমান</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>কিছু সংযুক্ত করা হয়নি</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>আপনার বার্তায় সংযুক্তির কথা আছে, কিন্তু কোনো সংযুক্তি নেই। তবু পাঠাবেন?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>তবু পাঠান</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>মূল বার্তা সম্পাদনা করুন</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>এটি বাদ দিন</translation>
         </message>
     </context>
     <context>
@@ -3260,14 +3304,6 @@
             <translation>সাইন ইন</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>লিংক ঢোকান</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>ঢোকান</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>বন্ধ করুন</translation>
         </message>
@@ -3843,10 +3879,6 @@ Subject: %4</source>
 পাঠানো হয়েছে: %2
 প্রাপক: %3
 বিষয়: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>%1 তারিখে %2 লিখেছেন:</translation>
         </message>
         <message>
             <source>Read: %1</source>

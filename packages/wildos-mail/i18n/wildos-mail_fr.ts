@@ -1358,10 +1358,6 @@
             <translation>Images (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>Nouveau message</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>Ouvrir dans une nouvelle fenêtre</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>Plus d'options</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>Barré</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>Alignement</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Gauche</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>Centre</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>Droite</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>Augmenter le retrait</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>Diminuer le retrait</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>Aucune pièce jointe</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>Votre message mentionne une pièce jointe, mais il n'y en a pas. L'envoyer quand même ?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>Envoyer quand même</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>Modifier le message d'origine</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>Ne pas l'inclure</translation>
         </message>
     </context>
     <context>
@@ -3252,14 +3296,6 @@
             <translation>Se connecter</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>Insérer un lien</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>Insérer</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Fermer</translation>
         </message>
@@ -3839,10 +3875,6 @@ Subject: %4</source>
 Envoyé : %2
 À : %3
 Objet : %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>Le %1, %2 a écrit :</translation>
         </message>
         <message>
             <source>Mail couldn't get it from your email provider. Try again in a moment.</source>

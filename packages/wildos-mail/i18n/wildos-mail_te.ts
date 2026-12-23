@@ -1358,10 +1358,6 @@
             <translation>చిత్రాలు (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>కొత్త సందేశం</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>కొత్త విండోలో తెరువు</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>మరిన్ని ఎంపికలు</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>కొట్టివేత</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>సమలేఖనం</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>ఎడమ</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>మధ్యలో</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>కుడి</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>ఇండెంట్ పెంచు</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>ఇండెంట్ తగ్గించు</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>ఏదీ జోడించలేదు</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>మీ సందేశంలో అటాచ్‌మెంట్ ప్రస్తావన ఉంది, కానీ అటాచ్‌మెంట్ ఏదీ లేదు. అయినా పంపాలా?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>అయినా పంపు</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>అసలు సందేశాన్ని సవరించు</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>దీన్ని వదిలేయి</translation>
         </message>
     </context>
     <context>
@@ -3260,14 +3304,6 @@
             <translation>సైన్ ఇన్</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>లింక్‌ను చొప్పించు</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>చొప్పించు</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>మూసివేయి</translation>
         </message>
@@ -3843,10 +3879,6 @@ Subject: %4</source>
 పంపినది: %2
 కు: %3
 విషయం: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>%1న, %2 ఇలా వ్రాశారు:</translation>
         </message>
         <message>
             <source>Read: %1</source>

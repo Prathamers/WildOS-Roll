@@ -1358,10 +1358,6 @@
             <translation>画像 (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>新しいメッセージ</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>新しいウィンドウで開く</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>その他のオプション</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>取り消し線</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>配置</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>左</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>中央</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>右</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>インデントを増やす</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>インデントを減らす</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>何も添付されていません</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>メッセージに添付ファイルについて書かれていますが、添付されていません。このまま送信しますか?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>このまま送信</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>元のメッセージを編集</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>含めない</translation>
         </message>
     </context>
     <context>
@@ -3256,14 +3300,6 @@
             <translation>サインイン</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>リンクの挿入</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>挿入</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>閉じる</translation>
         </message>
@@ -3838,10 +3874,6 @@ Subject: %4</source>
 送信日時: %2
 宛先: %3
 件名: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>%1 %2 に次のように書きました:</translation>
         </message>
         <message>
             <source>Read: %1</source>

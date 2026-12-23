@@ -1358,10 +1358,6 @@
             <translation>Resimler (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>Yeni ileti</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>Yeni pencerede aç</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>Diğer seçenekler</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>Üstü çizili</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>Hizalama</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Sol</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>Orta</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>Sağ</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>Girintiyi artır</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>Girintiyi azalt</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>Hiçbir şey eklenmedi</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>İletinizde bir ekten söz ediliyor ama ek yok. Yine de gönderilsin mi?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>Yine de gönder</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>Özgün iletiyi düzenle</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>Dahil etme</translation>
         </message>
     </context>
     <context>
@@ -3256,14 +3300,6 @@
             <translation>Oturum aç</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>Bağlantı ekle</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>Ekle</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Kapat</translation>
         </message>
@@ -3838,10 +3874,6 @@ Subject: %4</source>
 Gönderilme: %2
 Kime: %3
 Konu: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>%1 tarihinde %2 şunu yazdı:</translation>
         </message>
         <message>
             <source>Read: %1</source>

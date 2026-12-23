@@ -1358,10 +1358,6 @@
             <translation>Billeder (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>Ny meddelelse</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>Åbn i nyt vindue</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>Flere indstillinger</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>Gennemstreget</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>Justering</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Venstre</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>Centreret</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>Højre</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>Forøg indrykning</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>Formindsk indrykning</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>Intet er vedhæftet</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>Din besked nævner en vedhæftet fil, men der er ingen. Vil du sende den alligevel?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>Send alligevel</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>Rediger den oprindelige besked</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>Udelad den</translation>
         </message>
     </context>
     <context>
@@ -3260,14 +3304,6 @@
             <translation>Log på</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>Indsæt link</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>Indsæt</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Luk</translation>
         </message>
@@ -3843,10 +3879,6 @@ Subject: %4</source>
 Sendt: %2
 Til: %3
 Emne: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>Den %1 skrev %2:</translation>
         </message>
         <message>
             <source>Read: %1</source>

@@ -1,10 +1,13 @@
 #include "spellcheck.h"
 
+#include "darkmail.h"
+
 #include <QLocale>
 #include <QSettings>
 #include <QTextBlock>
 #include <QTextCursor>
 #include <QTextDocument>
+#include <QTextTable>
 
 #include <Sonnet/Settings>
 
@@ -95,7 +98,7 @@ QString wordFrom(const QString &text, const Word &word)
 SpellCheck::SpellCheck(QObject *parent)
     : QSyntaxHighlighter(parent)
 {
-    m_format.setUnderlineStyle(QTextCharFormat::SingleUnderline);
+    connect(this, &SpellCheck::paperChanged, this, &SpellCheck::recheckAll);
     reload();
 }
 
@@ -105,19 +108,15 @@ void SpellCheck::setQuickDocument(QQuickTextDocument *document)
         return;
     }
     m_quick = document;
-    setDocument(document ? document->textDocument() : nullptr);
-    Q_EMIT documentChanged();
-}
-
-void SpellCheck::setColor(const QColor &color)
-{
-    if (color == m_color) {
-        return;
+    if (QTextDocument *old = this->document()) {
+        disconnect(old, &QTextDocument::contentsChanged, this, nullptr);
     }
-    m_color = color;
-    m_format.setUnderlineColor(color);
-    Q_EMIT colorChanged();
-    recheckAll();
+    m_original = QTextCursor();
+    setDocument(document ? document->textDocument() : nullptr);
+    if (document) {
+        connect(document->textDocument(), &QTextDocument::contentsChanged, this, &SpellCheck::queueMarks);
+    }
+    Q_EMIT documentChanged();
 }
 
 void SpellCheck::setCursorPosition(int position)
@@ -194,25 +193,121 @@ bool SpellCheck::wrong(const QString &word) const
     return m_speller.isMisspelled(word);
 }
 
+// The words marked in one paragraph.
+struct Misspelt : QTextBlockUserData {
+    QList<Word> words;
+};
+
 void SpellCheck::highlightBlock(const QString &text)
 {
-    if (!m_active) {
+    legible(currentBlock());
+    const int blockStart = currentBlock().position();
+    const int original = originalAt();
+    QList<Word> found;
+    if (m_active && (original < 0 || blockStart < original)) {
+        // A paragraph is looked at as each letter goes in, a moment before the
+        // cursor is known to have moved on by one, so then the word a step from
+        // the cursor counts as the one being typed too.
+        const int reach = m_cursorSettled ? 0 : 1;
+        const QList<Word> words = wordsIn(text);
+        for (const Word &word : words) {
+            if (qAbs(blockStart + word.start + word.length - m_cursor) > reach && wrong(wordFrom(text, word))) {
+                found.append(word);
+            }
+        }
+    }
+    if (!found.isEmpty() || currentBlockUserData()) {
+        auto *data = new Misspelt;
+        data->words = found;
+        setCurrentBlockUserData(data);
+    }
+    queueMarks();
+}
+
+// Colours the text brought with it, checked against what is behind them.
+void SpellCheck::legible(const QTextBlock &block)
+{
+    if (!m_surface.isValid() || !m_ink.isValid()) {
         return;
     }
-    const int blockStart = currentBlock().position();
-    const QList<Word> words = wordsIn(text);
-    // A paragraph is looked at as each letter goes in, a moment before the
-    // cursor is known to have moved on by one, so then the word a step from
-    // the cursor counts as the one being typed too.
-    const int reach = m_cursorSettled ? 0 : 1;
-    for (const Word &word : words) {
-        if (qAbs(blockStart + word.start + word.length - m_cursor) <= reach) {
-            continue;
+    QColor behind = m_surface;
+    QTextCursor at(block);
+    if (QTextTable *table = at.currentTable()) {
+        if (table->format().hasProperty(QTextFormat::BackgroundBrush)) {
+            behind = table->format().background().color();
         }
-        if (wrong(wordFrom(text, word))) {
-            setFormat(word.start, word.length, m_format);
+        const QTextTableCell cell = table->cellAt(at);
+        if (cell.isValid() && cell.format().hasProperty(QTextFormat::BackgroundBrush)) {
+            behind = cell.format().background().color();
         }
     }
+    if (block.blockFormat().hasProperty(QTextFormat::BackgroundBrush)) {
+        behind = block.blockFormat().background().color();
+    }
+    for (auto it = block.begin(); !it.atEnd(); ++it) {
+        const QTextFragment piece = it.fragment();
+        const QTextCharFormat format = piece.charFormat();
+        const bool ownInk = format.hasProperty(QTextFormat::ForegroundBrush);
+        QColor under = format.hasProperty(QTextFormat::BackgroundBrush) ? format.background().color() : behind;
+        if (under.alpha() < 255) {
+            under = m_surface;
+        }
+        if (!ownInk && under == m_surface) {
+            continue;
+        }
+        const QColor ink = ownInk ? format.foreground().color() : m_ink;
+        if (DarkMail::contrast(ink, under) >= 3) {
+            continue;
+        }
+        QTextCharFormat shown;
+        shown.setForeground(DarkMail::legible(DarkMail::ink(ink, under), under, 4.5));
+        setFormat(piece.position() - block.position(), piece.length(), shown);
+    }
+}
+
+void SpellCheck::queueMarks()
+{
+    if (!m_marksQueued) {
+        m_marksQueued = true;
+        QMetaObject::invokeMethod(this, [this]() {
+            m_marksQueued = false;
+            Q_EMIT marksChanged();
+        }, Qt::QueuedConnection);
+    }
+}
+
+QVariantList SpellCheck::marks() const
+{
+    QVariantList out;
+    if (!m_active || !document()) {
+        return out;
+    }
+    const int original = originalAt();
+    for (QTextBlock b = document()->begin(); b.isValid() && (original < 0 || b.position() < original); b = b.next()) {
+        if (const auto *data = static_cast<const Misspelt *>(b.userData())) {
+            for (const Word &w : data->words) {
+                if (w.start + w.length < b.length()) {
+                    out.append(QVariantMap{{QStringLiteral("start"), b.position() + w.start}, {QStringLiteral("end"), b.position() + w.start + w.length}});
+                }
+            }
+        }
+    }
+    return out;
+}
+
+void SpellCheck::setOriginalAt(int position)
+{
+    m_original = QTextCursor();
+    if (document() && position >= 0 && position < document()->characterCount()) {
+        m_original = QTextCursor(document());
+        m_original.setPosition(position);
+    }
+    recheckAll();
+}
+
+int SpellCheck::originalAt() const
+{
+    return m_original.isNull() ? -1 : m_original.position();
 }
 
 QVariantMap SpellCheck::wordAt(int position) const
@@ -221,7 +316,7 @@ QVariantMap SpellCheck::wordAt(int position) const
         return {};
     }
     const QTextBlock block = document()->findBlock(position);
-    if (!block.isValid()) {
+    if (!block.isValid() || (originalAt() >= 0 && block.position() >= originalAt())) {
         return {};
     }
     const QString text = block.text();

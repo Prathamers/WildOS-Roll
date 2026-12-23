@@ -62,6 +62,8 @@ qt_add_qml_module(wildos-mail
         src/notifier.cpp src/notifier.h
         src/formatter.cpp src/formatter.h
         src/spellcheck.cpp src/spellcheck.h
+        src/squiggle.h
+        src/quoted.h
         src/googlesignin.cpp src/googlesignin.h
         src/microsoftsignin.cpp src/microsoftsignin.h
         src/calendarengine.cpp src/calendarengine.h

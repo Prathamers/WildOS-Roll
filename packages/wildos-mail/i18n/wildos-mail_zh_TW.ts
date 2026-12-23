@@ -1358,10 +1358,6 @@
             <translation>圖片 (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>新郵件</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>在新視窗中開啟</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>更多選項</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>刪除線</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>對齊方式</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>左</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>置中</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>右</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>增加縮排</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>減少縮排</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>沒有附件</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>您的郵件提到了附件，但沒有加入任何附件。仍要傳送嗎？</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>仍要傳送</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>編輯原始郵件</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>不包含</translation>
         </message>
     </context>
     <context>
@@ -3256,14 +3300,6 @@
             <translation>登入</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>插入連結</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>插入</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>關閉</translation>
         </message>
@@ -3838,10 +3874,6 @@ Subject: %4</source>
 傳送時間：%2
 收件者：%3
 主旨：%4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>%1，%2 寫道：</translation>
         </message>
         <message>
             <source>Read: %1</source>

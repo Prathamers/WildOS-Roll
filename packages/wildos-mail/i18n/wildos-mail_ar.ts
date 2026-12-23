@@ -1358,10 +1358,6 @@
             <translation>الصور (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>رسالة جديدة</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>فتح في نافذة منفصلة</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>المزيد من الخيارات</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>يتوسطه خط</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>محاذاة</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>لليسار</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>توسيط</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>لليمين</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>زيادة المسافة البادئة</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>تقليل المسافة البادئة</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>لا يوجد مرفق</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>تذكر رسالتك مرفقًا، لكن لا يوجد أي مرفق. هل تريد إرسالها على أي حال؟</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>إرسال على أي حال</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>تحرير الرسالة الأصلية</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>عدم تضمينها</translation>
         </message>
     </context>
     <context>
@@ -3276,14 +3320,6 @@
             <translation>تسجيل الدخول</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>إدراج رابط</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>إدراج</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>إغلاق</translation>
         </message>
@@ -3863,10 +3899,6 @@ Subject: %4</source>
 أُرسلت: %2
 إلى: %3
 الموضوع: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>في %1، كتب %2:</translation>
         </message>
         <message>
             <source>Read: %1</source>

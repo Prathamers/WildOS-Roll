@@ -1,5 +1,17 @@
 wildos-mail (0.2.58) trixie; urgency=medium
 
+  * A reply or forward has the original message in it, with its tables,
+    pictures and formatting, under who sent it and when, and you can edit it.
+    Tracking pictures are left out of it.
+  * Send is at the top beside To. A reply shows From and Subject only when you
+    ask for them, under More options.
+  * Misspelt words have a wavy line under them, and their menu has Cut, Copy
+    and Paste as well as the suggestions.
+  * Paste a screenshot straight into a message. "* " or "1. " starts a list,
+    Tab indents it, Ctrl+K adds a link, and there is alignment, indenting and
+    strikethrough under More options.
+  * Mail asks before sending a message that mentions an attachment and has
+    none.
   * Forwarding a message takes its attachments along.
   * Right-clicking while writing opens one menu, not two on top of each
     other. The same in signatures, automatic replies, and the notes of

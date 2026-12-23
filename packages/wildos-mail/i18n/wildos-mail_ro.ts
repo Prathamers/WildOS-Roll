@@ -1358,10 +1358,6 @@
             <translation>Imagini (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
-            <source>New message</source>
-            <translation>Mesaj nou</translation>
-        </message>
-        <message>
             <source>Pop out</source>
             <translation>Deschide într-o fereastră nouă</translation>
         </message>
@@ -1432,6 +1428,54 @@
         <message>
             <source>More options</source>
             <translation>Mai multe opțiuni</translation>
+        </message>
+        <message>
+            <source>Strikethrough</source>
+            <translation>Tăiat</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>Aliniere</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Stânga</translation>
+        </message>
+        <message>
+            <source>Centre</source>
+            <translation>Centru</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>Dreapta</translation>
+        </message>
+        <message>
+            <source>Increase indent</source>
+            <translation>Mărește indentarea</translation>
+        </message>
+        <message>
+            <source>Decrease indent</source>
+            <translation>Micșorează indentarea</translation>
+        </message>
+        <message>
+            <source>Nothing is attached</source>
+            <translation>Nu este atașat nimic</translation>
+        </message>
+        <message>
+            <source>Your message mentions an attachment, but there isn't one. Send it anyway?</source>
+            <translation>Mesajul menționează un atașament, dar nu există niciunul. Îl trimiți oricum?</translation>
+        </message>
+        <message>
+            <source>Send anyway</source>
+            <translation>Trimite oricum</translation>
+        </message>
+        <message>
+            <source>Edit the original message</source>
+            <translation>Editează mesajul original</translation>
+        </message>
+        <message>
+            <source>Leave it out</source>
+            <translation>Nu îl include</translation>
         </message>
     </context>
     <context>
@@ -3264,14 +3308,6 @@
             <translation>Conectare</translation>
         </message>
         <message>
-            <source>Insert link</source>
-            <translation>Inserare legătură</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>Inserare</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Închidere</translation>
         </message>
@@ -3848,10 +3884,6 @@ Subject: %4</source>
 Trimis: %2
 Către: %3
 Subiect: %4</translation>
-        </message>
-        <message>
-            <source>On %1, %2 wrote:</source>
-            <translation>La %1, %2 a scris:</translation>
         </message>
         <message>
             <source>Read: %1</source>
