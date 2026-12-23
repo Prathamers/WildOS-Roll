@@ -23,6 +23,13 @@ Rectangle {
     property url source
 
     signal openLink(string url)
+    // A PDF can point at files and programs on this PC; only the web and
+    // email addresses are followed.
+    function follow(url) {
+        if (/^(https?|mailto):/i.test(url)) {
+            openLink(url);
+        }
+    }
 
     function show(from, number, clicked) {
         mail = from;
@@ -39,10 +46,21 @@ Rectangle {
             show(mail, next.index, false);
         }
     }
+    // Esc and Back put away one layer at a time.
+    function back() {
+        if (stage.item && stage.item.deeper) {
+            stage.item.closeDeeper();
+        } else {
+            close();
+        }
+    }
+    signal closed()
+    signal saved(string path)
     function close() {
         index = -1;
         source = "";
         mail = null;
+        closed();
     }
     // Removed from the message being written, or another message is shown.
     onPlaceChanged: {
@@ -70,7 +88,7 @@ Rectangle {
         } else if (event.key === Qt.Key_Right) {
             view.step(1);
         } else if (event.key === Qt.Key_Escape) {
-            view.close();
+            view.back();
         } else {
             return;
         }
@@ -171,6 +189,7 @@ Rectangle {
                 "pdf": pdfComponent,
                 "office": officeComponent,
                 "html": pageComponent,
+                "message": messageComponent,
                 "text": textComponent
             })[peek.kind] ?? noneComponent
         }
@@ -287,6 +306,12 @@ Rectangle {
         readonly property bool failed: status === Loader.Error || (item !== null && item.failed)
         source: document.toString().length > 0 ? "PdfPages.qml" : ""
         onLoaded: item.source = Qt.binding(() => pages.document)
+        Connections {
+            target: pages.item
+            function onOpenLink(url) {
+                view.follow(url);
+            }
+        }
     }
 
     Component {
@@ -348,6 +373,152 @@ Rectangle {
         }
     }
 
+    // An email attached to this one, with its own files under its heading.
+    Component {
+        id: messageComponent
+        Item {
+            id: letter
+
+            // Its own files are looked at over it, in a view like this one.
+            readonly property bool deeper: inner.active
+            function closeDeeper() {
+                inner.active = false;
+            }
+
+            MessageView {
+                id: enclosed
+                key: view.source.toString()
+                onAttachmentSaved: path => view.saved(path)
+            }
+            Flickable {
+                id: pageOf
+                anchors.fill: parent
+                visible: enclosed.ready
+                contentWidth: width
+                contentHeight: heading.height + body.contentHeight + 48
+                boundsBehavior: Flickable.StopAtBounds
+                clip: true
+                QQC.ScrollBar.vertical: UI.ScrollBar {}
+
+                ColumnLayout {
+                    id: heading
+                    x: 22
+                    width: pageOf.width - 44
+                    spacing: 3
+
+                    UI.Label {
+                        Layout.fillWidth: true
+                        Layout.topMargin: 16
+                        Layout.bottomMargin: 6
+                        text: enclosed.subject.length > 0 ? enclosed.subject : qsTr("(No subject)")
+                        size: 17
+                        font.weight: UI.Style.weightSemiBold
+                        wrapMode: Text.Wrap
+                        elide: Text.ElideNone
+                    }
+                    UI.Label {
+                        Layout.fillWidth: true
+                        text: enclosed.fromName === enclosed.fromAddress ? enclosed.fromAddress : enclosed.fromName + " <" + enclosed.fromAddress + ">"
+                        size: 13
+                        elide: Text.ElideRight
+                    }
+                    UI.Label {
+                        Layout.fillWidth: true
+                        visible: enclosed.to.length > 0
+                        text: qsTr("To: %1").arg(enclosed.to)
+                        size: 12
+                        color: UI.Style.inkMuted
+                        elide: Text.ElideRight
+                    }
+                    UI.Label {
+                        Layout.fillWidth: true
+                        text: enclosed.date
+                        size: 12
+                        color: UI.Style.inkMuted
+                    }
+                    Flow {
+                        Layout.fillWidth: true
+                        Layout.topMargin: 10
+                        visible: enclosed.attachments.length > 0
+                        spacing: 8
+                        Repeater {
+                            model: enclosed.attachments
+                            delegate: AttachmentTile {
+                                id: tile
+                                required property var modelData
+                                width: 240
+                                name: modelData.name
+                                type: modelData.type
+                                note: modelData.size
+                                thumbnail: enclosed.thumbnails[modelData.index] || ""
+                                fileFor: () => enclosed.previewFile(modelData.index)
+                                onPreview: {
+                                    inner.active = true;
+                                    inner.item.show(enclosed, modelData.index, true);
+                                }
+                                onOpenFile: enclosed.openAttachment(modelData.index)
+                                menu: [
+                                    { text: qsTr("Open"), run: () => enclosed.openAttachment(tile.modelData.index) },
+                                    { text: qsTr("Save to Downloads"), run: () => enclosed.saveAttachment(tile.modelData.index) }
+                                ]
+                            }
+                        }
+                    }
+                    Item {
+                        implicitHeight: 14
+                    }
+                }
+                Rectangle {
+                    visible: body.paper
+                    y: heading.height - 6
+                    x: 10
+                    width: pageOf.width - 20
+                    height: body.contentHeight + 28
+                    radius: UI.Style.radiusSm
+                    color: "#ffffff"
+                }
+                HtmlView {
+                    id: body
+                    readonly property real start: heading.height + 8
+                    readonly property real shownTop: Math.min(Math.max(start, pageOf.contentY), start + contentHeight)
+                    x: 22
+                    y: shownTop
+                    width: pageOf.width - 44
+                    height: Math.max(0, Math.min(start + contentHeight, pageOf.contentY + pageOf.height) - shownTop)
+                    contentY: Math.max(0, pageOf.contentY - start)
+                    message: enclosed
+                    html: enclosed.html
+                    paper: enclosed.paper
+                    allowRemote: false
+                    surfaceColor: MailStyle.paneSolid
+                    textColor: UI.Style.ink
+                    linkColor: UI.Style.accent
+                    quoteColor: UI.Style.inkMuted
+                    fontSize: 14.5 * UI.Style.textScale * MailPrefs.textScale
+                    onLinkActivated: url => view.follow(url)
+                }
+            }
+            Loader {
+                anchors.fill: parent
+                active: enclosed.error.length > 0
+                sourceComponent: noneComponent
+            }
+            Loader {
+                id: inner
+                anchors.fill: parent
+                active: false
+                source: "AttachmentView.qml"
+                onLoaded: item.closed.connect(() => Qt.callLater(letter.closeDeeper))
+                Connections {
+                    target: inner.item
+                    function onOpenLink(url) {
+                        view.openLink(url);
+                    }
+                }
+            }
+        }
+    }
+
     // A web page, drawn the way mail is: no scripts, nothing fetched.
     Component {
         id: pageComponent
@@ -374,7 +545,7 @@ Rectangle {
                     allowRemote: false
                     surfaceColor: "#ffffff"
                     fontSize: 14.5 * UI.Style.textScale * MailPrefs.textScale
-                    onLinkActivated: url => view.openLink(url)
+                    onLinkActivated: url => view.follow(url)
                 }
             }
         }

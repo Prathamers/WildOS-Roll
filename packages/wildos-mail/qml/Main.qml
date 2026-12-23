@@ -490,8 +490,11 @@ UI.AppWindow {
             && (readingPane.previewing && readingPane.visible || composePane.previewing && composePane.visible)
         sequences: ["Escape", "Alt+Left", StandardKey.Back]
         onActivated: {
-            readingPane.closePreview();
-            composePane.closePreview();
+            if (composePane.previewing && composePane.visible) {
+                composePane.previewBack();
+            } else {
+                readingPane.previewBack();
+            }
         }
     }
     Shortcut {
@@ -1608,6 +1611,7 @@ UI.AppWindow {
 
                             ComposePane {
                                 id: composePane
+                                onFollowLink: url => window.openLink(url)
                                 parent: window.inlineReply ? readingPane.replySlot : composeHome
                                 width: parent ? parent.width : 0
                                 height: window.inlineReply ? readingPane.replyHeight : parent ? parent.height : 0

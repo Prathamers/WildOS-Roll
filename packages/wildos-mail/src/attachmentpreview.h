@@ -29,7 +29,7 @@ class AttachmentPreview : public QObject
 
     Q_PROPERTY(QUrl url READ url WRITE setUrl NOTIFY urlChanged)
     // "" while it is being worked out, then "image", "animated", "pdf",
-    // "office", "html", "text" or "other".
+    // "office", "message", "html", "text" or "other".
     Q_PROPERTY(QString kind READ kind NOTIFY changed)
     Q_PROPERTY(QString text READ text NOTIFY changed)
     // The file is longer than the part read for the preview.

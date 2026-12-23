@@ -557,7 +557,9 @@ void MessageView::load()
     }
     QString accountId, folderName, uid;
     MailEngine *engine = MailEngine::instance();
-    if (!MailEngine::splitKey(m_key, &accountId, &folderName, &uid)) {
+    // A message kept as a file, attached to another one.
+    const QString file = m_key.startsWith(QLatin1String("file:")) ? QUrl(m_key).toLocalFile() : QString();
+    if (file.isEmpty() && !MailEngine::splitKey(m_key, &accountId, &folderName, &uid)) {
         setLoading(false);
         return;
     }
@@ -589,12 +591,12 @@ void MessageView::load()
     };
     auto result = std::make_shared<Result>();
     const bool outbox = folderName == QLatin1String(".outbox");
-    auto work = [engine, accountId, folderName, uid, result, outbox]() {
+    auto work = [engine, accountId, folderName, uid, result, outbox, file]() {
         GError *error = nullptr;
         CamelMimeMessage *message = nullptr;
-        if (outbox) {
+        if (outbox || !file.isEmpty()) {
             message = camel_mime_message_new();
-            const QString path = QStandardPaths::writableLocation(QStandardPaths::AppDataLocation) + QStringLiteral("/outbox/") + accountId + QLatin1Char('/') + uid;
+            const QString path = !file.isEmpty() ? file : QStandardPaths::writableLocation(QStandardPaths::AppDataLocation) + QStringLiteral("/outbox/") + accountId + QLatin1Char('/') + uid;
             CamelStream *stream = camel_stream_fs_new_with_name(path.toUtf8().constData(), O_RDONLY, 0, &error);
             if (!stream || !camel_data_wrapper_construct_from_stream_sync(CAMEL_DATA_WRAPPER(message), stream, nullptr, &error)) {
                 g_clear_object(&message);
@@ -635,7 +637,8 @@ void MessageView::load()
         result->inReplyTo = str(camel_medium_get_header(CAMEL_MEDIUM(message), "In-Reply-To")).trimmed();
         result->inReplyTo.remove(QLatin1Char('<')).remove(QLatin1Char('>'));
         result->importance = str(camel_medium_get_header(CAMEL_MEDIUM(message), "Importance")).trimmed().toLower();
-        if (!outbox) {
+        // Nothing is asked of, or sent to, whoever wrote an attached message.
+        if (!outbox && file.isEmpty()) {
             result->receiptTo = str(camel_medium_get_header(CAMEL_MEDIUM(message), "Disposition-Notification-To")).trimmed();
             // List-Unsubscribe: <mailto:...>, <https://...> in the order the
             // list prefers them.
@@ -698,7 +701,7 @@ void MessageView::load()
         }
     };
     QPointer<MessageView> self(this);
-    auto done = [self, generation, result, accountId]() {
+    auto done = [self, generation, result, accountId, attached = !file.isEmpty()]() {
         if (!self || generation != self->m_generation) {
             return;
         }
@@ -751,10 +754,12 @@ void MessageView::load()
         view->m_unsubscribeMail = result->unsubscribeMail;
         view->m_unsubscribeWeb = result->unsubscribeWeb;
         view->m_oneClick = result->oneClick;
-        if (view->m_ready) {
+        if (view->m_ready && !attached) {
             MailEngine::instance()->countTrackers(view->m_trackers, view->m_messageId.isEmpty() ? view->m_key : view->m_messageId);
         }
-        view->m_showPictures = picturesShown().contains(view->m_shownKey) || view->picturesTrusted();
+        // An attached message can claim to be from anyone, so a sender always
+        // shown pictures from doesn't count here.
+        view->m_showPictures = !attached && (picturesShown().contains(view->m_shownKey) || view->picturesTrusted());
 
         for (int i = 0; i < p.attachments.size(); ++i) {
             const auto &a = p.attachments[i];

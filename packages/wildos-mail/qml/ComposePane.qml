@@ -1114,6 +1114,7 @@ Rectangle {
                         : modelData.uncleaned ? qsTr("%1, location couldn't be removed").arg(modelData.size) : modelData.size
                     noteColor: modelData.uncleaned ? UI.Style.warning : UI.Style.inkMuted
                     thumbnail: modelData.thumbnail
+                    fileFor: () => composer.previewFile(modelData.index)
                     onPreview: attachmentView.show(composer, modelData.index, true)
                     onOpenFile: composer.openAttachment(modelData.index)
                     menu: [
@@ -1367,16 +1368,18 @@ Rectangle {
         }
     }
 
+    // A link in a previewed file, which the window asks about before opening.
+    signal followLink(string url)
     readonly property bool previewing: attachmentView.opened
-    function closePreview() {
-        attachmentView.close();
+    function previewBack() {
+        attachmentView.back();
     }
     AttachmentView {
         id: attachmentView
         anchors.fill: parent
         canSave: false
         onOpenLink: function (url) {
-            Qt.openUrlExternally(url);
+            pane.followLink(url);
         }
     }
 
@@ -1387,7 +1390,9 @@ Rectangle {
         anchors.fill: parent
         keys: ["text/uri-list"]
         onDropped: function (drop) {
-            if (!drop.hasUrls) {
+            // One of this message's own files, picked up and put down again.
+            const own = drop.getDataAsString("application/x-wildos-mail-attachment");
+            if (!drop.hasUrls || (own.length > 0 && composer.attachments.some(a => a.name === own))) {
                 return;
             }
             for (const url of drop.urls) {

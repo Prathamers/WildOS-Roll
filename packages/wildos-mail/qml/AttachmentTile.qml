@@ -18,6 +18,9 @@ Rectangle {
     property alias menu: tileMenu.entries
     default property alias trailing: extra.data
 
+    // Gives the file itself, for dragging it out to a folder or another app.
+    property var fileFor: null
+
     signal preview()
     signal openFile()
 
@@ -48,8 +51,37 @@ Rectangle {
         event.accepted = true;
     }
 
+    // Always a copy: the message keeps its attachment.
+    Drag.dragType: Drag.Automatic
+    Drag.supportedActions: Qt.CopyAction
+    Drag.proposedAction: Qt.CopyAction
+    Drag.onDragFinished: Drag.active = false
+    function dragData() {
+        const file = fileFor ? fileFor().toString() : "";
+        return file.length > 0 ? { "text/uri-list": file + "\r\n", "application/x-wildos-mail-attachment": tile.name } : null;
+    }
+
     MouseArea {
         id: mouse
+        property point from
+        onPressed: function (event) {
+            from = Qt.point(event.x, event.y);
+            if (event.button === Qt.LeftButton && tile.fileFor) {
+                tile.grabToImage(result => tile.Drag.imageSource = result.url);
+            }
+        }
+        onPositionChanged: function (event) {
+            if (!(event.buttons & Qt.LeftButton) || tile.Drag.active || !tile.fileFor
+                || Math.abs(event.x - from.x) + Math.abs(event.y - from.y) < Application.styleHints.startDragDistance) {
+                return;
+            }
+            const data = tile.dragData();
+            if (data) {
+                tile.Drag.hotSpot = from;
+                tile.Drag.mimeData = data;
+                tile.Drag.active = true;
+            }
+        }
         anchors.fill: parent
         hoverEnabled: true
         acceptedButtons: Qt.LeftButton | Qt.RightButton

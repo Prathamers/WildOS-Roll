@@ -57,9 +57,12 @@ Result inspect(const QString &path)
     if (OfficePreview::handles(name)) {
         return {QStringLiteral("office"), {}};
     }
+    if (name == QLatin1String("message/rfc822") || path.endsWith(QLatin1String(".eml"), Qt::CaseInsensitive)) {
+        return {QStringLiteral("message"), {}};
+    }
     // Text to the MIME database too, but only of use in the app that opens
     // them.
-    static const QStringList opened = {QStringLiteral("message/rfc822"), QStringLiteral("text/calendar"), QStringLiteral("text/vcard"),
+    static const QStringList opened = {QStringLiteral("text/calendar"), QStringLiteral("text/vcard"),
                                        QStringLiteral("application/pgp-signature"), QStringLiteral("application/pgp-encrypted")};
     if (opened.contains(name) || name.startsWith(QLatin1String("video/")) || name.startsWith(QLatin1String("audio/"))) {
         return {QStringLiteral("other"), {}};

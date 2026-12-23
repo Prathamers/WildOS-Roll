@@ -80,7 +80,8 @@ def pdf(pages):
                b'<</Type/Font/Subtype/Type1/BaseFont/Helvetica>>']
     for i in range(pages):
         words = b'BT /F1 28 Tf 60 720 Td (Plan, page %d) Tj ET' % (i + 1)
-        objects.append(b'<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</Font<</F1 3 0 R>>>>/Contents %d 0 R>>' % (5 + 2 * i))
+        link = b'/Annots[<</Type/Annot/Subtype/Link/Rect[60 710 300 750]/Border[0 0 0]/A<</S/URI/URI(http://127.0.0.1:8088/from-pdf)>>>>]'
+        objects.append(b'<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</Font<</F1 3 0 R>>>>%s/Contents %d 0 R>>' % (link, 5 + 2 * i))
         objects.append(b'<</Length %d>>stream\n' % len(words) + words + b'\nendstream')
     out, at = b'%PDF-1.4\n', []
     for n, o in enumerate(objects, 1):
@@ -92,12 +93,20 @@ def pdf(pages):
 m = EmailMessage()
 m['From'] = 'Ann <ann@good.test>'; m['To'] = 'me@good.test'; m['Subject'] = 'Files to look at'
 m['Date'] = 'Tue, 22 Dec 2026 12:00:00 +0000'; m['Message-ID'] = '<look@good.test>'
-m.set_content('Eight files.')
+m.set_content('Nine files.')
+inner = EmailMessage()
+inner['From'] = 'Bob <bob@b.test>'; inner['To'] = 'ann@good.test'; inner['Subject'] = 'An older letter'
+inner['Date'] = 'Mon, 21 Dec 2026 09:00:00 +0000'; inner['Message-ID'] = '<older@b.test>'
+inner['Disposition-Notification-To'] = 'bob@b.test'
+inner.set_content('Older words')
+inner.add_alternative('<html><body><p>Older words</p><img src="http://127.0.0.1:8088/older.png"></body></html>', subtype='html')
+inner.add_attachment(b'words within', maintype='text', subtype='plain', filename='within.txt')
 page = b'<html><body><h1>A page</h1><p>With a picture from the web.</p><img src="http://127.0.0.1:8088/spy.png"><script src="http://127.0.0.1:8088/run.js"></script></body></html>'
 for name, kind, data in (('photo.png', 'image/png', png(1200, 800)), ('plan.pdf', 'application/pdf', pdf(2)), ('broken.pdf', 'application/pdf', b'%PDF-1.4 no'),
                          ('broken.png', 'image/png', b'not a picture'), ('notes.txt', 'text/plain', b'just some words\n' * 80), ('page.html', 'text/html', page),
-                         ('letter.eml', 'application/octet-stream', b'From: a@b.test\nSubject: Hello\n\nHi\n'), ('data.bin', 'application/octet-stream', bytes(range(256)))):
+                         ('letter.eml', 'application/octet-stream', inner.as_bytes()), ('data.bin', 'application/octet-stream', bytes(range(256)))):
     m.add_attachment(data, maintype=kind.split('/')[0], subtype=kind.split('/')[1], filename=name)
+m.add_attachment(inner)
 sys.stdout.buffer.write(m.as_bytes())
 P
         doveadm -c "$WORK/dovecot.conf" save -u me@good.test </tmp/files.eml

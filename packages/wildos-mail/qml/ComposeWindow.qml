@@ -62,6 +62,13 @@ UI.AppWindow {
                     window.close();
                 }
             }
+            onFollowLink: function (url) {
+                if (window.main) {
+                    window.main.openLink(url);
+                    window.main.raise();
+                    window.main.requestActivate();
+                }
+            }
             onProblem: function (text) {
                 toast.show(text);
             }

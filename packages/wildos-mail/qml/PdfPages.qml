@@ -14,6 +14,8 @@ Item {
     readonly property bool shown: pdf.status === PdfDocument.Ready
     readonly property int pageCount: pdf.pageCount
 
+    signal openLink(string url)
+
     // The view lays pages out in a column wider than itself by its scroll bar
     // and a little more, and centres them on that, so they sit too far right.
     // It starts this far left of the edge to put them back in the middle of
@@ -57,6 +59,41 @@ Item {
         document: pdf
         visible: item.shown
         Component.onCompleted: Qt.callLater(item.fit)
+    }
+    // The view opens a page's web links by itself, without asking. This takes
+    // the click first where there is a link, and leaves the rest to the view.
+    function linkAt(within, x, y) {
+        for (let i = within.children.length - 1; i >= 0; --i) {
+            const c = within.children[i];
+            if (!c.visible) {
+                continue;
+            }
+            const q = item.mapToItem(c, x, y);
+            if (c.link !== undefined && c.rectangle !== undefined && c.contains(q)) {
+                return c;
+            }
+            const found = item.linkAt(c, x, y);
+            if (found) {
+                return found;
+            }
+        }
+        return null;
+    }
+    MouseArea {
+        property var link: null
+        anchors.fill: parent
+        onPressed: function (mouse) {
+            const found = item.linkAt(pages, mouse.x, mouse.y);
+            link = found ? { page: found.page, location: found.location, zoom: found.zoom, url: found.url.toString() } : null;
+            mouse.accepted = link !== null;
+        }
+        onClicked: {
+            if (link.page >= 0) {
+                pages.goToLocation(link.page, link.location, link.zoom);
+            } else {
+                item.openLink(link.url);
+            }
+        }
     }
     UI.Spinner {
         anchors.centerIn: parent

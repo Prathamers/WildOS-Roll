@@ -163,6 +163,6 @@ UI.AppWindow {
 
     Shortcut {
         sequence: "Escape"
-        onActivated: pane.previewing ? pane.closePreview() : window.close()
+        onActivated: pane.previewing ? pane.previewBack() : window.close()
     }
 }

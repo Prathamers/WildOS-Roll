@@ -12,7 +12,8 @@
 
 // The message in the reading pane: who sent it, its body ready for
 // HtmlView, its attachments and what was kept out of it. Set key to load a
-// message; everything else follows.
+// message; everything else follows. The address of a file (file:...) shows a
+// message that came attached to another.
 class QNetworkAccessManager;
 
 class MessageView : public QObject

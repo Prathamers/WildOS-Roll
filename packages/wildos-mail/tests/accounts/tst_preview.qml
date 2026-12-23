@@ -28,9 +28,9 @@ TestCase {
         visible: false
     }
     SignalSpy {
-        id: changes
-        target: writing.composer
-        signalName: "attachmentsChanged"
+        id: asked
+        target: pane
+        signalName: "openLink"
     }
     function find(item, test) {
         if (test(item)) {
@@ -68,7 +68,7 @@ TestCase {
         }, "right");
         tryVerify(() => MailEngine.messages.count >= 4, 15000);
         pane.messageKey = MailEngine.messages.keyAt(0);
-        tryVerify(() => pane.view.ready && pane.view.attachments.length === 8, 15000);
+        tryVerify(() => pane.view.ready && pane.view.attachments.length === 9, 15000);
         // Photos get their picture; one that isn't really a photo doesn't.
         tryVerify(() => Object.keys(pane.view.thumbnails).length === 1, 5000);
         verify(tile(pane, "photo.png").thumbnail.startsWith("data:image/png"));
@@ -85,7 +85,8 @@ TestCase {
             { tag: "broken.png", words: "No preview available." },
             { tag: "notes.txt", words: "just some words" },
             { tag: "page.html", words: "" },
-            { tag: "letter.eml", words: "No preview available." },
+            { tag: "letter.eml", words: "An older letter" },
+            { tag: "An older letter.eml", words: "bob@b.test" },
             { tag: "data.bin", words: "No preview available." }
         ];
     }
@@ -143,13 +144,54 @@ TestCase {
         verify(!pane.previewing);
         pane.replyGrow = 0;
     }
-    function test_4writing() {
+    // A link in a PDF is asked about, not opened, and the rest of the page
+    // still takes the mouse.
+    function test_4links() {
+        const v = viewer(pane);
+        asked.clear();
+        mouseClick(tile(pane, "plan.pdf"));
+        tryVerify(() => find(v, i => i.pageCount === 2 && i.shown) !== null, 5000);
+        wait(600);
+        const pages = find(v, i => i.pageCount === 2);
+        tryVerify(() => find(pages, i => i.link !== undefined && i.rectangle !== undefined && i.visible) !== null, 5000);
+        const link = find(pages, i => i.link !== undefined && i.rectangle !== undefined && i.visible);
+        const at = link.mapToItem(pages, link.width / 2, link.height / 2);
+        mouseClick(pages, at.x, at.y);
+        compare(asked.count, 1);
+        compare(asked.signalArguments[0][0], "http://127.0.0.1:8088/from-pdf");
+        mouseClick(pages, at.x, at.y + 200);
+        compare(asked.count, 1);
+        v.follow("file:///usr/bin/true");
+        compare(asked.count, 1);
+        keyClick(Qt.Key_Escape);
+        verify(!pane.previewing);
+    }
+    function test_4within() {
+        const v = viewer(pane);
+        mouseClick(tile(pane, "letter.eml"));
+        tryVerify(() => tile(v, "within.txt") !== null, 5000);
+        const enclosed = find(v, i => i.html !== undefined && i.html.indexOf("Older words") >= 0).message;
+        compare(enclosed.receiptWanted === undefined ? false : enclosed.receiptWanted, false);
+        verify(!enclosed.showPictures);
+        wait(600);
+        mouseClick(tile(v, "within.txt"));
+        tryVerify(() => says(v, "words within"), 5000);
+        // One layer at a time.
+        v.back();
+        verify(pane.previewing);
+        tryVerify(() => !says(v, "words within"));
+        v.back();
+        verify(!pane.previewing);
+        const data = tile(pane, "notes.txt").dragData();
+        verify(data["text/uri-list"].startsWith("file://") && data["text/uri-list"].indexOf("notes.txt") > 0);
+    }
+    function test_5writing() {
         const data = pane.view.replyData("forward");
         pane.visible = false;
         writing.visible = true;
         writing.start(data);
         const files = writing.composer.attachments;
-        compare(files.length, 8);
+        compare(files.length, 9);
         tryVerify(() => writing.composer.attachments.some(a => a.thumbnail.length > 0), 5000);
         const v = viewer(writing);
         wait(300);
@@ -160,8 +202,8 @@ TestCase {
         // Taken off the message while it is being looked at.
         writing.composer.removeAttachment(v.index);
         tryVerify(() => !writing.previewing || v.file.name !== "notes.txt");
-        writing.closePreview();
-        compare(writing.composer.attachments.length, 7);
+        writing.previewBack();
+        compare(writing.composer.attachments.length, 8);
         // A new message starts without the last one's preview.
         mouseClick(tile(writing, "plan.pdf"));
         verify(writing.previewing);

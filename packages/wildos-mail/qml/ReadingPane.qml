@@ -208,6 +208,9 @@ Rectangle {
     function closePreview() {
         attachmentView.close();
     }
+    function previewBack() {
+        attachmentView.back();
+    }
     onPrimaryKeyChanged: closePreview()
     onReplyGrowChanged: {
         if (replyGrow > 0 && previewing) {
@@ -636,6 +639,7 @@ Rectangle {
         id: attachmentView
         anchors.fill: parent
         z: 10
+        onSaved: path => pane.saved(path)
         onOpenLink: function (url) {
             pane.openLink(url);
         }
@@ -1196,6 +1200,7 @@ Rectangle {
                     type: modelData.type
                     note: modelData.size
                     thumbnail: details.mail.thumbnails[modelData.index] || ""
+                    fileFor: () => details.mail.previewFile(modelData.index)
                     onPreview: details.preview(modelData.index)
                     onOpenFile: details.mail.openAttachment(modelData.index)
                     menu: [
