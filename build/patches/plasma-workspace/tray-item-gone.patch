@@ -1,0 +1,24 @@
+Description: The taskbar survives a tray app closing
+ When an app closes, its item leaves the host first and its row leaves the
+ model a moment later. Anything that reads the row in between, as the Wild OS
+ tray does while it works out which icons still fit, got a null pointer and
+ took the whole taskbar down. Upstream has the same check from Plasma 6.5; it
+ is logged as debug here because it is met on ordinary app exits.
+Author: Wild OS Developers <dev@wildos.io>
+Origin: backport, https://invent.kde.org/plasma/plasma-workspace/-/blob/Plasma/6.5/applets/systemtray/systemtraymodel.cpp
+Bug: https://github.com/wildorigins/wildos/issues/452
+
+--- a/applets/systemtray/systemtraymodel.cpp
++++ b/applets/systemtray/systemtraymodel.cpp
+@@ -288,6 +288,11 @@
+     const StatusNotifierModel::Item &item = m_items[index.row()];
+     StatusNotifierItemSource *sniData = m_sniHost->itemForService(item.source);
+ 
++    if (!sniData) {
++        qCDebug(SYSTEM_TRAY) << "Could not find sniData for source" << item.source;
++        return QVariant();
++    }
++
+     if (role <= Qt::UserRole) {
+         switch (role) {
+         case Qt::DisplayRole:

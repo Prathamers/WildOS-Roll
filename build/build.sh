@@ -572,7 +572,8 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
     cp "$cached"/*.deb "$WORK/repo/"
 )
 # Plasma's workspace, with the patches from build/patches/plasma-workspace:
-# notification pictures that Flatpak apps save in their own /tmp are found.
+# notification pictures that Flatpak apps save in their own /tmp are found,
+# and the taskbar survives a tray app closing.
 # All of its packages are republished +wildosN, since they require each
 # other's exact version. Cached like Calamares.
 (

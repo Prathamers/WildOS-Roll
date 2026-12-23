@@ -33,12 +33,21 @@ PlasmoidItem {
     // split is worked out again.
     property int revision: 0
 
+    // Only once the model has finished telling everyone about the change:
+    // this hears of an app's icon going before the filtered list below does,
+    // and filtering again at that moment left the list pointing at rows that
+    // were gone, which took the whole taskbar down (#452).
+    function refilter(): void {
+        items.invalidateFilter();
+        revision++;
+    }
+
     Connections {
         target: allItems
-        function onDataChanged() { tray.revision++; }
-        function onRowsInserted() { tray.revision++; }
-        function onRowsRemoved() { tray.revision++; }
-        function onModelReset() { tray.revision++; }
+        function onDataChanged() { Qt.callLater(tray.refilter); }
+        function onRowsInserted() { Qt.callLater(tray.refilter); }
+        function onRowsRemoved() { Qt.callLater(tray.refilter); }
+        function onModelReset() { Qt.callLater(tray.refilter); }
     }
 
     function value(model: var, row: int, parent: var, role: string): var {
@@ -80,7 +89,6 @@ PlasmoidItem {
         && WildOS.KeyboardName !== null && (WildOS.KeyboardName.layouts || []).length > 1
     onInputIndicatorShownChanged: items.invalidateFilter()
 
-    onRevisionChanged: items.invalidateFilter()
     onHiddenItemsChanged: items.invalidateFilter()
 
     // Filtering again can move rows about, so the split below is redone
