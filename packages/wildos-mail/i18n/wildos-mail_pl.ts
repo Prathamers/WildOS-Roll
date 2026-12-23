@@ -1547,6 +1547,81 @@
             <source>Original size</source>
             <translation>Oryginalny rozmiar</translation>
         </message>
+        <message>
+            <source>Sign</source>
+            <translation>Podpisz</translation>
+        </message>
+        <message>
+            <source>Encrypt</source>
+            <translation>Zaszyfruj</translation>
+        </message>
+        <message>
+            <source>Attach my public key</source>
+            <translation>Załącz mój klucz publiczny</translation>
+        </message>
+        <message>
+            <source>Send without checking the key?</source>
+            <translation>Wysłać bez sprawdzenia klucza?</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.</source>
+            <translation>Klucz dla %1 nie został przez Ciebie sprawdzony. Jeśli naprawdę nie należy do tej osoby, ktoś inny może przeczytać tę wiadomość.</translation>
+        </message>
+        <message>
+            <source>Send this unencrypted?</source>
+            <translation>Wysłać to bez szyfrowania?</translation>
+        </message>
+        <message>
+            <source>You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.</source>
+            <translation>Odpowiadasz na zaszyfrowaną wiadomość. Każdy, przez kogo ten e-mail przejdzie po drodze, będzie mógł go przeczytać razem ze słowami zacytowanymi z oryginału.</translation>
+        </message>
+        <message>
+            <source>Send unencrypted</source>
+            <translation>Wyślij bez szyfrowania</translation>
+        </message>
+        <message>
+            <source>Encrypt and send</source>
+            <translation>Zaszyfruj i wyślij</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComposeProtection</name>
+        <message>
+            <source>You need a key of your own for this address first.</source>
+            <translation>Najpierw potrzebujesz własnego klucza dla tego adresu.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1, so this can't be encrypted for them.</source>
+            <translation>Nie masz klucza dla %1, więc nie można zaszyfrować tej wiadomości dla tego odbiorcy.</translation>
+        </message>
+        <message>
+            <source>This answers an encrypted message, but won't be encrypted itself.</source>
+            <translation>To odpowiedź na zaszyfrowaną wiadomość, ale sama nie zostanie zaszyfrowana.</translation>
+        </message>
+        <message>
+            <source>This will be signed and encrypted.</source>
+            <translation>Ta wiadomość zostanie podpisana i zaszyfrowana.</translation>
+        </message>
+        <message>
+            <source>This will be encrypted, but not signed.</source>
+            <translation>Ta wiadomość zostanie zaszyfrowana, ale nie zostanie podpisana.</translation>
+        </message>
+        <message>
+            <source>This will be signed, not encrypted.</source>
+            <translation>Ta wiadomość zostanie podpisana, ale nie zaszyfrowana.</translation>
+        </message>
+        <message>
+            <source>The subject is encrypted too, but who it's to and when it's sent aren't.</source>
+            <translation>Temat też jest zaszyfrowany, ale to, do kogo i kiedy wysłano wiadomość, już nie.</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1.</source>
+            <translation>Klucz dla %1 nie został przez Ciebie sprawdzony.</translation>
+        </message>
+        <message>
+            <source>Encryption settings</source>
+            <translation>Ustawienia szyfrowania</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -1592,6 +1667,50 @@
         <message>
             <source>Template</source>
             <translation>Szablon</translation>
+        </message>
+        <message>
+            <source>Not sent. You haven't checked the key for %1, so send it from Mail's own window.</source>
+            <translation>Nie wysłano. Klucz dla %1 nie został przez Ciebie sprawdzony, więc wyślij wiadomość z własnego okna Poczty.</translation>
+        </message>
+        <message>
+            <source>Not sent. You don't have a key for %1, so it can't be encrypted for them.</source>
+            <translation>Nie wysłano. Nie masz klucza dla %1, więc nie można zaszyfrować wiadomości dla tego odbiorcy.</translation>
+        </message>
+        <message>
+            <source>Not sent. You need a key of your own first: Settings, Accounts, Encryption.</source>
+            <translation>Nie wysłano. Najpierw potrzebujesz własnego klucza: Ustawienia, Konta, Szyfrowanie.</translation>
+        </message>
+        <message>
+            <source>Not sent, as the passphrase for your key wasn't given.</source>
+            <translation>Nie wysłano, ponieważ nie podano hasła do Twojego klucza.</translation>
+        </message>
+        <message>
+            <source>Not sent. That isn't the passphrase for your key.</source>
+            <translation>Nie wysłano. To nie jest hasło do Twojego klucza.</translation>
+        </message>
+        <message>
+            <source>Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.</source>
+            <translation>Nie wysłano. Do podpisania potrzebne jest hasło do Twojego klucza, więc wyślij wiadomość z własnego okna Poczty.</translation>
+        </message>
+        <message>
+            <source>Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.</source>
+            <translation>Nie wysłano. GnuPG, który podpisuje i szyfruje pocztę, nie działa na tym komputerze.</translation>
+        </message>
+        <message>
+            <source>Not sent. The message couldn't be signed or encrypted.</source>
+            <translation>Nie wysłano. Nie udało się podpisać ani zaszyfrować wiadomości.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for this address yet. Make one in Settings, Accounts, Encryption.</source>
+            <translation>Nie masz jeszcze klucza dla tego adresu. Utwórz go w: Ustawienia, Konta, Szyfrowanie.</translation>
+        </message>
+        <message>
+            <source>Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.</source>
+            <translation>Zmiany w tej wersji roboczej nie są zapisywane: ma zostać zaszyfrowana, a nie masz własnego klucza dla tego adresu. Kopia znajdująca się już w Wersjach roboczych nie jest zaszyfrowana.</translation>
+        </message>
+        <message>
+            <source>This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address.</source>
+            <translation>Ta wersja robocza nie jest zapisywana: ma zostać zaszyfrowana, a nie masz własnego klucza dla tego adresu.</translation>
         </message>
     </context>
     <context>
@@ -2554,6 +2673,88 @@
         <message>
             <source>Send</source>
             <translation>Wyślij</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyOffer</name>
+        <message>
+            <source>The key wasn't added</source>
+            <translation>Klucz nie został dodany</translation>
+        </message>
+        <message>
+            <source>Add your key?</source>
+            <translation>Dodać Twój klucz?</translation>
+        </message>
+        <message>
+            <source>Add these keys?</source>
+            <translation>Dodać te klucze?</translation>
+        </message>
+        <message>
+            <source>Add this key?</source>
+            <translation>Dodać ten klucz?</translation>
+        </message>
+        <message>
+            <source>This file has a private key. Add it only if it's your own.</source>
+            <translation>Ten plik zawiera klucz prywatny. Dodaj go tylko wtedy, gdy jest Twój.</translation>
+        </message>
+        <message>
+            <source>A key can claim any name. Before trusting it, compare the fingerprint with its owner in person or by phone, then mark the key as checked.</source>
+            <translation>Klucz może podawać dowolne imię i nazwisko. Zanim mu zaufasz, porównaj odcisk palca z właścicielem osobiście lub przez telefon, a potem oznacz klucz jako sprawdzony.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Odcisk palca: %1</translation>
+        </message>
+        <message>
+            <source>And %1 more</source>
+            <translation>I jeszcze %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zamknij</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anuluj</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Dodaj</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyRing</name>
+        <message>
+            <source>Stopped, as no passphrase was given.</source>
+            <translation>Zatrzymano, ponieważ nie podano hasła.</translation>
+        </message>
+        <message>
+            <source>That isn't the passphrase for this key.</source>
+            <translation>To nie jest hasło do tego klucza.</translation>
+        </message>
+        <message>
+            <source>GnuPG, which looks after keys, isn't working on this PC.</source>
+            <translation>GnuPG, który zarządza kluczami, nie działa na tym komputerze.</translation>
+        </message>
+        <message>
+            <source>There's no OpenPGP key in that file.</source>
+            <translation>W tym pliku nie ma klucza OpenPGP.</translation>
+        </message>
+        <message>
+            <source>That key is damaged, so it wasn't added.</source>
+            <translation>Ten klucz jest uszkodzony, więc nie został dodany.</translation>
+        </message>
+        <message>
+            <source>That is somebody's private key. Mail won't add one that came in a message.</source>
+            <translation>To czyjś klucz prywatny. Poczta nie doda klucza prywatnego otrzymanego w wiadomości.</translation>
+        </message>
+        <message>
+            <source>That didn't work. Nothing was changed.</source>
+            <translation>To nie zadziałało. Nic nie zostało zmienione.</translation>
+        </message>
+        <message>
+            <source>Saved. Anyone can have this file: it only lets them write to you and check your signature.</source>
+            <translation>Zapisano. Ten plik może mieć każdy: pozwala on tylko pisać do Ciebie i sprawdzać Twój podpis.</translation>
         </message>
     </context>
     <context>
@@ -3742,6 +3943,26 @@ Przenieś konto w górę lub w dół: Alt+Strzałka w górę, Alt+Strzałka w d�
             <source>Mute conversation</source>
             <translation>Wycisz konwersację</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Ta wiadomość nadal się otwiera.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Tej wersji roboczej nie można edytować, dopóki się nie otworzy.</translation>
+        </message>
+        <message>
+            <source>Open Encryption under your account to make or add a key.</source>
+            <translation>Otwórz Szyfrowanie w sekcji swojego konta, aby utworzyć lub dodać klucz.</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Dodaj klucz nadawcy</translation>
+        </message>
+        <message>
+            <source>Added. Mark it as checked in Settings once you've compared the fingerprint.</source>
+            <translation>Dodano. Po porównaniu odcisku palca oznacz klucz w Ustawieniach jako sprawdzony.</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4183,6 +4404,14 @@ została przeczytana %4.</translation>
             <source>Find in this message</source>
             <translation>Znajdź w tej wiadomości</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Ta wiadomość nadal się otwiera.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Tej wersji roboczej nie można edytować, dopóki się nie otworzy.</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4304,6 +4533,10 @@ została przeczytana %4.</translation>
                 <numerusform>%n nowe wiadomości</numerusform>
                 <numerusform>%n nowych wiadomości</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Your reply wasn't sent</source>
+            <translation>Twoja odpowiedź nie została wysłana</translation>
         </message>
     </context>
     <context>
@@ -4856,6 +5089,161 @@ została przeczytana %4.</translation>
         <message>
             <source>More sizes</source>
             <translation>Więcej rozmiarów</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProtectionNote</name>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Zaszyfrowana</translation>
+        </message>
+        <message>
+            <source>Encrypted, but not signed, so it could be from anyone.</source>
+            <translation>Zaszyfrowana, ale niepodpisana, więc mogła pochodzić od kogokolwiek.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted, and is still opening.</source>
+            <translation>Ta wiadomość jest zaszyfrowana i nadal się otwiera.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: you don't have a key for this message.</source>
+            <translation>Nie można odszyfrować: nie masz klucza do tej wiadomości.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted. It opens once you give the passphrase for your key.</source>
+            <translation>Ta wiadomość jest zaszyfrowana. Otworzy się po podaniu hasła do Twojego klucza.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: that isn't the passphrase for your key.</source>
+            <translation>Nie można odszyfrować: to nie jest hasło do Twojego klucza.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted safely: the message was changed or damaged on its way, so none of it is shown.</source>
+            <translation>Nie można bezpiecznie odszyfrować: wiadomość została po drodze zmieniona lub uszkodzona, więc nie jest pokazywana żadna jej część.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted with S/MIME, which Mail can't open. It opens in the app that has your certificate.</source>
+            <translation>Ta wiadomość jest zaszyfrowana za pomocą S/MIME, czego Poczta nie potrafi otworzyć. Otworzy się w aplikacji, która ma Twój certyfikat.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: GnuPG, which opens encrypted mail, isn't working on this PC.</source>
+            <translation>Nie można odszyfrować: GnuPG, który otwiera zaszyfrowaną pocztę, nie działa na tym komputerze.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: the encrypted part is damaged.</source>
+            <translation>Nie można odszyfrować: zaszyfrowana część jest uszkodzona.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 (verified)</source>
+            <translation>Podpisana przez %1 (zweryfikowano)</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but this key isn't trusted yet. Compare its fingerprint with the sender's first.</source>
+            <translation>Podpisana przez %1, ale ten klucz nie jest jeszcze zaufany. Najpierw porównaj jego odcisk palca z nadawcą.</translation>
+        </message>
+        <message>
+            <source>Signed by %1, not by %2, who the message says it's from.</source>
+            <translation>Podpisana przez %1, a nie przez %2, czyli osobę podaną w wiadomości jako nadawca.</translation>
+        </message>
+        <message>
+            <source>someone else</source>
+            <translation>ktoś inny</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but it wasn't sent as shown here.</source>
+            <translation>Podpisana przez %1, ale wiadomość nie została wysłana w takiej postaci, jaką tu widać.</translation>
+        </message>
+        <message>
+            <source>Signed, but you don't have the sender's key, so Mail can't tell who signed it.</source>
+            <translation>Podpisana, ale nie masz klucza nadawcy, więc Poczta nie może ustalić, kto ją podpisał.</translation>
+        </message>
+        <message>
+            <source>The signature is broken: the message was changed after it was signed, or damaged on its way.</source>
+            <translation>Podpis jest nieprawidłowy: wiadomość została zmieniona po podpisaniu lub uszkodzona po drodze.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key or signature that has expired.</source>
+            <translation>Podpisana przez %1 kluczem lub podpisem, który wygasł.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key its owner has withdrawn. Don't rely on it.</source>
+            <translation>Podpisana przez %1 kluczem, który został unieważniony przez właściciela. Nie polegaj na tym podpisie.</translation>
+        </message>
+        <message>
+            <source>The signature can't be read, so Mail can't tell who signed it.</source>
+            <translation>Nie można odczytać podpisu, więc Poczta nie może ustalić, kto podpisał wiadomość.</translation>
+        </message>
+        <message>
+            <source>These parts of the message weren't signed or encrypted. Anyone could have added them.</source>
+            <translation>Te części wiadomości nie były podpisane ani zaszyfrowane. Każdy mógł je dodać.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't encrypted, so they aren't shown.</source>
+            <translation>Części tej wiadomości nie były zaszyfrowane, więc nie są pokazywane.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't signed, so they aren't shown.</source>
+            <translation>Części tej wiadomości nie były podpisane, więc nie są pokazywane.</translation>
+        </message>
+        <message>
+            <source>The signed message is from %1.</source>
+            <translation>Podpisana wiadomość pochodzi od %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent to %1.</source>
+            <translation>Podpisana wiadomość została wysłana do %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent on %1.</source>
+            <translation>Podpisana wiadomość została wysłana: %1.</translation>
+        </message>
+        <message>
+            <source>Open it</source>
+            <translation>Otwórz</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Dodaj klucz nadawcy</translation>
+        </message>
+        <message>
+            <source>Key</source>
+            <translation>Klucz</translation>
+        </message>
+        <message>
+            <source>Show the sender's key</source>
+            <translation>Pokaż klucz nadawcy</translation>
+        </message>
+        <message>
+            <source>Hide them</source>
+            <translation>Ukryj je</translation>
+        </message>
+        <message>
+            <source>Show them</source>
+            <translation>Pokaż je</translation>
+        </message>
+        <message>
+            <source>This is the key you trust for %1.</source>
+            <translation>To klucz, któremu ufasz dla %1.</translation>
+        </message>
+        <message>
+            <source>Compare this fingerprint with %1 in person or by phone, not by email. If every group is the same, the key is theirs.</source>
+            <translation>Porównaj ten odcisk palca z %1 osobiście lub przez telefon, nie przez e-mail. Jeśli każda grupa znaków jest taka sama, klucz należy do tej osoby.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Odcisk palca: %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zamknij</translation>
+        </message>
+        <message>
+            <source>It's the same</source>
+            <translation>Jest taki sam</translation>
         </message>
     </context>
     <context>
@@ -5930,6 +6318,109 @@ została przeczytana %4.</translation>
         </message>
     </context>
     <context>
+        <name>SettingsEncryption</name>
+        <message>
+            <source>Encryption</source>
+            <translation>Szyfrowanie</translation>
+        </message>
+        <message>
+            <source>Sign mail so people know it's from you, and encrypt it so only they can read it</source>
+            <translation>Podpisuj pocztę, aby było wiadomo, że pochodzi od Ciebie, i szyfruj ją, aby tylko adresaci mogli ją przeczytać</translation>
+        </message>
+        <message>
+            <source>Added.</source>
+            <translation>Dodano.</translation>
+        </message>
+        <message>
+            <source>Add a key</source>
+            <translation>Dodaj klucz</translation>
+        </message>
+        <message>
+            <source>OpenPGP keys (*.asc *.gpg *.pgp *.key)</source>
+            <translation>Klucze OpenPGP (*.asc *.gpg *.pgp *.key)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Wszystkie pliki (*)</translation>
+        </message>
+        <message>
+            <source>Save your public key</source>
+            <translation>Zapisz swój klucz publiczny</translation>
+        </message>
+        <message>
+            <source>Withdrawn</source>
+            <translation>Unieważniony</translation>
+        </message>
+        <message>
+            <source>Expired</source>
+            <translation>Wygasł</translation>
+        </message>
+        <message>
+            <source>Can't be used</source>
+            <translation>Nie można go użyć</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Odcisk palca: %1</translation>
+        </message>
+        <message>
+            <source>Your keys</source>
+            <translation>Twoje klucze</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1 yet. Make one, or add the one you use elsewhere.</source>
+            <translation>Nie masz jeszcze klucza dla %1. Utwórz go lub dodaj ten, którego używasz gdzie indziej.</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>W użyciu</translation>
+        </message>
+        <message>
+            <source>Save public key</source>
+            <translation>Zapisz klucz publiczny</translation>
+        </message>
+        <message>
+            <source>Make a new key</source>
+            <translation>Utwórz nowy klucz</translation>
+        </message>
+        <message>
+            <source>Add a key from a file</source>
+            <translation>Dodaj klucz z pliku</translation>
+        </message>
+        <message>
+            <source>Sign new messages</source>
+            <translation>Podpisuj nowe wiadomości</translation>
+        </message>
+        <message>
+            <source>Encrypt new messages</source>
+            <translation>Szyfruj nowe wiadomości</translation>
+        </message>
+        <message>
+            <source>Other people's keys</source>
+            <translation>Klucze innych osób</translation>
+        </message>
+        <message>
+            <source>Tick Checked once you've compared the fingerprint with its owner in person or by phone.</source>
+            <translation>Zaznacz pole Sprawdzony po porównaniu odcisku palca z właścicielem osobiście lub przez telefon.</translation>
+        </message>
+        <message>
+            <source>Find a key</source>
+            <translation>Znajdź klucz</translation>
+        </message>
+        <message>
+            <source>Checked</source>
+            <translation>Sprawdzony</translation>
+        </message>
+        <message>
+            <source>Checked for %1</source>
+            <translation>Sprawdzony dla %1</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsJunk</name>
         <message>
             <source>Add</source>
@@ -6397,6 +6888,10 @@ została przeczytana %4.</translation>
         <message>
             <source>mute unmute muted conversation ignore</source>
             <translation>wycisz wyłącz wyciszenie wyciszona konwersacja ignoruj</translation>
+        </message>
+        <message>
+            <source>encryption encrypt sign signed key pgp gpg openpgp fingerprint</source>
+            <translation>szyfrowanie szyfruj podpis podpisany klucz pgp gpg openpgp odcisk palca</translation>
         </message>
     </context>
     <context>

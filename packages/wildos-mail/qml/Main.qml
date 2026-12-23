@@ -279,6 +279,10 @@ UI.AppWindow {
         if (!view.key) {
             return;
         }
+        if (!view.answerable()) {
+            showNotice(view.error || qsTr("This message is still opening."));
+            return;
+        }
         const key = MailEngine.selected.length > 0 ? MailEngine.selected : view.key;
         if (mailArea.single) {
             readingOpen = true;
@@ -314,13 +318,17 @@ UI.AppWindow {
     }
     function openMessage(key) {
         // A draft opens to be written in, as in Outlook.
-        if (MailEngine.isDraft(key) && readingPane.view.key === key && !readingPane.view.loading && readingPane.view.error.length === 0) {
+        if (MailEngine.isDraft(key) && readingPane.view.key === key && !readingPane.view.loading && readingPane.view.editable()) {
             editDraft();
             return;
         }
         keep(messageWindow.createObject(null, { messageKey: key, main: window }));
     }
     function editDraft() {
+        if (!readingPane.view.editable()) {
+            showNotice(qsTr("This draft can't be edited until it opens."));
+            return;
+        }
         if (composing) {
             composePane.close();
         }
@@ -341,6 +349,12 @@ UI.AppWindow {
         settingsPage.section = "writing";
         window.showSettings = true;
         toast.show(qsTr("Write your signature here, then add it from the message."));
+    }
+
+    function makeKey() {
+        settingsPage.section = "accounts";
+        window.showSettings = true;
+        toast.show(qsTr("Open Encryption under your account to make or add a key."));
     }
 
     Component {
@@ -1676,6 +1690,7 @@ UI.AppWindow {
                                 }
                                 onSentMessage: toast.show(MailEngine.online ? qsTr("Sending") : qsTr("Saved in the Outbox. It goes when you're back online."))
                                 onNeedsSignature: window.makeSignature()
+                                onNeedsKey: window.makeKey()
                                 onSentWithUndo: function (name, seconds) {
                                     window.sendingFrom = null;
                                     sendingBar.show(name, seconds);
@@ -1777,7 +1792,7 @@ UI.AppWindow {
             return;
         }
         const subject = info.subject || qsTr("(No subject)");
-        const body = readingPane.view.key === key && readingPane.view.plainText ? readingPane.view.plainText : (info.preview || "");
+        const body = readingPane.view.key === key && readingPane.view.plainText && !readingPane.view.protection.encrypted ? readingPane.view.plainText : (info.preview || "");
         const notes = qsTr("From: %1").arg(info.from) + "\n" + qsTr("Subject: %1").arg(subject) + "\n\n" + body;
         if (app === "calendar") {
             window.section = "calendar";
@@ -1974,6 +1989,7 @@ UI.AppWindow {
                     : [{ text: qsTr("Always move to Other"), run: () => Focused.alwaysMove(k, true) }]),
                 { separator: true },
                 { text: qsTr("Find in this message"), shortcut: "F4", enabled: readingPane.hasMessage, run: () => readingPane.openFind() },
+                ...(readingPane.view.key === k && readingPane.view.offersKey ? [{ text: qsTr("Add the sender's key"), icon: "key", run: () => { keyAdder.active = true; keyAdder.item.keys.offer(readingPane.view.offeredKey()); } }] : []),
                 { text: qsTr("View message source"), icon: "code", run: () => sourceDialog.ask(k) },
                 { text: qsTr("Print"), icon: "printer", shortcut: "Ctrl+P", enabled: readingPane.hasMessage, run: () => readingPane.print() },
                 { separator: true },
@@ -1990,6 +2006,29 @@ UI.AppWindow {
             ? { text: qsTr("Unmute conversation"), run: () => Qt.callLater(MailEngine.unmuteConversation, key) }
             : { text: qsTr("Mute conversation"), enabled: MailEngine.canMute(key), run: () => Qt.callLater(MailEngine.muteConversation, key) };
     }
+
+    // Made the first time a key is added from a message.
+    Loader {
+        id: keyAdder
+        active: false
+        sourceComponent: Item {
+            readonly property alias keys: ring
+            KeyRing {
+                id: ring
+                onSaid: text => keyOffer.failed(text)
+                onKept: {
+                    toast.show(qsTr("Added. Mark it as checked in Settings once you've compared the fingerprint."));
+                    readingPane.view.reload();
+                }
+            }
+            KeyOffer {
+                id: keyOffer
+                keys: ring
+                parent: window.contentItem
+            }
+        }
+    }
+
     function snoozeEntries() {
         const at = choice => Formats.time(snoozeUntil(choice));
         return [
@@ -2326,7 +2365,8 @@ UI.AppWindow {
             anchors.horizontalCenter: parent.horizontalCenter
             width: toast.width
             height: toast.height
-            visible: toast.visible
+            // Not toast.visible, which is false for as long as this hides it.
+            visible: toast.opacity > 0
 
             // The shared toast draws no shadow of its own.
             UI.BoxShadow {

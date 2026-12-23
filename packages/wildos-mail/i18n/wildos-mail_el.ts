@@ -1547,6 +1547,81 @@
             <source>Original size</source>
             <translation>Αρχικό μέγεθος</translation>
         </message>
+        <message>
+            <source>Sign</source>
+            <translation>Υπογραφή</translation>
+        </message>
+        <message>
+            <source>Encrypt</source>
+            <translation>Κρυπτογράφηση</translation>
+        </message>
+        <message>
+            <source>Attach my public key</source>
+            <translation>Επισύναψη του δημόσιου κλειδιού μου</translation>
+        </message>
+        <message>
+            <source>Send without checking the key?</source>
+            <translation>Αποστολή χωρίς έλεγχο του κλειδιού;</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.</source>
+            <translation>Δεν έχετε ελέγξει το κλειδί για το %1. Αν δεν είναι πραγματικά δικό του, κάποιος άλλος θα μπορούσε να διαβάσει αυτό το μήνυμα.</translation>
+        </message>
+        <message>
+            <source>Send this unencrypted?</source>
+            <translation>Αποστολή χωρίς κρυπτογράφηση;</translation>
+        </message>
+        <message>
+            <source>You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.</source>
+            <translation>Απαντάτε σε κρυπτογραφημένο μήνυμα. Οποιοσδήποτε χειρίζεται αυτό το email κατά τη διαδρομή θα μπορούσε να το διαβάσει, μαζί με όποιες λέξεις παρατίθενται από το αρχικό.</translation>
+        </message>
+        <message>
+            <source>Send unencrypted</source>
+            <translation>Αποστολή χωρίς κρυπτογράφηση</translation>
+        </message>
+        <message>
+            <source>Encrypt and send</source>
+            <translation>Κρυπτογράφηση και αποστολή</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComposeProtection</name>
+        <message>
+            <source>You need a key of your own for this address first.</source>
+            <translation>Χρειάζεστε πρώτα δικό σας κλειδί για αυτήν τη διεύθυνση.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1, so this can't be encrypted for them.</source>
+            <translation>Δεν έχετε κλειδί για το %1, επομένως αυτό δεν μπορεί να κρυπτογραφηθεί για αυτόν τον παραλήπτη.</translation>
+        </message>
+        <message>
+            <source>This answers an encrypted message, but won't be encrypted itself.</source>
+            <translation>Αυτό απαντά σε κρυπτογραφημένο μήνυμα, αλλά το ίδιο δεν θα κρυπτογραφηθεί.</translation>
+        </message>
+        <message>
+            <source>This will be signed and encrypted.</source>
+            <translation>Αυτό θα υπογραφεί και θα κρυπτογραφηθεί.</translation>
+        </message>
+        <message>
+            <source>This will be encrypted, but not signed.</source>
+            <translation>Αυτό θα κρυπτογραφηθεί, αλλά δεν θα υπογραφεί.</translation>
+        </message>
+        <message>
+            <source>This will be signed, not encrypted.</source>
+            <translation>Αυτό θα υπογραφεί, δεν θα κρυπτογραφηθεί.</translation>
+        </message>
+        <message>
+            <source>The subject is encrypted too, but who it's to and when it's sent aren't.</source>
+            <translation>Το θέμα είναι επίσης κρυπτογραφημένο, αλλά οι παραλήπτες και ο χρόνος αποστολής δεν είναι.</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1.</source>
+            <translation>Δεν έχετε ελέγξει το κλειδί για το %1.</translation>
+        </message>
+        <message>
+            <source>Encryption settings</source>
+            <translation>Ρυθμίσεις κρυπτογράφησης</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -1592,6 +1667,50 @@
         <message>
             <source>Template</source>
             <translation>Πρότυπο</translation>
+        </message>
+        <message>
+            <source>Not sent. You haven't checked the key for %1, so send it from Mail's own window.</source>
+            <translation>Δεν στάλθηκε. Δεν έχετε ελέγξει το κλειδί για το %1, επομένως στείλτε το από το ίδιο το παράθυρο της Αλληλογραφίας.</translation>
+        </message>
+        <message>
+            <source>Not sent. You don't have a key for %1, so it can't be encrypted for them.</source>
+            <translation>Δεν στάλθηκε. Δεν έχετε κλειδί για το %1, επομένως δεν μπορεί να κρυπτογραφηθεί για αυτόν τον παραλήπτη.</translation>
+        </message>
+        <message>
+            <source>Not sent. You need a key of your own first: Settings, Accounts, Encryption.</source>
+            <translation>Δεν στάλθηκε. Χρειάζεστε πρώτα δικό σας κλειδί: Ρυθμίσεις, Λογαριασμοί, Κρυπτογράφηση.</translation>
+        </message>
+        <message>
+            <source>Not sent, as the passphrase for your key wasn't given.</source>
+            <translation>Δεν στάλθηκε, επειδή δεν δόθηκε η φράση πρόσβασης για το κλειδί σας.</translation>
+        </message>
+        <message>
+            <source>Not sent. That isn't the passphrase for your key.</source>
+            <translation>Δεν στάλθηκε. Αυτή δεν είναι η φράση πρόσβασης για το κλειδί σας.</translation>
+        </message>
+        <message>
+            <source>Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.</source>
+            <translation>Δεν στάλθηκε. Για την υπογραφή χρειάζεται η φράση πρόσβασης για το κλειδί σας, επομένως στείλτε το από το ίδιο το παράθυρο της Αλληλογραφίας.</translation>
+        </message>
+        <message>
+            <source>Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.</source>
+            <translation>Δεν στάλθηκε. Το GnuPG, που υπογράφει και κρυπτογραφεί την αλληλογραφία, δεν λειτουργεί σε αυτόν τον υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>Not sent. The message couldn't be signed or encrypted.</source>
+            <translation>Δεν στάλθηκε. Δεν ήταν δυνατή η υπογραφή ή η κρυπτογράφηση του μηνύματος.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for this address yet. Make one in Settings, Accounts, Encryption.</source>
+            <translation>Δεν έχετε ακόμη κλειδί για αυτήν τη διεύθυνση. Δημιουργήστε ένα στις Ρυθμίσεις, Λογαριασμοί, Κρυπτογράφηση.</translation>
+        </message>
+        <message>
+            <source>Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.</source>
+            <translation>Οι αλλαγές σε αυτό το πρόχειρο δεν αποθηκεύονται: πρόκειται να κρυπτογραφηθεί και δεν έχετε δικό σας κλειδί για αυτήν τη διεύθυνση. Το αντίγραφο που βρίσκεται ήδη στα Πρόχειρα δεν είναι κρυπτογραφημένο.</translation>
+        </message>
+        <message>
+            <source>This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address.</source>
+            <translation>Αυτό το πρόχειρο δεν αποθηκεύεται: πρόκειται να κρυπτογραφηθεί και δεν έχετε δικό σας κλειδί για αυτήν τη διεύθυνση.</translation>
         </message>
     </context>
     <context>
@@ -2550,6 +2669,88 @@
         <message>
             <source>Send</source>
             <translation>Αποστολή</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyOffer</name>
+        <message>
+            <source>The key wasn't added</source>
+            <translation>Το κλειδί δεν προστέθηκε</translation>
+        </message>
+        <message>
+            <source>Add your key?</source>
+            <translation>Προσθήκη του κλειδιού σας;</translation>
+        </message>
+        <message>
+            <source>Add these keys?</source>
+            <translation>Προσθήκη αυτών των κλειδιών;</translation>
+        </message>
+        <message>
+            <source>Add this key?</source>
+            <translation>Προσθήκη αυτού του κλειδιού;</translation>
+        </message>
+        <message>
+            <source>This file has a private key. Add it only if it's your own.</source>
+            <translation>Αυτό το αρχείο περιέχει ιδιωτικό κλειδί. Προσθέστε το μόνο αν είναι δικό σας.</translation>
+        </message>
+        <message>
+            <source>A key can claim any name. Before trusting it, compare the fingerprint with its owner in person or by phone, then mark the key as checked.</source>
+            <translation>Ένα κλειδί μπορεί να αναφέρει οποιοδήποτε όνομα. Πριν το εμπιστευτείτε, συγκρίνετε το αποτύπωμα με τον κάτοχό του αυτοπροσώπως ή τηλεφωνικά και έπειτα σημειώστε το κλειδί ως ελεγμένο.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Αποτύπωμα: %1</translation>
+        </message>
+        <message>
+            <source>And %1 more</source>
+            <translation>Και %1 ακόμη</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Κλείσιμο</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Άκυρο</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Προσθήκη</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyRing</name>
+        <message>
+            <source>Stopped, as no passphrase was given.</source>
+            <translation>Διακόπηκε, επειδή δεν δόθηκε φράση πρόσβασης.</translation>
+        </message>
+        <message>
+            <source>That isn't the passphrase for this key.</source>
+            <translation>Αυτή δεν είναι η φράση πρόσβασης για αυτό το κλειδί.</translation>
+        </message>
+        <message>
+            <source>GnuPG, which looks after keys, isn't working on this PC.</source>
+            <translation>Το GnuPG, που διαχειρίζεται τα κλειδιά, δεν λειτουργεί σε αυτόν τον υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>There's no OpenPGP key in that file.</source>
+            <translation>Δεν υπάρχει κλειδί OpenPGP σε αυτό το αρχείο.</translation>
+        </message>
+        <message>
+            <source>That key is damaged, so it wasn't added.</source>
+            <translation>Το κλειδί είναι κατεστραμμένο, επομένως δεν προστέθηκε.</translation>
+        </message>
+        <message>
+            <source>That is somebody's private key. Mail won't add one that came in a message.</source>
+            <translation>Αυτό είναι το ιδιωτικό κλειδί κάποιου. Η Αλληλογραφία δεν θα προσθέσει κλειδί τέτοιου είδους που ήρθε σε μήνυμα.</translation>
+        </message>
+        <message>
+            <source>That didn't work. Nothing was changed.</source>
+            <translation>Δεν λειτούργησε. Δεν άλλαξε τίποτα.</translation>
+        </message>
+        <message>
+            <source>Saved. Anyone can have this file: it only lets them write to you and check your signature.</source>
+            <translation>Αποθηκεύτηκε. Οποιοσδήποτε μπορεί να έχει αυτό το αρχείο: του επιτρέπει μόνο να σας γράφει και να ελέγχει την υπογραφή σας.</translation>
         </message>
     </context>
     <context>
@@ -3738,6 +3939,26 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>Mute conversation</source>
             <translation>Σίγαση συζήτησης</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Αυτό το μήνυμα ανοίγει ακόμη.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Αυτό το πρόχειρο δεν μπορεί να υποστεί επεξεργασία μέχρι να ανοίξει.</translation>
+        </message>
+        <message>
+            <source>Open Encryption under your account to make or add a key.</source>
+            <translation>Ανοίξτε την Κρυπτογράφηση στον λογαριασμό σας για να δημιουργήσετε ή να προσθέσετε ένα κλειδί.</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Προσθήκη του κλειδιού του αποστολέα</translation>
+        </message>
+        <message>
+            <source>Added. Mark it as checked in Settings once you've compared the fingerprint.</source>
+            <translation>Προστέθηκε. Σημειώστε το ως ελεγμένο στις Ρυθμίσεις μόλις συγκρίνετε το αποτύπωμα.</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4178,6 +4399,14 @@ was read on %4.</source>
             <source>Find in this message</source>
             <translation>Εύρεση σε αυτό το μήνυμα</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Αυτό το μήνυμα ανοίγει ακόμη.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Αυτό το πρόχειρο δεν μπορεί να υποστεί επεξεργασία μέχρι να ανοίξει.</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4298,6 +4527,10 @@ was read on %4.</source>
                 <numerusform>%n νέο μήνυμα</numerusform>
                 <numerusform>%n νέα μηνύματα</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Your reply wasn't sent</source>
+            <translation>Η απάντησή σας δεν στάλθηκε</translation>
         </message>
     </context>
     <context>
@@ -4848,6 +5081,161 @@ was read on %4.</source>
         <message>
             <source>More sizes</source>
             <translation>Περισσότερα μεγέθη</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProtectionNote</name>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Κρυπτογραφημένο</translation>
+        </message>
+        <message>
+            <source>Encrypted, but not signed, so it could be from anyone.</source>
+            <translation>Κρυπτογραφημένο, αλλά όχι υπογεγραμμένο, επομένως μπορεί να προέρχεται από οποιονδήποτε.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted, and is still opening.</source>
+            <translation>Αυτό το μήνυμα είναι κρυπτογραφημένο και ανοίγει ακόμη.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: you don't have a key for this message.</source>
+            <translation>Δεν είναι δυνατή η αποκρυπτογράφηση: δεν έχετε κλειδί για αυτό το μήνυμα.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted. It opens once you give the passphrase for your key.</source>
+            <translation>Αυτό το μήνυμα είναι κρυπτογραφημένο. Θα ανοίξει μόλις δώσετε τη φράση πρόσβασης για το κλειδί σας.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: that isn't the passphrase for your key.</source>
+            <translation>Δεν είναι δυνατή η αποκρυπτογράφηση: αυτή δεν είναι η φράση πρόσβασης για το κλειδί σας.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted safely: the message was changed or damaged on its way, so none of it is shown.</source>
+            <translation>Δεν είναι δυνατή η ασφαλής αποκρυπτογράφηση: το μήνυμα άλλαξε ή καταστράφηκε κατά τη διαδρομή, επομένως δεν εμφανίζεται κανένα μέρος του.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted with S/MIME, which Mail can't open. It opens in the app that has your certificate.</source>
+            <translation>Αυτό το μήνυμα είναι κρυπτογραφημένο με S/MIME, το οποίο η Αλληλογραφία δεν μπορεί να ανοίξει. Ανοίγει στην εφαρμογή που έχει το πιστοποιητικό σας.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: GnuPG, which opens encrypted mail, isn't working on this PC.</source>
+            <translation>Δεν είναι δυνατή η αποκρυπτογράφηση: το GnuPG, που ανοίγει την κρυπτογραφημένη αλληλογραφία, δεν λειτουργεί σε αυτόν τον υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: the encrypted part is damaged.</source>
+            <translation>Δεν είναι δυνατή η αποκρυπτογράφηση: το κρυπτογραφημένο τμήμα είναι κατεστραμμένο.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 (verified)</source>
+            <translation>Υπογράφηκε από %1 (επαληθευμένο)</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but this key isn't trusted yet. Compare its fingerprint with the sender's first.</source>
+            <translation>Υπογράφηκε από %1, αλλά αυτό το κλειδί δεν είναι ακόμη αξιόπιστο. Συγκρίνετε πρώτα το αποτύπωμά του με του αποστολέα.</translation>
+        </message>
+        <message>
+            <source>Signed by %1, not by %2, who the message says it's from.</source>
+            <translation>Υπογράφηκε από %1, όχι από %2, που σύμφωνα με το μήνυμα είναι ο αποστολέας.</translation>
+        </message>
+        <message>
+            <source>someone else</source>
+            <translation>κάποιος άλλος</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but it wasn't sent as shown here.</source>
+            <translation>Υπογράφηκε από %1, αλλά δεν στάλθηκε όπως εμφανίζεται εδώ.</translation>
+        </message>
+        <message>
+            <source>Signed, but you don't have the sender's key, so Mail can't tell who signed it.</source>
+            <translation>Υπογεγραμμένο, αλλά δεν έχετε το κλειδί του αποστολέα, επομένως η Αλληλογραφία δεν μπορεί να ξέρει ποιος το υπέγραψε.</translation>
+        </message>
+        <message>
+            <source>The signature is broken: the message was changed after it was signed, or damaged on its way.</source>
+            <translation>Η υπογραφή δεν είναι έγκυρη: το μήνυμα άλλαξε αφού υπογράφηκε ή καταστράφηκε κατά τη διαδρομή.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key or signature that has expired.</source>
+            <translation>Υπογράφηκε από %1 με κλειδί ή υπογραφή που έχει λήξει.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key its owner has withdrawn. Don't rely on it.</source>
+            <translation>Υπογράφηκε από %1 με κλειδί που ο κάτοχός του έχει ανακαλέσει. Μην βασίζεστε σε αυτό.</translation>
+        </message>
+        <message>
+            <source>The signature can't be read, so Mail can't tell who signed it.</source>
+            <translation>Η υπογραφή δεν μπορεί να διαβαστεί, επομένως η Αλληλογραφία δεν μπορεί να ξέρει ποιος το υπέγραψε.</translation>
+        </message>
+        <message>
+            <source>These parts of the message weren't signed or encrypted. Anyone could have added them.</source>
+            <translation>Αυτά τα τμήματα του μηνύματος δεν ήταν υπογεγραμμένα ούτε κρυπτογραφημένα. Θα μπορούσε να τα έχει προσθέσει οποιοσδήποτε.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't encrypted, so they aren't shown.</source>
+            <translation>Τμήματα αυτού του μηνύματος δεν ήταν κρυπτογραφημένα, επομένως δεν εμφανίζονται.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't signed, so they aren't shown.</source>
+            <translation>Τμήματα αυτού του μηνύματος δεν ήταν υπογεγραμμένα, επομένως δεν εμφανίζονται.</translation>
+        </message>
+        <message>
+            <source>The signed message is from %1.</source>
+            <translation>Το υπογεγραμμένο μήνυμα είναι από: %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent to %1.</source>
+            <translation>Το υπογεγραμμένο μήνυμα στάλθηκε προς: %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent on %1.</source>
+            <translation>Το υπογεγραμμένο μήνυμα στάλθηκε: %1.</translation>
+        </message>
+        <message>
+            <source>Open it</source>
+            <translation>Άνοιγμα</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Προσθήκη του κλειδιού του αποστολέα</translation>
+        </message>
+        <message>
+            <source>Key</source>
+            <translation>Κλειδί</translation>
+        </message>
+        <message>
+            <source>Show the sender's key</source>
+            <translation>Εμφάνιση του κλειδιού του αποστολέα</translation>
+        </message>
+        <message>
+            <source>Hide them</source>
+            <translation>Απόκρυψη</translation>
+        </message>
+        <message>
+            <source>Show them</source>
+            <translation>Εμφάνιση</translation>
+        </message>
+        <message>
+            <source>This is the key you trust for %1.</source>
+            <translation>Αυτό είναι το κλειδί που εμπιστεύεστε για το %1.</translation>
+        </message>
+        <message>
+            <source>Compare this fingerprint with %1 in person or by phone, not by email. If every group is the same, the key is theirs.</source>
+            <translation>Συγκρίνετε αυτό το αποτύπωμα με τον χρήστη %1 αυτοπροσώπως ή τηλεφωνικά, όχι με email. Αν όλες οι ομάδες είναι ίδιες, το κλειδί είναι δικό του.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Αποτύπωμα: %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Κλείσιμο</translation>
+        </message>
+        <message>
+            <source>It's the same</source>
+            <translation>Είναι το ίδιο</translation>
         </message>
     </context>
     <context>
@@ -5922,6 +6310,109 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SettingsEncryption</name>
+        <message>
+            <source>Encryption</source>
+            <translation>Κρυπτογράφηση</translation>
+        </message>
+        <message>
+            <source>Sign mail so people know it's from you, and encrypt it so only they can read it</source>
+            <translation>Υπογράψτε την αλληλογραφία ώστε να ξέρουν ότι προέρχεται από εσάς και κρυπτογραφήστε την ώστε να μπορούν να τη διαβάσουν μόνο οι παραλήπτες</translation>
+        </message>
+        <message>
+            <source>Added.</source>
+            <translation>Προστέθηκε.</translation>
+        </message>
+        <message>
+            <source>Add a key</source>
+            <translation>Προσθήκη κλειδιού</translation>
+        </message>
+        <message>
+            <source>OpenPGP keys (*.asc *.gpg *.pgp *.key)</source>
+            <translation>Κλειδιά OpenPGP (*.asc *.gpg *.pgp *.key)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Όλα τα αρχεία (*)</translation>
+        </message>
+        <message>
+            <source>Save your public key</source>
+            <translation>Αποθήκευση του δημόσιου κλειδιού σας</translation>
+        </message>
+        <message>
+            <source>Withdrawn</source>
+            <translation>Ανακλήθηκε</translation>
+        </message>
+        <message>
+            <source>Expired</source>
+            <translation>Έχει λήξει</translation>
+        </message>
+        <message>
+            <source>Can't be used</source>
+            <translation>Δεν μπορεί να χρησιμοποιηθεί</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Αποτύπωμα: %1</translation>
+        </message>
+        <message>
+            <source>Your keys</source>
+            <translation>Τα κλειδιά σας</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1 yet. Make one, or add the one you use elsewhere.</source>
+            <translation>Δεν έχετε ακόμη κλειδί για το %1. Δημιουργήστε ένα ή προσθέστε αυτό που χρησιμοποιείτε αλλού.</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Σε χρήση</translation>
+        </message>
+        <message>
+            <source>Save public key</source>
+            <translation>Αποθήκευση δημόσιου κλειδιού</translation>
+        </message>
+        <message>
+            <source>Make a new key</source>
+            <translation>Δημιουργία νέου κλειδιού</translation>
+        </message>
+        <message>
+            <source>Add a key from a file</source>
+            <translation>Προσθήκη κλειδιού από αρχείο</translation>
+        </message>
+        <message>
+            <source>Sign new messages</source>
+            <translation>Υπογραφή νέων μηνυμάτων</translation>
+        </message>
+        <message>
+            <source>Encrypt new messages</source>
+            <translation>Κρυπτογράφηση νέων μηνυμάτων</translation>
+        </message>
+        <message>
+            <source>Other people's keys</source>
+            <translation>Κλειδιά άλλων ατόμων</translation>
+        </message>
+        <message>
+            <source>Tick Checked once you've compared the fingerprint with its owner in person or by phone.</source>
+            <translation>Επιλέξτε «Ελεγμένο» μόλις συγκρίνετε το αποτύπωμα με τον κάτοχό του αυτοπροσώπως ή τηλεφωνικά.</translation>
+        </message>
+        <message>
+            <source>Find a key</source>
+            <translation>Εύρεση κλειδιού</translation>
+        </message>
+        <message>
+            <source>Checked</source>
+            <translation>Ελεγμένο</translation>
+        </message>
+        <message>
+            <source>Checked for %1</source>
+            <translation>Ελεγμένο για %1</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsJunk</name>
         <message>
             <source>Add</source>
@@ -6389,6 +6880,10 @@ was read on %4.</source>
         <message>
             <source>mute unmute muted conversation ignore</source>
             <translation>σίγαση κατάργηση σε συζήτηση παράβλεψη</translation>
+        </message>
+        <message>
+            <source>encryption encrypt sign signed key pgp gpg openpgp fingerprint</source>
+            <translation>κρυπτογράφηση κρυπτογραφώ υπογραφή υπογεγραμμένο κλειδί pgp gpg openpgp αποτύπωμα</translation>
         </message>
     </context>
     <context>

@@ -1,6 +1,7 @@
 #include "notifier.h"
 
 #include <algorithm>
+#include <memory>
 
 #include <QDBusConnection>
 #include <QDBusMessage>
@@ -206,22 +207,52 @@ void Notifier::onClosed(uint id, uint reason)
     }
 }
 
+// With the words of the reply, which Drafts can't always keep: a draft that
+// can't be encrypted isn't written anywhere.
+void Notifier::notSent(const QString &key, const QString &why, const QString &text)
+{
+    QDBusMessage call = QDBusMessage::createMethodCall(service, path, service, QStringLiteral("Notify"));
+    const QStringList actions = {QStringLiteral("default"), tr("Open")};
+    const QVariantMap hints = {
+        {QStringLiteral("desktop-entry"), QStringLiteral("org.wildos.mail")},
+        {QStringLiteral("category"), QStringLiteral("email.error")},
+    };
+    const QString body = (why + QStringLiteral("\n") + text).trimmed().toHtmlEscaped();
+    call << QStringLiteral("Mail") << uint(0) << QStringLiteral("org.wildos.mail") << tr("Your reply wasn't sent") << body << actions << hints << int(-1);
+    remember(call, key);
+}
+
 // A reply typed in the notification goes out as an ordinary reply, with the
 // original quoted under it, and the message counts as read.
 void Notifier::quickReply(const QString &key, const QString &text)
 {
     auto *view = new MessageView(this);
+    view->setUnattended();
     connect(view, &MessageView::loaded, this, [this, view, key, text]() {
         if (view->loading()) {
             return;
         }
         if (view->error().isEmpty()) {
-            Composer composer;
-            composer.start(view->replyData(QStringLiteral("reply")));
-            composer.setProperty("bodyText", text);
-            composer.setProperty("bodyHtml", text.toHtmlEscaped().replace(QLatin1Char('\n'), QStringLiteral("<br>")));
-            composer.send();
-            MailEngine::instance()->setRead(key, true);
+            auto *composer = new Composer(this);
+            composer->start(view->replyData(QStringLiteral("reply")));
+            composer->setProperty("bodyText", text);
+            composer->setProperty("bodyHtml", text.toHtmlEscaped().replace(QLatin1Char('\n'), QStringLiteral("<br>")));
+            // It can fail to go (nobody's key for an account that encrypts,
+            // say), and there may be no window to say so in.
+            auto why = std::make_shared<QString>();
+            connect(composer, &Composer::problem, composer, [why](const QString &problem) {
+                *why = problem;
+            });
+            composer->sendProtected({}, [this, composer, key, text, why](bool sent) {
+                if (sent) {
+                    MailEngine::instance()->setRead(key, true);
+                } else {
+                    notSent(key, *why, text);
+                    composer->touch();
+                    composer->flushDraft();
+                }
+                QTimer::singleShot(30000, composer, &QObject::deleteLater);
+            });
         }
         view->deleteLater();
     });

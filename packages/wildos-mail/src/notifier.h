@@ -38,6 +38,8 @@ private Q_SLOTS:
 private:
     // Sends the notification and keeps which message it is for.
     void remember(const QDBusMessage &call, const QString &key);
+    // Says a reply typed in a notification didn't go, and why.
+    void notSent(const QString &key, const QString &why, const QString &text);
     void quickReply(const QString &key, const QString &text);
     QString keyFor(uint id) const;
     static QHash<uint, QString> readKeys();

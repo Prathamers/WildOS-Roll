@@ -1547,6 +1547,81 @@
             <source>Original size</source>
             <translation>Sākotnējais lielums</translation>
         </message>
+        <message>
+            <source>Sign</source>
+            <translation>Parakstīt</translation>
+        </message>
+        <message>
+            <source>Encrypt</source>
+            <translation>Šifrēt</translation>
+        </message>
+        <message>
+            <source>Attach my public key</source>
+            <translation>Pievienot manu publisko atslēgu</translation>
+        </message>
+        <message>
+            <source>Send without checking the key?</source>
+            <translation>Vai sūtīt, nepārbaudot atslēgu?</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.</source>
+            <translation>Jūs neesat pārbaudījis %1 atslēgu. Ja tā patiesībā nepieder šai personai, šo ziņojumu var izlasīt kāds cits.</translation>
+        </message>
+        <message>
+            <source>Send this unencrypted?</source>
+            <translation>Vai sūtīt nešifrētu?</translation>
+        </message>
+        <message>
+            <source>You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.</source>
+            <translation>Jūs atbildat uz šifrētu ziņojumu. Ikviens, kas ceļā apstrādā šo e-pastu, to varēs izlasīt, arī no oriģināla citētos vārdus.</translation>
+        </message>
+        <message>
+            <source>Send unencrypted</source>
+            <translation>Sūtīt nešifrētu</translation>
+        </message>
+        <message>
+            <source>Encrypt and send</source>
+            <translation>Šifrēt un sūtīt</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComposeProtection</name>
+        <message>
+            <source>You need a key of your own for this address first.</source>
+            <translation>Vispirms jums vajag savu atslēgu šai adresei.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1, so this can't be encrypted for them.</source>
+            <translation>Jums nav %1 atslēgas, tāpēc to nevar šifrēt šim saņēmējam.</translation>
+        </message>
+        <message>
+            <source>This answers an encrypted message, but won't be encrypted itself.</source>
+            <translation>Šī ir atbilde uz šifrētu ziņojumu, bet pati netiks šifrēta.</translation>
+        </message>
+        <message>
+            <source>This will be signed and encrypted.</source>
+            <translation>Tas tiks parakstīts un šifrēts.</translation>
+        </message>
+        <message>
+            <source>This will be encrypted, but not signed.</source>
+            <translation>Tas tiks šifrēts, bet netiks parakstīts.</translation>
+        </message>
+        <message>
+            <source>This will be signed, not encrypted.</source>
+            <translation>Tas tiks parakstīts, bet netiks šifrēts.</translation>
+        </message>
+        <message>
+            <source>The subject is encrypted too, but who it's to and when it's sent aren't.</source>
+            <translation>Arī tēma ir šifrēta, bet saņēmēji un nosūtīšanas laiks nav.</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1.</source>
+            <translation>Jūs neesat pārbaudījis %1 atslēgu.</translation>
+        </message>
+        <message>
+            <source>Encryption settings</source>
+            <translation>Šifrēšanas iestatījumi</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -1592,6 +1667,50 @@
         <message>
             <source>Template</source>
             <translation>Veidne</translation>
+        </message>
+        <message>
+            <source>Not sent. You haven't checked the key for %1, so send it from Mail's own window.</source>
+            <translation>Nav nosūtīts. Jūs neesat pārbaudījis %1 atslēgu, tāpēc sūtiet to no paša Pasta loga.</translation>
+        </message>
+        <message>
+            <source>Not sent. You don't have a key for %1, so it can't be encrypted for them.</source>
+            <translation>Nav nosūtīts. Jums nav %1 atslēgas, tāpēc to nevar šifrēt šim saņēmējam.</translation>
+        </message>
+        <message>
+            <source>Not sent. You need a key of your own first: Settings, Accounts, Encryption.</source>
+            <translation>Nav nosūtīts. Vispirms jums vajag savu atslēgu: Iestatījumi, Konti, Šifrēšana.</translation>
+        </message>
+        <message>
+            <source>Not sent, as the passphrase for your key wasn't given.</source>
+            <translation>Nav nosūtīts, jo netika ievadīta jūsu atslēgas paroles frāze.</translation>
+        </message>
+        <message>
+            <source>Not sent. That isn't the passphrase for your key.</source>
+            <translation>Nav nosūtīts. Tā nav jūsu atslēgas paroles frāze.</translation>
+        </message>
+        <message>
+            <source>Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.</source>
+            <translation>Nav nosūtīts. Parakstīšanai vajadzīga jūsu atslēgas paroles frāze, tāpēc sūtiet to no paša Pasta loga.</translation>
+        </message>
+        <message>
+            <source>Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.</source>
+            <translation>Nav nosūtīts. GnuPG, kas paraksta un šifrē pastu, šajā datorā nedarbojas.</translation>
+        </message>
+        <message>
+            <source>Not sent. The message couldn't be signed or encrypted.</source>
+            <translation>Nav nosūtīts. Ziņojumu neizdevās parakstīt vai šifrēt.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for this address yet. Make one in Settings, Accounts, Encryption.</source>
+            <translation>Jums vēl nav atslēgas šai adresei. Izveidojiet to: Iestatījumi, Konti, Šifrēšana.</translation>
+        </message>
+        <message>
+            <source>Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.</source>
+            <translation>Šī melnraksta izmaiņas netiek saglabātas: tas ir jāšifrē, bet jums nav savas atslēgas šai adresei. Kopija, kas jau ir mapē Melnraksti, nav šifrēta.</translation>
+        </message>
+        <message>
+            <source>This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address.</source>
+            <translation>Šis melnraksts netiek saglabāts: tas ir jāšifrē, bet jums nav savas atslēgas šai adresei.</translation>
         </message>
     </context>
     <context>
@@ -2554,6 +2673,88 @@
         <message>
             <source>Send</source>
             <translation>Sūtīt</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyOffer</name>
+        <message>
+            <source>The key wasn't added</source>
+            <translation>Atslēga netika pievienota</translation>
+        </message>
+        <message>
+            <source>Add your key?</source>
+            <translation>Vai pievienot jūsu atslēgu?</translation>
+        </message>
+        <message>
+            <source>Add these keys?</source>
+            <translation>Vai pievienot šīs atslēgas?</translation>
+        </message>
+        <message>
+            <source>Add this key?</source>
+            <translation>Vai pievienot šo atslēgu?</translation>
+        </message>
+        <message>
+            <source>This file has a private key. Add it only if it's your own.</source>
+            <translation>Šajā failā ir privātā atslēga. Pievienojiet to tikai tad, ja tā ir jūsu.</translation>
+        </message>
+        <message>
+            <source>A key can claim any name. Before trusting it, compare the fingerprint with its owner in person or by phone, then mark the key as checked.</source>
+            <translation>Atslēgā var būt norādīts jebkāds vārds. Pirms tai uzticaties, salīdziniet pirkstu nospiedumu ar īpašnieku klātienē vai pa tālruni un tad atzīmējiet atslēgu kā pārbaudītu.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Pirkstu nospiedums: %1</translation>
+        </message>
+        <message>
+            <source>And %1 more</source>
+            <translation>Un vēl %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Aizvērt</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atcelt</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Pievienot</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyRing</name>
+        <message>
+            <source>Stopped, as no passphrase was given.</source>
+            <translation>Apturēts, jo netika ievadīta paroles frāze.</translation>
+        </message>
+        <message>
+            <source>That isn't the passphrase for this key.</source>
+            <translation>Tā nav šīs atslēgas paroles frāze.</translation>
+        </message>
+        <message>
+            <source>GnuPG, which looks after keys, isn't working on this PC.</source>
+            <translation>GnuPG, kas pārvalda atslēgas, šajā datorā nedarbojas.</translation>
+        </message>
+        <message>
+            <source>There's no OpenPGP key in that file.</source>
+            <translation>Šajā failā nav OpenPGP atslēgas.</translation>
+        </message>
+        <message>
+            <source>That key is damaged, so it wasn't added.</source>
+            <translation>Šī atslēga ir bojāta, tāpēc tā netika pievienota.</translation>
+        </message>
+        <message>
+            <source>That is somebody's private key. Mail won't add one that came in a message.</source>
+            <translation>Tā ir kāda privātā atslēga. Pasts nepievieno privāto atslēgu, kas atsūtīta ziņojumā.</translation>
+        </message>
+        <message>
+            <source>That didn't work. Nothing was changed.</source>
+            <translation>Tas nedarbojās. Nekas netika mainīts.</translation>
+        </message>
+        <message>
+            <source>Saved. Anyone can have this file: it only lets them write to you and check your signature.</source>
+            <translation>Saglabāts. Šis fails drīkst būt jebkuram: tas tikai ļauj jums rakstīt un pārbaudīt jūsu parakstu.</translation>
         </message>
     </context>
     <context>
@@ -3742,6 +3943,26 @@ Pārvietot kontu uz augšu vai uz leju: Alt+Up, Alt+Down</translation>
             <source>Mute conversation</source>
             <translation>Izslēgt sarunas skaņu</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Šis ziņojums vēl tiek atvērts.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Šo melnrakstu nevar rediģēt, kamēr tas nav atvērts.</translation>
+        </message>
+        <message>
+            <source>Open Encryption under your account to make or add a key.</source>
+            <translation>Atveriet sadaļu Šifrēšana zem sava konta, lai izveidotu vai pievienotu atslēgu.</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Pievienot sūtītāja atslēgu</translation>
+        </message>
+        <message>
+            <source>Added. Mark it as checked in Settings once you've compared the fingerprint.</source>
+            <translation>Pievienota. Kad esat salīdzinājis pirkstu nospiedumu, atzīmējiet to iestatījumos kā pārbaudītu.</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4183,6 +4404,14 @@ tika izlasīts %4.</translation>
             <source>Find in this message</source>
             <translation>Atrast šajā ziņojumā</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Šis ziņojums vēl tiek atvērts.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Šo melnrakstu nevar rediģēt, kamēr tas nav atvērts.</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4304,6 +4533,10 @@ tika izlasīts %4.</translation>
                 <numerusform>%n jauns ziņojums</numerusform>
                 <numerusform>%n jauni ziņojumi</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Your reply wasn't sent</source>
+            <translation>Jūsu atbilde netika nosūtīta</translation>
         </message>
     </context>
     <context>
@@ -4856,6 +5089,161 @@ tika izlasīts %4.</translation>
         <message>
             <source>More sizes</source>
             <translation>Citi izmēri</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProtectionNote</name>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Šifrēts</translation>
+        </message>
+        <message>
+            <source>Encrypted, but not signed, so it could be from anyone.</source>
+            <translation>Šifrēts, bet nav parakstīts, tāpēc to varēja sūtīt jebkurš.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted, and is still opening.</source>
+            <translation>Šis ziņojums ir šifrēts un vēl tiek atvērts.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: you don't have a key for this message.</source>
+            <translation>Nevar atšifrēt: jums nav atslēgas šim ziņojumam.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted. It opens once you give the passphrase for your key.</source>
+            <translation>Šis ziņojums ir šifrēts. Tas atvērsies, kad ievadīsiet savas atslēgas paroles frāzi.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: that isn't the passphrase for your key.</source>
+            <translation>Nevar atšifrēt: tā nav jūsu atslēgas paroles frāze.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted safely: the message was changed or damaged on its way, so none of it is shown.</source>
+            <translation>Nevar droši atšifrēt: ziņojums ceļā ir mainīts vai bojāts, tāpēc no tā nekas netiek rādīts.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted with S/MIME, which Mail can't open. It opens in the app that has your certificate.</source>
+            <translation>Šis ziņojums ir šifrēts ar S/MIME, ko Pasts nevar atvērt. Tas atveras lietotnē, kurā ir jūsu sertifikāts.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: GnuPG, which opens encrypted mail, isn't working on this PC.</source>
+            <translation>Nevar atšifrēt: GnuPG, kas atver šifrētu pastu, šajā datorā nedarbojas.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: the encrypted part is damaged.</source>
+            <translation>Nevar atšifrēt: šifrētā daļa ir bojāta.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 (verified)</source>
+            <translation>Parakstījis %1 (verificēts)</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but this key isn't trusted yet. Compare its fingerprint with the sender's first.</source>
+            <translation>Parakstījis %1, bet šī atslēga vēl nav uzticama. Vispirms salīdziniet tās pirkstu nospiedumu ar sūtītāju.</translation>
+        </message>
+        <message>
+            <source>Signed by %1, not by %2, who the message says it's from.</source>
+            <translation>Parakstījis %1, nevis %2, no kā ziņojums it kā ir sūtīts.</translation>
+        </message>
+        <message>
+            <source>someone else</source>
+            <translation>kāds cits</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but it wasn't sent as shown here.</source>
+            <translation>Parakstījis %1, bet tas netika nosūtīts tāds, kāds redzams šeit.</translation>
+        </message>
+        <message>
+            <source>Signed, but you don't have the sender's key, so Mail can't tell who signed it.</source>
+            <translation>Parakstīts, bet jums nav sūtītāja atslēgas, tāpēc Pasts nevar noteikt, kas to parakstījis.</translation>
+        </message>
+        <message>
+            <source>The signature is broken: the message was changed after it was signed, or damaged on its way.</source>
+            <translation>Paraksts nav derīgs: ziņojums pēc parakstīšanas ir mainīts vai ceļā bojāts.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key or signature that has expired.</source>
+            <translation>Parakstījis %1 ar atslēgu vai parakstu, kura derīgums ir beidzies.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key its owner has withdrawn. Don't rely on it.</source>
+            <translation>Parakstījis %1 ar atslēgu, ko tās īpašnieks ir atsaucis. Nepaļaujieties uz to.</translation>
+        </message>
+        <message>
+            <source>The signature can't be read, so Mail can't tell who signed it.</source>
+            <translation>Parakstu nevar nolasīt, tāpēc Pasts nevar noteikt, kas to parakstījis.</translation>
+        </message>
+        <message>
+            <source>These parts of the message weren't signed or encrypted. Anyone could have added them.</source>
+            <translation>Šīs ziņojuma daļas nebija ne parakstītas, ne šifrētas. Tās varēja pievienot jebkurš.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't encrypted, so they aren't shown.</source>
+            <translation>Dažas šī ziņojuma daļas nebija šifrētas, tāpēc tās netiek rādītas.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't signed, so they aren't shown.</source>
+            <translation>Dažas šī ziņojuma daļas nebija parakstītas, tāpēc tās netiek rādītas.</translation>
+        </message>
+        <message>
+            <source>The signed message is from %1.</source>
+            <translation>Parakstītais ziņojums ir no %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent to %1.</source>
+            <translation>Parakstītais ziņojums tika nosūtīts uz %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent on %1.</source>
+            <translation>Parakstītā ziņojuma nosūtīšanas datums: %1.</translation>
+        </message>
+        <message>
+            <source>Open it</source>
+            <translation>Atvērt to</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Pievienot sūtītāja atslēgu</translation>
+        </message>
+        <message>
+            <source>Key</source>
+            <translation>Atslēga</translation>
+        </message>
+        <message>
+            <source>Show the sender's key</source>
+            <translation>Rādīt sūtītāja atslēgu</translation>
+        </message>
+        <message>
+            <source>Hide them</source>
+            <translation>Paslēpt tās</translation>
+        </message>
+        <message>
+            <source>Show them</source>
+            <translation>Rādīt tās</translation>
+        </message>
+        <message>
+            <source>This is the key you trust for %1.</source>
+            <translation>Šī ir atslēga, kurai jūs uzticaties adresei %1.</translation>
+        </message>
+        <message>
+            <source>Compare this fingerprint with %1 in person or by phone, not by email. If every group is the same, the key is theirs.</source>
+            <translation>Salīdziniet šo pirkstu nospiedumu ar %1 klātienē vai pa tālruni, nevis pa e-pastu. Ja visas grupas sakrīt, atslēga tiešām pieder šai personai.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Pirkstu nospiedums: %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Aizvērt</translation>
+        </message>
+        <message>
+            <source>It's the same</source>
+            <translation>Tas sakrīt</translation>
         </message>
     </context>
     <context>
@@ -5930,6 +6318,109 @@ tika izlasīts %4.</translation>
         </message>
     </context>
     <context>
+        <name>SettingsEncryption</name>
+        <message>
+            <source>Encryption</source>
+            <translation>Šifrēšana</translation>
+        </message>
+        <message>
+            <source>Sign mail so people know it's from you, and encrypt it so only they can read it</source>
+            <translation>Parakstiet pastu, lai cilvēki zinātu, ka tas ir no jums, un šifrējiet to, lai tikai viņi varētu to izlasīt</translation>
+        </message>
+        <message>
+            <source>Added.</source>
+            <translation>Pievienota.</translation>
+        </message>
+        <message>
+            <source>Add a key</source>
+            <translation>Pievienot atslēgu</translation>
+        </message>
+        <message>
+            <source>OpenPGP keys (*.asc *.gpg *.pgp *.key)</source>
+            <translation>OpenPGP atslēgas (*.asc *.gpg *.pgp *.key)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Visi faili (*)</translation>
+        </message>
+        <message>
+            <source>Save your public key</source>
+            <translation>Saglabājiet savu publisko atslēgu</translation>
+        </message>
+        <message>
+            <source>Withdrawn</source>
+            <translation>Atsaukta</translation>
+        </message>
+        <message>
+            <source>Expired</source>
+            <translation>Beidzies derīgums</translation>
+        </message>
+        <message>
+            <source>Can't be used</source>
+            <translation>Nevar izmantot</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Pirkstu nospiedums: %1</translation>
+        </message>
+        <message>
+            <source>Your keys</source>
+            <translation>Jūsu atslēgas</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1 yet. Make one, or add the one you use elsewhere.</source>
+            <translation>Jums vēl nav %1 atslēgas. Izveidojiet to vai pievienojiet to, ko izmantojat citur.</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Tiek izmantota</translation>
+        </message>
+        <message>
+            <source>Save public key</source>
+            <translation>Saglabāt publisko atslēgu</translation>
+        </message>
+        <message>
+            <source>Make a new key</source>
+            <translation>Izveidot jaunu atslēgu</translation>
+        </message>
+        <message>
+            <source>Add a key from a file</source>
+            <translation>Pievienot atslēgu no faila</translation>
+        </message>
+        <message>
+            <source>Sign new messages</source>
+            <translation>Parakstīt jaunus ziņojumus</translation>
+        </message>
+        <message>
+            <source>Encrypt new messages</source>
+            <translation>Šifrēt jaunus ziņojumus</translation>
+        </message>
+        <message>
+            <source>Other people's keys</source>
+            <translation>Citu cilvēku atslēgas</translation>
+        </message>
+        <message>
+            <source>Tick Checked once you've compared the fingerprint with its owner in person or by phone.</source>
+            <translation>Atzīmējiet Pārbaudīta, kad klātienē vai pa tālruni esat salīdzinājis pirkstu nospiedumu ar īpašnieku.</translation>
+        </message>
+        <message>
+            <source>Find a key</source>
+            <translation>Atrast atslēgu</translation>
+        </message>
+        <message>
+            <source>Checked</source>
+            <translation>Pārbaudīta</translation>
+        </message>
+        <message>
+            <source>Checked for %1</source>
+            <translation>Pārbaudīta adresei %1</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsJunk</name>
         <message>
             <source>Add</source>
@@ -6397,6 +6888,10 @@ tika izlasīts %4.</translation>
         <message>
             <source>mute unmute muted conversation ignore</source>
             <translation>izslēgt ieslēgt skaņu apklusināt saruna ignorēt</translation>
+        </message>
+        <message>
+            <source>encryption encrypt sign signed key pgp gpg openpgp fingerprint</source>
+            <translation>šifrēšana šifrēt šifrēts paraksts parakstīt parakstīts atslēga pgp gpg openpgp pirkstu nospiedums</translation>
         </message>
     </context>
     <context>

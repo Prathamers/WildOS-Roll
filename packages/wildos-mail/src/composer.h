@@ -10,8 +10,11 @@
 #include <QVariantList>
 #include <QtQml/qqmlregistration.h>
 
+#include <functional>
 #include <memory>
 #include <optional>
+
+#include <camel/camel.h>
 
 class QQmlEngine;
 class QJSEngine;
@@ -80,6 +83,21 @@ class Composer : public QObject
     Q_PROPERTY(QString calendarReply MEMBER m_calendarReply NOTIFY changed)
     // An automatic reply: marked so (RFC 3834) other programs don't answer it.
     Q_PROPERTY(bool autoReply MEMBER m_autoReply NOTIFY changed)
+    // Signed and encrypted mail (crypt.h). Either one makes sending a matter
+    // of protect() first.
+    Q_PROPERTY(bool sign READ sign WRITE setSign NOTIFY protectionChanged)
+    Q_PROPERTY(bool encrypt READ encrypt WRITE setEncrypt NOTIFY protectionChanged)
+    // It carries words that came encrypted, so its drafts are encrypted
+    // whatever is chosen, and sending it in the open is worth a question.
+    Q_PROPERTY(bool quotesEncrypted READ quotesEncrypted NOTIFY protectionChanged)
+    // Between protect() and its answer.
+    Q_PROPERTY(bool protecting READ protecting NOTIFY sendingChanged)
+    // Who there is no key for, and whose key hasn't been checked, from the
+    // last checkKeys().
+    Q_PROPERTY(QStringList missingKeys READ missingKeys NOTIFY keysChanged)
+    Q_PROPERTY(QStringList uncheckedKeys READ uncheckedKeys NOTIFY keysChanged)
+    // The person has no key of their own for this address.
+    Q_PROPERTY(bool needsKey READ needsKey NOTIFY keysChanged)
     Q_PROPERTY(QVariantList attachments READ attachments NOTIFY attachmentsChanged)
     Q_PROPERTY(QString savedAt READ savedAt NOTIFY savedAtChanged)
     Q_PROPERTY(bool sending READ sending NOTIFY sendingChanged)
@@ -97,6 +115,71 @@ public:
     {
         return m_sending;
     }
+
+    bool sign() const
+    {
+        return m_sign;
+    }
+    void setSign(bool on);
+    bool encrypt() const
+    {
+        return m_encrypt;
+    }
+    void setEncrypt(bool on);
+    // Another account or address to send as. An account whose new messages
+    // are signed or encrypted turns that on, and never off.
+    Q_INVOKABLE void sendFrom(const QString &accountId, const QString &address);
+    bool quotesEncrypted() const
+    {
+        return m_quotesEncrypted;
+    }
+    QStringList missingKeys() const
+    {
+        return m_missingKeys;
+    }
+    QStringList uncheckedKeys() const
+    {
+        return m_uncheckedKeys;
+    }
+    bool needsKey() const
+    {
+        return m_needsKey;
+    }
+    // Looks up the keys for the people in these fields, without waiting.
+    Q_INVOKABLE void checkKeys(const QStringList &fields);
+    // Whether send() needs protect() first. Automatic replies and answers to
+    // invitations go as they are: nobody is there to give a passphrase for
+    // the one, and calendars can't read the other.
+    Q_INVOKABLE bool needsProtecting() const
+    {
+        return (m_sign || m_encrypt) && !m_autoReply && m_calendarReply.isEmpty();
+    }
+    // Signs and encrypts the message as it is now, answered with
+    // protectFinished; send(), sendAt() and sendWithUndo() then send that.
+    // Without a key for everyone it says who is missing, and nothing goes.
+    // accepted are the addresses the writer has agreed to encrypt for though
+    // their keys aren't checked. Others are asked about: uncheckedFound().
+    Q_INVOKABLE void protect(const QStringList &accepted = {});
+    // The message was closed or changed for another meanwhile: whatever is
+    // still being signed goes nowhere.
+    Q_INVOKABLE void stopProtecting();
+    bool protecting() const
+    {
+        return m_protecting;
+    }
+    // Both steps, for sending without a window: at when, or now.
+    void sendProtected(const QDateTime &when, std::function<void(bool)> done);
+    // For sending on another program's say so: no passphrase prompt comes up
+    // for it, and a message that needs one doesn't go.
+    void setUnattended()
+    {
+        m_unattended = true;
+    }
+    // The person's public key as a file, for others to write to them.
+    Q_INVOKABLE void attachKey();
+    // Whether an account's new messages start signed or encrypted.
+    static bool startsWith(const QString &accountId, const QString &what);
+    static void setStartsWith(const QString &accountId, const QString &what, bool on);
 
     // Starts from a reply or forward (MessageView.replyData) or empty.
     Q_INVOKABLE void start(const QVariantMap &data);
@@ -157,6 +240,12 @@ Q_SIGNALS:
     void templatesChanged();
     // A message sent with Undo is back as a draft.
     void restored();
+    void protectionChanged();
+    void keysChanged();
+    // Instead of protectFinished(): whose keys aren't checked. protect()
+    // with them goes on.
+    void uncheckedFound(const QStringList &addresses);
+    void protectFinished(bool ok);
     void problem(const QString &text);
 
 private:
@@ -188,7 +277,19 @@ private:
         bool deliveryReceipt = false;
         bool autoReply = false;
         bool plainOnly = false;
+        bool sign = false;
+        bool encrypt = false;
+        bool quotesEncrypted = false;
+        // The account's own choices differ from Mail's usual ones, so a
+        // draft notes what this message's are.
+        bool noteChoices = false;
         Attachments attachments;
+    };
+    // The message signed or encrypted and ready for the Outbox: more than
+    // one when somebody is in Bcc.
+    struct Protected {
+        QList<QByteArray> messages;
+        int cleaned = 0;
     };
 
     // One message's draft as it goes from this PC to the server. It
@@ -217,7 +318,11 @@ private:
     };
 
     // The message as bytes, ready to send or file as a draft.
+    // Empty for a draft that has to be encrypted and couldn't be.
     static QByteArray build(const Parts &parts, bool draft, int *cleanedPhotos);
+    static CamelMimeMessage *compose(const Parts &parts, bool draft, int *cleanedPhotos);
+    static QString ownAddress(const Parts &parts);
+    static QString failureText(const QString &failure, const QStringList &missing);
     Parts parts() const;
     bool check();
     bool queue(const QDateTime &when, std::shared_ptr<SendTicket> *ticket);
@@ -243,6 +348,9 @@ private:
         bool deliveryReceipt = false;
         Attachments attachments;
         std::shared_ptr<SendTicket> ticket;
+        bool sign = false;
+        bool encrypt = false;
+        bool quotesEncrypted = false;
     };
     bool takeBack();
     std::optional<Snapshot> m_undo;
@@ -254,6 +362,20 @@ private:
     bool m_sending = false;
     bool m_started = false;
     bool m_autoReply = false;
+    bool m_sign = false;
+    bool m_encrypt = false;
+    bool m_quotesEncrypted = false;
+    std::shared_ptr<Protected> m_protected;
+    QStringList m_missingKeys;
+    QStringList m_uncheckedKeys;
+    bool m_needsKey = false;
+    int m_keyCheck = 0;
+    int m_protectRun = 0;
+    void seal(const QStringList &accepted, bool ask);
+    bool m_protecting = false;
+    bool m_unattended = false;
+    // Said once that this draft can't be kept.
+    bool m_saidUnsaved = false;
     // Changed since the draft was last built.
     bool m_dirty = false;
     QTimer m_draftTimer;

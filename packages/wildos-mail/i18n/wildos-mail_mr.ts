@@ -1547,6 +1547,81 @@
             <source>Original size</source>
             <translation>मूळ आकार</translation>
         </message>
+        <message>
+            <source>Sign</source>
+            <translation>स्वाक्षरी करा</translation>
+        </message>
+        <message>
+            <source>Encrypt</source>
+            <translation>एन्क्रिप्ट करा</translation>
+        </message>
+        <message>
+            <source>Attach my public key</source>
+            <translation>माझी सार्वजनिक की संलग्न करा</translation>
+        </message>
+        <message>
+            <source>Send without checking the key?</source>
+            <translation>की न तपासता पाठवायचा?</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.</source>
+            <translation>तुम्ही %1 ची की तपासलेली नाही. ती खरोखर त्यांची नसल्यास, हा संदेश दुसरे कोणीतरी वाचू शकते.</translation>
+        </message>
+        <message>
+            <source>Send this unencrypted?</source>
+            <translation>हा एन्क्रिप्ट न करता पाठवायचा?</translation>
+        </message>
+        <message>
+            <source>You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.</source>
+            <translation>तुम्ही एन्क्रिप्ट केलेल्या संदेशाला उत्तर देत आहात. वाटेत हा ईमेल हाताळणारी कोणतीही व्यक्ती तो वाचू शकते, मूळ संदेशातून उद्धृत केलेल्या शब्दांसह.</translation>
+        </message>
+        <message>
+            <source>Send unencrypted</source>
+            <translation>एन्क्रिप्ट न करता पाठवा</translation>
+        </message>
+        <message>
+            <source>Encrypt and send</source>
+            <translation>एन्क्रिप्ट करून पाठवा</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComposeProtection</name>
+        <message>
+            <source>You need a key of your own for this address first.</source>
+            <translation>आधी तुम्हाला या पत्त्यासाठी तुमची स्वतःची की हवी.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1, so this can't be encrypted for them.</source>
+            <translation>तुमच्याकडे %1 साठी की नाही, म्हणून हा त्यांच्यासाठी एन्क्रिप्ट करता येत नाही.</translation>
+        </message>
+        <message>
+            <source>This answers an encrypted message, but won't be encrypted itself.</source>
+            <translation>हे एन्क्रिप्ट केलेल्या संदेशाला उत्तर आहे, पण ते स्वतः एन्क्रिप्ट केले जाणार नाही.</translation>
+        </message>
+        <message>
+            <source>This will be signed and encrypted.</source>
+            <translation>यावर स्वाक्षरी करून तो एन्क्रिप्ट केला जाईल.</translation>
+        </message>
+        <message>
+            <source>This will be encrypted, but not signed.</source>
+            <translation>हा एन्क्रिप्ट केला जाईल, पण त्यावर स्वाक्षरी केली जाणार नाही.</translation>
+        </message>
+        <message>
+            <source>This will be signed, not encrypted.</source>
+            <translation>यावर स्वाक्षरी केली जाईल, पण एन्क्रिप्ट केला जाणार नाही.</translation>
+        </message>
+        <message>
+            <source>The subject is encrypted too, but who it's to and when it's sent aren't.</source>
+            <translation>विषयसुद्धा एन्क्रिप्ट केला जातो, पण तो कोणाला आणि कधी पाठवला हे नाही.</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1.</source>
+            <translation>तुम्ही %1 ची की तपासलेली नाही.</translation>
+        </message>
+        <message>
+            <source>Encryption settings</source>
+            <translation>एन्क्रिप्शन सेटिंग्ज</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -1592,6 +1667,50 @@
         <message>
             <source>Template</source>
             <translation>टेम्पलेट</translation>
+        </message>
+        <message>
+            <source>Not sent. You haven't checked the key for %1, so send it from Mail's own window.</source>
+            <translation>पाठवला नाही. तुम्ही %1 ची की तपासलेली नाही, म्हणून तो मेलच्या स्वतःच्या विंडोमधून पाठवा.</translation>
+        </message>
+        <message>
+            <source>Not sent. You don't have a key for %1, so it can't be encrypted for them.</source>
+            <translation>पाठवला नाही. तुमच्याकडे %1 साठी की नाही, म्हणून त्यांच्यासाठी तो एन्क्रिप्ट करता येत नाही.</translation>
+        </message>
+        <message>
+            <source>Not sent. You need a key of your own first: Settings, Accounts, Encryption.</source>
+            <translation>पाठवला नाही. आधी तुमची स्वतःची की हवी: सेटिंग्ज, खाती, एन्क्रिप्शन.</translation>
+        </message>
+        <message>
+            <source>Not sent, as the passphrase for your key wasn't given.</source>
+            <translation>तुमच्या कीचा पासफ्रेज दिला नाही, म्हणून पाठवला नाही.</translation>
+        </message>
+        <message>
+            <source>Not sent. That isn't the passphrase for your key.</source>
+            <translation>पाठवला नाही. तो तुमच्या कीचा पासफ्रेज नाही.</translation>
+        </message>
+        <message>
+            <source>Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.</source>
+            <translation>पाठवला नाही. स्वाक्षरीसाठी तुमच्या कीचा पासफ्रेज लागतो, म्हणून तो मेलच्या स्वतःच्या विंडोमधून पाठवा.</translation>
+        </message>
+        <message>
+            <source>Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.</source>
+            <translation>पाठवला नाही. मेलवर स्वाक्षरी करून तो एन्क्रिप्ट करणारे GnuPG या PC वर काम करत नाही.</translation>
+        </message>
+        <message>
+            <source>Not sent. The message couldn't be signed or encrypted.</source>
+            <translation>पाठवला नाही. संदेशावर स्वाक्षरी करता किंवा तो एन्क्रिप्ट करता आला नाही.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for this address yet. Make one in Settings, Accounts, Encryption.</source>
+            <translation>या पत्त्यासाठी तुमच्याकडे अजून की नाही. सेटिंग्ज, खाती, एन्क्रिप्शन मध्ये एक बनवा.</translation>
+        </message>
+        <message>
+            <source>Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.</source>
+            <translation>या मसुद्यातील बदल जतन होत नाहीत: तो एन्क्रिप्ट करायचा आहे, आणि या पत्त्यासाठी तुमची स्वतःची की नाही. मसुदे मध्ये आधीच असलेली प्रत एन्क्रिप्ट केलेली नाही.</translation>
+        </message>
+        <message>
+            <source>This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address.</source>
+            <translation>हा मसुदा जतन होत नाही: तो एन्क्रिप्ट करायचा आहे, आणि या पत्त्यासाठी तुमची स्वतःची की नाही.</translation>
         </message>
     </context>
     <context>
@@ -2550,6 +2669,88 @@
         <message>
             <source>Send</source>
             <translation>पाठवा</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyOffer</name>
+        <message>
+            <source>The key wasn't added</source>
+            <translation>की जोडली गेली नाही</translation>
+        </message>
+        <message>
+            <source>Add your key?</source>
+            <translation>तुमची की जोडायची?</translation>
+        </message>
+        <message>
+            <source>Add these keys?</source>
+            <translation>या की जोडायच्या?</translation>
+        </message>
+        <message>
+            <source>Add this key?</source>
+            <translation>ही की जोडायची?</translation>
+        </message>
+        <message>
+            <source>This file has a private key. Add it only if it's your own.</source>
+            <translation>या फाइलमध्ये खाजगी की आहे. ती तुमची स्वतःची असेल तरच जोडा.</translation>
+        </message>
+        <message>
+            <source>A key can claim any name. Before trusting it, compare the fingerprint with its owner in person or by phone, then mark the key as checked.</source>
+            <translation>की कोणतेही नाव सांगू शकते. तिच्यावर विश्वास ठेवण्यापूर्वी, तिच्या मालकासोबत प्रत्यक्ष भेटून किंवा फोनवर फिंगरप्रिंट जुळवा, मग की तपासलेली म्हणून खूण करा.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>फिंगरप्रिंट: %1</translation>
+        </message>
+        <message>
+            <source>And %1 more</source>
+            <translation>आणि आणखी %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>बंद करा</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करा</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>जोडा</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyRing</name>
+        <message>
+            <source>Stopped, as no passphrase was given.</source>
+            <translation>पासफ्रेज न दिल्यामुळे थांबवले.</translation>
+        </message>
+        <message>
+            <source>That isn't the passphrase for this key.</source>
+            <translation>तो या कीचा पासफ्रेज नाही.</translation>
+        </message>
+        <message>
+            <source>GnuPG, which looks after keys, isn't working on this PC.</source>
+            <translation>कीची देखरेख करणारे GnuPG या PC वर काम करत नाही.</translation>
+        </message>
+        <message>
+            <source>There's no OpenPGP key in that file.</source>
+            <translation>त्या फाइलमध्ये कोणतीही OpenPGP की नाही.</translation>
+        </message>
+        <message>
+            <source>That key is damaged, so it wasn't added.</source>
+            <translation>ती की खराब झाली आहे, म्हणून ती जोडली नाही.</translation>
+        </message>
+        <message>
+            <source>That is somebody's private key. Mail won't add one that came in a message.</source>
+            <translation>ती कोणाची तरी खाजगी की आहे. संदेशातून आलेली खाजगी की मेल जोडणार नाही.</translation>
+        </message>
+        <message>
+            <source>That didn't work. Nothing was changed.</source>
+            <translation>ते झाले नाही. काहीही बदललेले नाही.</translation>
+        </message>
+        <message>
+            <source>Saved. Anyone can have this file: it only lets them write to you and check your signature.</source>
+            <translation>जतन केली. ही फाइल कोणाकडेही असली तरी चालेल: तिच्यामुळे ते फक्त तुम्हाला लिहू शकतात आणि तुमची स्वाक्षरी तपासू शकतात.</translation>
         </message>
     </context>
     <context>
@@ -3738,6 +3939,26 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>Mute conversation</source>
             <translation>संभाषण म्यूट करा</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>हा संदेश अजून उघडत आहे.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>हा मसुदा उघडेपर्यंत संपादित करता येणार नाही.</translation>
+        </message>
+        <message>
+            <source>Open Encryption under your account to make or add a key.</source>
+            <translation>की बनवण्यासाठी किंवा जोडण्यासाठी तुमच्या खात्याखालील एन्क्रिप्शन उघडा.</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>प्रेषकाची की जोडा</translation>
+        </message>
+        <message>
+            <source>Added. Mark it as checked in Settings once you've compared the fingerprint.</source>
+            <translation>जोडली. फिंगरप्रिंट जुळवल्यानंतर सेटिंग्जमध्ये ती तपासलेली म्हणून खूण करा.</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4178,6 +4399,14 @@ was read on %4.</source>
             <source>Find in this message</source>
             <translation>या संदेशात शोधा</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>हा संदेश अजून उघडत आहे.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>हा मसुदा उघडेपर्यंत संपादित करता येणार नाही.</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4298,6 +4527,10 @@ was read on %4.</source>
                 <numerusform>%n नवीन संदेश</numerusform>
                 <numerusform>%n नवीन संदेश</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Your reply wasn't sent</source>
+            <translation>तुमचे उत्तर पाठवले गेले नाही</translation>
         </message>
     </context>
     <context>
@@ -4848,6 +5081,161 @@ was read on %4.</source>
         <message>
             <source>More sizes</source>
             <translation>आणखी आकार</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProtectionNote</name>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>एन्क्रिप्ट केलेला</translation>
+        </message>
+        <message>
+            <source>Encrypted, but not signed, so it could be from anyone.</source>
+            <translation>एन्क्रिप्ट केलेला, पण स्वाक्षरी केलेली नाही, त्यामुळे तो कोणाकडूनही असू शकतो.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted, and is still opening.</source>
+            <translation>हा संदेश एन्क्रिप्ट केलेला आहे आणि अजून उघडत आहे.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: you don't have a key for this message.</source>
+            <translation>डिक्रिप्ट करता येत नाही: या संदेशासाठी तुमच्याकडे की नाही.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted. It opens once you give the passphrase for your key.</source>
+            <translation>हा संदेश एन्क्रिप्ट केलेला आहे. तुम्ही तुमच्या कीचा पासफ्रेज दिल्यावर तो उघडेल.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: that isn't the passphrase for your key.</source>
+            <translation>डिक्रिप्ट करता येत नाही: तो तुमच्या कीचा पासफ्रेज नाही.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted safely: the message was changed or damaged on its way, so none of it is shown.</source>
+            <translation>सुरक्षितपणे डिक्रिप्ट करता येत नाही: संदेश वाटेत बदलला किंवा खराब झाला आहे, म्हणून त्यातील काहीही दाखवलेले नाही.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted with S/MIME, which Mail can't open. It opens in the app that has your certificate.</source>
+            <translation>हा संदेश S/MIME ने एन्क्रिप्ट केलेला आहे, जो मेलला उघडता येत नाही. तुमचे प्रमाणपत्र असलेल्या ॲपमध्ये तो उघडतो.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: GnuPG, which opens encrypted mail, isn't working on this PC.</source>
+            <translation>डिक्रिप्ट करता येत नाही: एन्क्रिप्ट केलेला मेल उघडणारे GnuPG या PC वर काम करत नाही.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: the encrypted part is damaged.</source>
+            <translation>डिक्रिप्ट करता येत नाही: एन्क्रिप्ट केलेला भाग खराब झाला आहे.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 (verified)</source>
+            <translation>%1 यांची स्वाक्षरी (सत्यापित)</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but this key isn't trusted yet. Compare its fingerprint with the sender's first.</source>
+            <translation>%1 यांची स्वाक्षरी आहे, पण या कीवर अजून विश्वास ठेवलेला नाही. आधी तिचे फिंगरप्रिंट प्रेषकासोबत जुळवा.</translation>
+        </message>
+        <message>
+            <source>Signed by %1, not by %2, who the message says it's from.</source>
+            <translation>स्वाक्षरी %1 यांची आहे, %2 यांची नाही, ज्यांच्याकडून आल्याचे संदेश सांगतो.</translation>
+        </message>
+        <message>
+            <source>someone else</source>
+            <translation>दुसरे कोणीतरी</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but it wasn't sent as shown here.</source>
+            <translation>%1 यांची स्वाक्षरी आहे, पण तो इथे दाखवल्याप्रमाणे पाठवलेला नव्हता.</translation>
+        </message>
+        <message>
+            <source>Signed, but you don't have the sender's key, so Mail can't tell who signed it.</source>
+            <translation>स्वाक्षरी केलेली आहे, पण तुमच्याकडे प्रेषकाची की नाही, म्हणून ती कोणी केली हे मेलला सांगता येत नाही.</translation>
+        </message>
+        <message>
+            <source>The signature is broken: the message was changed after it was signed, or damaged on its way.</source>
+            <translation>स्वाक्षरी जुळत नाही: स्वाक्षरीनंतर संदेश बदलला गेला, किंवा वाटेत खराब झाला.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key or signature that has expired.</source>
+            <translation>%1 यांनी कालबाह्य झालेल्या कीने किंवा स्वाक्षरीने स्वाक्षरी केली आहे.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key its owner has withdrawn. Don't rely on it.</source>
+            <translation>%1 यांनी अशा कीने स्वाक्षरी केली आहे जी तिच्या मालकाने मागे घेतली आहे. त्यावर अवलंबून राहू नका.</translation>
+        </message>
+        <message>
+            <source>The signature can't be read, so Mail can't tell who signed it.</source>
+            <translation>स्वाक्षरी वाचता येत नाही, म्हणून ती कोणी केली हे मेलला सांगता येत नाही.</translation>
+        </message>
+        <message>
+            <source>These parts of the message weren't signed or encrypted. Anyone could have added them.</source>
+            <translation>संदेशाच्या या भागांवर स्वाक्षरी नव्हती किंवा ते एन्क्रिप्ट केलेले नव्हते. ते कोणीही जोडले असू शकतात.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't encrypted, so they aren't shown.</source>
+            <translation>या संदेशाचे काही भाग एन्क्रिप्ट केलेले नव्हते, म्हणून ते दाखवलेले नाहीत.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't signed, so they aren't shown.</source>
+            <translation>या संदेशाच्या काही भागांवर स्वाक्षरी नव्हती, म्हणून ते दाखवलेले नाहीत.</translation>
+        </message>
+        <message>
+            <source>The signed message is from %1.</source>
+            <translation>स्वाक्षरी केलेला संदेश %1 कडून आहे.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent to %1.</source>
+            <translation>स्वाक्षरी केलेला संदेश %1 यांना पाठवला होता.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent on %1.</source>
+            <translation>स्वाक्षरी केलेला संदेश %1 रोजी पाठवला होता.</translation>
+        </message>
+        <message>
+            <source>Open it</source>
+            <translation>तो उघडा</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>प्रेषकाची की जोडा</translation>
+        </message>
+        <message>
+            <source>Key</source>
+            <translation>की</translation>
+        </message>
+        <message>
+            <source>Show the sender's key</source>
+            <translation>प्रेषकाची की दाखवा</translation>
+        </message>
+        <message>
+            <source>Hide them</source>
+            <translation>ते लपवा</translation>
+        </message>
+        <message>
+            <source>Show them</source>
+            <translation>ते दाखवा</translation>
+        </message>
+        <message>
+            <source>This is the key you trust for %1.</source>
+            <translation>%1 साठी तुम्ही विश्वास ठेवलेली की हीच आहे.</translation>
+        </message>
+        <message>
+            <source>Compare this fingerprint with %1 in person or by phone, not by email. If every group is the same, the key is theirs.</source>
+            <translation>हे फिंगरप्रिंट %1 सोबत प्रत्यक्ष भेटून किंवा फोनवर जुळवा, ईमेलने नाही. प्रत्येक गट सारखा असल्यास, की त्यांचीच आहे.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>फिंगरप्रिंट: %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>बंद करा</translation>
+        </message>
+        <message>
+            <source>It's the same</source>
+            <translation>ते सारखेच आहे</translation>
         </message>
     </context>
     <context>
@@ -5922,6 +6310,109 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SettingsEncryption</name>
+        <message>
+            <source>Encryption</source>
+            <translation>एन्क्रिप्शन</translation>
+        </message>
+        <message>
+            <source>Sign mail so people know it's from you, and encrypt it so only they can read it</source>
+            <translation>मेलवर स्वाक्षरी करा म्हणजे तो तुमच्याकडून आहे हे लोकांना कळेल, आणि तो एन्क्रिप्ट करा म्हणजे फक्त त्यांनाच वाचता येईल</translation>
+        </message>
+        <message>
+            <source>Added.</source>
+            <translation>जोडली.</translation>
+        </message>
+        <message>
+            <source>Add a key</source>
+            <translation>की जोडा</translation>
+        </message>
+        <message>
+            <source>OpenPGP keys (*.asc *.gpg *.pgp *.key)</source>
+            <translation>OpenPGP की (*.asc *.gpg *.pgp *.key)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>सर्व फाइल्स (*)</translation>
+        </message>
+        <message>
+            <source>Save your public key</source>
+            <translation>तुमची सार्वजनिक की जतन करा</translation>
+        </message>
+        <message>
+            <source>Withdrawn</source>
+            <translation>मागे घेतलेली</translation>
+        </message>
+        <message>
+            <source>Expired</source>
+            <translation>कालबाह्य</translation>
+        </message>
+        <message>
+            <source>Can't be used</source>
+            <translation>वापरता येत नाही</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>फिंगरप्रिंट: %1</translation>
+        </message>
+        <message>
+            <source>Your keys</source>
+            <translation>तुमच्या की</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1 yet. Make one, or add the one you use elsewhere.</source>
+            <translation>तुमच्याकडे %1 साठी अजून की नाही. नवीन बनवा, किंवा तुम्ही इतरत्र वापरता ती जोडा.</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>वापरात</translation>
+        </message>
+        <message>
+            <source>Save public key</source>
+            <translation>सार्वजनिक की जतन करा</translation>
+        </message>
+        <message>
+            <source>Make a new key</source>
+            <translation>नवीन की बनवा</translation>
+        </message>
+        <message>
+            <source>Add a key from a file</source>
+            <translation>फाइलमधून की जोडा</translation>
+        </message>
+        <message>
+            <source>Sign new messages</source>
+            <translation>नवीन संदेशांवर स्वाक्षरी करा</translation>
+        </message>
+        <message>
+            <source>Encrypt new messages</source>
+            <translation>नवीन संदेश एन्क्रिप्ट करा</translation>
+        </message>
+        <message>
+            <source>Other people's keys</source>
+            <translation>इतर लोकांच्या की</translation>
+        </message>
+        <message>
+            <source>Tick Checked once you've compared the fingerprint with its owner in person or by phone.</source>
+            <translation>मालकासोबत प्रत्यक्ष भेटून किंवा फोनवर फिंगरप्रिंट जुळवल्यानंतर तपासलेली वर टिक करा.</translation>
+        </message>
+        <message>
+            <source>Find a key</source>
+            <translation>की शोधा</translation>
+        </message>
+        <message>
+            <source>Checked</source>
+            <translation>तपासलेली</translation>
+        </message>
+        <message>
+            <source>Checked for %1</source>
+            <translation>%1 साठी तपासलेली</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsJunk</name>
         <message>
             <source>Add</source>
@@ -6389,6 +6880,10 @@ was read on %4.</source>
         <message>
             <source>mute unmute muted conversation ignore</source>
             <translation>म्यूट अनम्यूट शांत संभाषण दुर्लक्ष</translation>
+        </message>
+        <message>
+            <source>encryption encrypt sign signed key pgp gpg openpgp fingerprint</source>
+            <translation>एन्क्रिप्शन एन्क्रिप्ट स्वाक्षरी सही की pgp gpg openpgp फिंगरप्रिंट</translation>
         </message>
     </context>
     <context>

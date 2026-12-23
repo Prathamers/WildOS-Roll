@@ -21,8 +21,11 @@ UI.AppWindow {
     title: pane.view.subject.length > 0 ? pane.view.subject : qsTr("Message")
 
     function reply(mode, source) {
-        if (main) {
-            main.composeInWindow((source || pane.view).replyData(mode));
+        const view = source || pane.view;
+        if (main && !view.answerable()) {
+            printToast.show(view.error || qsTr("This message is still opening."));
+        } else if (main) {
+            main.composeInWindow(view.replyData(mode));
         }
     }
 
@@ -120,7 +123,9 @@ UI.AppWindow {
                 window.reply(mode, source);
             }
             onEditDraft: {
-                if (window.main) {
+                if (window.main && !pane.view.editable()) {
+                    printToast.show(qsTr("This draft can't be edited until it opens."));
+                } else if (window.main) {
                     window.main.composeInWindow(pane.view.draftData());
                     window.close();
                 }

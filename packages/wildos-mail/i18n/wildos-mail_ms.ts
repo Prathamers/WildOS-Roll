@@ -1547,6 +1547,81 @@
             <source>Original size</source>
             <translation>Saiz asal</translation>
         </message>
+        <message>
+            <source>Sign</source>
+            <translation>Tandatangani</translation>
+        </message>
+        <message>
+            <source>Encrypt</source>
+            <translation>Sulitkan</translation>
+        </message>
+        <message>
+            <source>Attach my public key</source>
+            <translation>Lampirkan kunci awam saya</translation>
+        </message>
+        <message>
+            <source>Send without checking the key?</source>
+            <translation>Hantar tanpa menyemak kunci?</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.</source>
+            <translation>Anda belum menyemak kunci untuk %1. Jika ia bukan benar-benar miliknya, orang lain mungkin boleh membaca mesej ini.</translation>
+        </message>
+        <message>
+            <source>Send this unencrypted?</source>
+            <translation>Hantar tanpa disulitkan?</translation>
+        </message>
+        <message>
+            <source>You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.</source>
+            <translation>Anda sedang menjawab mesej tersulit. Sesiapa yang mengendalikan e-mel ini dalam perjalanannya boleh membacanya, termasuk perkataan yang dipetik daripada mesej asal.</translation>
+        </message>
+        <message>
+            <source>Send unencrypted</source>
+            <translation>Hantar tanpa disulitkan</translation>
+        </message>
+        <message>
+            <source>Encrypt and send</source>
+            <translation>Sulitkan dan hantar</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComposeProtection</name>
+        <message>
+            <source>You need a key of your own for this address first.</source>
+            <translation>Anda perlukan kunci sendiri untuk alamat ini dahulu.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1, so this can't be encrypted for them.</source>
+            <translation>Anda tiada kunci untuk %1, jadi ini tidak boleh disulitkan untuk penerima itu.</translation>
+        </message>
+        <message>
+            <source>This answers an encrypted message, but won't be encrypted itself.</source>
+            <translation>Ini menjawab mesej tersulit, tetapi ia sendiri tidak akan disulitkan.</translation>
+        </message>
+        <message>
+            <source>This will be signed and encrypted.</source>
+            <translation>Ini akan ditandatangani dan disulitkan.</translation>
+        </message>
+        <message>
+            <source>This will be encrypted, but not signed.</source>
+            <translation>Ini akan disulitkan, tetapi tidak ditandatangani.</translation>
+        </message>
+        <message>
+            <source>This will be signed, not encrypted.</source>
+            <translation>Ini akan ditandatangani, tidak disulitkan.</translation>
+        </message>
+        <message>
+            <source>The subject is encrypted too, but who it's to and when it's sent aren't.</source>
+            <translation>Subjek juga disulitkan, tetapi penerima dan masa penghantarannya tidak.</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1.</source>
+            <translation>Anda belum menyemak kunci untuk %1.</translation>
+        </message>
+        <message>
+            <source>Encryption settings</source>
+            <translation>Tetapan penyulitan</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -1592,6 +1667,50 @@
         <message>
             <source>Template</source>
             <translation>Templat</translation>
+        </message>
+        <message>
+            <source>Not sent. You haven't checked the key for %1, so send it from Mail's own window.</source>
+            <translation>Tidak dihantar. Anda belum menyemak kunci untuk %1, jadi hantarnya dari tetingkap Mel sendiri.</translation>
+        </message>
+        <message>
+            <source>Not sent. You don't have a key for %1, so it can't be encrypted for them.</source>
+            <translation>Tidak dihantar. Anda tiada kunci untuk %1, jadi ia tidak boleh disulitkan untuk penerima itu.</translation>
+        </message>
+        <message>
+            <source>Not sent. You need a key of your own first: Settings, Accounts, Encryption.</source>
+            <translation>Tidak dihantar. Anda perlukan kunci sendiri dahulu: Tetapan, Akaun, Penyulitan.</translation>
+        </message>
+        <message>
+            <source>Not sent, as the passphrase for your key wasn't given.</source>
+            <translation>Tidak dihantar, kerana frasa laluan untuk kunci anda tidak diberikan.</translation>
+        </message>
+        <message>
+            <source>Not sent. That isn't the passphrase for your key.</source>
+            <translation>Tidak dihantar. Itu bukan frasa laluan untuk kunci anda.</translation>
+        </message>
+        <message>
+            <source>Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.</source>
+            <translation>Tidak dihantar. Menandatanganinya memerlukan frasa laluan untuk kunci anda, jadi hantarnya dari tetingkap Mel sendiri.</translation>
+        </message>
+        <message>
+            <source>Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.</source>
+            <translation>Tidak dihantar. GnuPG, yang menandatangani dan menyulitkan mel, tidak berfungsi pada PC ini.</translation>
+        </message>
+        <message>
+            <source>Not sent. The message couldn't be signed or encrypted.</source>
+            <translation>Tidak dihantar. Mesej tidak dapat ditandatangani atau disulitkan.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for this address yet. Make one in Settings, Accounts, Encryption.</source>
+            <translation>Anda belum mempunyai kunci untuk alamat ini. Buat satu dalam Tetapan, Akaun, Penyulitan.</translation>
+        </message>
+        <message>
+            <source>Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.</source>
+            <translation>Perubahan pada draf ini tidak disimpan: draf ini perlu disulitkan, dan anda tiada kunci sendiri untuk alamat ini. Salinan yang sudah ada dalam Draf tidak disulitkan.</translation>
+        </message>
+        <message>
+            <source>This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address.</source>
+            <translation>Draf ini tidak disimpan: ia perlu disulitkan, dan anda tiada kunci sendiri untuk alamat ini.</translation>
         </message>
     </context>
     <context>
@@ -2546,6 +2665,88 @@
         <message>
             <source>Send</source>
             <translation>Hantar</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyOffer</name>
+        <message>
+            <source>The key wasn't added</source>
+            <translation>Kunci tidak ditambah</translation>
+        </message>
+        <message>
+            <source>Add your key?</source>
+            <translation>Tambah kunci anda?</translation>
+        </message>
+        <message>
+            <source>Add these keys?</source>
+            <translation>Tambah kunci-kunci ini?</translation>
+        </message>
+        <message>
+            <source>Add this key?</source>
+            <translation>Tambah kunci ini?</translation>
+        </message>
+        <message>
+            <source>This file has a private key. Add it only if it's your own.</source>
+            <translation>Fail ini mempunyai kunci peribadi. Tambahnya hanya jika ia milik anda sendiri.</translation>
+        </message>
+        <message>
+            <source>A key can claim any name. Before trusting it, compare the fingerprint with its owner in person or by phone, then mark the key as checked.</source>
+            <translation>Sesuatu kunci boleh mendakwa apa-apa nama. Sebelum mempercayainya, bandingkan cap jari dengan pemiliknya secara bersemuka atau melalui telefon, kemudian tandakan kunci itu sebagai telah disemak.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Cap jari: %1</translation>
+        </message>
+        <message>
+            <source>And %1 more</source>
+            <translation>Dan %1 lagi</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Tutup</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Tambah</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyRing</name>
+        <message>
+            <source>Stopped, as no passphrase was given.</source>
+            <translation>Dihentikan, kerana tiada frasa laluan diberikan.</translation>
+        </message>
+        <message>
+            <source>That isn't the passphrase for this key.</source>
+            <translation>Itu bukan frasa laluan untuk kunci ini.</translation>
+        </message>
+        <message>
+            <source>GnuPG, which looks after keys, isn't working on this PC.</source>
+            <translation>GnuPG, yang menjaga kunci, tidak berfungsi pada PC ini.</translation>
+        </message>
+        <message>
+            <source>There's no OpenPGP key in that file.</source>
+            <translation>Tiada kunci OpenPGP dalam fail itu.</translation>
+        </message>
+        <message>
+            <source>That key is damaged, so it wasn't added.</source>
+            <translation>Kunci itu rosak, jadi ia tidak ditambah.</translation>
+        </message>
+        <message>
+            <source>That is somebody's private key. Mail won't add one that came in a message.</source>
+            <translation>Itu kunci peribadi seseorang. Mel tidak akan menambah kunci peribadi yang datang dalam mesej.</translation>
+        </message>
+        <message>
+            <source>That didn't work. Nothing was changed.</source>
+            <translation>Itu tidak berjaya. Tiada apa-apa yang diubah.</translation>
+        </message>
+        <message>
+            <source>Saved. Anyone can have this file: it only lets them write to you and check your signature.</source>
+            <translation>Disimpan. Sesiapa pun boleh memiliki fail ini: ia hanya membolehkan mereka menulis kepada anda dan menyemak tandatangan anda.</translation>
         </message>
     </context>
     <context>
@@ -3734,6 +3935,26 @@ Alih akaun ke atas atau bawah: Alt+Up, Alt+Down</translation>
             <source>Mute conversation</source>
             <translation>Redam perbualan</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Mesej ini masih dibuka.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Draf ini tidak boleh diedit sehingga ia dibuka.</translation>
+        </message>
+        <message>
+            <source>Open Encryption under your account to make or add a key.</source>
+            <translation>Buka Penyulitan di bawah akaun anda untuk membuat atau menambah kunci.</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Tambah kunci pengirim</translation>
+        </message>
+        <message>
+            <source>Added. Mark it as checked in Settings once you've compared the fingerprint.</source>
+            <translation>Ditambah. Tandakannya sebagai telah disemak dalam Tetapan selepas anda membandingkan cap jari.</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4173,6 +4394,14 @@ telah dibaca pada %4.</translation>
             <source>Find in this message</source>
             <translation>Cari dalam mesej ini</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Mesej ini masih dibuka.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Draf ini tidak boleh diedit sehingga ia dibuka.</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4292,6 +4521,10 @@ telah dibaca pada %4.</translation>
             <translation>
                 <numerusform>%n mesej baharu</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Your reply wasn't sent</source>
+            <translation>Balasan anda tidak dihantar</translation>
         </message>
     </context>
     <context>
@@ -4840,6 +5073,161 @@ telah dibaca pada %4.</translation>
         <message>
             <source>More sizes</source>
             <translation>Lagi saiz</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProtectionNote</name>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Disulitkan</translation>
+        </message>
+        <message>
+            <source>Encrypted, but not signed, so it could be from anyone.</source>
+            <translation>Disulitkan, tetapi tidak ditandatangani, jadi ia mungkin daripada sesiapa sahaja.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted, and is still opening.</source>
+            <translation>Mesej ini disulitkan, dan masih dibuka.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: you don't have a key for this message.</source>
+            <translation>Tidak dapat dinyahsulit: anda tiada kunci untuk mesej ini.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted. It opens once you give the passphrase for your key.</source>
+            <translation>Mesej ini disulitkan. Ia dibuka sebaik sahaja anda memberikan frasa laluan untuk kunci anda.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: that isn't the passphrase for your key.</source>
+            <translation>Tidak dapat dinyahsulit: itu bukan frasa laluan untuk kunci anda.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted safely: the message was changed or damaged on its way, so none of it is shown.</source>
+            <translation>Tidak dapat dinyahsulit dengan selamat: mesej telah diubah atau rosak dalam perjalanan, jadi tiada satu pun bahagiannya ditunjukkan.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted with S/MIME, which Mail can't open. It opens in the app that has your certificate.</source>
+            <translation>Mesej ini disulitkan dengan S/MIME, yang tidak dapat dibuka oleh Mel. Ia dibuka dalam apl yang mempunyai sijil anda.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: GnuPG, which opens encrypted mail, isn't working on this PC.</source>
+            <translation>Tidak dapat dinyahsulit: GnuPG, yang membuka mel tersulit, tidak berfungsi pada PC ini.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: the encrypted part is damaged.</source>
+            <translation>Tidak dapat dinyahsulit: bahagian tersulit sudah rosak.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 (verified)</source>
+            <translation>Ditandatangani oleh %1 (disahkan)</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but this key isn't trusted yet. Compare its fingerprint with the sender's first.</source>
+            <translation>Ditandatangani oleh %1, tetapi kunci ini belum dipercayai. Bandingkan cap jarinya dengan pengirim dahulu.</translation>
+        </message>
+        <message>
+            <source>Signed by %1, not by %2, who the message says it's from.</source>
+            <translation>Ditandatangani oleh %1, bukan oleh %2, iaitu pengirim yang didakwa oleh mesej ini.</translation>
+        </message>
+        <message>
+            <source>someone else</source>
+            <translation>orang lain</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but it wasn't sent as shown here.</source>
+            <translation>Ditandatangani oleh %1, tetapi ia tidak dihantar seperti yang ditunjukkan di sini.</translation>
+        </message>
+        <message>
+            <source>Signed, but you don't have the sender's key, so Mail can't tell who signed it.</source>
+            <translation>Ditandatangani, tetapi anda tiada kunci pengirim, jadi Mel tidak dapat memastikan siapa yang menandatanganinya.</translation>
+        </message>
+        <message>
+            <source>The signature is broken: the message was changed after it was signed, or damaged on its way.</source>
+            <translation>Tandatangan itu rosak: mesej telah diubah selepas ditandatangani, atau rosak dalam perjalanan.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key or signature that has expired.</source>
+            <translation>Ditandatangani oleh %1 dengan kunci atau tandatangan yang telah tamat tempoh.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key its owner has withdrawn. Don't rely on it.</source>
+            <translation>Ditandatangani oleh %1 dengan kunci yang telah ditarik balik oleh pemiliknya. Jangan bergantung padanya.</translation>
+        </message>
+        <message>
+            <source>The signature can't be read, so Mail can't tell who signed it.</source>
+            <translation>Tandatangan tidak dapat dibaca, jadi Mel tidak dapat memastikan siapa yang menandatanganinya.</translation>
+        </message>
+        <message>
+            <source>These parts of the message weren't signed or encrypted. Anyone could have added them.</source>
+            <translation>Bahagian mesej ini tidak ditandatangani atau disulitkan. Sesiapa pun boleh menambahnya.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't encrypted, so they aren't shown.</source>
+            <translation>Sebahagian mesej ini tidak disulitkan, jadi bahagian itu tidak ditunjukkan.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't signed, so they aren't shown.</source>
+            <translation>Sebahagian mesej ini tidak ditandatangani, jadi bahagian itu tidak ditunjukkan.</translation>
+        </message>
+        <message>
+            <source>The signed message is from %1.</source>
+            <translation>Mesej yang ditandatangani itu daripada %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent to %1.</source>
+            <translation>Mesej yang ditandatangani itu dihantar kepada %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent on %1.</source>
+            <translation>Mesej yang ditandatangani itu dihantar pada %1.</translation>
+        </message>
+        <message>
+            <source>Open it</source>
+            <translation>Bukanya</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Tambah kunci pengirim</translation>
+        </message>
+        <message>
+            <source>Key</source>
+            <translation>Kunci</translation>
+        </message>
+        <message>
+            <source>Show the sender's key</source>
+            <translation>Tunjukkan kunci pengirim</translation>
+        </message>
+        <message>
+            <source>Hide them</source>
+            <translation>Sembunyikannya</translation>
+        </message>
+        <message>
+            <source>Show them</source>
+            <translation>Tunjukkannya</translation>
+        </message>
+        <message>
+            <source>This is the key you trust for %1.</source>
+            <translation>Inilah kunci yang anda percayai untuk %1.</translation>
+        </message>
+        <message>
+            <source>Compare this fingerprint with %1 in person or by phone, not by email. If every group is the same, the key is theirs.</source>
+            <translation>Bandingkan cap jari ini dengan %1 secara bersemuka atau melalui telefon, bukan melalui e-mel. Jika setiap kumpulan sama, kunci itu miliknya.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Cap jari: %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Tutup</translation>
+        </message>
+        <message>
+            <source>It's the same</source>
+            <translation>Ia sama</translation>
         </message>
     </context>
     <context>
@@ -5914,6 +6302,109 @@ telah dibaca pada %4.</translation>
         </message>
     </context>
     <context>
+        <name>SettingsEncryption</name>
+        <message>
+            <source>Encryption</source>
+            <translation>Penyulitan</translation>
+        </message>
+        <message>
+            <source>Sign mail so people know it's from you, and encrypt it so only they can read it</source>
+            <translation>Tandatangani mel supaya orang tahu ia daripada anda, dan sulitkannya supaya hanya mereka boleh membacanya</translation>
+        </message>
+        <message>
+            <source>Added.</source>
+            <translation>Ditambah.</translation>
+        </message>
+        <message>
+            <source>Add a key</source>
+            <translation>Tambah kunci</translation>
+        </message>
+        <message>
+            <source>OpenPGP keys (*.asc *.gpg *.pgp *.key)</source>
+            <translation>Kunci OpenPGP (*.asc *.gpg *.pgp *.key)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Semua fail (*)</translation>
+        </message>
+        <message>
+            <source>Save your public key</source>
+            <translation>Simpan kunci awam anda</translation>
+        </message>
+        <message>
+            <source>Withdrawn</source>
+            <translation>Ditarik balik</translation>
+        </message>
+        <message>
+            <source>Expired</source>
+            <translation>Tamat tempoh</translation>
+        </message>
+        <message>
+            <source>Can't be used</source>
+            <translation>Tidak boleh digunakan</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Cap jari: %1</translation>
+        </message>
+        <message>
+            <source>Your keys</source>
+            <translation>Kunci anda</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1 yet. Make one, or add the one you use elsewhere.</source>
+            <translation>Anda belum mempunyai kunci untuk %1. Buat satu, atau tambah kunci yang anda gunakan di tempat lain.</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Sedang digunakan</translation>
+        </message>
+        <message>
+            <source>Save public key</source>
+            <translation>Simpan kunci awam</translation>
+        </message>
+        <message>
+            <source>Make a new key</source>
+            <translation>Buat kunci baharu</translation>
+        </message>
+        <message>
+            <source>Add a key from a file</source>
+            <translation>Tambah kunci daripada fail</translation>
+        </message>
+        <message>
+            <source>Sign new messages</source>
+            <translation>Tandatangani mesej baharu</translation>
+        </message>
+        <message>
+            <source>Encrypt new messages</source>
+            <translation>Sulitkan mesej baharu</translation>
+        </message>
+        <message>
+            <source>Other people's keys</source>
+            <translation>Kunci orang lain</translation>
+        </message>
+        <message>
+            <source>Tick Checked once you've compared the fingerprint with its owner in person or by phone.</source>
+            <translation>Tandakan Telah disemak selepas anda membandingkan cap jari dengan pemiliknya secara bersemuka atau melalui telefon.</translation>
+        </message>
+        <message>
+            <source>Find a key</source>
+            <translation>Cari kunci</translation>
+        </message>
+        <message>
+            <source>Checked</source>
+            <translation>Telah disemak</translation>
+        </message>
+        <message>
+            <source>Checked for %1</source>
+            <translation>Telah disemak untuk %1</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsJunk</name>
         <message>
             <source>Add</source>
@@ -6381,6 +6872,10 @@ telah dibaca pada %4.</translation>
         <message>
             <source>mute unmute muted conversation ignore</source>
             <translation>redam nyahredam diredam perbualan abaikan</translation>
+        </message>
+        <message>
+            <source>encryption encrypt sign signed key pgp gpg openpgp fingerprint</source>
+            <translation>penyulitan sulitkan tersulit enkripsi tandatangan tandatangani kunci pgp gpg openpgp cap jari</translation>
         </message>
     </context>
     <context>

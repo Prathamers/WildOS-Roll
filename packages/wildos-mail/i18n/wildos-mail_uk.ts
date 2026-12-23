@@ -1547,6 +1547,81 @@
             <source>Original size</source>
             <translation>Оригінальний розмір</translation>
         </message>
+        <message>
+            <source>Sign</source>
+            <translation>Підписати</translation>
+        </message>
+        <message>
+            <source>Encrypt</source>
+            <translation>Зашифрувати</translation>
+        </message>
+        <message>
+            <source>Attach my public key</source>
+            <translation>Вкласти мій відкритий ключ</translation>
+        </message>
+        <message>
+            <source>Send without checking the key?</source>
+            <translation>Надіслати, не перевіривши ключ?</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.</source>
+            <translation>Ви не перевірили ключ для %1. Якщо він насправді не належить цій особі, повідомлення зможе прочитати хтось інший.</translation>
+        </message>
+        <message>
+            <source>Send this unencrypted?</source>
+            <translation>Надіслати без шифрування?</translation>
+        </message>
+        <message>
+            <source>You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.</source>
+            <translation>Ви відповідаєте на зашифроване повідомлення. Будь-хто, через кого проходить цей лист, зможе прочитати його разом із процитованими словами з оригіналу.</translation>
+        </message>
+        <message>
+            <source>Send unencrypted</source>
+            <translation>Надіслати без шифрування</translation>
+        </message>
+        <message>
+            <source>Encrypt and send</source>
+            <translation>Зашифрувати й надіслати</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComposeProtection</name>
+        <message>
+            <source>You need a key of your own for this address first.</source>
+            <translation>Спершу вам потрібен власний ключ для цієї адреси.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1, so this can't be encrypted for them.</source>
+            <translation>У вас немає ключа для %1, тому зашифрувати це для цього адресата неможливо.</translation>
+        </message>
+        <message>
+            <source>This answers an encrypted message, but won't be encrypted itself.</source>
+            <translation>Це відповідь на зашифроване повідомлення, але сама вона не буде зашифрована.</translation>
+        </message>
+        <message>
+            <source>This will be signed and encrypted.</source>
+            <translation>Це буде підписано й зашифровано.</translation>
+        </message>
+        <message>
+            <source>This will be encrypted, but not signed.</source>
+            <translation>Це буде зашифровано, але не підписано.</translation>
+        </message>
+        <message>
+            <source>This will be signed, not encrypted.</source>
+            <translation>Це буде підписано, але не зашифровано.</translation>
+        </message>
+        <message>
+            <source>The subject is encrypted too, but who it's to and when it's sent aren't.</source>
+            <translation>Тема теж шифрується, але те, кому й коли надіслано лист, не шифрується.</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1.</source>
+            <translation>Ви не перевірили ключ для %1.</translation>
+        </message>
+        <message>
+            <source>Encryption settings</source>
+            <translation>Параметри шифрування</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -1592,6 +1667,50 @@
         <message>
             <source>Template</source>
             <translation>Шаблон</translation>
+        </message>
+        <message>
+            <source>Not sent. You haven't checked the key for %1, so send it from Mail's own window.</source>
+            <translation>Не надіслано. Ви не перевірили ключ для %1, тому надішліть із власного вікна Пошти.</translation>
+        </message>
+        <message>
+            <source>Not sent. You don't have a key for %1, so it can't be encrypted for them.</source>
+            <translation>Не надіслано. У вас немає ключа для %1, тому зашифрувати для цього адресата неможливо.</translation>
+        </message>
+        <message>
+            <source>Not sent. You need a key of your own first: Settings, Accounts, Encryption.</source>
+            <translation>Не надіслано. Спершу вам потрібен власний ключ: Параметри, Облікові записи, Шифрування.</translation>
+        </message>
+        <message>
+            <source>Not sent, as the passphrase for your key wasn't given.</source>
+            <translation>Не надіслано, оскільки не введено парольну фразу вашого ключа.</translation>
+        </message>
+        <message>
+            <source>Not sent. That isn't the passphrase for your key.</source>
+            <translation>Не надіслано. Це не парольна фраза вашого ключа.</translation>
+        </message>
+        <message>
+            <source>Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.</source>
+            <translation>Не надіслано. Для підписання потрібна парольна фраза вашого ключа, тому надішліть із власного вікна Пошти.</translation>
+        </message>
+        <message>
+            <source>Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.</source>
+            <translation>Не надіслано. GnuPG, який підписує та шифрує пошту, не працює на цьому ПК.</translation>
+        </message>
+        <message>
+            <source>Not sent. The message couldn't be signed or encrypted.</source>
+            <translation>Не надіслано. Повідомлення не вдалося підписати або зашифрувати.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for this address yet. Make one in Settings, Accounts, Encryption.</source>
+            <translation>У вас ще немає ключа для цієї адреси. Створіть його в розділі Параметри, Облікові записи, Шифрування.</translation>
+        </message>
+        <message>
+            <source>Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.</source>
+            <translation>Зміни в цій чернетці не зберігаються: її має бути зашифровано, а у вас немає власного ключа для цієї адреси. Копія, яка вже є в Чернетках, не зашифрована.</translation>
+        </message>
+        <message>
+            <source>This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address.</source>
+            <translation>Ця чернетка не зберігається: її має бути зашифровано, а у вас немає власного ключа для цієї адреси.</translation>
         </message>
     </context>
     <context>
@@ -2554,6 +2673,88 @@
         <message>
             <source>Send</source>
             <translation>Надіслати</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyOffer</name>
+        <message>
+            <source>The key wasn't added</source>
+            <translation>Ключ не додано</translation>
+        </message>
+        <message>
+            <source>Add your key?</source>
+            <translation>Додати ваш ключ?</translation>
+        </message>
+        <message>
+            <source>Add these keys?</source>
+            <translation>Додати ці ключі?</translation>
+        </message>
+        <message>
+            <source>Add this key?</source>
+            <translation>Додати цей ключ?</translation>
+        </message>
+        <message>
+            <source>This file has a private key. Add it only if it's your own.</source>
+            <translation>У цьому файлі є закритий ключ. Додавайте його, лише якщо він ваш власний.</translation>
+        </message>
+        <message>
+            <source>A key can claim any name. Before trusting it, compare the fingerprint with its owner in person or by phone, then mark the key as checked.</source>
+            <translation>Ключ може заявляти будь-яке ім'я. Перш ніж довіряти йому, звірте відбиток із власником особисто або телефоном, а тоді позначте ключ як перевірений.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Відбиток: %1</translation>
+        </message>
+        <message>
+            <source>And %1 more</source>
+            <translation>І ще %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Закрити</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Скасувати</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Додати</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyRing</name>
+        <message>
+            <source>Stopped, as no passphrase was given.</source>
+            <translation>Зупинено, оскільки не введено парольну фразу.</translation>
+        </message>
+        <message>
+            <source>That isn't the passphrase for this key.</source>
+            <translation>Це не парольна фраза цього ключа.</translation>
+        </message>
+        <message>
+            <source>GnuPG, which looks after keys, isn't working on this PC.</source>
+            <translation>GnuPG, який опікується ключами, не працює на цьому ПК.</translation>
+        </message>
+        <message>
+            <source>There's no OpenPGP key in that file.</source>
+            <translation>У цьому файлі немає ключа OpenPGP.</translation>
+        </message>
+        <message>
+            <source>That key is damaged, so it wasn't added.</source>
+            <translation>Цей ключ пошкоджений, тому його не додано.</translation>
+        </message>
+        <message>
+            <source>That is somebody's private key. Mail won't add one that came in a message.</source>
+            <translation>Це чийсь закритий ключ. Пошта не додає такі ключі, отримані в повідомленні.</translation>
+        </message>
+        <message>
+            <source>That didn't work. Nothing was changed.</source>
+            <translation>Не вдалося. Нічого не змінено.</translation>
+        </message>
+        <message>
+            <source>Saved. Anyone can have this file: it only lets them write to you and check your signature.</source>
+            <translation>Збережено. Цей файл може мати будь-хто: він лише дає змогу писати вам і перевіряти ваш підпис.</translation>
         </message>
     </context>
     <context>
@@ -3742,6 +3943,26 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>Mute conversation</source>
             <translation>Вимкнути сповіщення бесіди</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Це повідомлення ще відкривається.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Цю чернетку не можна редагувати, доки вона не відкриється.</translation>
+        </message>
+        <message>
+            <source>Open Encryption under your account to make or add a key.</source>
+            <translation>Відкрийте «Шифрування» у своєму обліковому записі, щоб створити або додати ключ.</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Додати ключ відправника</translation>
+        </message>
+        <message>
+            <source>Added. Mark it as checked in Settings once you've compared the fingerprint.</source>
+            <translation>Додано. Позначте його як перевірений у параметрах, коли звірите відбиток.</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4183,6 +4404,14 @@ was read on %4.</source>
             <source>Find in this message</source>
             <translation>Знайти в цьому повідомленні</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Це повідомлення ще відкривається.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Цю чернетку не можна редагувати, доки вона не відкриється.</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4304,6 +4533,10 @@ was read on %4.</source>
                 <numerusform>%n нові повідомлення</numerusform>
                 <numerusform>%n нових повідомлень</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Your reply wasn't sent</source>
+            <translation>Вашу відповідь не надіслано</translation>
         </message>
     </context>
     <context>
@@ -4856,6 +5089,161 @@ was read on %4.</source>
         <message>
             <source>More sizes</source>
             <translation>Інші розміри</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProtectionNote</name>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Зашифровано</translation>
+        </message>
+        <message>
+            <source>Encrypted, but not signed, so it could be from anyone.</source>
+            <translation>Зашифровано, але не підписано, тож відправником міг бути будь-хто.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted, and is still opening.</source>
+            <translation>Це повідомлення зашифроване й ще відкривається.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: you don't have a key for this message.</source>
+            <translation>Неможливо розшифрувати: у вас немає ключа для цього повідомлення.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted. It opens once you give the passphrase for your key.</source>
+            <translation>Це повідомлення зашифроване. Воно відкриється, коли ви введете парольну фразу свого ключа.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: that isn't the passphrase for your key.</source>
+            <translation>Неможливо розшифрувати: це не парольна фраза вашого ключа.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted safely: the message was changed or damaged on its way, so none of it is shown.</source>
+            <translation>Неможливо безпечно розшифрувати: повідомлення змінено або пошкоджено в дорозі, тому нічого з нього не показано.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted with S/MIME, which Mail can't open. It opens in the app that has your certificate.</source>
+            <translation>Це повідомлення зашифровано за допомогою S/MIME, і Пошта не може його відкрити. Воно відкриється в програмі, яка має ваш сертифікат.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: GnuPG, which opens encrypted mail, isn't working on this PC.</source>
+            <translation>Неможливо розшифрувати: GnuPG, який відкриває зашифровану пошту, не працює на цьому ПК.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: the encrypted part is damaged.</source>
+            <translation>Неможливо розшифрувати: зашифрована частина пошкоджена.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 (verified)</source>
+            <translation>Підписано: %1 (перевірено)</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but this key isn't trusted yet. Compare its fingerprint with the sender's first.</source>
+            <translation>Підписано: %1, але цьому ключу ще немає довіри. Спершу звірте його відбиток із відправником.</translation>
+        </message>
+        <message>
+            <source>Signed by %1, not by %2, who the message says it's from.</source>
+            <translation>Підписано: %1, а не %2, від кого нібито надійшло повідомлення.</translation>
+        </message>
+        <message>
+            <source>someone else</source>
+            <translation>хтось інший</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but it wasn't sent as shown here.</source>
+            <translation>Підписано: %1, але лист надіслано не в такому вигляді, як показано тут.</translation>
+        </message>
+        <message>
+            <source>Signed, but you don't have the sender's key, so Mail can't tell who signed it.</source>
+            <translation>Підписано, але у вас немає ключа відправника, тому Пошта не може визначити, хто підписав.</translation>
+        </message>
+        <message>
+            <source>The signature is broken: the message was changed after it was signed, or damaged on its way.</source>
+            <translation>Підпис порушено: повідомлення змінено після підписання або пошкоджено в дорозі.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key or signature that has expired.</source>
+            <translation>Підписано: %1 ключем або підписом, термін дії якого минув.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key its owner has withdrawn. Don't rely on it.</source>
+            <translation>Підписано: %1 ключем, який власник відкликав. Не покладайтеся на нього.</translation>
+        </message>
+        <message>
+            <source>The signature can't be read, so Mail can't tell who signed it.</source>
+            <translation>Підпис не вдається прочитати, тому Пошта не може визначити, хто підписав.</translation>
+        </message>
+        <message>
+            <source>These parts of the message weren't signed or encrypted. Anyone could have added them.</source>
+            <translation>Ці частини повідомлення не були підписані або зашифровані. Їх міг додати будь-хто.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't encrypted, so they aren't shown.</source>
+            <translation>Частини цього повідомлення не були зашифровані, тому їх не показано.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't signed, so they aren't shown.</source>
+            <translation>Частини цього повідомлення не були підписані, тому їх не показано.</translation>
+        </message>
+        <message>
+            <source>The signed message is from %1.</source>
+            <translation>Підписане повідомлення від %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent to %1.</source>
+            <translation>Підписане повідомлення надіслано на адресу %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent on %1.</source>
+            <translation>Підписане повідомлення надіслано %1.</translation>
+        </message>
+        <message>
+            <source>Open it</source>
+            <translation>Відкрити</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Додати ключ відправника</translation>
+        </message>
+        <message>
+            <source>Key</source>
+            <translation>Ключ</translation>
+        </message>
+        <message>
+            <source>Show the sender's key</source>
+            <translation>Показати ключ відправника</translation>
+        </message>
+        <message>
+            <source>Hide them</source>
+            <translation>Сховати їх</translation>
+        </message>
+        <message>
+            <source>Show them</source>
+            <translation>Показати їх</translation>
+        </message>
+        <message>
+            <source>This is the key you trust for %1.</source>
+            <translation>Це ключ, якому ви довіряєте для %1.</translation>
+        </message>
+        <message>
+            <source>Compare this fingerprint with %1 in person or by phone, not by email. If every group is the same, the key is theirs.</source>
+            <translation>Звірте цей відбиток із %1 особисто або телефоном, а не електронною поштою. Якщо всі групи збігаються, ключ належить цій особі.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Відбиток: %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Закрити</translation>
+        </message>
+        <message>
+            <source>It's the same</source>
+            <translation>Збігається</translation>
         </message>
     </context>
     <context>
@@ -5930,6 +6318,109 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SettingsEncryption</name>
+        <message>
+            <source>Encryption</source>
+            <translation>Шифрування</translation>
+        </message>
+        <message>
+            <source>Sign mail so people know it's from you, and encrypt it so only they can read it</source>
+            <translation>Підписуйте пошту, щоб люди знали, що вона від вас, і шифруйте її, щоб прочитати могли лише вони</translation>
+        </message>
+        <message>
+            <source>Added.</source>
+            <translation>Додано.</translation>
+        </message>
+        <message>
+            <source>Add a key</source>
+            <translation>Додати ключ</translation>
+        </message>
+        <message>
+            <source>OpenPGP keys (*.asc *.gpg *.pgp *.key)</source>
+            <translation>Ключі OpenPGP (*.asc *.gpg *.pgp *.key)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Усі файли (*)</translation>
+        </message>
+        <message>
+            <source>Save your public key</source>
+            <translation>Збереження вашого відкритого ключа</translation>
+        </message>
+        <message>
+            <source>Withdrawn</source>
+            <translation>Відкликано</translation>
+        </message>
+        <message>
+            <source>Expired</source>
+            <translation>Термін дії минув</translation>
+        </message>
+        <message>
+            <source>Can't be used</source>
+            <translation>Неможливо використати</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Відбиток: %1</translation>
+        </message>
+        <message>
+            <source>Your keys</source>
+            <translation>Ваші ключі</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1 yet. Make one, or add the one you use elsewhere.</source>
+            <translation>У вас ще немає ключа для %1. Створіть його або додайте той, яким користуєтеся деінде.</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Використовується</translation>
+        </message>
+        <message>
+            <source>Save public key</source>
+            <translation>Зберегти відкритий ключ</translation>
+        </message>
+        <message>
+            <source>Make a new key</source>
+            <translation>Створити новий ключ</translation>
+        </message>
+        <message>
+            <source>Add a key from a file</source>
+            <translation>Додати ключ із файлу</translation>
+        </message>
+        <message>
+            <source>Sign new messages</source>
+            <translation>Підписувати нові повідомлення</translation>
+        </message>
+        <message>
+            <source>Encrypt new messages</source>
+            <translation>Шифрувати нові повідомлення</translation>
+        </message>
+        <message>
+            <source>Other people's keys</source>
+            <translation>Ключі інших людей</translation>
+        </message>
+        <message>
+            <source>Tick Checked once you've compared the fingerprint with its owner in person or by phone.</source>
+            <translation>Поставте позначку «Перевірено», коли звірите відбиток із власником особисто або телефоном.</translation>
+        </message>
+        <message>
+            <source>Find a key</source>
+            <translation>Знайти ключ</translation>
+        </message>
+        <message>
+            <source>Checked</source>
+            <translation>Перевірено</translation>
+        </message>
+        <message>
+            <source>Checked for %1</source>
+            <translation>Перевірено для %1</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsJunk</name>
         <message>
             <source>Add</source>
@@ -6397,6 +6888,10 @@ was read on %4.</source>
         <message>
             <source>mute unmute muted conversation ignore</source>
             <translation>вимкнути увімкнути звук сповіщення приглушити бесіда ігнорувати</translation>
+        </message>
+        <message>
+            <source>encryption encrypt sign signed key pgp gpg openpgp fingerprint</source>
+            <translation>шифрування зашифрувати підпис підписати підписаний ключ pgp gpg openpgp відбиток</translation>
         </message>
     </context>
     <context>

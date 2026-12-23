@@ -1547,6 +1547,81 @@
             <source>Original size</source>
             <translation>Оригинален размер</translation>
         </message>
+        <message>
+            <source>Sign</source>
+            <translation>Подписване</translation>
+        </message>
+        <message>
+            <source>Encrypt</source>
+            <translation>Шифроване</translation>
+        </message>
+        <message>
+            <source>Attach my public key</source>
+            <translation>Прикачване на моя публичен ключ</translation>
+        </message>
+        <message>
+            <source>Send without checking the key?</source>
+            <translation>Да се изпрати ли, без да проверите ключа?</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.</source>
+            <translation>Не сте проверили ключа за %1. Ако той не е наистина негов, някой друг може да прочете това съобщение.</translation>
+        </message>
+        <message>
+            <source>Send this unencrypted?</source>
+            <translation>Да се изпрати ли нешифровано?</translation>
+        </message>
+        <message>
+            <source>You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.</source>
+            <translation>Отговаряте на шифровано съобщение. Всеки, който обработва този имейл по пътя му, може да го прочете, заедно с цитираните от оригинала думи.</translation>
+        </message>
+        <message>
+            <source>Send unencrypted</source>
+            <translation>Изпращане без шифроване</translation>
+        </message>
+        <message>
+            <source>Encrypt and send</source>
+            <translation>Шифроване и изпращане</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComposeProtection</name>
+        <message>
+            <source>You need a key of your own for this address first.</source>
+            <translation>Първо ви трябва собствен ключ за този адрес.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1, so this can't be encrypted for them.</source>
+            <translation>Нямате ключ за %1, така че това не може да се шифрова за този получател.</translation>
+        </message>
+        <message>
+            <source>This answers an encrypted message, but won't be encrypted itself.</source>
+            <translation>Това е отговор на шифровано съобщение, но самият той няма да бъде шифрован.</translation>
+        </message>
+        <message>
+            <source>This will be signed and encrypted.</source>
+            <translation>Това ще бъде подписано и шифровано.</translation>
+        </message>
+        <message>
+            <source>This will be encrypted, but not signed.</source>
+            <translation>Това ще бъде шифровано, но не и подписано.</translation>
+        </message>
+        <message>
+            <source>This will be signed, not encrypted.</source>
+            <translation>Това ще бъде подписано, но не и шифровано.</translation>
+        </message>
+        <message>
+            <source>The subject is encrypted too, but who it's to and when it's sent aren't.</source>
+            <translation>Темата също е шифрована, но до кого е и кога се изпраща не са.</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1.</source>
+            <translation>Не сте проверили ключа за %1.</translation>
+        </message>
+        <message>
+            <source>Encryption settings</source>
+            <translation>Настройки за шифроване</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -1592,6 +1667,50 @@
         <message>
             <source>Template</source>
             <translation>Шаблон</translation>
+        </message>
+        <message>
+            <source>Not sent. You haven't checked the key for %1, so send it from Mail's own window.</source>
+            <translation>Не е изпратено. Не сте проверили ключа за %1, затова го изпратете от собствения прозорец на Поща.</translation>
+        </message>
+        <message>
+            <source>Not sent. You don't have a key for %1, so it can't be encrypted for them.</source>
+            <translation>Не е изпратено. Нямате ключ за %1, така че не може да се шифрова за този получател.</translation>
+        </message>
+        <message>
+            <source>Not sent. You need a key of your own first: Settings, Accounts, Encryption.</source>
+            <translation>Не е изпратено. Първо ви трябва собствен ключ: Настройки, Акаунти, Шифроване.</translation>
+        </message>
+        <message>
+            <source>Not sent, as the passphrase for your key wasn't given.</source>
+            <translation>Не е изпратено, тъй като паролната фраза за вашия ключ не беше въведена.</translation>
+        </message>
+        <message>
+            <source>Not sent. That isn't the passphrase for your key.</source>
+            <translation>Не е изпратено. Това не е паролната фраза за вашия ключ.</translation>
+        </message>
+        <message>
+            <source>Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.</source>
+            <translation>Не е изпратено. За подписването е нужна паролната фраза за вашия ключ, затова го изпратете от собствения прозорец на Поща.</translation>
+        </message>
+        <message>
+            <source>Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.</source>
+            <translation>Не е изпратено. GnuPG, който подписва и шифрова пощата, не работи на този компютър.</translation>
+        </message>
+        <message>
+            <source>Not sent. The message couldn't be signed or encrypted.</source>
+            <translation>Не е изпратено. Съобщението не можа да бъде подписано или шифровано.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for this address yet. Make one in Settings, Accounts, Encryption.</source>
+            <translation>Все още нямате ключ за този адрес. Създайте такъв в Настройки, Акаунти, Шифроване.</translation>
+        </message>
+        <message>
+            <source>Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.</source>
+            <translation>Промените в тази чернова не се запазват: тя трябва да бъде шифрована, а нямате собствен ключ за този адрес. Копието, което вече е в Чернови, не е шифровано.</translation>
+        </message>
+        <message>
+            <source>This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address.</source>
+            <translation>Тази чернова не се запазва: тя трябва да бъде шифрована, а нямате собствен ключ за този адрес.</translation>
         </message>
     </context>
     <context>
@@ -2550,6 +2669,88 @@
         <message>
             <source>Send</source>
             <translation>Изпращане</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyOffer</name>
+        <message>
+            <source>The key wasn't added</source>
+            <translation>Ключът не беше добавен</translation>
+        </message>
+        <message>
+            <source>Add your key?</source>
+            <translation>Да се добави ли вашият ключ?</translation>
+        </message>
+        <message>
+            <source>Add these keys?</source>
+            <translation>Да се добавят ли тези ключове?</translation>
+        </message>
+        <message>
+            <source>Add this key?</source>
+            <translation>Да се добави ли този ключ?</translation>
+        </message>
+        <message>
+            <source>This file has a private key. Add it only if it's your own.</source>
+            <translation>Този файл съдържа частен ключ. Добавете го само ако е ваш.</translation>
+        </message>
+        <message>
+            <source>A key can claim any name. Before trusting it, compare the fingerprint with its owner in person or by phone, then mark the key as checked.</source>
+            <translation>Един ключ може да носи всякакво име. Преди да му се доверите, сравнете отпечатъка със собственика лично или по телефона и тогава отбележете ключа като проверен.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Отпечатък: %1</translation>
+        </message>
+        <message>
+            <source>And %1 more</source>
+            <translation>И още %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Затваряне</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отказ</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Добавяне</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyRing</name>
+        <message>
+            <source>Stopped, as no passphrase was given.</source>
+            <translation>Спряно, тъй като не беше въведена паролна фраза.</translation>
+        </message>
+        <message>
+            <source>That isn't the passphrase for this key.</source>
+            <translation>Това не е паролната фраза за този ключ.</translation>
+        </message>
+        <message>
+            <source>GnuPG, which looks after keys, isn't working on this PC.</source>
+            <translation>GnuPG, който се грижи за ключовете, не работи на този компютър.</translation>
+        </message>
+        <message>
+            <source>There's no OpenPGP key in that file.</source>
+            <translation>В този файл няма ключ OpenPGP.</translation>
+        </message>
+        <message>
+            <source>That key is damaged, so it wasn't added.</source>
+            <translation>Ключът е повреден, затова не беше добавен.</translation>
+        </message>
+        <message>
+            <source>That is somebody's private key. Mail won't add one that came in a message.</source>
+            <translation>Това е нечий частен ключ. Поща няма да добави такъв, дошъл в съобщение.</translation>
+        </message>
+        <message>
+            <source>That didn't work. Nothing was changed.</source>
+            <translation>Това не се получи. Нищо не е променено.</translation>
+        </message>
+        <message>
+            <source>Saved. Anyone can have this file: it only lets them write to you and check your signature.</source>
+            <translation>Запазено. Всеки може да има този файл: той позволява само да ви пишат и да проверяват подписа ви.</translation>
         </message>
     </context>
     <context>
@@ -3738,6 +3939,26 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>Mute conversation</source>
             <translation>Заглушаване на разговора</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Това съобщение все още се отваря.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Тази чернова не може да се редактира, докато не се отвори.</translation>
+        </message>
+        <message>
+            <source>Open Encryption under your account to make or add a key.</source>
+            <translation>Отворете „Шифроване“ под вашия акаунт, за да създадете или добавите ключ.</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Добавяне на ключа на подателя</translation>
+        </message>
+        <message>
+            <source>Added. Mark it as checked in Settings once you've compared the fingerprint.</source>
+            <translation>Добавено. Отбележете го като проверен в Настройки, след като сравните отпечатъка.</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4178,6 +4399,14 @@ was read on %4.</source>
             <source>Find in this message</source>
             <translation>Търсене в това съобщение</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Това съобщение все още се отваря.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Тази чернова не може да се редактира, докато не се отвори.</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4298,6 +4527,10 @@ was read on %4.</source>
                 <numerusform>%n ново съобщение</numerusform>
                 <numerusform>%n нови съобщения</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Your reply wasn't sent</source>
+            <translation>Отговорът ви не беше изпратен</translation>
         </message>
     </context>
     <context>
@@ -4848,6 +5081,161 @@ was read on %4.</source>
         <message>
             <source>More sizes</source>
             <translation>Още размери</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProtectionNote</name>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Шифровано</translation>
+        </message>
+        <message>
+            <source>Encrypted, but not signed, so it could be from anyone.</source>
+            <translation>Шифровано, но не е подписано, така че може да е от всеки.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted, and is still opening.</source>
+            <translation>Това съобщение е шифровано и все още се отваря.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: you don't have a key for this message.</source>
+            <translation>Не може да се дешифрира: нямате ключ за това съобщение.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted. It opens once you give the passphrase for your key.</source>
+            <translation>Това съобщение е шифровано. Ще се отвори, след като въведете паролната фраза за вашия ключ.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: that isn't the passphrase for your key.</source>
+            <translation>Не може да се дешифрира: това не е паролната фраза за вашия ключ.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted safely: the message was changed or damaged on its way, so none of it is shown.</source>
+            <translation>Не може да се дешифрира безопасно: съобщението е променено или повредено по пътя, затова нищо от него не се показва.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted with S/MIME, which Mail can't open. It opens in the app that has your certificate.</source>
+            <translation>Това съобщение е шифровано със S/MIME, което Поща не може да отвори. Отваря се в приложението, което има вашия сертификат.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: GnuPG, which opens encrypted mail, isn't working on this PC.</source>
+            <translation>Не може да се дешифрира: GnuPG, който отваря шифрованата поща, не работи на този компютър.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: the encrypted part is damaged.</source>
+            <translation>Не може да се дешифрира: шифрованата част е повредена.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 (verified)</source>
+            <translation>Подписано от %1 (потвърдено)</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but this key isn't trusted yet. Compare its fingerprint with the sender's first.</source>
+            <translation>Подписано от %1, но на този ключ още не се вярва. Първо сравнете отпечатъка му с този на подателя.</translation>
+        </message>
+        <message>
+            <source>Signed by %1, not by %2, who the message says it's from.</source>
+            <translation>Подписано от %1, а не от %2, от когото съобщението твърди, че е.</translation>
+        </message>
+        <message>
+            <source>someone else</source>
+            <translation>някой друг</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but it wasn't sent as shown here.</source>
+            <translation>Подписано от %1, но не е изпратено така, както е показано тук.</translation>
+        </message>
+        <message>
+            <source>Signed, but you don't have the sender's key, so Mail can't tell who signed it.</source>
+            <translation>Подписано, но нямате ключа на подателя, затова Поща не може да разбере кой го е подписал.</translation>
+        </message>
+        <message>
+            <source>The signature is broken: the message was changed after it was signed, or damaged on its way.</source>
+            <translation>Подписът е нарушен: съобщението е променено след подписването или е повредено по пътя.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key or signature that has expired.</source>
+            <translation>Подписано от %1 с ключ или подпис, чийто срок е изтекъл.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key its owner has withdrawn. Don't rely on it.</source>
+            <translation>Подписано от %1 с ключ, който собственикът му е отменил. Не разчитайте на него.</translation>
+        </message>
+        <message>
+            <source>The signature can't be read, so Mail can't tell who signed it.</source>
+            <translation>Подписът не може да се прочете, затова Поща не може да разбере кой го е подписал.</translation>
+        </message>
+        <message>
+            <source>These parts of the message weren't signed or encrypted. Anyone could have added them.</source>
+            <translation>Тези части от съобщението не бяха нито подписани, нито шифровани. Всеки може да ги е добавил.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't encrypted, so they aren't shown.</source>
+            <translation>Части от това съобщение не бяха шифровани, затова не се показват.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't signed, so they aren't shown.</source>
+            <translation>Части от това съобщение не бяха подписани, затова не се показват.</translation>
+        </message>
+        <message>
+            <source>The signed message is from %1.</source>
+            <translation>Подписаното съобщение е от %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent to %1.</source>
+            <translation>Подписаното съобщение е изпратено до %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent on %1.</source>
+            <translation>Подписаното съобщение е изпратено на %1.</translation>
+        </message>
+        <message>
+            <source>Open it</source>
+            <translation>Отваряне</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Добавяне на ключа на подателя</translation>
+        </message>
+        <message>
+            <source>Key</source>
+            <translation>Ключ</translation>
+        </message>
+        <message>
+            <source>Show the sender's key</source>
+            <translation>Показване на ключа на подателя</translation>
+        </message>
+        <message>
+            <source>Hide them</source>
+            <translation>Скриване</translation>
+        </message>
+        <message>
+            <source>Show them</source>
+            <translation>Показване</translation>
+        </message>
+        <message>
+            <source>This is the key you trust for %1.</source>
+            <translation>Това е ключът, на който се доверявате за %1.</translation>
+        </message>
+        <message>
+            <source>Compare this fingerprint with %1 in person or by phone, not by email. If every group is the same, the key is theirs.</source>
+            <translation>Сравнете този отпечатък с %1 лично или по телефона, а не по имейл. Ако всяка група съвпада, ключът е негов.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Отпечатък: %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Затваряне</translation>
+        </message>
+        <message>
+            <source>It's the same</source>
+            <translation>Същият е</translation>
         </message>
     </context>
     <context>
@@ -5922,6 +6310,109 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SettingsEncryption</name>
+        <message>
+            <source>Encryption</source>
+            <translation>Шифроване</translation>
+        </message>
+        <message>
+            <source>Sign mail so people know it's from you, and encrypt it so only they can read it</source>
+            <translation>Подписвайте пощата, за да знаят хората, че е от вас, и я шифровайте, за да могат само те да я четат</translation>
+        </message>
+        <message>
+            <source>Added.</source>
+            <translation>Добавено.</translation>
+        </message>
+        <message>
+            <source>Add a key</source>
+            <translation>Добавяне на ключ</translation>
+        </message>
+        <message>
+            <source>OpenPGP keys (*.asc *.gpg *.pgp *.key)</source>
+            <translation>Ключове OpenPGP (*.asc *.gpg *.pgp *.key)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Всички файлове (*)</translation>
+        </message>
+        <message>
+            <source>Save your public key</source>
+            <translation>Запазване на вашия публичен ключ</translation>
+        </message>
+        <message>
+            <source>Withdrawn</source>
+            <translation>Отменен</translation>
+        </message>
+        <message>
+            <source>Expired</source>
+            <translation>Изтекъл</translation>
+        </message>
+        <message>
+            <source>Can't be used</source>
+            <translation>Не може да се използва</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Отпечатък: %1</translation>
+        </message>
+        <message>
+            <source>Your keys</source>
+            <translation>Вашите ключове</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1 yet. Make one, or add the one you use elsewhere.</source>
+            <translation>Все още нямате ключ за %1. Създайте такъв или добавете този, който използвате другаде.</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>В употреба</translation>
+        </message>
+        <message>
+            <source>Save public key</source>
+            <translation>Запазване на публичния ключ</translation>
+        </message>
+        <message>
+            <source>Make a new key</source>
+            <translation>Създаване на нов ключ</translation>
+        </message>
+        <message>
+            <source>Add a key from a file</source>
+            <translation>Добавяне на ключ от файл</translation>
+        </message>
+        <message>
+            <source>Sign new messages</source>
+            <translation>Подписване на новите съобщения</translation>
+        </message>
+        <message>
+            <source>Encrypt new messages</source>
+            <translation>Шифроване на новите съобщения</translation>
+        </message>
+        <message>
+            <source>Other people's keys</source>
+            <translation>Ключове на други хора</translation>
+        </message>
+        <message>
+            <source>Tick Checked once you've compared the fingerprint with its owner in person or by phone.</source>
+            <translation>Поставете отметка „Проверен“, след като сравните отпечатъка със собственика лично или по телефона.</translation>
+        </message>
+        <message>
+            <source>Find a key</source>
+            <translation>Намиране на ключ</translation>
+        </message>
+        <message>
+            <source>Checked</source>
+            <translation>Проверен</translation>
+        </message>
+        <message>
+            <source>Checked for %1</source>
+            <translation>Проверен за %1</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsJunk</name>
         <message>
             <source>Add</source>
@@ -6389,6 +6880,10 @@ was read on %4.</source>
         <message>
             <source>mute unmute muted conversation ignore</source>
             <translation>заглушаване включване звук заглушен разговор игнориране</translation>
+        </message>
+        <message>
+            <source>encryption encrypt sign signed key pgp gpg openpgp fingerprint</source>
+            <translation>шифроване шифровам подпис подписване ключ pgp gpg openpgp отпечатък</translation>
         </message>
     </context>
     <context>

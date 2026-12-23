@@ -18,6 +18,7 @@ pkg_check_modules(EBOOK REQUIRED IMPORTED_TARGET libebook-1.2)
 pkg_check_modules(EBACKEND REQUIRED IMPORTED_TARGET libebackend-1.2)
 pkg_check_modules(SQLITE REQUIRED IMPORTED_TARGET sqlite3)
 pkg_check_modules(GIO REQUIRED IMPORTED_TARGET gio-2.0)
+pkg_check_modules(GPGME REQUIRED IMPORTED_TARGET gpgme)
 
 qt_standard_project_setup(REQUIRES 6.8)
 
@@ -55,6 +56,8 @@ qt_add_qml_module(wildos-mail
         src/savedsearches.cpp src/savedsearches.h
         src/mailengine.cpp src/mailengine.h
         src/messageview.cpp src/messageview.h
+        src/crypt.cpp src/crypt.h
+        src/keyring.cpp src/keyring.h
         src/attachmentpreview.cpp src/attachmentpreview.h
         src/officepreview.cpp src/officepreview.h
         src/htmlview.cpp src/htmlview.h
@@ -103,6 +106,7 @@ target_link_libraries(wildos-mail PRIVATE Qt6::Widgets
     PkgConfig::EBOOK
     PkgConfig::EBACKEND
     PkgConfig::SQLITE
+    PkgConfig::GPGME
 )
 
 install(TARGETS wildos-mail RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})

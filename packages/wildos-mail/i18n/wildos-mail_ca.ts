@@ -1547,6 +1547,81 @@
             <source>Original size</source>
             <translation>Mida original</translation>
         </message>
+        <message>
+            <source>Sign</source>
+            <translation>Signa</translation>
+        </message>
+        <message>
+            <source>Encrypt</source>
+            <translation>Xifra</translation>
+        </message>
+        <message>
+            <source>Attach my public key</source>
+            <translation>Adjunta la meva clau pública</translation>
+        </message>
+        <message>
+            <source>Send without checking the key?</source>
+            <translation>Vols enviar sense comprovar la clau?</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.</source>
+            <translation>No has comprovat la clau de %1. Si no és realment seva, una altra persona podria llegir aquest missatge.</translation>
+        </message>
+        <message>
+            <source>Send this unencrypted?</source>
+            <translation>Vols enviar-ho sense xifrar?</translation>
+        </message>
+        <message>
+            <source>You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.</source>
+            <translation>Estàs responent un missatge xifrat. Qualsevol que manipuli aquest correu pel camí el podria llegir, incloses les paraules citades de l'original.</translation>
+        </message>
+        <message>
+            <source>Send unencrypted</source>
+            <translation>Envia sense xifrar</translation>
+        </message>
+        <message>
+            <source>Encrypt and send</source>
+            <translation>Xifra i envia</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComposeProtection</name>
+        <message>
+            <source>You need a key of your own for this address first.</source>
+            <translation>Primer necessites una clau pròpia per a aquesta adreça.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1, so this can't be encrypted for them.</source>
+            <translation>No tens cap clau per a %1, així que això no es pot xifrar per a aquesta adreça.</translation>
+        </message>
+        <message>
+            <source>This answers an encrypted message, but won't be encrypted itself.</source>
+            <translation>Això respon un missatge xifrat, però no es xifrarà.</translation>
+        </message>
+        <message>
+            <source>This will be signed and encrypted.</source>
+            <translation>Això se signarà i es xifrarà.</translation>
+        </message>
+        <message>
+            <source>This will be encrypted, but not signed.</source>
+            <translation>Això es xifrarà, però no se signarà.</translation>
+        </message>
+        <message>
+            <source>This will be signed, not encrypted.</source>
+            <translation>Això se signarà, però no es xifrarà.</translation>
+        </message>
+        <message>
+            <source>The subject is encrypted too, but who it's to and when it's sent aren't.</source>
+            <translation>L'assumpte també va xifrat, però els destinataris i el moment d'enviament no.</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1.</source>
+            <translation>No has comprovat la clau de %1.</translation>
+        </message>
+        <message>
+            <source>Encryption settings</source>
+            <translation>Configuració del xifratge</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -1592,6 +1667,50 @@
         <message>
             <source>Template</source>
             <translation>Plantilla</translation>
+        </message>
+        <message>
+            <source>Not sent. You haven't checked the key for %1, so send it from Mail's own window.</source>
+            <translation>No s'ha enviat. No has comprovat la clau de %1, així que envia'l des de la finestra del Correu.</translation>
+        </message>
+        <message>
+            <source>Not sent. You don't have a key for %1, so it can't be encrypted for them.</source>
+            <translation>No s'ha enviat. No tens cap clau per a %1, així que no es pot xifrar per a aquesta adreça.</translation>
+        </message>
+        <message>
+            <source>Not sent. You need a key of your own first: Settings, Accounts, Encryption.</source>
+            <translation>No s'ha enviat. Primer necessites una clau pròpia: Configuració, Comptes, Xifratge.</translation>
+        </message>
+        <message>
+            <source>Not sent, as the passphrase for your key wasn't given.</source>
+            <translation>No s'ha enviat, perquè no s'ha introduït la frase de contrasenya de la teva clau.</translation>
+        </message>
+        <message>
+            <source>Not sent. That isn't the passphrase for your key.</source>
+            <translation>No s'ha enviat. Aquesta no és la frase de contrasenya de la teva clau.</translation>
+        </message>
+        <message>
+            <source>Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.</source>
+            <translation>No s'ha enviat. Per signar-lo cal la frase de contrasenya de la teva clau, així que envia'l des de la finestra del Correu.</translation>
+        </message>
+        <message>
+            <source>Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.</source>
+            <translation>No s'ha enviat. El GnuPG, que signa i xifra el correu, no funciona en aquest PC.</translation>
+        </message>
+        <message>
+            <source>Not sent. The message couldn't be signed or encrypted.</source>
+            <translation>No s'ha enviat. No s'ha pogut signar ni xifrar el missatge.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for this address yet. Make one in Settings, Accounts, Encryption.</source>
+            <translation>Encara no tens cap clau per a aquesta adreça. Crea'n una a Configuració, Comptes, Xifratge.</translation>
+        </message>
+        <message>
+            <source>Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.</source>
+            <translation>Els canvis d'aquest esborrany no es desen: s'ha de xifrar i no tens cap clau pròpia per a aquesta adreça. La còpia que ja és a Esborranys no està xifrada.</translation>
+        </message>
+        <message>
+            <source>This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address.</source>
+            <translation>Aquest esborrany no es desa: s'ha de xifrar i no tens cap clau pròpia per a aquesta adreça.</translation>
         </message>
     </context>
     <context>
@@ -2550,6 +2669,88 @@
         <message>
             <source>Send</source>
             <translation>Envia</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyOffer</name>
+        <message>
+            <source>The key wasn't added</source>
+            <translation>No s'ha afegit la clau</translation>
+        </message>
+        <message>
+            <source>Add your key?</source>
+            <translation>Vols afegir la teva clau?</translation>
+        </message>
+        <message>
+            <source>Add these keys?</source>
+            <translation>Vols afegir aquestes claus?</translation>
+        </message>
+        <message>
+            <source>Add this key?</source>
+            <translation>Vols afegir aquesta clau?</translation>
+        </message>
+        <message>
+            <source>This file has a private key. Add it only if it's your own.</source>
+            <translation>Aquest fitxer conté una clau privada. Afegeix-la només si és teva.</translation>
+        </message>
+        <message>
+            <source>A key can claim any name. Before trusting it, compare the fingerprint with its owner in person or by phone, then mark the key as checked.</source>
+            <translation>Una clau pot dur qualsevol nom. Abans de confiar-hi, compara'n l'empremta digital amb el propietari en persona o per telèfon i després marca la clau com a comprovada.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Empremta digital: %1</translation>
+        </message>
+        <message>
+            <source>And %1 more</source>
+            <translation>I %1 més</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Tanca</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancel·la</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Afegeix</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyRing</name>
+        <message>
+            <source>Stopped, as no passphrase was given.</source>
+            <translation>S'ha aturat, perquè no s'ha introduït cap frase de contrasenya.</translation>
+        </message>
+        <message>
+            <source>That isn't the passphrase for this key.</source>
+            <translation>Aquesta no és la frase de contrasenya d'aquesta clau.</translation>
+        </message>
+        <message>
+            <source>GnuPG, which looks after keys, isn't working on this PC.</source>
+            <translation>El GnuPG, que gestiona les claus, no funciona en aquest PC.</translation>
+        </message>
+        <message>
+            <source>There's no OpenPGP key in that file.</source>
+            <translation>En aquest fitxer no hi ha cap clau OpenPGP.</translation>
+        </message>
+        <message>
+            <source>That key is damaged, so it wasn't added.</source>
+            <translation>La clau està malmesa, així que no s'ha afegit.</translation>
+        </message>
+        <message>
+            <source>That is somebody's private key. Mail won't add one that came in a message.</source>
+            <translation>Aquesta és la clau privada d'algú. El Correu no n'afegirà cap que hagi arribat en un missatge.</translation>
+        </message>
+        <message>
+            <source>That didn't work. Nothing was changed.</source>
+            <translation>No ha funcionat. No s'ha canviat res.</translation>
+        </message>
+        <message>
+            <source>Saved. Anyone can have this file: it only lets them write to you and check your signature.</source>
+            <translation>S'ha desat. Qualsevol pot tenir aquest fitxer: només permet escriure't i comprovar la teva signatura.</translation>
         </message>
     </context>
     <context>
@@ -3738,6 +3939,26 @@ Mou un compte amunt o avall: Alt+Amunt, Alt+Avall</translation>
             <source>Mute conversation</source>
             <translation>Silencia la conversa</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Aquest missatge encara s'està obrint.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Aquest esborrany no es pot editar fins que no s'obri.</translation>
+        </message>
+        <message>
+            <source>Open Encryption under your account to make or add a key.</source>
+            <translation>Obre Xifratge dins del teu compte per crear o afegir una clau.</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Afegeix la clau del remitent</translation>
+        </message>
+        <message>
+            <source>Added. Mark it as checked in Settings once you've compared the fingerprint.</source>
+            <translation>S'ha afegit. Marca-la com a comprovada a Configuració quan n'hagis comparat l'empremta digital.</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4178,6 +4399,14 @@ s'ha llegit el %4.</translation>
             <source>Find in this message</source>
             <translation>Cerca en aquest missatge</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Aquest missatge encara s'està obrint.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Aquest esborrany no es pot editar fins que no s'obri.</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4298,6 +4527,10 @@ s'ha llegit el %4.</translation>
                 <numerusform>%n missatge nou</numerusform>
                 <numerusform>%n missatges nous</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Your reply wasn't sent</source>
+            <translation>La teva resposta no s'ha enviat</translation>
         </message>
     </context>
     <context>
@@ -4848,6 +5081,161 @@ s'ha llegit el %4.</translation>
         <message>
             <source>More sizes</source>
             <translation>Més mides</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProtectionNote</name>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Xifrat</translation>
+        </message>
+        <message>
+            <source>Encrypted, but not signed, so it could be from anyone.</source>
+            <translation>Xifrat, però no signat, així que podria ser de qualsevol.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted, and is still opening.</source>
+            <translation>Aquest missatge està xifrat i encara s'està obrint.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: you don't have a key for this message.</source>
+            <translation>No es pot desxifrar: no tens cap clau per a aquest missatge.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted. It opens once you give the passphrase for your key.</source>
+            <translation>Aquest missatge està xifrat. S'obrirà quan introdueixis la frase de contrasenya de la teva clau.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: that isn't the passphrase for your key.</source>
+            <translation>No es pot desxifrar: aquesta no és la frase de contrasenya de la teva clau.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted safely: the message was changed or damaged on its way, so none of it is shown.</source>
+            <translation>No es pot desxifrar amb seguretat: el missatge s'ha modificat o malmès pel camí, així que no se'n mostra res.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted with S/MIME, which Mail can't open. It opens in the app that has your certificate.</source>
+            <translation>Aquest missatge està xifrat amb S/MIME, que el Correu no pot obrir. S'obre amb l'aplicació que té el teu certificat.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: GnuPG, which opens encrypted mail, isn't working on this PC.</source>
+            <translation>No es pot desxifrar: el GnuPG, que obre el correu xifrat, no funciona en aquest PC.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: the encrypted part is damaged.</source>
+            <translation>No es pot desxifrar: la part xifrada està malmesa.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 (verified)</source>
+            <translation>Signat per %1 (verificat)</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but this key isn't trusted yet. Compare its fingerprint with the sender's first.</source>
+            <translation>Signat per %1, però encara no es confia en aquesta clau. Primer compara'n l'empremta digital amb la del remitent.</translation>
+        </message>
+        <message>
+            <source>Signed by %1, not by %2, who the message says it's from.</source>
+            <translation>Signat per %1, no per %2, que és de qui el missatge diu que ve.</translation>
+        </message>
+        <message>
+            <source>someone else</source>
+            <translation>una altra persona</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but it wasn't sent as shown here.</source>
+            <translation>Signat per %1, però no s'ha enviat tal com es mostra aquí.</translation>
+        </message>
+        <message>
+            <source>Signed, but you don't have the sender's key, so Mail can't tell who signed it.</source>
+            <translation>Signat, però no tens la clau del remitent, així que el Correu no pot saber qui l'ha signat.</translation>
+        </message>
+        <message>
+            <source>The signature is broken: the message was changed after it was signed, or damaged on its way.</source>
+            <translation>La signatura està trencada: el missatge s'ha modificat després de signar-se, o s'ha malmès pel camí.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key or signature that has expired.</source>
+            <translation>Signat per %1 amb una clau o una signatura caducades.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key its owner has withdrawn. Don't rely on it.</source>
+            <translation>Signat per %1 amb una clau que el propietari ha revocat. No te'n refiïs.</translation>
+        </message>
+        <message>
+            <source>The signature can't be read, so Mail can't tell who signed it.</source>
+            <translation>La signatura no es pot llegir, així que el Correu no pot saber qui l'ha signat.</translation>
+        </message>
+        <message>
+            <source>These parts of the message weren't signed or encrypted. Anyone could have added them.</source>
+            <translation>Aquestes parts del missatge no estaven signades ni xifrades. Qualsevol les pot haver afegides.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't encrypted, so they aren't shown.</source>
+            <translation>Algunes parts d'aquest missatge no estaven xifrades, així que no es mostren.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't signed, so they aren't shown.</source>
+            <translation>Algunes parts d'aquest missatge no estaven signades, així que no es mostren.</translation>
+        </message>
+        <message>
+            <source>The signed message is from %1.</source>
+            <translation>El missatge signat és de %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent to %1.</source>
+            <translation>El missatge signat es va enviar a %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent on %1.</source>
+            <translation>El missatge signat es va enviar el %1.</translation>
+        </message>
+        <message>
+            <source>Open it</source>
+            <translation>Obre'l</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Afegeix la clau del remitent</translation>
+        </message>
+        <message>
+            <source>Key</source>
+            <translation>Clau</translation>
+        </message>
+        <message>
+            <source>Show the sender's key</source>
+            <translation>Mostra la clau del remitent</translation>
+        </message>
+        <message>
+            <source>Hide them</source>
+            <translation>Amaga-les</translation>
+        </message>
+        <message>
+            <source>Show them</source>
+            <translation>Mostra-les</translation>
+        </message>
+        <message>
+            <source>This is the key you trust for %1.</source>
+            <translation>Aquesta és la clau en què confies per a %1.</translation>
+        </message>
+        <message>
+            <source>Compare this fingerprint with %1 in person or by phone, not by email. If every group is the same, the key is theirs.</source>
+            <translation>Compara aquesta empremta digital amb %1 en persona o per telèfon, no per correu. Si tots els grups coincideixen, la clau és seva.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Empremta digital: %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Tanca</translation>
+        </message>
+        <message>
+            <source>It's the same</source>
+            <translation>És la mateixa</translation>
         </message>
     </context>
     <context>
@@ -5922,6 +6310,109 @@ s'ha llegit el %4.</translation>
         </message>
     </context>
     <context>
+        <name>SettingsEncryption</name>
+        <message>
+            <source>Encryption</source>
+            <translation>Xifratge</translation>
+        </message>
+        <message>
+            <source>Sign mail so people know it's from you, and encrypt it so only they can read it</source>
+            <translation>Signa el correu perquè se sàpiga que és teu, i xifra'l perquè només els destinataris el puguin llegir</translation>
+        </message>
+        <message>
+            <source>Added.</source>
+            <translation>S'ha afegit.</translation>
+        </message>
+        <message>
+            <source>Add a key</source>
+            <translation>Afegeix una clau</translation>
+        </message>
+        <message>
+            <source>OpenPGP keys (*.asc *.gpg *.pgp *.key)</source>
+            <translation>Claus OpenPGP (*.asc *.gpg *.pgp *.key)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Tots els fitxers (*)</translation>
+        </message>
+        <message>
+            <source>Save your public key</source>
+            <translation>Desa la teva clau pública</translation>
+        </message>
+        <message>
+            <source>Withdrawn</source>
+            <translation>Revocada</translation>
+        </message>
+        <message>
+            <source>Expired</source>
+            <translation>Caducada</translation>
+        </message>
+        <message>
+            <source>Can't be used</source>
+            <translation>No es pot fer servir</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Empremta digital: %1</translation>
+        </message>
+        <message>
+            <source>Your keys</source>
+            <translation>Les teves claus</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1 yet. Make one, or add the one you use elsewhere.</source>
+            <translation>Encara no tens cap clau per a %1. Crea'n una o afegeix la que fas servir en un altre lloc.</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>En ús</translation>
+        </message>
+        <message>
+            <source>Save public key</source>
+            <translation>Desa la clau pública</translation>
+        </message>
+        <message>
+            <source>Make a new key</source>
+            <translation>Crea una clau nova</translation>
+        </message>
+        <message>
+            <source>Add a key from a file</source>
+            <translation>Afegeix una clau des d'un fitxer</translation>
+        </message>
+        <message>
+            <source>Sign new messages</source>
+            <translation>Signa els missatges nous</translation>
+        </message>
+        <message>
+            <source>Encrypt new messages</source>
+            <translation>Xifra els missatges nous</translation>
+        </message>
+        <message>
+            <source>Other people's keys</source>
+            <translation>Claus d'altres persones</translation>
+        </message>
+        <message>
+            <source>Tick Checked once you've compared the fingerprint with its owner in person or by phone.</source>
+            <translation>Marca «Comprovada» quan hagis comparat l'empremta digital amb el propietari en persona o per telèfon.</translation>
+        </message>
+        <message>
+            <source>Find a key</source>
+            <translation>Cerca una clau</translation>
+        </message>
+        <message>
+            <source>Checked</source>
+            <translation>Comprovada</translation>
+        </message>
+        <message>
+            <source>Checked for %1</source>
+            <translation>Comprovada per a %1</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsJunk</name>
         <message>
             <source>Add</source>
@@ -6389,6 +6880,10 @@ s'ha llegit el %4.</translation>
         <message>
             <source>mute unmute muted conversation ignore</source>
             <translation>silenciar deixar silenciada conversa ignorar</translation>
+        </message>
+        <message>
+            <source>encryption encrypt sign signed key pgp gpg openpgp fingerprint</source>
+            <translation>xifratge xifrar signar signat clau pgp gpg openpgp empremta</translation>
         </message>
     </context>
     <context>

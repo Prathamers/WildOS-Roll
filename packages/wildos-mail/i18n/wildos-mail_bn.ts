@@ -1547,6 +1547,81 @@
             <source>Original size</source>
             <translation>আসল আকার</translation>
         </message>
+        <message>
+            <source>Sign</source>
+            <translation>স্বাক্ষর করুন</translation>
+        </message>
+        <message>
+            <source>Encrypt</source>
+            <translation>এনক্রিপ্ট করুন</translation>
+        </message>
+        <message>
+            <source>Attach my public key</source>
+            <translation>আমার পাবলিক কী সংযুক্ত করুন</translation>
+        </message>
+        <message>
+            <source>Send without checking the key?</source>
+            <translation>কী যাচাই না করেই পাঠাবেন?</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.</source>
+            <translation>আপনি %1-এর কী যাচাই করেননি। এটি সত্যিই তাঁর না হলে অন্য কেউ এই বার্তা পড়তে পারে।</translation>
+        </message>
+        <message>
+            <source>Send this unencrypted?</source>
+            <translation>এটি এনক্রিপ্ট ছাড়া পাঠাবেন?</translation>
+        </message>
+        <message>
+            <source>You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.</source>
+            <translation>আপনি একটি এনক্রিপ্ট করা বার্তার উত্তর দিচ্ছেন। পথে যে কেউ এই ইমেল হাতে পায়, সে মূল বার্তা থেকে উদ্ধৃত কথাসহ এটি পড়তে পারে।</translation>
+        </message>
+        <message>
+            <source>Send unencrypted</source>
+            <translation>এনক্রিপ্ট ছাড়া পাঠান</translation>
+        </message>
+        <message>
+            <source>Encrypt and send</source>
+            <translation>এনক্রিপ্ট করে পাঠান</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComposeProtection</name>
+        <message>
+            <source>You need a key of your own for this address first.</source>
+            <translation>আগে এই ঠিকানার জন্য আপনার নিজের একটি কী দরকার।</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1, so this can't be encrypted for them.</source>
+            <translation>%1-এর কোনো কী আপনার কাছে নেই, তাই তাঁর জন্য এটি এনক্রিপ্ট করা যাবে না।</translation>
+        </message>
+        <message>
+            <source>This answers an encrypted message, but won't be encrypted itself.</source>
+            <translation>এটি একটি এনক্রিপ্ট করা বার্তার উত্তর, কিন্তু নিজে এনক্রিপ্ট করা হবে না।</translation>
+        </message>
+        <message>
+            <source>This will be signed and encrypted.</source>
+            <translation>এটি স্বাক্ষর ও এনক্রিপ্ট করা হবে।</translation>
+        </message>
+        <message>
+            <source>This will be encrypted, but not signed.</source>
+            <translation>এটি এনক্রিপ্ট করা হবে, কিন্তু স্বাক্ষর করা হবে না।</translation>
+        </message>
+        <message>
+            <source>This will be signed, not encrypted.</source>
+            <translation>এটি স্বাক্ষর করা হবে, এনক্রিপ্ট করা হবে না।</translation>
+        </message>
+        <message>
+            <source>The subject is encrypted too, but who it's to and when it's sent aren't.</source>
+            <translation>বিষয়ও এনক্রিপ্ট করা, কিন্তু কাকে ও কখন পাঠানো হচ্ছে তা নয়।</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1.</source>
+            <translation>আপনি %1-এর কী যাচাই করেননি।</translation>
+        </message>
+        <message>
+            <source>Encryption settings</source>
+            <translation>এনক্রিপশন সেটিংস</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -1592,6 +1667,50 @@
         <message>
             <source>Template</source>
             <translation>টেমপ্লেট</translation>
+        </message>
+        <message>
+            <source>Not sent. You haven't checked the key for %1, so send it from Mail's own window.</source>
+            <translation>পাঠানো হয়নি। আপনি %1-এর কী যাচাই করেননি, তাই মেইলের নিজস্ব উইন্ডো থেকে পাঠান।</translation>
+        </message>
+        <message>
+            <source>Not sent. You don't have a key for %1, so it can't be encrypted for them.</source>
+            <translation>পাঠানো হয়নি। %1-এর কোনো কী আপনার কাছে নেই, তাই তাঁর জন্য এটি এনক্রিপ্ট করা যাবে না।</translation>
+        </message>
+        <message>
+            <source>Not sent. You need a key of your own first: Settings, Accounts, Encryption.</source>
+            <translation>পাঠানো হয়নি। আগে আপনার নিজের একটি কী দরকার: সেটিংস, অ্যাকাউন্ট, এনক্রিপশন।</translation>
+        </message>
+        <message>
+            <source>Not sent, as the passphrase for your key wasn't given.</source>
+            <translation>পাঠানো হয়নি, কারণ আপনার কীয়ের পাসফ্রেজ দেওয়া হয়নি।</translation>
+        </message>
+        <message>
+            <source>Not sent. That isn't the passphrase for your key.</source>
+            <translation>পাঠানো হয়নি। এটি আপনার কীয়ের পাসফ্রেজ নয়।</translation>
+        </message>
+        <message>
+            <source>Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.</source>
+            <translation>পাঠানো হয়নি। এটি স্বাক্ষর করতে আপনার কীয়ের পাসফ্রেজ লাগবে, তাই মেইলের নিজস্ব উইন্ডো থেকে পাঠান।</translation>
+        </message>
+        <message>
+            <source>Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.</source>
+            <translation>পাঠানো হয়নি। মেল স্বাক্ষর ও এনক্রিপ্ট করে যে GnuPG, তা এই পিসিতে কাজ করছে না।</translation>
+        </message>
+        <message>
+            <source>Not sent. The message couldn't be signed or encrypted.</source>
+            <translation>পাঠানো হয়নি। বার্তাটি স্বাক্ষর বা এনক্রিপ্ট করা যায়নি।</translation>
+        </message>
+        <message>
+            <source>You don't have a key for this address yet. Make one in Settings, Accounts, Encryption.</source>
+            <translation>এই ঠিকানার জন্য আপনার এখনো কোনো কী নেই। সেটিংস, অ্যাকাউন্ট, এনক্রিপশনে গিয়ে একটি তৈরি করুন।</translation>
+        </message>
+        <message>
+            <source>Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.</source>
+            <translation>এই খসড়ার পরিবর্তনগুলো সংরক্ষণ করা হচ্ছে না: এটি এনক্রিপ্ট করার কথা, আর এই ঠিকানার জন্য আপনার নিজের কোনো কী নেই। খসড়ায় আগে থেকে থাকা কপিটি এনক্রিপ্ট করা নয়।</translation>
+        </message>
+        <message>
+            <source>This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address.</source>
+            <translation>এই খসড়া সংরক্ষণ করা হচ্ছে না: এটি এনক্রিপ্ট করার কথা, আর এই ঠিকানার জন্য আপনার নিজের কোনো কী নেই।</translation>
         </message>
     </context>
     <context>
@@ -2550,6 +2669,88 @@
         <message>
             <source>Send</source>
             <translation>পাঠান</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyOffer</name>
+        <message>
+            <source>The key wasn't added</source>
+            <translation>কীটি যোগ করা হয়নি</translation>
+        </message>
+        <message>
+            <source>Add your key?</source>
+            <translation>আপনার কী যোগ করবেন?</translation>
+        </message>
+        <message>
+            <source>Add these keys?</source>
+            <translation>এই কীগুলো যোগ করবেন?</translation>
+        </message>
+        <message>
+            <source>Add this key?</source>
+            <translation>এই কী যোগ করবেন?</translation>
+        </message>
+        <message>
+            <source>This file has a private key. Add it only if it's your own.</source>
+            <translation>এই ফাইলে একটি প্রাইভেট কী আছে। এটি আপনার নিজের হলেই কেবল যোগ করুন।</translation>
+        </message>
+        <message>
+            <source>A key can claim any name. Before trusting it, compare the fingerprint with its owner in person or by phone, then mark the key as checked.</source>
+            <translation>একটি কী যেকোনো নাম দাবি করতে পারে। এটিকে বিশ্বাস করার আগে সামনাসামনি বা ফোনে মালিকের সাথে ফিঙ্গারপ্রিন্ট মিলিয়ে নিন, তারপর কীটি যাচাই করা হয়েছে বলে চিহ্নিত করুন।</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>ফিঙ্গারপ্রিন্ট: %1</translation>
+        </message>
+        <message>
+            <source>And %1 more</source>
+            <translation>এবং আরও %1টি</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>বন্ধ করুন</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>বাতিল</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>যোগ করুন</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyRing</name>
+        <message>
+            <source>Stopped, as no passphrase was given.</source>
+            <translation>থামানো হয়েছে, কারণ কোনো পাসফ্রেজ দেওয়া হয়নি।</translation>
+        </message>
+        <message>
+            <source>That isn't the passphrase for this key.</source>
+            <translation>এটি এই কীয়ের পাসফ্রেজ নয়।</translation>
+        </message>
+        <message>
+            <source>GnuPG, which looks after keys, isn't working on this PC.</source>
+            <translation>কী দেখাশোনা করে যে GnuPG, তা এই পিসিতে কাজ করছে না।</translation>
+        </message>
+        <message>
+            <source>There's no OpenPGP key in that file.</source>
+            <translation>ওই ফাইলে কোনো OpenPGP কী নেই।</translation>
+        </message>
+        <message>
+            <source>That key is damaged, so it wasn't added.</source>
+            <translation>কীটি নষ্ট, তাই এটি যোগ করা হয়নি।</translation>
+        </message>
+        <message>
+            <source>That is somebody's private key. Mail won't add one that came in a message.</source>
+            <translation>এটি কারও প্রাইভেট কী। বার্তায় আসা এমন কী মেইল যোগ করবে না।</translation>
+        </message>
+        <message>
+            <source>That didn't work. Nothing was changed.</source>
+            <translation>এটি কাজ করেনি। কিছুই বদলানো হয়নি।</translation>
+        </message>
+        <message>
+            <source>Saved. Anyone can have this file: it only lets them write to you and check your signature.</source>
+            <translation>সংরক্ষণ করা হয়েছে। যে কেউ এই ফাইলটি পেতে পারে: এটি দিয়ে শুধু আপনাকে লেখা ও আপনার স্বাক্ষর যাচাই করা যায়।</translation>
         </message>
     </context>
     <context>
@@ -3738,6 +3939,26 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>Mute conversation</source>
             <translation>কথোপকথন মিউট করুন</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>এই বার্তাটি এখনো খুলছে।</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>না খোলা পর্যন্ত এই খসড়া সম্পাদনা করা যাবে না।</translation>
+        </message>
+        <message>
+            <source>Open Encryption under your account to make or add a key.</source>
+            <translation>কী তৈরি বা যোগ করতে আপনার অ্যাকাউন্টের অধীনে এনক্রিপশন খুলুন।</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>প্রেরকের কী যোগ করুন</translation>
+        </message>
+        <message>
+            <source>Added. Mark it as checked in Settings once you've compared the fingerprint.</source>
+            <translation>যোগ করা হয়েছে। ফিঙ্গারপ্রিন্ট মিলিয়ে নেওয়ার পর সেটিংসে এটিকে যাচাই করা হয়েছে বলে চিহ্নিত করুন।</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4178,6 +4399,14 @@ was read on %4.</source>
             <source>Find in this message</source>
             <translation>এই বার্তায় খুঁজুন</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>এই বার্তাটি এখনো খুলছে।</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>না খোলা পর্যন্ত এই খসড়া সম্পাদনা করা যাবে না।</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4298,6 +4527,10 @@ was read on %4.</source>
                 <numerusform>%nটি নতুন বার্তা</numerusform>
                 <numerusform>%nটি নতুন বার্তা</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Your reply wasn't sent</source>
+            <translation>আপনার উত্তর পাঠানো হয়নি</translation>
         </message>
     </context>
     <context>
@@ -4848,6 +5081,161 @@ was read on %4.</source>
         <message>
             <source>More sizes</source>
             <translation>আরও আকার</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProtectionNote</name>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>এনক্রিপ্ট করা</translation>
+        </message>
+        <message>
+            <source>Encrypted, but not signed, so it could be from anyone.</source>
+            <translation>এনক্রিপ্ট করা, কিন্তু স্বাক্ষরিত নয়, তাই এটি যে কারও কাছ থেকে আসতে পারে।</translation>
+        </message>
+        <message>
+            <source>This message is encrypted, and is still opening.</source>
+            <translation>এই বার্তাটি এনক্রিপ্ট করা, এবং এখনো খুলছে।</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: you don't have a key for this message.</source>
+            <translation>ডিক্রিপ্ট করা যাচ্ছে না: এই বার্তার জন্য আপনার কাছে কোনো কী নেই।</translation>
+        </message>
+        <message>
+            <source>This message is encrypted. It opens once you give the passphrase for your key.</source>
+            <translation>এই বার্তাটি এনক্রিপ্ট করা। আপনার কীয়ের পাসফ্রেজ দিলে এটি খুলবে।</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: that isn't the passphrase for your key.</source>
+            <translation>ডিক্রিপ্ট করা যাচ্ছে না: এটি আপনার কীয়ের পাসফ্রেজ নয়।</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted safely: the message was changed or damaged on its way, so none of it is shown.</source>
+            <translation>নিরাপদে ডিক্রিপ্ট করা যাচ্ছে না: পথে বার্তাটি বদলানো হয়েছে বা নষ্ট হয়েছে, তাই এর কিছুই দেখানো হচ্ছে না।</translation>
+        </message>
+        <message>
+            <source>This message is encrypted with S/MIME, which Mail can't open. It opens in the app that has your certificate.</source>
+            <translation>এই বার্তাটি S/MIME দিয়ে এনক্রিপ্ট করা, যা মেইল খুলতে পারে না। যে অ্যাপে আপনার সার্টিফিকেট আছে সেখানে এটি খোলে।</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: GnuPG, which opens encrypted mail, isn't working on this PC.</source>
+            <translation>ডিক্রিপ্ট করা যাচ্ছে না: এনক্রিপ্ট করা মেল খোলে যে GnuPG, তা এই পিসিতে কাজ করছে না।</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: the encrypted part is damaged.</source>
+            <translation>ডিক্রিপ্ট করা যাচ্ছে না: এনক্রিপ্ট করা অংশটি নষ্ট।</translation>
+        </message>
+        <message>
+            <source>Signed by %1 (verified)</source>
+            <translation>%1 স্বাক্ষর করেছেন (যাচাইকৃত)</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but this key isn't trusted yet. Compare its fingerprint with the sender's first.</source>
+            <translation>%1 স্বাক্ষর করেছেন, কিন্তু এই কী এখনো বিশ্বস্ত নয়। আগে এর ফিঙ্গারপ্রিন্ট প্রেরকের সাথে মিলিয়ে নিন।</translation>
+        </message>
+        <message>
+            <source>Signed by %1, not by %2, who the message says it's from.</source>
+            <translation>%1 স্বাক্ষর করেছেন, %2 নন, অথচ বার্তাটি বলছে এটি তাঁর কাছ থেকে।</translation>
+        </message>
+        <message>
+            <source>someone else</source>
+            <translation>অন্য কেউ</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but it wasn't sent as shown here.</source>
+            <translation>%1 স্বাক্ষর করেছেন, কিন্তু এখানে যেভাবে দেখানো হচ্ছে সেভাবে এটি পাঠানো হয়নি।</translation>
+        </message>
+        <message>
+            <source>Signed, but you don't have the sender's key, so Mail can't tell who signed it.</source>
+            <translation>স্বাক্ষরিত, কিন্তু আপনার কাছে প্রেরকের কী নেই, তাই কে স্বাক্ষর করেছেন মেইল তা বলতে পারছে না।</translation>
+        </message>
+        <message>
+            <source>The signature is broken: the message was changed after it was signed, or damaged on its way.</source>
+            <translation>স্বাক্ষরটি ভাঙা: স্বাক্ষরের পর বার্তাটি বদলানো হয়েছে, বা পথে নষ্ট হয়েছে।</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key or signature that has expired.</source>
+            <translation>%1 এমন কী বা স্বাক্ষর দিয়ে স্বাক্ষর করেছেন যার মেয়াদ শেষ।</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key its owner has withdrawn. Don't rely on it.</source>
+            <translation>%1 এমন একটি কী দিয়ে স্বাক্ষর করেছেন যা এর মালিক প্রত্যাহার করেছেন। এর ওপর ভরসা করবেন না।</translation>
+        </message>
+        <message>
+            <source>The signature can't be read, so Mail can't tell who signed it.</source>
+            <translation>স্বাক্ষরটি পড়া যাচ্ছে না, তাই কে স্বাক্ষর করেছেন মেইল তা বলতে পারছে না।</translation>
+        </message>
+        <message>
+            <source>These parts of the message weren't signed or encrypted. Anyone could have added them.</source>
+            <translation>বার্তার এই অংশগুলো স্বাক্ষরিত বা এনক্রিপ্ট করা ছিল না। যে কেউ এগুলো যোগ করে থাকতে পারে।</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't encrypted, so they aren't shown.</source>
+            <translation>এই বার্তার কিছু অংশ এনক্রিপ্ট করা ছিল না, তাই সেগুলো দেখানো হচ্ছে না।</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't signed, so they aren't shown.</source>
+            <translation>এই বার্তার কিছু অংশ স্বাক্ষরিত ছিল না, তাই সেগুলো দেখানো হচ্ছে না।</translation>
+        </message>
+        <message>
+            <source>The signed message is from %1.</source>
+            <translation>স্বাক্ষরিত বার্তাটি %1-এর কাছ থেকে।</translation>
+        </message>
+        <message>
+            <source>The signed message was sent to %1.</source>
+            <translation>স্বাক্ষরিত বার্তাটি %1-এর কাছে পাঠানো হয়েছিল।</translation>
+        </message>
+        <message>
+            <source>The signed message was sent on %1.</source>
+            <translation>স্বাক্ষরিত বার্তাটি %1 তারিখে পাঠানো হয়েছিল।</translation>
+        </message>
+        <message>
+            <source>Open it</source>
+            <translation>এটি খুলুন</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>প্রেরকের কী যোগ করুন</translation>
+        </message>
+        <message>
+            <source>Key</source>
+            <translation>কী</translation>
+        </message>
+        <message>
+            <source>Show the sender's key</source>
+            <translation>প্রেরকের কী দেখান</translation>
+        </message>
+        <message>
+            <source>Hide them</source>
+            <translation>লুকান</translation>
+        </message>
+        <message>
+            <source>Show them</source>
+            <translation>সেগুলো দেখান</translation>
+        </message>
+        <message>
+            <source>This is the key you trust for %1.</source>
+            <translation>%1-এর জন্য আপনি এই কীটিকেই বিশ্বাস করেন।</translation>
+        </message>
+        <message>
+            <source>Compare this fingerprint with %1 in person or by phone, not by email. If every group is the same, the key is theirs.</source>
+            <translation>এই ফিঙ্গারপ্রিন্টটি %1-এর সাথে সামনাসামনি বা ফোনে মিলিয়ে নিন, ইমেলে নয়। প্রতিটি গ্রুপ একই হলে কীটি তাঁরই।</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>ফিঙ্গারপ্রিন্ট: %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>বন্ধ করুন</translation>
+        </message>
+        <message>
+            <source>It's the same</source>
+            <translation>এটি একই</translation>
         </message>
     </context>
     <context>
@@ -5922,6 +6310,109 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SettingsEncryption</name>
+        <message>
+            <source>Encryption</source>
+            <translation>এনক্রিপশন</translation>
+        </message>
+        <message>
+            <source>Sign mail so people know it's from you, and encrypt it so only they can read it</source>
+            <translation>মেল স্বাক্ষর করুন যাতে সবাই জানে এটি আপনার কাছ থেকে, আর এনক্রিপ্ট করুন যাতে শুধু তাঁরাই পড়তে পারেন</translation>
+        </message>
+        <message>
+            <source>Added.</source>
+            <translation>যোগ করা হয়েছে।</translation>
+        </message>
+        <message>
+            <source>Add a key</source>
+            <translation>একটি কী যোগ করুন</translation>
+        </message>
+        <message>
+            <source>OpenPGP keys (*.asc *.gpg *.pgp *.key)</source>
+            <translation>OpenPGP কী (*.asc *.gpg *.pgp *.key)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>সব ফাইল (*)</translation>
+        </message>
+        <message>
+            <source>Save your public key</source>
+            <translation>আপনার পাবলিক কী সংরক্ষণ করুন</translation>
+        </message>
+        <message>
+            <source>Withdrawn</source>
+            <translation>প্রত্যাহার করা</translation>
+        </message>
+        <message>
+            <source>Expired</source>
+            <translation>মেয়াদ শেষ</translation>
+        </message>
+        <message>
+            <source>Can't be used</source>
+            <translation>ব্যবহার করা যাবে না</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>ফিঙ্গারপ্রিন্ট: %1</translation>
+        </message>
+        <message>
+            <source>Your keys</source>
+            <translation>আপনার কী</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1 yet. Make one, or add the one you use elsewhere.</source>
+            <translation>%1-এর জন্য আপনার এখনো কোনো কী নেই। একটি তৈরি করুন, বা অন্য কোথাও যেটি ব্যবহার করেন সেটি যোগ করুন।</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>ব্যবহৃত হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Save public key</source>
+            <translation>পাবলিক কী সংরক্ষণ করুন</translation>
+        </message>
+        <message>
+            <source>Make a new key</source>
+            <translation>নতুন কী তৈরি করুন</translation>
+        </message>
+        <message>
+            <source>Add a key from a file</source>
+            <translation>ফাইল থেকে একটি কী যোগ করুন</translation>
+        </message>
+        <message>
+            <source>Sign new messages</source>
+            <translation>নতুন বার্তা স্বাক্ষর করুন</translation>
+        </message>
+        <message>
+            <source>Encrypt new messages</source>
+            <translation>নতুন বার্তা এনক্রিপ্ট করুন</translation>
+        </message>
+        <message>
+            <source>Other people's keys</source>
+            <translation>অন্যদের কী</translation>
+        </message>
+        <message>
+            <source>Tick Checked once you've compared the fingerprint with its owner in person or by phone.</source>
+            <translation>সামনাসামনি বা ফোনে মালিকের সাথে ফিঙ্গারপ্রিন্ট মিলিয়ে নেওয়ার পর “যাচাই করা হয়েছে” টিক দিন।</translation>
+        </message>
+        <message>
+            <source>Find a key</source>
+            <translation>একটি কী খুঁজুন</translation>
+        </message>
+        <message>
+            <source>Checked</source>
+            <translation>যাচাই করা হয়েছে</translation>
+        </message>
+        <message>
+            <source>Checked for %1</source>
+            <translation>%1-এর জন্য যাচাই করা হয়েছে</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsJunk</name>
         <message>
             <source>Add</source>
@@ -6389,6 +6880,10 @@ was read on %4.</source>
         <message>
             <source>mute unmute muted conversation ignore</source>
             <translation>মিউট আনমিউট নিঃশব্দ কথোপকথন উপেক্ষা</translation>
+        </message>
+        <message>
+            <source>encryption encrypt sign signed key pgp gpg openpgp fingerprint</source>
+            <translation>এনক্রিপশন এনক্রিপ্ট স্বাক্ষর স্বাক্ষরিত কী pgp gpg openpgp ফিঙ্গারপ্রিন্ট</translation>
         </message>
     </context>
     <context>

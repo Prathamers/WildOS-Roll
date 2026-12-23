@@ -1547,6 +1547,81 @@
             <source>Original size</source>
             <translation>Pradinis dydis</translation>
         </message>
+        <message>
+            <source>Sign</source>
+            <translation>Pasirašyti</translation>
+        </message>
+        <message>
+            <source>Encrypt</source>
+            <translation>Šifruoti</translation>
+        </message>
+        <message>
+            <source>Attach my public key</source>
+            <translation>Pridėti mano viešąjį raktą</translation>
+        </message>
+        <message>
+            <source>Send without checking the key?</source>
+            <translation>Siųsti nepatikrinus rakto?</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.</source>
+            <translation>Nepatikrinote %1 rakto. Jei jis iš tikrųjų priklauso ne tam asmeniui, šį laišką gali perskaityti kažkas kitas.</translation>
+        </message>
+        <message>
+            <source>Send this unencrypted?</source>
+            <translation>Siųsti nešifruotą?</translation>
+        </message>
+        <message>
+            <source>You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.</source>
+            <translation>Atsakote į šifruotą laišką. Kiekvienas, kas pakeliui tvarko šį laišką, galės jį perskaityti, įskaitant iš originalo cituojamus žodžius.</translation>
+        </message>
+        <message>
+            <source>Send unencrypted</source>
+            <translation>Siųsti nešifruotą</translation>
+        </message>
+        <message>
+            <source>Encrypt and send</source>
+            <translation>Šifruoti ir siųsti</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComposeProtection</name>
+        <message>
+            <source>You need a key of your own for this address first.</source>
+            <translation>Pirmiausia reikia savo rakto šiam adresui.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1, so this can't be encrypted for them.</source>
+            <translation>Neturite %1 rakto, todėl šiam gavėjui užšifruoti negalima.</translation>
+        </message>
+        <message>
+            <source>This answers an encrypted message, but won't be encrypted itself.</source>
+            <translation>Tai atsakymas į šifruotą laišką, bet pats jis nebus užšifruotas.</translation>
+        </message>
+        <message>
+            <source>This will be signed and encrypted.</source>
+            <translation>Šis laiškas bus pasirašytas ir užšifruotas.</translation>
+        </message>
+        <message>
+            <source>This will be encrypted, but not signed.</source>
+            <translation>Šis laiškas bus užšifruotas, bet nepasirašytas.</translation>
+        </message>
+        <message>
+            <source>This will be signed, not encrypted.</source>
+            <translation>Šis laiškas bus pasirašytas, bet neužšifruotas.</translation>
+        </message>
+        <message>
+            <source>The subject is encrypted too, but who it's to and when it's sent aren't.</source>
+            <translation>Tema taip pat šifruojama, bet gavėjai ir išsiuntimo laikas ne.</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1.</source>
+            <translation>Nepatikrinote %1 rakto.</translation>
+        </message>
+        <message>
+            <source>Encryption settings</source>
+            <translation>Šifravimo nustatymai</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -1592,6 +1667,50 @@
         <message>
             <source>Template</source>
             <translation>Šablonas</translation>
+        </message>
+        <message>
+            <source>Not sent. You haven't checked the key for %1, so send it from Mail's own window.</source>
+            <translation>Neišsiųsta. Nepatikrinote %1 rakto, todėl siųskite iš paties Pašto lango.</translation>
+        </message>
+        <message>
+            <source>Not sent. You don't have a key for %1, so it can't be encrypted for them.</source>
+            <translation>Neišsiųsta. Neturite %1 rakto, todėl laiško šiam gavėjui užšifruoti negalima.</translation>
+        </message>
+        <message>
+            <source>Not sent. You need a key of your own first: Settings, Accounts, Encryption.</source>
+            <translation>Neišsiųsta. Pirmiausia reikia savo rakto: Nustatymai, Paskyros, Šifravimas.</translation>
+        </message>
+        <message>
+            <source>Not sent, as the passphrase for your key wasn't given.</source>
+            <translation>Neišsiųsta, nes neįvesta jūsų rakto slaptafrazė.</translation>
+        </message>
+        <message>
+            <source>Not sent. That isn't the passphrase for your key.</source>
+            <translation>Neišsiųsta. Tai ne jūsų rakto slaptafrazė.</translation>
+        </message>
+        <message>
+            <source>Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.</source>
+            <translation>Neišsiųsta. Norint pasirašyti reikia jūsų rakto slaptafrazės, todėl siųskite iš paties Pašto lango.</translation>
+        </message>
+        <message>
+            <source>Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.</source>
+            <translation>Neišsiųsta. GnuPG, pasirašantis ir šifruojantis laiškus, šiame kompiuteryje neveikia.</translation>
+        </message>
+        <message>
+            <source>Not sent. The message couldn't be signed or encrypted.</source>
+            <translation>Neišsiųsta. Laiško nepavyko pasirašyti arba užšifruoti.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for this address yet. Make one in Settings, Accounts, Encryption.</source>
+            <translation>Dar neturite rakto šiam adresui. Sukurkite jį: Nustatymai, Paskyros, Šifravimas.</translation>
+        </message>
+        <message>
+            <source>Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.</source>
+            <translation>Šio juodraščio pakeitimai neįrašomi: jis turi būti užšifruotas, o jūs neturite savo rakto šiam adresui. Aplanke „Juodraščiai“ jau esanti kopija neužšifruota.</translation>
+        </message>
+        <message>
+            <source>This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address.</source>
+            <translation>Šis juodraštis neįrašomas: jis turi būti užšifruotas, o jūs neturite savo rakto šiam adresui.</translation>
         </message>
     </context>
     <context>
@@ -2554,6 +2673,88 @@
         <message>
             <source>Send</source>
             <translation>Siųsti</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyOffer</name>
+        <message>
+            <source>The key wasn't added</source>
+            <translation>Raktas nepridėtas</translation>
+        </message>
+        <message>
+            <source>Add your key?</source>
+            <translation>Pridėti jūsų raktą?</translation>
+        </message>
+        <message>
+            <source>Add these keys?</source>
+            <translation>Pridėti šiuos raktus?</translation>
+        </message>
+        <message>
+            <source>Add this key?</source>
+            <translation>Pridėti šį raktą?</translation>
+        </message>
+        <message>
+            <source>This file has a private key. Add it only if it's your own.</source>
+            <translation>Šiame faile yra privatusis raktas. Pridėkite jį tik tuo atveju, jei jis jūsų.</translation>
+        </message>
+        <message>
+            <source>A key can claim any name. Before trusting it, compare the fingerprint with its owner in person or by phone, then mark the key as checked.</source>
+            <translation>Rakte gali būti nurodytas bet koks vardas. Prieš juo pasitikėdami, palyginkite piršto atspaudą su savininku gyvai arba telefonu, tada pažymėkite raktą kaip patikrintą.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Piršto atspaudas: %1</translation>
+        </message>
+        <message>
+            <source>And %1 more</source>
+            <translation>Ir dar %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Uždaryti</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atšaukti</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Pridėti</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyRing</name>
+        <message>
+            <source>Stopped, as no passphrase was given.</source>
+            <translation>Sustabdyta, nes slaptafrazė neįvesta.</translation>
+        </message>
+        <message>
+            <source>That isn't the passphrase for this key.</source>
+            <translation>Tai ne šio rakto slaptafrazė.</translation>
+        </message>
+        <message>
+            <source>GnuPG, which looks after keys, isn't working on this PC.</source>
+            <translation>GnuPG, tvarkantis raktus, šiame kompiuteryje neveikia.</translation>
+        </message>
+        <message>
+            <source>There's no OpenPGP key in that file.</source>
+            <translation>Tame faile nėra OpenPGP rakto.</translation>
+        </message>
+        <message>
+            <source>That key is damaged, so it wasn't added.</source>
+            <translation>Tas raktas sugadintas, todėl nebuvo pridėtas.</translation>
+        </message>
+        <message>
+            <source>That is somebody's private key. Mail won't add one that came in a message.</source>
+            <translation>Tai kažkieno privatusis raktas. Paštas neprideda privačiojo rakto, atsiųsto laiške.</translation>
+        </message>
+        <message>
+            <source>That didn't work. Nothing was changed.</source>
+            <translation>Nepavyko. Niekas nepakeista.</translation>
+        </message>
+        <message>
+            <source>Saved. Anyone can have this file: it only lets them write to you and check your signature.</source>
+            <translation>Įrašyta. Šį failą gali turėti bet kas: jis leidžia tik rašyti jums ir patikrinti jūsų parašą.</translation>
         </message>
     </context>
     <context>
@@ -3742,6 +3943,26 @@ Perkelti paskyrą aukštyn ar žemyn: Alt+Aukštyn, Alt+Žemyn</translation>
             <source>Mute conversation</source>
             <translation>Nutildyti pokalbį</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Šis laiškas dar atveriamas.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Šio juodraščio negalima redaguoti, kol jis neatvertas.</translation>
+        </message>
+        <message>
+            <source>Open Encryption under your account to make or add a key.</source>
+            <translation>Norėdami sukurti arba pridėti raktą, atverkite skyrių „Šifravimas“ po savo paskyra.</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Pridėti siuntėjo raktą</translation>
+        </message>
+        <message>
+            <source>Added. Mark it as checked in Settings once you've compared the fingerprint.</source>
+            <translation>Pridėtas. Palyginę piršto atspaudą, Nustatymuose pažymėkite raktą kaip patikrintą.</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4183,6 +4404,14 @@ perskaitytas %4.</translation>
             <source>Find in this message</source>
             <translation>Rasti šiame laiške</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Šis laiškas dar atveriamas.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Šio juodraščio negalima redaguoti, kol jis neatvertas.</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4304,6 +4533,10 @@ perskaitytas %4.</translation>
                 <numerusform>Nauji laiškai: %n</numerusform>
                 <numerusform>Nauji laiškai: %n</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Your reply wasn't sent</source>
+            <translation>Jūsų atsakymas neišsiųstas</translation>
         </message>
     </context>
     <context>
@@ -4856,6 +5089,161 @@ perskaitytas %4.</translation>
         <message>
             <source>More sizes</source>
             <translation>Daugiau dydžių</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProtectionNote</name>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Užšifruotas</translation>
+        </message>
+        <message>
+            <source>Encrypted, but not signed, so it could be from anyone.</source>
+            <translation>Užšifruotas, bet nepasirašytas, todėl galėjo būti atsiųstas bet kieno.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted, and is still opening.</source>
+            <translation>Šis laiškas užšifruotas ir dar atveriamas.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: you don't have a key for this message.</source>
+            <translation>Iššifruoti neįmanoma: neturite rakto šiam laiškui.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted. It opens once you give the passphrase for your key.</source>
+            <translation>Šis laiškas užšifruotas. Jis bus atvertas, kai įvesite savo rakto slaptafrazę.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: that isn't the passphrase for your key.</source>
+            <translation>Iššifruoti neįmanoma: tai ne jūsų rakto slaptafrazė.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted safely: the message was changed or damaged on its way, so none of it is shown.</source>
+            <translation>Saugiai iššifruoti neįmanoma: laiškas pakeliui buvo pakeistas arba sugadintas, todėl nerodoma jokia jo dalis.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted with S/MIME, which Mail can't open. It opens in the app that has your certificate.</source>
+            <translation>Šis laiškas užšifruotas naudojant S/MIME, kurio Paštas atverti negali. Jis atveriamas programoje, kurioje yra jūsų sertifikatas.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: GnuPG, which opens encrypted mail, isn't working on this PC.</source>
+            <translation>Iššifruoti neįmanoma: GnuPG, atveriantis šifruotus laiškus, šiame kompiuteryje neveikia.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: the encrypted part is damaged.</source>
+            <translation>Iššifruoti neįmanoma: šifruota dalis sugadinta.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 (verified)</source>
+            <translation>Pasirašė %1 (patvirtinta)</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but this key isn't trusted yet. Compare its fingerprint with the sender's first.</source>
+            <translation>Pasirašė %1, bet šiuo raktu dar nepasitikima. Pirmiausia palyginkite jo piršto atspaudą su siuntėjo.</translation>
+        </message>
+        <message>
+            <source>Signed by %1, not by %2, who the message says it's from.</source>
+            <translation>Pasirašė %1, o ne %2, kurio vardu laiškas tariamai siųstas.</translation>
+        </message>
+        <message>
+            <source>someone else</source>
+            <translation>kažkas kitas</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but it wasn't sent as shown here.</source>
+            <translation>Pasirašė %1, bet laiškas nebuvo išsiųstas toks, koks rodomas čia.</translation>
+        </message>
+        <message>
+            <source>Signed, but you don't have the sender's key, so Mail can't tell who signed it.</source>
+            <translation>Pasirašyta, bet neturite siuntėjo rakto, todėl Paštas negali nustatyti, kas pasirašė.</translation>
+        </message>
+        <message>
+            <source>The signature is broken: the message was changed after it was signed, or damaged on its way.</source>
+            <translation>Parašas netinkamas: laiškas po pasirašymo buvo pakeistas arba pakeliui sugadintas.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key or signature that has expired.</source>
+            <translation>Pasirašė %1 raktu arba parašu, kurio galiojimas baigėsi.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key its owner has withdrawn. Don't rely on it.</source>
+            <translation>Pasirašė %1 raktu, kurį savininkas atšaukė. Nepasikliaukite juo.</translation>
+        </message>
+        <message>
+            <source>The signature can't be read, so Mail can't tell who signed it.</source>
+            <translation>Parašo nepavyksta perskaityti, todėl Paštas negali nustatyti, kas pasirašė.</translation>
+        </message>
+        <message>
+            <source>These parts of the message weren't signed or encrypted. Anyone could have added them.</source>
+            <translation>Šios laiško dalys nebuvo nei pasirašytos, nei užšifruotos. Jas galėjo pridėti bet kas.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't encrypted, so they aren't shown.</source>
+            <translation>Kai kurios šio laiško dalys nebuvo užšifruotos, todėl jos nerodomos.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't signed, so they aren't shown.</source>
+            <translation>Kai kurios šio laiško dalys nebuvo pasirašytos, todėl jos nerodomos.</translation>
+        </message>
+        <message>
+            <source>The signed message is from %1.</source>
+            <translation>Pasirašytas laiškas yra nuo %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent to %1.</source>
+            <translation>Pasirašytas laiškas išsiųstas adresatui %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent on %1.</source>
+            <translation>Pasirašytas laiškas išsiųstas %1.</translation>
+        </message>
+        <message>
+            <source>Open it</source>
+            <translation>Atverti</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Pridėti siuntėjo raktą</translation>
+        </message>
+        <message>
+            <source>Key</source>
+            <translation>Raktas</translation>
+        </message>
+        <message>
+            <source>Show the sender's key</source>
+            <translation>Rodyti siuntėjo raktą</translation>
+        </message>
+        <message>
+            <source>Hide them</source>
+            <translation>Slėpti jas</translation>
+        </message>
+        <message>
+            <source>Show them</source>
+            <translation>Rodyti jas</translation>
+        </message>
+        <message>
+            <source>This is the key you trust for %1.</source>
+            <translation>Tai raktas, kuriuo pasitikite adresui %1.</translation>
+        </message>
+        <message>
+            <source>Compare this fingerprint with %1 in person or by phone, not by email. If every group is the same, the key is theirs.</source>
+            <translation>Palyginkite šį piršto atspaudą su %1 gyvai arba telefonu, ne el. paštu. Jei visos grupės sutampa, raktas tikrai priklauso tam asmeniui.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Piršto atspaudas: %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Uždaryti</translation>
+        </message>
+        <message>
+            <source>It's the same</source>
+            <translation>Sutampa</translation>
         </message>
     </context>
     <context>
@@ -5930,6 +6318,109 @@ perskaitytas %4.</translation>
         </message>
     </context>
     <context>
+        <name>SettingsEncryption</name>
+        <message>
+            <source>Encryption</source>
+            <translation>Šifravimas</translation>
+        </message>
+        <message>
+            <source>Sign mail so people know it's from you, and encrypt it so only they can read it</source>
+            <translation>Pasirašykite laiškus, kad žmonės žinotų, jog jie nuo jūsų, ir šifruokite, kad tik jie galėtų juos perskaityti</translation>
+        </message>
+        <message>
+            <source>Added.</source>
+            <translation>Pridėtas.</translation>
+        </message>
+        <message>
+            <source>Add a key</source>
+            <translation>Pridėti raktą</translation>
+        </message>
+        <message>
+            <source>OpenPGP keys (*.asc *.gpg *.pgp *.key)</source>
+            <translation>OpenPGP raktai (*.asc *.gpg *.pgp *.key)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Visi failai (*)</translation>
+        </message>
+        <message>
+            <source>Save your public key</source>
+            <translation>Įrašykite savo viešąjį raktą</translation>
+        </message>
+        <message>
+            <source>Withdrawn</source>
+            <translation>Atšauktas</translation>
+        </message>
+        <message>
+            <source>Expired</source>
+            <translation>Nebegalioja</translation>
+        </message>
+        <message>
+            <source>Can't be used</source>
+            <translation>Naudoti negalima</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Piršto atspaudas: %1</translation>
+        </message>
+        <message>
+            <source>Your keys</source>
+            <translation>Jūsų raktai</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1 yet. Make one, or add the one you use elsewhere.</source>
+            <translation>Dar neturite %1 rakto. Sukurkite jį arba pridėkite tą, kurį naudojate kitur.</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Naudojamas</translation>
+        </message>
+        <message>
+            <source>Save public key</source>
+            <translation>Įrašyti viešąjį raktą</translation>
+        </message>
+        <message>
+            <source>Make a new key</source>
+            <translation>Sukurti naują raktą</translation>
+        </message>
+        <message>
+            <source>Add a key from a file</source>
+            <translation>Pridėti raktą iš failo</translation>
+        </message>
+        <message>
+            <source>Sign new messages</source>
+            <translation>Pasirašyti naujus laiškus</translation>
+        </message>
+        <message>
+            <source>Encrypt new messages</source>
+            <translation>Šifruoti naujus laiškus</translation>
+        </message>
+        <message>
+            <source>Other people's keys</source>
+            <translation>Kitų žmonių raktai</translation>
+        </message>
+        <message>
+            <source>Tick Checked once you've compared the fingerprint with its owner in person or by phone.</source>
+            <translation>Pažymėkite „Patikrintas“, kai gyvai arba telefonu palyginsite piršto atspaudą su savininku.</translation>
+        </message>
+        <message>
+            <source>Find a key</source>
+            <translation>Rasti raktą</translation>
+        </message>
+        <message>
+            <source>Checked</source>
+            <translation>Patikrintas</translation>
+        </message>
+        <message>
+            <source>Checked for %1</source>
+            <translation>Patikrintas adresui %1</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsJunk</name>
         <message>
             <source>Add</source>
@@ -6397,6 +6888,10 @@ perskaitytas %4.</translation>
         <message>
             <source>mute unmute muted conversation ignore</source>
             <translation>nutildyti įjungti garsą nutildytas pokalbis nepaisyti</translation>
+        </message>
+        <message>
+            <source>encryption encrypt sign signed key pgp gpg openpgp fingerprint</source>
+            <translation>šifravimas šifruoti užšifruotas parašas pasirašyti pasirašytas raktas pgp gpg openpgp piršto atspaudas</translation>
         </message>
     </context>
     <context>

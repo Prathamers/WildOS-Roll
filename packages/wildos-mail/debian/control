@@ -20,6 +20,7 @@ Build-Depends:
  libkf6sonnet-dev,
  libkf6statusnotifieritem-dev,
  libglib2.0-dev,
+ libgpgme-dev,
  qt6-tools-dev,
  qt6-l10n-tools,
 Standards-Version: 4.7.0
@@ -35,6 +36,9 @@ Depends:
  evolution-ews-core (>= 3.56.1-1+wildos2),
  pst-utils,
  bubblewrap,
+ gpg,
+ gpg-agent,
+ pinentry-qt | pinentry-gnome3 | pinentry-gtk2 | pinentry-x11,
  wildos-ui (>= 0.1.93),
  evolution-data-server-common,
  dconf-gsettings-backend | gsettings-backend,

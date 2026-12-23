@@ -18,6 +18,9 @@ context = ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)
 context.load_cert_chain(cert, key)
 
 
+lock = threading.Lock()
+
+
 def serve(conn):
     if security == 'ssl':
         conn = context.wrap_socket(conn, server_side=True)
@@ -40,6 +43,7 @@ def serve(conn):
 
     say('220 test ESMTP')
     allowed = mechanisms == '-'
+    people = []
     while line := reader.readline():
         text = line.decode().strip()
         word = text.upper()
@@ -69,11 +73,21 @@ def serve(conn):
                 body += part
             with open(os.path.join(folder, f'sent-{port}.eml'), 'wb') as f:
                 f.write(body)
+            # Every message and who it was for, for tests that send several.
+            with lock:
+                n = len([x for x in os.listdir(folder) if x.startswith(f'all-{port}-')])
+                with open(os.path.join(folder, f'all-{port}-{n:02}-' + '+'.join(people)), 'wb') as f:
+                    f.write(body)
+                with open(os.path.join(folder, f'count-{port}'), 'w') as f:
+                    f.write(str(n + 1))
+            people = []
             say('250 kept')
         elif word == 'QUIT':
             say('221 bye')
             break
         elif word.startswith(('MAIL', 'RCPT')):
+            if word.startswith('RCPT'):
+                people.append(text[text.index('<') + 1:text.index('>')])
             say('250 ok' if allowed else '530 sign in first')
         else:
             say('250 ok' if word in ('RSET', 'NOOP') else '500 what')

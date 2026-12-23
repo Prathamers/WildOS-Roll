@@ -1547,6 +1547,81 @@
             <source>Original size</source>
             <translation>Eredeti méret</translation>
         </message>
+        <message>
+            <source>Sign</source>
+            <translation>Aláírás</translation>
+        </message>
+        <message>
+            <source>Encrypt</source>
+            <translation>Titkosítás</translation>
+        </message>
+        <message>
+            <source>Attach my public key</source>
+            <translation>Nyilvános kulcsom csatolása</translation>
+        </message>
+        <message>
+            <source>Send without checking the key?</source>
+            <translation>Elküldi a kulcs ellenőrzése nélkül?</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.</source>
+            <translation>Nem ellenőrizte a következő kulcsát: %1. Ha valójában nem az övé, valaki más is elolvashatja ezt az üzenetet.</translation>
+        </message>
+        <message>
+            <source>Send this unencrypted?</source>
+            <translation>Elküldi ezt titkosítás nélkül?</translation>
+        </message>
+        <message>
+            <source>You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.</source>
+            <translation>Titkosított üzenetre válaszol. Aki útközben kezeli ezt az e-mailt, elolvashatja, az eredetiből idézett szöveggel együtt.</translation>
+        </message>
+        <message>
+            <source>Send unencrypted</source>
+            <translation>Küldés titkosítás nélkül</translation>
+        </message>
+        <message>
+            <source>Encrypt and send</source>
+            <translation>Titkosítás és küldés</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComposeProtection</name>
+        <message>
+            <source>You need a key of your own for this address first.</source>
+            <translation>Előbb saját kulcsra van szüksége ehhez a címhez.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1, so this can't be encrypted for them.</source>
+            <translation>Nincs kulcsa ehhez: %1, ezért ez nem titkosítható a számára.</translation>
+        </message>
+        <message>
+            <source>This answers an encrypted message, but won't be encrypted itself.</source>
+            <translation>Ez egy titkosított üzenetre válaszol, de maga nem lesz titkosítva.</translation>
+        </message>
+        <message>
+            <source>This will be signed and encrypted.</source>
+            <translation>Ez alá lesz írva és titkosítva lesz.</translation>
+        </message>
+        <message>
+            <source>This will be encrypted, but not signed.</source>
+            <translation>Ez titkosítva lesz, de aláírva nem.</translation>
+        </message>
+        <message>
+            <source>This will be signed, not encrypted.</source>
+            <translation>Ez alá lesz írva, de nem lesz titkosítva.</translation>
+        </message>
+        <message>
+            <source>The subject is encrypted too, but who it's to and when it's sent aren't.</source>
+            <translation>A tárgy is titkosítva van, de az nem, hogy kinek és mikor küldik.</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1.</source>
+            <translation>Nem ellenőrizte a következő kulcsát: %1.</translation>
+        </message>
+        <message>
+            <source>Encryption settings</source>
+            <translation>Titkosítási beállítások</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -1592,6 +1667,50 @@
         <message>
             <source>Template</source>
             <translation>Sablon</translation>
+        </message>
+        <message>
+            <source>Not sent. You haven't checked the key for %1, so send it from Mail's own window.</source>
+            <translation>Nem lett elküldve. Nem ellenőrizte a következő kulcsát: %1, ezért küldje el a Levelezés saját ablakából.</translation>
+        </message>
+        <message>
+            <source>Not sent. You don't have a key for %1, so it can't be encrypted for them.</source>
+            <translation>Nem lett elküldve. Nincs kulcsa ehhez: %1, ezért nem titkosítható a számára.</translation>
+        </message>
+        <message>
+            <source>Not sent. You need a key of your own first: Settings, Accounts, Encryption.</source>
+            <translation>Nem lett elküldve. Előbb saját kulcsra van szüksége: Beállítások, Fiókok, Titkosítás.</translation>
+        </message>
+        <message>
+            <source>Not sent, as the passphrase for your key wasn't given.</source>
+            <translation>Nem lett elküldve, mert nem adta meg a kulcsa jelmondatát.</translation>
+        </message>
+        <message>
+            <source>Not sent. That isn't the passphrase for your key.</source>
+            <translation>Nem lett elküldve. Ez nem a kulcsa jelmondata.</translation>
+        </message>
+        <message>
+            <source>Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.</source>
+            <translation>Nem lett elküldve. Az aláíráshoz a kulcsa jelmondata szükséges, ezért küldje el a Levelezés saját ablakából.</translation>
+        </message>
+        <message>
+            <source>Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.</source>
+            <translation>Nem lett elküldve. A leveleket aláíró és titkosító GnuPG nem működik ezen a számítógépen.</translation>
+        </message>
+        <message>
+            <source>Not sent. The message couldn't be signed or encrypted.</source>
+            <translation>Nem lett elküldve. Az üzenetet nem sikerült aláírni vagy titkosítani.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for this address yet. Make one in Settings, Accounts, Encryption.</source>
+            <translation>Ehhez a címhez még nincs kulcsa. Hozzon létre egyet itt: Beállítások, Fiókok, Titkosítás.</translation>
+        </message>
+        <message>
+            <source>Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.</source>
+            <translation>A piszkozat módosításai nem mentődnek: titkosítani kell, de ehhez a címhez nincs saját kulcsa. A Piszkozatok mappában már meglévő példány nincs titkosítva.</translation>
+        </message>
+        <message>
+            <source>This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address.</source>
+            <translation>Ez a piszkozat nem mentődik: titkosítani kell, de ehhez a címhez nincs saját kulcsa.</translation>
         </message>
     </context>
     <context>
@@ -2546,6 +2665,88 @@
         <message>
             <source>Send</source>
             <translation>Küldés</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyOffer</name>
+        <message>
+            <source>The key wasn't added</source>
+            <translation>A kulcs nem lett hozzáadva</translation>
+        </message>
+        <message>
+            <source>Add your key?</source>
+            <translation>Hozzáadja a saját kulcsát?</translation>
+        </message>
+        <message>
+            <source>Add these keys?</source>
+            <translation>Hozzáadja ezeket a kulcsokat?</translation>
+        </message>
+        <message>
+            <source>Add this key?</source>
+            <translation>Hozzáadja ezt a kulcsot?</translation>
+        </message>
+        <message>
+            <source>This file has a private key. Add it only if it's your own.</source>
+            <translation>Ez a fájl titkos kulcsot tartalmaz. Csak akkor adja hozzá, ha a sajátja.</translation>
+        </message>
+        <message>
+            <source>A key can claim any name. Before trusting it, compare the fingerprint with its owner in person or by phone, then mark the key as checked.</source>
+            <translation>Egy kulcs bármilyen nevet viselhet. Mielőtt megbízik benne, vesse össze az ujjlenyomatot a tulajdonosával személyesen vagy telefonon, majd jelölje a kulcsot ellenőrzöttként.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Ujjlenyomat: %1</translation>
+        </message>
+        <message>
+            <source>And %1 more</source>
+            <translation>És még %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Bezárás</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Mégse</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Hozzáadás</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyRing</name>
+        <message>
+            <source>Stopped, as no passphrase was given.</source>
+            <translation>Leállítva, mert nem adott meg jelmondatot.</translation>
+        </message>
+        <message>
+            <source>That isn't the passphrase for this key.</source>
+            <translation>Ez nem ennek a kulcsnak a jelmondata.</translation>
+        </message>
+        <message>
+            <source>GnuPG, which looks after keys, isn't working on this PC.</source>
+            <translation>A kulcsokat kezelő GnuPG nem működik ezen a számítógépen.</translation>
+        </message>
+        <message>
+            <source>There's no OpenPGP key in that file.</source>
+            <translation>Ebben a fájlban nincs OpenPGP-kulcs.</translation>
+        </message>
+        <message>
+            <source>That key is damaged, so it wasn't added.</source>
+            <translation>Ez a kulcs sérült, ezért nem lett hozzáadva.</translation>
+        </message>
+        <message>
+            <source>That is somebody's private key. Mail won't add one that came in a message.</source>
+            <translation>Ez valakinek a titkos kulcsa. A Levelezés nem ad hozzá üzenetben érkezett titkos kulcsot.</translation>
+        </message>
+        <message>
+            <source>That didn't work. Nothing was changed.</source>
+            <translation>Ez nem sikerült. Semmi nem változott.</translation>
+        </message>
+        <message>
+            <source>Saved. Anyone can have this file: it only lets them write to you and check your signature.</source>
+            <translation>Mentve. Ez a fájl bárkinél lehet: csak arra jó, hogy írhassanak Önnek, és ellenőrizhessék az aláírását.</translation>
         </message>
     </context>
     <context>
@@ -3734,6 +3935,26 @@ Fiók mozgatása fel vagy le: Alt+Fel, Alt+Le</translation>
             <source>Mute conversation</source>
             <translation>Beszélgetés elnémítása</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Ez az üzenet még nyílik.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Ez a piszkozat nem szerkeszthető, amíg meg nem nyílik.</translation>
+        </message>
+        <message>
+            <source>Open Encryption under your account to make or add a key.</source>
+            <translation>Kulcs létrehozásához vagy hozzáadásához nyissa meg a fiókja alatt a Titkosítás részt.</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>A feladó kulcsának hozzáadása</translation>
+        </message>
+        <message>
+            <source>Added. Mark it as checked in Settings once you've compared the fingerprint.</source>
+            <translation>Hozzáadva. Ha összevetette az ujjlenyomatot, jelölje ellenőrzöttként a Beállításokban.</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4173,6 +4394,14 @@ elolvasva: %4.</translation>
             <source>Find in this message</source>
             <translation>Keresés ebben az üzenetben</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Ez az üzenet még nyílik.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Ez a piszkozat nem szerkeszthető, amíg meg nem nyílik.</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4292,6 +4521,10 @@ elolvasva: %4.</translation>
             <translation>
                 <numerusform>%n új üzenet</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Your reply wasn't sent</source>
+            <translation>A válasza nem lett elküldve</translation>
         </message>
     </context>
     <context>
@@ -4840,6 +5073,161 @@ elolvasva: %4.</translation>
         <message>
             <source>More sizes</source>
             <translation>További méretek</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProtectionNote</name>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Titkosítva</translation>
+        </message>
+        <message>
+            <source>Encrypted, but not signed, so it could be from anyone.</source>
+            <translation>Titkosítva van, de nincs aláírva, így bárkitől származhat.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted, and is still opening.</source>
+            <translation>Ez az üzenet titkosítva van, és még nyílik.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: you don't have a key for this message.</source>
+            <translation>Nem fejthető vissza: nincs kulcsa ehhez az üzenethez.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted. It opens once you give the passphrase for your key.</source>
+            <translation>Ez az üzenet titkosítva van. Akkor nyílik meg, ha megadja a kulcsa jelmondatát.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: that isn't the passphrase for your key.</source>
+            <translation>Nem fejthető vissza: ez nem a kulcsa jelmondata.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted safely: the message was changed or damaged on its way, so none of it is shown.</source>
+            <translation>Nem fejthető vissza biztonságosan: az üzenetet útközben módosították vagy megsérült, ezért semmi nem jelenik meg belőle.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted with S/MIME, which Mail can't open. It opens in the app that has your certificate.</source>
+            <translation>Ez az üzenet S/MIME-mal van titkosítva, amelyet a Levelezés nem tud megnyitni. Abban az alkalmazásban nyílik meg, amelyben a tanúsítványa van.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: GnuPG, which opens encrypted mail, isn't working on this PC.</source>
+            <translation>Nem fejthető vissza: a titkosított leveleket megnyitó GnuPG nem működik ezen a számítógépen.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: the encrypted part is damaged.</source>
+            <translation>Nem fejthető vissza: a titkosított rész sérült.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 (verified)</source>
+            <translation>Aláírta: %1 (igazolva)</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but this key isn't trusted yet. Compare its fingerprint with the sender's first.</source>
+            <translation>Aláírta: %1, de ez a kulcs még nem megbízható. Előbb vesse össze az ujjlenyomatát a feladóval.</translation>
+        </message>
+        <message>
+            <source>Signed by %1, not by %2, who the message says it's from.</source>
+            <translation>Aláírta: %1, nem pedig %2, akitől az üzenet állítólag származik.</translation>
+        </message>
+        <message>
+            <source>someone else</source>
+            <translation>valaki más</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but it wasn't sent as shown here.</source>
+            <translation>Aláírta: %1, de nem az itt látható formában küldték el.</translation>
+        </message>
+        <message>
+            <source>Signed, but you don't have the sender's key, so Mail can't tell who signed it.</source>
+            <translation>Alá van írva, de nincs meg Önnek a feladó kulcsa, ezért a Levelezés nem tudja megállapítani, ki írta alá.</translation>
+        </message>
+        <message>
+            <source>The signature is broken: the message was changed after it was signed, or damaged on its way.</source>
+            <translation>Az aláírás hibás: az üzenetet az aláírás után módosították, vagy útközben megsérült.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key or signature that has expired.</source>
+            <translation>Aláírta: %1, lejárt kulccsal vagy aláírással.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key its owner has withdrawn. Don't rely on it.</source>
+            <translation>Aláírta: %1, olyan kulccsal, amelyet a tulajdonosa visszavont. Ne hagyatkozzon rá.</translation>
+        </message>
+        <message>
+            <source>The signature can't be read, so Mail can't tell who signed it.</source>
+            <translation>Az aláírás nem olvasható, ezért a Levelezés nem tudja megállapítani, ki írta alá.</translation>
+        </message>
+        <message>
+            <source>These parts of the message weren't signed or encrypted. Anyone could have added them.</source>
+            <translation>Az üzenet ezen részei nem voltak sem aláírva, sem titkosítva. Bárki hozzáadhatta őket.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't encrypted, so they aren't shown.</source>
+            <translation>Az üzenet egyes részei nem voltak titkosítva, ezért nem jelennek meg.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't signed, so they aren't shown.</source>
+            <translation>Az üzenet egyes részei nem voltak aláírva, ezért nem jelennek meg.</translation>
+        </message>
+        <message>
+            <source>The signed message is from %1.</source>
+            <translation>Az aláírt üzenet feladója: %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent to %1.</source>
+            <translation>Az aláírt üzenet címzettje: %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent on %1.</source>
+            <translation>Az aláírt üzenet elküldésének ideje: %1.</translation>
+        </message>
+        <message>
+            <source>Open it</source>
+            <translation>Megnyitás</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>A feladó kulcsának hozzáadása</translation>
+        </message>
+        <message>
+            <source>Key</source>
+            <translation>Kulcs</translation>
+        </message>
+        <message>
+            <source>Show the sender's key</source>
+            <translation>A feladó kulcsának megjelenítése</translation>
+        </message>
+        <message>
+            <source>Hide them</source>
+            <translation>Elrejtésük</translation>
+        </message>
+        <message>
+            <source>Show them</source>
+            <translation>Megjelenítésük</translation>
+        </message>
+        <message>
+            <source>This is the key you trust for %1.</source>
+            <translation>Ez az a kulcs, amelyben ennél a címnél megbízik: %1.</translation>
+        </message>
+        <message>
+            <source>Compare this fingerprint with %1 in person or by phone, not by email. If every group is the same, the key is theirs.</source>
+            <translation>%1: vesse össze vele ezt az ujjlenyomatot személyesen vagy telefonon, ne e-mailben. Ha minden csoport egyezik, a kulcs az övé.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Ujjlenyomat: %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Bezárás</translation>
+        </message>
+        <message>
+            <source>It's the same</source>
+            <translation>Megegyezik</translation>
         </message>
     </context>
     <context>
@@ -5914,6 +6302,109 @@ elolvasva: %4.</translation>
         </message>
     </context>
     <context>
+        <name>SettingsEncryption</name>
+        <message>
+            <source>Encryption</source>
+            <translation>Titkosítás</translation>
+        </message>
+        <message>
+            <source>Sign mail so people know it's from you, and encrypt it so only they can read it</source>
+            <translation>Írja alá a leveleit, hogy tudják, Öntől származnak, és titkosítsa őket, hogy csak a címzettek olvashassák</translation>
+        </message>
+        <message>
+            <source>Added.</source>
+            <translation>Hozzáadva.</translation>
+        </message>
+        <message>
+            <source>Add a key</source>
+            <translation>Kulcs hozzáadása</translation>
+        </message>
+        <message>
+            <source>OpenPGP keys (*.asc *.gpg *.pgp *.key)</source>
+            <translation>OpenPGP-kulcsok (*.asc *.gpg *.pgp *.key)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Minden fájl (*)</translation>
+        </message>
+        <message>
+            <source>Save your public key</source>
+            <translation>A saját nyilvános kulcs mentése</translation>
+        </message>
+        <message>
+            <source>Withdrawn</source>
+            <translation>Visszavont</translation>
+        </message>
+        <message>
+            <source>Expired</source>
+            <translation>Lejárt</translation>
+        </message>
+        <message>
+            <source>Can't be used</source>
+            <translation>Nem használható</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Ujjlenyomat: %1</translation>
+        </message>
+        <message>
+            <source>Your keys</source>
+            <translation>Saját kulcsok</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1 yet. Make one, or add the one you use elsewhere.</source>
+            <translation>Még nincs kulcsa ehhez: %1. Hozzon létre egyet, vagy adja hozzá a máshol használtat.</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Használatban</translation>
+        </message>
+        <message>
+            <source>Save public key</source>
+            <translation>Nyilvános kulcs mentése</translation>
+        </message>
+        <message>
+            <source>Make a new key</source>
+            <translation>Új kulcs létrehozása</translation>
+        </message>
+        <message>
+            <source>Add a key from a file</source>
+            <translation>Kulcs hozzáadása fájlból</translation>
+        </message>
+        <message>
+            <source>Sign new messages</source>
+            <translation>Új üzenetek aláírása</translation>
+        </message>
+        <message>
+            <source>Encrypt new messages</source>
+            <translation>Új üzenetek titkosítása</translation>
+        </message>
+        <message>
+            <source>Other people's keys</source>
+            <translation>Mások kulcsai</translation>
+        </message>
+        <message>
+            <source>Tick Checked once you've compared the fingerprint with its owner in person or by phone.</source>
+            <translation>Jelölje be az Ellenőrzött négyzetet, ha összevetette az ujjlenyomatot a tulajdonosával személyesen vagy telefonon.</translation>
+        </message>
+        <message>
+            <source>Find a key</source>
+            <translation>Kulcs keresése</translation>
+        </message>
+        <message>
+            <source>Checked</source>
+            <translation>Ellenőrzött</translation>
+        </message>
+        <message>
+            <source>Checked for %1</source>
+            <translation>Ellenőrizve ehhez: %1</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsJunk</name>
         <message>
             <source>Add</source>
@@ -6381,6 +6872,10 @@ elolvasva: %4.</translation>
         <message>
             <source>mute unmute muted conversation ignore</source>
             <translation>némítás feloldás elnémított beszélgetés mellőzés</translation>
+        </message>
+        <message>
+            <source>encryption encrypt sign signed key pgp gpg openpgp fingerprint</source>
+            <translation>titkosítás titkosít aláírás aláírt kulcs pgp gpg openpgp ujjlenyomat</translation>
         </message>
     </context>
     <context>

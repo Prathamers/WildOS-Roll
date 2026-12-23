@@ -1547,6 +1547,81 @@
             <source>Original size</source>
             <translation>அசல் அளவு</translation>
         </message>
+        <message>
+            <source>Sign</source>
+            <translation>கையொப்பமிடு</translation>
+        </message>
+        <message>
+            <source>Encrypt</source>
+            <translation>மறைகுறியாக்கு</translation>
+        </message>
+        <message>
+            <source>Attach my public key</source>
+            <translation>எனது பொது விசையை இணை</translation>
+        </message>
+        <message>
+            <source>Send without checking the key?</source>
+            <translation>விசையைச் சரிபார்க்காமல் அனுப்பவா?</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.</source>
+            <translation>%1 இன் விசையை நீங்கள் சரிபார்க்கவில்லை. அது உண்மையில் அவருடையது இல்லை என்றால், வேறொருவர் இந்தச் செய்தியைப் படிக்கக்கூடும்.</translation>
+        </message>
+        <message>
+            <source>Send this unencrypted?</source>
+            <translation>இதை மறைகுறியாக்காமல் அனுப்பவா?</translation>
+        </message>
+        <message>
+            <source>You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.</source>
+            <translation>நீங்கள் மறைகுறியாக்கப்பட்ட செய்திக்குப் பதிலளிக்கிறீர்கள். இந்த மின்னஞ்சலை அதன் வழியில் கையாளும் எவரும் இதையும், மூலச் செய்தியிலிருந்து மேற்கோள் காட்டிய சொற்களையும் படிக்கக்கூடும்.</translation>
+        </message>
+        <message>
+            <source>Send unencrypted</source>
+            <translation>மறைகுறியாக்காமல் அனுப்பு</translation>
+        </message>
+        <message>
+            <source>Encrypt and send</source>
+            <translation>மறைகுறியாக்கி அனுப்பு</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComposeProtection</name>
+        <message>
+            <source>You need a key of your own for this address first.</source>
+            <translation>முதலில் இந்த முகவரிக்கு உங்களுக்கென்று சொந்த விசை தேவை.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1, so this can't be encrypted for them.</source>
+            <translation>%1 க்கான விசை உங்களிடம் இல்லை, எனவே அவருக்காக இதை மறைகுறியாக்க முடியாது.</translation>
+        </message>
+        <message>
+            <source>This answers an encrypted message, but won't be encrypted itself.</source>
+            <translation>இது மறைகுறியாக்கப்பட்ட செய்திக்கான பதில், ஆனால் இது மறைகுறியாக்கப்படாது.</translation>
+        </message>
+        <message>
+            <source>This will be signed and encrypted.</source>
+            <translation>இது கையொப்பமிடப்பட்டு மறைகுறியாக்கப்படும்.</translation>
+        </message>
+        <message>
+            <source>This will be encrypted, but not signed.</source>
+            <translation>இது மறைகுறியாக்கப்படும், ஆனால் கையொப்பமிடப்படாது.</translation>
+        </message>
+        <message>
+            <source>This will be signed, not encrypted.</source>
+            <translation>இது கையொப்பமிடப்படும், மறைகுறியாக்கப்படாது.</translation>
+        </message>
+        <message>
+            <source>The subject is encrypted too, but who it's to and when it's sent aren't.</source>
+            <translation>பொருளும் மறைகுறியாக்கப்படுகிறது, ஆனால் அது யாருக்கு, எப்போது அனுப்பப்படுகிறது என்பவை மறைகுறியாக்கப்படுவதில்லை.</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1.</source>
+            <translation>%1 இன் விசையை நீங்கள் சரிபார்க்கவில்லை.</translation>
+        </message>
+        <message>
+            <source>Encryption settings</source>
+            <translation>மறைகுறியாக்க அமைப்புகள்</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -1592,6 +1667,50 @@
         <message>
             <source>Template</source>
             <translation>வார்ப்புரு</translation>
+        </message>
+        <message>
+            <source>Not sent. You haven't checked the key for %1, so send it from Mail's own window.</source>
+            <translation>அனுப்பப்படவில்லை. %1 இன் விசையை நீங்கள் சரிபார்க்கவில்லை, எனவே அஞ்சலின் சொந்தச் சாளரத்திலிருந்து அனுப்பவும்.</translation>
+        </message>
+        <message>
+            <source>Not sent. You don't have a key for %1, so it can't be encrypted for them.</source>
+            <translation>அனுப்பப்படவில்லை. %1 க்கான விசை உங்களிடம் இல்லை, எனவே அவருக்காக மறைகுறியாக்க முடியாது.</translation>
+        </message>
+        <message>
+            <source>Not sent. You need a key of your own first: Settings, Accounts, Encryption.</source>
+            <translation>அனுப்பப்படவில்லை. முதலில் உங்களுக்கென்று சொந்த விசை தேவை: அமைப்புகள், கணக்குகள், மறைகுறியாக்கம்.</translation>
+        </message>
+        <message>
+            <source>Not sent, as the passphrase for your key wasn't given.</source>
+            <translation>உங்கள் விசையின் கடவுச்சொற்றொடர் கொடுக்கப்படாததால் அனுப்பப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>Not sent. That isn't the passphrase for your key.</source>
+            <translation>அனுப்பப்படவில்லை. அது உங்கள் விசையின் கடவுச்சொற்றொடர் அல்ல.</translation>
+        </message>
+        <message>
+            <source>Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.</source>
+            <translation>அனுப்பப்படவில்லை. இதில் கையொப்பமிட உங்கள் விசையின் கடவுச்சொற்றொடர் தேவை, எனவே அஞ்சலின் சொந்தச் சாளரத்திலிருந்து அனுப்பவும்.</translation>
+        </message>
+        <message>
+            <source>Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.</source>
+            <translation>அனுப்பப்படவில்லை. அஞ்சலைக் கையொப்பமிட்டு மறைகுறியாக்கும் GnuPG இந்தக் கணினியில் வேலை செய்யவில்லை.</translation>
+        </message>
+        <message>
+            <source>Not sent. The message couldn't be signed or encrypted.</source>
+            <translation>அனுப்பப்படவில்லை. செய்தியைக் கையொப்பமிடவோ மறைகுறியாக்கவோ முடியவில்லை.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for this address yet. Make one in Settings, Accounts, Encryption.</source>
+            <translation>இந்த முகவரிக்கான விசை உங்களிடம் இன்னும் இல்லை. அமைப்புகள், கணக்குகள், மறைகுறியாக்கம் என்பதில் ஒன்றை உருவாக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.</source>
+            <translation>இந்த வரைவில் செய்யும் மாற்றங்கள் சேமிக்கப்படவில்லை: இது மறைகுறியாக்கப்பட வேண்டும், ஆனால் இந்த முகவரிக்கு உங்களுக்கென்று சொந்த விசை இல்லை. வரைவுகளில் ஏற்கனவே உள்ள நகல் மறைகுறியாக்கப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address.</source>
+            <translation>இந்த வரைவு சேமிக்கப்படவில்லை: இது மறைகுறியாக்கப்பட வேண்டும், ஆனால் இந்த முகவரிக்கு உங்களுக்கென்று சொந்த விசை இல்லை.</translation>
         </message>
     </context>
     <context>
@@ -2550,6 +2669,88 @@
         <message>
             <source>Send</source>
             <translation>அனுப்பு</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyOffer</name>
+        <message>
+            <source>The key wasn't added</source>
+            <translation>விசை சேர்க்கப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Add your key?</source>
+            <translation>உங்கள் விசையைச் சேர்க்கவா?</translation>
+        </message>
+        <message>
+            <source>Add these keys?</source>
+            <translation>இந்த விசைகளைச் சேர்க்கவா?</translation>
+        </message>
+        <message>
+            <source>Add this key?</source>
+            <translation>இந்த விசையைச் சேர்க்கவா?</translation>
+        </message>
+        <message>
+            <source>This file has a private key. Add it only if it's your own.</source>
+            <translation>இந்தக் கோப்பில் ஒரு தனிப்பட்ட விசை உள்ளது. அது உங்களுடையதாக இருந்தால் மட்டுமே சேர்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>A key can claim any name. Before trusting it, compare the fingerprint with its owner in person or by phone, then mark the key as checked.</source>
+            <translation>ஒரு விசை எந்தப் பெயரையும் தனதெனக் கூறலாம். அதை நம்புவதற்கு முன், அதன் கைரேகையை அதன் உரிமையாளருடன் நேரிலோ தொலைபேசியிலோ ஒப்பிட்டு, பிறகு விசையைச் சரிபார்க்கப்பட்டதாகக் குறிக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>கைரேகை: %1</translation>
+        </message>
+        <message>
+            <source>And %1 more</source>
+            <translation>மேலும் %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>மூடு</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ரத்துசெய்</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>சேர்</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyRing</name>
+        <message>
+            <source>Stopped, as no passphrase was given.</source>
+            <translation>கடவுச்சொற்றொடர் கொடுக்கப்படாததால் நிறுத்தப்பட்டது.</translation>
+        </message>
+        <message>
+            <source>That isn't the passphrase for this key.</source>
+            <translation>அது இந்த விசையின் கடவுச்சொற்றொடர் அல்ல.</translation>
+        </message>
+        <message>
+            <source>GnuPG, which looks after keys, isn't working on this PC.</source>
+            <translation>விசைகளை நிர்வகிக்கும் GnuPG இந்தக் கணினியில் வேலை செய்யவில்லை.</translation>
+        </message>
+        <message>
+            <source>There's no OpenPGP key in that file.</source>
+            <translation>அந்தக் கோப்பில் OpenPGP விசை எதுவும் இல்லை.</translation>
+        </message>
+        <message>
+            <source>That key is damaged, so it wasn't added.</source>
+            <translation>அந்த விசை சேதமடைந்துள்ளது, எனவே அது சேர்க்கப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>That is somebody's private key. Mail won't add one that came in a message.</source>
+            <translation>அது ஒருவரின் தனிப்பட்ட விசை. செய்தியில் வந்த அப்படிப்பட்ட விசையை அஞ்சல் சேர்க்காது.</translation>
+        </message>
+        <message>
+            <source>That didn't work. Nothing was changed.</source>
+            <translation>அது வேலை செய்யவில்லை. எதுவும் மாற்றப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>Saved. Anyone can have this file: it only lets them write to you and check your signature.</source>
+            <translation>சேமிக்கப்பட்டது. இந்தக் கோப்பை யார் வேண்டுமானாலும் வைத்திருக்கலாம்: இதன் மூலம் அவர்கள் உங்களுக்கு எழுதவும் உங்கள் கையொப்பத்தைச் சரிபார்க்கவும் மட்டுமே முடியும்.</translation>
         </message>
     </context>
     <context>
@@ -3738,6 +3939,26 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>Mute conversation</source>
             <translation>உரையாடலை ஒலியடக்கு</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>இந்தச் செய்தி இன்னும் திறந்துகொண்டிருக்கிறது.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>இந்த வரைவு திறக்கும் வரை அதைத் திருத்த முடியாது.</translation>
+        </message>
+        <message>
+            <source>Open Encryption under your account to make or add a key.</source>
+            <translation>ஒரு விசையை உருவாக்க அல்லது சேர்க்க உங்கள் கணக்கின் கீழ் உள்ள மறைகுறியாக்கத்தைத் திறக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>அனுப்புநரின் விசையைச் சேர்</translation>
+        </message>
+        <message>
+            <source>Added. Mark it as checked in Settings once you've compared the fingerprint.</source>
+            <translation>சேர்க்கப்பட்டது. கைரேகையை ஒப்பிட்ட பிறகு அமைப்புகளில் அதைச் சரிபார்க்கப்பட்டதாகக் குறிக்கவும்.</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4178,6 +4399,14 @@ was read on %4.</source>
             <source>Find in this message</source>
             <translation>இந்தச் செய்தியில் கண்டுபிடி</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>இந்தச் செய்தி இன்னும் திறந்துகொண்டிருக்கிறது.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>இந்த வரைவு திறக்கும் வரை அதைத் திருத்த முடியாது.</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4298,6 +4527,10 @@ was read on %4.</source>
                 <numerusform>%n புதிய செய்தி</numerusform>
                 <numerusform>%n புதிய செய்திகள்</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Your reply wasn't sent</source>
+            <translation>உங்கள் பதில் அனுப்பப்படவில்லை</translation>
         </message>
     </context>
     <context>
@@ -4848,6 +5081,161 @@ was read on %4.</source>
         <message>
             <source>More sizes</source>
             <translation>கூடுதல் அளவுகள்</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProtectionNote</name>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>மறைகுறியாக்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Encrypted, but not signed, so it could be from anyone.</source>
+            <translation>மறைகுறியாக்கப்பட்டது, ஆனால் கையொப்பமிடப்படவில்லை, எனவே இது யாரிடமிருந்தும் வந்திருக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted, and is still opening.</source>
+            <translation>இந்தச் செய்தி மறைகுறியாக்கப்பட்டுள்ளது, இன்னும் திறந்துகொண்டிருக்கிறது.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: you don't have a key for this message.</source>
+            <translation>மறைகுறிநீக்க முடியாது: இந்தச் செய்திக்கான விசை உங்களிடம் இல்லை.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted. It opens once you give the passphrase for your key.</source>
+            <translation>இந்தச் செய்தி மறைகுறியாக்கப்பட்டுள்ளது. உங்கள் விசையின் கடவுச்சொற்றொடரைக் கொடுத்ததும் இது திறக்கும்.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: that isn't the passphrase for your key.</source>
+            <translation>மறைகுறிநீக்க முடியாது: அது உங்கள் விசையின் கடவுச்சொற்றொடர் அல்ல.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted safely: the message was changed or damaged on its way, so none of it is shown.</source>
+            <translation>பாதுகாப்பாக மறைகுறிநீக்க முடியாது: செய்தி வரும் வழியில் மாற்றப்பட்டுள்ளது அல்லது சேதமடைந்துள்ளது, எனவே அதன் எந்தப் பகுதியும் காட்டப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted with S/MIME, which Mail can't open. It opens in the app that has your certificate.</source>
+            <translation>இந்தச் செய்தி S/MIME மூலம் மறைகுறியாக்கப்பட்டுள்ளது, அதை அஞ்சலால் திறக்க முடியாது. உங்கள் சான்றிதழ் உள்ள செயலியில் அது திறக்கும்.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: GnuPG, which opens encrypted mail, isn't working on this PC.</source>
+            <translation>மறைகுறிநீக்க முடியாது: மறைகுறியாக்கப்பட்ட அஞ்சலைத் திறக்கும் GnuPG இந்தக் கணினியில் வேலை செய்யவில்லை.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: the encrypted part is damaged.</source>
+            <translation>மறைகுறிநீக்க முடியாது: மறைகுறியாக்கப்பட்ட பகுதி சேதமடைந்துள்ளது.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 (verified)</source>
+            <translation>%1 கையொப்பமிட்டுள்ளார் (சரிபார்க்கப்பட்டது)</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but this key isn't trusted yet. Compare its fingerprint with the sender's first.</source>
+            <translation>%1 கையொப்பமிட்டுள்ளார், ஆனால் இந்த விசை இன்னும் நம்பப்படவில்லை. முதலில் அதன் கைரேகையை அனுப்புநருடன் ஒப்பிடுங்கள்.</translation>
+        </message>
+        <message>
+            <source>Signed by %1, not by %2, who the message says it's from.</source>
+            <translation>கையொப்பமிட்டவர் %1, செய்தி யாரிடமிருந்து வந்ததாகக் கூறுகிறதோ அந்த %2 அல்ல.</translation>
+        </message>
+        <message>
+            <source>someone else</source>
+            <translation>வேறொருவர்</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but it wasn't sent as shown here.</source>
+            <translation>%1 கையொப்பமிட்டுள்ளார், ஆனால் இது இங்கே காட்டப்படுவது போல அனுப்பப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>Signed, but you don't have the sender's key, so Mail can't tell who signed it.</source>
+            <translation>கையொப்பமிடப்பட்டுள்ளது, ஆனால் அனுப்புநரின் விசை உங்களிடம் இல்லை, எனவே யார் கையொப்பமிட்டார் என்று அஞ்சலால் சொல்ல முடியாது.</translation>
+        </message>
+        <message>
+            <source>The signature is broken: the message was changed after it was signed, or damaged on its way.</source>
+            <translation>கையொப்பம் செல்லாதது: கையொப்பமிட்ட பிறகு செய்தி மாற்றப்பட்டுள்ளது, அல்லது வரும் வழியில் சேதமடைந்துள்ளது.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key or signature that has expired.</source>
+            <translation>%1 கையொப்பமிட்டுள்ளார், ஆனால் விசை அல்லது கையொப்பம் காலாவதியாகிவிட்டது.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key its owner has withdrawn. Don't rely on it.</source>
+            <translation>%1 கையொப்பமிட்டுள்ளார், ஆனால் அதன் உரிமையாளர் திரும்பப் பெற்ற விசையால். இதை நம்ப வேண்டாம்.</translation>
+        </message>
+        <message>
+            <source>The signature can't be read, so Mail can't tell who signed it.</source>
+            <translation>கையொப்பத்தைப் படிக்க முடியவில்லை, எனவே யார் கையொப்பமிட்டார் என்று அஞ்சலால் சொல்ல முடியாது.</translation>
+        </message>
+        <message>
+            <source>These parts of the message weren't signed or encrypted. Anyone could have added them.</source>
+            <translation>செய்தியின் இந்தப் பகுதிகள் கையொப்பமிடப்படவோ மறைகுறியாக்கப்படவோ இல்லை. இவற்றை யார் வேண்டுமானாலும் சேர்த்திருக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't encrypted, so they aren't shown.</source>
+            <translation>இந்தச் செய்தியின் சில பகுதிகள் மறைகுறியாக்கப்படவில்லை, எனவே அவை காட்டப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't signed, so they aren't shown.</source>
+            <translation>இந்தச் செய்தியின் சில பகுதிகள் கையொப்பமிடப்படவில்லை, எனவே அவை காட்டப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>The signed message is from %1.</source>
+            <translation>கையொப்பமிடப்பட்ட செய்தி %1 இடமிருந்து வந்தது.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent to %1.</source>
+            <translation>கையொப்பமிடப்பட்ட செய்தி %1 க்கு அனுப்பப்பட்டது.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent on %1.</source>
+            <translation>கையொப்பமிடப்பட்ட செய்தி %1 அன்று அனுப்பப்பட்டது.</translation>
+        </message>
+        <message>
+            <source>Open it</source>
+            <translation>அதைத் திற</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>அனுப்புநரின் விசையைச் சேர்</translation>
+        </message>
+        <message>
+            <source>Key</source>
+            <translation>விசை</translation>
+        </message>
+        <message>
+            <source>Show the sender's key</source>
+            <translation>அனுப்புநரின் விசையைக் காட்டு</translation>
+        </message>
+        <message>
+            <source>Hide them</source>
+            <translation>அவற்றை மறை</translation>
+        </message>
+        <message>
+            <source>Show them</source>
+            <translation>அவற்றைக் காட்டு</translation>
+        </message>
+        <message>
+            <source>This is the key you trust for %1.</source>
+            <translation>%1 க்காக நீங்கள் நம்பும் விசை இது.</translation>
+        </message>
+        <message>
+            <source>Compare this fingerprint with %1 in person or by phone, not by email. If every group is the same, the key is theirs.</source>
+            <translation>இந்தக் கைரேகையை %1 உடன் நேரிலோ தொலைபேசியிலோ ஒப்பிடுங்கள், மின்னஞ்சல் மூலம் அல்ல. ஒவ்வொரு குழுவும் ஒன்றாக இருந்தால், விசை அவருடையதுதான்.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>கைரேகை: %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>மூடு</translation>
+        </message>
+        <message>
+            <source>It's the same</source>
+            <translation>அது ஒன்றுதான்</translation>
         </message>
     </context>
     <context>
@@ -5922,6 +6310,109 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SettingsEncryption</name>
+        <message>
+            <source>Encryption</source>
+            <translation>மறைகுறியாக்கம்</translation>
+        </message>
+        <message>
+            <source>Sign mail so people know it's from you, and encrypt it so only they can read it</source>
+            <translation>அஞ்சல் உங்களிடமிருந்து வந்தது என்று மற்றவர்கள் அறிய அதில் கையொப்பமிடுங்கள், அவர்கள் மட்டுமே படிக்க முடியும்படி அதை மறைகுறியாக்குங்கள்</translation>
+        </message>
+        <message>
+            <source>Added.</source>
+            <translation>சேர்க்கப்பட்டது.</translation>
+        </message>
+        <message>
+            <source>Add a key</source>
+            <translation>ஒரு விசையைச் சேர்</translation>
+        </message>
+        <message>
+            <source>OpenPGP keys (*.asc *.gpg *.pgp *.key)</source>
+            <translation>OpenPGP விசைகள் (*.asc *.gpg *.pgp *.key)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>அனைத்துக் கோப்புகள் (*)</translation>
+        </message>
+        <message>
+            <source>Save your public key</source>
+            <translation>உங்கள் பொது விசையைச் சேமிக்கவும்</translation>
+        </message>
+        <message>
+            <source>Withdrawn</source>
+            <translation>திரும்பப் பெறப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Expired</source>
+            <translation>காலாவதியானது</translation>
+        </message>
+        <message>
+            <source>Can't be used</source>
+            <translation>பயன்படுத்த முடியாது</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>கைரேகை: %1</translation>
+        </message>
+        <message>
+            <source>Your keys</source>
+            <translation>உங்கள் விசைகள்</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1 yet. Make one, or add the one you use elsewhere.</source>
+            <translation>%1 க்கான விசை உங்களிடம் இன்னும் இல்லை. ஒன்றை உருவாக்கவும், அல்லது வேறு இடத்தில் நீங்கள் பயன்படுத்துவதைச் சேர்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>பயன்பாட்டில் உள்ளது</translation>
+        </message>
+        <message>
+            <source>Save public key</source>
+            <translation>பொது விசையைச் சேமி</translation>
+        </message>
+        <message>
+            <source>Make a new key</source>
+            <translation>புதிய விசையை உருவாக்கு</translation>
+        </message>
+        <message>
+            <source>Add a key from a file</source>
+            <translation>கோப்பிலிருந்து ஒரு விசையைச் சேர்</translation>
+        </message>
+        <message>
+            <source>Sign new messages</source>
+            <translation>புதிய செய்திகளில் கையொப்பமிடு</translation>
+        </message>
+        <message>
+            <source>Encrypt new messages</source>
+            <translation>புதிய செய்திகளை மறைகுறியாக்கு</translation>
+        </message>
+        <message>
+            <source>Other people's keys</source>
+            <translation>மற்றவர்களின் விசைகள்</translation>
+        </message>
+        <message>
+            <source>Tick Checked once you've compared the fingerprint with its owner in person or by phone.</source>
+            <translation>கைரேகையை அதன் உரிமையாளருடன் நேரிலோ தொலைபேசியிலோ ஒப்பிட்ட பிறகு சரிபார்க்கப்பட்டது என்பதைத் தேர்வுசெய்யவும்.</translation>
+        </message>
+        <message>
+            <source>Find a key</source>
+            <translation>ஒரு விசையைக் கண்டுபிடி</translation>
+        </message>
+        <message>
+            <source>Checked</source>
+            <translation>சரிபார்க்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Checked for %1</source>
+            <translation>%1 க்குச் சரிபார்க்கப்பட்டது</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsJunk</name>
         <message>
             <source>Add</source>
@@ -6389,6 +6880,10 @@ was read on %4.</source>
         <message>
             <source>mute unmute muted conversation ignore</source>
             <translation>ஒலியடக்கு ஒலி இயக்கு உரையாடல் புறக்கணி மியூட்</translation>
+        </message>
+        <message>
+            <source>encryption encrypt sign signed key pgp gpg openpgp fingerprint</source>
+            <translation>மறைகுறியாக்கம் மறைகுறியாக்கு கையொப்பம் கையொப்பமிடு விசை pgp gpg openpgp கைரேகை</translation>
         </message>
     </context>
     <context>

@@ -1,5 +1,6 @@
 #include "messageview.h"
 #include "attachmentpreview.h"
+#include "crypt.h"
 
 #include "htmlview.h"
 #include "quoted.h"
@@ -14,6 +15,7 @@
 #include <QDir>
 #include <QFile>
 #include <QKeyEvent>
+#include <QMimeData>
 #include <QLocale>
 #include <QMimeDatabase>
 #include <QNetworkAccessManager>
@@ -242,6 +244,40 @@ bool designedOnWhite(const QString &html)
     return false;
 }
 
+// Decrypted mail never reaches out to the web, whatever is asked of it
+// later: a picture's address is how an altered message sends its words home.
+// Its pictures from the web are taken out here, before anything else sees
+// them.
+QString withoutWeb(const QString &html)
+{
+    static const QRegularExpression markup(QStringLiteral(R"(<style\b.*?</style\s*>|<(?:"[^"]*"|'[^']*'|[^'">])*>)"),
+                                           QRegularExpression::CaseInsensitiveOption | QRegularExpression::DotMatchesEverythingOption);
+    // Base64 has slashes of its own.
+    static const QRegularExpression source(QStringLiteral(R"(\b(?:src|srcset|background|poster|data|lowsrc|dynsrc)\s*=\s*(?!["']?data:image/)(?:"[^"]*//[^"]*"|'[^']*//[^']*'|(?!["'])[^\s>]*//[^\s>]*))"),
+                                           QRegularExpression::CaseInsensitiveOption);
+    static const QRegularExpression style(QStringLiteral(R"(url\(\s*(?:["']|&quot;|&#39;)?\s*(?!data:image/|cid:)[^)]*\)|@import[^;}<]*;?)"), QRegularExpression::CaseInsensitiveOption);
+    QString out;
+    qsizetype done = 0;
+    for (auto it = markup.globalMatch(html); it.hasNext();) {
+        const auto m = it.next();
+        out += QStringView(html).mid(done, m.capturedStart() - done);
+        QString tag = m.captured();
+        if (!remoteImageRe().match(tag).hasMatch()) {
+            tag.remove(source).replace(style, QStringLiteral("none"));
+            // An address is only for clicking.
+            static const QRegularExpression link(QStringLiteral(R"(^<\s*(?:a|area)\b)"), QRegularExpression::CaseInsensitiveOption);
+            static const QRegularExpression href(QStringLiteral(R"(\bhref\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+))"), QRegularExpression::CaseInsensitiveOption);
+            if (!link.match(tag).hasMatch()) {
+                tag.remove(href);
+            }
+            out += tag;
+        }
+        done = m.capturedEnd();
+    }
+    out += QStringView(html).mid(done);
+    return out;
+}
+
 // Message loads have threads of their own, so opening a message never waits
 // behind a mailbox download or a calendar refresh on the shared pool.
 QThreadPool *loadPool()
@@ -359,6 +395,17 @@ MessageView::~MessageView()
     if (m_stopAsking) {
         *m_stopAsking = true;
     }
+    if (m_stop) {
+        m_stop->stop();
+    }
+}
+
+void MessageView::setShowUnprotected(bool show)
+{
+    if (show != m_showUnprotected && (!show || m_protection.value(QStringLiteral("partial")).toBool())) {
+        m_showUnprotected = show;
+        reload();
+    }
 }
 
 void MessageView::setKey(const QString &key)
@@ -367,6 +414,11 @@ void MessageView::setKey(const QString &key)
         return;
     }
     m_key = key;
+    m_showUnprotected = false;
+    if (m_stop) {
+        m_stop->stop();
+        m_stop.reset();
+    }
     ++m_generation;
     m_slowTimer.stop();
     m_debounce.stop();
@@ -409,7 +461,7 @@ void MessageView::setLoading(bool loading)
 
 void MessageView::setShowPictures(bool show)
 {
-    if (show != m_showPictures) {
+    if (show != m_showPictures && !(show && isEncrypted())) {
         m_showPictures = show;
         if (show && !m_shownKey.isEmpty()) {
             picturesShown().insert(m_shownKey);
@@ -531,6 +583,10 @@ void MessageView::clearContent()
     m_references.clear();
     m_inReplyTo.clear();
     m_importance.clear();
+    m_protection.clear();
+    m_offeredKey.clear();
+    m_outerSubject.clear();
+    m_draftState.clear();
     m_date = QDateTime();
 }
 
@@ -571,10 +627,20 @@ void MessageView::showListHeader()
         m_fromName = info.value(QStringLiteral("from")).toString();
         m_date = info.value(QStringLiteral("date")).toDateTime();
     }
+    showOpening();
     Q_EMIT showPicturesChanged();
     Q_EMIT lightSheetChanged();
     Q_EMIT receiptChanged();
     Q_EMIT unsubscribedChanged();
+}
+
+// Said as soon as it is known, as the passphrase prompt can be up for long.
+void MessageView::showOpening()
+{
+    if (m_opening && !m_ready) {
+        m_protection = {{QStringLiteral("encrypted"), true}, {QStringLiteral("failure"), QStringLiteral("opening")},
+                        {QStringLiteral("signature"), QString()}, {QStringLiteral("partial"), false}};
+    }
 }
 
 QString MessageView::date() const
@@ -589,6 +655,7 @@ QString MessageView::date() const
 void MessageView::load()
 {
     const int generation = ++m_generation;
+    m_opening = false;
     m_debounce.stop();
     if (m_key.isEmpty()) {
         setLoading(false);
@@ -628,9 +695,22 @@ void MessageView::load()
         QString unsubscribeWeb;
         bool oneClick = false;
         SenderCheck::Facts sender;
+        QString outerSubject;
+        QString draftState;
+        Crypt::Reading protection;
+        QByteArray offeredKey;
+        // The message, while it waits its turn to be decrypted.
+        CamelMimeMessage *waiting = nullptr;
     };
     auto result = std::make_shared<Result>();
     const bool outbox = folderName == QLatin1String(".outbox");
+    if (m_stop) {
+        m_stop->stop();
+    }
+    m_stop = std::make_shared<Crypt::Stop>();
+    const std::shared_ptr<Crypt::Stop> stop = m_stop;
+    const bool unattended = m_unattended;
+    const bool unprotected = m_showUnprotected;
     auto work = [engine, accountId, folderName, uid, result, outbox, file]() {
         GError *error = nullptr;
         CamelMimeMessage *message = nullptr;
@@ -704,17 +784,67 @@ void MessageView::load()
         gint offset = 0;
         const gint64 when = camel_mime_message_get_date(message, &offset);
         result->date = when > 0 ? QDateTime::fromSecsSinceEpoch(when) : QDateTime();
-        walk(CAMEL_MIME_PART(message), result->parsed);
+        result->outerSubject = result->subject;
+        result->draftState = str(camel_medium_get_header(CAMEL_MEDIUM(message), "X-Wildos-Draft")).trimmed();
+        result->offeredKey = Crypt::autocryptKey(str(camel_medium_get_header(CAMEL_MEDIUM(message), "Autocrypt")), result->fromAddress);
+        result->waiting = message;
+    };
+    // What the message shows, once what is protected in it has been opened.
+    auto finish = [result, stop, unattended, unprotected, asked = QDateTime::currentDateTimeUtc()](bool concerns) {
+        CamelMimeMessage *message = std::exchange(result->waiting, nullptr);
+        Crypt::Reading &reading = result->protection;
+        if (concerns && unprotected && !unattended) {
+            // Only what was sent in the open: nothing is decrypted, so the
+            // two are never on screen together.
+            reading.partial = true;
+        } else if (concerns && !unattended) {
+            reading = Crypt::read(message, result->fromAddress, stop, asked);
+        } else if (concerns && Crypt::encrypted(message)) {
+            reading.encrypted = true;
+            reading.failure = QStringLiteral("closed");
+        }
+        Parsed &p = result->parsed;
+        const bool opened = reading.failure.isEmpty();
+        if (opened && reading.text) {
+            p.plain = *reading.text;
+        } else if (opened && reading.content) {
+            walk(reading.content.get(), p);
+        } else if (opened) {
+            walk(CAMEL_MIME_PART(message), p);
+        }
+        reading.content.reset();
+        reading.text.reset();
         g_object_unref(message);
+        if (reading.subject && opened) {
+            result->subject = *reading.subject;
+        }
+        if (reading.encrypted) {
+            p.html = withoutWeb(p.html);
+            // An invitation would be answered, and filed in the calendar, in
+            // the open. It stays a file.
+            if (!p.calendar.isEmpty()) {
+                if (std::none_of(p.attachments.cbegin(), p.attachments.cend(), [](const Parsed::Att &a) { return a.mime == QLatin1String("text/calendar"); })) {
+                    p.attachments.append({QStringLiteral("invite.ics"), QStringLiteral("text/calendar"), p.calendar.toUtf8()});
+                }
+                p.calendar.clear();
+            }
+        }
+        if (result->offeredKey.isEmpty()) {
+            for (const Parsed::Att &a : std::as_const(p.attachments)) {
+                if (a.mime == QLatin1String("application/pgp-keys") || a.data.left(200).contains("-----BEGIN PGP PUBLIC KEY BLOCK-----")) {
+                    result->offeredKey = a.data;
+                    break;
+                }
+            }
+        }
 
-        const Parsed &p = result->parsed;
         if (!p.html.isEmpty()) {
             result->html = stripActive(p.html);
             result->paper = designedOnWhite(result->html);
             result->plain = p.plain.isEmpty() ? QTextDocumentFragment::fromHtml(result->html).toPlainText() : p.plain;
         } else {
             result->plain = p.plain;
-            result->html = MessageView::plainToHtml(p.plain);
+            result->html = opened ? MessageView::plainToHtml(p.plain) : QString();
         }
         for (auto it = remoteImageRe().globalMatch(result->html); it.hasNext();) {
             const auto m = it.next();
@@ -750,6 +880,7 @@ void MessageView::load()
         }
         MessageView *view = self.data();
         view->m_slowTimer.stop();
+        view->m_opening = false;
         view->setLoading(false);
         const qint64 now = QDateTime::currentMSecsSinceEpoch();
         // Stepping through the list: one message after another, no motion.
@@ -761,6 +892,20 @@ void MessageView::load()
         view->m_error = result->error;
         view->m_ready = result->error.isEmpty();
         view->m_subject = result->subject;
+        view->m_outerSubject = result->outerSubject;
+        view->m_offeredKey = result->offeredKey;
+        view->m_draftState = result->draftState;
+        if (const Crypt::Reading &r = result->protection; r.encrypted || r.partial || !r.signature.isEmpty()) {
+            if (r.encrypted) {
+                view->m_draftState = r.draft;
+            }
+            view->m_protection = {{QStringLiteral("encrypted"), r.encrypted}, {QStringLiteral("failure"), r.failure},
+                                  {QStringLiteral("signature"), r.signature}, {QStringLiteral("signer"), r.signer},
+                                  {QStringLiteral("signerAddress"), r.signerAddress}, {QStringLiteral("fingerprint"), Crypt::spaced(r.fingerprint)},
+                                  {QStringLiteral("partial"), r.partial}, {QStringLiteral("signedFrom"), r.signedFrom},
+                                  {QStringLiteral("signedTo"), r.signedTo},
+                                  {QStringLiteral("signedDate"), r.signedDate.isValid() ? Formats::shortDate(r.signedDate.date()) + QLatin1Char(' ') + Formats::time(r.signedDate) : QString()}};
+        }
         view->m_fromName = result->fromName;
         view->m_fromAddress = result->fromAddress;
         view->m_replyTo = result->replyTo;
@@ -803,7 +948,7 @@ void MessageView::load()
         }
         // An attached message can claim to be from anyone, so a sender always
         // shown pictures from doesn't count here.
-        view->m_showPictures = !attached && (picturesShown().contains(view->m_shownKey) || view->picturesTrusted());
+        view->m_showPictures = !attached && !view->isEncrypted() && (picturesShown().contains(view->m_shownKey) || view->picturesTrusted());
 
         for (int i = 0; i < p.attachments.size(); ++i) {
             const auto &a = p.attachments[i];
@@ -821,9 +966,34 @@ void MessageView::load()
         view->makeThumbnails();
         view->askAboutSender();
     };
-    loadPool()->start([work, done]() {
+    const auto opening = [self, generation]() {
+        if (self && generation == self->m_generation) {
+            self->m_opening = true;
+            if (!self->m_ready) {
+                self->showOpening();
+                Q_EMIT self->loaded();
+            }
+        }
+    };
+    loadPool()->start([work, finish, done, opening, result]() {
         work();
-        QMetaObject::invokeMethod(QCoreApplication::instance(), done, Qt::QueuedConnection);
+        const bool concerns = result->waiting && Crypt::concerns(result->waiting);
+        if (concerns && Crypt::encrypted(result->waiting)) {
+            QMetaObject::invokeMethod(QCoreApplication::instance(), opening, Qt::QueuedConnection);
+        }
+        const auto rest = [finish, done, result, concerns]() {
+            if (result->waiting) {
+                finish(concerns);
+            }
+            QMetaObject::invokeMethod(QCoreApplication::instance(), done, Qt::QueuedConnection);
+        };
+        // A passphrase prompt can be up for minutes; other messages go on
+        // opening meanwhile.
+        if (concerns) {
+            Crypt::pool()->start(rest);
+        } else {
+            rest();
+        }
     });
 }
 
@@ -1023,17 +1193,30 @@ void MessageView::makeThumbnails()
     }
 }
 
+bool MessageView::isSecret() const
+{
+    return isEncrypted() || (m_key.startsWith(QLatin1String("file:")) && Previews::isSecret(QUrl(m_key).toLocalFile()));
+}
+
 QUrl MessageView::previewFile(int index) const
 {
     if (index < 0 || index >= m_attachmentData.size()) {
         return {};
     }
-    const QString path = Previews::place(m_attachmentData[index].name, m_attachmentData[index].data);
+    const QString path = Previews::place(m_attachmentData[index].name, m_attachmentData[index].data, isSecret());
     return path.isEmpty() ? QUrl() : QUrl::fromLocalFile(path);
 }
 
 void MessageView::openAttachment(int index)
 {
+    // A decrypted file is only ever put where it goes when Mail closes, or
+    // where the person saves it.
+    if (isSecret()) {
+        if (const QUrl file = previewFile(index); !file.isEmpty()) {
+            QDesktopServices::openUrl(file);
+        }
+        return;
+    }
     // Opened from a private folder only this user can read, so another
     // account on the PC can't pick it up.
     const QString dir = QStandardPaths::writableLocation(QStandardPaths::CacheLocation) + QStringLiteral("/open");
@@ -1092,6 +1275,10 @@ QVariantMap MessageView::replyData(const QString &mode) const
         subject = QStringLiteral("Re: ") + subject;
     }
     data.insert(QStringLiteral("subject"), subject);
+    // One that didn't open is answered as encrypted all the same, and so
+    // is one there is no telling about yet.
+    data.insert(QStringLiteral("encrypted"), isEncrypted() || !answerable());
+    data.insert(QStringLiteral("decrypted"), isEncrypted() && m_protection.value(QStringLiteral("failure")).toString().isEmpty());
 
     if (mode != QLatin1String("forward")) {
         const QString sender = m_replyTo.isEmpty() ? (m_fromName.isEmpty() || m_fromName == m_fromAddress ? m_fromAddress : QStringLiteral("%1 <%2>").arg(m_fromName, m_fromAddress)) : m_replyTo;
@@ -1205,7 +1392,7 @@ QVariantMap MessageView::draftData() const
     QVariantMap data;
     data.insert(QStringLiteral("accountId"), accountId);
     data.insert(QStringLiteral("draft"), true);
-    if (MailEngine::instance()->isDraft(m_shownKey)) {
+    if (editable() && MailEngine::instance()->isDraft(m_shownKey)) {
         data.insert(QStringLiteral("draftUid"), uid);
     }
     const QString from = m_fromName.isEmpty() || m_fromName == m_fromAddress ? m_fromAddress : QStringLiteral("%1 <%2>").arg(m_fromName, m_fromAddress);
@@ -1221,6 +1408,9 @@ QVariantMap MessageView::draftData() const
     data.insert(QStringLiteral("body"), carriedHtml());
     data.insert(QStringLiteral("plain"), m_plain);
     data.insert(QStringLiteral("files"), attachedFiles());
+    data.insert(QStringLiteral("encrypted"), isEncrypted());
+    data.insert(QStringLiteral("decrypted"), isEncrypted() && m_protection.value(QStringLiteral("failure")).toString().isEmpty());
+    data.insert(QStringLiteral("draftState"), m_draftState);
     return data;
 }
 
@@ -1245,7 +1435,7 @@ void MessageView::answerReceipt(bool send)
         camel_address_unformat(CAMEL_ADDRESS(to), m_receiptTo.toUtf8().constData());
         camel_mime_message_set_recipients(message, CAMEL_RECIPIENT_TYPE_TO, to);
         g_object_unref(to);
-        camel_mime_message_set_subject(message, tr("Read: %1").arg(m_subject).toUtf8().constData());
+        camel_mime_message_set_subject(message, tr("Read: %1").arg(m_outerSubject).toUtf8().constData());
         camel_mime_message_set_date(message, CAMEL_MESSAGE_DATE_CURRENT, 0);
         camel_mime_message_set_message_id(message, (QUuid::createUuid().toString(QUuid::Id128) + QLatin1Char('@') + self.section(QLatin1Char('@'), 1)).toUtf8().constData());
         camel_medium_set_header(CAMEL_MEDIUM(message), "Auto-Submitted", "auto-replied");
@@ -1256,7 +1446,7 @@ void MessageView::answerReceipt(bool send)
         camel_data_wrapper_set_mime_type(CAMEL_DATA_WRAPPER(report), "multipart/report; report-type=disposition-notification");
         camel_multipart_set_boundary(report, nullptr);
         const QString words = tr("Your message\n\nTo: %1\nSubject: %2\nSent: %3\n\nwas read on %4.")
-                                  .arg(m_to, m_subject, date(), Formats::shortDate(QDate::currentDate()) + QLatin1Char(' ') + Formats::time(QDateTime::currentDateTime()));
+                                  .arg(m_to, m_outerSubject, date(), Formats::shortDate(QDate::currentDate()) + QLatin1Char(' ') + Formats::time(QDateTime::currentDateTime()));
         CamelMimePart *text = camel_mime_part_new();
         const QByteArray wordBytes = words.toUtf8();
         camel_mime_part_set_content(text, wordBytes.constData(), wordBytes.size(), "text/plain; charset=utf-8");
@@ -1292,7 +1482,18 @@ void MessageView::answerReceipt(bool send)
 
 void MessageView::copyText() const
 {
-    copyToClipboard(m_plain);
+    copyWords(m_plain);
+}
+
+void MessageView::copyWords(const QString &text, bool selection) const
+{
+    auto *data = new QMimeData;
+    data->setText(text);
+    if (isSecret()) {
+        // Klipper keeps nothing marked so.
+        data->setData(QStringLiteral("x-kde-passwordManagerHint"), QByteArrayLiteral("secret"));
+    }
+    QGuiApplication::clipboard()->setMimeData(data, selection ? QClipboard::Selection : QClipboard::Clipboard);
 }
 
 void MessageView::copyToClipboard(const QString &text)

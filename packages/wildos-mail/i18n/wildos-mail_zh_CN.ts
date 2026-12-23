@@ -1547,6 +1547,81 @@
             <source>Original size</source>
             <translation>原始大小</translation>
         </message>
+        <message>
+            <source>Sign</source>
+            <translation>签名</translation>
+        </message>
+        <message>
+            <source>Encrypt</source>
+            <translation>加密</translation>
+        </message>
+        <message>
+            <source>Attach my public key</source>
+            <translation>附加我的公钥</translation>
+        </message>
+        <message>
+            <source>Send without checking the key?</source>
+            <translation>不核对密钥就发送？</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.</source>
+            <translation>你尚未核对 %1 的密钥。如果它并非对方的密钥，其他人可能会读到此邮件。</translation>
+        </message>
+        <message>
+            <source>Send this unencrypted?</source>
+            <translation>不加密发送此邮件？</translation>
+        </message>
+        <message>
+            <source>You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.</source>
+            <translation>你正在答复一封加密邮件。传输途中任何经手此电子邮件的人都能阅读它，包括从原邮件引用的内容。</translation>
+        </message>
+        <message>
+            <source>Send unencrypted</source>
+            <translation>不加密发送</translation>
+        </message>
+        <message>
+            <source>Encrypt and send</source>
+            <translation>加密并发送</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComposeProtection</name>
+        <message>
+            <source>You need a key of your own for this address first.</source>
+            <translation>你需要先有用于此地址的自己的密钥。</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1, so this can't be encrypted for them.</source>
+            <translation>你没有 %1 的密钥，因此无法为对方加密此邮件。</translation>
+        </message>
+        <message>
+            <source>This answers an encrypted message, but won't be encrypted itself.</source>
+            <translation>这是对加密邮件的答复，但它本身不会加密。</translation>
+        </message>
+        <message>
+            <source>This will be signed and encrypted.</source>
+            <translation>此邮件将签名并加密。</translation>
+        </message>
+        <message>
+            <source>This will be encrypted, but not signed.</source>
+            <translation>此邮件将加密，但不签名。</translation>
+        </message>
+        <message>
+            <source>This will be signed, not encrypted.</source>
+            <translation>此邮件将签名，但不加密。</translation>
+        </message>
+        <message>
+            <source>The subject is encrypted too, but who it's to and when it's sent aren't.</source>
+            <translation>主题也会加密，但收件人和发送时间不会加密。</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1.</source>
+            <translation>你尚未核对 %1 的密钥。</translation>
+        </message>
+        <message>
+            <source>Encryption settings</source>
+            <translation>加密设置</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -1592,6 +1667,50 @@
         <message>
             <source>Template</source>
             <translation>模板</translation>
+        </message>
+        <message>
+            <source>Not sent. You haven't checked the key for %1, so send it from Mail's own window.</source>
+            <translation>未发送。你尚未核对 %1 的密钥，请从“邮件”自己的窗口发送。</translation>
+        </message>
+        <message>
+            <source>Not sent. You don't have a key for %1, so it can't be encrypted for them.</source>
+            <translation>未发送。你没有 %1 的密钥，因此无法为对方加密。</translation>
+        </message>
+        <message>
+            <source>Not sent. You need a key of your own first: Settings, Accounts, Encryption.</source>
+            <translation>未发送。你需要先有自己的密钥：设置、账户、加密。</translation>
+        </message>
+        <message>
+            <source>Not sent, as the passphrase for your key wasn't given.</source>
+            <translation>未发送，因为没有输入你的密钥的密码短语。</translation>
+        </message>
+        <message>
+            <source>Not sent. That isn't the passphrase for your key.</source>
+            <translation>未发送。这不是你的密钥的密码短语。</translation>
+        </message>
+        <message>
+            <source>Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.</source>
+            <translation>未发送。签名需要你的密钥的密码短语，请从“邮件”自己的窗口发送。</translation>
+        </message>
+        <message>
+            <source>Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.</source>
+            <translation>未发送。用于为邮件签名和加密的 GnuPG 在这台电脑上无法工作。</translation>
+        </message>
+        <message>
+            <source>Not sent. The message couldn't be signed or encrypted.</source>
+            <translation>未发送。无法对邮件签名或加密。</translation>
+        </message>
+        <message>
+            <source>You don't have a key for this address yet. Make one in Settings, Accounts, Encryption.</source>
+            <translation>你还没有用于此地址的密钥。请在“设置、账户、加密”中创建一个。</translation>
+        </message>
+        <message>
+            <source>Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.</source>
+            <translation>对此草稿的更改未被保存：它需要加密，而你没有用于此地址的自己的密钥。“草稿”中已有的副本未加密。</translation>
+        </message>
+        <message>
+            <source>This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address.</source>
+            <translation>此草稿未被保存：它需要加密，而你没有用于此地址的自己的密钥。</translation>
         </message>
     </context>
     <context>
@@ -2546,6 +2665,88 @@
         <message>
             <source>Send</source>
             <translation>发送</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyOffer</name>
+        <message>
+            <source>The key wasn't added</source>
+            <translation>密钥未添加</translation>
+        </message>
+        <message>
+            <source>Add your key?</source>
+            <translation>添加你的密钥？</translation>
+        </message>
+        <message>
+            <source>Add these keys?</source>
+            <translation>添加这些密钥？</translation>
+        </message>
+        <message>
+            <source>Add this key?</source>
+            <translation>添加此密钥？</translation>
+        </message>
+        <message>
+            <source>This file has a private key. Add it only if it's your own.</source>
+            <translation>此文件包含私钥。仅当它是你自己的私钥时才添加。</translation>
+        </message>
+        <message>
+            <source>A key can claim any name. Before trusting it, compare the fingerprint with its owner in person or by phone, then mark the key as checked.</source>
+            <translation>密钥可以声称任何名字。在信任它之前，请当面或通过电话与其所有者核对指纹，然后将该密钥标记为已核对。</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>指纹：%1</translation>
+        </message>
+        <message>
+            <source>And %1 more</source>
+            <translation>另有 %1 个</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>关闭</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>添加</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyRing</name>
+        <message>
+            <source>Stopped, as no passphrase was given.</source>
+            <translation>已停止，因为没有输入密码短语。</translation>
+        </message>
+        <message>
+            <source>That isn't the passphrase for this key.</source>
+            <translation>这不是此密钥的密码短语。</translation>
+        </message>
+        <message>
+            <source>GnuPG, which looks after keys, isn't working on this PC.</source>
+            <translation>用于管理密钥的 GnuPG 在这台电脑上无法工作。</translation>
+        </message>
+        <message>
+            <source>There's no OpenPGP key in that file.</source>
+            <translation>该文件中没有 OpenPGP 密钥。</translation>
+        </message>
+        <message>
+            <source>That key is damaged, so it wasn't added.</source>
+            <translation>该密钥已损坏，因此未添加。</translation>
+        </message>
+        <message>
+            <source>That is somebody's private key. Mail won't add one that came in a message.</source>
+            <translation>那是某人的私钥。“邮件”不会添加随邮件发来的私钥。</translation>
+        </message>
+        <message>
+            <source>That didn't work. Nothing was changed.</source>
+            <translation>操作未成功。未做任何更改。</translation>
+        </message>
+        <message>
+            <source>Saved. Anyone can have this file: it only lets them write to you and check your signature.</source>
+            <translation>已保存。任何人都可以拥有此文件：它只能让他们给你写信和验证你的签名。</translation>
         </message>
     </context>
     <context>
@@ -3734,6 +3935,26 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>Mute conversation</source>
             <translation>将会话静音</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>此邮件仍在打开中。</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>此草稿打开后才能编辑。</translation>
+        </message>
+        <message>
+            <source>Open Encryption under your account to make or add a key.</source>
+            <translation>打开你的账户下的“加密”，创建或添加密钥。</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>添加发件人的密钥</translation>
+        </message>
+        <message>
+            <source>Added. Mark it as checked in Settings once you've compared the fingerprint.</source>
+            <translation>已添加。核对指纹后，请在“设置”中将其标记为已核对。</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4173,6 +4394,14 @@ was read on %4.</source>
             <source>Find in this message</source>
             <translation>在此邮件中查找</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>此邮件仍在打开中。</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>此草稿打开后才能编辑。</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4292,6 +4521,10 @@ was read on %4.</source>
             <translation>
                 <numerusform>%n 封新邮件</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Your reply wasn't sent</source>
+            <translation>你的答复未发送</translation>
         </message>
     </context>
     <context>
@@ -4840,6 +5073,161 @@ was read on %4.</source>
         <message>
             <source>More sizes</source>
             <translation>更多尺寸</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProtectionNote</name>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1（%2）</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>已加密</translation>
+        </message>
+        <message>
+            <source>Encrypted, but not signed, so it could be from anyone.</source>
+            <translation>已加密，但未签名，因此可能来自任何人。</translation>
+        </message>
+        <message>
+            <source>This message is encrypted, and is still opening.</source>
+            <translation>此邮件已加密，仍在打开中。</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: you don't have a key for this message.</source>
+            <translation>无法解密：你没有用于此邮件的密钥。</translation>
+        </message>
+        <message>
+            <source>This message is encrypted. It opens once you give the passphrase for your key.</source>
+            <translation>此邮件已加密。输入你的密钥的密码短语后即可打开。</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: that isn't the passphrase for your key.</source>
+            <translation>无法解密：这不是你的密钥的密码短语。</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted safely: the message was changed or damaged on its way, so none of it is shown.</source>
+            <translation>无法安全解密：邮件在传输途中被更改或损坏，因此不显示其中任何内容。</translation>
+        </message>
+        <message>
+            <source>This message is encrypted with S/MIME, which Mail can't open. It opens in the app that has your certificate.</source>
+            <translation>此邮件使用 S/MIME 加密，“邮件”无法打开。请在存有你的证书的应用中打开。</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: GnuPG, which opens encrypted mail, isn't working on this PC.</source>
+            <translation>无法解密：用于打开加密邮件的 GnuPG 在这台电脑上无法工作。</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: the encrypted part is damaged.</source>
+            <translation>无法解密：加密部分已损坏。</translation>
+        </message>
+        <message>
+            <source>Signed by %1 (verified)</source>
+            <translation>由 %1 签名（已验证）</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but this key isn't trusted yet. Compare its fingerprint with the sender's first.</source>
+            <translation>由 %1 签名，但此密钥尚未受信任。请先与发件人核对其指纹。</translation>
+        </message>
+        <message>
+            <source>Signed by %1, not by %2, who the message says it's from.</source>
+            <translation>由 %1 签名，而不是邮件所称的发件人 %2。</translation>
+        </message>
+        <message>
+            <source>someone else</source>
+            <translation>其他人</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but it wasn't sent as shown here.</source>
+            <translation>由 %1 签名，但发送时的内容与此处显示的不同。</translation>
+        </message>
+        <message>
+            <source>Signed, but you don't have the sender's key, so Mail can't tell who signed it.</source>
+            <translation>已签名，但你没有发件人的密钥，因此“邮件”无法判断是谁签的名。</translation>
+        </message>
+        <message>
+            <source>The signature is broken: the message was changed after it was signed, or damaged on its way.</source>
+            <translation>签名无效：邮件在签名后被更改，或在传输途中损坏。</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key or signature that has expired.</source>
+            <translation>由 %1 使用已过期的密钥或签名进行签名。</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key its owner has withdrawn. Don't rely on it.</source>
+            <translation>由 %1 使用其所有者已吊销的密钥签名。请勿信赖。</translation>
+        </message>
+        <message>
+            <source>The signature can't be read, so Mail can't tell who signed it.</source>
+            <translation>无法读取签名，因此“邮件”无法判断是谁签的名。</translation>
+        </message>
+        <message>
+            <source>These parts of the message weren't signed or encrypted. Anyone could have added them.</source>
+            <translation>邮件的这些部分未经签名或加密。任何人都可能添加了它们。</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't encrypted, so they aren't shown.</source>
+            <translation>此邮件的部分内容未加密，因此不予显示。</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't signed, so they aren't shown.</source>
+            <translation>此邮件的部分内容未签名，因此不予显示。</translation>
+        </message>
+        <message>
+            <source>The signed message is from %1.</source>
+            <translation>已签名的邮件来自 %1。</translation>
+        </message>
+        <message>
+            <source>The signed message was sent to %1.</source>
+            <translation>已签名的邮件发送给 %1。</translation>
+        </message>
+        <message>
+            <source>The signed message was sent on %1.</source>
+            <translation>已签名的邮件发送于 %1。</translation>
+        </message>
+        <message>
+            <source>Open it</source>
+            <translation>打开</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>添加发件人的密钥</translation>
+        </message>
+        <message>
+            <source>Key</source>
+            <translation>密钥</translation>
+        </message>
+        <message>
+            <source>Show the sender's key</source>
+            <translation>显示发件人的密钥</translation>
+        </message>
+        <message>
+            <source>Hide them</source>
+            <translation>隐藏这些内容</translation>
+        </message>
+        <message>
+            <source>Show them</source>
+            <translation>显示这些内容</translation>
+        </message>
+        <message>
+            <source>This is the key you trust for %1.</source>
+            <translation>这是你为 %1 信任的密钥。</translation>
+        </message>
+        <message>
+            <source>Compare this fingerprint with %1 in person or by phone, not by email. If every group is the same, the key is theirs.</source>
+            <translation>请当面或通过电话与 %1 核对此指纹，不要通过电子邮件。如果每一组都相同，该密钥就是对方的。</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>指纹：%1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>关闭</translation>
+        </message>
+        <message>
+            <source>It's the same</source>
+            <translation>一致</translation>
         </message>
     </context>
     <context>
@@ -5914,6 +6302,109 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SettingsEncryption</name>
+        <message>
+            <source>Encryption</source>
+            <translation>加密</translation>
+        </message>
+        <message>
+            <source>Sign mail so people know it's from you, and encrypt it so only they can read it</source>
+            <translation>为邮件签名，让别人知道它来自你；为邮件加密，让只有对方能阅读</translation>
+        </message>
+        <message>
+            <source>Added.</source>
+            <translation>已添加。</translation>
+        </message>
+        <message>
+            <source>Add a key</source>
+            <translation>添加密钥</translation>
+        </message>
+        <message>
+            <source>OpenPGP keys (*.asc *.gpg *.pgp *.key)</source>
+            <translation>OpenPGP 密钥 (*.asc *.gpg *.pgp *.key)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>所有文件 (*)</translation>
+        </message>
+        <message>
+            <source>Save your public key</source>
+            <translation>保存你的公钥</translation>
+        </message>
+        <message>
+            <source>Withdrawn</source>
+            <translation>已吊销</translation>
+        </message>
+        <message>
+            <source>Expired</source>
+            <translation>已过期</translation>
+        </message>
+        <message>
+            <source>Can't be used</source>
+            <translation>无法使用</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1（%2）</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>指纹：%1</translation>
+        </message>
+        <message>
+            <source>Your keys</source>
+            <translation>你的密钥</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1 yet. Make one, or add the one you use elsewhere.</source>
+            <translation>你还没有用于 %1 的密钥。请创建一个，或添加你在别处使用的密钥。</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>使用中</translation>
+        </message>
+        <message>
+            <source>Save public key</source>
+            <translation>保存公钥</translation>
+        </message>
+        <message>
+            <source>Make a new key</source>
+            <translation>创建新密钥</translation>
+        </message>
+        <message>
+            <source>Add a key from a file</source>
+            <translation>从文件添加密钥</translation>
+        </message>
+        <message>
+            <source>Sign new messages</source>
+            <translation>为新邮件签名</translation>
+        </message>
+        <message>
+            <source>Encrypt new messages</source>
+            <translation>加密新邮件</translation>
+        </message>
+        <message>
+            <source>Other people's keys</source>
+            <translation>其他人的密钥</translation>
+        </message>
+        <message>
+            <source>Tick Checked once you've compared the fingerprint with its owner in person or by phone.</source>
+            <translation>当面或通过电话与所有者核对指纹后，再勾选“已核对”。</translation>
+        </message>
+        <message>
+            <source>Find a key</source>
+            <translation>查找密钥</translation>
+        </message>
+        <message>
+            <source>Checked</source>
+            <translation>已核对</translation>
+        </message>
+        <message>
+            <source>Checked for %1</source>
+            <translation>已为 %1 核对</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsJunk</name>
         <message>
             <source>Add</source>
@@ -6381,6 +6872,10 @@ was read on %4.</source>
         <message>
             <source>mute unmute muted conversation ignore</source>
             <translation>静音 取消静音 会话 忽略</translation>
+        </message>
+        <message>
+            <source>encryption encrypt sign signed key pgp gpg openpgp fingerprint</source>
+            <translation>加密 签名 已签名 密钥 pgp gpg openpgp 指纹</translation>
         </message>
     </context>
     <context>

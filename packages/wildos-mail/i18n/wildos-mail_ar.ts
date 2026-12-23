@@ -1547,6 +1547,81 @@
             <source>Original size</source>
             <translation>الحجم الأصلي</translation>
         </message>
+        <message>
+            <source>Sign</source>
+            <translation>توقيع</translation>
+        </message>
+        <message>
+            <source>Encrypt</source>
+            <translation>تشفير</translation>
+        </message>
+        <message>
+            <source>Attach my public key</source>
+            <translation>إرفاق مفتاحي العام</translation>
+        </message>
+        <message>
+            <source>Send without checking the key?</source>
+            <translation>هل تريد الإرسال دون التحقق من المفتاح؟</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.</source>
+            <translation>لم تتحقق من مفتاح %1. إذا لم يكن يخصه فعلًا، فقد يقرأ شخص آخر هذه الرسالة.</translation>
+        </message>
+        <message>
+            <source>Send this unencrypted?</source>
+            <translation>هل تريد إرسال هذا دون تشفير؟</translation>
+        </message>
+        <message>
+            <source>You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.</source>
+            <translation>أنت ترد على رسالة مشفرة. يمكن لأي شخص يتعامل مع هذا البريد في طريقه أن يقرأه، مع أي كلمات مقتبسة من الرسالة الأصلية.</translation>
+        </message>
+        <message>
+            <source>Send unencrypted</source>
+            <translation>إرسال دون تشفير</translation>
+        </message>
+        <message>
+            <source>Encrypt and send</source>
+            <translation>تشفير وإرسال</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComposeProtection</name>
+        <message>
+            <source>You need a key of your own for this address first.</source>
+            <translation>تحتاج أولًا إلى مفتاح خاص بك لهذا العنوان.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1, so this can't be encrypted for them.</source>
+            <translation>ليس لديك مفتاح لـ %1، لذا لا يمكن تشفير هذا لهذا المستلم.</translation>
+        </message>
+        <message>
+            <source>This answers an encrypted message, but won't be encrypted itself.</source>
+            <translation>هذا رد على رسالة مشفرة، لكنه لن يكون مشفرًا.</translation>
+        </message>
+        <message>
+            <source>This will be signed and encrypted.</source>
+            <translation>سيتم توقيع هذا وتشفيره.</translation>
+        </message>
+        <message>
+            <source>This will be encrypted, but not signed.</source>
+            <translation>سيتم تشفير هذا، لكن لن يتم توقيعه.</translation>
+        </message>
+        <message>
+            <source>This will be signed, not encrypted.</source>
+            <translation>سيتم توقيع هذا، لا تشفيره.</translation>
+        </message>
+        <message>
+            <source>The subject is encrypted too, but who it's to and when it's sent aren't.</source>
+            <translation>الموضوع مشفر أيضًا، لكن المستلمين ووقت الإرسال غير مشفرين.</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1.</source>
+            <translation>لم تتحقق من مفتاح %1.</translation>
+        </message>
+        <message>
+            <source>Encryption settings</source>
+            <translation>إعدادات التشفير</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -1592,6 +1667,50 @@
         <message>
             <source>Template</source>
             <translation>قالب</translation>
+        </message>
+        <message>
+            <source>Not sent. You haven't checked the key for %1, so send it from Mail's own window.</source>
+            <translation>لم يتم الإرسال. لم تتحقق من مفتاح %1، لذا أرسلها من نافذة البريد نفسه.</translation>
+        </message>
+        <message>
+            <source>Not sent. You don't have a key for %1, so it can't be encrypted for them.</source>
+            <translation>لم يتم الإرسال. ليس لديك مفتاح لـ %1، لذا لا يمكن تشفيرها لهذا المستلم.</translation>
+        </message>
+        <message>
+            <source>Not sent. You need a key of your own first: Settings, Accounts, Encryption.</source>
+            <translation>لم يتم الإرسال. تحتاج أولًا إلى مفتاح خاص بك: الإعدادات، الحسابات، التشفير.</translation>
+        </message>
+        <message>
+            <source>Not sent, as the passphrase for your key wasn't given.</source>
+            <translation>لم يتم الإرسال، لأنه لم يتم إدخال عبارة المرور لمفتاحك.</translation>
+        </message>
+        <message>
+            <source>Not sent. That isn't the passphrase for your key.</source>
+            <translation>لم يتم الإرسال. هذه ليست عبارة المرور لمفتاحك.</translation>
+        </message>
+        <message>
+            <source>Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.</source>
+            <translation>لم يتم الإرسال. يتطلب التوقيع عبارة المرور لمفتاحك، لذا أرسلها من نافذة البريد نفسه.</translation>
+        </message>
+        <message>
+            <source>Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.</source>
+            <translation>لم يتم الإرسال. GnuPG، الذي يوقّع البريد ويشفره، لا يعمل على هذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>Not sent. The message couldn't be signed or encrypted.</source>
+            <translation>لم يتم الإرسال. تعذّر توقيع الرسالة أو تشفيرها.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for this address yet. Make one in Settings, Accounts, Encryption.</source>
+            <translation>ليس لديك مفتاح لهذا العنوان بعد. أنشئ واحدًا في الإعدادات، الحسابات، التشفير.</translation>
+        </message>
+        <message>
+            <source>Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.</source>
+            <translation>لا يتم حفظ التغييرات على هذه المسودة: من المقرر تشفيرها، وليس لديك مفتاح خاص بك لهذا العنوان. النسخة الموجودة بالفعل في المسودات غير مشفرة.</translation>
+        </message>
+        <message>
+            <source>This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address.</source>
+            <translation>لا يتم حفظ هذه المسودة: من المقرر تشفيرها، وليس لديك مفتاح خاص بك لهذا العنوان.</translation>
         </message>
     </context>
     <context>
@@ -2566,6 +2685,88 @@
         <message>
             <source>Send</source>
             <translation>إرسال</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyOffer</name>
+        <message>
+            <source>The key wasn't added</source>
+            <translation>لم تتم إضافة المفتاح</translation>
+        </message>
+        <message>
+            <source>Add your key?</source>
+            <translation>هل تريد إضافة مفتاحك؟</translation>
+        </message>
+        <message>
+            <source>Add these keys?</source>
+            <translation>هل تريد إضافة هذه المفاتيح؟</translation>
+        </message>
+        <message>
+            <source>Add this key?</source>
+            <translation>هل تريد إضافة هذا المفتاح؟</translation>
+        </message>
+        <message>
+            <source>This file has a private key. Add it only if it's your own.</source>
+            <translation>يحتوي هذا الملف على مفتاح خاص. أضفه فقط إذا كان مفتاحك أنت.</translation>
+        </message>
+        <message>
+            <source>A key can claim any name. Before trusting it, compare the fingerprint with its owner in person or by phone, then mark the key as checked.</source>
+            <translation>يمكن للمفتاح أن يحمل أي اسم. قبل الوثوق به، قارن بصمته مع مالكه وجهًا لوجه أو عبر الهاتف، ثم علّم المفتاح على أنه تم التحقق منه.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>البصمة: %1</translation>
+        </message>
+        <message>
+            <source>And %1 more</source>
+            <translation>و%1 أخرى</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>إغلاق</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>إلغاء الأمر</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>إضافة</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyRing</name>
+        <message>
+            <source>Stopped, as no passphrase was given.</source>
+            <translation>تم الإيقاف، لأنه لم يتم إدخال عبارة مرور.</translation>
+        </message>
+        <message>
+            <source>That isn't the passphrase for this key.</source>
+            <translation>هذه ليست عبارة المرور لهذا المفتاح.</translation>
+        </message>
+        <message>
+            <source>GnuPG, which looks after keys, isn't working on this PC.</source>
+            <translation>GnuPG، الذي يدير المفاتيح، لا يعمل على هذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>There's no OpenPGP key in that file.</source>
+            <translation>لا يوجد مفتاح OpenPGP في ذلك الملف.</translation>
+        </message>
+        <message>
+            <source>That key is damaged, so it wasn't added.</source>
+            <translation>هذا المفتاح تالف، لذلك لم تتم إضافته.</translation>
+        </message>
+        <message>
+            <source>That is somebody's private key. Mail won't add one that came in a message.</source>
+            <translation>هذا مفتاح خاص لشخص ما. لن يضيف البريد مفتاحًا خاصًا وصل في رسالة.</translation>
+        </message>
+        <message>
+            <source>That didn't work. Nothing was changed.</source>
+            <translation>لم ينجح ذلك. لم يتغير شيء.</translation>
+        </message>
+        <message>
+            <source>Saved. Anyone can have this file: it only lets them write to you and check your signature.</source>
+            <translation>تم الحفظ. يمكن لأي شخص الحصول على هذا الملف: فهو يتيح له فقط مراسلتك والتحقق من توقيعك.</translation>
         </message>
     </context>
     <context>
@@ -3754,6 +3955,26 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>Mute conversation</source>
             <translation>كتم المحادثة</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>ما زالت هذه الرسالة تُفتح.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>لا يمكن تحرير هذه المسودة حتى تُفتح.</translation>
+        </message>
+        <message>
+            <source>Open Encryption under your account to make or add a key.</source>
+            <translation>افتح «التشفير» ضمن حسابك لإنشاء مفتاح أو إضافته.</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>إضافة مفتاح المرسل</translation>
+        </message>
+        <message>
+            <source>Added. Mark it as checked in Settings once you've compared the fingerprint.</source>
+            <translation>تمت الإضافة. علّمه على أنه تم التحقق منه في الإعدادات بعد مقارنة البصمة.</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4198,6 +4419,14 @@ was read on %4.</source>
             <source>Find in this message</source>
             <translation>البحث في هذه الرسالة</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>ما زالت هذه الرسالة تُفتح.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>لا يمكن تحرير هذه المسودة حتى تُفتح.</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4322,6 +4551,10 @@ was read on %4.</source>
                 <numerusform>%n رسالة جديدة</numerusform>
                 <numerusform>%n رسالة جديدة</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Your reply wasn't sent</source>
+            <translation>لم يتم إرسال ردك</translation>
         </message>
     </context>
     <context>
@@ -4880,6 +5113,161 @@ was read on %4.</source>
         <message>
             <source>More sizes</source>
             <translation>مزيد من الأحجام</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProtectionNote</name>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>مشفرة</translation>
+        </message>
+        <message>
+            <source>Encrypted, but not signed, so it could be from anyone.</source>
+            <translation>مشفرة، لكنها غير موقّعة، لذا قد تكون من أي شخص.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted, and is still opening.</source>
+            <translation>هذه الرسالة مشفرة، وما زالت تُفتح.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: you don't have a key for this message.</source>
+            <translation>لا يمكن فك التشفير: ليس لديك مفتاح لهذه الرسالة.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted. It opens once you give the passphrase for your key.</source>
+            <translation>هذه الرسالة مشفرة. تُفتح بعد إدخال عبارة المرور لمفتاحك.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: that isn't the passphrase for your key.</source>
+            <translation>لا يمكن فك التشفير: هذه ليست عبارة المرور لمفتاحك.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted safely: the message was changed or damaged on its way, so none of it is shown.</source>
+            <translation>لا يمكن فك التشفير بأمان: تم تغيير الرسالة أو تلفت في الطريق، لذلك لا يُعرض أي جزء منها.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted with S/MIME, which Mail can't open. It opens in the app that has your certificate.</source>
+            <translation>هذه الرسالة مشفرة باستخدام S/MIME، ولا يستطيع البريد فتحها. تُفتح في التطبيق الذي يحتوي على شهادتك.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: GnuPG, which opens encrypted mail, isn't working on this PC.</source>
+            <translation>لا يمكن فك التشفير: GnuPG، الذي يفتح البريد المشفر، لا يعمل على هذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: the encrypted part is damaged.</source>
+            <translation>لا يمكن فك التشفير: الجزء المشفر تالف.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 (verified)</source>
+            <translation>موقّعة من %1 (تم التحقق)</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but this key isn't trusted yet. Compare its fingerprint with the sender's first.</source>
+            <translation>موقّعة من %1، لكن هذا المفتاح غير موثوق به بعد. قارن بصمته مع المرسل أولًا.</translation>
+        </message>
+        <message>
+            <source>Signed by %1, not by %2, who the message says it's from.</source>
+            <translation>موقّعة من %1، وليس من %2 الذي تقول الرسالة إنها منه.</translation>
+        </message>
+        <message>
+            <source>someone else</source>
+            <translation>شخص آخر</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but it wasn't sent as shown here.</source>
+            <translation>موقّعة من %1، لكنها لم تُرسل بالشكل المعروض هنا.</translation>
+        </message>
+        <message>
+            <source>Signed, but you don't have the sender's key, so Mail can't tell who signed it.</source>
+            <translation>موقّعة، لكن ليس لديك مفتاح المرسل، لذا لا يستطيع البريد معرفة من وقّعها.</translation>
+        </message>
+        <message>
+            <source>The signature is broken: the message was changed after it was signed, or damaged on its way.</source>
+            <translation>التوقيع معطوب: تم تغيير الرسالة بعد توقيعها، أو تلفت في الطريق.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key or signature that has expired.</source>
+            <translation>موقّعة من %1 بمفتاح أو توقيع منتهي الصلاحية.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key its owner has withdrawn. Don't rely on it.</source>
+            <translation>موقّعة من %1 بمفتاح سحبه مالكه. لا تعتمد عليها.</translation>
+        </message>
+        <message>
+            <source>The signature can't be read, so Mail can't tell who signed it.</source>
+            <translation>لا يمكن قراءة التوقيع، لذا لا يستطيع البريد معرفة من وقّع الرسالة.</translation>
+        </message>
+        <message>
+            <source>These parts of the message weren't signed or encrypted. Anyone could have added them.</source>
+            <translation>لم تكن هذه الأجزاء من الرسالة موقّعة أو مشفرة. ربما أضافها أي شخص.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't encrypted, so they aren't shown.</source>
+            <translation>لم تكن أجزاء من هذه الرسالة مشفرة، لذلك لا تُعرض.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't signed, so they aren't shown.</source>
+            <translation>لم تكن أجزاء من هذه الرسالة موقّعة، لذلك لا تُعرض.</translation>
+        </message>
+        <message>
+            <source>The signed message is from %1.</source>
+            <translation>الرسالة الموقّعة من %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent to %1.</source>
+            <translation>أُرسلت الرسالة الموقّعة إلى %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent on %1.</source>
+            <translation>أُرسلت الرسالة الموقّعة في %1.</translation>
+        </message>
+        <message>
+            <source>Open it</source>
+            <translation>فتحه</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>إضافة مفتاح المرسل</translation>
+        </message>
+        <message>
+            <source>Key</source>
+            <translation>مفتاح</translation>
+        </message>
+        <message>
+            <source>Show the sender's key</source>
+            <translation>إظهار مفتاح المرسل</translation>
+        </message>
+        <message>
+            <source>Hide them</source>
+            <translation>إخفاؤها</translation>
+        </message>
+        <message>
+            <source>Show them</source>
+            <translation>إظهارها</translation>
+        </message>
+        <message>
+            <source>This is the key you trust for %1.</source>
+            <translation>هذا هو المفتاح الذي تثق به لـ %1.</translation>
+        </message>
+        <message>
+            <source>Compare this fingerprint with %1 in person or by phone, not by email. If every group is the same, the key is theirs.</source>
+            <translation>قارن هذه البصمة مع %1 وجهًا لوجه أو عبر الهاتف، وليس بالبريد الإلكتروني. إذا تطابقت كل المجموعات، فالمفتاح يخصه.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>البصمة: %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>إغلاق</translation>
+        </message>
+        <message>
+            <source>It's the same</source>
+            <translation>إنها متطابقة</translation>
         </message>
     </context>
     <context>
@@ -5954,6 +6342,109 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SettingsEncryption</name>
+        <message>
+            <source>Encryption</source>
+            <translation>التشفير</translation>
+        </message>
+        <message>
+            <source>Sign mail so people know it's from you, and encrypt it so only they can read it</source>
+            <translation>وقّع البريد ليعرف الآخرون أنه منك، وشفّره حتى لا يقرأه سواهم</translation>
+        </message>
+        <message>
+            <source>Added.</source>
+            <translation>تمت الإضافة.</translation>
+        </message>
+        <message>
+            <source>Add a key</source>
+            <translation>إضافة مفتاح</translation>
+        </message>
+        <message>
+            <source>OpenPGP keys (*.asc *.gpg *.pgp *.key)</source>
+            <translation>مفاتيح OpenPGP (*.asc *.gpg *.pgp *.key)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>كل الملفات (*)</translation>
+        </message>
+        <message>
+            <source>Save your public key</source>
+            <translation>حفظ مفتاحك العام</translation>
+        </message>
+        <message>
+            <source>Withdrawn</source>
+            <translation>مسحوب</translation>
+        </message>
+        <message>
+            <source>Expired</source>
+            <translation>منتهي الصلاحية</translation>
+        </message>
+        <message>
+            <source>Can't be used</source>
+            <translation>لا يمكن استخدامه</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>البصمة: %1</translation>
+        </message>
+        <message>
+            <source>Your keys</source>
+            <translation>مفاتيحك</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1 yet. Make one, or add the one you use elsewhere.</source>
+            <translation>ليس لديك مفتاح لـ %1 بعد. أنشئ مفتاحًا، أو أضف المفتاح الذي تستخدمه في مكان آخر.</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>قيد الاستخدام</translation>
+        </message>
+        <message>
+            <source>Save public key</source>
+            <translation>حفظ المفتاح العام</translation>
+        </message>
+        <message>
+            <source>Make a new key</source>
+            <translation>إنشاء مفتاح جديد</translation>
+        </message>
+        <message>
+            <source>Add a key from a file</source>
+            <translation>إضافة مفتاح من ملف</translation>
+        </message>
+        <message>
+            <source>Sign new messages</source>
+            <translation>توقيع الرسائل الجديدة</translation>
+        </message>
+        <message>
+            <source>Encrypt new messages</source>
+            <translation>تشفير الرسائل الجديدة</translation>
+        </message>
+        <message>
+            <source>Other people's keys</source>
+            <translation>مفاتيح الأشخاص الآخرين</translation>
+        </message>
+        <message>
+            <source>Tick Checked once you've compared the fingerprint with its owner in person or by phone.</source>
+            <translation>ضع علامة على «تم التحقق» بعد مقارنة البصمة مع مالك المفتاح وجهًا لوجه أو عبر الهاتف.</translation>
+        </message>
+        <message>
+            <source>Find a key</source>
+            <translation>البحث عن مفتاح</translation>
+        </message>
+        <message>
+            <source>Checked</source>
+            <translation>تم التحقق</translation>
+        </message>
+        <message>
+            <source>Checked for %1</source>
+            <translation>تم التحقق لـ %1</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsJunk</name>
         <message>
             <source>Add</source>
@@ -6421,6 +6912,10 @@ was read on %4.</source>
         <message>
             <source>mute unmute muted conversation ignore</source>
             <translation>كتم إلغاء مكتومة محادثة تجاهل</translation>
+        </message>
+        <message>
+            <source>encryption encrypt sign signed key pgp gpg openpgp fingerprint</source>
+            <translation>تشفير شفر توقيع موقع مفتاح pgp gpg openpgp بصمة</translation>
         </message>
     </context>
     <context>

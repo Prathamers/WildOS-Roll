@@ -500,6 +500,16 @@ ColumnLayout {
                         size: 13
                     }
                 }
+                Loader {
+                    active: row.open
+                    visible: active
+                    Layout.fillWidth: true
+                    sourceComponent: SettingsEncryption {
+                        accountId: row.accountId
+                        email: row.account.email || ""
+                        fullName: row.account.fullName || ""
+                    }
+                }
                 Flow {
                     visible: row.open
                     Layout.fillWidth: true

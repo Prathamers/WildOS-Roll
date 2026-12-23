@@ -72,6 +72,8 @@ Rectangle {
     signal scheduled(string when)
     // No signature to put in yet: the window opens Settings to make one.
     signal needsSignature()
+    // Nothing to sign or encrypt with: the window opens Settings for it.
+    signal needsKey()
 
     radius: UI.Style.radiusPanel
     color: MailStyle.pane
@@ -212,6 +214,24 @@ Rectangle {
         }
         sync();
         sentOriginalAt = spelling.originalAt();
+        prepare(() => pane.sendNow());
+    }
+    // Asks before an encrypted message is answered in the open, then has the
+    // message signed and encrypted if it is to be.
+    property var protectedThen: null
+    function prepare(then, asked) {
+        if (!asked && composer.quotesEncrypted && !composer.encrypt) {
+            exposedDialog.ask(() => pane.prepare(then, true), () => { composer.encrypt = true; pane.prepare(then, true); });
+            return;
+        }
+        if (!composer.needsProtecting()) {
+            then();
+            return;
+        }
+        protectedThen = then;
+        composer.protect();
+    }
+    function sendNow() {
         const seconds = sendPrefs.undoSend;
         const name = pane.firstRecipient();
         if (seconds > 0 ? composer.sendWithUndo(seconds) : composer.send()) {
@@ -229,10 +249,12 @@ Rectangle {
             return;
         }
         sync();
-        if (composer.sendAt(when)) {
-            pane.scheduled(Formats.dayAndShortDate(when) + " " + Formats.time(when));
-            pane.closed();
-        }
+        prepare(() => {
+            if (composer.sendAt(when)) {
+                pane.scheduled(Formats.dayAndShortDate(when) + " " + Formats.time(when));
+                pane.closed();
+            }
+        });
     }
     // Back from Undo send: the message as it was, a draft again.
     function restore() {
@@ -270,6 +292,7 @@ Rectangle {
         return ((8 - day) % 7) || 7;
     }
     function close() {
+        composer.stopProtecting();
         sync();
         composer.flushDraft();
         pane.closed();
@@ -278,6 +301,7 @@ Rectangle {
     // and set aside under the message it answers, until that is picked again.
     property var parkedAt: ({})
     function park(key) {
+        composer.stopProtecting();
         sync();
         parkedAt[key] = spelling.originalAt();
         composer.park(key);
@@ -401,9 +425,40 @@ Rectangle {
             pane.problem(text);
         }
         onRestored: pane.restore()
+        onProtectFinished: function (ok) {
+            const then = pane.protectedThen;
+            pane.protectedThen = null;
+            if (ok && then) {
+                then();
+            } else {
+                editor.forceActiveFocus();
+            }
+        }
+        onUncheckedFound: function (addresses) {
+            uncheckedDialog.addresses = addresses;
+            uncheckedDialog.open();
+        }
+        onProtectionChanged: keyCheck.restart()
         // The fields only hold what the editor had when last copied, so the
         // draft is built from what is typed now.
         onAboutToSave: pane.sync()
+    }
+
+    // Whose keys are here, a moment after the names change. Asks GnuPG
+    // nothing unless the message is to be signed or encrypted.
+    readonly property string keyPeople: [to.text, cc.text, bcc.text, composer.accountId, composer.fromAddress].join("\n")
+    onKeyPeopleChanged: keyCheck.restart()
+    Timer {
+        id: keyCheck
+        interval: 400
+        onTriggered: composer.checkKeys([to.text, cc.text, bcc.text])
+    }
+    Connections {
+        target: MailEngine.accounts.length > 0 ? pane.Window.window : null
+        function onActiveChanged() {
+            // Back from adding a key somewhere else.
+            keyCheck.restart();
+        }
     }
 
     // Save, as in Outlook: files the draft now, written in or not.
@@ -540,6 +595,10 @@ Rectangle {
             { text: qsTr("Request a read receipt"), checked: composer.readReceipt, run: () => { composer.readReceipt = !composer.readReceipt; composer.touch(); } },
             { text: qsTr("Request a delivery receipt"), checked: composer.deliveryReceipt, run: () => { composer.deliveryReceipt = !composer.deliveryReceipt; composer.touch(); } },
             { separator: true },
+            { text: qsTr("Sign"), icon: "signature", checked: composer.sign, run: () => composer.sign = !composer.sign },
+            { text: qsTr("Encrypt"), icon: "lock", checked: composer.encrypt, run: () => composer.encrypt = !composer.encrypt },
+            { text: qsTr("Attach my public key"), icon: "key", run: () => composer.attachKey() },
+            { separator: true },
             { text: qsTr("From"), checked: pane.fromShown, enabled: pane.inlineMode, run: () => pane.askedFrom = !pane.askedFrom },
             { text: qsTr("Subject"), checked: pane.subjectShown, enabled: pane.inlineMode, run: () => { pane.askedSubject = !pane.askedSubject; if (pane.askedSubject) subject.forceActiveFocus(); } },
             { text: qsTr("Show Reply to"), checked: pane.showReplyTo, run: () => { pane.showReplyTo = !pane.showReplyTo; if (pane.showReplyTo) replyToField.forceActiveFocus(); } }
@@ -613,6 +672,60 @@ Rectangle {
                 onClicked: {
                     forgotDialog.close();
                     pane.attach();
+                }
+            }
+        ]
+    }
+
+    UI.Dialog {
+        id: uncheckedDialog
+        property var addresses: []
+        title: qsTr("Send without checking the key?")
+        text: qsTr("You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.").arg(addresses.join(", "))
+        buttons: [
+            UI.Button {
+                text: qsTr("Cancel")
+                onClicked: {
+                    uncheckedDialog.close();
+                    editor.forceActiveFocus();
+                }
+            },
+            UI.Button {
+                kind: "primary"
+                text: qsTr("Send anyway")
+                onClicked: {
+                    uncheckedDialog.close();
+                    composer.protect(uncheckedDialog.addresses);
+                }
+            }
+        ]
+    }
+
+    UI.Dialog {
+        id: exposedDialog
+        title: qsTr("Send this unencrypted?")
+        text: qsTr("You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.")
+        property var inTheOpen: null
+        property var encrypted: null
+        function ask(openly, secretly) {
+            inTheOpen = openly;
+            encrypted = secretly;
+            open();
+        }
+        buttons: [
+            UI.Button {
+                text: qsTr("Send unencrypted")
+                onClicked: {
+                    exposedDialog.close();
+                    exposedDialog.inTheOpen();
+                }
+            },
+            UI.Button {
+                kind: "primary"
+                text: qsTr("Encrypt and send")
+                onClicked: {
+                    exposedDialog.close();
+                    exposedDialog.encrypted();
                 }
             }
         ]
@@ -732,6 +845,8 @@ Rectangle {
         id: layout
         anchors.fill: parent
         spacing: 0
+        // What goes is what was signed.
+        enabled: !composer.protecting
 
         ColumnLayout {
             Layout.fillWidth: true
@@ -853,7 +968,7 @@ Rectangle {
                         UI.Menu {
                             id: fromMenu
                             minimumWidth: 260
-                            entries: pane.fromChoices.map(c => ({ text: c.text, radio: true, checked: c.accountId === composer.accountId && c.address === pane.currentFrom, run: () => { composer.accountId = c.accountId; composer.fromAddress = c.index === 0 ? "" : c.address; composer.touch(); } }))
+                            entries: pane.fromChoices.map(c => ({ text: c.text, radio: true, checked: c.accountId === composer.accountId && c.address === pane.currentFrom, run: () => composer.sendFrom(c.accountId, c.index === 0 ? "" : c.address) }))
                         }
                     }
 
@@ -1135,7 +1250,7 @@ Rectangle {
                     id: moreButton
                     iconName: "more"
                     tip: qsTr("More options")
-                    on: composer.importance.length > 0 || composer.readReceipt || composer.deliveryReceipt
+                    on: composer.importance.length > 0 || composer.readReceipt || composer.deliveryReceipt || composer.sign || composer.encrypt
                     onClicked: {
                         optionsMenu.entries = pane.optionEntries();
                         optionsMenu.popup(moreButton, 0, moreButton.height + 4);
@@ -1414,6 +1529,14 @@ Rectangle {
             }
         }
 
+        ComposeProtection {
+            Layout.fillWidth: true
+            Layout.leftMargin: 26
+            Layout.rightMargin: 22
+            Layout.topMargin: 6
+            composer: composer
+            onNeedsKey: pane.needsKey()
+        }
         RowLayout {
             Layout.fillWidth: true
             Layout.leftMargin: 26

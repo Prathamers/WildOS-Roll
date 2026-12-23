@@ -1169,6 +1169,19 @@ Rectangle {
             }
         }
 
+        // Signed and encrypted mail. Not made for the rest.
+        Loader {
+            active: Object.keys(details.mail.protection).length > 0
+            visible: active && item !== null && item.needed
+            Layout.fillWidth: true
+            Layout.leftMargin: 14
+            Layout.rightMargin: 14
+            Layout.topMargin: 10
+            sourceComponent: ProtectionNote {
+                mail: details.mail
+            }
+        }
+
         // A read receipt the sender asked for, answered as Outlook asks:
         // send one or don't. Never sent without the person saying so.
         Rectangle {

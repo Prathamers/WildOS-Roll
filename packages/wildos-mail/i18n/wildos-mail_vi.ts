@@ -1547,6 +1547,81 @@
             <source>Original size</source>
             <translation>Kích thước gốc</translation>
         </message>
+        <message>
+            <source>Sign</source>
+            <translation>Ký</translation>
+        </message>
+        <message>
+            <source>Encrypt</source>
+            <translation>Mã hóa</translation>
+        </message>
+        <message>
+            <source>Attach my public key</source>
+            <translation>Đính kèm khóa công khai của tôi</translation>
+        </message>
+        <message>
+            <source>Send without checking the key?</source>
+            <translation>Gửi mà không kiểm tra khóa?</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.</source>
+            <translation>Bạn chưa kiểm tra khóa của %1. Nếu khóa đó không thực sự là của họ, người khác có thể đọc được thư này.</translation>
+        </message>
+        <message>
+            <source>Send this unencrypted?</source>
+            <translation>Gửi thư này không mã hóa?</translation>
+        </message>
+        <message>
+            <source>You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.</source>
+            <translation>Bạn đang trả lời một thư mã hóa. Bất kỳ ai xử lý email này trên đường truyền đều có thể đọc nó, kèm theo mọi nội dung được trích từ thư gốc.</translation>
+        </message>
+        <message>
+            <source>Send unencrypted</source>
+            <translation>Gửi không mã hóa</translation>
+        </message>
+        <message>
+            <source>Encrypt and send</source>
+            <translation>Mã hóa và gửi</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComposeProtection</name>
+        <message>
+            <source>You need a key of your own for this address first.</source>
+            <translation>Trước tiên bạn cần có khóa của riêng mình cho địa chỉ này.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1, so this can't be encrypted for them.</source>
+            <translation>Bạn không có khóa của %1, nên không thể mã hóa thư này cho họ.</translation>
+        </message>
+        <message>
+            <source>This answers an encrypted message, but won't be encrypted itself.</source>
+            <translation>Đây là thư trả lời cho một thư mã hóa, nhưng bản thân nó sẽ không được mã hóa.</translation>
+        </message>
+        <message>
+            <source>This will be signed and encrypted.</source>
+            <translation>Thư này sẽ được ký và mã hóa.</translation>
+        </message>
+        <message>
+            <source>This will be encrypted, but not signed.</source>
+            <translation>Thư này sẽ được mã hóa nhưng không được ký.</translation>
+        </message>
+        <message>
+            <source>This will be signed, not encrypted.</source>
+            <translation>Thư này sẽ được ký, không được mã hóa.</translation>
+        </message>
+        <message>
+            <source>The subject is encrypted too, but who it's to and when it's sent aren't.</source>
+            <translation>Chủ đề cũng được mã hóa, nhưng người nhận và thời điểm gửi thì không.</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1.</source>
+            <translation>Bạn chưa kiểm tra khóa của %1.</translation>
+        </message>
+        <message>
+            <source>Encryption settings</source>
+            <translation>Cài đặt mã hóa</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -1592,6 +1667,50 @@
         <message>
             <source>Template</source>
             <translation>Mẫu</translation>
+        </message>
+        <message>
+            <source>Not sent. You haven't checked the key for %1, so send it from Mail's own window.</source>
+            <translation>Chưa gửi. Bạn chưa kiểm tra khóa của %1, nên hãy gửi từ chính cửa sổ của Thư.</translation>
+        </message>
+        <message>
+            <source>Not sent. You don't have a key for %1, so it can't be encrypted for them.</source>
+            <translation>Chưa gửi. Bạn không có khóa của %1, nên không thể mã hóa thư cho họ.</translation>
+        </message>
+        <message>
+            <source>Not sent. You need a key of your own first: Settings, Accounts, Encryption.</source>
+            <translation>Chưa gửi. Trước tiên bạn cần có khóa của riêng mình: Cài đặt, Tài khoản, Mã hóa.</translation>
+        </message>
+        <message>
+            <source>Not sent, as the passphrase for your key wasn't given.</source>
+            <translation>Chưa gửi, vì chưa nhập cụm mật khẩu cho khóa của bạn.</translation>
+        </message>
+        <message>
+            <source>Not sent. That isn't the passphrase for your key.</source>
+            <translation>Chưa gửi. Đó không phải là cụm mật khẩu cho khóa của bạn.</translation>
+        </message>
+        <message>
+            <source>Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.</source>
+            <translation>Chưa gửi. Việc ký cần cụm mật khẩu cho khóa của bạn, nên hãy gửi từ chính cửa sổ của Thư.</translation>
+        </message>
+        <message>
+            <source>Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.</source>
+            <translation>Chưa gửi. GnuPG, công cụ ký và mã hóa thư, không hoạt động trên PC này.</translation>
+        </message>
+        <message>
+            <source>Not sent. The message couldn't be signed or encrypted.</source>
+            <translation>Chưa gửi. Không thể ký hoặc mã hóa thư.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for this address yet. Make one in Settings, Accounts, Encryption.</source>
+            <translation>Bạn chưa có khóa cho địa chỉ này. Hãy tạo một khóa trong Cài đặt, Tài khoản, Mã hóa.</translation>
+        </message>
+        <message>
+            <source>Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.</source>
+            <translation>Các thay đổi trong thư nháp này không được lưu: thư cần được mã hóa, mà bạn chưa có khóa của riêng mình cho địa chỉ này. Bản đã có trong Thư nháp không được mã hóa.</translation>
+        </message>
+        <message>
+            <source>This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address.</source>
+            <translation>Thư nháp này không được lưu: thư cần được mã hóa, mà bạn chưa có khóa của riêng mình cho địa chỉ này.</translation>
         </message>
     </context>
     <context>
@@ -2546,6 +2665,88 @@
         <message>
             <source>Send</source>
             <translation>Gửi</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyOffer</name>
+        <message>
+            <source>The key wasn't added</source>
+            <translation>Chưa thêm được khóa</translation>
+        </message>
+        <message>
+            <source>Add your key?</source>
+            <translation>Thêm khóa của bạn?</translation>
+        </message>
+        <message>
+            <source>Add these keys?</source>
+            <translation>Thêm các khóa này?</translation>
+        </message>
+        <message>
+            <source>Add this key?</source>
+            <translation>Thêm khóa này?</translation>
+        </message>
+        <message>
+            <source>This file has a private key. Add it only if it's your own.</source>
+            <translation>Tệp này có khóa riêng tư. Chỉ thêm nếu đó là khóa của chính bạn.</translation>
+        </message>
+        <message>
+            <source>A key can claim any name. Before trusting it, compare the fingerprint with its owner in person or by phone, then mark the key as checked.</source>
+            <translation>Khóa có thể tự xưng bất kỳ tên nào. Trước khi tin cậy, hãy so dấu vân tay với chủ khóa khi gặp trực tiếp hoặc qua điện thoại, rồi đánh dấu khóa là đã kiểm tra.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Dấu vân tay: %1</translation>
+        </message>
+        <message>
+            <source>And %1 more</source>
+            <translation>Và %1 mục khác</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Đóng</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hủy</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Thêm</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyRing</name>
+        <message>
+            <source>Stopped, as no passphrase was given.</source>
+            <translation>Đã dừng, vì không nhập cụm mật khẩu.</translation>
+        </message>
+        <message>
+            <source>That isn't the passphrase for this key.</source>
+            <translation>Đó không phải là cụm mật khẩu cho khóa này.</translation>
+        </message>
+        <message>
+            <source>GnuPG, which looks after keys, isn't working on this PC.</source>
+            <translation>GnuPG, công cụ quản lý khóa, không hoạt động trên PC này.</translation>
+        </message>
+        <message>
+            <source>There's no OpenPGP key in that file.</source>
+            <translation>Không có khóa OpenPGP nào trong tệp đó.</translation>
+        </message>
+        <message>
+            <source>That key is damaged, so it wasn't added.</source>
+            <translation>Khóa đó bị hư hỏng nên chưa được thêm.</translation>
+        </message>
+        <message>
+            <source>That is somebody's private key. Mail won't add one that came in a message.</source>
+            <translation>Đó là khóa riêng tư của một người. Thư sẽ không thêm khóa như vậy được gửi trong thư.</translation>
+        </message>
+        <message>
+            <source>That didn't work. Nothing was changed.</source>
+            <translation>Không thành công. Chưa có gì bị thay đổi.</translation>
+        </message>
+        <message>
+            <source>Saved. Anyone can have this file: it only lets them write to you and check your signature.</source>
+            <translation>Đã lưu. Ai có tệp này cũng được: nó chỉ cho phép họ viết thư cho bạn và kiểm tra chữ ký của bạn.</translation>
         </message>
     </context>
     <context>
@@ -3734,6 +3935,26 @@ Di chuyển tài khoản lên hoặc xuống: Alt+Up, Alt+Down</translation>
             <source>Mute conversation</source>
             <translation>Tắt tiếng hội thoại</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Thư này vẫn đang mở.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Không thể chỉnh sửa thư nháp này cho đến khi nó mở ra.</translation>
+        </message>
+        <message>
+            <source>Open Encryption under your account to make or add a key.</source>
+            <translation>Mở Mã hóa bên dưới tài khoản của bạn để tạo hoặc thêm khóa.</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Thêm khóa của người gửi</translation>
+        </message>
+        <message>
+            <source>Added. Mark it as checked in Settings once you've compared the fingerprint.</source>
+            <translation>Đã thêm. Hãy đánh dấu là đã kiểm tra trong Cài đặt sau khi bạn đã so dấu vân tay.</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4173,6 +4394,14 @@ Chủ đề: %2
             <source>Find in this message</source>
             <translation>Tìm trong thư này</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Thư này vẫn đang mở.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Không thể chỉnh sửa thư nháp này cho đến khi nó mở ra.</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4292,6 +4521,10 @@ Chủ đề: %2
             <translation>
                 <numerusform>%n thư mới</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Your reply wasn't sent</source>
+            <translation>Thư trả lời của bạn chưa được gửi</translation>
         </message>
     </context>
     <context>
@@ -4840,6 +5073,161 @@ Chủ đề: %2
         <message>
             <source>More sizes</source>
             <translation>Khổ khác</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProtectionNote</name>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Đã mã hóa</translation>
+        </message>
+        <message>
+            <source>Encrypted, but not signed, so it could be from anyone.</source>
+            <translation>Đã mã hóa nhưng không được ký, nên thư có thể đến từ bất kỳ ai.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted, and is still opening.</source>
+            <translation>Thư này được mã hóa và vẫn đang mở.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: you don't have a key for this message.</source>
+            <translation>Không thể giải mã: bạn không có khóa cho thư này.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted. It opens once you give the passphrase for your key.</source>
+            <translation>Thư này được mã hóa. Thư sẽ mở khi bạn nhập cụm mật khẩu cho khóa của mình.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: that isn't the passphrase for your key.</source>
+            <translation>Không thể giải mã: đó không phải là cụm mật khẩu cho khóa của bạn.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted safely: the message was changed or damaged on its way, so none of it is shown.</source>
+            <translation>Không thể giải mã an toàn: thư đã bị thay đổi hoặc hư hỏng trên đường truyền, nên không phần nào được hiển thị.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted with S/MIME, which Mail can't open. It opens in the app that has your certificate.</source>
+            <translation>Thư này được mã hóa bằng S/MIME, ứng dụng Thư không mở được. Thư sẽ mở trong ứng dụng có chứng chỉ của bạn.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: GnuPG, which opens encrypted mail, isn't working on this PC.</source>
+            <translation>Không thể giải mã: GnuPG, công cụ mở thư mã hóa, không hoạt động trên PC này.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: the encrypted part is damaged.</source>
+            <translation>Không thể giải mã: phần được mã hóa đã bị hư hỏng.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 (verified)</source>
+            <translation>Được ký bởi %1 (đã xác minh)</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but this key isn't trusted yet. Compare its fingerprint with the sender's first.</source>
+            <translation>Được ký bởi %1, nhưng khóa này chưa được tin cậy. Trước tiên hãy so dấu vân tay với người gửi.</translation>
+        </message>
+        <message>
+            <source>Signed by %1, not by %2, who the message says it's from.</source>
+            <translation>Được ký bởi %1, không phải bởi %2, người mà thư nói là người gửi.</translation>
+        </message>
+        <message>
+            <source>someone else</source>
+            <translation>người khác</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but it wasn't sent as shown here.</source>
+            <translation>Được ký bởi %1, nhưng thư không được gửi đi đúng như hiển thị ở đây.</translation>
+        </message>
+        <message>
+            <source>Signed, but you don't have the sender's key, so Mail can't tell who signed it.</source>
+            <translation>Đã được ký, nhưng bạn không có khóa của người gửi, nên Thư không thể biết ai đã ký.</translation>
+        </message>
+        <message>
+            <source>The signature is broken: the message was changed after it was signed, or damaged on its way.</source>
+            <translation>Chữ ký bị hỏng: thư đã bị thay đổi sau khi ký, hoặc bị hư hỏng trên đường truyền.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key or signature that has expired.</source>
+            <translation>Được ký bởi %1 bằng khóa hoặc chữ ký đã hết hạn.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key its owner has withdrawn. Don't rely on it.</source>
+            <translation>Được ký bởi %1 bằng khóa mà chủ khóa đã thu hồi. Đừng tin vào chữ ký này.</translation>
+        </message>
+        <message>
+            <source>The signature can't be read, so Mail can't tell who signed it.</source>
+            <translation>Không đọc được chữ ký, nên Thư không thể biết ai đã ký.</translation>
+        </message>
+        <message>
+            <source>These parts of the message weren't signed or encrypted. Anyone could have added them.</source>
+            <translation>Những phần này của thư không được ký hoặc mã hóa. Bất kỳ ai cũng có thể đã thêm chúng.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't encrypted, so they aren't shown.</source>
+            <translation>Một số phần của thư này không được mã hóa nên không được hiển thị.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't signed, so they aren't shown.</source>
+            <translation>Một số phần của thư này không được ký nên không được hiển thị.</translation>
+        </message>
+        <message>
+            <source>The signed message is from %1.</source>
+            <translation>Thư đã ký là từ %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent to %1.</source>
+            <translation>Thư đã ký được gửi đến %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent on %1.</source>
+            <translation>Thư đã ký được gửi vào %1.</translation>
+        </message>
+        <message>
+            <source>Open it</source>
+            <translation>Mở</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Thêm khóa của người gửi</translation>
+        </message>
+        <message>
+            <source>Key</source>
+            <translation>Khóa</translation>
+        </message>
+        <message>
+            <source>Show the sender's key</source>
+            <translation>Hiện khóa của người gửi</translation>
+        </message>
+        <message>
+            <source>Hide them</source>
+            <translation>Ẩn các phần đó</translation>
+        </message>
+        <message>
+            <source>Show them</source>
+            <translation>Hiện các phần đó</translation>
+        </message>
+        <message>
+            <source>This is the key you trust for %1.</source>
+            <translation>Đây là khóa bạn tin cậy cho %1.</translation>
+        </message>
+        <message>
+            <source>Compare this fingerprint with %1 in person or by phone, not by email. If every group is the same, the key is theirs.</source>
+            <translation>Hãy so dấu vân tay này với %1 khi gặp trực tiếp hoặc qua điện thoại, không qua email. Nếu mọi nhóm đều giống nhau thì khóa đúng là của họ.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Dấu vân tay: %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Đóng</translation>
+        </message>
+        <message>
+            <source>It's the same</source>
+            <translation>Giống nhau</translation>
         </message>
     </context>
     <context>
@@ -5914,6 +6302,109 @@ Chủ đề: %2
         </message>
     </context>
     <context>
+        <name>SettingsEncryption</name>
+        <message>
+            <source>Encryption</source>
+            <translation>Mã hóa</translation>
+        </message>
+        <message>
+            <source>Sign mail so people know it's from you, and encrypt it so only they can read it</source>
+            <translation>Ký thư để mọi người biết thư là của bạn, và mã hóa để chỉ họ đọc được</translation>
+        </message>
+        <message>
+            <source>Added.</source>
+            <translation>Đã thêm.</translation>
+        </message>
+        <message>
+            <source>Add a key</source>
+            <translation>Thêm khóa</translation>
+        </message>
+        <message>
+            <source>OpenPGP keys (*.asc *.gpg *.pgp *.key)</source>
+            <translation>Khóa OpenPGP (*.asc *.gpg *.pgp *.key)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Tất cả tệp (*)</translation>
+        </message>
+        <message>
+            <source>Save your public key</source>
+            <translation>Lưu khóa công khai của bạn</translation>
+        </message>
+        <message>
+            <source>Withdrawn</source>
+            <translation>Đã thu hồi</translation>
+        </message>
+        <message>
+            <source>Expired</source>
+            <translation>Đã hết hạn</translation>
+        </message>
+        <message>
+            <source>Can't be used</source>
+            <translation>Không thể dùng</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Dấu vân tay: %1</translation>
+        </message>
+        <message>
+            <source>Your keys</source>
+            <translation>Khóa của bạn</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1 yet. Make one, or add the one you use elsewhere.</source>
+            <translation>Bạn chưa có khóa cho %1. Hãy tạo một khóa, hoặc thêm khóa bạn đang dùng ở nơi khác.</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Đang dùng</translation>
+        </message>
+        <message>
+            <source>Save public key</source>
+            <translation>Lưu khóa công khai</translation>
+        </message>
+        <message>
+            <source>Make a new key</source>
+            <translation>Tạo khóa mới</translation>
+        </message>
+        <message>
+            <source>Add a key from a file</source>
+            <translation>Thêm khóa từ tệp</translation>
+        </message>
+        <message>
+            <source>Sign new messages</source>
+            <translation>Ký thư mới</translation>
+        </message>
+        <message>
+            <source>Encrypt new messages</source>
+            <translation>Mã hóa thư mới</translation>
+        </message>
+        <message>
+            <source>Other people's keys</source>
+            <translation>Khóa của người khác</translation>
+        </message>
+        <message>
+            <source>Tick Checked once you've compared the fingerprint with its owner in person or by phone.</source>
+            <translation>Đánh dấu Đã kiểm tra sau khi bạn đã so dấu vân tay với chủ khóa khi gặp trực tiếp hoặc qua điện thoại.</translation>
+        </message>
+        <message>
+            <source>Find a key</source>
+            <translation>Tìm khóa</translation>
+        </message>
+        <message>
+            <source>Checked</source>
+            <translation>Đã kiểm tra</translation>
+        </message>
+        <message>
+            <source>Checked for %1</source>
+            <translation>Đã kiểm tra cho %1</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsJunk</name>
         <message>
             <source>Add</source>
@@ -6381,6 +6872,10 @@ Chủ đề: %2
         <message>
             <source>mute unmute muted conversation ignore</source>
             <translation>tắt tiếng bật tiếng hội thoại bỏ qua</translation>
+        </message>
+        <message>
+            <source>encryption encrypt sign signed key pgp gpg openpgp fingerprint</source>
+            <translation>mã hóa ký chữ ký đã ký khóa pgp gpg openpgp dấu vân tay</translation>
         </message>
     </context>
     <context>

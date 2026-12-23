@@ -105,7 +105,10 @@ T.Menu {
     // rounding down left the longest row half a pixel short, which cut it
     // off with an ellipsis.
     implicitWidth: Math.ceil(Math.max(minimumWidth, Math.min(maximumWidth, widest + leftPadding + rightPadding)))
-    implicitHeight: Math.min(contentItem.implicitHeight + topPadding + bottomPadding, 640)
+    // A long menu takes the room its window has before it scrolls, so its last
+    // rows, where Delete tends to be, aren't out of sight for nothing.
+    readonly property real roomiest: popupType === T.Popup.Item && parent?.Window.window ? Math.max(640, parent.Window.window.height - 16) : 640
+    implicitHeight: Math.min(contentItem.implicitHeight + topPadding + bottomPadding, roomiest)
     padding: 6
     margins: 6
     overlap: 6

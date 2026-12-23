@@ -1547,6 +1547,81 @@
             <source>Original size</source>
             <translation>Algne suurus</translation>
         </message>
+        <message>
+            <source>Sign</source>
+            <translation>Allkirjasta</translation>
+        </message>
+        <message>
+            <source>Encrypt</source>
+            <translation>Krüpti</translation>
+        </message>
+        <message>
+            <source>Attach my public key</source>
+            <translation>Lisa minu avalik võti</translation>
+        </message>
+        <message>
+            <source>Send without checking the key?</source>
+            <translation>Kas saata võtit kontrollimata?</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.</source>
+            <translation>Sa pole aadressi %1 võtit kontrollinud. Kui see pole tegelikult tema oma, võib keegi teine seda sõnumit lugeda.</translation>
+        </message>
+        <message>
+            <source>Send this unencrypted?</source>
+            <translation>Kas saata see krüptimata?</translation>
+        </message>
+        <message>
+            <source>You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.</source>
+            <translation>Vastad krüptitud sõnumile. Igaüks, kelle kätte see e-kiri teel satub, võib seda lugeda koos originaalist tsiteeritud tekstiga.</translation>
+        </message>
+        <message>
+            <source>Send unencrypted</source>
+            <translation>Saada krüptimata</translation>
+        </message>
+        <message>
+            <source>Encrypt and send</source>
+            <translation>Krüpti ja saada</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComposeProtection</name>
+        <message>
+            <source>You need a key of your own for this address first.</source>
+            <translation>Kõigepealt on sul vaja selle aadressi jaoks oma võtit.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1, so this can't be encrypted for them.</source>
+            <translation>Sul pole aadressi %1 võtit, seega ei saa seda talle krüptida.</translation>
+        </message>
+        <message>
+            <source>This answers an encrypted message, but won't be encrypted itself.</source>
+            <translation>See on vastus krüptitud sõnumile, kuid seda ennast ei krüptita.</translation>
+        </message>
+        <message>
+            <source>This will be signed and encrypted.</source>
+            <translation>See allkirjastatakse ja krüptitakse.</translation>
+        </message>
+        <message>
+            <source>This will be encrypted, but not signed.</source>
+            <translation>See krüptitakse, kuid ei allkirjastata.</translation>
+        </message>
+        <message>
+            <source>This will be signed, not encrypted.</source>
+            <translation>See allkirjastatakse, kuid ei krüptita.</translation>
+        </message>
+        <message>
+            <source>The subject is encrypted too, but who it's to and when it's sent aren't.</source>
+            <translation>Ka teema krüptitakse, kuid saaja ja saatmise aeg mitte.</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1.</source>
+            <translation>Sa pole aadressi %1 võtit kontrollinud.</translation>
+        </message>
+        <message>
+            <source>Encryption settings</source>
+            <translation>Krüptimise sätted</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -1592,6 +1667,50 @@
         <message>
             <source>Template</source>
             <translation>Mall</translation>
+        </message>
+        <message>
+            <source>Not sent. You haven't checked the key for %1, so send it from Mail's own window.</source>
+            <translation>Ei saadetud. Sa pole aadressi %1 võtit kontrollinud, seega saada see Meili enda aknast.</translation>
+        </message>
+        <message>
+            <source>Not sent. You don't have a key for %1, so it can't be encrypted for them.</source>
+            <translation>Ei saadetud. Sul pole aadressi %1 võtit, seega ei saa seda talle krüptida.</translation>
+        </message>
+        <message>
+            <source>Not sent. You need a key of your own first: Settings, Accounts, Encryption.</source>
+            <translation>Ei saadetud. Kõigepealt on sul vaja oma võtit: Sätted, Kontod, Krüptimine.</translation>
+        </message>
+        <message>
+            <source>Not sent, as the passphrase for your key wasn't given.</source>
+            <translation>Ei saadetud, kuna sinu võtme paroolifraasi ei sisestatud.</translation>
+        </message>
+        <message>
+            <source>Not sent. That isn't the passphrase for your key.</source>
+            <translation>Ei saadetud. See pole sinu võtme paroolifraas.</translation>
+        </message>
+        <message>
+            <source>Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.</source>
+            <translation>Ei saadetud. Allkirjastamiseks on vaja sinu võtme paroolifraasi, seega saada see Meili enda aknast.</translation>
+        </message>
+        <message>
+            <source>Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.</source>
+            <translation>Ei saadetud. GnuPG, mis allkirjastab ja krüptib kirju, ei tööta selles arvutis.</translation>
+        </message>
+        <message>
+            <source>Not sent. The message couldn't be signed or encrypted.</source>
+            <translation>Ei saadetud. Sõnumit ei õnnestunud allkirjastada ega krüptida.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for this address yet. Make one in Settings, Accounts, Encryption.</source>
+            <translation>Sul pole veel selle aadressi võtit. Loo see: Sätted, Kontod, Krüptimine.</translation>
+        </message>
+        <message>
+            <source>Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.</source>
+            <translation>Selle mustandi muudatusi ei salvestata: see tuleb krüptida, aga sul pole selle aadressi jaoks oma võtit. Mustandites juba olev koopia pole krüptitud.</translation>
+        </message>
+        <message>
+            <source>This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address.</source>
+            <translation>Seda mustandit ei salvestata: see tuleb krüptida, aga sul pole selle aadressi jaoks oma võtit.</translation>
         </message>
     </context>
     <context>
@@ -2550,6 +2669,88 @@
         <message>
             <source>Send</source>
             <translation>Saada</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyOffer</name>
+        <message>
+            <source>The key wasn't added</source>
+            <translation>Võtit ei lisatud</translation>
+        </message>
+        <message>
+            <source>Add your key?</source>
+            <translation>Kas lisada sinu võti?</translation>
+        </message>
+        <message>
+            <source>Add these keys?</source>
+            <translation>Kas lisada need võtmed?</translation>
+        </message>
+        <message>
+            <source>Add this key?</source>
+            <translation>Kas lisada see võti?</translation>
+        </message>
+        <message>
+            <source>This file has a private key. Add it only if it's your own.</source>
+            <translation>Selles failis on privaatvõti. Lisa see ainult siis, kui see on sinu oma.</translation>
+        </message>
+        <message>
+            <source>A key can claim any name. Before trusting it, compare the fingerprint with its owner in person or by phone, then mark the key as checked.</source>
+            <translation>Võti võib väita end kuuluvat ükskõik kellele. Enne selle usaldamist võrdle sõrmejälge võtme omanikuga näost näkku või telefoni teel ja märgi siis võti kontrollituks.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Sõrmejälg: %1</translation>
+        </message>
+        <message>
+            <source>And %1 more</source>
+            <translation>Ja veel %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sule</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Loobu</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Lisa</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyRing</name>
+        <message>
+            <source>Stopped, as no passphrase was given.</source>
+            <translation>Peatatud, kuna paroolifraasi ei sisestatud.</translation>
+        </message>
+        <message>
+            <source>That isn't the passphrase for this key.</source>
+            <translation>See pole selle võtme paroolifraas.</translation>
+        </message>
+        <message>
+            <source>GnuPG, which looks after keys, isn't working on this PC.</source>
+            <translation>GnuPG, mis haldab võtmeid, ei tööta selles arvutis.</translation>
+        </message>
+        <message>
+            <source>There's no OpenPGP key in that file.</source>
+            <translation>Selles failis pole ühtegi OpenPGP võtit.</translation>
+        </message>
+        <message>
+            <source>That key is damaged, so it wasn't added.</source>
+            <translation>See võti on kahjustatud, seega seda ei lisatud.</translation>
+        </message>
+        <message>
+            <source>That is somebody's private key. Mail won't add one that came in a message.</source>
+            <translation>See on kellegi privaatvõti. Meil ei lisa sõnumiga saabunud privaatvõtit.</translation>
+        </message>
+        <message>
+            <source>That didn't work. Nothing was changed.</source>
+            <translation>See ei õnnestunud. Midagi ei muudetud.</translation>
+        </message>
+        <message>
+            <source>Saved. Anyone can have this file: it only lets them write to you and check your signature.</source>
+            <translation>Salvestatud. See fail võib olla igaühel: see lubab ainult sulle kirjutada ja sinu allkirja kontrollida.</translation>
         </message>
     </context>
     <context>
@@ -3738,6 +3939,26 @@ Liiguta kontot üles või alla: Alt+Üles, Alt+Alla</translation>
             <source>Mute conversation</source>
             <translation>Vaigista vestlus</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>See sõnum alles avaneb.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Seda mustandit ei saa muuta enne, kui see avaneb.</translation>
+        </message>
+        <message>
+            <source>Open Encryption under your account to make or add a key.</source>
+            <translation>Võtme loomiseks või lisamiseks ava oma konto all Krüptimine.</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Lisa saatja võti</translation>
+        </message>
+        <message>
+            <source>Added. Mark it as checked in Settings once you've compared the fingerprint.</source>
+            <translation>Lisatud. Kui oled sõrmejälge võrrelnud, märgi see Sätetes kontrollituks.</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4178,6 +4399,14 @@ on loetud %4.</translation>
             <source>Find in this message</source>
             <translation>Otsi sellest sõnumist</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>See sõnum alles avaneb.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Seda mustandit ei saa muuta enne, kui see avaneb.</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4298,6 +4527,10 @@ on loetud %4.</translation>
                 <numerusform>%n uus sõnum</numerusform>
                 <numerusform>%n uut sõnumit</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Your reply wasn't sent</source>
+            <translation>Sinu vastust ei saadetud</translation>
         </message>
     </context>
     <context>
@@ -4848,6 +5081,161 @@ on loetud %4.</translation>
         <message>
             <source>More sizes</source>
             <translation>Rohkem suurusi</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProtectionNote</name>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Krüptitud</translation>
+        </message>
+        <message>
+            <source>Encrypted, but not signed, so it could be from anyone.</source>
+            <translation>Krüptitud, kuid allkirjastamata, seega võib see olla ükskõik kellelt.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted, and is still opening.</source>
+            <translation>See sõnum on krüptitud ja alles avaneb.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: you don't have a key for this message.</source>
+            <translation>Ei saa dekrüptida: sul pole selle sõnumi jaoks võtit.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted. It opens once you give the passphrase for your key.</source>
+            <translation>See sõnum on krüptitud. See avaneb, kui sisestad oma võtme paroolifraasi.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: that isn't the passphrase for your key.</source>
+            <translation>Ei saa dekrüptida: see pole sinu võtme paroolifraas.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted safely: the message was changed or damaged on its way, so none of it is shown.</source>
+            <translation>Ei saa turvaliselt dekrüptida: sõnumit on teel muudetud või see on kahjustada saanud, seega ei näidata sellest midagi.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted with S/MIME, which Mail can't open. It opens in the app that has your certificate.</source>
+            <translation>See sõnum on krüptitud S/MIME abil, mida Meil ei saa avada. See avaneb rakenduses, milles on sinu sert.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: GnuPG, which opens encrypted mail, isn't working on this PC.</source>
+            <translation>Ei saa dekrüptida: GnuPG, mis avab krüptitud kirju, ei tööta selles arvutis.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: the encrypted part is damaged.</source>
+            <translation>Ei saa dekrüptida: krüptitud osa on kahjustatud.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 (verified)</source>
+            <translation>Allkirjastanud %1 (kinnitatud)</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but this key isn't trusted yet. Compare its fingerprint with the sender's first.</source>
+            <translation>Allkirjastanud %1, kuid seda võtit veel ei usaldata. Võrdle kõigepealt selle sõrmejälge saatja omaga.</translation>
+        </message>
+        <message>
+            <source>Signed by %1, not by %2, who the message says it's from.</source>
+            <translation>Allkirjastanud %1, mitte %2, kellelt sõnum väidab end olevat.</translation>
+        </message>
+        <message>
+            <source>someone else</source>
+            <translation>keegi teine</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but it wasn't sent as shown here.</source>
+            <translation>Allkirjastanud %1, kuid seda ei saadetud sellisena, nagu siin näidatud.</translation>
+        </message>
+        <message>
+            <source>Signed, but you don't have the sender's key, so Mail can't tell who signed it.</source>
+            <translation>Allkirjastatud, kuid sul pole saatja võtit, seega ei saa Meil öelda, kes selle allkirjastas.</translation>
+        </message>
+        <message>
+            <source>The signature is broken: the message was changed after it was signed, or damaged on its way.</source>
+            <translation>Allkiri on katki: sõnumit muudeti pärast allkirjastamist või see sai teel kahjustada.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key or signature that has expired.</source>
+            <translation>Allkirjastanud %1 aegunud võtme või allkirjaga.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key its owner has withdrawn. Don't rely on it.</source>
+            <translation>Allkirjastanud %1 võtmega, mille omanik on tühistanud. Ära looda sellele.</translation>
+        </message>
+        <message>
+            <source>The signature can't be read, so Mail can't tell who signed it.</source>
+            <translation>Allkirja ei saa lugeda, seega ei saa Meil öelda, kes selle allkirjastas.</translation>
+        </message>
+        <message>
+            <source>These parts of the message weren't signed or encrypted. Anyone could have added them.</source>
+            <translation>Need sõnumi osad polnud allkirjastatud ega krüptitud. Igaüks võis need lisada.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't encrypted, so they aren't shown.</source>
+            <translation>Selle sõnumi osad polnud krüptitud, seega neid ei näidata.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't signed, so they aren't shown.</source>
+            <translation>Selle sõnumi osad polnud allkirjastatud, seega neid ei näidata.</translation>
+        </message>
+        <message>
+            <source>The signed message is from %1.</source>
+            <translation>Allkirjastatud sõnumi saatja on %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent to %1.</source>
+            <translation>Allkirjastatud sõnumi saaja on %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent on %1.</source>
+            <translation>Allkirjastatud sõnum saadeti %1.</translation>
+        </message>
+        <message>
+            <source>Open it</source>
+            <translation>Ava see</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Lisa saatja võti</translation>
+        </message>
+        <message>
+            <source>Key</source>
+            <translation>Võti</translation>
+        </message>
+        <message>
+            <source>Show the sender's key</source>
+            <translation>Näita saatja võtit</translation>
+        </message>
+        <message>
+            <source>Hide them</source>
+            <translation>Peida need</translation>
+        </message>
+        <message>
+            <source>Show them</source>
+            <translation>Näita neid</translation>
+        </message>
+        <message>
+            <source>This is the key you trust for %1.</source>
+            <translation>See on võti, mida sa aadressi %1 jaoks usaldad.</translation>
+        </message>
+        <message>
+            <source>Compare this fingerprint with %1 in person or by phone, not by email. If every group is the same, the key is theirs.</source>
+            <translation>Võrdle seda sõrmejälge kontaktiga %1 näost näkku või telefoni teel, mitte e-kirja teel. Kui kõik rühmad on samad, on võti tema oma.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Sõrmejälg: %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sule</translation>
+        </message>
+        <message>
+            <source>It's the same</source>
+            <translation>See on sama</translation>
         </message>
     </context>
     <context>
@@ -5922,6 +6310,109 @@ on loetud %4.</translation>
         </message>
     </context>
     <context>
+        <name>SettingsEncryption</name>
+        <message>
+            <source>Encryption</source>
+            <translation>Krüptimine</translation>
+        </message>
+        <message>
+            <source>Sign mail so people know it's from you, and encrypt it so only they can read it</source>
+            <translation>Allkirjasta kirjad, et teataks, et need on sinult, ja krüpti need, et ainult saaja saaks neid lugeda</translation>
+        </message>
+        <message>
+            <source>Added.</source>
+            <translation>Lisatud.</translation>
+        </message>
+        <message>
+            <source>Add a key</source>
+            <translation>Lisa võti</translation>
+        </message>
+        <message>
+            <source>OpenPGP keys (*.asc *.gpg *.pgp *.key)</source>
+            <translation>OpenPGP võtmed (*.asc *.gpg *.pgp *.key)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Kõik failid (*)</translation>
+        </message>
+        <message>
+            <source>Save your public key</source>
+            <translation>Salvesta oma avalik võti</translation>
+        </message>
+        <message>
+            <source>Withdrawn</source>
+            <translation>Tühistatud</translation>
+        </message>
+        <message>
+            <source>Expired</source>
+            <translation>Aegunud</translation>
+        </message>
+        <message>
+            <source>Can't be used</source>
+            <translation>Ei saa kasutada</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Sõrmejälg: %1</translation>
+        </message>
+        <message>
+            <source>Your keys</source>
+            <translation>Sinu võtmed</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1 yet. Make one, or add the one you use elsewhere.</source>
+            <translation>Sul pole veel aadressi %1 võtit. Loo see või lisa võti, mida kasutad mujal.</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Kasutusel</translation>
+        </message>
+        <message>
+            <source>Save public key</source>
+            <translation>Salvesta avalik võti</translation>
+        </message>
+        <message>
+            <source>Make a new key</source>
+            <translation>Loo uus võti</translation>
+        </message>
+        <message>
+            <source>Add a key from a file</source>
+            <translation>Lisa võti failist</translation>
+        </message>
+        <message>
+            <source>Sign new messages</source>
+            <translation>Allkirjasta uued sõnumid</translation>
+        </message>
+        <message>
+            <source>Encrypt new messages</source>
+            <translation>Krüpti uued sõnumid</translation>
+        </message>
+        <message>
+            <source>Other people's keys</source>
+            <translation>Teiste inimeste võtmed</translation>
+        </message>
+        <message>
+            <source>Tick Checked once you've compared the fingerprint with its owner in person or by phone.</source>
+            <translation>Märgi Kontrollitud, kui oled sõrmejälge võtme omanikuga näost näkku või telefoni teel võrrelnud.</translation>
+        </message>
+        <message>
+            <source>Find a key</source>
+            <translation>Otsi võtit</translation>
+        </message>
+        <message>
+            <source>Checked</source>
+            <translation>Kontrollitud</translation>
+        </message>
+        <message>
+            <source>Checked for %1</source>
+            <translation>Kontrollitud aadressi %1 jaoks</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsJunk</name>
         <message>
             <source>Add</source>
@@ -6389,6 +6880,10 @@ on loetud %4.</translation>
         <message>
             <source>mute unmute muted conversation ignore</source>
             <translation>vaigista tühista vaigistus vaigistatud vestlus eira</translation>
+        </message>
+        <message>
+            <source>encryption encrypt sign signed key pgp gpg openpgp fingerprint</source>
+            <translation>krüptimine krüpti allkirjasta allkirjastatud võti pgp gpg openpgp sõrmejälg</translation>
         </message>
     </context>
     <context>

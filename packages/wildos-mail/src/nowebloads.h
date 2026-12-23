@@ -22,7 +22,8 @@ class NoWebLoads : public QQmlNetworkAccessManagerFactory
         QNetworkReply *createRequest(Operation operation, const QNetworkRequest &request, QIODevice *data) override
         {
             const QString scheme = request.url().scheme();
-            if (scheme == QLatin1String("qrc") || scheme == QLatin1String("data")) {
+            const bool here = request.url().isLocalFile() && request.url().host().isEmpty();
+            if (here || scheme == QLatin1String("qrc") || scheme == QLatin1String("data")) {
                 return QNetworkAccessManager::createRequest(operation, request, data);
             }
             // An address with nothing in it fails at once.

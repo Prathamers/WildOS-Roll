@@ -2,6 +2,7 @@ wildos-ui (0.1.93) trixie; urgency=medium
 
   * A menu closes when what you pick changes the menu itself, as archiving a
     message did, and no longer takes its app down while its rows change.
+  * A long menu uses the height its window has before it scrolls.
 
  -- Wild OS Developers <dev@wildos.io>  Wed, 23 Dec 2026 17:50:00 +0000
 

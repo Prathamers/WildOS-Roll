@@ -1547,6 +1547,81 @@
             <source>Original size</source>
             <translation>Opprinnelig størrelse</translation>
         </message>
+        <message>
+            <source>Sign</source>
+            <translation>Signer</translation>
+        </message>
+        <message>
+            <source>Encrypt</source>
+            <translation>Krypter</translation>
+        </message>
+        <message>
+            <source>Attach my public key</source>
+            <translation>Legg ved den offentlige nøkkelen min</translation>
+        </message>
+        <message>
+            <source>Send without checking the key?</source>
+            <translation>Sende uten å kontrollere nøkkelen?</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.</source>
+            <translation>Du har ikke kontrollert nøkkelen for %1. Hvis den ikke virkelig er vedkommendes, kan noen andre lese denne meldingen.</translation>
+        </message>
+        <message>
+            <source>Send this unencrypted?</source>
+            <translation>Sende dette ukryptert?</translation>
+        </message>
+        <message>
+            <source>You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.</source>
+            <translation>Du svarer på en kryptert melding. Alle som håndterer denne e-posten underveis, kan lese den, også ord som er sitert fra originalen.</translation>
+        </message>
+        <message>
+            <source>Send unencrypted</source>
+            <translation>Send ukryptert</translation>
+        </message>
+        <message>
+            <source>Encrypt and send</source>
+            <translation>Krypter og send</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComposeProtection</name>
+        <message>
+            <source>You need a key of your own for this address first.</source>
+            <translation>Du trenger en egen nøkkel for denne adressen først.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1, so this can't be encrypted for them.</source>
+            <translation>Du har ikke en nøkkel for %1, så dette kan ikke krypteres til vedkommende.</translation>
+        </message>
+        <message>
+            <source>This answers an encrypted message, but won't be encrypted itself.</source>
+            <translation>Dette svarer på en kryptert melding, men blir ikke kryptert selv.</translation>
+        </message>
+        <message>
+            <source>This will be signed and encrypted.</source>
+            <translation>Dette blir signert og kryptert.</translation>
+        </message>
+        <message>
+            <source>This will be encrypted, but not signed.</source>
+            <translation>Dette blir kryptert, men ikke signert.</translation>
+        </message>
+        <message>
+            <source>This will be signed, not encrypted.</source>
+            <translation>Dette blir signert, ikke kryptert.</translation>
+        </message>
+        <message>
+            <source>The subject is encrypted too, but who it's to and when it's sent aren't.</source>
+            <translation>Emnet er også kryptert, men hvem den går til og når den sendes, er det ikke.</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1.</source>
+            <translation>Du har ikke kontrollert nøkkelen for %1.</translation>
+        </message>
+        <message>
+            <source>Encryption settings</source>
+            <translation>Krypteringsinnstillinger</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -1592,6 +1667,50 @@
         <message>
             <source>Template</source>
             <translation>Mal</translation>
+        </message>
+        <message>
+            <source>Not sent. You haven't checked the key for %1, so send it from Mail's own window.</source>
+            <translation>Ikke sendt. Du har ikke kontrollert nøkkelen for %1, så send den fra E-posts eget vindu.</translation>
+        </message>
+        <message>
+            <source>Not sent. You don't have a key for %1, so it can't be encrypted for them.</source>
+            <translation>Ikke sendt. Du har ikke en nøkkel for %1, så den kan ikke krypteres til vedkommende.</translation>
+        </message>
+        <message>
+            <source>Not sent. You need a key of your own first: Settings, Accounts, Encryption.</source>
+            <translation>Ikke sendt. Du trenger en egen nøkkel først: Innstillinger, Kontoer, Kryptering.</translation>
+        </message>
+        <message>
+            <source>Not sent, as the passphrase for your key wasn't given.</source>
+            <translation>Ikke sendt, fordi passordfrasen til nøkkelen din ikke ble oppgitt.</translation>
+        </message>
+        <message>
+            <source>Not sent. That isn't the passphrase for your key.</source>
+            <translation>Ikke sendt. Det er ikke passordfrasen til nøkkelen din.</translation>
+        </message>
+        <message>
+            <source>Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.</source>
+            <translation>Ikke sendt. Signeringen krever passordfrasen til nøkkelen din, så send den fra E-posts eget vindu.</translation>
+        </message>
+        <message>
+            <source>Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.</source>
+            <translation>Ikke sendt. GnuPG, som signerer og krypterer e-post, virker ikke på denne PC-en.</translation>
+        </message>
+        <message>
+            <source>Not sent. The message couldn't be signed or encrypted.</source>
+            <translation>Ikke sendt. Meldingen kunne ikke signeres eller krypteres.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for this address yet. Make one in Settings, Accounts, Encryption.</source>
+            <translation>Du har ikke en nøkkel for denne adressen ennå. Lag en i Innstillinger, Kontoer, Kryptering.</translation>
+        </message>
+        <message>
+            <source>Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.</source>
+            <translation>Endringer i denne kladden blir ikke lagret: den skal krypteres, og du har ikke en egen nøkkel for denne adressen. Kopien som allerede ligger i Kladder, er ikke kryptert.</translation>
+        </message>
+        <message>
+            <source>This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address.</source>
+            <translation>Denne kladden blir ikke lagret: den skal krypteres, og du har ikke en egen nøkkel for denne adressen.</translation>
         </message>
     </context>
     <context>
@@ -2550,6 +2669,88 @@
         <message>
             <source>Send</source>
             <translation>Send</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyOffer</name>
+        <message>
+            <source>The key wasn't added</source>
+            <translation>Nøkkelen ble ikke lagt til</translation>
+        </message>
+        <message>
+            <source>Add your key?</source>
+            <translation>Legge til nøkkelen din?</translation>
+        </message>
+        <message>
+            <source>Add these keys?</source>
+            <translation>Legge til disse nøklene?</translation>
+        </message>
+        <message>
+            <source>Add this key?</source>
+            <translation>Legge til denne nøkkelen?</translation>
+        </message>
+        <message>
+            <source>This file has a private key. Add it only if it's your own.</source>
+            <translation>Denne filen inneholder en privat nøkkel. Legg den bare til hvis den er din egen.</translation>
+        </message>
+        <message>
+            <source>A key can claim any name. Before trusting it, compare the fingerprint with its owner in person or by phone, then mark the key as checked.</source>
+            <translation>En nøkkel kan oppgi hvilket som helst navn. Før du stoler på den, sammenlign fingeravtrykket med eieren ansikt til ansikt eller på telefon, og merk deretter nøkkelen som kontrollert.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Fingeravtrykk: %1</translation>
+        </message>
+        <message>
+            <source>And %1 more</source>
+            <translation>Og %1 til</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Lukk</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Legg til</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyRing</name>
+        <message>
+            <source>Stopped, as no passphrase was given.</source>
+            <translation>Stoppet, fordi ingen passordfrase ble oppgitt.</translation>
+        </message>
+        <message>
+            <source>That isn't the passphrase for this key.</source>
+            <translation>Det er ikke passordfrasen til denne nøkkelen.</translation>
+        </message>
+        <message>
+            <source>GnuPG, which looks after keys, isn't working on this PC.</source>
+            <translation>GnuPG, som tar vare på nøkler, virker ikke på denne PC-en.</translation>
+        </message>
+        <message>
+            <source>There's no OpenPGP key in that file.</source>
+            <translation>Det er ingen OpenPGP-nøkkel i den filen.</translation>
+        </message>
+        <message>
+            <source>That key is damaged, so it wasn't added.</source>
+            <translation>Den nøkkelen er skadet, så den ble ikke lagt til.</translation>
+        </message>
+        <message>
+            <source>That is somebody's private key. Mail won't add one that came in a message.</source>
+            <translation>Det er noens private nøkkel. E-post legger ikke til en privat nøkkel som kom i en melding.</translation>
+        </message>
+        <message>
+            <source>That didn't work. Nothing was changed.</source>
+            <translation>Det fungerte ikke. Ingenting ble endret.</translation>
+        </message>
+        <message>
+            <source>Saved. Anyone can have this file: it only lets them write to you and check your signature.</source>
+            <translation>Lagret. Hvem som helst kan få denne filen: den lar dem bare skrive til deg og kontrollere signaturen din.</translation>
         </message>
     </context>
     <context>
@@ -3738,6 +3939,26 @@ Flytt en konto opp eller ned: Alt+oppil, Alt+nedpil</translation>
             <source>Mute conversation</source>
             <translation>Demp samtale</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Denne meldingen åpnes fortsatt.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Denne kladden kan ikke redigeres før den er åpnet.</translation>
+        </message>
+        <message>
+            <source>Open Encryption under your account to make or add a key.</source>
+            <translation>Åpne Kryptering under kontoen din for å lage eller legge til en nøkkel.</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Legg til avsenderens nøkkel</translation>
+        </message>
+        <message>
+            <source>Added. Mark it as checked in Settings once you've compared the fingerprint.</source>
+            <translation>Lagt til. Merk den som kontrollert i Innstillinger når du har sammenlignet fingeravtrykket.</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4178,6 +4399,14 @@ ble lest %4.</translation>
             <source>Find in this message</source>
             <translation>Søk i denne meldingen</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Denne meldingen åpnes fortsatt.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Denne kladden kan ikke redigeres før den er åpnet.</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4298,6 +4527,10 @@ ble lest %4.</translation>
                 <numerusform>%n ny melding</numerusform>
                 <numerusform>%n nye meldinger</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Your reply wasn't sent</source>
+            <translation>Svaret ditt ble ikke sendt</translation>
         </message>
     </context>
     <context>
@@ -4848,6 +5081,161 @@ ble lest %4.</translation>
         <message>
             <source>More sizes</source>
             <translation>Flere størrelser</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProtectionNote</name>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Kryptert</translation>
+        </message>
+        <message>
+            <source>Encrypted, but not signed, so it could be from anyone.</source>
+            <translation>Kryptert, men ikke signert, så den kan være fra hvem som helst.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted, and is still opening.</source>
+            <translation>Denne meldingen er kryptert og åpnes fortsatt.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: you don't have a key for this message.</source>
+            <translation>Kan ikke dekrypteres: du har ikke en nøkkel til denne meldingen.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted. It opens once you give the passphrase for your key.</source>
+            <translation>Denne meldingen er kryptert. Den åpnes når du oppgir passordfrasen til nøkkelen din.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: that isn't the passphrase for your key.</source>
+            <translation>Kan ikke dekrypteres: det er ikke passordfrasen til nøkkelen din.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted safely: the message was changed or damaged on its way, so none of it is shown.</source>
+            <translation>Kan ikke dekrypteres på en trygg måte: meldingen ble endret eller skadet underveis, så ingenting av den vises.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted with S/MIME, which Mail can't open. It opens in the app that has your certificate.</source>
+            <translation>Denne meldingen er kryptert med S/MIME, som E-post ikke kan åpne. Den åpnes i appen som har sertifikatet ditt.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: GnuPG, which opens encrypted mail, isn't working on this PC.</source>
+            <translation>Kan ikke dekrypteres: GnuPG, som åpner kryptert e-post, virker ikke på denne PC-en.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: the encrypted part is damaged.</source>
+            <translation>Kan ikke dekrypteres: den krypterte delen er skadet.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 (verified)</source>
+            <translation>Signert av %1 (bekreftet)</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but this key isn't trusted yet. Compare its fingerprint with the sender's first.</source>
+            <translation>Signert av %1, men denne nøkkelen er ikke klarert ennå. Sammenlign først fingeravtrykket med avsenderens.</translation>
+        </message>
+        <message>
+            <source>Signed by %1, not by %2, who the message says it's from.</source>
+            <translation>Signert av %1, ikke av %2, som meldingen sier den er fra.</translation>
+        </message>
+        <message>
+            <source>someone else</source>
+            <translation>noen andre</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but it wasn't sent as shown here.</source>
+            <translation>Signert av %1, men den ble ikke sendt slik den vises her.</translation>
+        </message>
+        <message>
+            <source>Signed, but you don't have the sender's key, so Mail can't tell who signed it.</source>
+            <translation>Signert, men du har ikke avsenderens nøkkel, så E-post kan ikke se hvem som har signert den.</translation>
+        </message>
+        <message>
+            <source>The signature is broken: the message was changed after it was signed, or damaged on its way.</source>
+            <translation>Signaturen er ugyldig: meldingen ble endret etter at den ble signert, eller skadet underveis.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key or signature that has expired.</source>
+            <translation>Signert av %1 med en nøkkel eller signatur som har utløpt.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key its owner has withdrawn. Don't rely on it.</source>
+            <translation>Signert av %1 med en nøkkel som eieren har trukket tilbake. Ikke stol på den.</translation>
+        </message>
+        <message>
+            <source>The signature can't be read, so Mail can't tell who signed it.</source>
+            <translation>Signaturen kan ikke leses, så E-post kan ikke se hvem som har signert.</translation>
+        </message>
+        <message>
+            <source>These parts of the message weren't signed or encrypted. Anyone could have added them.</source>
+            <translation>Disse delene av meldingen var ikke signert eller kryptert. Hvem som helst kan ha lagt dem til.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't encrypted, so they aren't shown.</source>
+            <translation>Deler av denne meldingen var ikke kryptert, så de vises ikke.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't signed, so they aren't shown.</source>
+            <translation>Deler av denne meldingen var ikke signert, så de vises ikke.</translation>
+        </message>
+        <message>
+            <source>The signed message is from %1.</source>
+            <translation>Den signerte meldingen er fra %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent to %1.</source>
+            <translation>Den signerte meldingen ble sendt til %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent on %1.</source>
+            <translation>Den signerte meldingen ble sendt %1.</translation>
+        </message>
+        <message>
+            <source>Open it</source>
+            <translation>Åpne den</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Legg til avsenderens nøkkel</translation>
+        </message>
+        <message>
+            <source>Key</source>
+            <translation>Nøkkel</translation>
+        </message>
+        <message>
+            <source>Show the sender's key</source>
+            <translation>Vis avsenderens nøkkel</translation>
+        </message>
+        <message>
+            <source>Hide them</source>
+            <translation>Skjul dem</translation>
+        </message>
+        <message>
+            <source>Show them</source>
+            <translation>Vis dem</translation>
+        </message>
+        <message>
+            <source>This is the key you trust for %1.</source>
+            <translation>Dette er nøkkelen du stoler på for %1.</translation>
+        </message>
+        <message>
+            <source>Compare this fingerprint with %1 in person or by phone, not by email. If every group is the same, the key is theirs.</source>
+            <translation>Sammenlign dette fingeravtrykket med %1 ansikt til ansikt eller på telefon, ikke på e-post. Hvis alle gruppene er like, er nøkkelen vedkommendes.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Fingeravtrykk: %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Lukk</translation>
+        </message>
+        <message>
+            <source>It's the same</source>
+            <translation>Det stemmer</translation>
         </message>
     </context>
     <context>
@@ -5922,6 +6310,109 @@ ble lest %4.</translation>
         </message>
     </context>
     <context>
+        <name>SettingsEncryption</name>
+        <message>
+            <source>Encryption</source>
+            <translation>Kryptering</translation>
+        </message>
+        <message>
+            <source>Sign mail so people know it's from you, and encrypt it so only they can read it</source>
+            <translation>Signer e-post så folk vet at den er fra deg, og krypter den så bare de kan lese den</translation>
+        </message>
+        <message>
+            <source>Added.</source>
+            <translation>Lagt til.</translation>
+        </message>
+        <message>
+            <source>Add a key</source>
+            <translation>Legg til en nøkkel</translation>
+        </message>
+        <message>
+            <source>OpenPGP keys (*.asc *.gpg *.pgp *.key)</source>
+            <translation>OpenPGP-nøkler (*.asc *.gpg *.pgp *.key)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Alle filer (*)</translation>
+        </message>
+        <message>
+            <source>Save your public key</source>
+            <translation>Lagre den offentlige nøkkelen din</translation>
+        </message>
+        <message>
+            <source>Withdrawn</source>
+            <translation>Trukket tilbake</translation>
+        </message>
+        <message>
+            <source>Expired</source>
+            <translation>Utløpt</translation>
+        </message>
+        <message>
+            <source>Can't be used</source>
+            <translation>Kan ikke brukes</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Fingeravtrykk: %1</translation>
+        </message>
+        <message>
+            <source>Your keys</source>
+            <translation>Nøklene dine</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1 yet. Make one, or add the one you use elsewhere.</source>
+            <translation>Du har ikke en nøkkel for %1 ennå. Lag en, eller legg til den du bruker et annet sted.</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>I bruk</translation>
+        </message>
+        <message>
+            <source>Save public key</source>
+            <translation>Lagre offentlig nøkkel</translation>
+        </message>
+        <message>
+            <source>Make a new key</source>
+            <translation>Lag en ny nøkkel</translation>
+        </message>
+        <message>
+            <source>Add a key from a file</source>
+            <translation>Legg til en nøkkel fra en fil</translation>
+        </message>
+        <message>
+            <source>Sign new messages</source>
+            <translation>Signer nye meldinger</translation>
+        </message>
+        <message>
+            <source>Encrypt new messages</source>
+            <translation>Krypter nye meldinger</translation>
+        </message>
+        <message>
+            <source>Other people's keys</source>
+            <translation>Andres nøkler</translation>
+        </message>
+        <message>
+            <source>Tick Checked once you've compared the fingerprint with its owner in person or by phone.</source>
+            <translation>Kryss av for Kontrollert når du har sammenlignet fingeravtrykket med eieren ansikt til ansikt eller på telefon.</translation>
+        </message>
+        <message>
+            <source>Find a key</source>
+            <translation>Finn en nøkkel</translation>
+        </message>
+        <message>
+            <source>Checked</source>
+            <translation>Kontrollert</translation>
+        </message>
+        <message>
+            <source>Checked for %1</source>
+            <translation>Kontrollert for %1</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsJunk</name>
         <message>
             <source>Add</source>
@@ -6389,6 +6880,10 @@ ble lest %4.</translation>
         <message>
             <source>mute unmute muted conversation ignore</source>
             <translation>demp opphev demping dempet samtale ignorer</translation>
+        </message>
+        <message>
+            <source>encryption encrypt sign signed key pgp gpg openpgp fingerprint</source>
+            <translation>kryptering krypter kryptert signering signer signert signatur nøkkel pgp gpg openpgp fingeravtrykk</translation>
         </message>
     </context>
     <context>

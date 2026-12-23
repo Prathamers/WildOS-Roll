@@ -1547,6 +1547,81 @@
             <source>Original size</source>
             <translation>Oorspronkelijke grootte</translation>
         </message>
+        <message>
+            <source>Sign</source>
+            <translation>Ondertekenen</translation>
+        </message>
+        <message>
+            <source>Encrypt</source>
+            <translation>Versleutelen</translation>
+        </message>
+        <message>
+            <source>Attach my public key</source>
+            <translation>Mijn openbare sleutel bijvoegen</translation>
+        </message>
+        <message>
+            <source>Send without checking the key?</source>
+            <translation>Verzenden zonder de sleutel te controleren?</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.</source>
+            <translation>Je hebt de sleutel voor %1 niet gecontroleerd. Als die niet echt van die persoon is, kan iemand anders dit bericht lezen.</translation>
+        </message>
+        <message>
+            <source>Send this unencrypted?</source>
+            <translation>Dit onversleuteld verzenden?</translation>
+        </message>
+        <message>
+            <source>You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.</source>
+            <translation>Je beantwoordt een versleuteld bericht. Iedereen die deze e-mail onderweg verwerkt, kan het lezen, inclusief woorden die uit het origineel zijn geciteerd.</translation>
+        </message>
+        <message>
+            <source>Send unencrypted</source>
+            <translation>Onversleuteld verzenden</translation>
+        </message>
+        <message>
+            <source>Encrypt and send</source>
+            <translation>Versleutelen en verzenden</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComposeProtection</name>
+        <message>
+            <source>You need a key of your own for this address first.</source>
+            <translation>Je hebt eerst een eigen sleutel voor dit adres nodig.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1, so this can't be encrypted for them.</source>
+            <translation>Je hebt geen sleutel voor %1, dus dit kan niet voor die ontvanger worden versleuteld.</translation>
+        </message>
+        <message>
+            <source>This answers an encrypted message, but won't be encrypted itself.</source>
+            <translation>Dit is een antwoord op een versleuteld bericht, maar het wordt zelf niet versleuteld.</translation>
+        </message>
+        <message>
+            <source>This will be signed and encrypted.</source>
+            <translation>Dit wordt ondertekend en versleuteld.</translation>
+        </message>
+        <message>
+            <source>This will be encrypted, but not signed.</source>
+            <translation>Dit wordt versleuteld, maar niet ondertekend.</translation>
+        </message>
+        <message>
+            <source>This will be signed, not encrypted.</source>
+            <translation>Dit wordt ondertekend, niet versleuteld.</translation>
+        </message>
+        <message>
+            <source>The subject is encrypted too, but who it's to and when it's sent aren't.</source>
+            <translation>Het onderwerp is ook versleuteld, maar aan wie het gericht is en wanneer het wordt verzonden niet.</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1.</source>
+            <translation>Je hebt de sleutel voor %1 niet gecontroleerd.</translation>
+        </message>
+        <message>
+            <source>Encryption settings</source>
+            <translation>Versleutelingsinstellingen</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -1592,6 +1667,50 @@
         <message>
             <source>Template</source>
             <translation>Sjabloon</translation>
+        </message>
+        <message>
+            <source>Not sent. You haven't checked the key for %1, so send it from Mail's own window.</source>
+            <translation>Niet verzonden. Je hebt de sleutel voor %1 niet gecontroleerd, dus verzend het vanuit het venster van E-mail zelf.</translation>
+        </message>
+        <message>
+            <source>Not sent. You don't have a key for %1, so it can't be encrypted for them.</source>
+            <translation>Niet verzonden. Je hebt geen sleutel voor %1, dus het kan niet voor die ontvanger worden versleuteld.</translation>
+        </message>
+        <message>
+            <source>Not sent. You need a key of your own first: Settings, Accounts, Encryption.</source>
+            <translation>Niet verzonden. Je hebt eerst een eigen sleutel nodig: Instellingen, Accounts, Versleuteling.</translation>
+        </message>
+        <message>
+            <source>Not sent, as the passphrase for your key wasn't given.</source>
+            <translation>Niet verzonden, omdat de wachtwoordzin van je sleutel niet is ingevoerd.</translation>
+        </message>
+        <message>
+            <source>Not sent. That isn't the passphrase for your key.</source>
+            <translation>Niet verzonden. Dat is niet de wachtwoordzin van je sleutel.</translation>
+        </message>
+        <message>
+            <source>Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.</source>
+            <translation>Niet verzonden. Voor het ondertekenen is de wachtwoordzin van je sleutel nodig, dus verzend het vanuit het venster van E-mail zelf.</translation>
+        </message>
+        <message>
+            <source>Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.</source>
+            <translation>Niet verzonden. GnuPG, dat e-mail ondertekent en versleutelt, werkt niet op deze pc.</translation>
+        </message>
+        <message>
+            <source>Not sent. The message couldn't be signed or encrypted.</source>
+            <translation>Niet verzonden. Het bericht kon niet worden ondertekend of versleuteld.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for this address yet. Make one in Settings, Accounts, Encryption.</source>
+            <translation>Je hebt nog geen sleutel voor dit adres. Maak er een in Instellingen, Accounts, Versleuteling.</translation>
+        </message>
+        <message>
+            <source>Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.</source>
+            <translation>Wijzigingen in dit concept worden niet opgeslagen: het moet versleuteld worden en je hebt geen eigen sleutel voor dit adres. De kopie die al in Concepten staat, is niet versleuteld.</translation>
+        </message>
+        <message>
+            <source>This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address.</source>
+            <translation>Dit concept wordt niet opgeslagen: het moet versleuteld worden en je hebt geen eigen sleutel voor dit adres.</translation>
         </message>
     </context>
     <context>
@@ -2550,6 +2669,88 @@
         <message>
             <source>Send</source>
             <translation>Verzenden</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyOffer</name>
+        <message>
+            <source>The key wasn't added</source>
+            <translation>De sleutel is niet toegevoegd</translation>
+        </message>
+        <message>
+            <source>Add your key?</source>
+            <translation>Je sleutel toevoegen?</translation>
+        </message>
+        <message>
+            <source>Add these keys?</source>
+            <translation>Deze sleutels toevoegen?</translation>
+        </message>
+        <message>
+            <source>Add this key?</source>
+            <translation>Deze sleutel toevoegen?</translation>
+        </message>
+        <message>
+            <source>This file has a private key. Add it only if it's your own.</source>
+            <translation>Dit bestand bevat een privésleutel. Voeg hem alleen toe als het je eigen sleutel is.</translation>
+        </message>
+        <message>
+            <source>A key can claim any name. Before trusting it, compare the fingerprint with its owner in person or by phone, then mark the key as checked.</source>
+            <translation>Een sleutel kan elke naam opgeven. Vergelijk voordat je hem vertrouwt de vingerafdruk persoonlijk of telefonisch met de eigenaar en markeer de sleutel dan als gecontroleerd.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Vingerafdruk: %1</translation>
+        </message>
+        <message>
+            <source>And %1 more</source>
+            <translation>En nog %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sluiten</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuleren</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Toevoegen</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyRing</name>
+        <message>
+            <source>Stopped, as no passphrase was given.</source>
+            <translation>Gestopt, omdat er geen wachtwoordzin is ingevoerd.</translation>
+        </message>
+        <message>
+            <source>That isn't the passphrase for this key.</source>
+            <translation>Dat is niet de wachtwoordzin van deze sleutel.</translation>
+        </message>
+        <message>
+            <source>GnuPG, which looks after keys, isn't working on this PC.</source>
+            <translation>GnuPG, dat sleutels beheert, werkt niet op deze pc.</translation>
+        </message>
+        <message>
+            <source>There's no OpenPGP key in that file.</source>
+            <translation>Er staat geen OpenPGP-sleutel in dat bestand.</translation>
+        </message>
+        <message>
+            <source>That key is damaged, so it wasn't added.</source>
+            <translation>Die sleutel is beschadigd, dus hij is niet toegevoegd.</translation>
+        </message>
+        <message>
+            <source>That is somebody's private key. Mail won't add one that came in a message.</source>
+            <translation>Dat is iemands privésleutel. E-mail voegt geen privésleutel toe die in een bericht is meegestuurd.</translation>
+        </message>
+        <message>
+            <source>That didn't work. Nothing was changed.</source>
+            <translation>Dat is niet gelukt. Er is niets gewijzigd.</translation>
+        </message>
+        <message>
+            <source>Saved. Anyone can have this file: it only lets them write to you and check your signature.</source>
+            <translation>Opgeslagen. Iedereen mag dit bestand hebben: je kunt er alleen mee aangeschreven worden en je handtekening mee controleren.</translation>
         </message>
     </context>
     <context>
@@ -3738,6 +3939,26 @@ Een account omhoog of omlaag verplaatsen: Alt+Omhoog, Alt+Omlaag</translation>
             <source>Mute conversation</source>
             <translation>Gesprek dempen</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Dit bericht wordt nog geopend.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Dit concept kan pas worden bewerkt als het is geopend.</translation>
+        </message>
+        <message>
+            <source>Open Encryption under your account to make or add a key.</source>
+            <translation>Open Versleuteling onder je account om een sleutel te maken of toe te voegen.</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Sleutel van de afzender toevoegen</translation>
+        </message>
+        <message>
+            <source>Added. Mark it as checked in Settings once you've compared the fingerprint.</source>
+            <translation>Toegevoegd. Markeer hem in Instellingen als gecontroleerd zodra je de vingerafdruk hebt vergeleken.</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4178,6 +4399,14 @@ is gelezen op %4.</translation>
             <source>Find in this message</source>
             <translation>Zoeken in dit bericht</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Dit bericht wordt nog geopend.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Dit concept kan pas worden bewerkt als het is geopend.</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4298,6 +4527,10 @@ is gelezen op %4.</translation>
                 <numerusform>%n nieuw bericht</numerusform>
                 <numerusform>%n nieuwe berichten</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Your reply wasn't sent</source>
+            <translation>Je antwoord is niet verzonden</translation>
         </message>
     </context>
     <context>
@@ -4848,6 +5081,161 @@ is gelezen op %4.</translation>
         <message>
             <source>More sizes</source>
             <translation>Meer formaten</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProtectionNote</name>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Versleuteld</translation>
+        </message>
+        <message>
+            <source>Encrypted, but not signed, so it could be from anyone.</source>
+            <translation>Versleuteld, maar niet ondertekend, dus het kan van iedereen komen.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted, and is still opening.</source>
+            <translation>Dit bericht is versleuteld en wordt nog geopend.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: you don't have a key for this message.</source>
+            <translation>Kan niet worden ontsleuteld: je hebt geen sleutel voor dit bericht.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted. It opens once you give the passphrase for your key.</source>
+            <translation>Dit bericht is versleuteld. Het wordt geopend zodra je de wachtwoordzin van je sleutel invoert.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: that isn't the passphrase for your key.</source>
+            <translation>Kan niet worden ontsleuteld: dat is niet de wachtwoordzin van je sleutel.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted safely: the message was changed or damaged on its way, so none of it is shown.</source>
+            <translation>Kan niet veilig worden ontsleuteld: het bericht is onderweg gewijzigd of beschadigd, dus er wordt niets van getoond.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted with S/MIME, which Mail can't open. It opens in the app that has your certificate.</source>
+            <translation>Dit bericht is versleuteld met S/MIME, dat E-mail niet kan openen. Het opent in de app die je certificaat heeft.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: GnuPG, which opens encrypted mail, isn't working on this PC.</source>
+            <translation>Kan niet worden ontsleuteld: GnuPG, dat versleutelde e-mail opent, werkt niet op deze pc.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: the encrypted part is damaged.</source>
+            <translation>Kan niet worden ontsleuteld: het versleutelde deel is beschadigd.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 (verified)</source>
+            <translation>Ondertekend door %1 (geverifieerd)</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but this key isn't trusted yet. Compare its fingerprint with the sender's first.</source>
+            <translation>Ondertekend door %1, maar deze sleutel wordt nog niet vertrouwd. Vergelijk eerst de vingerafdruk met die van de afzender.</translation>
+        </message>
+        <message>
+            <source>Signed by %1, not by %2, who the message says it's from.</source>
+            <translation>Ondertekend door %1, niet door %2, van wie het bericht volgens zichzelf afkomstig is.</translation>
+        </message>
+        <message>
+            <source>someone else</source>
+            <translation>iemand anders</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but it wasn't sent as shown here.</source>
+            <translation>Ondertekend door %1, maar het is niet zo verzonden als hier wordt getoond.</translation>
+        </message>
+        <message>
+            <source>Signed, but you don't have the sender's key, so Mail can't tell who signed it.</source>
+            <translation>Ondertekend, maar je hebt de sleutel van de afzender niet, dus E-mail kan niet zien wie het heeft ondertekend.</translation>
+        </message>
+        <message>
+            <source>The signature is broken: the message was changed after it was signed, or damaged on its way.</source>
+            <translation>De handtekening klopt niet: het bericht is na het ondertekenen gewijzigd of onderweg beschadigd.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key or signature that has expired.</source>
+            <translation>Ondertekend door %1 met een sleutel of handtekening die is verlopen.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key its owner has withdrawn. Don't rely on it.</source>
+            <translation>Ondertekend door %1 met een sleutel die de eigenaar heeft ingetrokken. Vertrouw er niet op.</translation>
+        </message>
+        <message>
+            <source>The signature can't be read, so Mail can't tell who signed it.</source>
+            <translation>De handtekening kan niet worden gelezen, dus E-mail kan niet zien wie het heeft ondertekend.</translation>
+        </message>
+        <message>
+            <source>These parts of the message weren't signed or encrypted. Anyone could have added them.</source>
+            <translation>Deze delen van het bericht waren niet ondertekend of versleuteld. Iedereen kan ze hebben toegevoegd.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't encrypted, so they aren't shown.</source>
+            <translation>Delen van dit bericht waren niet versleuteld, dus die worden niet getoond.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't signed, so they aren't shown.</source>
+            <translation>Delen van dit bericht waren niet ondertekend, dus die worden niet getoond.</translation>
+        </message>
+        <message>
+            <source>The signed message is from %1.</source>
+            <translation>Het ondertekende bericht komt van %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent to %1.</source>
+            <translation>Het ondertekende bericht is verzonden aan %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent on %1.</source>
+            <translation>Het ondertekende bericht is verzonden op %1.</translation>
+        </message>
+        <message>
+            <source>Open it</source>
+            <translation>Openen</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Sleutel van de afzender toevoegen</translation>
+        </message>
+        <message>
+            <source>Key</source>
+            <translation>Sleutel</translation>
+        </message>
+        <message>
+            <source>Show the sender's key</source>
+            <translation>Sleutel van de afzender tonen</translation>
+        </message>
+        <message>
+            <source>Hide them</source>
+            <translation>Verbergen</translation>
+        </message>
+        <message>
+            <source>Show them</source>
+            <translation>Tonen</translation>
+        </message>
+        <message>
+            <source>This is the key you trust for %1.</source>
+            <translation>Dit is de sleutel die je vertrouwt voor %1.</translation>
+        </message>
+        <message>
+            <source>Compare this fingerprint with %1 in person or by phone, not by email. If every group is the same, the key is theirs.</source>
+            <translation>Vergelijk deze vingerafdruk persoonlijk of telefonisch met %1, niet via e-mail. Als elke groep gelijk is, is de sleutel echt van die persoon.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Vingerafdruk: %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sluiten</translation>
+        </message>
+        <message>
+            <source>It's the same</source>
+            <translation>Komt overeen</translation>
         </message>
     </context>
     <context>
@@ -5922,6 +6310,109 @@ is gelezen op %4.</translation>
         </message>
     </context>
     <context>
+        <name>SettingsEncryption</name>
+        <message>
+            <source>Encryption</source>
+            <translation>Versleuteling</translation>
+        </message>
+        <message>
+            <source>Sign mail so people know it's from you, and encrypt it so only they can read it</source>
+            <translation>Onderteken e-mail zodat mensen weten dat die van jou komt, en versleutel die zodat alleen zij het kunnen lezen</translation>
+        </message>
+        <message>
+            <source>Added.</source>
+            <translation>Toegevoegd.</translation>
+        </message>
+        <message>
+            <source>Add a key</source>
+            <translation>Een sleutel toevoegen</translation>
+        </message>
+        <message>
+            <source>OpenPGP keys (*.asc *.gpg *.pgp *.key)</source>
+            <translation>OpenPGP-sleutels (*.asc *.gpg *.pgp *.key)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Alle bestanden (*)</translation>
+        </message>
+        <message>
+            <source>Save your public key</source>
+            <translation>Je openbare sleutel opslaan</translation>
+        </message>
+        <message>
+            <source>Withdrawn</source>
+            <translation>Ingetrokken</translation>
+        </message>
+        <message>
+            <source>Expired</source>
+            <translation>Verlopen</translation>
+        </message>
+        <message>
+            <source>Can't be used</source>
+            <translation>Kan niet worden gebruikt</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Vingerafdruk: %1</translation>
+        </message>
+        <message>
+            <source>Your keys</source>
+            <translation>Je sleutels</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1 yet. Make one, or add the one you use elsewhere.</source>
+            <translation>Je hebt nog geen sleutel voor %1. Maak er een of voeg de sleutel toe die je elders gebruikt.</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>In gebruik</translation>
+        </message>
+        <message>
+            <source>Save public key</source>
+            <translation>Openbare sleutel opslaan</translation>
+        </message>
+        <message>
+            <source>Make a new key</source>
+            <translation>Een nieuwe sleutel maken</translation>
+        </message>
+        <message>
+            <source>Add a key from a file</source>
+            <translation>Een sleutel uit een bestand toevoegen</translation>
+        </message>
+        <message>
+            <source>Sign new messages</source>
+            <translation>Nieuwe berichten ondertekenen</translation>
+        </message>
+        <message>
+            <source>Encrypt new messages</source>
+            <translation>Nieuwe berichten versleutelen</translation>
+        </message>
+        <message>
+            <source>Other people's keys</source>
+            <translation>Sleutels van anderen</translation>
+        </message>
+        <message>
+            <source>Tick Checked once you've compared the fingerprint with its owner in person or by phone.</source>
+            <translation>Vink Gecontroleerd aan zodra je de vingerafdruk persoonlijk of telefonisch met de eigenaar hebt vergeleken.</translation>
+        </message>
+        <message>
+            <source>Find a key</source>
+            <translation>Een sleutel zoeken</translation>
+        </message>
+        <message>
+            <source>Checked</source>
+            <translation>Gecontroleerd</translation>
+        </message>
+        <message>
+            <source>Checked for %1</source>
+            <translation>Gecontroleerd voor %1</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsJunk</name>
         <message>
             <source>Add</source>
@@ -6389,6 +6880,10 @@ is gelezen op %4.</translation>
         <message>
             <source>mute unmute muted conversation ignore</source>
             <translation>dempen dempen opheffen gedempt gesprek negeren</translation>
+        </message>
+        <message>
+            <source>encryption encrypt sign signed key pgp gpg openpgp fingerprint</source>
+            <translation>versleuteling versleutelen encryptie ondertekenen ondertekend handtekening sleutel pgp gpg openpgp vingerafdruk</translation>
         </message>
     </context>
     <context>

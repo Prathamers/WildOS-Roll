@@ -1240,19 +1240,21 @@ void MailEngine::listFolders(const QString &id)
                 });
             }
         }
-        // With another folder open the Inbox is still read, or new mail in
-        // it would get no notification, rule or muting until it is opened.
+        // With another folder open the Inbox is still fetched and read, or new
+        // mail in it would get no notification, rule or muting until it is
+        // opened. Fetched first, so that what was there already doesn't look
+        // new, and always: the refresh above only reaches folders Camel has
+        // open by then, and rows read before connecting were let wait.
         const QString inbox = roleFullName(id, QStringLiteral("inbox"));
-        if (fetch && !inbox.isEmpty() && !onView(id, inbox) && !m_folderRows.contains(id + keySep + inbox)) {
-            run([this, id, inbox]() {
-                // Nothing kept here yet: fetched first, so that what was
-                // there already doesn't look new.
-                CamelFolder *folder = folderSync(id, inbox, nullptr);
-                if (folder && camel_folder_get_message_count(folder) <= 0) {
+        if (fetch && !inbox.isEmpty()) {
+            const bool viewed = onView(id, inbox);
+            run([this, id, inbox, viewed]() {
+                CamelFolder *folder = viewed ? nullptr : folderSync(id, inbox, nullptr);
+                if (folder) {
                     camel_folder_refresh_info_sync(folder, nullptr, nullptr);
                 }
             }, [this, id, inbox]() {
-                if (m_live.contains(id) && !m_folderRows.contains(id + keySep + inbox)) {
+                if (m_live.contains(id) && !onView(id, inbox)) {
                     readFolder(id, inbox, -1);
                 }
             });
@@ -6103,25 +6105,55 @@ void MailEngine::signInAgain(const QString &id, const QString &password)
     connectAccount(id);
 }
 
-QString MailEngine::queueOutbox(const QString &accountId, const QByteArray &message, const QDateTime &sendAt)
+// The time to send goes in the name, so the Outbox needs nothing beside the
+// message itself and a restart keeps the schedule.
+QString MailEngine::outboxName(const QDateTime &sendAt)
+{
+    return (sendAt.isValid() ? QStringLiteral("at%1_").arg(sendAt.toSecsSinceEpoch()) : QString()) + QUuid::createUuid().toString(QUuid::Id128);
+}
+
+void MailEngine::writeOutbox(const QString &accountId, const QString &name, const QByteArray &message)
 {
     QDir().mkpath(outboxDir(accountId));
-    // The time to send goes in the name, so the Outbox needs nothing beside
-    // the message itself and a restart keeps the schedule.
-    const QString name = (sendAt.isValid() ? QStringLiteral("at%1_").arg(sendAt.toSecsSinceEpoch()) : QString())
-        + QUuid::createUuid().toString(QUuid::Id128) + QStringLiteral(".eml");
     QFile file(outboxDir(accountId) + QStringLiteral("/") + name);
     if (file.open(QIODevice::WriteOnly)) {
         file.write(message);
     }
     file.close();
+}
+
+void MailEngine::outboxRewritten()
+{
     Q_EMIT outboxChanged();
     rebuildFolderModel();
     if (m_folderRole == QLatin1String("outbox")) {
         reloadMessages();
     }
     scheduleOutbox();
+}
+
+QString MailEngine::queueOutbox(const QString &accountId, const QByteArray &message, const QDateTime &sendAt)
+{
+    const QString name = outboxName(sendAt) + QStringLiteral(".eml");
+    writeOutbox(accountId, name, message);
+    outboxRewritten();
     return name;
+}
+
+QStringList MailEngine::queueOutboxCopies(const QString &accountId, const QList<QByteArray> &copies, const QDateTime &sendAt)
+{
+    if (copies.size() == 1) {
+        return {queueOutbox(accountId, copies.first(), sendAt)};
+    }
+    // How many there are goes in the name too, so one that has gone is missed.
+    const QString shared = outboxName(sendAt);
+    QStringList names;
+    for (const QByteArray &copy : copies) {
+        names.append(QStringLiteral("%1-%2of%3.eml").arg(shared).arg(names.size() + 1).arg(copies.size()));
+        writeOutbox(accountId, names.last(), copy);
+    }
+    outboxRewritten();
+    return names;
 }
 
 QDateTime MailEngine::outboxSendAt(const QString &fileName)
@@ -6133,16 +6165,36 @@ QDateTime MailEngine::outboxSendAt(const QString &fileName)
 
 bool MailEngine::cancelOutbox(const QString &accountId, const QString &fileName)
 {
-    // A message on its way has been renamed out of the Outbox's list, so
-    // this finds nothing to take back.
-    const bool taken = QFile::remove(outboxDir(accountId) + QStringLiteral("/") + fileName);
-    Q_EMIT outboxChanged();
-    rebuildFolderModel();
-    if (m_folderRole == QLatin1String("outbox")) {
-        reloadMessages();
+    QStringList names{fileName};
+    static const QRegularExpression copy(QStringLiteral("^(.+)-\\d+of(\\d+)\\.eml$"));
+    if (const auto m = copy.match(fileName); m.hasMatch()) {
+        names.clear();
+        for (int n = 1; n <= m.captured(2).toInt(); ++n) {
+            names.append(QStringLiteral("%1-%2of%3.eml").arg(m.captured(1)).arg(n).arg(m.captured(2)));
+        }
     }
-    scheduleOutbox();
-    return taken;
+    // A message on its way has been renamed out of the Outbox's list, so
+    // there is nothing to take back. Taking one is a rename too: whoever is
+    // first has it.
+    const QString dir = outboxDir(accountId) + QStringLiteral("/");
+    const QString taken = QStringLiteral(".taken");
+    QStringList held;
+    for (const QString &name : std::as_const(names)) {
+        if (!QFile::rename(dir + name, dir + name + taken)) {
+            break;
+        }
+        held.append(name);
+    }
+    const bool all = held.size() == names.size();
+    for (const QString &name : std::as_const(held)) {
+        if (all) {
+            QFile::remove(dir + name + taken);
+        } else {
+            QFile::rename(dir + name + taken, dir + name);
+        }
+    }
+    outboxRewritten();
+    return all;
 }
 
 void MailEngine::scheduleOutbox()
@@ -6363,9 +6415,28 @@ void MailEngine::sendOutbox()
                             camel_address_cat(recipients, CAMEL_ADDRESS(list));
                         }
                     }
+                    // Encrypted mail with someone in Bcc is a file for each,
+                    // which says who it goes to (Composer::protect). Bcc
+                    // itself is only ever for the copy in Sent items.
+                    const QString envelope = str(camel_medium_get_header(CAMEL_MEDIUM(message), "X-Wildos-Envelope")).trimmed();
+                    const bool copy = camel_medium_get_header(CAMEL_MEDIUM(message), "X-Wildos-Copy") != nullptr;
+                    QByteArray bcc;
+                    if (!envelope.isEmpty()) {
+                        g_object_unref(recipients);
+                        recipients = CAMEL_ADDRESS(camel_internet_address_new());
+                        if (envelope != QLatin1String("-")) {
+                            camel_address_unformat(recipients, envelope.toUtf8().constData());
+                        }
+                        bcc = QByteArray(camel_medium_get_header(CAMEL_MEDIUM(message), "Bcc"));
+                        for (const char *name : {"X-Wildos-Envelope", "X-Wildos-Copy", "Bcc"}) {
+                            camel_medium_remove_header(CAMEL_MEDIUM(message), name);
+                        }
+                    }
                     gboolean saved = FALSE;
                     GError *error = nullptr;
-                    if (camel_service_connect_sync(smtp, nullptr, &error)) {
+                    if (envelope == QLatin1String("-")) {
+                        sent = true;
+                    } else if (camel_service_connect_sync(smtp, nullptr, &error)) {
                         sent = camel_transport_send_to_sync(CAMEL_TRANSPORT(smtp), message, from, recipients, &saved, nullptr, &error);
                     } else {
                         reached = false;
@@ -6388,7 +6459,10 @@ void MailEngine::sendOutbox()
                         answered->append({references, qint64(camel_mime_message_get_date(message, nullptr))});
                         g_clear_object(&info);
                     }
-                    if (sent && !filesItself && !saved) {
+                    if (!bcc.isEmpty()) {
+                        camel_medium_set_header(CAMEL_MEDIUM(message), "Bcc", bcc.constData());
+                    }
+                    if (sent && !filesItself && !saved && !copy) {
                         if (CamelFolder *folder = roleFolderSync(id, QStringLiteral("sent"), nullptr)) {
                             CamelMessageInfo *info = camel_message_info_new(nullptr);
                             camel_message_info_set_flags(info, CAMEL_MESSAGE_SEEN, CAMEL_MESSAGE_SEEN);

@@ -1,5 +1,6 @@
 #include "composer.h"
 #include "attachmentpreview.h"
+#include "crypt.h"
 
 #include "quoted.h"
 #include "formats.h"
@@ -171,6 +172,21 @@ int &sendsInFlight()
     return n;
 }
 
+QStringList bareAddresses(const QString &text)
+{
+    QStringList out;
+    CamelInternetAddress *list = addresses(text);
+    for (int i = 0; i < camel_address_length(CAMEL_ADDRESS(list)); ++i) {
+        const gchar *a = nullptr;
+        if (camel_internet_address_get(list, i, nullptr, &a) && a && *a) {
+            out.append(str(a).trimmed().toLower());
+        }
+    }
+    g_object_unref(list);
+    out.removeDuplicates();
+    return out;
+}
+
 // How often a draft being written goes to the server. Each copy is a whole
 // message uploaded and the old one expunged, so not every pause in typing.
 constexpr int uploadEveryMs = 30000;
@@ -178,7 +194,8 @@ constexpr int uploadEveryMs = 30000;
 
 struct Composer::SendTicket {
     QString accountId;
-    QString fileName;
+    // The message, then the copies for people in Bcc when it is encrypted.
+    QStringList fileNames;
     bool queued = false;
     bool cancelled = false;
 };
@@ -265,6 +282,7 @@ QVariantList Composer::attachments() const
 
 void Composer::start(const QVariantMap &data)
 {
+    stopProtecting();
     m_draftTimer.stop();
     m_accountId = data.value(QStringLiteral("accountId")).toString();
     if (m_accountId.isEmpty()) {
@@ -285,6 +303,16 @@ void Composer::start(const QVariantMap &data)
     m_inReplyTo = data.value(QStringLiteral("inReplyTo")).toString();
     m_references = data.value(QStringLiteral("references")).toString();
     m_calendarReply = data.value(QStringLiteral("calendarReply")).toString();
+    // An answer to an encrypted message is encrypted too.
+    m_quotesEncrypted = data.value(QStringLiteral("encrypted")).toBool();
+    m_sign = startsWith(m_accountId, QStringLiteral("sign"));
+    m_encrypt = data.value(QStringLiteral("encrypted")).toBool() || startsWith(m_accountId, QStringLiteral("encrypt"));
+    m_protected.reset();
+    m_missingKeys.clear();
+    m_uncheckedKeys.clear();
+    m_needsKey = false;
+    ++m_keyCheck;
+    m_saidUnsaved = false;
     m_bodyHtml.clear();
     m_bodyText.clear();
     m_attachments.clear();
@@ -323,6 +351,13 @@ void Composer::start(const QVariantMap &data)
             m_bodyText = QTextDocumentFragment::fromHtml(m_bodyHtml).toPlainText();
             m_quote = QTextDocumentFragment::fromHtml(m_originalHtml).toPlainText().trimmed();
         }
+        // An encrypted draft says inside how it was to be sent, where nobody
+        // else can switch it off. One that doesn't say stays encrypted.
+        if (const QString state = data.value(QStringLiteral("draftState")).toString(); !state.isEmpty()) {
+            m_sign = state.contains(QLatin1String("sign=1"));
+            m_encrypt = !state.contains(QLatin1String("encrypt=0"));
+            m_quotesEncrypted = m_quotesEncrypted && !state.contains(QLatin1String("quotes=0"));
+        }
         m_draft->uid = data.value(QStringLiteral("draftUid")).toString();
         m_draft->uidAccount = m_accountId;
         // Opened from Drafts while also set aside: this copy carries on, so
@@ -341,6 +376,8 @@ void Composer::start(const QVariantMap &data)
         Q_EMIT changed();
         Q_EMIT attachmentsChanged();
         Q_EMIT savedAtChanged();
+        Q_EMIT protectionChanged();
+        Q_EMIT keysChanged();
         return;
     }
     // The account's signature for a new message, or for a reply or forward.
@@ -350,6 +387,8 @@ void Composer::start(const QVariantMap &data)
         m_bodyHtml = QStringLiteral("<p></p><p></p>") + signature;
         m_bodyText = QStringLiteral("\n\n") + QTextDocumentFragment::fromHtml(signature).toPlainText();
     }
+    Q_EMIT protectionChanged();
+    Q_EMIT keysChanged();
     Q_EMIT changed();
     Q_EMIT attachmentsChanged();
     Q_EMIT savedAtChanged();
@@ -455,7 +494,7 @@ QUrl Composer::previewFile(int index) const
     if (index < 0 || index >= m_attachments.size() || !m_attachments[index]->ready) {
         return {};
     }
-    const QString path = Previews::place(m_attachments[index]->name, m_attachments[index]->data);
+    const QString path = Previews::place(m_attachments[index]->name, m_attachments[index]->data, m_encrypt || m_quotesEncrypted);
     return path.isEmpty() ? QUrl() : QUrl::fromLocalFile(path);
 }
 
@@ -498,6 +537,8 @@ void Composer::takeOver(Composer *from)
     if (!from || from == this) {
         return;
     }
+    stopProtecting();
+    from->stopProtecting();
     m_draftTimer.stop();
     m_accountId = from->m_accountId;
     m_fromAddress = from->m_fromAddress;
@@ -518,6 +559,14 @@ void Composer::takeOver(Composer *from)
     m_references = from->m_references;
     m_calendarReply = from->m_calendarReply;
     m_autoReply = from->m_autoReply;
+    m_sign = from->m_sign;
+    m_encrypt = from->m_encrypt;
+    m_quotesEncrypted = from->m_quotesEncrypted;
+    m_protected.reset();
+    m_missingKeys = from->m_missingKeys;
+    m_uncheckedKeys = from->m_uncheckedKeys;
+    m_needsKey = from->m_needsKey;
+    m_saidUnsaved = from->m_saidUnsaved;
     m_attachments = from->m_attachments;
     m_savedAt = from->m_savedAt;
     m_started = from->m_started;
@@ -538,6 +587,8 @@ void Composer::takeOver(Composer *from)
     if (pending) {
         m_draftTimer.start();
     }
+    Q_EMIT protectionChanged();
+    Q_EMIT keysChanged();
     Q_EMIT changed();
     Q_EMIT attachmentsChanged();
     Q_EMIT savedAtChanged();
@@ -612,11 +663,42 @@ Composer::Parts Composer::parts() const
     p.deliveryReceipt = m_deliveryReceipt;
     p.autoReply = m_autoReply;
     p.plainOnly = QSettings().value(QStringLiteral("writing/plain"), false).toBool();
+    p.sign = m_sign;
+    p.encrypt = m_encrypt;
+    p.quotesEncrypted = m_quotesEncrypted;
+    p.noteChoices = m_sign || startsWith(m_accountId, QStringLiteral("sign")) || startsWith(m_accountId, QStringLiteral("encrypt"));
     p.attachments = m_attachments;
     return p;
 }
 
+QString Composer::ownAddress(const Parts &p)
+{
+    return p.fromAllowed ? bareAddresses(p.fromAddress).value(0) : p.accountEmail.toLower();
+}
+
 QByteArray Composer::build(const Parts &p, bool draft, int *cleanedPhotos)
+{
+    CamelMimeMessage *message = compose(p, draft, cleanedPhotos);
+    QByteArray out;
+    if (draft && (p.encrypt || p.quotesEncrypted)) {
+        Crypt::Order order;
+        order.encrypt = true;
+        order.draft = true;
+        order.from = ownAddress(p);
+        order.draftState = QByteArray("sign=") + (p.sign ? "1" : "0") + "; encrypt=" + (p.encrypt ? "1" : "0") + "; quotes=" + (p.quotesEncrypted ? "1" : "0");
+        out = Crypt::seal(message, order).message;
+    } else {
+        GByteArray *bytes = g_byte_array_new();
+        CamelStream *stream = camel_stream_mem_new_with_byte_array(bytes);
+        camel_data_wrapper_write_to_stream_sync(CAMEL_DATA_WRAPPER(message), stream, nullptr, nullptr);
+        out = QByteArray(reinterpret_cast<const char *>(bytes->data), int(bytes->len));
+        g_object_unref(stream);
+    }
+    g_object_unref(message);
+    return out;
+}
+
+CamelMimeMessage *Composer::compose(const Parts &p, bool draft, int *cleanedPhotos)
 {
     const bool account = !p.accountEmail.isEmpty();
     CamelMimeMessage *message = camel_mime_message_new();
@@ -671,6 +753,9 @@ QByteArray Composer::build(const Parts &p, bool draft, int *cleanedPhotos)
     // No X-Mailer: what program wrote the mail is nobody's business.
     if (draft) {
         camel_medium_set_header(CAMEL_MEDIUM(message), "X-Wildos-Draft-Account", p.accountId.toUtf8().constData());
+        if (p.noteChoices && !p.encrypt && !p.quotesEncrypted) {
+            camel_medium_set_header(CAMEL_MEDIUM(message), "X-Wildos-Draft", p.sign ? "sign=1; encrypt=0" : "sign=0; encrypt=0");
+        }
     }
 
     // Plain and HTML versions of the same words, so every mail program
@@ -776,14 +861,270 @@ QByteArray Composer::build(const Parts &p, bool draft, int *cleanedPhotos)
     if (cleanedPhotos) {
         *cleanedPhotos = cleaned;
     }
+    return message;
+}
 
-    GByteArray *bytes = g_byte_array_new();
-    CamelStream *stream = camel_stream_mem_new_with_byte_array(bytes);
-    camel_data_wrapper_write_to_stream_sync(CAMEL_DATA_WRAPPER(message), stream, nullptr, nullptr);
-    QByteArray out(reinterpret_cast<const char *>(bytes->data), int(bytes->len));
-    g_object_unref(stream);
-    g_object_unref(message);
-    return out;
+bool Composer::startsWith(const QString &accountId, const QString &what)
+{
+    return !accountId.isEmpty() && QSettings().value(QStringLiteral("encryption/%1/%2").arg(accountId, what), false).toBool();
+}
+
+void Composer::setStartsWith(const QString &accountId, const QString &what, bool on)
+{
+    QSettings().setValue(QStringLiteral("encryption/%1/%2").arg(accountId, what), on);
+}
+
+void Composer::setSign(bool on)
+{
+    if (on != m_sign) {
+        m_sign = on;
+        m_protected.reset();
+        Q_EMIT protectionChanged();
+        touch();
+    }
+}
+
+void Composer::setEncrypt(bool on)
+{
+    if (on != m_encrypt) {
+        m_encrypt = on;
+        m_protected.reset();
+        m_saidUnsaved = false;
+        Q_EMIT protectionChanged();
+        touch();
+        if (on) {
+            // What was saved in the open goes no further.
+            m_draft->pending.clear();
+            // A draft filed before this is in Drafts for anyone there to read.
+            if (m_started && (!m_draft->uid.isEmpty() || m_draft->uploading)) {
+                flushDraft();
+            }
+        }
+    }
+}
+
+void Composer::sendFrom(const QString &accountId, const QString &address)
+{
+    const bool moved = accountId != m_accountId;
+    m_accountId = accountId;
+    m_fromAddress = address;
+    m_protected.reset();
+    Q_EMIT changed();
+    if (moved && startsWith(accountId, QStringLiteral("sign"))) {
+        setSign(true);
+    }
+    if (moved && startsWith(accountId, QStringLiteral("encrypt"))) {
+        setEncrypt(true);
+    }
+    touch();
+}
+
+void Composer::checkKeys(const QStringList &fields)
+{
+    const int check = ++m_keyCheck;
+    if (!needsProtecting()) {
+        return;
+    }
+    QStringList people;
+    if (m_encrypt) {
+        for (const QString &field : fields) {
+            people += bareAddresses(field);
+        }
+    }
+    people.removeDuplicates();
+    const QString own = ownAddress(parts());
+    QPointer<Composer> self(this);
+    QThreadPool::globalInstance()->start([self, check, people, own]() {
+        const QList<Crypt::Key> keys = Crypt::keys(QStringList{own} + people);
+        QStringList missing, unchecked;
+        for (const QString &address : people) {
+            // Still being typed.
+            if (!address.contains(QLatin1Char('@')) || address == own) {
+                continue;
+            }
+            const Crypt::Key key = Crypt::best(keys, address, false);
+            if (key.fingerprint.isEmpty()) {
+                missing.append(address);
+            } else if (!key.vouchedFor(address)) {
+                unchecked.append(address);
+            }
+        }
+        const bool needs = Crypt::best(keys, own, true).fingerprint.isEmpty();
+        onGuiThread([self, check, missing, unchecked, needs]() {
+            if (self && self->m_keyCheck == check) {
+                self->m_missingKeys = missing;
+                self->m_uncheckedKeys = unchecked;
+                self->m_needsKey = needs;
+                Q_EMIT self->keysChanged();
+            }
+        });
+    });
+}
+
+QString Composer::failureText(const QString &failure, const QStringList &missing)
+{
+    if (failure == QLatin1String("unchecked")) {
+        return tr("Not sent. You haven't checked the key for %1, so send it from Mail's own window.").arg(missing.join(QStringLiteral(", ")));
+    }
+    if (failure == QLatin1String("missing")) {
+        return tr("Not sent. You don't have a key for %1, so it can't be encrypted for them.").arg(missing.join(QStringLiteral(", ")));
+    }
+    if (failure == QLatin1String("noOwnKey")) {
+        return tr("Not sent. You need a key of your own first: Settings, Accounts, Encryption.");
+    }
+    if (failure == QLatin1String("stopped")) {
+        return tr("Not sent, as the passphrase for your key wasn't given.");
+    }
+    if (failure == QLatin1String("passphrase")) {
+        return tr("Not sent. That isn't the passphrase for your key.");
+    }
+    if (failure == QLatin1String("locked")) {
+        return tr("Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.");
+    }
+    if (failure == QLatin1String("noPrompt") || failure == QLatin1String("unavailable")) {
+        return tr("Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.");
+    }
+    return tr("Not sent. The message couldn't be signed or encrypted.");
+}
+
+void Composer::protect(const QStringList &accepted)
+{
+    seal(accepted, true);
+}
+
+void Composer::seal(const QStringList &accepted, bool ask)
+{
+    if (m_sending) {
+        return;
+    }
+    m_protected.reset();
+    if (!check()) {
+        Q_EMIT protectFinished(false);
+        return;
+    }
+    // Kept as it is while the prompt is up.
+    if (m_dirty) {
+        saveDraft();
+    }
+    m_sending = true;
+    m_protecting = true;
+    const int turn = ++m_protectRun;
+    Q_EMIT sendingChanged();
+    Parts p = parts();
+    const bool unattended = m_unattended;
+    QPointer<Composer> self(this);
+    // First behind the files still being read, then where the prompts are.
+    composePool()->start([self, p, turn, unattended, accepted, ask]() {
+        Crypt::pool()->start([self, p, turn, unattended, accepted, ask]() {
+            auto result = std::make_shared<Protected>();
+            CamelMimeMessage *message = compose(p, false, &result->cleaned);
+            Crypt::Order order;
+            order.sign = p.sign;
+            order.encrypt = p.encrypt;
+            order.unattended = unattended;
+            order.accepted = accepted;
+            order.from = ownAddress(p);
+            order.people = bareAddresses(p.to + QLatin1Char(',') + p.cc);
+            for (const QString &address : bareAddresses(p.bcc)) {
+                if (!order.people.contains(address)) {
+                    order.hidden.append(address);
+                }
+            }
+            const Crypt::Sealed sealed = Crypt::seal(message, order);
+            g_object_unref(message);
+            if (p.encrypt && !order.hidden.isEmpty()) {
+                // Each file says who it goes to (MailEngine::sendOutbox).
+                const auto addressed = [](const QStringList &people, const QByteArray &bytes, bool copy) {
+                    return "X-Wildos-Envelope: " + (people.isEmpty() ? QByteArray("-") : people.join(QStringLiteral(", ")).toUtf8()) + (copy ? "\nX-Wildos-Copy: yes\n" : "\n") + bytes;
+                };
+                result->messages.append(addressed(order.people, sealed.message, false));
+                for (const auto &[address, bytes] : sealed.copies) {
+                    result->messages.append(addressed({address}, bytes, true));
+                }
+            } else {
+                result->messages.append(sealed.message);
+            }
+            onGuiThread([self, result, sealed, turn, ask]() {
+                if (!self || self->m_protectRun != turn) {
+                    return;
+                }
+                self->m_sending = false;
+                self->m_protecting = false;
+                Q_EMIT self->sendingChanged();
+                if (ask && sealed.error == QLatin1String("unchecked")) {
+                    Q_EMIT self->uncheckedFound(sealed.unchecked);
+                    return;
+                }
+                if (!sealed.error.isEmpty()) {
+                    Q_EMIT self->problem(failureText(sealed.error, sealed.missing + sealed.unchecked));
+                    Q_EMIT self->protectFinished(false);
+                    return;
+                }
+                self->m_protected = result;
+                Q_EMIT self->protectFinished(true);
+            });
+        });
+    });
+}
+
+void Composer::stopProtecting()
+{
+    ++m_protectRun;
+    m_protected.reset();
+    if (m_protecting) {
+        m_protecting = false;
+        m_sending = false;
+        Q_EMIT sendingChanged();
+    }
+}
+
+void Composer::sendProtected(const QDateTime &when, std::function<void(bool)> done)
+{
+    const auto go = [this, when, done]() {
+        done(when.isValid() ? sendAt(when) : send());
+    };
+    if (!needsProtecting()) {
+        go();
+        return;
+    }
+    connect(this, &Composer::protectFinished, this, [go, done](bool ok) {
+        if (ok) {
+            go();
+        } else {
+            done(false);
+        }
+    }, Qt::SingleShotConnection);
+    // Nobody is at the window to say yes to a key that isn't checked.
+    seal({}, false);
+}
+
+void Composer::attachKey()
+{
+    const QString own = ownAddress(parts());
+    QPointer<Composer> self(this);
+    QThreadPool::globalInstance()->start([self, own]() {
+        const Crypt::Key key = Crypt::best(Crypt::keys({own}), own, true);
+        const QByteArray bytes = key.fingerprint.isEmpty() ? QByteArray() : Crypt::exported(key.fingerprint);
+        onGuiThread([self, key, bytes]() {
+            if (!self) {
+                return;
+            }
+            if (bytes.isEmpty()) {
+                self->m_needsKey = true;
+                Q_EMIT self->keysChanged();
+                Q_EMIT self->problem(tr("You don't have a key for this address yet. Make one in Settings, Accounts, Encryption."));
+                return;
+            }
+            auto slot = std::make_shared<Attachment>();
+            slot->name = QStringLiteral("OpenPGP_0x%1.asc").arg(key.fingerprint.right(16));
+            slot->mimeType = QStringLiteral("application/pgp-keys");
+            slot->data = bytes;
+            slot->ready = true;
+            self->m_attachments.append(slot);
+            Q_EMIT self->attachmentsChanged();
+            self->touch();
+        });
+    });
 }
 
 bool Composer::carriesFiles() const
@@ -832,6 +1173,13 @@ bool Composer::queue(const QDateTime &when, std::shared_ptr<SendTicket> *ticketO
     if (!check()) {
         return false;
     }
+    const std::shared_ptr<Protected> sealed = std::exchange(m_protected, {});
+    // The last word on it: nothing meant to be signed or encrypted goes out
+    // any other way.
+    if (needsProtecting() && !sealed) {
+        Q_EMIT problem(failureText({}, {}));
+        return false;
+    }
     m_draftTimer.stop();
     m_sending = true;
     Q_EMIT sendingChanged();
@@ -853,10 +1201,10 @@ bool Composer::queue(const QDateTime &when, std::shared_ptr<SendTicket> *ticketO
     draft->owner.clear();
     const Parts p = parts();
     ++sendsInFlight();
-    composePool()->start([p, when, ticket, draft]() {
-        int cleaned = 0;
-        const QByteArray message = build(p, false, &cleaned);
-        onGuiThread([message, cleaned, when, ticket, draft]() {
+    composePool()->start([p, when, ticket, draft, sealed]() {
+        int cleaned = sealed ? sealed->cleaned : 0;
+        const QList<QByteArray> messages = sealed ? sealed->messages : QList<QByteArray>{build(p, false, &cleaned)};
+        onGuiThread([messages, cleaned, when, ticket, draft]() {
             --sendsInFlight();
             // Sent or stopped by Undo, which files it afresh: the old draft
             // goes either way.
@@ -867,7 +1215,7 @@ bool Composer::queue(const QDateTime &when, std::shared_ptr<SendTicket> *ticketO
             }
             MailEngine *engine = MailEngine::instance();
             engine->countCleanedPhotos(cleaned);
-            ticket->fileName = engine->queueOutbox(ticket->accountId, message, when);
+            ticket->fileNames = engine->queueOutboxCopies(ticket->accountId, messages, when);
             ticket->queued = true;
             if (!when.isValid()) {
                 engine->sendOutbox();
@@ -901,7 +1249,8 @@ bool Composer::sendWithUndo(int delaySeconds)
         return send();
     }
     Snapshot snap{m_accountId, m_fromAddress, m_replyTo, m_importance, m_to, m_cc, m_bcc, m_subject, m_bodyHtml, m_bodyText, m_quoteHeader,
-                  m_quote, m_originalHtml, m_inReplyTo, m_references, m_readReceipt, m_deliveryReceipt, m_attachments, {}};
+                  m_quote, m_originalHtml, m_inReplyTo, m_references, m_readReceipt, m_deliveryReceipt, m_attachments, {},
+                  m_sign, m_encrypt, m_quotesEncrypted};
     if (!queue(QDateTime::currentDateTime().addSecs(delaySeconds), &snap.ticket)) {
         return false;
     }
@@ -929,6 +1278,11 @@ void Composer::applySnapshot(const Snapshot &snap)
     m_inReplyTo = snap.inReplyTo;
     m_references = snap.references;
     m_attachments = snap.attachments;
+    m_sign = snap.sign;
+    m_encrypt = snap.encrypt;
+    m_quotesEncrypted = snap.quotesEncrypted;
+    m_protected.reset();
+    Q_EMIT protectionChanged();
     m_savedAt.clear();
     if (m_draft->owner == this) {
         m_draft->owner.clear();
@@ -950,11 +1304,12 @@ bool Composer::takeBack()
         ticket->cancelled = true;
         return true;
     }
-    if (!MailEngine::instance()->cancelOutbox(ticket->accountId, ticket->fileName)) {
+    // One name stands for all the copies.
+    const bool taken = MailEngine::instance()->cancelOutbox(ticket->accountId, ticket->fileNames.value(0));
+    if (!taken) {
         m_undo.reset();
-        return false;
     }
-    return true;
+    return taken;
 }
 
 bool Composer::undoSend()
@@ -1050,6 +1405,25 @@ void Composer::saveDraft()
     ++draft->building;
     composePool()->start([p, draft, file]() {
         const QByteArray bytes = build(p, true, nullptr);
+        if (bytes.isEmpty()) {
+            // Never kept unencrypted instead.
+            onGuiThread([draft]() {
+                --draft->building;
+                draft->flushWanted = false;
+                // Nor is what was saved before it was to be encrypted sent on
+                // from here, now or at the next start.
+                draft->pending.clear();
+                removeLocal(draft);
+                if (Composer *owner = draft->owner; owner && !std::exchange(owner->m_saidUnsaved, true)) {
+                    // The copy in Drafts may be all there is of the words, so
+                    // it is left for the writer to delete, and said so.
+                    const bool filed = !draft->uid.isEmpty() || draft->uploading;
+                    Q_EMIT owner->problem(filed ? tr("Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.")
+                                                : tr("This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address."));
+                }
+            });
+            return;
+        }
         QDir().mkpath(QFileInfo(file).path());
         QSaveFile out(file);
         if (out.open(QIODevice::WriteOnly)) {

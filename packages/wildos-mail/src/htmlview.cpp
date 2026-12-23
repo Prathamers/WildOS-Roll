@@ -1188,7 +1188,7 @@ void HtmlView::copy()
 {
     const QString text = selectedText();
     if (!text.isEmpty()) {
-        QGuiApplication::clipboard()->setText(text);
+        m_message ? m_message->copyWords(text) : QGuiApplication::clipboard()->setText(text);
     }
 }
 
@@ -1203,7 +1203,7 @@ void HtmlView::mouseReleaseEvent(QMouseEvent *event)
         setKeepMouseGrab(false);
         // Linux's middle-click paste takes the last text chosen.
         if (hasSelection() && QGuiApplication::clipboard()->supportsSelection()) {
-            QGuiApplication::clipboard()->setText(selectedText(), QClipboard::Selection);
+            m_message ? m_message->copyWords(selectedText(), true) : QGuiApplication::clipboard()->setText(selectedText(), QClipboard::Selection);
         }
     }
     litehtml::position::vector redraw;

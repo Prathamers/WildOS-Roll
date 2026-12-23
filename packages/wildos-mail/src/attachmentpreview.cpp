@@ -15,6 +15,8 @@
 #include <QTemporaryDir>
 #include <QThreadPool>
 
+#include <atomic>
+
 namespace
 {
 // Enough for any text people read in a preview.
@@ -97,9 +99,32 @@ QString Previews::dir()
     return kept.isValid() ? kept.path() : QString();
 }
 
-QString Previews::place(const QString &name, const QByteArray &data)
+namespace
 {
-    const QString base = dir();
+// Asking about an ordinary file mustn't make the folder.
+std::atomic_bool secretMade = false;
+}
+
+QString Previews::secretDir()
+{
+    static const QTemporaryDir kept = [] {
+        const QString runtime = qEnvironmentVariable("XDG_RUNTIME_DIR");
+        // Without one there is nowhere safe, and so no preview.
+        return QTemporaryDir((runtime.isEmpty() ? QStringLiteral("/nowhere") : runtime) + QStringLiteral("/wildos-mail-XXXXXX"));
+    }();
+    static const QString path = kept.isValid() ? QFileInfo(kept.path()).canonicalFilePath() : QString();
+    secretMade = !path.isEmpty();
+    return path;
+}
+
+bool Previews::isSecret(const QString &path)
+{
+    return secretMade && path.startsWith(secretDir() + QLatin1Char('/'));
+}
+
+QString Previews::place(const QString &name, const QByteArray &data, bool secret)
+{
+    const QString base = secret ? secretDir() : dir();
     if (base.isEmpty()) {
         return {};
     }

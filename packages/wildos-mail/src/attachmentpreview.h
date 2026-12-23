@@ -10,8 +10,12 @@ namespace Previews
 {
 // Mail's folder for them, which only this user can read.
 QString dir();
+// The same for files out of encrypted mail, in memory rather than on the disk.
+QString secretDir();
+// Whether a file is one of those, as nothing made from it may leave there.
+bool isSecret(const QString &path);
 // The attachment as a file under its own name; empty if it couldn't be made.
-QString place(const QString &name, const QByteArray &data);
+QString place(const QString &name, const QByteArray &data, bool secret = false);
 // A small picture of a photo for its tile, as a data: address. Empty for
 // anything that isn't one of the everyday web formats, which are the ones
 // Mail draws inside messages without a click anyway.

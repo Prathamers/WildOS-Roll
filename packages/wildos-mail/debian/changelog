@@ -3,6 +3,12 @@ wildos-mail (0.2.60) trixie; urgency=medium
   * Mail warns when a link goes somewhere other than it says, when a sender's
     name or address doesn't match, when your provider couldn't confirm who
     sent it, and when someone writes to you for the first time.
+  * Sign and encrypt email with OpenPGP, and open what others encrypt for you.
+    Make or add a key in Settings, Accounts, Encryption, then choose Sign or
+    Encrypt under More options. Mail says who signed a message and whether
+    you've checked their key, and never sends one unencrypted that you asked
+    it to encrypt. Automatic replies and invitation answers aren't encrypted.
+    S/MIME messages can't be opened.
   * F4 finds words in the message you're reading.
   * Mute a conversation from a message's menu. New replies go to Archive, read
     and without a notification, until you reply or unmute it.
@@ -16,6 +22,8 @@ wildos-mail (0.2.60) trixie; urgency=medium
     a folder or another app.
   * Links in a previewed PDF or web page ask before opening, like the links in
     a message.
+  * The notes at the foot of the window show again, and a message still
+    loading can't be answered as if it were the one before.
   * Answering a message can't fetch anything from the web, however its
     pictures are written.
   * Undo after Archive or Delete works on servers that move messages in one

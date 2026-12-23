@@ -1547,6 +1547,81 @@
             <source>Original size</source>
             <translation>Pôvodná veľkosť</translation>
         </message>
+        <message>
+            <source>Sign</source>
+            <translation>Podpísať</translation>
+        </message>
+        <message>
+            <source>Encrypt</source>
+            <translation>Zašifrovať</translation>
+        </message>
+        <message>
+            <source>Attach my public key</source>
+            <translation>Priložiť môj verejný kľúč</translation>
+        </message>
+        <message>
+            <source>Send without checking the key?</source>
+            <translation>Odoslať bez overenia kľúča?</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.</source>
+            <translation>Kľúč pre %1 ste neoverili. Ak tejto osobe v skutočnosti nepatrí, správu si môže prečítať niekto iný.</translation>
+        </message>
+        <message>
+            <source>Send this unencrypted?</source>
+            <translation>Odoslať nezašifrované?</translation>
+        </message>
+        <message>
+            <source>You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.</source>
+            <translation>Odpovedáte na zašifrovanú správu. Ktokoľvek, kto bude s týmto e-mailom cestou nakladať, si ho môže prečítať aj so slovami citovanými z pôvodnej správy.</translation>
+        </message>
+        <message>
+            <source>Send unencrypted</source>
+            <translation>Odoslať nezašifrované</translation>
+        </message>
+        <message>
+            <source>Encrypt and send</source>
+            <translation>Zašifrovať a odoslať</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComposeProtection</name>
+        <message>
+            <source>You need a key of your own for this address first.</source>
+            <translation>Najprv potrebujete vlastný kľúč pre túto adresu.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1, so this can't be encrypted for them.</source>
+            <translation>Pre %1 nemáte kľúč, takže túto správu pre tohto príjemcu nemožno zašifrovať.</translation>
+        </message>
+        <message>
+            <source>This answers an encrypted message, but won't be encrypted itself.</source>
+            <translation>Toto je odpoveď na zašifrovanú správu, ale sama zašifrovaná nebude.</translation>
+        </message>
+        <message>
+            <source>This will be signed and encrypted.</source>
+            <translation>Správa bude podpísaná a zašifrovaná.</translation>
+        </message>
+        <message>
+            <source>This will be encrypted, but not signed.</source>
+            <translation>Správa bude zašifrovaná, ale nie podpísaná.</translation>
+        </message>
+        <message>
+            <source>This will be signed, not encrypted.</source>
+            <translation>Správa bude podpísaná, nie zašifrovaná.</translation>
+        </message>
+        <message>
+            <source>The subject is encrypted too, but who it's to and when it's sent aren't.</source>
+            <translation>Zašifrovaný je aj predmet, ale to, komu a kedy sa správa posiela, nie.</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1.</source>
+            <translation>Kľúč pre %1 ste neoverili.</translation>
+        </message>
+        <message>
+            <source>Encryption settings</source>
+            <translation>Nastavenia šifrovania</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -1592,6 +1667,50 @@
         <message>
             <source>Template</source>
             <translation>Šablóna</translation>
+        </message>
+        <message>
+            <source>Not sent. You haven't checked the key for %1, so send it from Mail's own window.</source>
+            <translation>Neodoslané. Kľúč pre %1 ste neoverili, preto správu odošlite z vlastného okna Pošty.</translation>
+        </message>
+        <message>
+            <source>Not sent. You don't have a key for %1, so it can't be encrypted for them.</source>
+            <translation>Neodoslané. Pre %1 nemáte kľúč, takže správu pre tohto príjemcu nemožno zašifrovať.</translation>
+        </message>
+        <message>
+            <source>Not sent. You need a key of your own first: Settings, Accounts, Encryption.</source>
+            <translation>Neodoslané. Najprv potrebujete vlastný kľúč: Nastavenia, Účty, Šifrovanie.</translation>
+        </message>
+        <message>
+            <source>Not sent, as the passphrase for your key wasn't given.</source>
+            <translation>Neodoslané, pretože nebola zadaná prístupová fráza k vášmu kľúču.</translation>
+        </message>
+        <message>
+            <source>Not sent. That isn't the passphrase for your key.</source>
+            <translation>Neodoslané. Toto nie je prístupová fráza k vášmu kľúču.</translation>
+        </message>
+        <message>
+            <source>Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.</source>
+            <translation>Neodoslané. Na podpísanie je potrebná prístupová fráza k vášmu kľúču, preto správu odošlite z vlastného okna Pošty.</translation>
+        </message>
+        <message>
+            <source>Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.</source>
+            <translation>Neodoslané. GnuPG, ktorý podpisuje a šifruje poštu, v tomto počítači nefunguje.</translation>
+        </message>
+        <message>
+            <source>Not sent. The message couldn't be signed or encrypted.</source>
+            <translation>Neodoslané. Správu sa nepodarilo podpísať ani zašifrovať.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for this address yet. Make one in Settings, Accounts, Encryption.</source>
+            <translation>Pre túto adresu ešte nemáte kľúč. Vytvorte si ho: Nastavenia, Účty, Šifrovanie.</translation>
+        </message>
+        <message>
+            <source>Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.</source>
+            <translation>Zmeny v tomto koncepte sa neukladajú: má byť zašifrovaný a pre túto adresu nemáte vlastný kľúč. Kópia, ktorá už je v Konceptoch, nie je zašifrovaná.</translation>
+        </message>
+        <message>
+            <source>This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address.</source>
+            <translation>Tento koncept sa neukladá: má byť zašifrovaný a pre túto adresu nemáte vlastný kľúč.</translation>
         </message>
     </context>
     <context>
@@ -2554,6 +2673,88 @@
         <message>
             <source>Send</source>
             <translation>Odoslať</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyOffer</name>
+        <message>
+            <source>The key wasn't added</source>
+            <translation>Kľúč nebol pridaný</translation>
+        </message>
+        <message>
+            <source>Add your key?</source>
+            <translation>Pridať váš kľúč?</translation>
+        </message>
+        <message>
+            <source>Add these keys?</source>
+            <translation>Pridať tieto kľúče?</translation>
+        </message>
+        <message>
+            <source>Add this key?</source>
+            <translation>Pridať tento kľúč?</translation>
+        </message>
+        <message>
+            <source>This file has a private key. Add it only if it's your own.</source>
+            <translation>Tento súbor obsahuje súkromný kľúč. Pridajte ho iba vtedy, ak je váš vlastný.</translation>
+        </message>
+        <message>
+            <source>A key can claim any name. Before trusting it, compare the fingerprint with its owner in person or by phone, then mark the key as checked.</source>
+            <translation>Kľúč môže uvádzať akékoľvek meno. Skôr než mu budete dôverovať, porovnajte odtlačok s jeho vlastníkom osobne alebo telefonicky a potom kľúč označte ako overený.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Odtlačok: %1</translation>
+        </message>
+        <message>
+            <source>And %1 more</source>
+            <translation>A ďalšie: %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zavrieť</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušiť</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Pridať</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyRing</name>
+        <message>
+            <source>Stopped, as no passphrase was given.</source>
+            <translation>Zastavené, pretože nebola zadaná prístupová fráza.</translation>
+        </message>
+        <message>
+            <source>That isn't the passphrase for this key.</source>
+            <translation>Toto nie je prístupová fráza k tomuto kľúču.</translation>
+        </message>
+        <message>
+            <source>GnuPG, which looks after keys, isn't working on this PC.</source>
+            <translation>GnuPG, ktorý sa stará o kľúče, v tomto počítači nefunguje.</translation>
+        </message>
+        <message>
+            <source>There's no OpenPGP key in that file.</source>
+            <translation>V tomto súbore nie je žiadny kľúč OpenPGP.</translation>
+        </message>
+        <message>
+            <source>That key is damaged, so it wasn't added.</source>
+            <translation>Tento kľúč je poškodený, preto nebol pridaný.</translation>
+        </message>
+        <message>
+            <source>That is somebody's private key. Mail won't add one that came in a message.</source>
+            <translation>Toto je niečí súkromný kľúč. Pošta nepridá súkromný kľúč, ktorý prišiel v správe.</translation>
+        </message>
+        <message>
+            <source>That didn't work. Nothing was changed.</source>
+            <translation>Nepodarilo sa. Nič sa nezmenilo.</translation>
+        </message>
+        <message>
+            <source>Saved. Anyone can have this file: it only lets them write to you and check your signature.</source>
+            <translation>Uložené. Tento súbor môže mať ktokoľvek: umožňuje len písať vám a overovať váš podpis.</translation>
         </message>
     </context>
     <context>
@@ -3742,6 +3943,26 @@ Presunúť účet nahor alebo nadol: Alt+Šípka nahor, Alt+Šípka nadol</trans
             <source>Mute conversation</source>
             <translation>Stlmiť konverzáciu</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Táto správa sa ešte otvára.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Tento koncept sa nedá upravovať, kým sa neotvorí.</translation>
+        </message>
+        <message>
+            <source>Open Encryption under your account to make or add a key.</source>
+            <translation>Ak chcete vytvoriť alebo pridať kľúč, otvorte Šifrovanie vo svojom účte.</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Pridať kľúč odosielateľa</translation>
+        </message>
+        <message>
+            <source>Added. Mark it as checked in Settings once you've compared the fingerprint.</source>
+            <translation>Pridaný. Po porovnaní odtlačku ho v Nastaveniach označte ako overený.</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4183,6 +4404,14 @@ bola prečítaná %4.</translation>
             <source>Find in this message</source>
             <translation>Hľadať v tejto správe</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Táto správa sa ešte otvára.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Tento koncept sa nedá upravovať, kým sa neotvorí.</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4304,6 +4533,10 @@ bola prečítaná %4.</translation>
                 <numerusform>%n nové správy</numerusform>
                 <numerusform>%n nových správ</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Your reply wasn't sent</source>
+            <translation>Vaša odpoveď nebola odoslaná</translation>
         </message>
     </context>
     <context>
@@ -4856,6 +5089,161 @@ bola prečítaná %4.</translation>
         <message>
             <source>More sizes</source>
             <translation>Ďalšie veľkosti</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProtectionNote</name>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Zašifrovaná</translation>
+        </message>
+        <message>
+            <source>Encrypted, but not signed, so it could be from anyone.</source>
+            <translation>Zašifrovaná, ale nepodpísaná, takže môže byť od kohokoľvek.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted, and is still opening.</source>
+            <translation>Táto správa je zašifrovaná a ešte sa otvára.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: you don't have a key for this message.</source>
+            <translation>Nedá sa dešifrovať: pre túto správu nemáte kľúč.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted. It opens once you give the passphrase for your key.</source>
+            <translation>Táto správa je zašifrovaná. Otvorí sa po zadaní prístupovej frázy k vášmu kľúču.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: that isn't the passphrase for your key.</source>
+            <translation>Nedá sa dešifrovať: toto nie je prístupová fráza k vášmu kľúču.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted safely: the message was changed or damaged on its way, so none of it is shown.</source>
+            <translation>Nedá sa bezpečne dešifrovať: správa bola cestou zmenená alebo poškodená, preto sa z nej nič nezobrazuje.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted with S/MIME, which Mail can't open. It opens in the app that has your certificate.</source>
+            <translation>Táto správa je zašifrovaná pomocou S/MIME, ktoré Pošta nedokáže otvoriť. Otvorí sa v aplikácii, ktorá má váš certifikát.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: GnuPG, which opens encrypted mail, isn't working on this PC.</source>
+            <translation>Nedá sa dešifrovať: GnuPG, ktorý otvára šifrovanú poštu, v tomto počítači nefunguje.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: the encrypted part is damaged.</source>
+            <translation>Nedá sa dešifrovať: šifrovaná časť je poškodená.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 (verified)</source>
+            <translation>Podpísal(a) %1 (overené)</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but this key isn't trusted yet. Compare its fingerprint with the sender's first.</source>
+            <translation>Podpísal(a) %1, ale tento kľúč ešte nie je dôveryhodný. Najprv porovnajte jeho odtlačok s odosielateľom.</translation>
+        </message>
+        <message>
+            <source>Signed by %1, not by %2, who the message says it's from.</source>
+            <translation>Podpísal(a) %1, nie %2, od koho má správa podľa svojho tvrdenia byť.</translation>
+        </message>
+        <message>
+            <source>someone else</source>
+            <translation>niekto iný</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but it wasn't sent as shown here.</source>
+            <translation>Podpísal(a) %1, ale správa nebola odoslaná tak, ako sa tu zobrazuje.</translation>
+        </message>
+        <message>
+            <source>Signed, but you don't have the sender's key, so Mail can't tell who signed it.</source>
+            <translation>Podpísaná, ale nemáte kľúč odosielateľa, takže Pošta nedokáže zistiť, kto ju podpísal.</translation>
+        </message>
+        <message>
+            <source>The signature is broken: the message was changed after it was signed, or damaged on its way.</source>
+            <translation>Podpis je neplatný: správa bola po podpísaní zmenená alebo cestou poškodená.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key or signature that has expired.</source>
+            <translation>Podpísal(a) %1 kľúčom alebo podpisom, ktorého platnosť vypršala.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key its owner has withdrawn. Don't rely on it.</source>
+            <translation>Podpísal(a) %1 kľúčom, ktorý jeho vlastník odvolal. Nespoliehajte sa naň.</translation>
+        </message>
+        <message>
+            <source>The signature can't be read, so Mail can't tell who signed it.</source>
+            <translation>Podpis sa nedá prečítať, takže Pošta nedokáže zistiť, kto správu podpísal.</translation>
+        </message>
+        <message>
+            <source>These parts of the message weren't signed or encrypted. Anyone could have added them.</source>
+            <translation>Tieto časti správy neboli podpísané ani zašifrované. Mohol ich pridať ktokoľvek.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't encrypted, so they aren't shown.</source>
+            <translation>Časti tejto správy neboli zašifrované, preto sa nezobrazujú.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't signed, so they aren't shown.</source>
+            <translation>Časti tejto správy neboli podpísané, preto sa nezobrazujú.</translation>
+        </message>
+        <message>
+            <source>The signed message is from %1.</source>
+            <translation>Podpísaná správa je od: %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent to %1.</source>
+            <translation>Podpísaná správa bola odoslaná príjemcovi %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent on %1.</source>
+            <translation>Podpísaná správa bola odoslaná: %1.</translation>
+        </message>
+        <message>
+            <source>Open it</source>
+            <translation>Otvoriť</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Pridať kľúč odosielateľa</translation>
+        </message>
+        <message>
+            <source>Key</source>
+            <translation>Kľúč</translation>
+        </message>
+        <message>
+            <source>Show the sender's key</source>
+            <translation>Zobraziť kľúč odosielateľa</translation>
+        </message>
+        <message>
+            <source>Hide them</source>
+            <translation>Skryť ich</translation>
+        </message>
+        <message>
+            <source>Show them</source>
+            <translation>Zobraziť ich</translation>
+        </message>
+        <message>
+            <source>This is the key you trust for %1.</source>
+            <translation>Toto je kľúč, ktorému dôverujete pre %1.</translation>
+        </message>
+        <message>
+            <source>Compare this fingerprint with %1 in person or by phone, not by email. If every group is the same, the key is theirs.</source>
+            <translation>Porovnajte tento odtlačok s %1 osobne alebo telefonicky, nie e-mailom. Ak sa zhoduje každá skupina, kľúč patrí tejto osobe.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Odtlačok: %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zavrieť</translation>
+        </message>
+        <message>
+            <source>It's the same</source>
+            <translation>Je rovnaký</translation>
         </message>
     </context>
     <context>
@@ -5930,6 +6318,109 @@ bola prečítaná %4.</translation>
         </message>
     </context>
     <context>
+        <name>SettingsEncryption</name>
+        <message>
+            <source>Encryption</source>
+            <translation>Šifrovanie</translation>
+        </message>
+        <message>
+            <source>Sign mail so people know it's from you, and encrypt it so only they can read it</source>
+            <translation>Podpisujte poštu, aby bolo jasné, že je od vás, a šifrujte ju, aby ju mohli čítať iba príjemcovia</translation>
+        </message>
+        <message>
+            <source>Added.</source>
+            <translation>Pridaný.</translation>
+        </message>
+        <message>
+            <source>Add a key</source>
+            <translation>Pridať kľúč</translation>
+        </message>
+        <message>
+            <source>OpenPGP keys (*.asc *.gpg *.pgp *.key)</source>
+            <translation>Kľúče OpenPGP (*.asc *.gpg *.pgp *.key)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Všetky súbory (*)</translation>
+        </message>
+        <message>
+            <source>Save your public key</source>
+            <translation>Uloženie vášho verejného kľúča</translation>
+        </message>
+        <message>
+            <source>Withdrawn</source>
+            <translation>Odvolaný</translation>
+        </message>
+        <message>
+            <source>Expired</source>
+            <translation>Platnosť vypršala</translation>
+        </message>
+        <message>
+            <source>Can't be used</source>
+            <translation>Nedá sa použiť</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Odtlačok: %1</translation>
+        </message>
+        <message>
+            <source>Your keys</source>
+            <translation>Vaše kľúče</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1 yet. Make one, or add the one you use elsewhere.</source>
+            <translation>Pre %1 ešte nemáte kľúč. Vytvorte si ho alebo pridajte ten, ktorý používate inde.</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Používa sa</translation>
+        </message>
+        <message>
+            <source>Save public key</source>
+            <translation>Uložiť verejný kľúč</translation>
+        </message>
+        <message>
+            <source>Make a new key</source>
+            <translation>Vytvoriť nový kľúč</translation>
+        </message>
+        <message>
+            <source>Add a key from a file</source>
+            <translation>Pridať kľúč zo súboru</translation>
+        </message>
+        <message>
+            <source>Sign new messages</source>
+            <translation>Podpisovať nové správy</translation>
+        </message>
+        <message>
+            <source>Encrypt new messages</source>
+            <translation>Šifrovať nové správy</translation>
+        </message>
+        <message>
+            <source>Other people's keys</source>
+            <translation>Kľúče iných ľudí</translation>
+        </message>
+        <message>
+            <source>Tick Checked once you've compared the fingerprint with its owner in person or by phone.</source>
+            <translation>Po porovnaní odtlačku s vlastníkom osobne alebo telefonicky začiarknite políčko Overený.</translation>
+        </message>
+        <message>
+            <source>Find a key</source>
+            <translation>Nájsť kľúč</translation>
+        </message>
+        <message>
+            <source>Checked</source>
+            <translation>Overený</translation>
+        </message>
+        <message>
+            <source>Checked for %1</source>
+            <translation>Overený pre %1</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsJunk</name>
         <message>
             <source>Add</source>
@@ -6397,6 +6888,10 @@ bola prečítaná %4.</translation>
         <message>
             <source>mute unmute muted conversation ignore</source>
             <translation>stlmiť zrušiť stlmenie stlmená konverzácia ignorovať</translation>
+        </message>
+        <message>
+            <source>encryption encrypt sign signed key pgp gpg openpgp fingerprint</source>
+            <translation>šifrovanie šifrovať podpis podpísať podpísané kľúč pgp gpg openpgp odtlačok</translation>
         </message>
     </context>
     <context>

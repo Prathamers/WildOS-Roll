@@ -40,14 +40,19 @@ const QStringList &officeTypes()
     return types;
 }
 
-QString officeDir()
+// A document out of encrypted mail is converted where it was put, so no copy
+// of it reaches the disk either.
+QString officeDir(const QString &path)
 {
+    if (Previews::isSecret(path)) {
+        return Previews::secretDir() + QStringLiteral("/office-preview");
+    }
     return QStandardPaths::writableLocation(QStandardPaths::CacheLocation) + QStringLiteral("/office-preview");
 }
 
-QString cachedPdf(const QString &key)
+QString cachedPdf(const QString &key, const QString &path)
 {
-    return Previews::dir() + QLatin1Char('/') + key + QStringLiteral(".pdf");
+    return (Previews::isSecret(path) ? Previews::secretDir() : Previews::dir()) + QLatin1Char('/') + key + QStringLiteral(".pdf");
 }
 
 // Its own LibreOffice profile, so converting never meets the lock of a
@@ -136,7 +141,7 @@ private:
     {
         const QString soffice = QStandardPaths::findExecutable(QStringLiteral("soffice"));
         const QString bwrap = QStandardPaths::findExecutable(QStringLiteral("bwrap"));
-        const QString dir = officeDir();
+        const QString dir = officeDir(m_current.path);
         const QString profile = dir + QStringLiteral("/profile");
         if (soffice.isEmpty() || bwrap.isEmpty() || !QDir().mkpath(dir) || !prepareProfile(profile)) {
             fail();
@@ -207,7 +212,7 @@ private:
         if (ok && m_work) {
             const QFileInfoList pdfs = QDir(m_work->path()).entryInfoList({QStringLiteral("*.pdf")}, QDir::Files);
             if (!pdfs.isEmpty()) {
-                const QString target = cachedPdf(m_current.key);
+                const QString target = cachedPdf(m_current.key, m_current.path);
                 QFile::remove(target);
                 if (QFile::rename(pdfs.constFirst().absoluteFilePath(), target)) {
                     made = target;
@@ -280,7 +285,7 @@ void OfficePreview::setUrl(const QUrl &url)
     // last time.
     const QByteArray id = path.toUtf8() + '\n' + QByteArray::number(info.lastModified().toMSecsSinceEpoch()) + '\n' + QByteArray::number(info.size());
     const QString key = QString::fromLatin1(QCryptographicHash::hash(id, QCryptographicHash::Sha256).toHex());
-    const QString cached = cachedPdf(key);
+    const QString cached = cachedPdf(key, path);
     if (QFileInfo(cached).isFile()) {
         m_status = QStringLiteral("ready");
         m_pdf = QUrl::fromLocalFile(cached);

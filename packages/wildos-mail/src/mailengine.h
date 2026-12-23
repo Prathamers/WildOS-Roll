@@ -492,11 +492,18 @@ public:
     // Files a message in the Outbox, to go at once or at sendAt (Schedule
     // send, and the wait Undo send gives). Returns its file's name.
     QString queueOutbox(const QString &accountId, const QByteArray &message, const QDateTime &sendAt = {});
+    // The copies of one message, which are taken back together or not at all.
+    QStringList queueOutboxCopies(const QString &accountId, const QList<QByteArray> &copies, const QDateTime &sendAt);
     void sendOutbox();
     // Takes a message that hasn't gone yet back out of the Outbox; false
     // once it is on its way.
+    // With every copy of the same message. False, and nothing taken, once any
+    // of them is on its way.
     Q_INVOKABLE bool cancelOutbox(const QString &accountId, const QString &fileName);
     // When a file in the Outbox is due, from its name; invalid for "now".
+    static QString outboxName(const QDateTime &sendAt);
+    void writeOutbox(const QString &accountId, const QString &name, const QByteArray &message);
+    void outboxRewritten();
     static QDateTime outboxSendAt(const QString &fileName);
     // Who to suggest while an address is typed: People first (a contact
     // group as one entry with its members), then anyone written to or heard

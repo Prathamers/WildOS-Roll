@@ -606,6 +606,9 @@ void withMessage(QObject *owner, const QString &key, const std::function<void(Me
         return;
     }
     auto *view = new MessageView(owner);
+    // Other programs get no decrypted mail, and nobody a passphrase prompt
+    // they didn't ask for.
+    view->setUnattended();
     auto finished = std::make_shared<bool>(false);
     QObject::connect(view, &MessageView::loaded, owner, [view, finished, then, fail]() {
         if (view->loading() || std::exchange(*finished, true)) {
@@ -647,6 +650,9 @@ void DataService::mailRead(const QJsonObject &args, const Done &done, const Fail
                         {QStringLiteral("date"), view->date()},
                         {QStringLiteral("account"), view->accountName()},
                         {QStringLiteral("text"), text.left(most)}};
+        if (view->isEncrypted()) {
+            out.insert(QStringLiteral("encrypted"), true);
+        }
         if (text.size() > most) {
             out.insert(QStringLiteral("cutShort"), true);
         }
@@ -752,11 +758,13 @@ void DataService::mailSend(const QJsonObject &args, const Done &done, const Fail
             data.insert(QStringLiteral("subject"), subject);
         }
         auto *composer = new Composer(this);
-        QString problem;
-        connect(composer, &Composer::problem, this, [&problem](const QString &text) {
-            problem = text;
+        auto problem = std::make_shared<QString>();
+        connect(composer, &Composer::problem, composer, [problem](const QString &text) {
+            *problem = text;
         });
         composer->start(data);
+        // As the account is set to send: signed or encrypted, or not at all.
+        composer->setUnattended();
         const QStringList bcc = strings(args.value(QStringLiteral("bcc")));
         if (!bcc.isEmpty()) {
             composer->setProperty("bcc", bcc.join(QStringLiteral(", ")));
@@ -775,19 +783,19 @@ void DataService::mailSend(const QJsonObject &args, const Done &done, const Fail
             composer->addAttachment(QUrl::fromLocalFile(path));
         }
         const QDateTime at = QDateTime::fromString(args.value(QStringLiteral("at")).toString(), Qt::ISODate);
-        const bool queued = at.isValid() ? composer->sendAt(at) : composer->send();
         const QJsonObject sent{{QStringLiteral("to"), composer->property("to").toString()},
                                {QStringLiteral("subject"), composer->property("subject").toString()},
                                {QStringLiteral("account"), composer->property("accountId").toString()},
                                {QStringLiteral("at"), at.isValid() ? iso(at) : QStringLiteral("now")}};
-        QObject::disconnect(composer, &Composer::problem, this, nullptr);
-        // Long enough for the outbox to take it; the composer isn't needed after.
-        QTimer::singleShot(30000, composer, &QObject::deleteLater);
-        if (!queued) {
-            fail(problem.isEmpty() ? QStringLiteral("Mail couldn't send it.") : problem);
-            return;
-        }
-        done(sent);
+        composer->sendProtected(at, [composer, problem, sent, done, fail](bool queued) {
+            // Long enough for the outbox to take it; the composer isn't needed after.
+            QTimer::singleShot(30000, composer, &QObject::deleteLater);
+            if (!queued) {
+                fail(problem->isEmpty() ? QStringLiteral("Mail couldn't send it.") : *problem);
+                return;
+            }
+            done(sent);
+        });
     };
 
     const QString reply = args.value(QStringLiteral("reply")).toString();

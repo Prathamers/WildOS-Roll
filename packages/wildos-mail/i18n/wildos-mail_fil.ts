@@ -1547,6 +1547,81 @@
             <source>Original size</source>
             <translation>Orihinal na laki</translation>
         </message>
+        <message>
+            <source>Sign</source>
+            <translation>Lagdaan</translation>
+        </message>
+        <message>
+            <source>Encrypt</source>
+            <translation>I-encrypt</translation>
+        </message>
+        <message>
+            <source>Attach my public key</source>
+            <translation>I-attach ang public key ko</translation>
+        </message>
+        <message>
+            <source>Send without checking the key?</source>
+            <translation>Ipadala nang hindi sinusuri ang key?</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.</source>
+            <translation>Hindi mo pa nasusuri ang key ni %1. Kung hindi talaga sa kanya ito, maaaring mabasa ng iba ang mensaheng ito.</translation>
+        </message>
+        <message>
+            <source>Send this unencrypted?</source>
+            <translation>Ipadala ito nang hindi naka-encrypt?</translation>
+        </message>
+        <message>
+            <source>You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.</source>
+            <translation>Sumasagot ka sa naka-encrypt na mensahe. Mababasa ito ng sinumang humahawak sa email na ito habang papunta, pati ang anumang salitang sinipi mula sa orihinal.</translation>
+        </message>
+        <message>
+            <source>Send unencrypted</source>
+            <translation>Ipadala nang hindi naka-encrypt</translation>
+        </message>
+        <message>
+            <source>Encrypt and send</source>
+            <translation>I-encrypt at ipadala</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComposeProtection</name>
+        <message>
+            <source>You need a key of your own for this address first.</source>
+            <translation>Kailangan mo muna ng sarili mong key para sa address na ito.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1, so this can't be encrypted for them.</source>
+            <translation>Wala kang key para sa %1, kaya hindi ito ma-encrypt para sa kanya.</translation>
+        </message>
+        <message>
+            <source>This answers an encrypted message, but won't be encrypted itself.</source>
+            <translation>Sagot ito sa naka-encrypt na mensahe, pero hindi ito mismo ie-encrypt.</translation>
+        </message>
+        <message>
+            <source>This will be signed and encrypted.</source>
+            <translation>Lalagdaan at ie-encrypt ito.</translation>
+        </message>
+        <message>
+            <source>This will be encrypted, but not signed.</source>
+            <translation>Ie-encrypt ito, pero hindi lalagdaan.</translation>
+        </message>
+        <message>
+            <source>This will be signed, not encrypted.</source>
+            <translation>Lalagdaan ito, hindi ie-encrypt.</translation>
+        </message>
+        <message>
+            <source>The subject is encrypted too, but who it's to and when it's sent aren't.</source>
+            <translation>Naka-encrypt din ang paksa, pero hindi ang kung para kanino ito at kung kailan ipinadala.</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1.</source>
+            <translation>Hindi mo pa nasusuri ang key ni %1.</translation>
+        </message>
+        <message>
+            <source>Encryption settings</source>
+            <translation>Mga setting ng pag-encrypt</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -1592,6 +1667,50 @@
         <message>
             <source>Template</source>
             <translation>Template</translation>
+        </message>
+        <message>
+            <source>Not sent. You haven't checked the key for %1, so send it from Mail's own window.</source>
+            <translation>Hindi naipadala. Hindi mo pa nasusuri ang key ni %1, kaya ipadala ito mula sa sariling window ng Mail.</translation>
+        </message>
+        <message>
+            <source>Not sent. You don't have a key for %1, so it can't be encrypted for them.</source>
+            <translation>Hindi naipadala. Wala kang key para sa %1, kaya hindi ito ma-encrypt para sa kanya.</translation>
+        </message>
+        <message>
+            <source>Not sent. You need a key of your own first: Settings, Accounts, Encryption.</source>
+            <translation>Hindi naipadala. Kailangan mo muna ng sarili mong key: Mga Setting, Mga Account, Pag-encrypt.</translation>
+        </message>
+        <message>
+            <source>Not sent, as the passphrase for your key wasn't given.</source>
+            <translation>Hindi naipadala, dahil hindi ibinigay ang passphrase ng key mo.</translation>
+        </message>
+        <message>
+            <source>Not sent. That isn't the passphrase for your key.</source>
+            <translation>Hindi naipadala. Hindi iyan ang passphrase ng key mo.</translation>
+        </message>
+        <message>
+            <source>Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.</source>
+            <translation>Hindi naipadala. Kailangan ang passphrase ng key mo para lagdaan ito, kaya ipadala ito mula sa sariling window ng Mail.</translation>
+        </message>
+        <message>
+            <source>Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.</source>
+            <translation>Hindi naipadala. Hindi gumagana sa PC na ito ang GnuPG, na lumalagda at nag-e-encrypt ng mail.</translation>
+        </message>
+        <message>
+            <source>Not sent. The message couldn't be signed or encrypted.</source>
+            <translation>Hindi naipadala. Hindi malagdaan o ma-encrypt ang mensahe.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for this address yet. Make one in Settings, Accounts, Encryption.</source>
+            <translation>Wala ka pang key para sa address na ito. Gumawa ng isa sa Mga Setting, Mga Account, Pag-encrypt.</translation>
+        </message>
+        <message>
+            <source>Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.</source>
+            <translation>Hindi nase-save ang mga pagbabago sa draft na ito: kailangan itong i-encrypt, at wala kang sariling key para sa address na ito. Hindi naka-encrypt ang kopyang nasa Mga Draft na.</translation>
+        </message>
+        <message>
+            <source>This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address.</source>
+            <translation>Hindi nase-save ang draft na ito: kailangan itong i-encrypt, at wala kang sariling key para sa address na ito.</translation>
         </message>
     </context>
     <context>
@@ -2550,6 +2669,88 @@
         <message>
             <source>Send</source>
             <translation>Ipadala</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyOffer</name>
+        <message>
+            <source>The key wasn't added</source>
+            <translation>Hindi naidagdag ang key</translation>
+        </message>
+        <message>
+            <source>Add your key?</source>
+            <translation>Idagdag ang key mo?</translation>
+        </message>
+        <message>
+            <source>Add these keys?</source>
+            <translation>Idagdag ang mga key na ito?</translation>
+        </message>
+        <message>
+            <source>Add this key?</source>
+            <translation>Idagdag ang key na ito?</translation>
+        </message>
+        <message>
+            <source>This file has a private key. Add it only if it's your own.</source>
+            <translation>May private key ang file na ito. Idagdag lang ito kung sa iyo ito.</translation>
+        </message>
+        <message>
+            <source>A key can claim any name. Before trusting it, compare the fingerprint with its owner in person or by phone, then mark the key as checked.</source>
+            <translation>Maaaring mag-angkin ng kahit anong pangalan ang isang key. Bago ito pagkatiwalaan, ihambing ang fingerprint sa may-ari nito nang harapan o sa telepono, saka markahan ang key bilang nasuri na.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Fingerprint: %1</translation>
+        </message>
+        <message>
+            <source>And %1 more</source>
+            <translation>At %1 pa</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Isara</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Idagdag</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyRing</name>
+        <message>
+            <source>Stopped, as no passphrase was given.</source>
+            <translation>Itinigil, dahil walang ibinigay na passphrase.</translation>
+        </message>
+        <message>
+            <source>That isn't the passphrase for this key.</source>
+            <translation>Hindi iyan ang passphrase ng key na ito.</translation>
+        </message>
+        <message>
+            <source>GnuPG, which looks after keys, isn't working on this PC.</source>
+            <translation>Hindi gumagana sa PC na ito ang GnuPG, na nag-aalaga sa mga key.</translation>
+        </message>
+        <message>
+            <source>There's no OpenPGP key in that file.</source>
+            <translation>Walang OpenPGP key sa file na iyan.</translation>
+        </message>
+        <message>
+            <source>That key is damaged, so it wasn't added.</source>
+            <translation>Sira ang key na iyan, kaya hindi ito naidagdag.</translation>
+        </message>
+        <message>
+            <source>That is somebody's private key. Mail won't add one that came in a message.</source>
+            <translation>Private key iyan ng isang tao. Hindi magdaragdag ang Mail ng private key na dumating sa isang mensahe.</translation>
+        </message>
+        <message>
+            <source>That didn't work. Nothing was changed.</source>
+            <translation>Hindi ito gumana. Walang binago.</translation>
+        </message>
+        <message>
+            <source>Saved. Anyone can have this file: it only lets them write to you and check your signature.</source>
+            <translation>Na-save na. Puwedeng magkaroon nito ang kahit sino: pinapayagan lang silang sumulat sa iyo at suriin ang lagda mo.</translation>
         </message>
     </context>
     <context>
@@ -3738,6 +3939,26 @@ Maglipat ng account pataas o pababa: Alt+Up, Alt+Down</translation>
             <source>Mute conversation</source>
             <translation>I-mute ang pag-uusap</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Bumubukas pa ang mensaheng ito.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Hindi ma-edit ang draft na ito hangga't hindi ito bumubukas.</translation>
+        </message>
+        <message>
+            <source>Open Encryption under your account to make or add a key.</source>
+            <translation>Buksan ang Pag-encrypt sa ilalim ng account mo para gumawa o magdagdag ng key.</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Idagdag ang key ng nagpadala</translation>
+        </message>
+        <message>
+            <source>Added. Mark it as checked in Settings once you've compared the fingerprint.</source>
+            <translation>Naidagdag na. Markahan itong nasuri sa Mga Setting kapag naihambing mo na ang fingerprint.</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4178,6 +4399,14 @@ ay nabasa noong %4.</translation>
             <source>Find in this message</source>
             <translation>Maghanap sa mensaheng ito</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Bumubukas pa ang mensaheng ito.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Hindi ma-edit ang draft na ito hangga't hindi ito bumubukas.</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4298,6 +4527,10 @@ ay nabasa noong %4.</translation>
                 <numerusform>%n bagong mensahe</numerusform>
                 <numerusform>%n bagong mensahe</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Your reply wasn't sent</source>
+            <translation>Hindi naipadala ang sagot mo</translation>
         </message>
     </context>
     <context>
@@ -4848,6 +5081,161 @@ ay nabasa noong %4.</translation>
         <message>
             <source>More sizes</source>
             <translation>Higit pang laki</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProtectionNote</name>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Naka-encrypt</translation>
+        </message>
+        <message>
+            <source>Encrypted, but not signed, so it could be from anyone.</source>
+            <translation>Naka-encrypt, pero hindi nilagdaan, kaya maaaring galing ito kahit kanino.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted, and is still opening.</source>
+            <translation>Naka-encrypt ang mensaheng ito, at bumubukas pa.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: you don't have a key for this message.</source>
+            <translation>Hindi ma-decrypt: wala kang key para sa mensaheng ito.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted. It opens once you give the passphrase for your key.</source>
+            <translation>Naka-encrypt ang mensaheng ito. Bubukas ito kapag ibinigay mo ang passphrase ng key mo.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: that isn't the passphrase for your key.</source>
+            <translation>Hindi ma-decrypt: hindi iyan ang passphrase ng key mo.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted safely: the message was changed or damaged on its way, so none of it is shown.</source>
+            <translation>Hindi ligtas na ma-decrypt: binago o nasira ang mensahe habang papunta rito, kaya walang anumang ipinapakita rito.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted with S/MIME, which Mail can't open. It opens in the app that has your certificate.</source>
+            <translation>Naka-encrypt ang mensaheng ito gamit ang S/MIME, na hindi mabuksan ng Mail. Bumubukas ito sa app na may certificate mo.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: GnuPG, which opens encrypted mail, isn't working on this PC.</source>
+            <translation>Hindi ma-decrypt: hindi gumagana sa PC na ito ang GnuPG, na nagbubukas ng naka-encrypt na mail.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: the encrypted part is damaged.</source>
+            <translation>Hindi ma-decrypt: sira ang naka-encrypt na bahagi.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 (verified)</source>
+            <translation>Nilagdaan ni %1 (na-verify)</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but this key isn't trusted yet. Compare its fingerprint with the sender's first.</source>
+            <translation>Nilagdaan ni %1, pero hindi pa pinagkakatiwalaan ang key na ito. Ihambing muna ang fingerprint nito sa nagpadala.</translation>
+        </message>
+        <message>
+            <source>Signed by %1, not by %2, who the message says it's from.</source>
+            <translation>Nilagdaan ni %1, hindi ni %2, na sinasabi ng mensahe na pinanggalingan nito.</translation>
+        </message>
+        <message>
+            <source>someone else</source>
+            <translation>ibang tao</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but it wasn't sent as shown here.</source>
+            <translation>Nilagdaan ni %1, pero hindi ito ipinadala nang tulad ng ipinapakita rito.</translation>
+        </message>
+        <message>
+            <source>Signed, but you don't have the sender's key, so Mail can't tell who signed it.</source>
+            <translation>Nilagdaan, pero wala sa iyo ang key ng nagpadala, kaya hindi matukoy ng Mail kung sino ang lumagda.</translation>
+        </message>
+        <message>
+            <source>The signature is broken: the message was changed after it was signed, or damaged on its way.</source>
+            <translation>Sira ang lagda: binago ang mensahe matapos itong lagdaan, o nasira habang papunta rito.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key or signature that has expired.</source>
+            <translation>Nilagdaan ni %1 gamit ang key o lagdang nag-expire na.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key its owner has withdrawn. Don't rely on it.</source>
+            <translation>Nilagdaan ni %1 gamit ang key na binawi na ng may-ari nito. Huwag itong asahan.</translation>
+        </message>
+        <message>
+            <source>The signature can't be read, so Mail can't tell who signed it.</source>
+            <translation>Hindi mabasa ang lagda, kaya hindi matukoy ng Mail kung sino ang lumagda.</translation>
+        </message>
+        <message>
+            <source>These parts of the message weren't signed or encrypted. Anyone could have added them.</source>
+            <translation>Hindi nilagdaan o na-encrypt ang mga bahaging ito ng mensahe. Kahit sino ay maaaring nagdagdag ng mga ito.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't encrypted, so they aren't shown.</source>
+            <translation>May mga bahagi ng mensaheng ito na hindi naka-encrypt, kaya hindi ipinapakita ang mga iyon.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't signed, so they aren't shown.</source>
+            <translation>May mga bahagi ng mensaheng ito na hindi nilagdaan, kaya hindi ipinapakita ang mga iyon.</translation>
+        </message>
+        <message>
+            <source>The signed message is from %1.</source>
+            <translation>Ang nilagdaang mensahe ay galing kay %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent to %1.</source>
+            <translation>Ipinadala ang nilagdaang mensahe kay %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent on %1.</source>
+            <translation>Ipinadala ang nilagdaang mensahe noong %1.</translation>
+        </message>
+        <message>
+            <source>Open it</source>
+            <translation>Buksan ito</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Idagdag ang key ng nagpadala</translation>
+        </message>
+        <message>
+            <source>Key</source>
+            <translation>Key</translation>
+        </message>
+        <message>
+            <source>Show the sender's key</source>
+            <translation>Ipakita ang key ng nagpadala</translation>
+        </message>
+        <message>
+            <source>Hide them</source>
+            <translation>Itago ang mga ito</translation>
+        </message>
+        <message>
+            <source>Show them</source>
+            <translation>Ipakita ang mga ito</translation>
+        </message>
+        <message>
+            <source>This is the key you trust for %1.</source>
+            <translation>Ito ang key na pinagkakatiwalaan mo para sa %1.</translation>
+        </message>
+        <message>
+            <source>Compare this fingerprint with %1 in person or by phone, not by email. If every group is the same, the key is theirs.</source>
+            <translation>Ihambing ang fingerprint na ito kay %1 nang harapan o sa telepono, hindi sa email. Kung magkakapareho ang bawat grupo, sa kanya ang key.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Fingerprint: %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Isara</translation>
+        </message>
+        <message>
+            <source>It's the same</source>
+            <translation>Magkapareho ito</translation>
         </message>
     </context>
     <context>
@@ -5922,6 +6310,109 @@ ay nabasa noong %4.</translation>
         </message>
     </context>
     <context>
+        <name>SettingsEncryption</name>
+        <message>
+            <source>Encryption</source>
+            <translation>Pag-encrypt</translation>
+        </message>
+        <message>
+            <source>Sign mail so people know it's from you, and encrypt it so only they can read it</source>
+            <translation>Lagdaan ang mail para malaman ng mga tao na galing ito sa iyo, at i-encrypt ito para sila lang ang makabasa</translation>
+        </message>
+        <message>
+            <source>Added.</source>
+            <translation>Naidagdag na.</translation>
+        </message>
+        <message>
+            <source>Add a key</source>
+            <translation>Magdagdag ng key</translation>
+        </message>
+        <message>
+            <source>OpenPGP keys (*.asc *.gpg *.pgp *.key)</source>
+            <translation>Mga OpenPGP key (*.asc *.gpg *.pgp *.key)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Lahat ng file (*)</translation>
+        </message>
+        <message>
+            <source>Save your public key</source>
+            <translation>I-save ang public key mo</translation>
+        </message>
+        <message>
+            <source>Withdrawn</source>
+            <translation>Binawi</translation>
+        </message>
+        <message>
+            <source>Expired</source>
+            <translation>Nag-expire</translation>
+        </message>
+        <message>
+            <source>Can't be used</source>
+            <translation>Hindi magagamit</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Fingerprint: %1</translation>
+        </message>
+        <message>
+            <source>Your keys</source>
+            <translation>Mga key mo</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1 yet. Make one, or add the one you use elsewhere.</source>
+            <translation>Wala ka pang key para sa %1. Gumawa ng isa, o idagdag ang ginagamit mo sa iba.</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Ginagamit</translation>
+        </message>
+        <message>
+            <source>Save public key</source>
+            <translation>I-save ang public key</translation>
+        </message>
+        <message>
+            <source>Make a new key</source>
+            <translation>Gumawa ng bagong key</translation>
+        </message>
+        <message>
+            <source>Add a key from a file</source>
+            <translation>Magdagdag ng key mula sa file</translation>
+        </message>
+        <message>
+            <source>Sign new messages</source>
+            <translation>Lagdaan ang mga bagong mensahe</translation>
+        </message>
+        <message>
+            <source>Encrypt new messages</source>
+            <translation>I-encrypt ang mga bagong mensahe</translation>
+        </message>
+        <message>
+            <source>Other people's keys</source>
+            <translation>Mga key ng ibang tao</translation>
+        </message>
+        <message>
+            <source>Tick Checked once you've compared the fingerprint with its owner in person or by phone.</source>
+            <translation>Lagyan ng tsek ang Nasuri kapag naihambing mo na ang fingerprint sa may-ari nito nang harapan o sa telepono.</translation>
+        </message>
+        <message>
+            <source>Find a key</source>
+            <translation>Maghanap ng key</translation>
+        </message>
+        <message>
+            <source>Checked</source>
+            <translation>Nasuri</translation>
+        </message>
+        <message>
+            <source>Checked for %1</source>
+            <translation>Nasuri para sa %1</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsJunk</name>
         <message>
             <source>Add</source>
@@ -6389,6 +6880,10 @@ ay nabasa noong %4.</translation>
         <message>
             <source>mute unmute muted conversation ignore</source>
             <translation>mute unmute naka-mute pag-uusap balewalain</translation>
+        </message>
+        <message>
+            <source>encryption encrypt sign signed key pgp gpg openpgp fingerprint</source>
+            <translation>pag-encrypt encrypt lagda nilagdaan key pgp gpg openpgp fingerprint</translation>
         </message>
     </context>
     <context>

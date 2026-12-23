@@ -1547,6 +1547,81 @@
             <source>Original size</source>
             <translation>Izvorna veličina</translation>
         </message>
+        <message>
+            <source>Sign</source>
+            <translation>Potpiši</translation>
+        </message>
+        <message>
+            <source>Encrypt</source>
+            <translation>Šifriraj</translation>
+        </message>
+        <message>
+            <source>Attach my public key</source>
+            <translation>Priloži moj javni ključ</translation>
+        </message>
+        <message>
+            <source>Send without checking the key?</source>
+            <translation>Poslati bez provjere ključa?</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.</source>
+            <translation>Niste provjerili ključ za %1. Ako zaista ne pripada toj osobi, netko drugi mogao bi pročitati ovu poruku.</translation>
+        </message>
+        <message>
+            <source>Send this unencrypted?</source>
+            <translation>Poslati ovo nešifrirano?</translation>
+        </message>
+        <message>
+            <source>You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.</source>
+            <translation>Odgovarate na šifriranu poruku. Svatko tko na putu rukuje ovom e-poštom mogao bi je pročitati, zajedno sa svim riječima citiranima iz izvornika.</translation>
+        </message>
+        <message>
+            <source>Send unencrypted</source>
+            <translation>Pošalji nešifrirano</translation>
+        </message>
+        <message>
+            <source>Encrypt and send</source>
+            <translation>Šifriraj i pošalji</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComposeProtection</name>
+        <message>
+            <source>You need a key of your own for this address first.</source>
+            <translation>Najprije vam treba vlastiti ključ za ovu adresu.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1, so this can't be encrypted for them.</source>
+            <translation>Nemate ključ za %1, pa se ovo ne može šifrirati za tu osobu.</translation>
+        </message>
+        <message>
+            <source>This answers an encrypted message, but won't be encrypted itself.</source>
+            <translation>Ovo je odgovor na šifriranu poruku, ali sam neće biti šifriran.</translation>
+        </message>
+        <message>
+            <source>This will be signed and encrypted.</source>
+            <translation>Ovo će biti potpisano i šifrirano.</translation>
+        </message>
+        <message>
+            <source>This will be encrypted, but not signed.</source>
+            <translation>Ovo će biti šifrirano, ali ne i potpisano.</translation>
+        </message>
+        <message>
+            <source>This will be signed, not encrypted.</source>
+            <translation>Ovo će biti potpisano, a ne šifrirano.</translation>
+        </message>
+        <message>
+            <source>The subject is encrypted too, but who it's to and when it's sent aren't.</source>
+            <translation>Šifriran je i predmet, ali ne i to kome se šalje ni kada.</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1.</source>
+            <translation>Niste provjerili ključ za %1.</translation>
+        </message>
+        <message>
+            <source>Encryption settings</source>
+            <translation>Postavke šifriranja</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -1592,6 +1667,50 @@
         <message>
             <source>Template</source>
             <translation>Predložak</translation>
+        </message>
+        <message>
+            <source>Not sent. You haven't checked the key for %1, so send it from Mail's own window.</source>
+            <translation>Nije poslano. Niste provjerili ključ za %1, pa pošaljite iz vlastitog prozora Pošte.</translation>
+        </message>
+        <message>
+            <source>Not sent. You don't have a key for %1, so it can't be encrypted for them.</source>
+            <translation>Nije poslano. Nemate ključ za %1, pa se ne može šifrirati za tu osobu.</translation>
+        </message>
+        <message>
+            <source>Not sent. You need a key of your own first: Settings, Accounts, Encryption.</source>
+            <translation>Nije poslano. Najprije vam treba vlastiti ključ: Postavke, Računi, Šifriranje.</translation>
+        </message>
+        <message>
+            <source>Not sent, as the passphrase for your key wasn't given.</source>
+            <translation>Nije poslano jer zaporna fraza vašeg ključa nije unesena.</translation>
+        </message>
+        <message>
+            <source>Not sent. That isn't the passphrase for your key.</source>
+            <translation>Nije poslano. To nije zaporna fraza vašeg ključa.</translation>
+        </message>
+        <message>
+            <source>Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.</source>
+            <translation>Nije poslano. Za potpisivanje je potrebna zaporna fraza vašeg ključa, pa pošaljite iz vlastitog prozora Pošte.</translation>
+        </message>
+        <message>
+            <source>Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.</source>
+            <translation>Nije poslano. GnuPG, koji potpisuje i šifrira poštu, ne radi na ovom računalu.</translation>
+        </message>
+        <message>
+            <source>Not sent. The message couldn't be signed or encrypted.</source>
+            <translation>Nije poslano. Poruku nije bilo moguće potpisati ili šifrirati.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for this address yet. Make one in Settings, Accounts, Encryption.</source>
+            <translation>Još nemate ključ za ovu adresu. Izradite ga u Postavke, Računi, Šifriranje.</translation>
+        </message>
+        <message>
+            <source>Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.</source>
+            <translation>Promjene ove skice ne spremaju se: treba je šifrirati, a nemate vlastiti ključ za ovu adresu. Kopija koja je već u Skicama nije šifrirana.</translation>
+        </message>
+        <message>
+            <source>This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address.</source>
+            <translation>Ova se skica ne sprema: treba je šifrirati, a nemate vlastiti ključ za ovu adresu.</translation>
         </message>
     </context>
     <context>
@@ -2554,6 +2673,88 @@
         <message>
             <source>Send</source>
             <translation>Pošalji</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyOffer</name>
+        <message>
+            <source>The key wasn't added</source>
+            <translation>Ključ nije dodan</translation>
+        </message>
+        <message>
+            <source>Add your key?</source>
+            <translation>Dodati vaš ključ?</translation>
+        </message>
+        <message>
+            <source>Add these keys?</source>
+            <translation>Dodati ove ključeve?</translation>
+        </message>
+        <message>
+            <source>Add this key?</source>
+            <translation>Dodati ovaj ključ?</translation>
+        </message>
+        <message>
+            <source>This file has a private key. Add it only if it's your own.</source>
+            <translation>U ovoj je datoteci privatni ključ. Dodajte ga samo ako je vaš.</translation>
+        </message>
+        <message>
+            <source>A key can claim any name. Before trusting it, compare the fingerprint with its owner in person or by phone, then mark the key as checked.</source>
+            <translation>Ključ može tvrditi da pripada bilo kome. Prije nego što mu povjerujete, usporedite otisak s njegovim vlasnikom osobno ili telefonom, a zatim označite ključ kao provjeren.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Otisak: %1</translation>
+        </message>
+        <message>
+            <source>And %1 more</source>
+            <translation>I još %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zatvori</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Odustani</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Dodaj</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyRing</name>
+        <message>
+            <source>Stopped, as no passphrase was given.</source>
+            <translation>Zaustavljeno jer zaporna fraza nije unesena.</translation>
+        </message>
+        <message>
+            <source>That isn't the passphrase for this key.</source>
+            <translation>To nije zaporna fraza ovog ključa.</translation>
+        </message>
+        <message>
+            <source>GnuPG, which looks after keys, isn't working on this PC.</source>
+            <translation>GnuPG, koji se brine o ključevima, ne radi na ovom računalu.</translation>
+        </message>
+        <message>
+            <source>There's no OpenPGP key in that file.</source>
+            <translation>U toj datoteci nema OpenPGP ključa.</translation>
+        </message>
+        <message>
+            <source>That key is damaged, so it wasn't added.</source>
+            <translation>Taj je ključ oštećen, pa nije dodan.</translation>
+        </message>
+        <message>
+            <source>That is somebody's private key. Mail won't add one that came in a message.</source>
+            <translation>To je nečiji privatni ključ. Pošta neće dodati privatni ključ koji je stigao u poruci.</translation>
+        </message>
+        <message>
+            <source>That didn't work. Nothing was changed.</source>
+            <translation>To nije uspjelo. Ništa nije promijenjeno.</translation>
+        </message>
+        <message>
+            <source>Saved. Anyone can have this file: it only lets them write to you and check your signature.</source>
+            <translation>Spremljeno. Ovu datoteku može imati bilo tko: omogućuje samo da vam pišu i provjere vaš potpis.</translation>
         </message>
     </context>
     <context>
@@ -3742,6 +3943,26 @@ Premjesti račun gore ili dolje: Alt+Up, Alt+Down</translation>
             <source>Mute conversation</source>
             <translation>Utišaj razgovor</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Ova se poruka još otvara.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Ova se skica ne može uređivati dok se ne otvori.</translation>
+        </message>
+        <message>
+            <source>Open Encryption under your account to make or add a key.</source>
+            <translation>Otvorite Šifriranje pod svojim računom da biste izradili ili dodali ključ.</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Dodaj pošiljateljev ključ</translation>
+        </message>
+        <message>
+            <source>Added. Mark it as checked in Settings once you've compared the fingerprint.</source>
+            <translation>Dodan. Kad usporedite otisak, označite ga u Postavkama kao provjeren.</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4183,6 +4404,14 @@ je pročitana %4.</translation>
             <source>Find in this message</source>
             <translation>Traži u ovoj poruci</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Ova se poruka još otvara.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Ova se skica ne može uređivati dok se ne otvori.</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4304,6 +4533,10 @@ je pročitana %4.</translation>
                 <numerusform>Nove poruke: %n</numerusform>
                 <numerusform>Nove poruke: %n</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Your reply wasn't sent</source>
+            <translation>Vaš odgovor nije poslan</translation>
         </message>
     </context>
     <context>
@@ -4856,6 +5089,161 @@ je pročitana %4.</translation>
         <message>
             <source>More sizes</source>
             <translation>Više veličina</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProtectionNote</name>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Šifrirano</translation>
+        </message>
+        <message>
+            <source>Encrypted, but not signed, so it could be from anyone.</source>
+            <translation>Šifrirano, ali nije potpisano, pa može biti od bilo koga.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted, and is still opening.</source>
+            <translation>Ova je poruka šifrirana i još se otvara.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: you don't have a key for this message.</source>
+            <translation>Ne može se dešifrirati: nemate ključ za ovu poruku.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted. It opens once you give the passphrase for your key.</source>
+            <translation>Ova je poruka šifrirana. Otvorit će se kad unesete zapornu frazu svog ključa.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: that isn't the passphrase for your key.</source>
+            <translation>Ne može se dešifrirati: to nije zaporna fraza vašeg ključa.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted safely: the message was changed or damaged on its way, so none of it is shown.</source>
+            <translation>Ne može se sigurno dešifrirati: poruka je na putu izmijenjena ili oštećena, pa se ništa od nje ne prikazuje.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted with S/MIME, which Mail can't open. It opens in the app that has your certificate.</source>
+            <translation>Ova je poruka šifrirana standardom S/MIME, koji Pošta ne može otvoriti. Otvara se u aplikaciji koja ima vaš certifikat.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: GnuPG, which opens encrypted mail, isn't working on this PC.</source>
+            <translation>Ne može se dešifrirati: GnuPG, koji otvara šifriranu poštu, ne radi na ovom računalu.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: the encrypted part is damaged.</source>
+            <translation>Ne može se dešifrirati: šifrirani je dio oštećen.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 (verified)</source>
+            <translation>Potpisnik: %1 (potvrđeno)</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but this key isn't trusted yet. Compare its fingerprint with the sender's first.</source>
+            <translation>Potpisnik: %1, ali ovaj ključ još nije pouzdan. Najprije usporedite njegov otisak s pošiljateljem.</translation>
+        </message>
+        <message>
+            <source>Signed by %1, not by %2, who the message says it's from.</source>
+            <translation>Potpisnik je %1, a ne %2, od koga poruka tvrdi da dolazi.</translation>
+        </message>
+        <message>
+            <source>someone else</source>
+            <translation>netko drugi</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but it wasn't sent as shown here.</source>
+            <translation>Potpisnik: %1, ali poruka nije poslana onako kako je ovdje prikazana.</translation>
+        </message>
+        <message>
+            <source>Signed, but you don't have the sender's key, so Mail can't tell who signed it.</source>
+            <translation>Potpisano, ali nemate pošiljateljev ključ, pa Pošta ne može utvrditi tko je potpisao.</translation>
+        </message>
+        <message>
+            <source>The signature is broken: the message was changed after it was signed, or damaged on its way.</source>
+            <translation>Potpis je neispravan: poruka je izmijenjena nakon potpisivanja ili oštećena na putu.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key or signature that has expired.</source>
+            <translation>Potpisnik: %1, ključem ili potpisom koji je istekao.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key its owner has withdrawn. Don't rely on it.</source>
+            <translation>Potpisnik: %1, ključem koji je vlasnik opozvao. Nemojte se oslanjati na to.</translation>
+        </message>
+        <message>
+            <source>The signature can't be read, so Mail can't tell who signed it.</source>
+            <translation>Potpis se ne može pročitati, pa Pošta ne može utvrditi tko je potpisao.</translation>
+        </message>
+        <message>
+            <source>These parts of the message weren't signed or encrypted. Anyone could have added them.</source>
+            <translation>Ovi dijelovi poruke nisu bili ni potpisani ni šifrirani. Mogao ih je dodati bilo tko.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't encrypted, so they aren't shown.</source>
+            <translation>Dijelovi ove poruke nisu bili šifrirani, pa se ne prikazuju.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't signed, so they aren't shown.</source>
+            <translation>Dijelovi ove poruke nisu bili potpisani, pa se ne prikazuju.</translation>
+        </message>
+        <message>
+            <source>The signed message is from %1.</source>
+            <translation>Potpisana poruka je od: %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent to %1.</source>
+            <translation>Potpisana poruka poslana je primatelju: %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent on %1.</source>
+            <translation>Potpisana poruka poslana je: %1.</translation>
+        </message>
+        <message>
+            <source>Open it</source>
+            <translation>Otvori</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Dodaj pošiljateljev ključ</translation>
+        </message>
+        <message>
+            <source>Key</source>
+            <translation>Ključ</translation>
+        </message>
+        <message>
+            <source>Show the sender's key</source>
+            <translation>Prikaži pošiljateljev ključ</translation>
+        </message>
+        <message>
+            <source>Hide them</source>
+            <translation>Sakrij ih</translation>
+        </message>
+        <message>
+            <source>Show them</source>
+            <translation>Prikaži ih</translation>
+        </message>
+        <message>
+            <source>This is the key you trust for %1.</source>
+            <translation>Ovo je ključ kojem vjerujete za %1.</translation>
+        </message>
+        <message>
+            <source>Compare this fingerprint with %1 in person or by phone, not by email. If every group is the same, the key is theirs.</source>
+            <translation>Usporedite ovaj otisak s osobom %1 uživo ili telefonom, ne e-poštom. Ako je svaka grupa ista, ključ je njezin.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Otisak: %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zatvori</translation>
+        </message>
+        <message>
+            <source>It's the same</source>
+            <translation>Isti je</translation>
         </message>
     </context>
     <context>
@@ -5930,6 +6318,109 @@ je pročitana %4.</translation>
         </message>
     </context>
     <context>
+        <name>SettingsEncryption</name>
+        <message>
+            <source>Encryption</source>
+            <translation>Šifriranje</translation>
+        </message>
+        <message>
+            <source>Sign mail so people know it's from you, and encrypt it so only they can read it</source>
+            <translation>Potpišite poštu da se zna da je od vas i šifrirajte je da je mogu čitati samo primatelji</translation>
+        </message>
+        <message>
+            <source>Added.</source>
+            <translation>Dodan.</translation>
+        </message>
+        <message>
+            <source>Add a key</source>
+            <translation>Dodaj ključ</translation>
+        </message>
+        <message>
+            <source>OpenPGP keys (*.asc *.gpg *.pgp *.key)</source>
+            <translation>OpenPGP ključevi (*.asc *.gpg *.pgp *.key)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Sve datoteke (*)</translation>
+        </message>
+        <message>
+            <source>Save your public key</source>
+            <translation>Spremite svoj javni ključ</translation>
+        </message>
+        <message>
+            <source>Withdrawn</source>
+            <translation>Opozvan</translation>
+        </message>
+        <message>
+            <source>Expired</source>
+            <translation>Istekao</translation>
+        </message>
+        <message>
+            <source>Can't be used</source>
+            <translation>Ne može se koristiti</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Otisak: %1</translation>
+        </message>
+        <message>
+            <source>Your keys</source>
+            <translation>Vaši ključevi</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1 yet. Make one, or add the one you use elsewhere.</source>
+            <translation>Još nemate ključ za %1. Izradite ga ili dodajte onaj koji koristite drugdje.</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>U upotrebi</translation>
+        </message>
+        <message>
+            <source>Save public key</source>
+            <translation>Spremi javni ključ</translation>
+        </message>
+        <message>
+            <source>Make a new key</source>
+            <translation>Izradi novi ključ</translation>
+        </message>
+        <message>
+            <source>Add a key from a file</source>
+            <translation>Dodaj ključ iz datoteke</translation>
+        </message>
+        <message>
+            <source>Sign new messages</source>
+            <translation>Potpisuj nove poruke</translation>
+        </message>
+        <message>
+            <source>Encrypt new messages</source>
+            <translation>Šifriraj nove poruke</translation>
+        </message>
+        <message>
+            <source>Other people's keys</source>
+            <translation>Ključevi drugih osoba</translation>
+        </message>
+        <message>
+            <source>Tick Checked once you've compared the fingerprint with its owner in person or by phone.</source>
+            <translation>Označite Provjeren kad usporedite otisak s vlasnikom ključa osobno ili telefonom.</translation>
+        </message>
+        <message>
+            <source>Find a key</source>
+            <translation>Pronađi ključ</translation>
+        </message>
+        <message>
+            <source>Checked</source>
+            <translation>Provjeren</translation>
+        </message>
+        <message>
+            <source>Checked for %1</source>
+            <translation>Provjeren za %1</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsJunk</name>
         <message>
             <source>Add</source>
@@ -6397,6 +6888,10 @@ je pročitana %4.</translation>
         <message>
             <source>mute unmute muted conversation ignore</source>
             <translation>utišaj uključi zvuk utišano razgovor zanemari</translation>
+        </message>
+        <message>
+            <source>encryption encrypt sign signed key pgp gpg openpgp fingerprint</source>
+            <translation>šifriranje šifriraj potpiši potpisano ključ pgp gpg openpgp otisak</translation>
         </message>
     </context>
     <context>

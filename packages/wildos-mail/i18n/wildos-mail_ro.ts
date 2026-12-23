@@ -1547,6 +1547,81 @@
             <source>Original size</source>
             <translation>Dimensiune originală</translation>
         </message>
+        <message>
+            <source>Sign</source>
+            <translation>Semnare</translation>
+        </message>
+        <message>
+            <source>Encrypt</source>
+            <translation>Criptare</translation>
+        </message>
+        <message>
+            <source>Attach my public key</source>
+            <translation>Atașare cheie publică proprie</translation>
+        </message>
+        <message>
+            <source>Send without checking the key?</source>
+            <translation>Trimiteți fără a verifica cheia?</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.</source>
+            <translation>Nu ați verificat cheia pentru %1. Dacă nu este cu adevărat a acestei persoane, altcineva ar putea citi acest mesaj.</translation>
+        </message>
+        <message>
+            <source>Send this unencrypted?</source>
+            <translation>Trimiteți necriptat?</translation>
+        </message>
+        <message>
+            <source>You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.</source>
+            <translation>Răspundeți la un mesaj criptat. Oricine are acces la acest e-mail pe drum l-ar putea citi, împreună cu orice cuvinte citate din original.</translation>
+        </message>
+        <message>
+            <source>Send unencrypted</source>
+            <translation>Trimitere necriptată</translation>
+        </message>
+        <message>
+            <source>Encrypt and send</source>
+            <translation>Criptare și trimitere</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComposeProtection</name>
+        <message>
+            <source>You need a key of your own for this address first.</source>
+            <translation>Mai întâi aveți nevoie de o cheie proprie pentru această adresă.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1, so this can't be encrypted for them.</source>
+            <translation>Nu aveți o cheie pentru %1, așa că mesajul nu poate fi criptat pentru acest destinatar.</translation>
+        </message>
+        <message>
+            <source>This answers an encrypted message, but won't be encrypted itself.</source>
+            <translation>Acesta este un răspuns la un mesaj criptat, dar el însuși nu va fi criptat.</translation>
+        </message>
+        <message>
+            <source>This will be signed and encrypted.</source>
+            <translation>Mesajul va fi semnat și criptat.</translation>
+        </message>
+        <message>
+            <source>This will be encrypted, but not signed.</source>
+            <translation>Mesajul va fi criptat, dar nu semnat.</translation>
+        </message>
+        <message>
+            <source>This will be signed, not encrypted.</source>
+            <translation>Mesajul va fi semnat, nu criptat.</translation>
+        </message>
+        <message>
+            <source>The subject is encrypted too, but who it's to and when it's sent aren't.</source>
+            <translation>Și subiectul este criptat, dar destinatarul și momentul trimiterii nu sunt.</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1.</source>
+            <translation>Nu ați verificat cheia pentru %1.</translation>
+        </message>
+        <message>
+            <source>Encryption settings</source>
+            <translation>Setări de criptare</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -1592,6 +1667,50 @@
         <message>
             <source>Template</source>
             <translation>Șablon</translation>
+        </message>
+        <message>
+            <source>Not sent. You haven't checked the key for %1, so send it from Mail's own window.</source>
+            <translation>Netrimis. Nu ați verificat cheia pentru %1, așa că trimiteți mesajul din fereastra proprie a aplicației Poștă.</translation>
+        </message>
+        <message>
+            <source>Not sent. You don't have a key for %1, so it can't be encrypted for them.</source>
+            <translation>Netrimis. Nu aveți o cheie pentru %1, așa că mesajul nu poate fi criptat pentru acest destinatar.</translation>
+        </message>
+        <message>
+            <source>Not sent. You need a key of your own first: Settings, Accounts, Encryption.</source>
+            <translation>Netrimis. Mai întâi aveți nevoie de o cheie proprie: Setări, Conturi, Criptare.</translation>
+        </message>
+        <message>
+            <source>Not sent, as the passphrase for your key wasn't given.</source>
+            <translation>Netrimis, deoarece nu s-a introdus fraza de acces pentru cheia dvs.</translation>
+        </message>
+        <message>
+            <source>Not sent. That isn't the passphrase for your key.</source>
+            <translation>Netrimis. Aceasta nu este fraza de acces pentru cheia dvs.</translation>
+        </message>
+        <message>
+            <source>Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.</source>
+            <translation>Netrimis. Pentru semnare este necesară fraza de acces a cheii dvs., așa că trimiteți mesajul din fereastra proprie a aplicației Poștă.</translation>
+        </message>
+        <message>
+            <source>Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.</source>
+            <translation>Netrimis. GnuPG, care semnează și criptează e-mailurile, nu funcționează pe acest PC.</translation>
+        </message>
+        <message>
+            <source>Not sent. The message couldn't be signed or encrypted.</source>
+            <translation>Netrimis. Mesajul nu a putut fi semnat sau criptat.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for this address yet. Make one in Settings, Accounts, Encryption.</source>
+            <translation>Nu aveți încă o cheie pentru această adresă. Creați una în Setări, Conturi, Criptare.</translation>
+        </message>
+        <message>
+            <source>Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.</source>
+            <translation>Modificările acestei ciorne nu se salvează: urmează să fie criptată și nu aveți o cheie proprie pentru această adresă. Copia care se află deja în Ciorne nu este criptată.</translation>
+        </message>
+        <message>
+            <source>This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address.</source>
+            <translation>Această ciornă nu se salvează: urmează să fie criptată și nu aveți o cheie proprie pentru această adresă.</translation>
         </message>
     </context>
     <context>
@@ -2554,6 +2673,88 @@
         <message>
             <source>Send</source>
             <translation>Trimitere</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyOffer</name>
+        <message>
+            <source>The key wasn't added</source>
+            <translation>Cheia nu a fost adăugată</translation>
+        </message>
+        <message>
+            <source>Add your key?</source>
+            <translation>Adăugați cheia dvs.?</translation>
+        </message>
+        <message>
+            <source>Add these keys?</source>
+            <translation>Adăugați aceste chei?</translation>
+        </message>
+        <message>
+            <source>Add this key?</source>
+            <translation>Adăugați această cheie?</translation>
+        </message>
+        <message>
+            <source>This file has a private key. Add it only if it's your own.</source>
+            <translation>Acest fișier conține o cheie privată. Adăugați-o doar dacă este a dvs.</translation>
+        </message>
+        <message>
+            <source>A key can claim any name. Before trusting it, compare the fingerprint with its owner in person or by phone, then mark the key as checked.</source>
+            <translation>O cheie poate pretinde orice nume. Înainte de a avea încredere în ea, comparați amprenta cu proprietarul, personal sau la telefon, apoi marcați cheia ca verificată.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Amprentă: %1</translation>
+        </message>
+        <message>
+            <source>And %1 more</source>
+            <translation>Și încă %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Închidere</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anulare</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Adăugare</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyRing</name>
+        <message>
+            <source>Stopped, as no passphrase was given.</source>
+            <translation>Oprit, deoarece nu s-a introdus nicio frază de acces.</translation>
+        </message>
+        <message>
+            <source>That isn't the passphrase for this key.</source>
+            <translation>Aceasta nu este fraza de acces pentru această cheie.</translation>
+        </message>
+        <message>
+            <source>GnuPG, which looks after keys, isn't working on this PC.</source>
+            <translation>GnuPG, care gestionează cheile, nu funcționează pe acest PC.</translation>
+        </message>
+        <message>
+            <source>There's no OpenPGP key in that file.</source>
+            <translation>Nu există nicio cheie OpenPGP în acel fișier.</translation>
+        </message>
+        <message>
+            <source>That key is damaged, so it wasn't added.</source>
+            <translation>Cheia este deteriorată, așa că nu a fost adăugată.</translation>
+        </message>
+        <message>
+            <source>That is somebody's private key. Mail won't add one that came in a message.</source>
+            <translation>Aceasta este cheia privată a cuiva. Poștă nu va adăuga o cheie privată primită într-un mesaj.</translation>
+        </message>
+        <message>
+            <source>That didn't work. Nothing was changed.</source>
+            <translation>Nu a funcționat. Nu s-a modificat nimic.</translation>
+        </message>
+        <message>
+            <source>Saved. Anyone can have this file: it only lets them write to you and check your signature.</source>
+            <translation>Salvată. Oricine poate avea acest fișier: el permite doar să vi se scrie și să vi se verifice semnătura.</translation>
         </message>
     </context>
     <context>
@@ -3742,6 +3943,26 @@ Mutarea unui cont în sus sau în jos: Alt+Up, Alt+Down</translation>
             <source>Mute conversation</source>
             <translation>Dezactivare sunet conversație</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Acest mesaj încă se deschide.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Această ciornă nu poate fi editată până nu se deschide.</translation>
+        </message>
+        <message>
+            <source>Open Encryption under your account to make or add a key.</source>
+            <translation>Deschideți Criptare din contul dvs. pentru a crea sau a adăuga o cheie.</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Adăugare cheie a expeditorului</translation>
+        </message>
+        <message>
+            <source>Added. Mark it as checked in Settings once you've compared the fingerprint.</source>
+            <translation>Adăugată. Marcați-o ca verificată în Setări după ce comparați amprenta.</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4183,6 +4404,14 @@ a fost citit la %4.</translation>
             <source>Find in this message</source>
             <translation>Găsire în acest mesaj</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>Acest mesaj încă se deschide.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>Această ciornă nu poate fi editată până nu se deschide.</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4304,6 +4533,10 @@ a fost citit la %4.</translation>
                 <numerusform>%n mesaje noi</numerusform>
                 <numerusform>%n de mesaje noi</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Your reply wasn't sent</source>
+            <translation>Răspunsul dvs. nu a fost trimis</translation>
         </message>
     </context>
     <context>
@@ -4856,6 +5089,161 @@ a fost citit la %4.</translation>
         <message>
             <source>More sizes</source>
             <translation>Mai multe dimensiuni</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProtectionNote</name>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Criptat</translation>
+        </message>
+        <message>
+            <source>Encrypted, but not signed, so it could be from anyone.</source>
+            <translation>Criptat, dar nesemnat, deci ar putea fi de la oricine.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted, and is still opening.</source>
+            <translation>Acest mesaj este criptat și încă se deschide.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: you don't have a key for this message.</source>
+            <translation>Nu poate fi decriptat: nu aveți o cheie pentru acest mesaj.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted. It opens once you give the passphrase for your key.</source>
+            <translation>Acest mesaj este criptat. Se deschide după ce introduceți fraza de acces pentru cheia dvs.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: that isn't the passphrase for your key.</source>
+            <translation>Nu poate fi decriptat: aceasta nu este fraza de acces pentru cheia dvs.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted safely: the message was changed or damaged on its way, so none of it is shown.</source>
+            <translation>Nu poate fi decriptat în siguranță: mesajul a fost modificat sau deteriorat pe drum, așa că nu se afișează nimic din el.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted with S/MIME, which Mail can't open. It opens in the app that has your certificate.</source>
+            <translation>Acest mesaj este criptat cu S/MIME, pe care Poștă nu îl poate deschide. Se deschide în aplicația care are certificatul dvs.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: GnuPG, which opens encrypted mail, isn't working on this PC.</source>
+            <translation>Nu poate fi decriptat: GnuPG, care deschide e-mailurile criptate, nu funcționează pe acest PC.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: the encrypted part is damaged.</source>
+            <translation>Nu poate fi decriptat: partea criptată este deteriorată.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 (verified)</source>
+            <translation>Semnat de %1 (verificat)</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but this key isn't trusted yet. Compare its fingerprint with the sender's first.</source>
+            <translation>Semnat de %1, dar această cheie nu este încă de încredere. Comparați mai întâi amprenta ei cu expeditorul.</translation>
+        </message>
+        <message>
+            <source>Signed by %1, not by %2, who the message says it's from.</source>
+            <translation>Semnat de %1, nu de %2, persoana de la care mesajul spune că provine.</translation>
+        </message>
+        <message>
+            <source>someone else</source>
+            <translation>altcineva</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but it wasn't sent as shown here.</source>
+            <translation>Semnat de %1, dar mesajul nu a fost trimis așa cum apare aici.</translation>
+        </message>
+        <message>
+            <source>Signed, but you don't have the sender's key, so Mail can't tell who signed it.</source>
+            <translation>Semnat, dar nu aveți cheia expeditorului, așa că Poștă nu poate stabili cine l-a semnat.</translation>
+        </message>
+        <message>
+            <source>The signature is broken: the message was changed after it was signed, or damaged on its way.</source>
+            <translation>Semnătura este invalidă: mesajul a fost modificat după semnare sau deteriorat pe drum.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key or signature that has expired.</source>
+            <translation>Semnat de %1 cu o cheie sau o semnătură care a expirat.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key its owner has withdrawn. Don't rely on it.</source>
+            <translation>Semnat de %1 cu o cheie pe care proprietarul a revocat-o. Nu vă bazați pe ea.</translation>
+        </message>
+        <message>
+            <source>The signature can't be read, so Mail can't tell who signed it.</source>
+            <translation>Semnătura nu poate fi citită, așa că Poștă nu poate stabili cine a semnat.</translation>
+        </message>
+        <message>
+            <source>These parts of the message weren't signed or encrypted. Anyone could have added them.</source>
+            <translation>Aceste părți ale mesajului nu au fost semnate sau criptate. Oricine le-ar fi putut adăuga.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't encrypted, so they aren't shown.</source>
+            <translation>Unele părți ale acestui mesaj nu au fost criptate, așa că nu sunt afișate.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't signed, so they aren't shown.</source>
+            <translation>Unele părți ale acestui mesaj nu au fost semnate, așa că nu sunt afișate.</translation>
+        </message>
+        <message>
+            <source>The signed message is from %1.</source>
+            <translation>Mesajul semnat este de la %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent to %1.</source>
+            <translation>Mesajul semnat a fost trimis către %1.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent on %1.</source>
+            <translation>Mesajul semnat a fost trimis la data de %1.</translation>
+        </message>
+        <message>
+            <source>Open it</source>
+            <translation>Deschidere</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>Adăugare cheie a expeditorului</translation>
+        </message>
+        <message>
+            <source>Key</source>
+            <translation>Cheie</translation>
+        </message>
+        <message>
+            <source>Show the sender's key</source>
+            <translation>Afișare cheie a expeditorului</translation>
+        </message>
+        <message>
+            <source>Hide them</source>
+            <translation>Ascundere</translation>
+        </message>
+        <message>
+            <source>Show them</source>
+            <translation>Afișare</translation>
+        </message>
+        <message>
+            <source>This is the key you trust for %1.</source>
+            <translation>Aceasta este cheia în care aveți încredere pentru %1.</translation>
+        </message>
+        <message>
+            <source>Compare this fingerprint with %1 in person or by phone, not by email. If every group is the same, the key is theirs.</source>
+            <translation>Comparați această amprentă cu %1 personal sau la telefon, nu prin e-mail. Dacă toate grupurile sunt identice, cheia îi aparține.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Amprentă: %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Închidere</translation>
+        </message>
+        <message>
+            <source>It's the same</source>
+            <translation>Este aceeași</translation>
         </message>
     </context>
     <context>
@@ -5930,6 +6318,109 @@ a fost citit la %4.</translation>
         </message>
     </context>
     <context>
+        <name>SettingsEncryption</name>
+        <message>
+            <source>Encryption</source>
+            <translation>Criptare</translation>
+        </message>
+        <message>
+            <source>Sign mail so people know it's from you, and encrypt it so only they can read it</source>
+            <translation>Semnați e-mailurile ca să se știe că sunt de la dvs. și criptați-le ca să le poată citi doar destinatarii</translation>
+        </message>
+        <message>
+            <source>Added.</source>
+            <translation>Adăugată.</translation>
+        </message>
+        <message>
+            <source>Add a key</source>
+            <translation>Adăugare cheie</translation>
+        </message>
+        <message>
+            <source>OpenPGP keys (*.asc *.gpg *.pgp *.key)</source>
+            <translation>Chei OpenPGP (*.asc *.gpg *.pgp *.key)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Toate fișierele (*)</translation>
+        </message>
+        <message>
+            <source>Save your public key</source>
+            <translation>Salvați cheia dvs. publică</translation>
+        </message>
+        <message>
+            <source>Withdrawn</source>
+            <translation>Revocată</translation>
+        </message>
+        <message>
+            <source>Expired</source>
+            <translation>Expirată</translation>
+        </message>
+        <message>
+            <source>Can't be used</source>
+            <translation>Nu poate fi utilizată</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>Amprentă: %1</translation>
+        </message>
+        <message>
+            <source>Your keys</source>
+            <translation>Cheile dvs.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1 yet. Make one, or add the one you use elsewhere.</source>
+            <translation>Nu aveți încă o cheie pentru %1. Creați una sau adăugați-o pe cea pe care o folosiți în altă parte.</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>În uz</translation>
+        </message>
+        <message>
+            <source>Save public key</source>
+            <translation>Salvare cheie publică</translation>
+        </message>
+        <message>
+            <source>Make a new key</source>
+            <translation>Creare cheie nouă</translation>
+        </message>
+        <message>
+            <source>Add a key from a file</source>
+            <translation>Adăugare cheie dintr-un fișier</translation>
+        </message>
+        <message>
+            <source>Sign new messages</source>
+            <translation>Semnare mesaje noi</translation>
+        </message>
+        <message>
+            <source>Encrypt new messages</source>
+            <translation>Criptare mesaje noi</translation>
+        </message>
+        <message>
+            <source>Other people's keys</source>
+            <translation>Cheile altor persoane</translation>
+        </message>
+        <message>
+            <source>Tick Checked once you've compared the fingerprint with its owner in person or by phone.</source>
+            <translation>Bifați Verificată după ce ați comparat amprenta cu proprietarul, personal sau la telefon.</translation>
+        </message>
+        <message>
+            <source>Find a key</source>
+            <translation>Găsire cheie</translation>
+        </message>
+        <message>
+            <source>Checked</source>
+            <translation>Verificată</translation>
+        </message>
+        <message>
+            <source>Checked for %1</source>
+            <translation>Verificată pentru %1</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsJunk</name>
         <message>
             <source>Add</source>
@@ -6397,6 +6888,10 @@ a fost citit la %4.</translation>
         <message>
             <source>mute unmute muted conversation ignore</source>
             <translation>dezactivare sunet reactivare silențios conversație ignorare</translation>
+        </message>
+        <message>
+            <source>encryption encrypt sign signed key pgp gpg openpgp fingerprint</source>
+            <translation>criptare criptează semnare semnat cheie pgp gpg openpgp amprentă</translation>
         </message>
     </context>
     <context>

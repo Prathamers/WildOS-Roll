@@ -90,6 +90,13 @@ UI.AppWindow {
                     window.main.showNotice(qsTr("Scheduled for %1. It waits in the Outbox until then.").arg(when));
                 }
             }
+            onNeedsKey: {
+                if (window.main) {
+                    window.main.makeKey();
+                    window.main.raise();
+                    window.main.requestActivate();
+                }
+            }
             onNeedsSignature: {
                 if (window.main) {
                     window.main.makeSignature();

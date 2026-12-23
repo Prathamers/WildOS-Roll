@@ -1,12 +1,12 @@
 #!/bin/bash
 # Runs the tests in a home of their own and checks what they leave on disk.
 export HOME=/tmp/home XDG_RUNTIME_DIR=/tmp/runtime LANG=C.UTF-8
-export QT_QPA_PLATFORM=offscreen QT_QUICK_BACKEND=software QT_FORCE_STDERR_LOGGING=1
+export QML_XHR_ALLOW_FILE_READ=1 QT_QPA_PLATFORM=offscreen QT_QUICK_BACKEND=software QT_FORCE_STDERR_LOGGING=1
 mkdir -p "$HOME" && mkdir -p -m 700 $XDG_RUNTIME_DIR
 here=/src/tests/accounts
 failed=0
 check() { if [ "$2" = "$3" ]; then echo "ok   $1"; else echo "FAIL $1"; echo "  was: $2"; echo "  is:  $3"; failed=1; fi; }
-run() { timeout 280 /build/wildos-mail -input "$here/tst_$1.qml" 2>"/out/$1.log" >"/out/$1.txt" || failed=1; grep -hE "^(FAIL|XPASS|Totals)|Loc:|Actual|Expected" -A1 "/out/$1.txt" "/out/$1.log"; }
+run() { timeout 280 $TRACE /build/wildos-mail -input "$here/tst_$1.qml" 2>"/out/$1.log" >"/out/$1.txt" || failed=1; grep -hE "^(FAIL|XPASS|Totals)|Loc:|Actual|Expected" -A1 "/out/$1.txt" "/out/$1.log"; }
 deliver() {
     printf 'From: Ann <ann@good.test>\r\nTo: me@good.test\r\nSubject: Letter %s\r\nDate: Tue, 22 Dec 2026 11:0%s:00 +0000\r\nMessage-ID: <%s@good.test>\r\n\r\nWords %s\r\n' "$1" "$1" "$1" "$1" |
         doveadm -c "$WORK/dovecot.conf" save -u me@good.test
@@ -34,6 +34,26 @@ place() {
 # The files of mail downloaded so far, by inode: a file fetched again is a new one.
 kept() { find "$HOME/.cache" "$HOME/.local/share" -path '*/cur/*' -type f -printf '%i %p\n' 2>/dev/null | sort; }
 settings() { (cd "$HOME" && find .config .local/share -name '*.json' -exec md5sum {} + | sort -k2); }
+
+# Keys, a passphrase prompt that counts, and an ear for anything fetched from
+# the web, for the two encryption parts.
+crypt_setup() {
+    cp "$here/pinentry.py" /tmp/pinentry; chmod +x /tmp/pinentry
+    export QML_DISK_CACHE=aot # the tests hold the words looked for
+    echo "open sesame" >/tmp/pinentry-answer; : >/tmp/prompts; : >/tmp/fetched
+    python3 "$here/crypt.py" keys || failed=1
+    python3 -c "
+import http.server
+class H(http.server.BaseHTTPRequestHandler):
+    def do_GET(self):
+        open('/tmp/fetched', 'a').write(self.path + '\n'); self.send_response(404); self.end_headers()
+    def log_message(self, *a): pass
+http.server.HTTPServer(('127.0.0.1', 8088), H).serve_forever()" &
+}
+# Files holding a word, in the ways Qt and SQLite write text.
+holding() { grep -rlaE "$1|$(printf %s "$1" | sed 's/./&\\x00/g; s/\\x00$//')" "$HOME" /tmp/wildos* /var/tmp 2>/dev/null; grep -rlaP "$(printf %s "$1" | sed 's/./&\\x00/g; s/\\x00$//')" "$HOME" 2>/dev/null; }
+# Looks all the while, as a file may come and go.
+watch_for() { (while [ ! -e /tmp/watched ]; do holding "$1" >>/tmp/leaks; sleep 0.3; done) & }
 
 for part in "$@"; do
     case $part in
@@ -317,6 +337,181 @@ assert 'cid:' + part['Content-ID'].strip('<>') in img
 print(m.get_body(('plain',)).get_content().split()[0], 'yes' if re.search(r'<a href=\"mailto:bob@else.test\">.*?@Bob Bell', h) else h,
       '%sx%s' % (re.search(r'width=\"(\d+)\"', img)[1], re.search(r'height=\"(\d+)\"', img)[1]),
       '%dx%d' % struct.unpack('>II', part.get_payload(decode=True)[16:24]), m['To'])")"
+        ;;
+    crypt-read)
+        crypt_setup
+        mkdir -p /tmp/letters
+        python3 "$here/crypt.py" mail /tmp/letters || failed=1
+        for f in /tmp/letters/*; do doveadm -c "$WORK/dovecot.conf" save -u me@good.test <"$f"; done
+        : >/tmp/leaks; watch_for Zebrafinch
+        run crypt-read
+        touch /tmp/watched
+        cp /tmp/prompts /out/prompts.txt
+        check "the word looked for would be found" "yes" "$(echo Zebrafinch >"$HOME/probe"; holding Zebrafinch | grep -q probe && echo yes; : >"$HOME/probe")"
+        check "nothing decrypted is on the disk, now or on the way" "" "$(sort -u /tmp/leaks; holding Zebrafinch)"
+        check "nothing decrypted stays in the runtime folder" "" "$(find /tmp/runtime -name 'wildos-mail-*')"
+        check "nothing is fetched from the web by reading" "" "$(cat /tmp/fetched)"
+        ;;
+    crypt-write)
+        crypt_setup
+        mkdir -p /tmp/letters
+        python3 "$here/crypt.py" mail /tmp/letters || failed=1
+        doveadm -c "$WORK/dovecot.conf" save -u me@good.test </tmp/letters/00
+        doveadm -c "$WORK/dovecot.conf" mailbox create -s -u me@good.test Drafts
+        # gpg, but at times without the private keys: none at all, or none by
+        # the time one is fetched to sign with.
+        : >/tmp/gpg-mode
+        real=$(readlink -f "$(command -v gpg)"); mv "$real" /usr/local/bin/gpg-itself
+        cat >"$real" <<'S'
+#!/bin/bash
+case $(cat /tmp/gpg-mode) in
+nosecret) [[ " $* " = *" --with-secret "* ]] && exec /usr/local/bin/gpg-itself "${@/#--with-secret/--batch}" ;;
+signer) [[ " $* " = *" --list-secret-keys "* ]] && exit 0 ;;
+esac
+exec /usr/local/bin/gpg-itself "$@"
+S
+        chmod +x "$real"
+        run crypt-write
+        sent() { find "$WORK/kept" -name "all-465-$1" | sort | head -1; }
+        # Signed and encrypted, to Ann with Bob in Bcc.
+        good=$'bcc: None\nprivate headers: []\ntype: multipart/encrypted\nreaders: 2\ndecrypted: True'
+        check "Ann's copy goes to her alone and opens with gpg" $'subject: ...\n'"$good"$'\nsigned: False\ninner subject: None\nsignature: True\ninner subject: Quokka subject\nwords: Quokka words\nfiles: []' "$(python3 "$here/crypt.py" open "$(sent '*-ann@good.test')")"
+        check "and Bob's opens with his key" "decrypted: True" "$(python3 "$here/crypt.py" open "$(sent '*-bob@good.test')" /tmp/bob | grep decrypted)"
+        check "neither names Bob" "" "$(sed '/BEGIN PGP/,/END PGP/d' "$WORK"/kept/all-465-0[01]-* | grep -i bob)"
+        check "signed only" $'subject: Wombat\nbcc: None\nprivate headers: []\ntype: multipart/signed\nsignature: True\ninner subject: Wombat\nwords: From here on, signed\nfiles: []' "$(python3 "$here/crypt.py" open "$(sent '02-*')")"
+        check "with one person, signed and encrypted together" "signed: True" "$(python3 "$here/crypt.py" open "$(sent '03-*')" | grep ^signed)"
+        check "with the key attached" "files: ['OpenPGP_0x" "$(python3 "$here/crypt.py" open "$(sent '03-*')" | grep -o "^files: \['OpenPGP_0x")"
+        check "an ordinary message is as it was" $'subject: Plain\nbcc: None\nprivate headers: []\ntype: multipart/alternative' "$(python3 "$here/crypt.py" open "$(sent '04-*')" | head -4)"
+        check "with Bcc delivered but never named" "" "$(grep -i bob "$(sent '04-*')")"
+        check "no encrypted words on the server or this PC" "" "$(grep -rlaE 'Quokka|Zebrafinch' "$HOME" "$WORK/mail" "$WORK/kept")"
+        ;;
+    crypt-keys)
+        crypt_setup
+        python3 "$here/crypt.py" keyfiles /tmp/keyfiles || failed=1
+        mkdir -p /tmp/letters; python3 "$here/crypt.py" mail /tmp/letters || failed=1
+        for f in 00 04; do doveadm -c "$WORK/dovecot.conf" save -u me@good.test </tmp/letters/$f; done
+        doveadm -c "$WORK/dovecot.conf" mailbox create -s -u me@good.test Drafts
+        python3 "$here/crypt.py" draft | doveadm -c "$WORK/dovecot.conf" save -u me@good.test -m Drafts
+        run crypt-keys
+        cp /tmp/saved.asc /out/saved.asc
+        shown() { gpg --homedir /tmp/eve --batch --with-colons --show-keys "$1" 2>/dev/null; }
+        check "the saved key is the person's own, public" "pub me@good.test" "$(shown /tmp/saved.asc | awk -F: '$1=="pub"||$1=="sec"{k=$1} $1=="uid"{sub(/.*</,"",$10);sub(/>/,"",$10);print k,$10}')"
+        check "with no private part" "" "$(gpg --batch --list-packets /tmp/saved.asc 2>/dev/null | grep -i secret)"
+        check "another person can encrypt with it" yes "$(mkdir -p -m 700 /tmp/new; gpg --homedir /tmp/new --batch -q --import /tmp/saved.asc; echo hi | gpg --homedir /tmp/new --batch -q --trust-model always -r me@good.test -e >/tmp/hi && echo yes)"
+        check "the bad files left nothing in the keyring" "ann bob bob dan eve mallory me me stranger" "$(gpg --batch --with-colons --list-keys 2>/dev/null | awk -F: '$1=="uid"{sub(/.*</,"",$10);sub(/@.*/,"",$10);print $10}' | sort | paste -sd' ')"
+        ;;
+    crypt-auto)
+        crypt_setup
+        # A prompt is remembered here, as GnuPG does by itself.
+        echo "pinentry-program /tmp/pinentry" >"$HOME/.gnupg/gpg-agent.conf"; gpgconf --kill gpg-agent
+        letter() { printf 'From: %s <%s@good.test>\r\nTo: me@good.test\r\nSubject: From %s\r\nDate: %s\r\nMessage-ID: <auto-%s@good.test>\r\n\r\nWords\r\n' "$1" "${1,,}" "$1" "$(date -R)" "$1" | doveadm -c "$WORK/dovecot.conf" save -u me@good.test; }
+        python3 "$here/crypt.py" sealed bob "From Bob" | sed "s/^Date: .*/Date: $(date -R)\r/" >/tmp/bob.eml
+        : >/out/crypt-auto.txt; : >/out/crypt-auto.log
+        (while ! grep -qs "READY FOR MAIL" /out/crypt-auto.txt /out/crypt-auto.log; do sleep 1; done
+         letter Ann; sleep 6; letter Don; sleep 6; doveadm -c "$WORK/dovecot.conf" save -u me@good.test </tmp/bob.eml) &
+        run crypt-auto
+        sent() { find "$WORK/kept" -name "all-465-$1" | sort | head -1; }
+        for n in 00-ann 01-bob 02-ann; do check "message $n went encrypted" "type: multipart/encrypted decrypted: True" "$(python3 "$here/crypt.py" open "$(sent "$n@good.test")" "/tmp/${n#*-}" | grep -E '^(type|decrypted)' | paste -sd' ')"; done
+        for n in 03-ann 04-ann; do check "message $n went signed" "type: multipart/signed signature: True" "$(python3 "$here/crypt.py" open "$(sent "$n@good.test")" | grep -E '^(type|signature)' | paste -sd' ')"; done
+        check "nothing else was sent" 5 "$(find "$WORK/kept" -name 'all-*' | wc -l)"
+        check "no word of the encrypted ones on the server or this PC" "" "$(grep -rlaE 'Quokka|Zebrafinch' "$HOME" "$WORK/mail" "$WORK/kept")"
+        ;;
+    crypt-files)
+        crypt_setup
+        # Stands in for LibreOffice and its sandbox: notes its folders, and
+        # leaves a copy of the document in each, as the real one can.
+        printf '#!/bin/bash\nwhile [ "$1" != -- ]; do [ "$1" = --setenv ] && export "$2=$3"; shift; done; shift\nexec "$@"\n' >/usr/local/bin/bwrap
+        cat >/usr/local/bin/soffice <<'S'
+#!/bin/bash
+while [ $# -gt 1 ]; do
+    case $1 in
+    -env:UserInstallation=*) profile=${1#*=file://} ;;
+    --outdir) out=$2; shift ;;
+    esac
+    shift
+done
+cp "$1" "$profile/recent"; cp "$1" "$HOME/autosave"
+echo "profile $profile out $out home $HOME file $1" >>/tmp/office
+cp /tmp/one.pdf "$out/made.pdf"
+S
+        chmod +x /usr/local/bin/bwrap /usr/local/bin/soffice; : >/tmp/office
+        python3 -c "
+o = [b'<</Type/Catalog/Pages 2 0 R>>', b'<</Type/Pages/Kids[3 0 R]/Count 1>>', b'<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]>>']
+out, at = b'%PDF-1.4\n', []
+for n, x in enumerate(o, 1): at.append(len(out)); out += b'%d 0 obj' % n + x + b'endobj\n'
+end = len(out)
+out += b'xref\n0 4\n0000000000 65535 f \n' + b''.join(b'%010d 00000 n \n' % a for a in at) + b'trailer<</Size 4/Root 1 0 R>>\nstartxref\n%d\n%%%%EOF' % end
+open('/tmp/one.pdf', 'wb').write(out)"
+        python3 "$here/crypt.py" files | doveadm -c "$WORK/dovecot.conf" save -u me@good.test
+        # By another name, as what is kept has to be known by where it is.
+        ln -s /tmp/runtime /tmp/run; export XDG_RUNTIME_DIR=/tmp/run
+        # One that outlives Mail, which strace would wait for if Mail had
+        # started it.
+        gpgconf --launch gpg-agent
+        : >/tmp/leaks; watch_for Zebrafinch
+        export TRACE="strace -f -qq -e trace=openat,creat,rename,renameat,renameat2,mkdir,mkdirat -s 400 -o /tmp/trace"
+        run crypt-files
+        unset TRACE
+        touch /tmp/watched
+        # Every file made or written, by where it is.
+        grep -vE '= -1|O_RDONLY\)' /tmp/trace | grep -E 'O_CREAT|O_WRONLY|O_RDWR|creat\(|rename|mkdir' | grep -oE '"/[^"]*"' | tr -d '"' | sort -u >/out/written.txt
+        cat /tmp/office
+        check "the trace saw the previews being written" yes "$(grep -q '^/tmp/run[^/]*/wildos-mail-.*Zebra-plan.docx' /out/written.txt && grep -q '^/tmp/run[^/]*/wildos-mail-.*/office-preview/' /out/written.txt && echo yes)"
+        check "no preview is written anywhere else" "" "$(grep -E 'Zebra-|office-preview|/preview-|/open/|recent$|autosave$' /out/written.txt | grep -vE "^/(tmp/run|tmp/runtime|out)/")"
+        check "and no word of them reached the disk" "" "$(sort -u /tmp/leaks; holding Zebrafinch)"
+        check "nothing stays in the runtime folder" "" "$(find /tmp/runtime -name 'wildos-mail-*')"
+        ;;
+    crypt-pinentry)
+        # Needs an image with pinentry-qt, xvfb, xdotool, imagemagick, weston
+        # and qt6-wayland.
+        crypt_setup
+        mkdir -p /tmp/letters; python3 "$here/crypt.py" mail /tmp/letters || failed=1
+        doveadm -c "$WORK/dovecot.conf" save -u me@good.test </tmp/letters/00
+        printf 'default-cache-ttl 0\nmax-cache-ttl 0\n' >"$HOME/.gnupg/gpg-agent.conf"
+        Xvfb :7 -screen 0 1000x700x24 >/dev/null 2>&1 &
+        sleep 2
+        # Notes which prompt comes up and where it draws, then types.
+        answer_window() { # name
+            for _ in $(seq 60); do
+                pid=$(pgrep -x 'pinentry.*' | head -1)
+                [ -n "$pid" ] && break
+                sleep 0.5
+            done
+            sleep 3
+            {
+                echo "program $(basename "$(readlink -f "/proc/$pid/exe")")"
+                echo "screen $(tr '\0' '\n' <"/proc/$pid/environ" | grep -E '^(DISPLAY|WAYLAND_DISPLAY|QT_QPA_PLATFORM)=' | sort | paste -sd' ') $(tr '\0' ' ' <"/proc/$pid/cmdline")"
+                echo "windows $(grep -c . <(DISPLAY=:7 xdotool search --onlyvisible --pid "$pid" 2>/dev/null))"
+            } >"/out/pinentry-$1.txt"
+            DISPLAY=:7 import -window root "/out/pinentry-$1.png"
+            window=$(DISPLAY=:7 xdotool search --onlyvisible --name '.*' 2>/dev/null | tail -1)
+            DISPLAY=:7 xdotool windowfocus "$window" 2>/dev/null; sleep 0.5
+            DISPLAY=:7 xdotool type --delay 60 "open sesame"; sleep 0.5
+            DISPLAY=:7 import -window root "/out/pinentry-$1-typed.png"
+            DISPLAY=:7 xdotool key Return
+        }
+        # An agent left by a session with no screen, such as an ssh login, or
+        # started by systemd before there was one.
+        old_agent() { gpgconf --kill gpg-agent; sleep 1; env -i HOME="$HOME" PATH="$PATH" XDG_RUNTIME_DIR="$XDG_RUNTIME_DIR" gpg-agent --daemon >/dev/null 2>&1; }
+        export QT_QPA_PLATFORM=xcb DISPLAY=:7
+        gpgconf --kill gpg-agent
+        for case in x11 x11-old; do
+            [ $case = x11-old ] && old_agent
+            answer_window $case &
+            run crypt-pinentry
+            cat /out/pinentry-$case.txt
+            check "$case: the graphical prompt opened a window" "program pinentry-qt" "$(head -1 /out/pinentry-$case.txt)"
+        done
+        weston --backend=x11 --renderer=pixman --width=900 --height=600 --socket=wild --idle-time=0 >/out/weston.txt 2>&1 &
+        sleep 3
+        export QT_QPA_PLATFORM=wayland WAYLAND_DISPLAY=wild; unset DISPLAY
+        for case in wayland wayland-old; do
+            [ $case = wayland-old ] && old_agent || gpgconf --kill gpg-agent
+            answer_window $case &
+            run crypt-pinentry
+            cat /out/pinentry-$case.txt
+            check "$case: the graphical prompt opened" "program pinentry-qt" "$(head -1 /out/pinentry-$case.txt)"
+        done
         ;;
     esac
 done

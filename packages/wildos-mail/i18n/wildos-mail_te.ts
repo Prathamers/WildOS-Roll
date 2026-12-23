@@ -1547,6 +1547,81 @@
             <source>Original size</source>
             <translation>అసలు పరిమాణం</translation>
         </message>
+        <message>
+            <source>Sign</source>
+            <translation>సంతకం చేయి</translation>
+        </message>
+        <message>
+            <source>Encrypt</source>
+            <translation>ఎన్‌క్రిప్ట్ చేయి</translation>
+        </message>
+        <message>
+            <source>Attach my public key</source>
+            <translation>నా పబ్లిక్ కీని జోడించు</translation>
+        </message>
+        <message>
+            <source>Send without checking the key?</source>
+            <translation>కీని తనిఖీ చేయకుండా పంపాలా?</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1. If it isn't really theirs, someone else could read this message.</source>
+            <translation>మీరు %1 యొక్క కీని తనిఖీ చేయలేదు. అది నిజంగా వారిది కాకపోతే, వేరొకరు ఈ సందేశాన్ని చదవగలరు.</translation>
+        </message>
+        <message>
+            <source>Send this unencrypted?</source>
+            <translation>దీన్ని ఎన్‌క్రిప్ట్ చేయకుండా పంపాలా?</translation>
+        </message>
+        <message>
+            <source>You're answering an encrypted message. Anyone who handles this email on its way could read it, with any words quoted from the original.</source>
+            <translation>మీరు ఎన్‌క్రిప్ట్ చేసిన సందేశానికి సమాధానం ఇస్తున్నారు. ఈ ఇమెయిల్ దారిలో దాన్ని నిర్వహించే ఎవరైనా, అసలు సందేశం నుండి కోట్ చేసిన పదాలతో సహా, దీన్ని చదవగలరు.</translation>
+        </message>
+        <message>
+            <source>Send unencrypted</source>
+            <translation>ఎన్‌క్రిప్ట్ చేయకుండా పంపు</translation>
+        </message>
+        <message>
+            <source>Encrypt and send</source>
+            <translation>ఎన్‌క్రిప్ట్ చేసి పంపు</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComposeProtection</name>
+        <message>
+            <source>You need a key of your own for this address first.</source>
+            <translation>ముందుగా ఈ చిరునామాకు మీ సొంత కీ అవసరం.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1, so this can't be encrypted for them.</source>
+            <translation>%1 యొక్క కీ మీ వద్ద లేదు, కాబట్టి వారి కోసం దీన్ని ఎన్‌క్రిప్ట్ చేయడం సాధ్యం కాదు.</translation>
+        </message>
+        <message>
+            <source>This answers an encrypted message, but won't be encrypted itself.</source>
+            <translation>ఇది ఎన్‌క్రిప్ట్ చేసిన సందేశానికి సమాధానం, కానీ ఇది మాత్రం ఎన్‌క్రిప్ట్ చేయబడదు.</translation>
+        </message>
+        <message>
+            <source>This will be signed and encrypted.</source>
+            <translation>దీనిపై సంతకం చేసి ఎన్‌క్రిప్ట్ చేయబడుతుంది.</translation>
+        </message>
+        <message>
+            <source>This will be encrypted, but not signed.</source>
+            <translation>ఇది ఎన్‌క్రిప్ట్ చేయబడుతుంది, కానీ సంతకం చేయబడదు.</translation>
+        </message>
+        <message>
+            <source>This will be signed, not encrypted.</source>
+            <translation>దీనిపై సంతకం చేయబడుతుంది, ఎన్‌క్రిప్ట్ చేయబడదు.</translation>
+        </message>
+        <message>
+            <source>The subject is encrypted too, but who it's to and when it's sent aren't.</source>
+            <translation>విషయం కూడా ఎన్‌క్రిప్ట్ చేయబడుతుంది, కానీ అది ఎవరికి, ఎప్పుడు పంపబడుతుందనేది కాదు.</translation>
+        </message>
+        <message>
+            <source>You haven't checked the key for %1.</source>
+            <translation>మీరు %1 యొక్క కీని తనిఖీ చేయలేదు.</translation>
+        </message>
+        <message>
+            <source>Encryption settings</source>
+            <translation>ఎన్‌క్రిప్షన్ సెట్టింగ్‌లు</translation>
+        </message>
     </context>
     <context>
         <name>ComposeWindow</name>
@@ -1592,6 +1667,50 @@
         <message>
             <source>Template</source>
             <translation>టెంప్లేట్</translation>
+        </message>
+        <message>
+            <source>Not sent. You haven't checked the key for %1, so send it from Mail's own window.</source>
+            <translation>పంపబడలేదు. మీరు %1 యొక్క కీని తనిఖీ చేయలేదు, కాబట్టి మెయిల్ సొంత విండో నుండి పంపండి.</translation>
+        </message>
+        <message>
+            <source>Not sent. You don't have a key for %1, so it can't be encrypted for them.</source>
+            <translation>పంపబడలేదు. %1 యొక్క కీ మీ వద్ద లేదు, కాబట్టి వారి కోసం ఎన్‌క్రిప్ట్ చేయడం సాధ్యం కాదు.</translation>
+        </message>
+        <message>
+            <source>Not sent. You need a key of your own first: Settings, Accounts, Encryption.</source>
+            <translation>పంపబడలేదు. ముందుగా మీకు సొంత కీ అవసరం: సెట్టింగ్‌లు, ఖాతాలు, ఎన్‌క్రిప్షన్.</translation>
+        </message>
+        <message>
+            <source>Not sent, as the passphrase for your key wasn't given.</source>
+            <translation>మీ కీ యొక్క పాస్‌ఫ్రేజ్ ఇవ్వనందున పంపబడలేదు.</translation>
+        </message>
+        <message>
+            <source>Not sent. That isn't the passphrase for your key.</source>
+            <translation>పంపబడలేదు. అది మీ కీ యొక్క పాస్‌ఫ్రేజ్ కాదు.</translation>
+        </message>
+        <message>
+            <source>Not sent. Signing it needs the passphrase for your key, so send it from Mail's own window.</source>
+            <translation>పంపబడలేదు. దీనిపై సంతకం చేయడానికి మీ కీ యొక్క పాస్‌ఫ్రేజ్ అవసరం, కాబట్టి మెయిల్ సొంత విండో నుండి పంపండి.</translation>
+        </message>
+        <message>
+            <source>Not sent. GnuPG, which signs and encrypts mail, isn't working on this PC.</source>
+            <translation>పంపబడలేదు. మెయిల్‌పై సంతకం చేసి ఎన్‌క్రిప్ట్ చేసే GnuPG ఈ PCలో పని చేయడం లేదు.</translation>
+        </message>
+        <message>
+            <source>Not sent. The message couldn't be signed or encrypted.</source>
+            <translation>పంపబడలేదు. సందేశంపై సంతకం చేయడం లేదా దాన్ని ఎన్‌క్రిప్ట్ చేయడం సాధ్యం కాలేదు.</translation>
+        </message>
+        <message>
+            <source>You don't have a key for this address yet. Make one in Settings, Accounts, Encryption.</source>
+            <translation>ఈ చిరునామాకు మీ వద్ద ఇంకా కీ లేదు. సెట్టింగ్‌లు, ఖాతాలు, ఎన్‌క్రిప్షన్‌లో ఒకటి తయారు చేయండి.</translation>
+        </message>
+        <message>
+            <source>Changes to this draft aren't being saved: it's to be encrypted, and you don't have a key of your own for this address. The copy already in Drafts isn't encrypted.</source>
+            <translation>ఈ డ్రాఫ్ట్‌లో చేసే మార్పులు సేవ్ కావడం లేదు: ఇది ఎన్‌క్రిప్ట్ కావాలి, కానీ ఈ చిరునామాకు మీ సొంత కీ లేదు. డ్రాఫ్ట్‌లలో ఇప్పటికే ఉన్న కాపీ ఎన్‌క్రిప్ట్ చేయబడలేదు.</translation>
+        </message>
+        <message>
+            <source>This draft isn't being saved: it's to be encrypted, and you don't have a key of your own for this address.</source>
+            <translation>ఈ డ్రాఫ్ట్ సేవ్ కావడం లేదు: ఇది ఎన్‌క్రిప్ట్ కావాలి, కానీ ఈ చిరునామాకు మీ సొంత కీ లేదు.</translation>
         </message>
     </context>
     <context>
@@ -2550,6 +2669,88 @@
         <message>
             <source>Send</source>
             <translation>పంపు</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyOffer</name>
+        <message>
+            <source>The key wasn't added</source>
+            <translation>కీ జోడించబడలేదు</translation>
+        </message>
+        <message>
+            <source>Add your key?</source>
+            <translation>మీ కీని జోడించాలా?</translation>
+        </message>
+        <message>
+            <source>Add these keys?</source>
+            <translation>ఈ కీలను జోడించాలా?</translation>
+        </message>
+        <message>
+            <source>Add this key?</source>
+            <translation>ఈ కీని జోడించాలా?</translation>
+        </message>
+        <message>
+            <source>This file has a private key. Add it only if it's your own.</source>
+            <translation>ఈ ఫైల్‌లో ప్రైవేట్ కీ ఉంది. అది మీ సొంతమైతేనే జోడించండి.</translation>
+        </message>
+        <message>
+            <source>A key can claim any name. Before trusting it, compare the fingerprint with its owner in person or by phone, then mark the key as checked.</source>
+            <translation>ఒక కీ ఏ పేరునైనా తనదని చెప్పుకోవచ్చు. దాన్ని నమ్మే ముందు, దాని వేలిముద్రను దాని యజమానితో నేరుగా లేదా ఫోన్‌లో సరిపోల్చి, ఆపై కీని తనిఖీ చేసినట్లుగా గుర్తించండి.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>వేలిముద్ర: %1</translation>
+        </message>
+        <message>
+            <source>And %1 more</source>
+            <translation>ఇంకా %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>మూసివేయి</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>రద్దు చేయి</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>జోడించు</translation>
+        </message>
+    </context>
+    <context>
+        <name>KeyRing</name>
+        <message>
+            <source>Stopped, as no passphrase was given.</source>
+            <translation>పాస్‌ఫ్రేజ్ ఇవ్వనందున ఆపివేయబడింది.</translation>
+        </message>
+        <message>
+            <source>That isn't the passphrase for this key.</source>
+            <translation>అది ఈ కీ యొక్క పాస్‌ఫ్రేజ్ కాదు.</translation>
+        </message>
+        <message>
+            <source>GnuPG, which looks after keys, isn't working on this PC.</source>
+            <translation>కీలను నిర్వహించే GnuPG ఈ PCలో పని చేయడం లేదు.</translation>
+        </message>
+        <message>
+            <source>There's no OpenPGP key in that file.</source>
+            <translation>ఆ ఫైల్‌లో OpenPGP కీ ఏదీ లేదు.</translation>
+        </message>
+        <message>
+            <source>That key is damaged, so it wasn't added.</source>
+            <translation>ఆ కీ దెబ్బతింది, కాబట్టి అది జోడించబడలేదు.</translation>
+        </message>
+        <message>
+            <source>That is somebody's private key. Mail won't add one that came in a message.</source>
+            <translation>అది ఎవరిదో ప్రైవేట్ కీ. సందేశంలో వచ్చిన అలాంటి కీని మెయిల్ జోడించదు.</translation>
+        </message>
+        <message>
+            <source>That didn't work. Nothing was changed.</source>
+            <translation>అది పని చేయలేదు. ఏదీ మార్చబడలేదు.</translation>
+        </message>
+        <message>
+            <source>Saved. Anyone can have this file: it only lets them write to you and check your signature.</source>
+            <translation>సేవ్ చేయబడింది. ఈ ఫైల్‌ను ఎవరైనా కలిగి ఉండవచ్చు: ఇది వారు మీకు రాయడానికి మరియు మీ సంతకాన్ని తనిఖీ చేయడానికి మాత్రమే వీలు కల్పిస్తుంది.</translation>
         </message>
     </context>
     <context>
@@ -3738,6 +3939,26 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>Mute conversation</source>
             <translation>సంభాషణను మ్యూట్ చేయి</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>ఈ సందేశం ఇంకా తెరుచుకుంటోంది.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>ఈ డ్రాఫ్ట్ తెరుచుకునే వరకు దీన్ని సవరించడం సాధ్యం కాదు.</translation>
+        </message>
+        <message>
+            <source>Open Encryption under your account to make or add a key.</source>
+            <translation>కీని తయారు చేయడానికి లేదా జోడించడానికి మీ ఖాతా కింద ఉన్న ఎన్‌క్రిప్షన్‌ను తెరవండి.</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>పంపినవారి కీని జోడించు</translation>
+        </message>
+        <message>
+            <source>Added. Mark it as checked in Settings once you've compared the fingerprint.</source>
+            <translation>జోడించబడింది. వేలిముద్రను సరిపోల్చిన తర్వాత సెట్టింగ్‌లలో దీన్ని తనిఖీ చేసినట్లుగా గుర్తించండి.</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4178,6 +4399,14 @@ was read on %4.</source>
             <source>Find in this message</source>
             <translation>ఈ సందేశంలో కనుగొను</translation>
         </message>
+        <message>
+            <source>This message is still opening.</source>
+            <translation>ఈ సందేశం ఇంకా తెరుచుకుంటోంది.</translation>
+        </message>
+        <message>
+            <source>This draft can't be edited until it opens.</source>
+            <translation>ఈ డ్రాఫ్ట్ తెరుచుకునే వరకు దీన్ని సవరించడం సాధ్యం కాదు.</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4298,6 +4527,10 @@ was read on %4.</source>
                 <numerusform>%n కొత్త సందేశం</numerusform>
                 <numerusform>%n కొత్త సందేశాలు</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Your reply wasn't sent</source>
+            <translation>మీ సమాధానం పంపబడలేదు</translation>
         </message>
     </context>
     <context>
@@ -4848,6 +5081,161 @@ was read on %4.</source>
         <message>
             <source>More sizes</source>
             <translation>మరిన్ని పరిమాణాలు</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProtectionNote</name>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>ఎన్‌క్రిప్ట్ చేయబడింది</translation>
+        </message>
+        <message>
+            <source>Encrypted, but not signed, so it could be from anyone.</source>
+            <translation>ఎన్‌క్రిప్ట్ చేయబడింది, కానీ సంతకం చేయబడలేదు, కాబట్టి ఇది ఎవరి నుండైనా వచ్చి ఉండవచ్చు.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted, and is still opening.</source>
+            <translation>ఈ సందేశం ఎన్‌క్రిప్ట్ చేయబడింది, ఇంకా తెరుచుకుంటోంది.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: you don't have a key for this message.</source>
+            <translation>డీక్రిప్ట్ చేయడం సాధ్యం కాదు: ఈ సందేశానికి సంబంధించిన కీ మీ వద్ద లేదు.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted. It opens once you give the passphrase for your key.</source>
+            <translation>ఈ సందేశం ఎన్‌క్రిప్ట్ చేయబడింది. మీ కీ యొక్క పాస్‌ఫ్రేజ్ ఇచ్చిన తర్వాత ఇది తెరుచుకుంటుంది.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: that isn't the passphrase for your key.</source>
+            <translation>డీక్రిప్ట్ చేయడం సాధ్యం కాదు: అది మీ కీ యొక్క పాస్‌ఫ్రేజ్ కాదు.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted safely: the message was changed or damaged on its way, so none of it is shown.</source>
+            <translation>సురక్షితంగా డీక్రిప్ట్ చేయడం సాధ్యం కాదు: సందేశం దారిలో మార్చబడింది లేదా దెబ్బతింది, కాబట్టి అందులో ఏదీ చూపబడలేదు.</translation>
+        </message>
+        <message>
+            <source>This message is encrypted with S/MIME, which Mail can't open. It opens in the app that has your certificate.</source>
+            <translation>ఈ సందేశం S/MIMEతో ఎన్‌క్రిప్ట్ చేయబడింది, దీన్ని మెయిల్ తెరవలేదు. మీ సర్టిఫికెట్ ఉన్న యాప్‌లో ఇది తెరుచుకుంటుంది.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: GnuPG, which opens encrypted mail, isn't working on this PC.</source>
+            <translation>డీక్రిప్ట్ చేయడం సాధ్యం కాదు: ఎన్‌క్రిప్ట్ చేసిన మెయిల్‌ను తెరిచే GnuPG ఈ PCలో పని చేయడం లేదు.</translation>
+        </message>
+        <message>
+            <source>Can't be decrypted: the encrypted part is damaged.</source>
+            <translation>డీక్రిప్ట్ చేయడం సాధ్యం కాదు: ఎన్‌క్రిప్ట్ చేసిన భాగం దెబ్బతింది.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 (verified)</source>
+            <translation>%1 సంతకం చేశారు (ధృవీకరించబడింది)</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but this key isn't trusted yet. Compare its fingerprint with the sender's first.</source>
+            <translation>%1 సంతకం చేశారు, కానీ ఈ కీ ఇంకా విశ్వసించబడలేదు. ముందుగా దాని వేలిముద్రను పంపినవారితో సరిపోల్చండి.</translation>
+        </message>
+        <message>
+            <source>Signed by %1, not by %2, who the message says it's from.</source>
+            <translation>సంతకం చేసింది %1, సందేశం ఎవరి నుండి వచ్చిందని చెబుతోందో ఆ %2 కాదు.</translation>
+        </message>
+        <message>
+            <source>someone else</source>
+            <translation>వేరొకరు</translation>
+        </message>
+        <message>
+            <source>Signed by %1, but it wasn't sent as shown here.</source>
+            <translation>%1 సంతకం చేశారు, కానీ ఇది ఇక్కడ చూపినట్లుగా పంపబడలేదు.</translation>
+        </message>
+        <message>
+            <source>Signed, but you don't have the sender's key, so Mail can't tell who signed it.</source>
+            <translation>సంతకం చేయబడింది, కానీ పంపినవారి కీ మీ వద్ద లేదు, కాబట్టి ఎవరు సంతకం చేశారో మెయిల్ చెప్పలేదు.</translation>
+        </message>
+        <message>
+            <source>The signature is broken: the message was changed after it was signed, or damaged on its way.</source>
+            <translation>సంతకం చెడిపోయింది: సంతకం చేసిన తర్వాత సందేశం మార్చబడింది, లేదా దారిలో దెబ్బతింది.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key or signature that has expired.</source>
+            <translation>%1 సంతకం చేశారు, కానీ గడువు ముగిసిన కీ లేదా సంతకంతో.</translation>
+        </message>
+        <message>
+            <source>Signed by %1 with a key its owner has withdrawn. Don't rely on it.</source>
+            <translation>%1 సంతకం చేశారు, కానీ దాని యజమాని ఉపసంహరించుకున్న కీతో. దీనిపై ఆధారపడవద్దు.</translation>
+        </message>
+        <message>
+            <source>The signature can't be read, so Mail can't tell who signed it.</source>
+            <translation>సంతకాన్ని చదవడం సాధ్యం కాదు, కాబట్టి ఎవరు సంతకం చేశారో మెయిల్ చెప్పలేదు.</translation>
+        </message>
+        <message>
+            <source>These parts of the message weren't signed or encrypted. Anyone could have added them.</source>
+            <translation>సందేశంలోని ఈ భాగాలపై సంతకం చేయబడలేదు లేదా ఎన్‌క్రిప్ట్ చేయబడలేదు. వీటిని ఎవరైనా జోడించి ఉండవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't encrypted, so they aren't shown.</source>
+            <translation>ఈ సందేశంలోని కొన్ని భాగాలు ఎన్‌క్రిప్ట్ చేయబడలేదు, కాబట్టి అవి చూపబడలేదు.</translation>
+        </message>
+        <message>
+            <source>Parts of this message weren't signed, so they aren't shown.</source>
+            <translation>ఈ సందేశంలోని కొన్ని భాగాలపై సంతకం చేయబడలేదు, కాబట్టి అవి చూపబడలేదు.</translation>
+        </message>
+        <message>
+            <source>The signed message is from %1.</source>
+            <translation>సంతకం చేసిన సందేశం %1 నుండి వచ్చింది.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent to %1.</source>
+            <translation>సంతకం చేసిన సందేశం %1కి పంపబడింది.</translation>
+        </message>
+        <message>
+            <source>The signed message was sent on %1.</source>
+            <translation>సంతకం చేసిన సందేశం %1న పంపబడింది.</translation>
+        </message>
+        <message>
+            <source>Open it</source>
+            <translation>దాన్ని తెరువు</translation>
+        </message>
+        <message>
+            <source>Add the sender's key</source>
+            <translation>పంపినవారి కీని జోడించు</translation>
+        </message>
+        <message>
+            <source>Key</source>
+            <translation>కీ</translation>
+        </message>
+        <message>
+            <source>Show the sender's key</source>
+            <translation>పంపినవారి కీని చూపు</translation>
+        </message>
+        <message>
+            <source>Hide them</source>
+            <translation>వాటిని దాచు</translation>
+        </message>
+        <message>
+            <source>Show them</source>
+            <translation>వాటిని చూపు</translation>
+        </message>
+        <message>
+            <source>This is the key you trust for %1.</source>
+            <translation>%1 కోసం మీరు విశ్వసించే కీ ఇదే.</translation>
+        </message>
+        <message>
+            <source>Compare this fingerprint with %1 in person or by phone, not by email. If every group is the same, the key is theirs.</source>
+            <translation>ఈ వేలిముద్రను %1తో నేరుగా లేదా ఫోన్‌లో సరిపోల్చండి, ఇమెయిల్ ద్వారా కాదు. ప్రతి సమూహం ఒకేలా ఉంటే, ఆ కీ వారిదే.</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>వేలిముద్ర: %1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>మూసివేయి</translation>
+        </message>
+        <message>
+            <source>It's the same</source>
+            <translation>ఇది ఒకటే</translation>
         </message>
     </context>
     <context>
@@ -5922,6 +6310,109 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SettingsEncryption</name>
+        <message>
+            <source>Encryption</source>
+            <translation>ఎన్‌క్రిప్షన్</translation>
+        </message>
+        <message>
+            <source>Sign mail so people know it's from you, and encrypt it so only they can read it</source>
+            <translation>మెయిల్ మీ నుండే వచ్చిందని ఇతరులకు తెలిసేలా దానిపై సంతకం చేయండి, వారు మాత్రమే చదవగలిగేలా దాన్ని ఎన్‌క్రిప్ట్ చేయండి</translation>
+        </message>
+        <message>
+            <source>Added.</source>
+            <translation>జోడించబడింది.</translation>
+        </message>
+        <message>
+            <source>Add a key</source>
+            <translation>కీని జోడించు</translation>
+        </message>
+        <message>
+            <source>OpenPGP keys (*.asc *.gpg *.pgp *.key)</source>
+            <translation>OpenPGP కీలు (*.asc *.gpg *.pgp *.key)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>అన్ని ఫైళ్లు (*)</translation>
+        </message>
+        <message>
+            <source>Save your public key</source>
+            <translation>మీ పబ్లిక్ కీని సేవ్ చేయండి</translation>
+        </message>
+        <message>
+            <source>Withdrawn</source>
+            <translation>ఉపసంహరించబడింది</translation>
+        </message>
+        <message>
+            <source>Expired</source>
+            <translation>గడువు ముగిసింది</translation>
+        </message>
+        <message>
+            <source>Can't be used</source>
+            <translation>ఉపయోగించడం సాధ్యం కాదు</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Fingerprint: %1</source>
+            <translation>వేలిముద్ర: %1</translation>
+        </message>
+        <message>
+            <source>Your keys</source>
+            <translation>మీ కీలు</translation>
+        </message>
+        <message>
+            <source>You don't have a key for %1 yet. Make one, or add the one you use elsewhere.</source>
+            <translation>%1 కోసం మీ వద్ద ఇంకా కీ లేదు. ఒకటి తయారు చేయండి, లేదా మీరు వేరే చోట ఉపయోగించేదాన్ని జోడించండి.</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>ఉపయోగంలో ఉంది</translation>
+        </message>
+        <message>
+            <source>Save public key</source>
+            <translation>పబ్లిక్ కీని సేవ్ చేయి</translation>
+        </message>
+        <message>
+            <source>Make a new key</source>
+            <translation>కొత్త కీని తయారు చేయి</translation>
+        </message>
+        <message>
+            <source>Add a key from a file</source>
+            <translation>ఫైల్ నుండి కీని జోడించు</translation>
+        </message>
+        <message>
+            <source>Sign new messages</source>
+            <translation>కొత్త సందేశాలపై సంతకం చేయి</translation>
+        </message>
+        <message>
+            <source>Encrypt new messages</source>
+            <translation>కొత్త సందేశాలను ఎన్‌క్రిప్ట్ చేయి</translation>
+        </message>
+        <message>
+            <source>Other people's keys</source>
+            <translation>ఇతరుల కీలు</translation>
+        </message>
+        <message>
+            <source>Tick Checked once you've compared the fingerprint with its owner in person or by phone.</source>
+            <translation>వేలిముద్రను దాని యజమానితో నేరుగా లేదా ఫోన్‌లో సరిపోల్చిన తర్వాత తనిఖీ చేయబడింది అనేదాన్ని టిక్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Find a key</source>
+            <translation>కీని కనుగొను</translation>
+        </message>
+        <message>
+            <source>Checked</source>
+            <translation>తనిఖీ చేయబడింది</translation>
+        </message>
+        <message>
+            <source>Checked for %1</source>
+            <translation>%1 కోసం తనిఖీ చేయబడింది</translation>
+        </message>
+    </context>
+    <context>
         <name>SettingsJunk</name>
         <message>
             <source>Add</source>
@@ -6389,6 +6880,10 @@ was read on %4.</source>
         <message>
             <source>mute unmute muted conversation ignore</source>
             <translation>మ్యూట్ అన్‌మ్యూట్ సంభాషణ విస్మరించు నిశ్శబ్దం</translation>
+        </message>
+        <message>
+            <source>encryption encrypt sign signed key pgp gpg openpgp fingerprint</source>
+            <translation>ఎన్‌క్రిప్షన్ ఎన్‌క్రిప్ట్ సంతకం సంతకంచేయి కీ pgp gpg openpgp వేలిముద్ర</translation>
         </message>
     </context>
     <context>
