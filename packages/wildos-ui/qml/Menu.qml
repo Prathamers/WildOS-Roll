@@ -113,7 +113,35 @@ T.Menu {
         markColumn: control.markColumn
     }
 
-    onEntriesChanged: build()
+    // What a row does can change the rows, as archiving a message does. The row
+    // clicked has to last until the menu has closed itself, so the new ones
+    // wait for that.
+    property bool running: false
+    property bool stale: false
+
+    onEntriesChanged: {
+        if (running) {
+            stale = true;
+        } else {
+            build();
+        }
+    }
+
+    function run(action: var): void {
+        running = true;
+        try {
+            action();
+        } finally {
+            // The action may have taken the menu away with it.
+            if (control) {
+                control.running = false;
+                if (control.stale) {
+                    control.stale = false;
+                    Qt.callLater(control.build);
+                }
+            }
+        }
+    }
 
     function build() {
         settledWidth = widest;
@@ -186,7 +214,7 @@ T.Menu {
                     accessKey: entry.accessKey ?? ""
                 });
                 if (entry.run) {
-                    item.triggered.connect(entry.run);
+                    item.triggered.connect(() => control.run(entry.run));
                 }
                 control.addItem(item);
                 made.push({ object: item, isMenu: false });
