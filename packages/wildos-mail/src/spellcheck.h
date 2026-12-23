@@ -35,6 +35,7 @@ class SpellCheck : public QSyntaxHighlighter
 
 public:
     explicit SpellCheck(QObject *parent = nullptr);
+    ~SpellCheck() override;
 
     QQuickTextDocument *quickDocument() const
     {
@@ -55,6 +56,19 @@ public:
     // Reads Settings > Typing again. Sonnet has no way to tell another app
     // its settings changed, so Mail looks each time a message is started.
     Q_INVOKABLE void reload();
+    // For AutoCorrect, whether or not misspelt words are being marked: the
+    // language, whether there is a dictionary for it, and what that and your
+    // own words say of a word.
+    QString language() const
+    {
+        return m_speller.language();
+    }
+    bool hasDictionary() const
+    {
+        return m_speller.isValid();
+    }
+    bool misspelt(const QString &word) const;
+    bool knows(const QString &word) const;
     // The misspelt word at a place in the text, as {word, start, end,
     // suggestions}; empty when the word there is fine.
     Q_INVOKABLE QVariantMap wordAt(int position) const;

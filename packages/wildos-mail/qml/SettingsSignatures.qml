@@ -345,6 +345,15 @@ ColumnLayout {
             }
             UI.SettingRow {
                 Layout.fillWidth: true
+                title: qsTr("Correct mistakes as you type")
+                description: qsTr("Common typos and missing capitals. Ctrl+Z puts back what you typed.")
+                UI.Toggle {
+                    checked: prefs.autocorrect
+                    onToggled: prefs.autocorrect = checked
+                }
+            }
+            UI.SettingRow {
+                Layout.fillWidth: true
                 title: qsTr("Write messages in")
                 RowLayout {
                     spacing: 6
@@ -367,6 +376,7 @@ ColumnLayout {
         id: prefs
         category: "writing"
         property bool spelling: true
+        property bool autocorrect: true
         property bool plain: false
     }
 

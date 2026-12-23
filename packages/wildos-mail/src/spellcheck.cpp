@@ -102,6 +102,15 @@ SpellCheck::SpellCheck(QObject *parent)
     reload();
 }
 
+// Letting go of the text changes it, which would call back into this once
+// it is half gone.
+SpellCheck::~SpellCheck()
+{
+    if (QTextDocument *text = QSyntaxHighlighter::document()) {
+        disconnect(text, &QTextDocument::contentsChanged, this, nullptr);
+    }
+}
+
 void SpellCheck::setQuickDocument(QQuickTextDocument *document)
 {
     if (document == m_quick) {
@@ -191,6 +200,18 @@ bool SpellCheck::wrong(const QString &word) const
         return false;
     }
     return m_speller.isMisspelled(word);
+}
+
+bool SpellCheck::misspelt(const QString &word) const
+{
+    QString w = word;
+    w.replace(QChar(0x2019), QLatin1Char('\''));
+    return !m_own.contains(w) && !m_session.contains(w) && m_speller.isMisspelled(w);
+}
+
+bool SpellCheck::knows(const QString &word) const
+{
+    return !misspelt(word);
 }
 
 // The words marked in one paragraph.

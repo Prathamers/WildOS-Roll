@@ -324,6 +324,11 @@ Rectangle {
         mentions.originalAt = spelling.originalAt();
         mentions.look(true);
     }
+    function undo() {
+        if (!autocorrect.putBack()) {
+            editor.undo();
+        }
+    }
     // Someone named with "@" in the message gets it too.
     function mention(person, start, end) {
         editor.cursorPosition = formatter.insertMention(start, end, person.name, person.address);
@@ -347,7 +352,7 @@ Rectangle {
                 { text: qsTr("Ignore"), run: () => spelling.ignore(f.word) },
                 { separator: true });
         } else {
-            list.push({ text: pane.menuWord("Undo"), icon: "undo", shortcut: "Ctrl+Z", enabled: editor.canUndo, run: () => editor.undo() },
+            list.push({ text: pane.menuWord("Undo"), icon: "undo", shortcut: "Ctrl+Z", enabled: editor.canUndo, run: () => pane.undo() },
                 { separator: true });
         }
         const chosen = editor.selectedText.length > 0;
@@ -667,6 +672,12 @@ Rectangle {
         cursorPosition: editor.cursorPosition
         ink: UI.Style.ink
         surface: MailStyle.paneSolid
+    }
+
+    AutoCorrect {
+        id: autocorrect
+        document: editor.textDocument
+        spelling: spelling
     }
 
     MentionPopup {
@@ -1210,6 +1221,8 @@ Rectangle {
                         event.accepted = true;
                         if (mentions.key(event)) {
                             return;
+                        } else if (event.matches(StandardKey.Undo)) {
+                            pane.undo();
                         } else if (ctrl && (event.key === Qt.Key_Return || event.key === Qt.Key_Enter)) {
                             pane.send();
                         } else if (ctrl && event.key === Qt.Key_B) {

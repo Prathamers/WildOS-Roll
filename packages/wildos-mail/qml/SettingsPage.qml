@@ -31,7 +31,7 @@ Rectangle {
     // words "Find a setting" matches besides each name.
     readonly property var sections: [
         { id: "accounts", name: qsTr("Accounts"), icon: "people", words: qsTr("account add remove sign in default order sync calendar contacts") + " " + qsTr("server port password imap smtp") },
-        { id: "writing", name: qsTr("Writing and signatures"), icon: "signature", words: qsTr("signature spelling plain rich text") },
+        { id: "writing", name: qsTr("Writing and signatures"), icon: "signature", words: qsTr("signature spelling plain rich text") + " " + qsTr("autocorrect typos capitals") },
         { id: "replies", name: qsTr("Automatic replies"), icon: "airplane", words: qsTr("away holiday out of office vacation") },
         { id: "rules", name: qsTr("Rules"), icon: "sort", words: qsTr("filter sort move folder") },
         { id: "junk", name: qsTr("Junk email"), icon: "junk", words: qsTr("spam block blocked safe senders domain") },
