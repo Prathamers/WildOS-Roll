@@ -461,7 +461,7 @@ PlasmoidItem {
                 width: popupLoader.item ? popupLoader.item.implicitWidth : 320
                 height: popupLoader.item ? popupLoader.item.implicitHeight : 0
                 radius: 12
-                color: Qt.rgba(28 / 255, 30 / 255, 38 / 255, 0.96)
+                color: Qt.rgba(28 / 255, 30 / 255, 38 / 255, UI.Style.solid(0.96))
                 border.width: 1
                 border.color: Qt.rgba(1, 1, 1, 0.12)
                 onHeightChanged: root.placePopup()
@@ -590,7 +590,7 @@ PlasmoidItem {
                 height: 50
                 width: toolbarRow.implicitWidth + 26
                 radius: 12
-                color: Qt.rgba(28 / 255, 30 / 255, 38 / 255, 0.96)
+                color: Qt.rgba(28 / 255, 30 / 255, 38 / 255, UI.Style.solid(0.96))
                 border.width: 1
                 border.color: Qt.rgba(1, 1, 1, 0.12)
 

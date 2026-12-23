@@ -16,6 +16,9 @@ text on glass, its glass most of the way to opaque by the same rule as
 Style.solid, so text in Start, the flyouts and tooltips no longer sits over
 whatever is behind them.
 
+The frames outside translucent/ are the ones Plasma draws while Transparency
+effects are off, and are fully opaque in every style.
+
 wildos-auto-theme switches the style to match the theme, the mode and that
 setting.
 """
@@ -63,11 +66,13 @@ def fmt(rgb, alpha):
     return 'fill="rgb(%d,%d,%d)" fill-opacity="%s"' % (rgb + (a,))
 
 
-def recolour(svg, light, glass, taskbar, panel=None, solid=False):
+def recolour(svg, light, glass, taskbar, panel=None, solid=False, opaque=False):
     reference = LIGHT_REFERENCE if light else DARK_REFERENCE
 
     def glass_fill(rgb, alpha):
-        if solid:
+        if opaque:
+            alpha = 1.0
+        elif solid:
             alpha = alpha + (1.0 - alpha) * SOLID
         return fmt(rgb, alpha)
 
@@ -121,7 +126,8 @@ def build(source, dest, name, title, light, glass, taskbar, panel=None, solid=Fa
         # show; they keep their colours.
         if svg.name == "tasks.svg":
             continue
-        svg.write_text(recolour(svg.read_text(), light, glass, taskbar, panel, solid))
+        svg.write_text(recolour(svg.read_text(), light, glass, taskbar, panel, solid,
+                                opaque="translucent" not in svg.relative_to(target).parts))
     metadata = json.loads((source / "metadata.json").read_text())
     metadata["KPlugin"]["Id"] = name
     metadata["KPlugin"]["Name"] = title

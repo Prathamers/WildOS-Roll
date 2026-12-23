@@ -51,5 +51,5 @@ QtObject {
 
     // The taskbar behind the chip, for the ring that sets the dot off the
     // window mark.
-    readonly property color bar: dark ? Qt.rgba(20 / 255, 22 / 255, 26 / 255, 0.88) : Qt.rgba(246 / 255, 248 / 255, 252 / 255, 0.92)
+    readonly property color bar: dark ? Qt.rgba(20 / 255, 22 / 255, 26 / 255, UI.Style.solid(0.88)) : Qt.rgba(246 / 255, 248 / 255, 252 / 255, UI.Style.solid(0.92))
 }

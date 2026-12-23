@@ -149,7 +149,7 @@ Item {
         width: 320
         height: Math.min(panel.maximumHeight, content.implicitHeight + 32)
         radius: 12
-        color: Qt.rgba(28 / 255, 30 / 255, 38 / 255, 0.96)
+        color: Qt.rgba(28 / 255, 30 / 255, 38 / 255, UI.Style.solid(0.96))
         border.width: 1
         border.color: Qt.rgba(1, 1, 1, 0.12)
 

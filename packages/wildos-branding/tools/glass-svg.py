@@ -242,10 +242,12 @@ def main():
     target.write_text(tasks())
     print(target)
     for path, (colour, radius, pad, highlight) in FRAMES.items():
-        svg = frame(colour, radius, pad, highlight)
-        # Plasma prefers translucent/ when blur is available; ship both so
-        # the same glass is used either way.
-        for prefix in ("", "translucent/"):
+        # Plasma draws from translucent/ while KWin's contrast effect runs,
+        # and from the frames beside it when Transparency effects are off or
+        # there is no graphics card for them. Those are solid: with nothing
+        # blurred behind the glass the wallpaper showed through it.
+        for prefix, alpha in (("", 1), ("translucent/", colour[1])):
+            svg = frame((colour[0], alpha), radius, pad, highlight)
             target = root / prefix / path
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_text(svg)

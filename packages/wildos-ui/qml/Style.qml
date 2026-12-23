@@ -35,8 +35,13 @@ QtObject {
     readonly property bool stronger: Theme.strongerText && !contrast
     // wildos-branding's theme-variants.py makes the "-solid" Plasma styles
     // behind Start and the flyouts with the same rule; keep the two in step.
+    //
+    // This is also the one place that turns glass solid while Transparency
+    // effects are off, so a surface with a glass of its own takes its alpha
+    // through here. Plasma does the same for Start and the flyouts with the
+    // styles' opaque frames.
     function solid(alpha) {
-        return stronger ? alpha + (1 - alpha) * 0.8 : alpha;
+        return !Theme.transparency ? 1 : stronger ? alpha + (1 - alpha) * 0.8 : alpha;
     }
     function legible(alpha) {
         return stronger ? alpha + (1 - alpha) * 0.5 : alpha;

@@ -66,9 +66,15 @@ class Theme : public QObject
     Q_PROPERTY(QColor taskbarTint READ taskbarTint NOTIFY themeChanged)
     // Settings > Personalisation > Taskbar > Transparency (wildosrc
     // [Taskbar] Transparency): 0 is solid, 100 the clearest, and 25 the
-    // glass as the theme gives it. With Transparency effects off nothing
-    // blurs what is behind the bar, so it never goes past 25.
+    // glass as the theme gives it. With Transparency effects off Style
+    // makes the bar solid with everything else.
     Q_PROPERTY(int taskbarTransparency READ taskbarTransparency NOTIFY taskbarTransparencyChanged)
+    // Settings > Personalisation > Transparency effects, which is KWin's blur
+    // (kwinrc [Plugins] blurEnabled). Until someone chooses, KWin leaves it
+    // off where the processor draws the desktop, and this says so. Style
+    // makes every glass surface solid while it is false: with nothing
+    // blurred behind them, what is there showed through as it is.
+    Q_PROPERTY(bool transparency READ transparency NOTIFY transparencyChanged)
     // A glass of its own for Start, the flyouts and menus. Mica's tints are
     // near neutral, so one tint cannot scale Dawn's blue panel glass to a
     // theme's window glass and its panel glass at once.
@@ -101,6 +107,7 @@ public:
     bool hasTaskbarTint() const { return themeMode() && m_taskbarTint.isValid(); }
     QColor taskbarTint() const { return m_taskbarTint; }
     int taskbarTransparency() const { return m_taskbarTransparency; }
+    bool transparency() const { return m_transparency; }
     bool hasPanelTint() const { return themeMode() && m_panelTint.isValid(); }
     QColor panelTint() const { return m_panelTint; }
     bool themeAccent() const;
@@ -119,12 +126,14 @@ Q_SIGNALS:
     void strongerTextChanged();
     void themeChanged();
     void taskbarTransparencyChanged();
+    void transparencyChanged();
 
 private:
     void read();
     void readTheme();
     void readAccessibility();
     void readTaskbar();
+    void readEffects();
     // The session is in the mode the theme was made for.
     bool themeMode() const;
 
@@ -147,6 +156,7 @@ private:
     QColor m_glass;
     QColor m_taskbarTint;
     int m_taskbarTransparency = 25;
+    bool m_transparency = true;
     QColor m_panelTint;
     QColor m_textOnAccent;
     QColor m_accentText;

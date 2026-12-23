@@ -182,8 +182,12 @@ def build():
 
 
 def main():
-    svg = build()
-    for rel in ("desktoptheme/dialogs/background.svg", "desktoptheme/translucent/dialogs/background.svg"):
+    global GLASS_ALPHA
+    glass = GLASS_ALPHA
+    # The frame beside translucent/ is what Plasma uses while Transparency
+    # effects are off, so it is solid (see tools/glass-svg.py).
+    for rel, GLASS_ALPHA in (("desktoptheme/dialogs/background.svg", 1), ("desktoptheme/translucent/dialogs/background.svg", glass)):
+        svg = build()
         path = os.path.join(HERE, rel)
         with open(path, "w", encoding="utf-8", newline="\n") as fh:
             fh.write(svg)

@@ -132,6 +132,15 @@ if(WILDOS_UI_TESTS)
     add_test(NAME middleclick COMMAND dbus-run-session -- $<TARGET_FILE:middleclick-test>)
     set_tests_properties(middleclick PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
 
+    # Settings' switch reaches Style over a session bus.
+    add_executable(transparency-test tests/transparency_test.cpp)
+    set_target_properties(transparency-test PROPERTIES AUTOMOC ON)
+    target_link_libraries(transparency-test PRIVATE Qt6::Gui Qt6::Qml Qt6::Test KF6::ConfigCore)
+    target_compile_definitions(transparency-test PRIVATE WILDOS_UI_QML_DIR="${CMAKE_BINARY_DIR}/qml")
+    add_dependencies(transparency-test wildosui)
+    add_test(NAME transparency COMMAND dbus-run-session -- $<TARGET_FILE:transparency-test>)
+    set_tests_properties(transparency PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
+
     add_executable(regionformat-test tests/regionformat_test.cpp src/regionformat.cpp src/timeformat.cpp)
     set_target_properties(regionformat-test PROPERTIES AUTOMOC ON)
     target_include_directories(regionformat-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)

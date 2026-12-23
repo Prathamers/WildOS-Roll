@@ -1,3 +1,10 @@
+wildos-branding (0.1.291) trixie; urgency=medium
+
+  * Start, the flyouts, hover labels and the top bar are solid while
+    Transparency effects are off (#456).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 23 Dec 2026 11:15:00 +0000
+
 wildos-branding (0.1.290) trixie; urgency=medium
 
   * The taskbar no longer restarts when an app with a taskbar corner icon

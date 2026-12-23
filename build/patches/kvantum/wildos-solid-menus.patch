@@ -1,0 +1,108 @@
+Description: Solid menus in Kvantum while Transparency effects are off
+ The WildOS themes draw menus and tooltips as glass. With the switch in
+ Settings > Personalisation off nothing blurs what is behind them and the
+ window showed through, so they are drawn solid then, and follow the switch
+ while the app is open.
+Author: Wild OS Developers <dev@wildos.io>
+Forwarded: not-needed
+
+--- a/Kvantum/style/Kvantum.cpp
++++ b/Kvantum/style/Kvantum.cpp
+@@ -150,6 +150,7 @@
+ 
+ static QColor wildosSystemAccent();
+ static QString wildosSchemeVariant();
++static bool wildosSolid();
+ 
+ Style::Style(bool useDark) : QCommonStyle()
+ {
+@@ -239,6 +240,7 @@
+   {
+     theme = wildosVariant_ = wildosSchemeVariant();
+     wildosAccent_ = wildosSystemAccent().name();
++    wildosSolid_ = wildosSolid();
+     wildosFollowScheme();
+   }
+   /* Wild OS: WildOSOffice and WildOSOfficeLight are the same theme with the
+@@ -249,6 +251,7 @@
+     wildosVariant_ = wildosSchemeVariant();
+     theme = wildosVariant_ == KL1("WildOSLight") ? KL1("WildOSOfficeLight") : KL1("WildOSOffice");
+     wildosAccent_ = wildosSystemAccent().name();
++    wildosSolid_ = wildosSolid();
+     wildosFollowScheme();
+   }
+ 
+@@ -548,6 +551,21 @@
+   return scheme.contains(QLatin1String("Light")) ? QStringLiteral("WildOSLight") : QStringLiteral("WildOS");
+ }
+ 
++/* Wild OS: with Transparency effects off (Settings > Personalisation, which
++   is KWin's blur) nothing blurs what is behind a menu, so its glass is drawn
++   solid, as WildOS.UI's Style draws it in the Wild OS apps. */
++static bool wildosSolid()
++{
++  QString home = QString::fromLocal8Bit(qgetenv("XDG_CONFIG_HOME"));
++  if (home.isEmpty())
++    home = QDir::homePath() + QLatin1String("/.config");
++  const QString file = home + QLatin1String("/kwinrc");
++  if (!QFile::exists(file))
++    return false;
++  QSettings kwin(file, QSettings::IniFormat);
++  return !kwin.value(QLatin1String("Plugins/blurEnabled"), true).toBool();
++}
++
+ /* Wild OS: light and dark mode switch at sunrise and sunset with apps open,
+    and the accent can change any time. Kvantum reads its theme once, so the
+    style watches kdeglobals and, when the variant or the accent changes,
+@@ -573,7 +591,8 @@
+   connect(settle, &QTimer::timeout, this, [this, path] {
+     if (QFile::exists(path) && !wildosWatcher_->files().contains(path))
+       wildosWatcher_->addPath(path);
+-    if (wildosSchemeVariant() == wildosVariant_ && wildosSystemAccent().name() == wildosAccent_)
++    if (wildosSchemeVariant() == wildosVariant_ && wildosSystemAccent().name() == wildosAccent_
++        && wildosSolid() == wildosSolid_)
+       return;
+     /* Not from here: setting a new style deletes this one. */
+     QTimer::singleShot(0, qApp, [] {
+@@ -616,18 +635,29 @@
+   QSettings theme(config, QSettings::IniFormat);
+   const QStringList drawn = theme.value(QLatin1String("General/accent_colors")).toStringList();
+   const QColor accent = wildosSystemAccent();
+-  if (drawn.size() != 3 || !accent.isValid() || accent == QColor(0x8f, 0xb4, 0xff))
++  const bool recolour = drawn.size() == 3 && accent.isValid() && accent != QColor(0x8f, 0xb4, 0xff);
++  /* Only the Wild OS themes name their accent colours. */
++  const bool solid = drawn.size() == 3 && wildosSolid();
++  if (!recolour && !solid)
+   {
+     renderer->load(svgPath);
+     return;
+   }
++  QString svg = QString::fromUtf8(svgFile.readAll());
++  /* 0.96 is the glass of the menus and tooltips and nothing else. */
++  if (solid)
++    svg.replace(QLatin1String("fill-opacity=\"0.96\""), QLatin1String("fill-opacity=\"1\""));
++  if (!recolour)
++  {
++    renderer->load(svg.toUtf8());
++    return;
++  }
+   const QColor window(theme.value(QLatin1String("GeneralColors/window.color")).toString());
+   const bool dark = !window.isValid() || window.lightnessF() < 0.5;
+   const QColor base = dark ? accent : wildosDeepen(accent, 0.676, 0.527, 4.5);
+   const QList<QColor> wanted = {base,
+                                 dark ? base.lighter(108) : base.darker(108),
+                                 dark ? base.darker(108) : base.darker(118)};
+-  QString svg = QString::fromUtf8(svgFile.readAll());
+   /* two passes, so a new colour that happens to equal an old one is not
+      swapped twice */
+   for (int i = 0; i < 3; ++i)
+--- a/Kvantum/style/Kvantum.h
++++ b/Kvantum/style/Kvantum.h
+@@ -458,6 +458,7 @@
+        either changes. */
+     void wildosFollowScheme();
+     QString wildosVariant_, wildosAccent_;
++    bool wildosSolid_ = false;
+     QFileSystemWatcher *wildosWatcher_ = nullptr;
+ 
+     QTimer *opacityTimer_, *opacityTimerOut_;

@@ -86,11 +86,11 @@ FocusScope {
                 orientation: bar.vertical ? Gradient.Horizontal : Gradient.Vertical
                 GradientStop {
                     position: bar.edge === "right" ? 1 : 0
-                    color: bar.overclock ? Qt.rgba(22 / 255, 14 / 255, 18 / 255, 0.86) : Qt.rgba(30 / 255, 32 / 255, 42 / 255, 0.80)
+                    color: bar.overclock ? Qt.rgba(22 / 255, 14 / 255, 18 / 255, UI.Style.solid(0.86)) : Qt.rgba(30 / 255, 32 / 255, 42 / 255, UI.Style.solid(0.80))
                 }
                 GradientStop {
                     position: bar.edge === "right" ? 0 : 1
-                    color: bar.overclock ? Qt.rgba(12 / 255, 10 / 255, 14 / 255, 0.86) : Qt.rgba(17 / 255, 19 / 255, 26 / 255, 0.80)
+                    color: bar.overclock ? Qt.rgba(12 / 255, 10 / 255, 14 / 255, UI.Style.solid(0.86)) : Qt.rgba(17 / 255, 19 / 255, 26 / 255, UI.Style.solid(0.80))
                 }
             }
         }
