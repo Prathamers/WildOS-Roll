@@ -1320,6 +1320,9 @@ void Rail::realize(quint32 id)
     w->setRemoteFullScreen(fullMonitor >= 0, screenOf(fullMonitor));
     w->setOwner(s.owner);
     w->setShowState(s.showState);
+    if (tray) {
+        w->keepWindowsSize();
+    }
     w->setFrame(rect);
     w->setRemoteTitle(s.title);
     if (!p.icon.isNull()) {

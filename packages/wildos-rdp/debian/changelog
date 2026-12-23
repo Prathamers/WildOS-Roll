@@ -1,3 +1,10 @@
+wildos-rdp (0.1.52) trixie; urgency=medium
+
+  * The menu of a Windows tray icon keeps its own size on a desktop with
+    arranged windows (#430).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 23 Dec 2026 11:00:00 +0000
+
 wildos-rdp (0.1.51) trixie; urgency=medium
 
   * Windows apps that sit in the notification area have their icon in the

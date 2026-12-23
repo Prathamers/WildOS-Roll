@@ -105,6 +105,9 @@ public:
     void setIcon(const QImage &image, bool big);
     void setAppId(const QString &appId);
     void setMinMax(const QSize &minTrack, const QSize &maxTrack);
+    // Always the size Windows gives it: a tray icon's menu. Set before its
+    // frame.
+    void keepWindowsSize();
 
     void surfaceDamaged(quint16 surfaceId, const QRegion &damage, const QSize &size);
     void primaryDamaged(const QRegion &desktopDamage);
@@ -145,6 +148,7 @@ protected:
     void focusOutEvent(QFocusEvent *event) override;
 
 private:
+    void fixSize();
     void applyMinMax();
     void render();
     void renderLoading();
@@ -204,6 +208,7 @@ private:
     quint32 m_owner = 0;
     quint32 m_showState = 0x05;
     bool m_popup = false;
+    bool m_windowsSize = false;
     bool m_fullScreen = false;
     bool m_layered = false;
     // A popup's own transparency, looked at once in its first picture; a

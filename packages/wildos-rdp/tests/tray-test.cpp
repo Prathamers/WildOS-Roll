@@ -31,6 +31,10 @@ public:
         sent << QStringLiteral("%1/%2 %3").arg(window, 0, 16).arg(icon).arg(message, 0, 16);
     }
     void activate(quint32 id, bool active) override { sent << QStringLiteral("activate %1 %2").arg(id, 0, 16).arg(active); }
+    void moveWindow(quint32 id, const QRect &frame) override
+    {
+        sent << QStringLiteral("move %1 %2x%3").arg(id, 0, 16).arg(frame.width()).arg(frame.height());
+    }
     void sendMouse(quint16, int x, int y) override { sent << QStringLiteral("mouse %1,%2").arg(x).arg(y); }
     void sendKey(bool down, bool, quint32 code) override { sent << QStringLiteral("key %1 %2").arg(code, 0, 16).arg(down); }
 };
@@ -293,6 +297,62 @@ private Q_SLOTS:
         QCOMPARE(client.sent, QStringList({QStringLiteral("activate 20 0")}));
         Q_EMIT client.windowDeleted(0x41);
         QVERIFY(!rail.window(0x41));
+    }
+
+    // ZimaClient's menu (#430) on an arranged desktop: 948x1008 is half of a
+    // 1920x1080 screen between the gaps and the taskbar.
+    void menuKeepsItsSizeOnAnArrangedDesktop()
+    {
+        FakeClient client;
+        Rail rail(&client, 1.0);
+        rail.setLayout({Monitor{.name = QStringLiteral("a"), .logical = QRect(0, 0, 1920, 1080), .scale = 1.0, .rect = QRect(0, 0, 1920, 1080)}});
+        Q_EMIT client.desktopSynced();
+        rail.trayClicked(0x20, QPoint(1700, 1050));
+        RailOrder menu;
+        menu.id = 0x41;
+        menu.created = true;
+        menu.fields = WINDOW_ORDER_FIELD_STYLE | WINDOW_ORDER_FIELD_SHOW | WINDOW_ORDER_FIELD_WND_OFFSET | WINDOW_ORDER_FIELD_WND_SIZE;
+        menu.style = 0x80000000;
+        menu.exStyle = 0x00080088;
+        menu.showState = 5;
+        menu.offset = QPoint(1552, 849);
+        menu.size = QSize(148, 201);
+        Q_EMIT client.windowChanged(menu);
+        RailWindow *w = rail.window(0x41);
+        QVERIFY(w);
+        // Every layout, snap and maximise leaves out a window of one size.
+        QCOMPARE(w->minimumSize(), QSize(148, 201));
+        QCOMPARE(w->maximumSize(), QSize(148, 201));
+        QCOMPARE(w->size(), QSize(148, 201));
+
+        // One sized anyway never makes the menu that size in Windows.
+        client.sent.clear();
+        QResizeEvent sized(QSize(948, 1008), w->size());
+        QCoreApplication::sendEvent(w, &sized);
+        QVERIFY2(client.sent.isEmpty(), qPrintable(client.sent.join(u',')));
+
+        // Windows' own limits for it change nothing, its new size does.
+        Q_EMIT client.minMaxInfo(0x41, QSize(136, 39), QSize(1940, 1100));
+        QCOMPARE(w->maximumSize(), QSize(148, 201));
+        menu.created = false;
+        menu.size = QSize(267, 146);
+        Q_EMIT client.windowChanged(menu);
+        QCOMPARE(w->minimumSize(), QSize(267, 146));
+        QCOMPARE(w->maximumSize(), QSize(267, 146));
+        QCOMPARE(w->size(), QSize(267, 146));
+
+        // An app's window still follows the compositor.
+        RailOrder app = menu;
+        app.id = 0x99;
+        app.created = true;
+        app.style = WS_CAPTION | WS_SYSMENU | WS_THICKFRAME;
+        app.exStyle = 0;
+        app.size = QSize(800, 600);
+        Q_EMIT client.windowChanged(app);
+        client.sent.clear();
+        QResizeEvent tiled(QSize(948, 1008), QSize(800, 600));
+        QCoreApplication::sendEvent(rail.window(0x99), &tiled);
+        QVERIFY(client.sent.contains(QStringLiteral("move 99 948x1008")));
     }
 };
 

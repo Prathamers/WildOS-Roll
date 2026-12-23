@@ -131,7 +131,7 @@ public:
     // sent.
     virtual void notifyEvent(quint32 window, quint32 icon, quint32 message);
     void sysCommand(quint32 id, quint16 command);
-    void moveWindow(quint32 id, const QRect &frame);
+    virtual void moveWindow(quint32 id, const QRect &frame);
     void systemMenu(quint32 id, int x, int y);
     void setWorkArea(const QRect &area);
     // Asks Windows to send this part of its desktop again.

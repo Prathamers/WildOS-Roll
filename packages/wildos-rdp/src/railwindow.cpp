@@ -613,6 +613,7 @@ void RailWindow::setFrame(const QRect &frame)
     if (resized) {
         m_frameSettle.start();
     }
+    fixSize();
     if (followFrame()) {
         // On its way to another monitor: the size here holds until the app
         // has rescaled for it.
@@ -719,8 +720,35 @@ void RailWindow::setMinMax(const QSize &minTrack, const QSize &maxTrack)
     applyMinMax();
 }
 
+void RailWindow::keepWindowsSize()
+{
+    m_windowsSize = true;
+    fixSize();
+}
+
+void RailWindow::fixSize()
+{
+    if (!m_windowsSize || !m_frame.isValid()) {
+        return;
+    }
+    // No other size is allowed, so the compositor leaves it out of the
+    // layout of an arranged desktop. One laid out there was made the size of
+    // its place, which went on to Windows as the menu's own size (#430).
+    // The least size goes first: it may never be over the largest.
+    const QSize size = logicalSize(m_frame.size());
+    if (size == minimumSize() && size == maximumSize()) {
+        return;
+    }
+    setMinimumSize(QSize(0, 0));
+    setMaximumSize(size);
+    setMinimumSize(size);
+}
+
 void RailWindow::applyMinMax()
 {
+    if (m_windowsSize) {
+        return;
+    }
     m_trackScale = scale();
     m_trackMonitor = m_frame.isValid() ? monitors::at(m_rail->layout(), m_frame) : -1;
     if (m_minTrack.isValid()) {
@@ -919,7 +947,7 @@ void RailWindow::resizeEvent(QResizeEvent *event)
     if (m_moveSize && m_moveSizeType != RAIL_WMSZ_MOVE) {
         m_sizeSettle.start();
     }
-    if (!m_loading && m_id && !m_popup && !m_moveSize && !m_fullScreen) {
+    if (!m_loading && m_id && !m_popup && !m_windowsSize && !m_moveSize && !m_fullScreen) {
         // The compositor sized the window itself (snapped to half the
         // screen, maximised): Windows follows, unless the window is on its
         // way to another monitor, which sets its size there.
