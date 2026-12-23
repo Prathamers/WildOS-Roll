@@ -1,3 +1,11 @@
+wildos-branding (0.1.289) trixie; urgency=medium
+
+  * An account without a password can always be unlocked. The lock screen
+    asked for a password that does not exist once a monitor had gone to
+    sleep and come back.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 23 Dec 2026 10:30:00 +0000
+
 wildos-branding (0.1.288) trixie; urgency=medium
 
   * A USB device blocked within a second or two of another one connecting

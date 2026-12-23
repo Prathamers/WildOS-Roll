@@ -111,13 +111,46 @@ Item {
     // Before, only a key press or the pointer started it, so a finger on the
     // reader did nothing until Enter was pressed. A short wait lets the lock
     // screen finish starting first.
+    //
+    // kscreenlocker makes a new lock screen for a monitor that comes back, as
+    // a TV or HDMI monitor does each time it wakes, but signs in only once. An
+    // account without a password was let through before this one was here, and
+    // nothing answers its password box any more.
     Timer {
         interval: 300
         running: true
-        onTriggered: authenticator.startAuthenticating()
+        onTriggered: {
+            if (authenticator.unlocked) {
+                lockScreenUi.offerUnlock();
+            } else {
+                authenticator.startAuthenticating();
+            }
+        }
+    }
+
+    // Signed in without being asked for anything: one Unlock button in place
+    // of the password box.
+    property bool unlockOffered: false
+
+    function offerUnlock() {
+        if (unlockOffered) {
+            return;
+        }
+        unlockOffered = true;
+        mainStack.replace(null, Qt.resolvedUrl("NoPasswordUnlock.qml"), {
+            backdrop: Qt.binding(() => lockScreenUi.backdrop),
+            screenHeight: Qt.binding(() => lockScreenRoot.height),
+            topEdge: Qt.binding(() => clock.y + clock.height + 48),
+            userName: kscreenlocker_userName,
+            userImage: lockScreenUi.userImageUrl,
+        }, StackView.Immediate);
+        mainStack.forceActiveFocus();
     }
 
     function showHideKeyboard() {
+        if (unlockOffered) {
+            return;
+        }
         if (inputPanel.keyboardActive) {
             mainBlock.mainPasswordBox.forceActiveFocus();
             inputPanel.showHide();
@@ -127,6 +160,9 @@ Item {
     }
 
     function showKeyboard() {
+        if (unlockOffered) {
+            return;
+        }
         // KWin brings its keyboard up when a text box starts taking input;
         // Qt's show does nothing over Wayland. So the password box gives up
         // focus and takes it again, which also sends the keys typed on the
@@ -191,14 +227,7 @@ Item {
             if (authenticator.hadPrompt) {
                 Qt.quit();
             } else {
-                mainStack.replace(null, Qt.resolvedUrl("NoPasswordUnlock.qml"), {
-                    backdrop: Qt.binding(() => lockScreenUi.backdrop),
-                    screenHeight: Qt.binding(() => lockScreenRoot.height),
-                    topEdge: Qt.binding(() => clock.y + clock.height + 48),
-                    userName: kscreenlocker_userName,
-                    userImage: lockScreenUi.userImageUrl,
-                }, StackView.Immediate);
-                mainStack.forceActiveFocus();
+                lockScreenUi.offerUnlock();
             }
         }
 
@@ -303,8 +332,8 @@ Item {
             }
         }
         Keys.onEscapePressed: {
-            // Escape asks kscreenlocker to turn the screen off, so the prompt
-            // should not appear for it.
+            // Back to the clock, as on Windows. Anything else would wake the
+            // sign-in block again.
             if (uiVisible) {
                 uiVisible = false;
                 if (inputPanel.keyboardActive) {
@@ -526,7 +555,7 @@ Item {
 
             RoundButton {
                 id: keyboardButton
-                visible: inputPanel.status === Loader.Ready
+                visible: inputPanel.status === Loader.Ready && !lockScreenUi.unlockOffered
                 backdrop: lockScreenUi.backdrop
                 checked: inputPanel.keyboardActive
                 iconName: "accessibility"
