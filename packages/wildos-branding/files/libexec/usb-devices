@@ -5,8 +5,11 @@
 #                             separated by tabs. KIND is keyboard, mouse,
 #                             input, storage, network, wireless, camera, phone,
 #                             audio, printer, hub or other.
-#   usb-devices watch         Waits for a USB device to arrive, leave or change
+#   usb-devices watch [PORTS] Waits for a USB device to arrive, leave or change
 #                             (ten minutes at most), then prints the list.
+#                             PORTS are the blocked ones already known, with
+#                             commas between; when others are blocked by now it
+#                             doesn't wait.
 #   usb-devices allow PORT    Lets the blocked device on PORT work until it is
 #                             unplugged. Prints allowed, cancelled, denied or
 #                             failed.
@@ -76,6 +79,10 @@ list() {
     done
 }
 
+blocked_ports() {
+    list | cut -f1 | paste -sd, -
+}
+
 case $1 in
     list)
         list
@@ -85,10 +92,19 @@ case $1 in
         mkfifo -m 600 "$fifo" || exit 1
         udevadm monitor --udev --subsystem-match=usb/usb_device > "$fifo" 2>/dev/null &
         monitor=$!
+        exec 3< "$fifo"
+        # udevadm is listening once its heading is out. A device blocked
+        # between the last list and now, such as a hotspot that connects
+        # twice as it starts up, was never announced to this watch, so
+        # nothing asked about it.
+        while read -r line <&3; do
+            case $line in 'UDEV - '*) break ;; esac
+        done
         # Events start "UDEV  [": udevadm's own heading line also starts with
         # UDEV, and matching it made this return at once, so the taskbar
         # restarted the watch and rescanned every device each second.
-        timeout 600 grep -q -m1 '^UDEV *\[' < "$fifo"
+        [ "$(blocked_ports)" != "${2:-}" ] || timeout 600 grep -q -m1 '^UDEV *\[' <&3
+        exec 3<&-
         kill "$monitor" 2>/dev/null
         rm -f "$fifo"
         # USBGuard rules on a new device a moment after udev announces it.

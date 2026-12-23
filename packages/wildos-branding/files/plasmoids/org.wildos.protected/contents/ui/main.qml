@@ -250,13 +250,15 @@ PlasmoidItem {
         id: usb
         engine: "executable"
         readonly property string listCommand: security.libexec + "usb-devices list"
+        // Told which blocked ports are known, so a device blocked while no
+        // watch was running is reported at once.
         readonly property string watchCommand: security.libexec + "usb-devices watch"
         connectedSources: [listCommand, watchCommand]
         onNewData: (source, data) => {
             security.receiveDevices(data.stdout);
             disconnectSource(source);
-            if (source === watchCommand) {
-                Qt.callLater(() => usb.connectSource(watchCommand));
+            if (source.startsWith(watchCommand)) {
+                Qt.callLater(() => usb.connectSource((watchCommand + " " + security.blockedDevices.map(d => d.port).join(",")).trim()));
             }
         }
     }
