@@ -59,7 +59,7 @@ def file_entry(length, extents):
     return fe
 
 
-def udf_image(path, wim_name="install.wim", wim_bytes=b"", cut=None, extra=None):
+def udf_image(path, wim_name="install.wim", wim_bytes=b"", cut=None, extra=None, lang_ini=None):
     """A minimal UDF disc the way Windows ISOs are laid out: anchor at 256,
     one partition, the file set, then sources/<wim_name> in two extents."""
     blocks = {}
@@ -67,6 +67,10 @@ def udf_image(path, wim_name="install.wim", wim_bytes=b"", cut=None, extra=None)
     if extra:
         root_dir += fid(extra, 5)
     sources_dir = fid("", 1, parent=True) + fid("boot.wim", 9) + fid(wim_name, 5)
+    if lang_ini is not None:
+        sources_dir += fid("lang.ini", 7)
+        blocks[7] = file_entry(len(lang_ini), [(8, len(lang_ini))])
+        blocks[8] = lang_ini
     fsd = tagged(256)
     struct.pack_into("<II", fsd, 400, SECTOR, 1)
     blocks[0] = fsd
@@ -198,6 +202,23 @@ class IsoCheck(unittest.TestCase):
             self.assertNotIn(chr(0x2013), text)
             for word in ("ISO", "WIM", "UDF", "x64", "edition"):
                 self.assertNotIn(word, text, name)
+
+
+    def test_the_languages_windows_setup_speaks(self):
+        ini = "[Available UI Languages]\r\nen-US = 3\r\n\r\n[Fallback Languages]\r\nen-US = en-us\r\nfr-FR = en-us\r\n"
+        for raw in (ini.encode(), ini.encode("utf-8-sig"), ini.encode("utf-16")):
+            udf_image(self.path, wim_bytes=wim(CONSUMER), lang_ini=raw)
+            self.assertEqual(isocheck.setup_languages(self.path), ["en-US"])
+        # Without the list, the languages of the Windows on the disc.
+        udf_image(self.path, wim_bytes=wim(CONSUMER))
+        self.assertEqual(isocheck.setup_languages(self.path), ["en-GB"])
+        self.assertEqual(isocheck.setup_languages(self.path + ".gone"), [])
+
+    def test_the_closest_language_on_the_disc(self):
+        for wanted, disc, used in (("en-GB", ["en-US"], "en-US"), ("en-CA", ["en-GB"], "en-GB"), ("de-AT", ["de-DE"], "de-DE"),
+                                   ("en-GB", ["en-US", "en-GB"], "en-GB"), ("fr-BE", ["en-US", "fr-FR"], "fr-FR"),
+                                   ("sr-RS", ["sr-Latn-RS"], "sr-Latn-RS"), ("cy-GB", ["en-GB"], "en-GB"), ("nl-NL", [], "nl-NL")):
+            self.assertEqual(isocheck.closest_language(wanted, disc), used)
 
 
 class ProImage(unittest.TestCase):

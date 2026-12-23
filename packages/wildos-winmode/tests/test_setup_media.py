@@ -9,6 +9,7 @@ import subprocess
 import tempfile
 import time
 import unittest
+import xml.etree.ElementTree as ET
 
 from winmode import setup
 
@@ -389,6 +390,8 @@ class SlowStart(unittest.TestCase):
         self.s = setup.Setup(Svc())
         self.s.prepare_start = lambda domain: "running"
         self.s.press_to_boot = lambda domain: None
+        self.s.setup_language = lambda: "en-GB"
+        self.s.save(setup_language="en-GB")
 
     def tearDown(self):
         (setup.DISK, setup.virsh.state, setup.virsh.run, setup.virsh.read_bytes, setup.qga.ping,
@@ -445,6 +448,15 @@ class SlowStart(unittest.TestCase):
         # Try again begins from the installer, not from the stuck Windows.
         self.assertIsNone(self.s.rec.get("install_started"))
 
+    def test_an_answer_file_for_another_language_is_made_again(self):
+        # Issue 451: Windows Setup on its language page, start after start.
+        self.loads()
+        self.s.save(setup_language=None)
+        with self.assertRaises(setup.Redo):
+            self.s.step_install()
+        self.assertEqual(self.resets, [])
+        self.assertEqual(len(self.shots), 1)
+
     def test_an_own_file_that_stops_suggests_the_download(self):
         self.loads()
         self.s.save(iso={"path": "/x.iso"})
@@ -498,6 +510,50 @@ class SlowStart(unittest.TestCase):
             self.assertGreater(self.clock[0] - began, setup.INSTALL_BUSY_LIMIT)
         finally:
             setup.disk_used, setup.time.monotonic = saved, clock
+
+
+class AnswerFile(unittest.TestCase):
+    def answers(self, pc, disc):
+        tmp = tempfile.mkdtemp()
+        saved = (setup.SECRETS, setup.TEMPLATES, setup.host_locale, setup.isocheck.setup_languages, setup.log_file)
+        setup.SECRETS = tmp
+        setup.TEMPLATES = os.path.join(os.path.dirname(__file__), "..", "data", "templates")
+        setup.host_locale = lambda: (pc, "0809:00000809", "GMT Standard Time")
+        setup.isocheck.setup_languages = lambda path: disc
+        setup.log_file = lambda text: None
+        try:
+            with open(os.path.join(tmp, "key"), "w") as f:
+                f.write(setup.GENERIC_PRO_KEY + "\n")
+            svc = Svc()
+            svc.new_guest_password = lambda: "Passw0rd"
+            s = setup.Setup(svc)
+            self.assertEqual(s.answer_file(tmp), pc)
+            root = ET.parse(os.path.join(tmp, "autounattend.xml")).getroot()
+        finally:
+            (setup.SECRETS, setup.TEMPLATES, setup.host_locale, setup.isocheck.setup_languages, setup.log_file) = saved
+            shutil.rmtree(tmp, ignore_errors=True)
+        ns = "{urn:schemas-microsoft-com:unattend}"
+        found = {}
+        for part in root.findall(ns + "settings"):
+            for name in ("UILanguage", "SystemLocale", "UserLocale"):
+                found[part.get("pass"), name] = {n.text for n in part.iter(ns + name)}
+        return s.rec["setup_language"], found
+
+    def test_setup_is_asked_for_a_language_the_disc_has(self):
+        used, found = self.answers("en-GB", ["en-US"])
+        self.assertEqual(used, "en-US")
+        for name in ("UILanguage", "SystemLocale", "UserLocale"):
+            self.assertEqual(found["windowsPE", name], {"en-US"})
+        self.assertEqual(found["oobeSystem", "UILanguage"], {"en-US"})
+        # Dates and numbers stay this PC's.
+        self.assertEqual(found["oobeSystem", "UserLocale"], {"en-GB"})
+        self.assertEqual(found["oobeSystem", "SystemLocale"], {"en-GB"})
+
+    def test_the_pcs_own_language_when_the_disc_has_it_or_cant_be_read(self):
+        for disc in (["en-GB"], []):
+            used, found = self.answers("en-GB", disc)
+            self.assertEqual(used, "en-GB")
+            self.assertEqual(found["windowsPE", "UILanguage"], {"en-GB"})
 
 
 class OldProcessors(unittest.TestCase):

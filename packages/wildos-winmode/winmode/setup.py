@@ -2068,6 +2068,10 @@ class Setup:
                     continue
                 self.save_screen(domain, f"after {int(waited)} s Windows Setup had written {size_text(used)} and read "
                                          f"{size_text(read)} from the installer")
+                if loaded and self.rec.get("setup_language") != self.setup_language():
+                    # An answer file from before an update, or from before
+                    # the disc changed, would only stop at the same page.
+                    raise Redo("install", "the answer file asks Windows Setup for a language its disc may not have")
                 if loaded and tries >= LOADED_TRIES:
                     self.setup_stuck()
                 if tries >= BOOT_TRIES:
@@ -2238,8 +2242,19 @@ class Setup:
             account, lang = self.cfg["account"], self.answer_file(work)
         self.payload_files(work, account, lang)
 
+    def setup_language(self):
+        """The language to ask Windows Setup for. Asked for one its disc
+        doesn't have, it stops on its language page with nobody to answer:
+        Microsoft makes one English disc for everywhere outside the US and
+        one German disc for Austria too, and the PC's language can have
+        changed since the disc was downloaded."""
+        return isocheck.closest_language(host_locale()[0], isocheck.setup_languages(WINDOWS_ISO))
+
     def answer_file(self, work):
         lang, keyboard, tz = host_locale()
+        setup_lang = self.setup_language()
+        self.save(setup_language=setup_lang)
+        log(f"Windows Setup will use {setup_lang}; this PC uses {lang}")
         pw = self.svc.new_guest_password()
         with open(os.path.join(SECRETS, "key")) as f:
             key = f.read().strip()
@@ -2249,7 +2264,7 @@ class Setup:
         self.svc.save_state()
         with open(os.path.join(work, "autounattend.xml"), "w", encoding="utf-8") as f:
             f.write(render("autounattend.xml.in", {
-                "LANG": lang, "INPUT_LOCALE": keyboard, "TIMEZONE": xml_escape(tz), "COMPUTER_NAME": computer,
+                "LANG": lang, "SETUP_LANG": setup_lang, "INPUT_LOCALE": keyboard, "TIMEZONE": xml_escape(tz), "COMPUTER_NAME": computer,
                 "ACCOUNT": self.cfg["account"], "PASSWORD": xml_escape(pw), "PRODUCT_KEY": key, "FULL_NAME": "Wild OS"}))
         return lang
 

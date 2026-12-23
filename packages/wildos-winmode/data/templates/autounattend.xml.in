@@ -6,16 +6,20 @@
   generator, packages/wildos-winmode/src/unattend.cpp.
 -->
 <unattend xmlns="urn:schemas-microsoft-com:unattend" xmlns:wcm="http://schemas.microsoft.com/WMIConfig/2002/State">
+  <!--
+    SETUP_LANG is a language the Windows disc has, which may not be this
+    PC's: asked for any other, Windows Setup stops on its language page.
+  -->
   <settings pass="windowsPE">
     <component name="Microsoft-Windows-International-Core-WinPE" processorArchitecture="amd64" publicKeyToken="31bf3856ad364e35" language="neutral" versionScope="nonSxS">
       <SetupUILanguage>
-        <UILanguage>@LANG@</UILanguage>
+        <UILanguage>@SETUP_LANG@</UILanguage>
       </SetupUILanguage>
       <InputLocale>@INPUT_LOCALE@</InputLocale>
-      <SystemLocale>@LANG@</SystemLocale>
-      <UILanguage>@LANG@</UILanguage>
+      <SystemLocale>@SETUP_LANG@</SystemLocale>
+      <UILanguage>@SETUP_LANG@</UILanguage>
       <UILanguageFallback>en-US</UILanguageFallback>
-      <UserLocale>@LANG@</UserLocale>
+      <UserLocale>@SETUP_LANG@</UserLocale>
     </component>
     <!--
       Setup needs the virtio disk driver to see the disk at all. The drivers
@@ -94,7 +98,7 @@
     <component name="Microsoft-Windows-International-Core" processorArchitecture="amd64" publicKeyToken="31bf3856ad364e35" language="neutral" versionScope="nonSxS">
       <InputLocale>@INPUT_LOCALE@</InputLocale>
       <SystemLocale>@LANG@</SystemLocale>
-      <UILanguage>@LANG@</UILanguage>
+      <UILanguage>@SETUP_LANG@</UILanguage>
       <UILanguageFallback>en-US</UILanguageFallback>
       <UserLocale>@LANG@</UserLocale>
     </component>

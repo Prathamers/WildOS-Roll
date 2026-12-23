@@ -1,3 +1,10 @@
+wildos-winmode (0.3.79) trixie; urgency=medium
+
+  * Windows Setup is asked for a language its disc has. Asked for another,
+    it stopped on its language page every time (#451).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 23 Dec 2026 11:00:00 +0000
+
 wildos-winmode (0.3.78) trixie; urgency=medium
 
   * One app in Windows mode can be kept off the internet, with Windows' own
