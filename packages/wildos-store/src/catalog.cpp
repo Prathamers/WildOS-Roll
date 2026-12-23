@@ -7,6 +7,7 @@
 #include "localpackage.h"
 #include "packagekitbackend.h"
 #include "packagesizes.h"
+#include "sources.h"
 #include "steaminstaller.h"
 #include "storeapp.h"
 #include "timing.h"
@@ -641,6 +642,7 @@ Catalog::Catalog(QObject *parent)
     connect(m_flatpak, &FlatpakBackend::progress, this, &Catalog::onProgress);
     connect(m_flatpak, &FlatpakBackend::finished, this, &Catalog::onFinished);
     connect(m_flatpak, &FlatpakBackend::planReady, this, &Catalog::onPlan);
+    connect(m_flatpak, &FlatpakBackend::sourceFinished, this, &Catalog::onSourceFinished);
     connect(m_flatpak, &FlatpakBackend::metadataReady, this, [this](const QString &appId, const QString &remote, const QString &metadata) {
         for (auto it = m_detailsAsked.begin(); it != m_detailsAsked.end(); ++it) {
             if (it.key().endsWith(QLatin1Char('/') + appId)) {
@@ -775,6 +777,14 @@ static bool aptKnows(const QString &package)
     return apt.exitCode() == 0 && apt.readAllStandardOutput().contains("Package: ");
 }
 
+// The .flatpakrepo of a curated app's own source, inside the binary so it
+// can't be changed on the PC.
+static QByteArray ownSourceFile(const QString &name)
+{
+    QFile file(QStringLiteral(":/qt/qml/WildOS/Store/data/sources/%1.flatpakrepo").arg(name));
+    return file.open(QIODevice::ReadOnly) ? file.readAll() : QByteArray();
+}
+
 void Catalog::loadCurated()
 {
     // The installed copy wins so the list can be tuned without a rebuild;
@@ -808,6 +818,12 @@ void Catalog::loadCurated()
         c.optional = o.value(QStringLiteral("optional")).toBool();
         c.vendorOnly = o.value(QStringLiteral("vendorOnly")).toBool();
         c.installer = o.value(QStringLiteral("installer")).toString();
+        c.source = o.value(QStringLiteral("source")).toString();
+        c.sourceTitle = o.value(QStringLiteral("sourceTitle")).toString();
+        c.unsandboxed = o.value(QStringLiteral("unsandboxed")).toBool();
+        if (!c.source.isEmpty()) {
+            c.sourceUrl = Sources::parse(ownSourceFile(c.source), c.source, {}, {}).url;
+        }
         c.swapTitle = o.value(QStringLiteral("swapTitle")).toString();
         c.swapText = o.value(QStringLiteral("swapText")).toString();
         c.description = o.value(QStringLiteral("description")).toString();
@@ -1352,6 +1368,9 @@ QString Catalog::flatRemote(const QString &key) const
     if (!chosen.isEmpty() && r->flatRemotes.contains(chosen)) {
         return chosen;
     }
+    if (r->flatRemotes.isEmpty() && r->curated && !r->curated->source.isEmpty()) {
+        return ownSource(*r->curated);
+    }
     return r->flatRemotes.value(0, QString::fromLatin1(flathubRemote));
 }
 
@@ -1383,6 +1402,11 @@ QString Catalog::sourceTitle(const QString &remote) const
     for (const FlatpakUpdate &u : m_flatpak->pendingUpdates()) {
         if (u.origin == remote) {
             return u.originTitle;
+        }
+    }
+    for (const Curated &c : std::as_const(m_curated)) {
+        if (c.source == remote && !c.sourceTitle.isEmpty()) {
+            return c.sourceTitle;
         }
     }
     return remote == QLatin1String(flathubRemote) ? QStringLiteral("Flathub") : remote;
@@ -1464,6 +1488,68 @@ bool Catalog::runsInstaller(const QString &key) const
     return std::any_of(m_jobs.cbegin(), m_jobs.cend(), [&key](const Job &j) {
         return j.running && !j.installer.isEmpty() && j.keys.contains(key);
     });
+}
+
+QString Catalog::ownSource(const Curated &c, bool *here, bool *enabled) const
+{
+    const auto plain = [](QString url) {
+        url = url.trimmed().toLower();
+        while (url.endsWith(QLatin1Char('/'))) {
+            url.chop(1);
+        }
+        return url;
+    };
+    for (const FlatpakSource &s : m_flatpak->sources()) {
+        if (!s.system && !s.fromFile && !c.sourceUrl.isEmpty() && plain(s.url) == plain(c.sourceUrl)) {
+            if (here) {
+                *here = true;
+            }
+            if (enabled) {
+                *enabled = s.enabled;
+            }
+            return s.name;
+        }
+    }
+    return c.source;
+}
+
+bool Catalog::needsSource(const QString &key) const
+{
+    const Record *r = record(key);
+    if (!r || !r->curated || r->curated->source.isEmpty() || !r->flatRemotes.isEmpty() || isInstalled(key)) {
+        return false;
+    }
+    bool here = false;
+    bool enabled = false;
+    ownSource(*r->curated, &here, &enabled);
+    return !here || !enabled;
+}
+
+void Catalog::onSourceFinished(const QString &op, const QString &name, bool ok, const QString &error)
+{
+    if (op != QLatin1String("add") && op != QLatin1String("enable")) {
+        return;
+    }
+    // onFinished changes the list of jobs, so theirs are gathered first.
+    QList<int> ended;
+    FlatpakBatch batch;
+    for (Job &j : m_jobs) {
+        if (j.awaiting != name) {
+            continue;
+        }
+        j.awaiting.clear();
+        if (ok && !m_cancelled.contains(j.id)) {
+            batch.append({j.id, j.remote, j.targets.value(0)});
+        } else {
+            ended << j.id;
+        }
+    }
+    if (!batch.isEmpty()) {
+        m_flatpak->install(batch);
+    }
+    for (int id : std::as_const(ended)) {
+        onFinished(id, false, m_cancelled.contains(id) ? QString::fromLatin1(cancelledMarker) : error);
+    }
 }
 
 bool Catalog::needsRestart(const QString &key) const
@@ -2111,6 +2197,10 @@ void Catalog::fetchDetails(const QString &key)
     if (usesInstaller(key) && !isInstalled(key)) {
         return;
     }
+    // Nothing to ask until its source is here.
+    if (needsSource(key)) {
+        return;
+    }
     if (from == QLatin1String("apt")) {
         m_packagekit->fetchDetails(key, r->packages);
     } else if (from == QLatin1String("flatpak") && !r->flatpakId.isEmpty()) {
@@ -2580,9 +2670,23 @@ void Catalog::start(const QList<int> &ids)
             removeSystemFlatpak(j->id, j->targets.value(0));
         } else if (j->source == QLatin1String("flatpak")) {
             switch (j->kind) {
-            case JobKind::Install:
-                batch.append({j->id, j->remote, j->targets.value(0)});
+            case JobKind::Install: {
+                const QString key = j->keys.value(0);
+                if (!needsSource(key)) {
+                    batch.append({j->id, j->remote, j->targets.value(0)});
+                    break;
+                }
+                bool here = false;
+                const Curated &c = *record(key)->curated;
+                j->awaiting = ownSource(c, &here);
+                j->remote = j->awaiting;
+                if (here) {
+                    m_flatpak->setSourceEnabled(j->awaiting, true);
+                } else {
+                    m_flatpak->addSource(j->awaiting, ownSourceFile(c.source));
+                }
                 break;
+            }
             case JobKind::Remove:
                 m_flatpak->uninstall(j->id, j->targets.value(0));
                 break;

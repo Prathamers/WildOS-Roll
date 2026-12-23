@@ -317,6 +317,18 @@
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
             <translation>%1 šajā datorā ir divreiz no Flathub, vienreiz jums un vienreiz visiem. Sadaļā Atinstalēt varat izvēlēties, kuru noņemt.</translation>
         </message>
+        <message>
+            <source>%1 can run programs outside its sandbox, so it can reach everything your account can.</source>
+            <translation>%1 var palaist programmas ārpus savas smilškastes, tāpēc var piekļūt visam, kam var piekļūt jūsu konts.</translation>
+        </message>
+        <message>
+            <source>Get adds %1's own source to the Store, and updates come from there.</source>
+            <translation>Instalējot veikalam tiek pievienots %1 pašu avots, un atjauninājumi nāk no turienes.</translation>
+        </message>
+        <message>
+            <source>What the app can reach shows here once it's installed.</source>
+            <translation>Kam lietotne var piekļūt, šeit būs redzams pēc instalēšanas.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -1238,6 +1250,22 @@
         <message>
             <source>The screen, pump and fans of an NZXT Kraken.</source>
             <translation>NZXT Kraken ekrāns, sūknis un ventilatori.</translation>
+        </message>
+        <message>
+            <source>Make AI images and video</source>
+            <translation>Veido attēlus un video ar MI</translation>
+        </message>
+        <message>
+            <source>ArtCraft Studio is a workspace for making AI images and video with the AI services you connect to it.</source>
+            <translation>ArtCraft Studio ir darba vide attēlu un video veidošanai ar MI pakalpojumiem, ko tai pievienojat.</translation>
+        </message>
+        <message>
+            <source>Office, photo and design apps from ArtCraft</source>
+            <translation>ArtCraft biroja, foto un dizaina lietotnes</translation>
+        </message>
+        <message>
+            <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
+            <translation>Instalē ArtCraft bezmaksas lietotnes, piemēram, WordCraft, GridCraft, PhotoCraft un PdfCraft, un uztur tās atjauninātas.</translation>
         </message>
     </context>
     <context>

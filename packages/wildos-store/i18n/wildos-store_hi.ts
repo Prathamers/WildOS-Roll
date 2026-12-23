@@ -317,6 +317,18 @@
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
             <translation>%1 इस पीसी पर Flathub से दो बार है, एक बार आपके लिए और एक बार सबके लिए। अनइंस्टॉल करें से आप चुन सकते हैं कि कौन-सा हटाना है।</translation>
         </message>
+        <message>
+            <source>%1 can run programs outside its sandbox, so it can reach everything your account can.</source>
+            <translation>%1 अपने सैंडबॉक्स के बाहर प्रोग्राम चला सकता है, इसलिए यह उन सभी चीज़ों तक पहुँच सकता है जिन तक आपका खाता पहुँच सकता है।</translation>
+        </message>
+        <message>
+            <source>Get adds %1's own source to the Store, and updates come from there.</source>
+            <translation>इंस्टॉल करने पर %1 का अपना स्रोत स्टोर में जुड़ जाता है और अपडेट वहीं से आते हैं।</translation>
+        </message>
+        <message>
+            <source>What the app can reach shows here once it's installed.</source>
+            <translation>ऐप किन चीज़ों तक पहुँच सकता है, यह इंस्टॉल होने के बाद यहाँ दिखेगा।</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -1238,6 +1250,22 @@
         <message>
             <source>The screen, pump and fans of an NZXT Kraken.</source>
             <translation>NZXT Kraken की स्क्रीन, पंप और पंखे।</translation>
+        </message>
+        <message>
+            <source>Make AI images and video</source>
+            <translation>AI से इमेज और वीडियो बनाएँ</translation>
+        </message>
+        <message>
+            <source>ArtCraft Studio is a workspace for making AI images and video with the AI services you connect to it.</source>
+            <translation>ArtCraft Studio एक वर्कस्पेस है, जिसमें आप अपनी जोड़ी हुई AI सेवाओं से इमेज और वीडियो बनाते हैं।</translation>
+        </message>
+        <message>
+            <source>Office, photo and design apps from ArtCraft</source>
+            <translation>ArtCraft के ऑफ़िस, फ़ोटो और डिज़ाइन ऐप</translation>
+        </message>
+        <message>
+            <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
+            <translation>ArtCraft के मुफ़्त ऐप, जैसे WordCraft, GridCraft, PhotoCraft और PdfCraft, इंस्टॉल करता है और उन्हें अपडेट रखता है।</translation>
         </message>
     </context>
     <context>

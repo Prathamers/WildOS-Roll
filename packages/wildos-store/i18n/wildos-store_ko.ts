@@ -317,6 +317,18 @@
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
             <translation>%1이(가) 이 PC에 Flathub에서 두 번 있습니다. 한 번은 나만, 한 번은 모든 사용자용입니다. 제거에서 어느 쪽을 지울지 고를 수 있습니다.</translation>
         </message>
+        <message>
+            <source>%1 can run programs outside its sandbox, so it can reach everything your account can.</source>
+            <translation>%1은(는) 샌드박스 밖에서 프로그램을 실행할 수 있으므로 내 계정이 접근할 수 있는 모든 것에 접근할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Get adds %1's own source to the Store, and updates come from there.</source>
+            <translation>설치하면 %1의 자체 소스가 스토어에 추가되고 업데이트도 그곳에서 받습니다.</translation>
+        </message>
+        <message>
+            <source>What the app can reach shows here once it's installed.</source>
+            <translation>앱이 접근할 수 있는 항목은 설치 후 여기에 표시됩니다.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -1238,6 +1250,22 @@
         <message>
             <source>The screen, pump and fans of an NZXT Kraken.</source>
             <translation>NZXT Kraken의 화면, 펌프 및 팬.</translation>
+        </message>
+        <message>
+            <source>Make AI images and video</source>
+            <translation>AI로 이미지와 동영상 만들기</translation>
+        </message>
+        <message>
+            <source>ArtCraft Studio is a workspace for making AI images and video with the AI services you connect to it.</source>
+            <translation>ArtCraft Studio는 연결한 AI 서비스로 이미지와 동영상을 만드는 작업 공간입니다.</translation>
+        </message>
+        <message>
+            <source>Office, photo and design apps from ArtCraft</source>
+            <translation>ArtCraft의 오피스, 사진 및 디자인 앱</translation>
+        </message>
+        <message>
+            <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
+            <translation>WordCraft, GridCraft, PhotoCraft, PdfCraft 등 ArtCraft의 무료 앱을 설치하고 최신 상태로 유지합니다.</translation>
         </message>
     </context>
     <context>

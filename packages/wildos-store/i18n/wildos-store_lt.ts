@@ -317,6 +317,18 @@
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
             <translation>%1 šiame kompiuteryje yra du kartus iš Flathub: kartą jums ir kartą visiems. Skiltyje Pašalinti galite pasirinkti, kurią šalinti.</translation>
         </message>
+        <message>
+            <source>%1 can run programs outside its sandbox, so it can reach everything your account can.</source>
+            <translation>%1 gali paleisti programas už savo smėliadėžės ribų, todėl gali pasiekti viską, ką gali pasiekti jūsų paskyra.</translation>
+        </message>
+        <message>
+            <source>Get adds %1's own source to the Store, and updates come from there.</source>
+            <translation>Įdiegiant į parduotuvę pridedamas nuosavas %1 šaltinis ir naujinimai gaunami iš jo.</translation>
+        </message>
+        <message>
+            <source>What the app can reach shows here once it's installed.</source>
+            <translation>Ką programa gali pasiekti, bus rodoma čia, kai ji bus įdiegta.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -1238,6 +1250,22 @@
         <message>
             <source>The screen, pump and fans of an NZXT Kraken.</source>
             <translation>NZXT Kraken ekranas, siurblys ir ventiliatoriai.</translation>
+        </message>
+        <message>
+            <source>Make AI images and video</source>
+            <translation>Kurkite vaizdus ir vaizdo įrašus su DI</translation>
+        </message>
+        <message>
+            <source>ArtCraft Studio is a workspace for making AI images and video with the AI services you connect to it.</source>
+            <translation>„ArtCraft Studio“ yra darbo aplinka vaizdams ir vaizdo įrašams kurti naudojant prijungtas DI paslaugas.</translation>
+        </message>
+        <message>
+            <source>Office, photo and design apps from ArtCraft</source>
+            <translation>„ArtCraft“ biuro, nuotraukų ir dizaino programos</translation>
+        </message>
+        <message>
+            <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
+            <translation>Įdiegia nemokamas „ArtCraft“ programas, tokias kaip WordCraft, GridCraft, PhotoCraft ir PdfCraft, ir jas atnaujina.</translation>
         </message>
     </context>
     <context>

@@ -317,6 +317,18 @@
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
             <translation>%1 在這台電腦上有兩份來自 Flathub，一份為你安裝，一份為所有人安裝。在「解除安裝」中可以選擇要移除哪一個。</translation>
         </message>
+        <message>
+            <source>%1 can run programs outside its sandbox, so it can reach everything your account can.</source>
+            <translation>%1 可以在沙箱之外執行程式，因此能存取您的帳戶可以存取的一切內容。</translation>
+        </message>
+        <message>
+            <source>Get adds %1's own source to the Store, and updates come from there.</source>
+            <translation>安裝時會將 %1 自己的來源加入商店，更新也來自那裡。</translation>
+        </message>
+        <message>
+            <source>What the app can reach shows here once it's installed.</source>
+            <translation>安裝後，這裡會顯示該應用程式可以存取的內容。</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -1238,6 +1250,22 @@
         <message>
             <source>The screen, pump and fans of an NZXT Kraken.</source>
             <translation>NZXT Kraken 的螢幕、水泵和風扇。</translation>
+        </message>
+        <message>
+            <source>Make AI images and video</source>
+            <translation>用 AI 製作圖片和影片</translation>
+        </message>
+        <message>
+            <source>ArtCraft Studio is a workspace for making AI images and video with the AI services you connect to it.</source>
+            <translation>ArtCraft Studio 是一個工作空間，可使用您連接的 AI 服務製作圖片和影片。</translation>
+        </message>
+        <message>
+            <source>Office, photo and design apps from ArtCraft</source>
+            <translation>ArtCraft 的辦公、相片和設計應用程式</translation>
+        </message>
+        <message>
+            <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
+            <translation>安裝 ArtCraft 的免費應用程式，例如 WordCraft、GridCraft、PhotoCraft 和 PdfCraft，並保持更新。</translation>
         </message>
     </context>
     <context>

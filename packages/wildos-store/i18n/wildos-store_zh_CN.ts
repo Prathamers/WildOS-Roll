@@ -317,6 +317,18 @@
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
             <translation>%1 在这台电脑上有两份来自 Flathub，一份为你安装，一份为所有人安装。在“卸载”中可以选择删除哪一个。</translation>
         </message>
+        <message>
+            <source>%1 can run programs outside its sandbox, so it can reach everything your account can.</source>
+            <translation>%1 可以在沙盒之外运行程序，因此能访问您的帐户可以访问的一切内容。</translation>
+        </message>
+        <message>
+            <source>Get adds %1's own source to the Store, and updates come from there.</source>
+            <translation>安装时会将 %1 自己的来源添加到商店，更新也来自那里。</translation>
+        </message>
+        <message>
+            <source>What the app can reach shows here once it's installed.</source>
+            <translation>安装后，此处会显示该应用可以访问的内容。</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -1238,6 +1250,22 @@
         <message>
             <source>The screen, pump and fans of an NZXT Kraken.</source>
             <translation>NZXT Kraken 的屏幕、水泵和风扇。</translation>
+        </message>
+        <message>
+            <source>Make AI images and video</source>
+            <translation>用 AI 制作图片和视频</translation>
+        </message>
+        <message>
+            <source>ArtCraft Studio is a workspace for making AI images and video with the AI services you connect to it.</source>
+            <translation>ArtCraft Studio 是一个工作空间，可使用您连接的 AI 服务制作图片和视频。</translation>
+        </message>
+        <message>
+            <source>Office, photo and design apps from ArtCraft</source>
+            <translation>ArtCraft 的办公、照片和设计应用</translation>
+        </message>
+        <message>
+            <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
+            <translation>安装 ArtCraft 的免费应用，例如 WordCraft、GridCraft、PhotoCraft 和 PdfCraft，并保持更新。</translation>
         </message>
     </context>
     <context>

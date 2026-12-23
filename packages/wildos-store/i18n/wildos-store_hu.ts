@@ -317,6 +317,18 @@
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
             <translation>A(z) %1 ezen a gépen kétszer is megvan a Flathubról, egyszer Önnek és egyszer mindenkinek. Az Eltávolításnál kiválaszthatja, melyiket távolítja el.</translation>
         </message>
+        <message>
+            <source>%1 can run programs outside its sandbox, so it can reach everything your account can.</source>
+            <translation>A(z) %1 a homokozóján kívül is futtathat programokat, így mindenhez hozzáfér, amihez a fiókja is.</translation>
+        </message>
+        <message>
+            <source>Get adds %1's own source to the Store, and updates come from there.</source>
+            <translation>A telepítés hozzáadja az áruházhoz a(z) %1 saját forrását, és a frissítések onnan érkeznek.</translation>
+        </message>
+        <message>
+            <source>What the app can reach shows here once it's installed.</source>
+            <translation>Hogy az alkalmazás mihez fér hozzá, itt látható majd a telepítés után.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -1238,6 +1250,22 @@
         <message>
             <source>The screen, pump and fans of an NZXT Kraken.</source>
             <translation>Egy NZXT Kraken kijelzője, szivattyúja és ventilátorai.</translation>
+        </message>
+        <message>
+            <source>Make AI images and video</source>
+            <translation>Képek és videók készítése MI-vel</translation>
+        </message>
+        <message>
+            <source>ArtCraft Studio is a workspace for making AI images and video with the AI services you connect to it.</source>
+            <translation>Az ArtCraft Studio munkaterület képek és videók készítéséhez a hozzá csatlakoztatott MI-szolgáltatásokkal.</translation>
+        </message>
+        <message>
+            <source>Office, photo and design apps from ArtCraft</source>
+            <translation>Irodai, fotós és tervezőalkalmazások az ArtCrafttól</translation>
+        </message>
+        <message>
+            <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
+            <translation>Telepíti az ArtCraft ingyenes alkalmazásait, például a WordCraft, GridCraft, PhotoCraft és PdfCraft alkalmazást, és naprakészen tartja őket.</translation>
         </message>
     </context>
     <context>

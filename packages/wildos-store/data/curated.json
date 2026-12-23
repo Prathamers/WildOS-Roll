@@ -77,6 +77,53 @@
     ],
     "apps": [
         {
+            "key": "artcraft-launcher",
+            "name": "ArtCraft Launcher",
+            "ids": [
+                "ai.storyteller.artcraft-launcher"
+            ],
+            "flatpak": "ai.storyteller.artcraft-launcher",
+            "prefer": "flatpak",
+            "source": "artcraft-oci",
+            "sourceTitle": "ArtCraft",
+            "unsandboxed": true,
+            "tagline": "Office, photo and design apps from ArtCraft",
+            "description": "Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.",
+            "aliases": [
+                "art craft",
+                "wordcraft",
+                "gridcraft",
+                "deckcraft",
+                "photocraft",
+                "pdfcraft",
+                "vectorcraft",
+                "designcraft"
+            ],
+            "icon": "artcraft-launcher",
+            "category": "graphics"
+        },
+        {
+            "key": "artcraft-studio",
+            "name": "ArtCraft Studio",
+            "ids": [
+                "ai.artcraft.app"
+            ],
+            "flatpak": "ai.artcraft.app",
+            "prefer": "flatpak",
+            "source": "artcraft-oci",
+            "sourceTitle": "ArtCraft",
+            "tagline": "Make AI images and video",
+            "description": "ArtCraft Studio is a workspace for making AI images and video with the AI services you connect to it.",
+            "aliases": [
+                "art craft",
+                "ai art",
+                "ai images",
+                "ai video"
+            ],
+            "icon": "artcraft-studio",
+            "category": "graphics"
+        },
+        {
             "key": "krita",
             "name": "Krita",
             "ids": [

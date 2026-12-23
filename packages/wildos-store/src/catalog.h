@@ -62,6 +62,15 @@ struct Curated {
     // Steam with what it needs to start, see SteamInstaller). Its packages
     // are the ones that count as installed, whichever is there.
     QString installer;
+    // From its maker's own Flatpak source rather than Flathub (ArtCraft):
+    // the name of a file in data/sources, and what to call it. Get adds the
+    // source for this person first, so nobody else's PC ever asks it.
+    QString source;
+    QString sourceTitle;
+    QString sourceUrl;
+    // Its permissions let it run programs outside its sandbox
+    // (org.freedesktop.Flatpak), so its page doesn't call it sandboxed.
+    bool unsandboxed = false;
     QString chip;
     // One of ours that does not come with Wild OS: offered, never put on
     // a PC by Reinstall all.
@@ -317,6 +326,8 @@ public:
     // stopped part way.
     bool usesInstaller(const QString &key) const;
     bool runsInstaller(const QString &key) const;
+    // Get adds the app's own source first (curated source).
+    bool needsSource(const QString &key) const;
     // Steam and 32-bit apps is on, but only from the next start-up, so an
     // app that needs it (Steam) can't open yet.
     bool needsRestart(const QString &key) const;
@@ -364,6 +375,8 @@ private:
         QString remote;
         // Installed by this helper instead of PackageKit.
         QString installer;
+        // Waiting for this source to be added or switched on first.
+        QString awaiting;
         bool running = false;
         bool all = false;
         // An update to the Flatpak installation everyone shares.
@@ -386,6 +399,10 @@ private:
     void start(const QList<int> &ids);
     void onProgress(int job, int percent, const QString &phase, const QString &detail, qint64 done, qint64 total);
     void onFinished(int job, bool ok, const QString &error);
+    // The name of a curated app's own source on this PC: the person may
+    // have added it already, under another name.
+    QString ownSource(const Curated &c, bool *here = nullptr, bool *enabled = nullptr) const;
+    void onSourceFinished(const QString &op, const QString &name, bool ok, const QString &error);
     void onPlan(const QString &appId, const QString &remote, const FlatpakPlan &plan);
     bool loadDetails(const QString &key);
     void saveDetails(const QString &key);

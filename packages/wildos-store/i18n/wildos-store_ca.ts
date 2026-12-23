@@ -317,6 +317,18 @@
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
             <translation>%1 és en aquest PC dues vegades des de Flathub, una per a tu i una per a tothom. Desinstal·la et deixa triar quina treure.</translation>
         </message>
+        <message>
+            <source>%1 can run programs outside its sandbox, so it can reach everything your account can.</source>
+            <translation>%1 pot executar programes fora del seu entorn aïllat, de manera que pot accedir a tot allò a què accedeix el teu compte.</translation>
+        </message>
+        <message>
+            <source>Get adds %1's own source to the Store, and updates come from there.</source>
+            <translation>En instal·lar-la, s'afegeix la font pròpia de %1 a la botiga i les actualitzacions venen d'allà.</translation>
+        </message>
+        <message>
+            <source>What the app can reach shows here once it's installed.</source>
+            <translation>Un cop instal·lada, aquí es mostrarà a què pot accedir l'aplicació.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -1238,6 +1250,22 @@
         <message>
             <source>The screen, pump and fans of an NZXT Kraken.</source>
             <translation>La pantalla, la bomba i els ventiladors d'un NZXT Kraken.</translation>
+        </message>
+        <message>
+            <source>Make AI images and video</source>
+            <translation>Crea imatges i vídeos amb IA</translation>
+        </message>
+        <message>
+            <source>ArtCraft Studio is a workspace for making AI images and video with the AI services you connect to it.</source>
+            <translation>ArtCraft Studio és un espai de treball per crear imatges i vídeos amb els serveis d'IA que hi connectis.</translation>
+        </message>
+        <message>
+            <source>Office, photo and design apps from ArtCraft</source>
+            <translation>Aplicacions d'oficina, foto i disseny d'ArtCraft</translation>
+        </message>
+        <message>
+            <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
+            <translation>Instal·la les aplicacions gratuïtes d'ArtCraft, com ara WordCraft, GridCraft, PhotoCraft i PdfCraft, i les manté actualitzades.</translation>
         </message>
     </context>
     <context>

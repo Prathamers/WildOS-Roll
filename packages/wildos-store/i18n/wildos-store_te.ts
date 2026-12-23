@@ -317,6 +317,18 @@
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
             <translation>%1 ఈ PCలో Flathub నుండి రెండుసార్లు ఉంది, ఒకసారి మీ కోసం, ఒకసారి అందరి కోసం. అన్‌ఇన్‌స్టాల్ చేయి ద్వారా దేన్ని తీసివేయాలో ఎంచుకోవచ్చు.</translation>
         </message>
+        <message>
+            <source>%1 can run programs outside its sandbox, so it can reach everything your account can.</source>
+            <translation>%1 తన శాండ్‌బాక్స్ బయట ప్రోగ్రామ్‌లను అమలు చేయగలదు, కాబట్టి మీ ఖాతా యాక్సెస్ చేయగల ప్రతిదాన్నీ అది యాక్సెస్ చేయగలదు.</translation>
+        </message>
+        <message>
+            <source>Get adds %1's own source to the Store, and updates come from there.</source>
+            <translation>ఇన్‌స్టాల్ చేస్తే %1 సొంత మూలం స్టోర్‌కు జోడించబడుతుంది, అప్‌డేట్‌లు అక్కడి నుంచే వస్తాయి.</translation>
+        </message>
+        <message>
+            <source>What the app can reach shows here once it's installed.</source>
+            <translation>యాప్ వేటిని యాక్సెస్ చేయగలదో ఇన్‌స్టాల్ అయిన తర్వాత ఇక్కడ కనిపిస్తుంది.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -1238,6 +1250,22 @@
         <message>
             <source>The screen, pump and fans of an NZXT Kraken.</source>
             <translation>NZXT Kraken స్క్రీన్, పంప్ మరియు ఫ్యాన్‌లు.</translation>
+        </message>
+        <message>
+            <source>Make AI images and video</source>
+            <translation>AIతో చిత్రాలు, వీడియోలు రూపొందించండి</translation>
+        </message>
+        <message>
+            <source>ArtCraft Studio is a workspace for making AI images and video with the AI services you connect to it.</source>
+            <translation>ArtCraft Studio అనేది మీరు కనెక్ట్ చేసే AI సేవలతో చిత్రాలు, వీడియోలు రూపొందించే వర్క్‌స్పేస్.</translation>
+        </message>
+        <message>
+            <source>Office, photo and design apps from ArtCraft</source>
+            <translation>ArtCraft అందించే ఆఫీస్, ఫోటో, డిజైన్ యాప్‌లు</translation>
+        </message>
+        <message>
+            <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
+            <translation>WordCraft, GridCraft, PhotoCraft, PdfCraft వంటి ArtCraft ఉచిత యాప్‌లను ఇన్‌స్టాల్ చేసి, వాటిని తాజాగా ఉంచుతుంది.</translation>
         </message>
     </context>
     <context>

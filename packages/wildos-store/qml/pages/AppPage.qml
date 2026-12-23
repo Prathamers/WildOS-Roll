@@ -27,7 +27,7 @@ PageFlick {
     property bool checkGaveUp: false
 
     Timer {
-        running: page.sandboxed && page.app && !page.app.reachKnown && !page.app.permissionsUnknown
+        running: page.sandboxed && page.app && !page.app.needsSource && !page.app.reachKnown && !page.app.permissionsUnknown
         interval: 20000
         onTriggered: page.checkGaveUp = true
     }
@@ -298,7 +298,9 @@ PageFlick {
                 out.push({ label: qsTr("Made by"), value: a.developer, sub: "" });
             }
             out.push(a.openSource ? { label: qsTr("Licence"), value: qsTr("Open source"), sub: a.licence } : { label: qsTr("Licence"), value: qsTr("Free to use"), sub: "" });
-            if (page.sandboxed) {
+            if (page.sandboxed && a.unsandboxed) {
+                out.push({ label: qsTr("Safety"), value: "", icon: "info", sub: qsTr("Runs without a sandbox") });
+            } else if (page.sandboxed) {
                 out.push({ label: qsTr("Safety"), value: "", icon: "shield-check", sub: a.checked ? qsTr("Checked and sandboxed") : qsTr("Sandboxed") });
             }
             return out;
@@ -394,7 +396,7 @@ PageFlick {
         // Flathub apps: what the sandbox lets it reach and what it keeps
         // it from, from the app's own metadata.
         RowLayout {
-            visible: page.sandboxed && page.app && page.app.reachKnown
+            visible: page.sandboxed && page.app && page.app.reachKnown && !page.app.unsandboxed
             Layout.fillWidth: true
             spacing: 16
 
@@ -424,7 +426,25 @@ PageFlick {
         }
 
         ReachCard {
-            visible: page.sandboxed && page.app && !page.app.reachKnown
+            visible: page.sandboxed && page.app && page.app.unsandboxed
+            title: qsTr("Runs without a sandbox")
+            iconName: "info"
+            tint: UI.Style.accent
+            text: page.app ? qsTr("%1 can run programs outside its sandbox, so it can reach everything your account can.").arg(page.app.name) : ""
+        }
+
+        // An app from its maker's own source, before Get has added that.
+        ReachCard {
+            visible: page.sandboxed && page.app && page.app.needsSource && !page.app.reachKnown
+            title: page.app ? qsTr("From %1").arg(page.app.remoteTitle) : ""
+            iconName: "info"
+            tint: UI.Style.accent
+            text: !page.app ? "" : qsTr("Get adds %1's own source to the Store, and updates come from there.").arg(page.app.remoteTitle)
+                + (page.app.unsandboxed ? "" : " " + qsTr("What the app can reach shows here once it's installed."))
+        }
+
+        ReachCard {
+            visible: page.sandboxed && page.app && !page.app.needsSource && !page.app.reachKnown
             readonly property bool failed: page.app && (page.app.permissionsUnknown || page.checkGaveUp)
             title: failed ? qsTr("Couldn't check what it asks for") : qsTr("Checking what it asks for")
             iconName: "info"
@@ -697,7 +717,7 @@ PageFlick {
     // its own build, and updates come from the one it was installed from.
     Column {
         Layout.fillWidth: true
-        visible: page.app !== null && page.sandboxed && page.app.otherSources && page.app.remoteTitle.length > 0 && !page.working
+        visible: page.app !== null && page.sandboxed && !page.app.needsSource && page.app.otherSources && page.app.remoteTitle.length > 0 && !page.working
         spacing: 4
 
         UI.Label {

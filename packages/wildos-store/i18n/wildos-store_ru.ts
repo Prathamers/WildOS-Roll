@@ -317,6 +317,18 @@
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
             <translation>%1 есть на этом компьютере дважды из Flathub: для вас и для всех. В разделе «Удалить» можно выбрать, какую убрать.</translation>
         </message>
+        <message>
+            <source>%1 can run programs outside its sandbox, so it can reach everything your account can.</source>
+            <translation>%1 может запускать программы вне своей песочницы, поэтому имеет доступ ко всему, к чему есть доступ у вашей учётной записи.</translation>
+        </message>
+        <message>
+            <source>Get adds %1's own source to the Store, and updates come from there.</source>
+            <translation>При установке в магазин добавляется собственный источник %1, и обновления приходят оттуда.</translation>
+        </message>
+        <message>
+            <source>What the app can reach shows here once it's installed.</source>
+            <translation>К чему приложение имеет доступ, будет показано здесь после установки.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -1238,6 +1250,22 @@
         <message>
             <source>The screen, pump and fans of an NZXT Kraken.</source>
             <translation>Экран, помпа и вентиляторы NZXT Kraken.</translation>
+        </message>
+        <message>
+            <source>Make AI images and video</source>
+            <translation>Создание изображений и видео с помощью ИИ</translation>
+        </message>
+        <message>
+            <source>ArtCraft Studio is a workspace for making AI images and video with the AI services you connect to it.</source>
+            <translation>ArtCraft Studio помогает создавать изображения и видео с помощью подключённых вами сервисов ИИ.</translation>
+        </message>
+        <message>
+            <source>Office, photo and design apps from ArtCraft</source>
+            <translation>Приложения ArtCraft для офиса, фото и дизайна</translation>
+        </message>
+        <message>
+            <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
+            <translation>Устанавливает бесплатные приложения ArtCraft, такие как WordCraft, GridCraft, PhotoCraft и PdfCraft, и обновляет их.</translation>
         </message>
     </context>
     <context>

@@ -1,3 +1,10 @@
+wildos-store (0.1.52) trixie; urgency=medium
+
+  * ArtCraft Launcher and ArtCraft Studio are in the Store. They come from
+    their maker's own source, which Get adds for the person installing one.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 23 Dec 2026 22:34:45 +0000
+
 wildos-store (0.1.51) trixie; urgency=medium
 
   * The Store's descriptions of its chosen apps are in your language, and

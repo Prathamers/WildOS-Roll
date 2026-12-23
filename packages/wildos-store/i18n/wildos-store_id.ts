@@ -317,6 +317,18 @@
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
             <translation>%1 ada di PC ini dua kali dari Flathub, sekali untuk Anda dan sekali untuk semua orang. Hapus instalasi memungkinkan Anda memilih mana yang dihapus.</translation>
         </message>
+        <message>
+            <source>%1 can run programs outside its sandbox, so it can reach everything your account can.</source>
+            <translation>%1 dapat menjalankan program di luar sandbox-nya, sehingga dapat mengakses semua yang dapat diakses akun Anda.</translation>
+        </message>
+        <message>
+            <source>Get adds %1's own source to the Store, and updates come from there.</source>
+            <translation>Pemasangan menambahkan sumber milik %1 ke Store, dan pembaruan berasal dari sana.</translation>
+        </message>
+        <message>
+            <source>What the app can reach shows here once it's installed.</source>
+            <translation>Apa saja yang bisa diakses aplikasi akan tampil di sini setelah terpasang.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -1238,6 +1250,22 @@
         <message>
             <source>The screen, pump and fans of an NZXT Kraken.</source>
             <translation>Layar, pompa, dan kipas NZXT Kraken.</translation>
+        </message>
+        <message>
+            <source>Make AI images and video</source>
+            <translation>Buat gambar dan video dengan AI</translation>
+        </message>
+        <message>
+            <source>ArtCraft Studio is a workspace for making AI images and video with the AI services you connect to it.</source>
+            <translation>ArtCraft Studio adalah ruang kerja untuk membuat gambar dan video dengan layanan AI yang Anda hubungkan.</translation>
+        </message>
+        <message>
+            <source>Office, photo and design apps from ArtCraft</source>
+            <translation>Aplikasi kantor, foto, dan desain dari ArtCraft</translation>
+        </message>
+        <message>
+            <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
+            <translation>Memasang aplikasi gratis ArtCraft, seperti WordCraft, GridCraft, PhotoCraft, dan PdfCraft, serta menjaganya tetap terbaru.</translation>
         </message>
     </context>
     <context>

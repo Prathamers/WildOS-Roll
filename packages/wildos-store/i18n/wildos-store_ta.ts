@@ -317,6 +317,18 @@
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
             <translation>%1 இந்தக் கணினியில் Flathub இலிருந்து இரண்டு முறை உள்ளது, ஒருமுறை உங்களுக்கு, ஒருமுறை அனைவருக்கும். நிறுவல் நீக்கு மூலம் எதை அகற்றுவது என்று தேர்வுசெய்யலாம்.</translation>
         </message>
+        <message>
+            <source>%1 can run programs outside its sandbox, so it can reach everything your account can.</source>
+            <translation>%1 தன் சாண்ட்பாக்ஸுக்கு வெளியே நிரல்களை இயக்க முடியும், எனவே உங்கள் கணக்கு அணுகக்கூடிய அனைத்தையும் அதனால் அணுக முடியும்.</translation>
+        </message>
+        <message>
+            <source>Get adds %1's own source to the Store, and updates come from there.</source>
+            <translation>நிறுவும்போது %1 இன் சொந்த மூலம் ஸ்டோரில் சேர்க்கப்படும், புதுப்பிப்புகள் அங்கிருந்தே வரும்.</translation>
+        </message>
+        <message>
+            <source>What the app can reach shows here once it's installed.</source>
+            <translation>இந்தச் செயலி எவற்றை அணுக முடியும் என்பது நிறுவிய பிறகு இங்கே காட்டப்படும்.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -1238,6 +1250,22 @@
         <message>
             <source>The screen, pump and fans of an NZXT Kraken.</source>
             <translation>NZXT Kraken இன் திரை, பம்ப் மற்றும் விசிறிகள்.</translation>
+        </message>
+        <message>
+            <source>Make AI images and video</source>
+            <translation>AI மூலம் படங்களும் வீடியோவும் உருவாக்குங்கள்</translation>
+        </message>
+        <message>
+            <source>ArtCraft Studio is a workspace for making AI images and video with the AI services you connect to it.</source>
+            <translation>ArtCraft Studio என்பது நீங்கள் இணைக்கும் AI சேவைகளைக் கொண்டு படங்களும் வீடியோவும் உருவாக்கும் பணியிடம்.</translation>
+        </message>
+        <message>
+            <source>Office, photo and design apps from ArtCraft</source>
+            <translation>ArtCraft வழங்கும் அலுவலக, புகைப்பட, வடிவமைப்புச் செயலிகள்</translation>
+        </message>
+        <message>
+            <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
+            <translation>WordCraft, GridCraft, PhotoCraft, PdfCraft போன்ற ArtCraft இன் இலவசச் செயலிகளை நிறுவி, அவற்றைப் புதுப்பித்த நிலையில் வைத்திருக்கும்.</translation>
         </message>
     </context>
     <context>

@@ -317,6 +317,18 @@
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
             <translation>%1 findes på denne pc to gange fra Flathub, én gang for dig og én gang for alle. Med Afinstaller kan du vælge, hvilken der skal fjernes.</translation>
         </message>
+        <message>
+            <source>%1 can run programs outside its sandbox, so it can reach everything your account can.</source>
+            <translation>%1 kan køre programmer uden for sin sandkasse, så den har adgang til alt det, din konto har.</translation>
+        </message>
+        <message>
+            <source>Get adds %1's own source to the Store, and updates come from there.</source>
+            <translation>Når du henter appen, føjes %1s egen kilde til butikken, og opdateringer kommer derfra.</translation>
+        </message>
+        <message>
+            <source>What the app can reach shows here once it's installed.</source>
+            <translation>Hvad appen har adgang til, vises her, når den er installeret.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -1238,6 +1250,22 @@
         <message>
             <source>The screen, pump and fans of an NZXT Kraken.</source>
             <translation>Skærm, pumpe og blæsere på en NZXT Kraken.</translation>
+        </message>
+        <message>
+            <source>Make AI images and video</source>
+            <translation>Lav billeder og video med AI</translation>
+        </message>
+        <message>
+            <source>ArtCraft Studio is a workspace for making AI images and video with the AI services you connect to it.</source>
+            <translation>ArtCraft Studio er et arbejdsområde til at lave billeder og video med de AI-tjenester, du forbinder til det.</translation>
+        </message>
+        <message>
+            <source>Office, photo and design apps from ArtCraft</source>
+            <translation>Kontor-, foto- og designapps fra ArtCraft</translation>
+        </message>
+        <message>
+            <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
+            <translation>Installerer ArtCrafts gratis apps, såsom WordCraft, GridCraft, PhotoCraft og PdfCraft, og holder dem opdateret.</translation>
         </message>
     </context>
     <context>

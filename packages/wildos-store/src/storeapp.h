@@ -35,6 +35,10 @@ class StoreApp : public QObject
     Q_PROPERTY(QString adviceLink READ adviceLink NOTIFY dataChanged)
     Q_PROPERTY(QString adviceLinkText READ adviceLinkText NOTIFY dataChanged)
     Q_PROPERTY(bool vendorOnly READ vendorOnly NOTIFY dataChanged)
+    // A Flatpak app that can run programs outside its sandbox.
+    Q_PROPERTY(bool unsandboxed READ unsandboxed NOTIFY dataChanged)
+    // Get adds the app's own source first.
+    Q_PROPERTY(bool needsSource READ needsSource NOTIFY stateChanged)
     // "steam" when Get runs Settings' Steam helper instead of PackageKit.
     Q_PROPERTY(QString installer READ installer NOTIFY dataChanged)
     // Installed, but it can only open after a restart (Steam, until the
@@ -137,6 +141,8 @@ public:
     QString adviceLink() const;
     QString adviceLinkText() const;
     bool vendorOnly() const;
+    bool needsSource() const;
+    bool unsandboxed() const;
     QString installer() const;
     bool needsRestart() const;
     QString chip() const;

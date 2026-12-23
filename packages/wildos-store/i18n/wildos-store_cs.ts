@@ -317,6 +317,18 @@
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
             <translation>%1 je na tomto počítači dvakrát z Flathubu, jednou pro vás a jednou pro všechny. V Odinstalovat si vyberete, kterou odebrat.</translation>
         </message>
+        <message>
+            <source>%1 can run programs outside its sandbox, so it can reach everything your account can.</source>
+            <translation>%1 může spouštět programy mimo svůj sandbox, takže má přístup ke všemu, k čemu má přístup váš účet.</translation>
+        </message>
+        <message>
+            <source>Get adds %1's own source to the Store, and updates come from there.</source>
+            <translation>Instalace přidá do obchodu vlastní zdroj %1 a aktualizace přicházejí odtud.</translation>
+        </message>
+        <message>
+            <source>What the app can reach shows here once it's installed.</source>
+            <translation>K čemu má aplikace přístup, se tu zobrazí po instalaci.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -1238,6 +1250,22 @@
         <message>
             <source>The screen, pump and fans of an NZXT Kraken.</source>
             <translation>Displej, čerpadlo a ventilátory chladiče NZXT Kraken.</translation>
+        </message>
+        <message>
+            <source>Make AI images and video</source>
+            <translation>Tvorba obrázků a videa pomocí AI</translation>
+        </message>
+        <message>
+            <source>ArtCraft Studio is a workspace for making AI images and video with the AI services you connect to it.</source>
+            <translation>ArtCraft Studio je pracovní prostředí pro tvorbu obrázků a videa pomocí služeb AI, které k němu připojíte.</translation>
+        </message>
+        <message>
+            <source>Office, photo and design apps from ArtCraft</source>
+            <translation>Kancelářské, fotografické a grafické aplikace od ArtCraftu</translation>
+        </message>
+        <message>
+            <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
+            <translation>Instaluje bezplatné aplikace ArtCraftu, například WordCraft, GridCraft, PhotoCraft a PdfCraft, a udržuje je aktuální.</translation>
         </message>
     </context>
     <context>

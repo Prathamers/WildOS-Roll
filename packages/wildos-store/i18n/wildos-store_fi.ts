@@ -317,6 +317,18 @@
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
             <translation>%1 on tässä tietokoneessa kahdesti Flathubista, kerran sinulle ja kerran kaikille. Poista asennus -kohdassa voit valita, kumman poistat.</translation>
         </message>
+        <message>
+            <source>%1 can run programs outside its sandbox, so it can reach everything your account can.</source>
+            <translation>%1 voi suorittaa ohjelmia hiekkalaatikkonsa ulkopuolella, joten se pääsee käsiksi kaikkeen, mihin tilisikin.</translation>
+        </message>
+        <message>
+            <source>Get adds %1's own source to the Store, and updates come from there.</source>
+            <translation>Asennus lisää kauppaan palvelun %1 oman lähteen, ja päivitykset tulevat sieltä.</translation>
+        </message>
+        <message>
+            <source>What the app can reach shows here once it's installed.</source>
+            <translation>Se, mihin sovellus pääsee käsiksi, näkyy tässä asennuksen jälkeen.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -1238,6 +1250,22 @@
         <message>
             <source>The screen, pump and fans of an NZXT Kraken.</source>
             <translation>NZXT Krakenin näyttö, pumppu ja tuulettimet.</translation>
+        </message>
+        <message>
+            <source>Make AI images and video</source>
+            <translation>Luo kuvia ja videoita tekoälyllä</translation>
+        </message>
+        <message>
+            <source>ArtCraft Studio is a workspace for making AI images and video with the AI services you connect to it.</source>
+            <translation>ArtCraft Studio on työtila kuvien ja videoiden luomiseen siihen yhdistämilläsi tekoälypalveluilla.</translation>
+        </message>
+        <message>
+            <source>Office, photo and design apps from ArtCraft</source>
+            <translation>ArtCraftin toimisto-, kuva- ja suunnittelusovellukset</translation>
+        </message>
+        <message>
+            <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
+            <translation>Asentaa ArtCraftin ilmaisia sovelluksia, kuten WordCraft, GridCraft, PhotoCraft ja PdfCraft, ja pitää ne ajan tasalla.</translation>
         </message>
     </context>
     <context>

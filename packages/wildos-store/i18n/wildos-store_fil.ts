@@ -317,6 +317,18 @@
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
             <translation>Dalawang beses nasa PC na ito ang %1 mula sa Flathub, isa para sa iyo at isa para sa lahat. Sa I-uninstall, mapipili mo kung alin ang aalisin.</translation>
         </message>
+        <message>
+            <source>%1 can run programs outside its sandbox, so it can reach everything your account can.</source>
+            <translation>Kaya ng %1 na magpatakbo ng mga program sa labas ng sandbox nito, kaya naaabot nito ang lahat ng naaabot ng account mo.</translation>
+        </message>
+        <message>
+            <source>Get adds %1's own source to the Store, and updates come from there.</source>
+            <translation>Kapag kinuha mo ito, idaragdag sa Store ang sariling source ng %1, at doon manggagaling ang mga update.</translation>
+        </message>
+        <message>
+            <source>What the app can reach shows here once it's installed.</source>
+            <translation>Makikita rito kung ano ang naaabot ng app kapag na-install na ito.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -1238,6 +1250,22 @@
         <message>
             <source>The screen, pump and fans of an NZXT Kraken.</source>
             <translation>Ang screen, pump at mga fan ng NZXT Kraken.</translation>
+        </message>
+        <message>
+            <source>Make AI images and video</source>
+            <translation>Gumawa ng mga larawan at video gamit ang AI</translation>
+        </message>
+        <message>
+            <source>ArtCraft Studio is a workspace for making AI images and video with the AI services you connect to it.</source>
+            <translation>Ang ArtCraft Studio ay workspace para gumawa ng mga larawan at video gamit ang mga serbisyo ng AI na ikinokonekta mo rito.</translation>
+        </message>
+        <message>
+            <source>Office, photo and design apps from ArtCraft</source>
+            <translation>Mga app ng ArtCraft para sa opisina, larawan at disenyo</translation>
+        </message>
+        <message>
+            <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
+            <translation>Ini-install ang mga libreng app ng ArtCraft, gaya ng WordCraft, GridCraft, PhotoCraft at PdfCraft, at pinananatiling updated ang mga ito.</translation>
         </message>
     </context>
     <context>

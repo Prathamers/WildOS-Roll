@@ -317,6 +317,18 @@
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
             <translation>%1 có trên PC này hai lần từ Flathub, một lần cho bạn và một lần cho mọi người. Gỡ cài đặt cho bạn chọn gỡ bản nào.</translation>
         </message>
+        <message>
+            <source>%1 can run programs outside its sandbox, so it can reach everything your account can.</source>
+            <translation>%1 có thể chạy chương trình bên ngoài sandbox của nó, nên có thể truy cập mọi thứ mà tài khoản của bạn truy cập được.</translation>
+        </message>
+        <message>
+            <source>Get adds %1's own source to the Store, and updates come from there.</source>
+            <translation>Khi cài đặt, nguồn riêng của %1 được thêm vào Store và các bản cập nhật đến từ đó.</translation>
+        </message>
+        <message>
+            <source>What the app can reach shows here once it's installed.</source>
+            <translation>Những gì ứng dụng có thể truy cập sẽ hiện ở đây sau khi cài đặt.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -1238,6 +1250,22 @@
         <message>
             <source>The screen, pump and fans of an NZXT Kraken.</source>
             <translation>Màn hình, bơm và quạt của NZXT Kraken.</translation>
+        </message>
+        <message>
+            <source>Make AI images and video</source>
+            <translation>Tạo hình ảnh và video bằng AI</translation>
+        </message>
+        <message>
+            <source>ArtCraft Studio is a workspace for making AI images and video with the AI services you connect to it.</source>
+            <translation>ArtCraft Studio là không gian làm việc để tạo hình ảnh và video bằng các dịch vụ AI mà bạn kết nối.</translation>
+        </message>
+        <message>
+            <source>Office, photo and design apps from ArtCraft</source>
+            <translation>Ứng dụng văn phòng, ảnh và thiết kế của ArtCraft</translation>
+        </message>
+        <message>
+            <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
+            <translation>Cài đặt các ứng dụng miễn phí của ArtCraft như WordCraft, GridCraft, PhotoCraft và PdfCraft, đồng thời giữ chúng luôn mới.</translation>
         </message>
     </context>
     <context>

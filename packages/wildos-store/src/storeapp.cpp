@@ -452,6 +452,17 @@ bool StoreApp::needsRestart() const
     return m_catalog->needsRestart(m_key);
 }
 
+bool StoreApp::unsandboxed() const
+{
+    const Record *r = m_catalog->record(m_key);
+    return r && r->curated && r->curated->unsandboxed && source() == QLatin1String("flatpak");
+}
+
+bool StoreApp::needsSource() const
+{
+    return m_catalog->needsSource(m_key);
+}
+
 bool StoreApp::vendorOnly() const
 {
     const Record *r = m_catalog->record(m_key);
@@ -769,6 +780,10 @@ bool StoreApp::isChecked() const
 {
     const Record *r = m_catalog->record(m_key);
     if (!r) {
+        return false;
+    }
+    // Listed from its maker's own source, which nobody but the maker checks.
+    if (r->curated && !r->curated->source.isEmpty()) {
         return false;
     }
     return r->curated || (r->flat && r->flat->customValue(QStringLiteral("flathub::verification::verified")) == QLatin1String("true"));

@@ -32,6 +32,7 @@ qt_add_qml_module(wildos-store
     RESOURCES
         data/curated.json
         data/flathub.flatpakrepo
+        data/sources/artcraft-oci.flatpakrepo
         data/heroes/contours.jpg
         data/photos/create-timeline.jpg
         data/photos/make-krita.jpg
@@ -70,6 +71,7 @@ install(FILES data/org.wildos.store.svg DESTINATION ${CMAKE_INSTALL_DATADIR}/ico
 # Apps listed in the Wild OS section before they are installed need their
 # Wild OS theme icon to be here already (Ganger's package used to ship it).
 install(FILES data/icons/wildos-ganger.svg data/icons/wildos-cooler.svg DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/WildOS/scalable/apps)
+install(FILES data/icons/artcraft-studio.png data/icons/artcraft-launcher.png DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/128x128/apps)
 install(FILES data/60wildos-store-icons DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/apt/apt.conf.d)
 install(FILES data/wildos-store-update.service data/wildos-store-update.timer data/wildos-store-prefetch.service data/wildos-store-prefetch.timer DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/user)
 # Apps installed for everyone update as root, beside each account's own.

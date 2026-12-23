@@ -317,6 +317,18 @@
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
             <translation>%1 je na tem računalniku dvakrat s Flathuba, enkrat za vas in enkrat za vse. Pri Odstrani izberete, katero odstraniti.</translation>
         </message>
+        <message>
+            <source>%1 can run programs outside its sandbox, so it can reach everything your account can.</source>
+            <translation>%1 lahko zaganja programe zunaj svojega peskovnika, zato lahko dostopa do vsega, do česar lahko dostopa vaš račun.</translation>
+        </message>
+        <message>
+            <source>Get adds %1's own source to the Store, and updates come from there.</source>
+            <translation>Namestitev v trgovino doda lastni vir za %1 in posodobitve prihajajo od tam.</translation>
+        </message>
+        <message>
+            <source>What the app can reach shows here once it's installed.</source>
+            <translation>Do česa lahko aplikacija dostopa, bo prikazano tukaj, ko bo nameščena.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -1238,6 +1250,22 @@
         <message>
             <source>The screen, pump and fans of an NZXT Kraken.</source>
             <translation>Zaslon, črpalka in ventilatorji hladilnika NZXT Kraken.</translation>
+        </message>
+        <message>
+            <source>Make AI images and video</source>
+            <translation>Ustvarjanje slik in videa z UI</translation>
+        </message>
+        <message>
+            <source>ArtCraft Studio is a workspace for making AI images and video with the AI services you connect to it.</source>
+            <translation>ArtCraft Studio je delovni prostor za ustvarjanje slik in videa s storitvami UI, ki jih povežete z njim.</translation>
+        </message>
+        <message>
+            <source>Office, photo and design apps from ArtCraft</source>
+            <translation>Pisarniške, fotografske in oblikovalske aplikacije ArtCraft</translation>
+        </message>
+        <message>
+            <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
+            <translation>Namesti brezplačne aplikacije ArtCraft, kot so WordCraft, GridCraft, PhotoCraft in PdfCraft, ter skrbi, da so posodobljene.</translation>
         </message>
     </context>
     <context>
