@@ -1,3 +1,11 @@
+wildos-system-dialogs (0.1.58) trixie; urgency=medium
+
+  * The install card and the new network question no longer take the
+    keyboard from the app you are typing in. A click on them, or an
+    installer's question, still gives it to them (#448).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 23 Dec 2026 10:14:14 +0000
+
 wildos-system-dialogs (0.1.57) trixie; urgency=medium
 
   * The password dialog's text for finishing an install that was cut off, in

@@ -41,7 +41,8 @@ class Surface : public QObject
     Q_PROPERTY(bool blurAvailable READ blurAvailable NOTIFY blurAvailableChanged)
     Q_PROPERTY(bool shown READ shown NOTIFY shownChanged)
     // False for a surface that must not take the keyboard as it shows (the
-    // install card, which is there to watch until it asks something).
+    // install card, which is there to watch until it asks something). A
+    // click on it or activate() gives it the keyboard.
     Q_PROPERTY(bool activates READ activates WRITE setActivates NOTIFY changed)
     // The screen the surface is showing on, empty while hidden. Every
     // surface but a backdrop or a dialog opens on the screen in use (see
@@ -92,6 +93,7 @@ protected:
 private:
     bool fullScreen() const { return m_role == QLatin1String("overlay") || m_role == QLatin1String("backdrop"); }
     void prepare();
+    void takeKeyboard(bool take);
     void applyBlur();
     void placeOnUserScreen();
     void setHost(const QString &host);

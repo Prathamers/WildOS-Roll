@@ -36,6 +36,13 @@ void Surface::setWindow(QQuickWindow *window)
         connect(m_window, &QWindow::visibleChanged, this, &Surface::shownChanged);
         connect(m_window, &QWindow::widthChanged, this, &Surface::applyBlur);
         connect(m_window, &QWindow::heightChanged, this, &Surface::applyBlur);
+        connect(m_window, &QWindow::activeChanged, this, [this] {
+            // Another window has the keyboard now: only a click or the next
+            // question brings it back here.
+            if (!m_activates && !m_window->isActive()) {
+                takeKeyboard(false);
+            }
+        });
     }
     Q_EMIT changed();
 }
@@ -95,7 +102,24 @@ void Surface::setActivates(bool on)
 void Surface::activate()
 {
     if (m_window && m_window->isVisible()) {
+        takeKeyboard(true);
         m_window->requestActivate();
+    }
+}
+
+// KWin gives the keyboard to every new layer surface that would accept it,
+// asked for or not, so one that must not take it says None until then.
+void Surface::takeKeyboard(bool take)
+{
+    if (!m_window || m_role != QLatin1String("prompt") || !layerShell()) {
+        return;
+    }
+    LayerShellQt::Window::get(m_window)->setKeyboardInteractivity(take ? LayerShellQt::Window::KeyboardInteractivityOnDemand
+                                                                       : LayerShellQt::Window::KeyboardInteractivityNone);
+    // The new setting goes with the next frame, and a card that has not
+    // changed draws none.
+    if (m_window->isVisible()) {
+        m_window->update();
     }
 }
 
@@ -145,7 +169,8 @@ void Surface::prepare()
         layer->setAnchors(LayerShellQt::Window::AnchorNone);
         layer->setExclusiveZone(0);
         layer->setKeyboardInteractivity(m_role == QLatin1String("question") ? LayerShellQt::Window::KeyboardInteractivityExclusive
-                                                                            : LayerShellQt::Window::KeyboardInteractivityOnDemand);
+                                         : m_activates                      ? LayerShellQt::Window::KeyboardInteractivityOnDemand
+                                                                            : LayerShellQt::Window::KeyboardInteractivityNone);
     }
 }
 
@@ -217,6 +242,9 @@ void Surface::show()
 void Surface::hide()
 {
     if (m_window) {
+        if (!m_activates) {
+            takeKeyboard(false);
+        }
         m_window->hide();
         // A hidden window keeps its scene graph and its buffers, the size of
         // the screen for full-screen ones (over 200 MB on a 4K laptop), for
@@ -264,6 +292,10 @@ bool Surface::eventFilter(QObject *watched, QEvent *event)
     // recreated, which happens on every hide and show of a layer surface.
     if (watched == m_window && event->type() == QEvent::Expose) {
         applyBlur();
+    }
+    if (watched == m_window && !m_activates && !m_window->isActive()
+        && (event->type() == QEvent::MouseButtonPress || event->type() == QEvent::TouchBegin)) {
+        activate();
     }
     return QObject::eventFilter(watched, event);
 }
