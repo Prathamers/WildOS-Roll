@@ -7,4 +7,16 @@
 all=$(kreadconfig6 --file wildosrc --group Taskbar --key AllDisplays --default true 2>/dev/null)
 [ "$all" = false ] || all=true
 script=$(cat /usr/libexec/wildos/taskbar-screens.js) || exit 0
-exec busctl --user call org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell evaluateScript s "var allDisplays = $all; $script" >/dev/null 2>&1
+
+# Asked again while the taskbar isn't on the screen yet, or the shell is too
+# busy to answer.
+last=false
+try=0
+while :; do
+    said=$(busctl --user call org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell evaluateScript s "var allDisplays = $all, lastTry = $last; $script" 2>/dev/null) &&
+        [ "$said" != 's "wait"' ] && exit 0
+    try=$((try + 1))
+    [ "$try" -ge 30 ] && exit 0
+    [ "$try" -ge 5 ] && last=true
+    sleep 2
+done

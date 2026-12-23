@@ -13,6 +13,27 @@ var all = panels().filter(function (p) { return p.widgets("org.wildos.tasks").le
 var main = all.filter(function (p) { return p.widgets("org.wildos.quicksettings").length > 0; })[0];
 var copies = all.filter(function (p) { return p.widgets("org.wildos.quicksettings").length === 0; });
 
+// Plasma gives a bar's screen as -1 until its window is made, which on a
+// busy PC can be long after sign-in. The main display then looked as if it
+// had no taskbar and got a copy as well, under the real one (#469). So this
+// prints "wait" and changes nothing until the main taskbar is placed. A copy
+// not placed yet is waited for too, but not for ever (lastTry): one kept for
+// an unplugged display never is.
+function settled() {
+    if (main.screen < 0) {
+        return false;
+    }
+    if (!allDisplays || lastTry || !copies.some(function (p) { return p.screen < 0; })) {
+        return true;
+    }
+    for (var s = 0; s < screenCount; s++) {
+        if (!all.some(function (p) { return p.screen === s; })) {
+            return false;
+        }
+    }
+    return true;
+}
+
 function setting(widget, key, fallback) {
     widget.currentConfigGroup = ["General"];
     return widget.readConfig(key, fallback);
@@ -80,7 +101,9 @@ function makeCopy(screen) {
     lock(bar);
 }
 
-if (main) {
+if (main && !settled()) {
+    print("wait");
+} else if (main) {
     var kept = {};
     copies.forEach(function (p) {
         // One copy per display, and none where the main taskbar is.

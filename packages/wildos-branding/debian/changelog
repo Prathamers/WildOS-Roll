@@ -1,3 +1,10 @@
+wildos-branding (0.1.294) trixie; urgency=medium
+
+  * One screen no longer ends up with two taskbars, one under the other,
+    when the desktop is slow to start (#469).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 23 Dec 2026 18:51:54 +0000
+
 wildos-branding (0.1.293) trixie; urgency=medium
 
   * The sign-in screen no longer says you can't sign in when the fingerprint
