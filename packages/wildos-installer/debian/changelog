@@ -1,3 +1,11 @@
+wildos-installer (0.1.20) trixie; urgency=medium
+
+  * Something else: with Windows on another disk, Wild OS's start-up files
+    always go to the disk Wild OS is installed on, never to the other one
+    as well (#475).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 23 Dec 2026 19:15:00 +0000
+
 wildos-installer (0.1.19) trixie; urgency=medium
 
   * Picking where to install no longer draws an extra box around the circle

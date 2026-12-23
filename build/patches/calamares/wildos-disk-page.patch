@@ -1247,7 +1247,7 @@ Forwarded: no
  
 --- /dev/null
 +++ b/src/modules/partition/gui/DiskEditorPage.cpp
-@@ -0,0 +1,1381 @@
+@@ -0,0 +1,1414 @@
 +/* === This file is part of Calamares - <https://calamares.io> ===
 + *
 + *   SPDX-FileCopyrightText: 2026 Wild OS Developers <dev@wildos.io>
@@ -2082,16 +2082,49 @@ Forwarded: no
 +        }
 +    }
 +
-+    // The existing EFI system partition is where Wild OS starts from too.
++    // Wild OS starts from the EFI system partition of the disk it goes on:
++    // the one already there, or the one made with the system role. The page
++    // opens on whichever disk was picked before, so on a PC with Windows on
++    // another disk that disk's was marked too. Two were then mounted at
++    // /boot/efi, one over the other, and start-up files could go to the
++    // wrong disk (#475).
 +    if ( PartUtils::isEfiSystem() )
 +    {
 +        const QString espMount
 +            = Calamares::JobQueue::instance()->globalStorage()->value( "efiSystemPartition" ).toString();
-+        for ( const auto& e : m_entries )
++        auto* model = m_core->deviceModel();
++        Device* systemDisk = d;
++        for ( int i = 0; i < model->rowCount(); ++i )
 +        {
-+            if ( e.role == "esp" && PartitionInfo::mountPoint( e.partition ) != espMount )
++            Device* disk = model->deviceForIndex( model->index( i ) );
++            for ( auto it = PartitionIterator::begin( disk ); it != PartitionIterator::end( disk ); ++it )
 +            {
-+                PartitionInfo::setMountPoint( e.partition, espMount );
++                if ( PartitionInfo::mountPoint( *it ) == QStringLiteral( "/" ) )
++                {
++                    systemDisk = disk;
++                }
++            }
++        }
++        for ( int i = 0; i < model->rowCount(); ++i )
++        {
++            Device* disk = model->deviceForIndex( model->index( i ) );
++            bool wanted = disk == systemDisk;
++            for ( auto it = PartitionIterator::begin( disk ); it != PartitionIterator::end( disk ); ++it )
++            {
++                Partition* p = *it;
++                if ( isPartitionFreeSpace( p ) )
++                {
++                    continue;
++                }
++                if ( wanted && roleOf( p ) == QStringLiteral( "esp" ) )
++                {
++                    PartitionInfo::setMountPoint( p, espMount );
++                    wanted = false;
++                }
++                else if ( PartitionInfo::mountPoint( p ) == espMount )
++                {
++                    PartitionInfo::setMountPoint( p, QString() );
++                }
 +            }
 +        }
 +    }
