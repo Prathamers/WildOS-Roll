@@ -9,6 +9,11 @@
 # password back until the reader gives up, ten seconds or more on every
 # password sign-in. Waiting for an empty password instead costs nothing.
 #
+# The sign-in screen gets one try at a time (max-tries=1 in the profile).
+# SDDM reports a failed sign-in at the first finger that doesn't match, but
+# refuses another attempt, typed or touched, while pam_fprintd is still
+# waiting for its second and third (#481).
+#
 # On the lock screen (/etc/pam.d/kde-fingerprint, beside the password) it
 # only says whether the finger is wanted at all.
 #

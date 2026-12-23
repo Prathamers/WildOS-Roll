@@ -13,6 +13,10 @@ const wrongPin = () => qsTr("That PIN did not work");
 const unavailable = () => qsTr("You can't sign in right now. Try again in a moment.");
 const fingerprintFailed = () => qsTr("That fingerprint wasn't recognised. Try again, or type your password");
 
+// PAM's words once the reader has used up its tries. It says nothing about
+// the account: the password and another touch both still work.
+const readerGaveUp = message => /maximum number of retries/i.test(String(message || ""));
+
 // pam_wildos_pin, after too many wrong PINs: the password still works.
 const pinWait = /wrong PINs\b.*\bin (a|\d+) minutes?/i;
 

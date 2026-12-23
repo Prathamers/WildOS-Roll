@@ -136,6 +136,8 @@ Item {
                 root.infoMessage = finger;
                 return;
             }
+            if (root.triedFingerprint && Messages.readerGaveUp(message))
+                return;
             const plain = Messages.translate(message);
             if (plain.length > 0) {
                 root.blocked = true;

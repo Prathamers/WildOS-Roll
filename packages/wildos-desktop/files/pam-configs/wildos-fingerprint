@@ -4,9 +4,12 @@ Priority: 400
 Conflicts: fprintd
 Auth-Type: Primary
 Auth:
-	[success=4 ignore=ignore abort=die auth_err=die default=ignore]	pam_wildos_phone.so
-	[success=3 ignore=ignore abort=die auth_err=die default=ignore]	pam_wildos_fingerprint.so
-	[success=ok default=3]	pam_exec.so quiet seteuid expose_authtok /usr/libexec/wildos/fingerprint-turn
+	[success=7 ignore=ignore abort=die auth_err=die default=ignore]	pam_wildos_phone.so
+	[success=6 ignore=ignore abort=die auth_err=die default=ignore]	pam_wildos_fingerprint.so
+	[success=ok default=6]	pam_exec.so quiet seteuid expose_authtok /usr/libexec/wildos/fingerprint-turn
+	[success=ignore default=1]	pam_succeed_if.so quiet service = sddm
+	[success=ok default=die]	pam_fprintd.so max-tries=1 timeout=30
+	[success=1 default=ignore]	pam_succeed_if.so quiet service = sddm
 	[success=ok default=die]	pam_fprintd.so max-tries=3 timeout=30
 	optional	pam_exec.so quiet /usr/libexec/wildos/signin-note
 	[success=end default=ignore]	pam_faillock.so authsucc

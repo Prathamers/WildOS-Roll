@@ -1,3 +1,10 @@
+wildos-desktop (0.1.86) trixie; urgency=medium
+
+  * After a finger that wasn't recognised at the sign-in screen, trying
+    again or typing the password works straight away (#481).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 23 Dec 2026 19:15:00 +0000
+
 wildos-desktop (0.1.85) trixie; urgency=medium
 
   * The lock screen of an account without a password no longer unlocks by
