@@ -24,6 +24,7 @@
 # password is not locked. Anything else carries on to the password.
 PATH=/usr/sbin:/usr/bin:/sbin:/bin
 CONF=/etc/wildos/fingerprint.conf
+NO_PASSWORD=/usr/libexec/wildos/no-password
 
 wanted() {
     value=$(sed -n "s/^[[:space:]]*$1[[:space:]]*=[[:space:]]*//p" "$CONF" 2>/dev/null | tail -n 1)
@@ -62,7 +63,14 @@ fi
 # The lock screen runs this as the signed-in person, who can read neither
 # the prints nor the password's state; pam_fprintd after it checks for an
 # enrolled finger itself, and the account is already signed in.
-[ "$PAM_SERVICE" = kde-fingerprint ] && exit 0
+#
+# An account without a password only has the Unlock button to press. With a
+# finger enrolled from before, the reader's "place your finger" could count
+# as having been asked for something, and the screen would unlock by itself.
+if [ "$PAM_SERVICE" = kde-fingerprint ]; then
+    PAM_SERVICE=kde "$NO_PASSWORD" && exit 1
+    exit 0
+fi
 
 # pam_exec writes the password and a NUL. Only the first byte is read, so
 # a real password never reaches a variable here.

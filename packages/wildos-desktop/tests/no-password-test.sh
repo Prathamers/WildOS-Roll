@@ -69,3 +69,18 @@ SIGNED_IN=lockblank MODE=2
 expect 1 kde lockblank
 SIGNED_IN=blank MODE=0
 expect 1 kde blank
+
+# A finger enrolled before the password was removed is not asked for at the
+# lock screen; anyone else's still is.
+sed -e "s|^PATH=|PATH=$tmp:|" -e "s|^NO_PASSWORD=.*|NO_PASSWORD=$tmp/no-password|" -e "s|^CONF=.*|CONF=$tmp/none|" \
+    "$here/../files/fingerprint-turn" > "$tmp/fingerprint-turn"
+chmod +x "$tmp/no-password"
+finger() {
+    got=0
+    PAM_SERVICE=kde-fingerprint PAM_USER=$2 sh "$tmp/fingerprint-turn" || got=1
+    [ "$got" = "$1" ] || { echo "fingerprint-turn: lock screen for $2 gave $got, not $1" >&2; exit 1; }
+}
+SIGNED_IN=blank MODE=2
+finger 1 blank
+SIGNED_IN=normal MODE=0
+finger 0 normal
