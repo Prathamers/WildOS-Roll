@@ -80,7 +80,17 @@ T.Menu {
     onWidthChanged: updateBackdrop()
     onHeightChanged: updateBackdrop()
 
+    // While rows are swapped or the menu goes away, asking for a row can reach
+    // one already half gone and take the whole app down, so the last width
+    // stands until they are all in.
+    property bool rebuilding: false
+    property real settledWidth: 0
+    Component.onDestruction: rebuilding = true
+
     readonly property real widest: {
+        if (rebuilding) {
+            return settledWidth;
+        }
         let w = 0;
         for (let i = 0; i < count; ++i) {
             const item = itemAt(i);
@@ -106,6 +116,8 @@ T.Menu {
     onEntriesChanged: build()
 
     function build() {
+        settledWidth = widest;
+        rebuilding = true;
         for (const old of built) {
             if (old.isMenu) {
                 control.removeMenu(old.object);
@@ -181,6 +193,7 @@ T.Menu {
             }
         }
         built = made;
+        rebuilding = false;
     }
 
     Component {
