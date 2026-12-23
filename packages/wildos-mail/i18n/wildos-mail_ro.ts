@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>Mai multe opțiuni</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>Înapoi</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Piesa anterioară</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Piesa următoare</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>Salvare în Descărcări</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Deschidere</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Nicio examinare disponibilă.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Se încarcă examinarea…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Se afișează primii 200 KB. Deschideți fișierul pentru a citi restul.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>Nu îl include</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Examinare</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Deschidere</translation>
         </message>
     </context>
     <context>
@@ -3944,6 +3994,10 @@ a fost citit la %4.</translation>
             <source>The printer couldn't be reached.</source>
             <translation>Imprimanta nu a putut fi accesată.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>Salvat în %1</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -5006,6 +5060,10 @@ a fost citit la %4.</translation>
         <message>
             <source>Cancel</source>
             <translation>Anulare</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Examinare</translation>
         </message>
     </context>
     <context>

@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>옵션 더 보기</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>뒤로</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>이전</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>다음</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>다운로드에 저장</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>열기</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>미리 보기를 사용할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>미리 보기를 로드하는 중…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>처음 200KB를 표시하는 중입니다. 나머지를 읽으려면 파일을 여세요.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>포함하지 않기</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>미리 보기</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>열기</translation>
         </message>
     </context>
     <context>
@@ -3934,6 +3984,10 @@ was read on %4.</source>
             <source>The printer couldn't be reached.</source>
             <translation>프린터에 연결할 수 없었습니다.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>%1에 저장되었습니다</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4990,6 +5044,10 @@ was read on %4.</source>
         <message>
             <source>Cancel</source>
             <translation>취소</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>미리 보기</translation>
         </message>
     </context>
     <context>

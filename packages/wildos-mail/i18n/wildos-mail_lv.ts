@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>Citas opcijas</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>Atpakaļ</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Iepriekšējais</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Nākamais</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>Saglabāt mapē Lejupielādes</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Atvērt</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Priekšskatījums nav pieejams.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Notiek priekšskatījuma ielāde…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Tiek rādīti pirmie 200 KB. Lai lasītu pārējo, atveriet failu.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>Neiekļaut</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Priekšskatījums</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Atvērt</translation>
         </message>
     </context>
     <context>
@@ -3944,6 +3994,10 @@ tika izlasīts %4.</translation>
             <source>The printer couldn't be reached.</source>
             <translation>Printeri nevarēja sasniegt.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>Saglabāts mapē %1</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -5006,6 +5060,10 @@ tika izlasīts %4.</translation>
         <message>
             <source>Cancel</source>
             <translation>Atcelt</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Priekšskatījums</translation>
         </message>
     </context>
     <context>

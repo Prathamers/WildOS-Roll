@@ -101,6 +101,7 @@ Rectangle {
     }
 
     function start(data) {
+        attachmentView.close();
         filling = true;
         composer.start(data || {});
         to.setText(composer.to);
@@ -1103,50 +1104,32 @@ Rectangle {
 
             Repeater {
                 model: composer.attachments
-                delegate: Rectangle {
+                delegate: AttachmentTile {
                     id: att
                     required property var modelData
-                    width: 220
-                    height: 44
-                    radius: UI.Style.radiusXs
-                    color: "transparent"
-                    border.width: 1
-                    border.color: UI.Style.borderSubtle
+                    width: 240
+                    name: modelData.name
+                    type: modelData.type
+                    note: modelData.photo ? qsTr("%1, location removed").arg(modelData.size)
+                        : modelData.uncleaned ? qsTr("%1, location couldn't be removed").arg(modelData.size) : modelData.size
+                    noteColor: modelData.uncleaned ? UI.Style.warning : UI.Style.inkMuted
+                    thumbnail: modelData.thumbnail
+                    onPreview: attachmentView.show(composer, modelData.index, true)
+                    onOpenFile: composer.openAttachment(modelData.index)
+                    menu: [
+                        { text: qsTr("Preview"), run: () => attachmentView.show(composer, att.modelData.index, false) },
+                        { text: qsTr("Open"), run: () => composer.openAttachment(att.modelData.index) },
+                        { separator: true },
+                        { text: qsTr("Remove"), run: () => composer.removeAttachment(att.modelData.index) }
+                    ]
 
-                    RowLayout {
-                        anchors.fill: parent
-                        anchors.leftMargin: 10
-                        anchors.rightMargin: 6
-                        spacing: 8
-                        MailIcon {
-                            name: att.modelData.type.startsWith("image/") ? "picture" : "paperclip"
-                            size: 16
-                            color: UI.Style.iconMuted
-                        }
-                        ColumnLayout {
-                            Layout.fillWidth: true
-                            spacing: 0
-                            UI.Label {
-                                Layout.fillWidth: true
-                                text: att.modelData.name
-                                size: 12.5
-                                elide: Text.ElideMiddle
-                            }
-                            UI.Label {
-                                text: att.modelData.photo ? qsTr("%1, location removed").arg(att.modelData.size)
-                                    : att.modelData.uncleaned ? qsTr("%1, location couldn't be removed").arg(att.modelData.size) : att.modelData.size
-                                size: 11
-                                color: att.modelData.uncleaned ? UI.Style.warning : UI.Style.inkMuted
-                            }
-                        }
-                        UI.IconButton {
-                            iconName: "close"
-                            iconSize: 12
-                            tip: qsTr("Remove")
-                            implicitWidth: 26
-                            implicitHeight: 26
-                            onClicked: composer.removeAttachment(att.modelData.index)
-                        }
+                    UI.IconButton {
+                        iconName: "close"
+                        iconSize: 12
+                        tip: qsTr("Remove")
+                        implicitWidth: 26
+                        implicitHeight: 26
+                        onClicked: composer.removeAttachment(att.modelData.index)
                     }
                 }
             }
@@ -1381,6 +1364,19 @@ Rectangle {
                 size: 12
                 color: UI.Style.inkMuted
             }
+        }
+    }
+
+    readonly property bool previewing: attachmentView.opened
+    function closePreview() {
+        attachmentView.close();
+    }
+    AttachmentView {
+        id: attachmentView
+        anchors.fill: parent
+        canSave: false
+        onOpenLink: function (url) {
+            Qt.openUrlExternally(url);
         }
     }
 

@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>المزيد من الخيارات</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>رجوع</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>السابق</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>التالي</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>حفظ في التنزيلات</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>فتح</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>لا تتوفر معاينة.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>جارٍ تحميل المعاينة…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>يتم عرض أول 200 KB. افتح الملف لقراءة الباقي.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>عدم تضمينها</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>معاينة</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>فتح</translation>
         </message>
     </context>
     <context>
@@ -3959,6 +4009,10 @@ was read on %4.</source>
             <source>The printer couldn't be reached.</source>
             <translation>تعذر الوصول إلى الطابعة.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>تم الحفظ في %1</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -5030,6 +5084,10 @@ was read on %4.</source>
         <message>
             <source>Cancel</source>
             <translation>إلغاء الأمر</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>معاينة</translation>
         </message>
     </context>
     <context>

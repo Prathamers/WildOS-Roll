@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>Więcej opcji</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>Wstecz</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Poprzedni</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Następny</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>Zapisz w folderze Pobrane</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Otwórz</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Podgląd niedostępny.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Ładowanie podglądu…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Wyświetlane jest pierwsze 200 KB. Otwórz plik, aby przeczytać resztę.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>Pomiń</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Podgląd</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Otwórz</translation>
         </message>
     </context>
     <context>
@@ -3944,6 +3994,10 @@ została przeczytana %4.</translation>
             <source>The printer couldn't be reached.</source>
             <translation>Nie można połączyć się z drukarką.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>Zapisano w: %1</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -5006,6 +5060,10 @@ została przeczytana %4.</translation>
         <message>
             <source>Cancel</source>
             <translation>Anuluj</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Podgląd</translation>
         </message>
     </context>
     <context>

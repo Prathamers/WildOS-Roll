@@ -6,6 +6,7 @@
 #include <QSet>
 #include <QObject>
 #include <QTimer>
+#include <QUrl>
 #include <QVariantList>
 #include <QtQml/qqmlregistration.h>
 
@@ -61,6 +62,9 @@ class MessageView : public QObject
     Q_PROPERTY(bool canUnsubscribe READ canUnsubscribe NOTIFY loaded)
     Q_PROPERTY(bool unsubscribed READ unsubscribed NOTIFY unsubscribedChanged)
     Q_PROPERTY(QVariantList attachments READ attachments NOTIFY loaded)
+    // Small pictures of the attached photos, by attachment number, as they
+    // are made after the message is up.
+    Q_PROPERTY(QVariantMap thumbnails READ thumbnails NOTIFY thumbnailsChanged)
     Q_PROPERTY(QString plainText READ plainText NOTIFY loaded)
     // The event in an invitation, as iCalendar text; empty for other mail.
     Q_PROPERTY(QString calendarData READ calendarData NOTIFY loaded)
@@ -192,7 +196,11 @@ public:
     // neither can be done here, unsubscribeFinished hands back the web page.
     Q_INVOKABLE void unsubscribe();
 
+    QVariantMap thumbnails() const { return m_thumbnails; }
+
     Q_INVOKABLE void openAttachment(int index);
+    // The attachment as a file for the preview, gone when Mail closes.
+    Q_INVOKABLE QUrl previewFile(int index) const;
     Q_INVOKABLE void saveAttachment(int index);
     Q_INVOKABLE void saveAllAttachments();
     // To, Cc, subject and the quoted text for a reply ("reply", "replyAll")
@@ -226,6 +234,7 @@ Q_SIGNALS:
     void unsubscribedChanged();
     void unsubscribeFinished(bool done, const QString &openUrl);
     void attachmentSaved(const QString &path);
+    void thumbnailsChanged();
     void receiptChanged();
 
 private:
@@ -240,6 +249,7 @@ private:
 
     void load();
     void showListHeader();
+    void makeThumbnails();
     void clearContent();
     void setLoading(bool loading);
     bool unsubscribeByMail();
@@ -285,6 +295,7 @@ private:
     int m_trackers = 0;
     bool m_showPictures = false;
     QVariantList m_attachments;
+    QVariantMap m_thumbnails;
     QList<Attachment> m_attachmentData;
     QHash<QString, QByteArray> m_inline;
     // The same pictures decoded, by the address the HTML gives them.

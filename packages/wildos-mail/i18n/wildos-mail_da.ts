@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>Flere indstillinger</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>Tilbage</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Forrige</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Næste</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>Gem i Overførsler</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Åbn</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Intet eksempel tilgængeligt.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Indlæser eksempel…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Viser de første 200 KB. Åbn filen for at læse resten.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>Udelad den</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Eksempel</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Åbn</translation>
         </message>
     </context>
     <context>
@@ -3939,6 +3989,10 @@ blev læst %4.</translation>
             <source>The printer couldn't be reached.</source>
             <translation>Printeren kunne ikke kontaktes.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>Gemt i %1</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4998,6 +5052,10 @@ blev læst %4.</translation>
         <message>
             <source>Cancel</source>
             <translation>Annuller</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Eksempel</translation>
         </message>
     </context>
     <context>

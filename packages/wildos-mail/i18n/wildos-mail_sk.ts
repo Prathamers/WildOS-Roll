@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>Ďalšie možnosti</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>Späť</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Predchádzajúca skladba</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Nasledujúca skladba</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>Uložiť do priečinka Stiahnuté súbory</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Otvoriť</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Ukážka nie je k dispozícii.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Načítava sa ukážka…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Zobrazuje sa prvých 200 KB. Zvyšok si prečítate po otvorení súboru.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>Vynechať</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Ukážka</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Otvoriť</translation>
         </message>
     </context>
     <context>
@@ -3944,6 +3994,10 @@ bola prečítaná %4.</translation>
             <source>The printer couldn't be reached.</source>
             <translation>K tlačiarni sa nepodarilo pripojiť.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>Uložené do %1</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -5006,6 +5060,10 @@ bola prečítaná %4.</translation>
         <message>
             <source>Cancel</source>
             <translation>Zrušiť</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Ukážka</translation>
         </message>
     </context>
     <context>

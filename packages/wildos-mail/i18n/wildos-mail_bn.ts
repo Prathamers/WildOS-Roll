@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>আরও বিকল্প</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>পিছনে</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>আগেরটি</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>পরেরটি</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>ডাউনলোডে সংরক্ষণ করুন</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>খুলুন</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>কোনো প্রিভিউ উপলব্ধ নেই।</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>প্রিভিউ লোড হচ্ছে…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>প্রথম 200 KB দেখানো হচ্ছে। বাকিটা পড়তে ফাইলটি খুলুন।</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>এটি বাদ দিন</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>পূর্বরূপ</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>খুলুন</translation>
         </message>
     </context>
     <context>
@@ -3939,6 +3989,10 @@ was read on %4.</source>
             <source>The printer couldn't be reached.</source>
             <translation>প্রিন্টারের নাগাল পাওয়া যায়নি।</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>%1-এ সংরক্ষিত হয়েছে</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4998,6 +5052,10 @@ was read on %4.</source>
         <message>
             <source>Cancel</source>
             <translation>বাতিল</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>পূর্বরূপ</translation>
         </message>
     </context>
     <context>

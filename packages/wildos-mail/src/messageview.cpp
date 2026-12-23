@@ -1,4 +1,5 @@
 #include "messageview.h"
+#include "attachmentpreview.h"
 
 #include "htmlview.h"
 #include "quoted.h"
@@ -481,6 +482,10 @@ bool MessageView::unsubscribed() const
 void MessageView::clearContent()
 {
     m_attachments.clear();
+    if (!m_thumbnails.isEmpty()) {
+        m_thumbnails.clear();
+        Q_EMIT thumbnailsChanged();
+    }
     m_calendar.clear();
     m_attachmentData.clear();
     m_inline.clear();
@@ -764,6 +769,7 @@ void MessageView::load()
         Q_EMIT view->lightSheetChanged();
         Q_EMIT view->unsubscribedChanged();
         Q_EMIT view->loaded();
+        view->makeThumbnails();
     };
     loadPool()->start([work, done]() {
         work();
@@ -941,6 +947,39 @@ QString MessageView::writeAttachment(int index, const QString &dir) const
     }
     file.write(a.data);
     return path;
+}
+
+// After the message is up, so a run of large photos never holds up its words.
+void MessageView::makeThumbnails()
+{
+    for (int i = 0; i < m_attachmentData.size(); ++i) {
+        const Attachment &a = m_attachmentData[i];
+        if (!Previews::hasThumbnail(a.mimeType)) {
+            continue;
+        }
+        QPointer<MessageView> self(this);
+        QThreadPool::globalInstance()->start([self, i, key = m_shownKey, data = a.data, mime = a.mimeType] {
+            const QString picture = Previews::thumbnail(data, mime);
+            if (picture.isEmpty()) {
+                return;
+            }
+            QMetaObject::invokeMethod(QCoreApplication::instance(), [self, i, key, picture] {
+                if (self && self->m_shownKey == key && i < self->m_attachments.size()) {
+                    self->m_thumbnails.insert(QString::number(i), picture);
+                    Q_EMIT self->thumbnailsChanged();
+                }
+            }, Qt::QueuedConnection);
+        });
+    }
+}
+
+QUrl MessageView::previewFile(int index) const
+{
+    if (index < 0 || index >= m_attachmentData.size()) {
+        return {};
+    }
+    const QString path = Previews::place(m_attachmentData[index].name, m_attachmentData[index].data);
+    return path.isEmpty() ? QUrl() : QUrl::fromLocalFile(path);
 }
 
 void MessageView::openAttachment(int index)

@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>その他のオプション</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>戻る</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>前へ</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>次へ</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>ダウンロードに保存</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>開く</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>プレビューは利用できません。</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>プレビューを読み込んでいます…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>最初の 200 KB を表示しています。残りを読むにはファイルを開いてください。</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>含めない</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>プレビュー</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>開く</translation>
         </message>
     </context>
     <context>
@@ -3934,6 +3984,10 @@ was read on %4.</source>
             <source>The printer couldn't be reached.</source>
             <translation>プリンターに接続できませんでした。</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>%1 に保存しました</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4990,6 +5044,10 @@ was read on %4.</source>
         <message>
             <source>Cancel</source>
             <translation>キャンセル</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>プレビュー</translation>
         </message>
     </context>
     <context>

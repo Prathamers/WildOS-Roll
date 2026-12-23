@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>Več možnosti</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>Nazaj</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Prejšnja skladba</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Naslednja skladba</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>Shrani v Prenose</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Odpri</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Predogled ni na voljo.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Nalaganje predogleda …</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Prikazanih je prvih 200 KB. Odprite datoteko, če želite prebrati preostanek.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>Izpusti</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Predogled</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Odpri</translation>
         </message>
     </context>
     <context>
@@ -3949,6 +3999,10 @@ je bilo prebrano %4.</translation>
             <source>The printer couldn't be reached.</source>
             <translation>Tiskalnika ni bilo mogoče doseči.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>Shranjeno v %1</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -5014,6 +5068,10 @@ je bilo prebrano %4.</translation>
         <message>
             <source>Cancel</source>
             <translation>Prekliči</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Predogled</translation>
         </message>
     </context>
     <context>

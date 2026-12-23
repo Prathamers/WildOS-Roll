@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>更多選項</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>返回</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>上一首</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>下一首</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>儲存到「下載」</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>開啟</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>沒有可用的預覽。</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>正在載入預覽…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>顯示前 200 KB。開啟檔案即可閱讀其餘內容。</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>不包含</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>預覽</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>開啟</translation>
         </message>
     </context>
     <context>
@@ -3934,6 +3984,10 @@ was read on %4.</source>
             <source>The printer couldn't be reached.</source>
             <translation>無法連線到印表機。</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>已儲存到 %1</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4990,6 +5044,10 @@ was read on %4.</source>
         <message>
             <source>Cancel</source>
             <translation>取消</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>預覽</translation>
         </message>
     </context>
     <context>

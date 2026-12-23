@@ -1,0 +1,430 @@
+pragma ComponentBehavior: Bound
+
+import QtQuick
+import QtQuick.Controls as QQC
+import QtQuick.Layouts
+import WildOS.Mail
+import WildOS.UI as UI
+
+// An attached file looked at without leaving Mail, over the message it came
+// with, as in Outlook's reading pane. Pictures, PDFs, Office documents, web
+// pages and text are shown; anything else says so and can be opened.
+Rectangle {
+    id: view
+
+    // Where the files are: a MessageView or a Composer.
+    property var mail: null
+    property int index: -1
+    property bool canSave: true
+    readonly property bool opened: index >= 0
+    readonly property var files: mail ? mail.attachments : []
+    readonly property int place: files.findIndex(f => f.index === index)
+    readonly property var file: place >= 0 ? files[place] : ({ name: "", size: "", type: "" })
+    property url source
+
+    signal openLink(string url)
+
+    function show(from, number, clicked) {
+        mail = from;
+        index = number;
+        source = from.previewFile(number);
+        if (clicked) {
+            secondClick.restart();
+        }
+        forceActiveFocus();
+    }
+    function step(by) {
+        const next = files[place + by];
+        if (next) {
+            show(mail, next.index, false);
+        }
+    }
+    function close() {
+        index = -1;
+        source = "";
+        mail = null;
+    }
+    // Removed from the message being written, or another message is shown.
+    onPlaceChanged: {
+        if (opened && place < 0) {
+            Qt.callLater(() => {
+                if (view.opened && view.place < 0) {
+                    view.close();
+                }
+            });
+        }
+    }
+
+    visible: opened
+    color: MailStyle.paneSolid
+    border.width: 1
+    border.color: UI.Style.borderSubtle
+    radius: UI.Style.radiusPanel
+    clip: true
+
+    Accessible.role: Accessible.Pane
+    Accessible.name: file.name
+    Keys.onPressed: function (event) {
+        if (event.key === Qt.Key_Left) {
+            view.step(-1);
+        } else if (event.key === Qt.Key_Right) {
+            view.step(1);
+        } else if (event.key === Qt.Key_Escape) {
+            view.close();
+        } else {
+            return;
+        }
+        event.accepted = true;
+    }
+
+    AttachmentPreview {
+        id: peek
+        url: view.source
+    }
+
+    // Nothing under the preview takes a click or the wheel.
+    MouseArea {
+        anchors.fill: parent
+        acceptedButtons: Qt.AllButtons
+        hoverEnabled: true
+        onWheel: wheel => wheel.accepted = true
+    }
+
+    ColumnLayout {
+        anchors.fill: parent
+        anchors.margins: 1
+        spacing: 0
+
+        RowLayout {
+            Layout.fillWidth: true
+            Layout.leftMargin: 10
+            Layout.rightMargin: 10
+            Layout.topMargin: 8
+            Layout.bottomMargin: 8
+            spacing: 6
+
+            UI.IconButton {
+                iconName: "back"
+                tip: qsTr("Back")
+                onClicked: view.close()
+            }
+            ColumnLayout {
+                Layout.fillWidth: true
+                Layout.leftMargin: 4
+                spacing: 0
+                UI.Label {
+                    Layout.fillWidth: true
+                    text: view.file.name
+                    size: 14
+                    font.weight: UI.Style.weightSemiBold
+                    elide: Text.ElideMiddle
+                }
+                UI.Label {
+                    Layout.fillWidth: true
+                    text: view.file.size
+                    size: 11.5
+                    color: UI.Style.inkMuted
+                    elide: Text.ElideRight
+                }
+            }
+            UI.IconButton {
+                visible: view.files.length > 1
+                enabled: view.place > 0
+                iconName: "chevron-left"
+                tip: qsTr("Previous")
+                onClicked: view.step(-1)
+            }
+            UI.IconButton {
+                visible: view.files.length > 1
+                enabled: view.place < view.files.length - 1
+                iconName: "chevron-right"
+                tip: qsTr("Next")
+                onClicked: view.step(1)
+            }
+            UI.IconButton {
+                visible: view.canSave
+                iconName: "download"
+                tip: qsTr("Save to Downloads")
+                onClicked: view.mail.saveAttachment(view.index)
+            }
+            UI.Button {
+                text: qsTr("Open")
+                iconName: "external"
+                size: "small"
+                onClicked: view.mail.openAttachment(view.index)
+            }
+        }
+        Rectangle {
+            Layout.fillWidth: true
+            implicitHeight: 1
+            color: UI.Style.borderSubtle
+        }
+
+        Loader {
+            id: stage
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+            sourceComponent: !view.opened ? null : view.source.toString().length === 0 ? noneComponent : ({
+                "": waitingComponent,
+                "image": pictureComponent,
+                "animated": animatedComponent,
+                "pdf": pdfComponent,
+                "office": officeComponent,
+                "html": pageComponent,
+                "text": textComponent
+            })[peek.kind] ?? noneComponent
+        }
+    }
+
+    // The second half of a double-click on the tile lands here, as the first
+    // brought the preview up over it: it opens the file, as it would have.
+    Timer {
+        id: secondClick
+        interval: Application.styleHints.mouseDoubleClickInterval
+    }
+    MouseArea {
+        anchors.fill: parent
+        enabled: secondClick.running
+        visible: enabled
+        onPressed: {
+            secondClick.stop();
+            view.mail.openAttachment(view.index);
+        }
+    }
+
+    Component {
+        id: waitingComponent
+        Item {
+            UI.Spinner {
+                anchors.centerIn: parent
+                size: 24
+            }
+        }
+    }
+
+    Component {
+        id: noneComponent
+        Item {
+            ColumnLayout {
+                anchors.centerIn: parent
+                width: Math.min(parent.width - 48, 420)
+                spacing: 10
+                MailIcon {
+                    Layout.alignment: Qt.AlignHCenter
+                    name: "file"
+                    size: 40
+                    strokeWidth: 1.4
+                    color: UI.Style.inkSubtle
+                }
+                UI.Label {
+                    Layout.fillWidth: true
+                    text: qsTr("No preview available.")
+                    size: 14
+                    color: UI.Style.inkMuted
+                    horizontalAlignment: Text.AlignHCenter
+                    wrapMode: Text.Wrap
+                }
+            }
+        }
+    }
+
+    // Fitted to the space, never blown up past its own size.
+    Component {
+        id: pictureComponent
+        Item {
+            Image {
+                id: photo
+                anchors.centerIn: parent
+                width: Math.min(parent.width - 32, implicitWidth / Screen.devicePixelRatio)
+                height: Math.min(parent.height - 32, implicitHeight / Screen.devicePixelRatio)
+                source: view.source
+                // No larger than any screen shows, so a camera's file
+                // doesn't take hundreds of megabytes.
+                sourceSize: Qt.size(3840, 3840)
+                autoTransform: true
+                asynchronous: true
+                cache: false
+                fillMode: Image.PreserveAspectFit
+                mipmap: true
+            }
+            UI.Spinner {
+                anchors.centerIn: parent
+                visible: photo.status === Image.Loading
+                size: 24
+            }
+            Loader {
+                anchors.fill: parent
+                active: photo.status === Image.Error
+                sourceComponent: noneComponent
+            }
+        }
+    }
+
+    Component {
+        id: animatedComponent
+        Item {
+            AnimatedImage {
+                id: animation
+                anchors.centerIn: parent
+                width: Math.min(parent.width - 32, implicitWidth)
+                height: Math.min(parent.height - 32, implicitHeight)
+                source: view.source
+                fillMode: Image.PreserveAspectFit
+                cache: false
+            }
+            Loader {
+                anchors.fill: parent
+                active: animation.status === Image.Error
+                sourceComponent: noneComponent
+            }
+        }
+    }
+
+    // By address, so Mail starts without the PDF reader.
+    component Pages: Loader {
+        id: pages
+        property url document
+        readonly property bool failed: status === Loader.Error || (item !== null && item.failed)
+        source: document.toString().length > 0 ? "PdfPages.qml" : ""
+        onLoaded: item.source = Qt.binding(() => pages.document)
+    }
+
+    Component {
+        id: pdfComponent
+        Item {
+            Pages {
+                id: pdf
+                objectName: "pages"
+                anchors.fill: parent
+                document: view.source
+                visible: !failed
+            }
+            Loader {
+                anchors.fill: parent
+                active: pdf.failed
+                sourceComponent: noneComponent
+            }
+        }
+    }
+
+    // Word, Excel and PowerPoint files, and their OpenDocument forms, as
+    // the pages LibreOffice lays them out on.
+    Component {
+        id: officeComponent
+        Item {
+            OfficePreview {
+                id: office
+                url: view.source
+            }
+            Pages {
+                id: laidOut
+                objectName: "pages"
+                anchors.fill: parent
+                document: office.status === "ready" ? office.pdf : ""
+                visible: !failed
+            }
+            ColumnLayout {
+                anchors.centerIn: parent
+                width: parent.width - 32
+                spacing: 12
+                visible: office.status === "loading"
+                UI.Spinner {
+                    Layout.alignment: Qt.AlignHCenter
+                    size: 24
+                }
+                UI.Label {
+                    Layout.fillWidth: true
+                    text: qsTr("Loading preview…")
+                    color: UI.Style.inkMuted
+                    horizontalAlignment: Text.AlignHCenter
+                    wrapMode: Text.Wrap
+                }
+            }
+            Loader {
+                anchors.fill: parent
+                active: office.status === "failed" || laidOut.failed
+                sourceComponent: noneComponent
+            }
+        }
+    }
+
+    // A web page, drawn the way mail is: no scripts, nothing fetched.
+    Component {
+        id: pageComponent
+        Rectangle {
+            color: "#ffffff"
+            Flickable {
+                id: sheet
+                anchors.fill: parent
+                contentWidth: width
+                contentHeight: page.contentHeight + 32
+                boundsBehavior: Flickable.StopAtBounds
+                clip: true
+                QQC.ScrollBar.vertical: UI.ScrollBar {}
+
+                HtmlView {
+                    id: page
+                    x: 16
+                    y: sheet.contentY + 16 - Math.min(16, sheet.contentY)
+                    width: sheet.width - 32
+                    height: sheet.height - 16
+                    contentY: Math.max(0, sheet.contentY - 16)
+                    html: peek.text
+                    paper: true
+                    allowRemote: false
+                    surfaceColor: "#ffffff"
+                    fontSize: 14.5 * UI.Style.textScale * MailPrefs.textScale
+                    onLinkActivated: url => view.openLink(url)
+                }
+            }
+        }
+    }
+
+    Component {
+        id: textComponent
+        Item {
+            Flickable {
+                id: page
+                anchors.fill: parent
+                anchors.bottomMargin: note.visible ? note.height : 0
+                contentWidth: width
+                contentHeight: words.implicitHeight
+                clip: true
+                boundsBehavior: Flickable.StopAtBounds
+                QQC.ScrollBar.vertical: UI.ScrollBar {}
+
+                TextEdit {
+                    id: words
+                    width: page.width
+                    padding: 18
+                    text: peek.text
+                    readOnly: true
+                    selectByMouse: true
+                    activeFocusOnPress: false
+                    textFormat: TextEdit.PlainText
+                    wrapMode: TextEdit.Wrap
+                    font.family: "JetBrains Mono"
+                    font.pixelSize: UI.Style.px(12.5)
+                    color: UI.Style.ink
+                    selectionColor: UI.Style.textSelection
+                    selectedTextColor: UI.Style.ink
+
+                    UI.TextMenu {}
+                }
+            }
+            UI.Label {
+                id: note
+                anchors.bottom: parent.bottom
+                width: parent.width
+                height: 30
+                visible: peek.truncated
+                text: qsTr("Showing the first 200 KB. Open the file to read the rest.")
+                color: UI.Style.inkMuted
+                size: 12
+                horizontalAlignment: Text.AlignHCenter
+                verticalAlignment: Text.AlignVCenter
+                elide: Text.ElideRight
+            }
+        }
+    }
+}

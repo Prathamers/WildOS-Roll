@@ -71,7 +71,7 @@ Rectangle {
         scrollBy((forward ? 1 : -1) * Math.max(40, flick.height * 0.9));
     }
     Keys.onPressed: function (event) {
-        if (!pane.showing || (event.modifiers & (Qt.AltModifier | Qt.MetaModifier))) {
+        if (!pane.showing || pane.previewing || (event.modifiers & (Qt.AltModifier | Qt.MetaModifier))) {
             return;
         }
         // Keys the reply being written here doesn't use stay with it.
@@ -196,6 +196,22 @@ Rectangle {
         key: pane.primaryKey
         onAttachmentSaved: function (path) {
             pane.saved(path);
+        }
+    }
+
+    // An attachment being looked at over the message. Another message, or a
+    // reply opening here, puts it away.
+    readonly property bool previewing: attachmentView.opened
+    function previewAttachment(source, index) {
+        attachmentView.show(source, index, true);
+    }
+    function closePreview() {
+        attachmentView.close();
+    }
+    onPrimaryKeyChanged: closePreview()
+    onReplyGrowChanged: {
+        if (replyGrow > 0 && previewing) {
+            closePreview();
         }
     }
 
@@ -360,6 +376,9 @@ Rectangle {
                     pane.moreMenu(x, y, from);
                 }
                 onEditDraft: pane.editDraft()
+                onPreview: function (index) {
+                    pane.previewAttachment(message, index);
+                }
                 onForwardInvitation: function (file, title) {
                     pane.forwardInvitation(file, title);
                 }
@@ -546,6 +565,9 @@ Rectangle {
                     onSaved: function (path) {
                         pane.saved(path);
                     }
+                    onPreview: function (source, index) {
+                        pane.previewAttachment(source, index);
+                    }
                 }
             }
         }
@@ -610,6 +632,15 @@ Rectangle {
         }
     }
 
+    AttachmentView {
+        id: attachmentView
+        anchors.fill: parent
+        z: 10
+        onOpenLink: function (url) {
+            pane.openLink(url);
+        }
+    }
+
     // An older message of a conversation: one line with its sender, first
     // words and time, which unfolds into the whole message. Its MessageView
     // is only made when it is first unfolded.
@@ -625,6 +656,7 @@ Rectangle {
         Component.onCompleted: unfolded = info.unread === true
         signal reply(string mode, var source)
         signal openLink(string url)
+        signal preview(var source, int index)
         signal forwardInvitation(url file, string title)
         signal saved(string path)
 
@@ -723,6 +755,9 @@ Rectangle {
                     canMore: false
                     foldable: true
                     onFold: card.unfolded = false
+                    onPreview: function (index) {
+                        card.preview(cardMail, index);
+                    }
                     onReply: function (mode) {
                         card.reply(mode, cardMail);
                     }
@@ -830,6 +865,7 @@ Rectangle {
         signal reply(string mode)
         signal moreMenu(real x, real y, Item from)
         signal editDraft()
+        signal preview(int index)
         signal forwardInvitation(url file, string title)
         signal fold()
         spacing: 0
@@ -1152,75 +1188,23 @@ Rectangle {
             Repeater {
                 model: details.mail.attachments
 
-                delegate: Rectangle {
+                delegate: AttachmentTile {
                     id: tile
                     required property var modelData
                     width: 250
-                    height: 52
-                    radius: UI.Style.radiusXs
-                    color: tileMouse.containsMouse ? MailStyle.paneHover : "transparent"
-                    border.width: 1
-                    border.color: UI.Style.borderSubtle
-
-                    MouseArea {
-                        id: tileMouse
-                        anchors.fill: parent
-                        hoverEnabled: true
-                        cursorShape: Qt.PointingHandCursor
-                        onDoubleClicked: details.mail.openAttachment(tile.modelData.index)
-                        onClicked: attachmentMenu.popup()
-                    }
-
-                    RowLayout {
-                        anchors.fill: parent
-                        anchors.leftMargin: 12
-                        anchors.rightMargin: 10
-                        spacing: 10
-
-                        Rectangle {
-                            implicitWidth: 34
-                            implicitHeight: 34
-                            radius: UI.Style.radiusXs
-                            color: UI.Style.successSoft
-
-                            MailIcon {
-                                anchors.centerIn: parent
-                                name: tile.modelData.type.startsWith("image/") ? "picture" : "file"
-                                size: 18
-                                color: UI.Style.success
-                            }
-                        }
-                        ColumnLayout {
-                            Layout.fillWidth: true
-                            spacing: 0
-                            UI.Label {
-                                Layout.fillWidth: true
-                                text: tile.modelData.name
-                                size: 13
-                                elide: Text.ElideMiddle
-                            }
-                            UI.Label {
-                                text: tile.modelData.size
-                                size: 11.5
-                                color: UI.Style.inkMuted
-                            }
-                        }
-                        MailIcon {
-                            name: "chevron-down"
-                            size: 14
-                            color: UI.Style.inkMuted
-                        }
-                    }
-
-                    UI.Menu {
-                        id: attachmentMenu
-                        entries: [
-                            { text: qsTr("Open"), run: () => details.mail.openAttachment(tile.modelData.index) },
-                            { text: qsTr("Save to Downloads"), run: () => details.mail.saveAttachment(tile.modelData.index) },
-                            { separator: true },
-                            { text: qsTr("Save all to Downloads"), enabled: details.mail.attachments.length > 1, run: () => details.mail.saveAllAttachments() }
-                        ]
-                    }
+                    name: modelData.name
+                    type: modelData.type
+                    note: modelData.size
+                    thumbnail: details.mail.thumbnails[modelData.index] || ""
+                    onPreview: details.preview(modelData.index)
+                    onOpenFile: details.mail.openAttachment(modelData.index)
+                    menu: [
+                        { text: qsTr("Preview"), run: () => details.preview(tile.modelData.index) },
+                        { text: qsTr("Open"), run: () => details.mail.openAttachment(tile.modelData.index) },
+                        { text: qsTr("Save to Downloads"), run: () => details.mail.saveAttachment(tile.modelData.index) },
+                        { separator: true },
+                        { text: qsTr("Save all to Downloads"), enabled: details.mail.attachments.length > 1, run: () => details.mail.saveAllAttachments() }
+                    ]
                 }
             }
         }

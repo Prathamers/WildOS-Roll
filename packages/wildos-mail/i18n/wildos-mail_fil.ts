@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>Higit pang opsyon</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>Bumalik</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Nauna</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Susunod</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>I-save sa Mga Download</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Buksan</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Walang available na preview.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Nilo-load ang preview…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Ipinapakita ang unang 200 KB. Buksan ang file para basahin ang iba pa.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>Huwag isama</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Preview</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Buksan</translation>
         </message>
     </context>
     <context>
@@ -3939,6 +3989,10 @@ ay nabasa noong %4.</translation>
             <source>The printer couldn't be reached.</source>
             <translation>Hindi maabot ang printer.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>Na-save sa %1</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4998,6 +5052,10 @@ ay nabasa noong %4.</translation>
         <message>
             <source>Cancel</source>
             <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Preview</translation>
         </message>
     </context>
     <context>

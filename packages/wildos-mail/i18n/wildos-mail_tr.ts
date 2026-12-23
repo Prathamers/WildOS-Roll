@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>Diğer seçenekler</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>Geri</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Önceki</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Sonraki</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>İndirilenler'e kaydet</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Aç</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Önizleme yok.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Önizleme yükleniyor…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>İlk 200 KB gösteriliyor. Kalanını okumak için dosyayı açın.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>Dahil etme</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Önizleme</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Aç</translation>
         </message>
     </context>
     <context>
@@ -3934,6 +3984,10 @@ Gönderilme: %3
             <source>The printer couldn't be reached.</source>
             <translation>Yazıcıya ulaşılamadı.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>%1 konumuna kaydedildi</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4990,6 +5044,10 @@ Gönderilme: %3
         <message>
             <source>Cancel</source>
             <translation>İptal</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Önizleme</translation>
         </message>
     </context>
     <context>

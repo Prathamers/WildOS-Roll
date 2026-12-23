@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>Fler alternativ</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>Bakåt</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Föregående spår</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Nästa spår</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>Spara i Hämtade filer</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Öppna</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Ingen förhandsgranskning tillgänglig.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Läser in förhandsgranskning…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Visar de första 200 kB. Öppna filen för att läsa resten.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>Utelämna det</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Förhandsgranska</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Öppna</translation>
         </message>
     </context>
     <context>
@@ -3939,6 +3989,10 @@ lästes %4.</translation>
             <source>The printer couldn't be reached.</source>
             <translation>Skrivaren kunde inte nås.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>Sparad i %1</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4998,6 +5052,10 @@ lästes %4.</translation>
         <message>
             <source>Cancel</source>
             <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Förhandsgranska</translation>
         </message>
     </context>
     <context>

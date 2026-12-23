@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>Lagi pilihan</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>Kembali</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Sebelumnya</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Seterusnya</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>Simpan ke Muat Turun</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Buka</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Tiada pratonton tersedia.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Memuatkan pratonton…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Menunjukkan 200 KB pertama. Buka fail untuk membaca selebihnya.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>Jangan sertakan</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Pratonton</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Buka</translation>
         </message>
     </context>
     <context>
@@ -3934,6 +3984,10 @@ telah dibaca pada %4.</translation>
             <source>The printer couldn't be reached.</source>
             <translation>Pencetak tidak dapat dicapai.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>Disimpan ke %1</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4990,6 +5044,10 @@ telah dibaca pada %4.</translation>
         <message>
             <source>Cancel</source>
             <translation>Batal</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Pratonton</translation>
         </message>
     </context>
     <context>

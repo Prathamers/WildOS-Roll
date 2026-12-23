@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>आणखी पर्याय</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>मागे</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>मागील</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>पुढील</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>डाउनलोड्समध्ये जतन करा</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>उघडा</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>कोणतेही पूर्वावलोकन उपलब्ध नाही.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>पूर्वावलोकन लोड करत आहे…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>पहिले 200 KB दाखवत आहे. उर्वरित वाचण्यासाठी फाइल उघडा.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>तो वगळा</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>पूर्वावलोकन</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>उघडा</translation>
         </message>
     </context>
     <context>
@@ -3939,6 +3989,10 @@ was read on %4.</source>
             <source>The printer couldn't be reached.</source>
             <translation>प्रिंटरपर्यंत पोहोचता आले नाही.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>%1 मध्ये जतन केले</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4998,6 +5052,10 @@ was read on %4.</source>
         <message>
             <source>Cancel</source>
             <translation>रद्द करा</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>पूर्वावलोकन</translation>
         </message>
     </context>
     <context>

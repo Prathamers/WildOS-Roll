@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>மேலும் விருப்பங்கள்</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>பின்</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>முந்தையது</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>அடுத்தது</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>பதிவிறக்கங்களில் சேமி</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>திற</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>முன்னோட்டம் எதுவும் இல்லை.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>முன்னோட்டத்தை ஏற்றுகிறது…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>முதல் 200 KB காட்டப்படுகிறது. மீதியைப் படிக்கக் கோப்பைத் திறக்கவும்.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>சேர்க்க வேண்டாம்</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>முன்னோட்டம்</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>திற</translation>
         </message>
     </context>
     <context>
@@ -3939,6 +3989,10 @@ was read on %4.</source>
             <source>The printer couldn't be reached.</source>
             <translation>அச்சுப்பொறியை அணுக முடியவில்லை.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>%1 இல் சேமிக்கப்பட்டது</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4998,6 +5052,10 @@ was read on %4.</source>
         <message>
             <source>Cancel</source>
             <translation>ரத்துசெய்</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>முன்னோட்டம்</translation>
         </message>
     </context>
     <context>

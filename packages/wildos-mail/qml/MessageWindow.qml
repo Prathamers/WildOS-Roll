@@ -137,6 +137,7 @@ UI.AppWindow {
                     window.main.requestActivate();
                 }
             }
+            onSaved: path => printToast.show(qsTr("Saved to %1").arg(path))
             onPrintFailed: printToast.show(qsTr("The printer couldn't be reached."))
         }
     }
@@ -162,6 +163,6 @@ UI.AppWindow {
 
     Shortcut {
         sequence: "Escape"
-        onActivated: window.close()
+        onActivated: pane.previewing ? pane.closePreview() : window.close()
     }
 }

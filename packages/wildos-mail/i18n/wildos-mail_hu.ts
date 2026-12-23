@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>További beállítások</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>Vissza</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Előző</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Következő</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>Mentés a Letöltésekbe</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Megnyitás</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Nincs elérhető előnézet.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Előnézet betöltése…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Az első 200 KB látható. A többi elolvasásához nyissa meg a fájlt.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>Kihagyás</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Előnézet</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Megnyitás</translation>
         </message>
     </context>
     <context>
@@ -3934,6 +3984,10 @@ elolvasva: %4.</translation>
             <source>The printer couldn't be reached.</source>
             <translation>A nyomtató nem érhető el.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>Mentve ide: %1</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4990,6 +5044,10 @@ elolvasva: %4.</translation>
         <message>
             <source>Cancel</source>
             <translation>Mégse</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Előnézet</translation>
         </message>
     </context>
     <context>

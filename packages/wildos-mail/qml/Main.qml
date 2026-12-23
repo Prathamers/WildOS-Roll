@@ -486,12 +486,21 @@ UI.AppWindow {
     }
 
     Shortcut {
+        enabled: !window.foldersOpen && window.section === "mail" && !window.showSettings
+            && (readingPane.previewing && readingPane.visible || composePane.previewing && composePane.visible)
+        sequences: ["Escape", "Alt+Left", StandardKey.Back]
+        onActivated: {
+            readingPane.closePreview();
+            composePane.closePreview();
+        }
+    }
+    Shortcut {
         enabled: window.foldersOpen
         sequence: "Escape"
         onActivated: window.foldersOpen = false
     }
     Shortcut {
-        enabled: mailArea.single && window.readingOpen && !window.composing && window.section === "mail"
+        enabled: mailArea.single && window.readingOpen && !window.composing && window.section === "mail" && !readingPane.previewing
         sequences: ["Escape", "Alt+Left", StandardKey.Back]
         onActivated: window.readingOpen = false
     }

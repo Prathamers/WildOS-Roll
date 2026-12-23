@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>మరిన్ని ఎంపికలు</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>వెనుకకు</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>మునుపటిది</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>తదుపరిది</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>డౌన్‌లోడ్‌లకు సేవ్ చేయి</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>తెరువు</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>ప్రివ్యూ అందుబాటులో లేదు.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>ప్రివ్యూను లోడ్ చేస్తోంది…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>మొదటి 200 KB చూపుతోంది. మిగతాది చదవడానికి ఫైల్‌ను తెరవండి.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>దీన్ని వదిలేయి</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>పూర్వవీక్షణ</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>తెరువు</translation>
         </message>
     </context>
     <context>
@@ -3939,6 +3989,10 @@ was read on %4.</source>
             <source>The printer couldn't be reached.</source>
             <translation>ప్రింటర్‌ను చేరుకోవడం సాధ్యం కాలేదు.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>%1కి సేవ్ చేయబడింది</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4998,6 +5052,10 @@ was read on %4.</source>
         <message>
             <source>Cancel</source>
             <translation>రద్దు చేయి</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>పూర్వవీక్షణ</translation>
         </message>
     </context>
     <context>

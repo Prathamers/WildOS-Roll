@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>Mais opções</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>Voltar</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Faixa anterior</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Próxima faixa</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>Salvar em Downloads</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Abrir</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Nenhuma visualização disponível.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Carregando visualização…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Mostrando os primeiros 200 KB. Abra o arquivo para ler o restante.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>Não incluir</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Visualização</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Abrir</translation>
         </message>
     </context>
     <context>
@@ -3939,6 +3989,10 @@ foi lida em %4.</translation>
             <source>The printer couldn't be reached.</source>
             <translation>Não foi possível acessar a impressora.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>Salvo em %1</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4998,6 +5052,10 @@ foi lida em %4.</translation>
         <message>
             <source>Cancel</source>
             <translation>Cancelar</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Visualização</translation>
         </message>
     </context>
     <context>

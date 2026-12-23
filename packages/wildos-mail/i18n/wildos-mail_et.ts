@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>Rohkem suvandeid</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>Tagasi</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Eelmine</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Järgmine</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>Salvesta kausta Allalaadimised</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Ava</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Eelvaade pole saadaval.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Eelvaate laadimine…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Kuvatakse esimesed 200 KB. Ülejäänu lugemiseks avage fail.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>Jäta välja</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Eelvaade</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Ava</translation>
         </message>
     </context>
     <context>
@@ -3939,6 +3989,10 @@ on loetud %4.</translation>
             <source>The printer couldn't be reached.</source>
             <translation>Printeriga ei saanud ühendust.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>Salvestatud: %1</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4998,6 +5052,10 @@ on loetud %4.</translation>
         <message>
             <source>Cancel</source>
             <translation>Loobu</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Eelvaade</translation>
         </message>
     </context>
     <context>

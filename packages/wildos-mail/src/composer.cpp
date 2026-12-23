@@ -1,4 +1,5 @@
 #include "composer.h"
+#include "attachmentpreview.h"
 
 #include "quoted.h"
 #include "formats.h"
@@ -6,6 +7,7 @@
 #include <QTextDocumentFragment>
 #include <QBuffer>
 #include <QCoreApplication>
+#include <QDesktopServices>
 #include <QDir>
 #include <QEventLoop>
 #include <QFile>
@@ -253,6 +255,7 @@ QVariantList Composer::attachments() const
         list.append(QVariantMap{{QStringLiteral("name"), a.name},
                                 {QStringLiteral("size"), RegionLocale::numeric().formattedDataSize(a.data.size(), 0, QLocale::DataSizeTraditionalFormat)},
                                 {QStringLiteral("type"), a.mimeType},
+                                {QStringLiteral("thumbnail"), a.thumbnail},
                                 {QStringLiteral("photo"), a.photoCleaned},
                                 {QStringLiteral("uncleaned"), a.photoUncleaned},
                                 {QStringLiteral("index"), i}});
@@ -302,6 +305,7 @@ void Composer::start(const QVariantMap &data)
         a->data = f.value(QStringLiteral("data")).toByteArray();
         a->ready = true;
         m_attachments.append(a);
+        makeThumbnail(a);
     }
     if (data.value(QStringLiteral("draft")).toBool()) {
         // A draft carried on: its own words, signature and quote already in
@@ -425,6 +429,41 @@ void Composer::read(Attachment &a, const QString &path)
     }
     a.photoUncleaned = a.mimeType.startsWith(QLatin1String("image/")) && !a.photoCleaned && a.mimeType != QLatin1String("image/gif")
         && a.mimeType != QLatin1String("image/svg+xml");
+    a.thumbnail = Previews::thumbnail(a.data, a.mimeType);
+}
+
+// For a file that came with a draft or a forwarded message, already in and
+// read by the GUI thread, so only the picture is made on the worker.
+void Composer::makeThumbnail(const std::shared_ptr<Attachment> &slot)
+{
+    if (!Previews::hasThumbnail(slot->mimeType)) {
+        return;
+    }
+    composePool()->start([slot, data = slot->data, mime = slot->mimeType, draft = m_draft]() {
+        const QString picture = Previews::thumbnail(data, mime);
+        onGuiThread([slot, draft, picture]() {
+            slot->thumbnail = picture;
+            if (Composer *owner = draft->owner; owner && !picture.isEmpty() && owner->m_attachments.contains(slot)) {
+                Q_EMIT owner->attachmentsChanged();
+            }
+        });
+    });
+}
+
+QUrl Composer::previewFile(int index) const
+{
+    if (index < 0 || index >= m_attachments.size() || !m_attachments[index]->ready) {
+        return {};
+    }
+    const QString path = Previews::place(m_attachments[index]->name, m_attachments[index]->data);
+    return path.isEmpty() ? QUrl() : QUrl::fromLocalFile(path);
+}
+
+void Composer::openAttachment(int index) const
+{
+    if (const QUrl file = previewFile(index); !file.isEmpty()) {
+        QDesktopServices::openUrl(file);
+    }
 }
 
 void Composer::removeAttachment(int index)

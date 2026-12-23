@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>Més opcions</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>Enrere</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Anterior</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Següent</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>Desa a Baixades</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Obre</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>No hi ha cap visualització prèvia disponible.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>S'està carregant la visualització prèvia…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Es mostren els primers 200 KB. Obre el fitxer per llegir la resta.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>No l'incloguis</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Visualització prèvia</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Obre</translation>
         </message>
     </context>
     <context>
@@ -3939,6 +3989,10 @@ s'ha llegit el %4.</translation>
             <source>The printer couldn't be reached.</source>
             <translation>No s'ha pogut accedir a la impressora.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>Desat a %1</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4998,6 +5052,10 @@ s'ha llegit el %4.</translation>
         <message>
             <source>Cancel</source>
             <translation>Cancel·la</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Visualització prèvia</translation>
         </message>
     </context>
     <context>

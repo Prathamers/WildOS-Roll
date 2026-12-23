@@ -56,6 +56,55 @@ import email, email.policy, hashlib
 m = email.message_from_bytes(open('$WORK/kept/sent-465.eml', 'rb').read(), policy=email.policy.default)
 for a in m.iter_attachments(): print(hashlib.md5(a.get_payload(decode=True)).hexdigest() + '  ' + a.get_filename())")"
         ;;
+    preview)
+        python3 -c "
+import http.server
+class H(http.server.BaseHTTPRequestHandler):
+    def do_GET(self):
+        open('/tmp/fetched', 'a').write(self.path + '\\n'); self.send_response(404); self.end_headers()
+    def log_message(self, *a): pass
+http.server.HTTPServer(('127.0.0.1', 8088), H).serve_forever()" &
+        : >/tmp/fetched
+        python3 - >/tmp/files.eml <<'P'
+import struct, sys, zlib
+from email.message import EmailMessage
+
+def png(w, h):
+    def chunk(t, d): return struct.pack('>I', len(d)) + t + d + struct.pack('>I', zlib.crc32(t + d))
+    rows = b''.join(b'\0' + b''.join(bytes((x * 255 // w, y * 255 // h, 160)) for x in range(w)) for y in range(h))
+    return b'\x89PNG\r\n\x1a\n' + chunk(b'IHDR', struct.pack('>IIBBBBB', w, h, 8, 2, 0, 0, 0)) + chunk(b'IDAT', zlib.compress(rows)) + chunk(b'IEND', b'')
+
+def pdf(pages):
+    objects = [b'<</Type/Catalog/Pages 2 0 R>>',
+               b'<</Type/Pages/Kids[' + b' '.join(b'%d 0 R' % (4 + 2 * i) for i in range(pages)) + b']/Count %d>>' % pages,
+               b'<</Type/Font/Subtype/Type1/BaseFont/Helvetica>>']
+    for i in range(pages):
+        words = b'BT /F1 28 Tf 60 720 Td (Plan, page %d) Tj ET' % (i + 1)
+        objects.append(b'<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</Font<</F1 3 0 R>>>>/Contents %d 0 R>>' % (5 + 2 * i))
+        objects.append(b'<</Length %d>>stream\n' % len(words) + words + b'\nendstream')
+    out, at = b'%PDF-1.4\n', []
+    for n, o in enumerate(objects, 1):
+        at.append(len(out)); out += b'%d 0 obj' % n + o + b'endobj\n'
+    end = len(out)
+    out += b'xref\n0 %d\n0000000000 65535 f \n' % (len(objects) + 1) + b''.join(b'%010d 00000 n \n' % a for a in at)
+    return out + b'trailer<</Size %d/Root 1 0 R>>\nstartxref\n%d\n%%%%EOF' % (len(objects) + 1, end)
+
+m = EmailMessage()
+m['From'] = 'Ann <ann@good.test>'; m['To'] = 'me@good.test'; m['Subject'] = 'Files to look at'
+m['Date'] = 'Tue, 22 Dec 2026 12:00:00 +0000'; m['Message-ID'] = '<look@good.test>'
+m.set_content('Eight files.')
+page = b'<html><body><h1>A page</h1><p>With a picture from the web.</p><img src="http://127.0.0.1:8088/spy.png"><script src="http://127.0.0.1:8088/run.js"></script></body></html>'
+for name, kind, data in (('photo.png', 'image/png', png(1200, 800)), ('plan.pdf', 'application/pdf', pdf(2)), ('broken.pdf', 'application/pdf', b'%PDF-1.4 no'),
+                         ('broken.png', 'image/png', b'not a picture'), ('notes.txt', 'text/plain', b'just some words\n' * 80), ('page.html', 'text/html', page),
+                         ('letter.eml', 'application/octet-stream', b'From: a@b.test\nSubject: Hello\n\nHi\n'), ('data.bin', 'application/octet-stream', bytes(range(256)))):
+    m.add_attachment(data, maintype=kind.split('/')[0], subtype=kind.split('/')[1], filename=name)
+sys.stdout.buffer.write(m.as_bytes())
+P
+        doveadm -c "$WORK/dovecot.conf" save -u me@good.test </tmp/files.eml
+        run preview
+        check "nothing is fetched from the web while previewing" "" "$(cat /tmp/fetched)"
+        check "no copies stay behind" "" "$(find "$HOME/.cache" -path '*preview-*')"
+        ;;
     reply)
         # Anything Mail fetches from the web lands here.
         python3 -c "

@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>Другие параметры</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>Назад</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Предыдущий трек</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Следующий трек</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>Сохранить в «Загрузки»</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Открыть</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Предварительный просмотр недоступен.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Загрузка предварительного просмотра…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Показаны первые 200 КБ. Откройте файл, чтобы прочитать остальное.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>Не включать</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Просмотр</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Открыть</translation>
         </message>
     </context>
     <context>
@@ -3944,6 +3994,10 @@ was read on %4.</source>
             <source>The printer couldn't be reached.</source>
             <translation>Не удалось связаться с принтером.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>Сохранено в «%1»</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -5006,6 +5060,10 @@ was read on %4.</source>
         <message>
             <source>Cancel</source>
             <translation>Отмена</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Просмотр</translation>
         </message>
     </context>
     <context>

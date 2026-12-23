@@ -102,6 +102,9 @@ public:
     Q_INVOKABLE void start(const QVariantMap &data);
     Q_INVOKABLE void addAttachment(const QUrl &file);
     Q_INVOKABLE void removeAttachment(int index);
+    // The file as it will be sent, to look at or open before it goes.
+    Q_INVOKABLE QUrl previewFile(int index) const;
+    Q_INVOKABLE void openAttachment(int index) const;
     // Whether any file goes with the message, counting one still being read.
     Q_INVOKABLE bool carriesFiles() const;
     // Whether these words speak of an attached file.
@@ -167,6 +170,7 @@ private:
         QString name;
         QString mimeType;
         QByteArray data;
+        QString thumbnail;
         bool photoCleaned = false;
         // A photo whose details couldn't be taken out, said so on its tile.
         bool photoUncleaned = false;
@@ -220,6 +224,7 @@ private:
     void saveDraft();
     void newDraft();
     static void read(Attachment &a, const QString &path);
+    void makeThumbnail(const std::shared_ptr<Attachment> &slot);
     static void track(const std::shared_ptr<Draft> &draft);
     static void upload(const std::shared_ptr<Draft> &draft, bool force);
     static void writeMeta(const std::shared_ptr<Draft> &draft);

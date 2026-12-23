@@ -1,3 +1,16 @@
+wildos-mail (0.2.59) trixie; urgency=medium
+
+  * Click an attachment to look at it without leaving Mail: pictures, PDFs,
+    Word, Excel and PowerPoint files, web pages and text, with arrows to go
+    through the rest. Double-click still opens it. The same while writing.
+  * Attached photos have a small picture on their tile, and other files say
+    what kind they are.
+  * A previewed web page fetches nothing from the web, Office files are laid
+    out with no network and no macros, and the copies made for previews go
+    when Mail closes.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 23 Dec 2026 16:15:00 +0000
+
 wildos-mail (0.2.58) trixie; urgency=medium
 
   * A reply or forward has the original message in it, with its tables,

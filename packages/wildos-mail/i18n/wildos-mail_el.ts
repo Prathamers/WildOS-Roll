@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>Περισσότερες επιλογές</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>Πίσω</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Προηγούμενο</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Επόμενο</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>Αποθήκευση στις Λήψεις</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Άνοιγμα</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Δεν υπάρχει διαθέσιμη προεπισκόπηση.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Φόρτωση προεπισκόπησης…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Εμφανίζονται τα πρώτα 200 KB. Ανοίξτε το αρχείο για να διαβάσετε τα υπόλοιπα.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>Να μη συμπεριληφθεί</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Προεπισκόπηση</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Άνοιγμα</translation>
         </message>
     </context>
     <context>
@@ -3939,6 +3989,10 @@ was read on %4.</source>
             <source>The printer couldn't be reached.</source>
             <translation>Δεν ήταν δυνατή η επικοινωνία με τον εκτυπωτή.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>Αποθηκεύτηκε στο %1</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4998,6 +5052,10 @@ was read on %4.</source>
         <message>
             <source>Cancel</source>
             <translation>Άκυρο</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Προεπισκόπηση</translation>
         </message>
     </context>
     <context>

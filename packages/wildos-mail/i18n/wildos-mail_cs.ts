@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>Další možnosti</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>Zpět</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Předchozí</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Další</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>Uložit do Stažených souborů</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Otevřít</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Náhled není k dispozici.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Načítání náhledu…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Zobrazuje se prvních 200 KB. Zbytek si přečtete po otevření souboru.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>Vynechat</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Náhled</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Otevřít</translation>
         </message>
     </context>
     <context>
@@ -3944,6 +3994,10 @@ byla přečtena %4.</translation>
             <source>The printer couldn't be reached.</source>
             <translation>Tiskárnu se nepodařilo zastihnout.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>Uloženo do %1</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -5006,6 +5060,10 @@ byla přečtena %4.</translation>
         <message>
             <source>Cancel</source>
             <translation>Zrušit</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Náhled</translation>
         </message>
     </context>
     <context>

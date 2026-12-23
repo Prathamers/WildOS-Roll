@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>Daugiau parinkčių</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>Atgal</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Ankstesnis</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Kitas</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>Įrašyti į Atsisiuntimus</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Atidaryti</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Peržiūra negalima.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Įkeliama peržiūra…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Rodomi pirmieji 200 KB. Atidarykite failą, kad perskaitytumėte likusią dalį.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>Neįtraukti</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Peržiūra</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Atidaryti</translation>
         </message>
     </context>
     <context>
@@ -3944,6 +3994,10 @@ perskaitytas %4.</translation>
             <source>The printer couldn't be reached.</source>
             <translation>Spausdintuvo pasiekti nepavyko.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>Įrašyta į %1</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -5006,6 +5060,10 @@ perskaitytas %4.</translation>
         <message>
             <source>Cancel</source>
             <translation>Atšaukti</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Peržiūra</translation>
         </message>
     </context>
     <context>

@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>Більше параметрів</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>Назад</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Попередня</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Наступна</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>Зберегти в «Завантаження»</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Відкрити</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Попередній перегляд недоступний.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Завантаження попереднього перегляду…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Показано перші 200 КБ. Відкрийте файл, щоб прочитати решту.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>Не включати</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Попередній перегляд</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Відкрити</translation>
         </message>
     </context>
     <context>
@@ -3944,6 +3994,10 @@ was read on %4.</source>
             <source>The printer couldn't be reached.</source>
             <translation>Не вдалося зв'язатися з принтером.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>Збережено в %1</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -5006,6 +5060,10 @@ was read on %4.</source>
         <message>
             <source>Cancel</source>
             <translation>Скасувати</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Попередній перегляд</translation>
         </message>
     </context>
     <context>

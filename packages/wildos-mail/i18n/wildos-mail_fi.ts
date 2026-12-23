@@ -442,6 +442,48 @@
         </message>
     </context>
     <context>
+        <name>AttachmentTile</name>
+        <message>
+            <source>More options</source>
+            <translation>Lisää asetuksia</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachmentView</name>
+        <message>
+            <source>Back</source>
+            <translation>Takaisin</translation>
+        </message>
+        <message>
+            <source>Previous</source>
+            <translation>Edellinen</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Seuraava</translation>
+        </message>
+        <message>
+            <source>Save to Downloads</source>
+            <translation>Tallenna Latauksiin</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Avaa</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Esikatselu ei ole käytettävissä.</translation>
+        </message>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Ladataan esikatselua…</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Näytetään ensimmäiset 200 kt. Lue loput avaamalla tiedosto.</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarEngine</name>
         <message>
             <source>The calendar service didn't start.</source>
@@ -1476,6 +1518,14 @@
         <message>
             <source>Leave it out</source>
             <translation>Jätä pois</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Esikatselu</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Avaa</translation>
         </message>
     </context>
     <context>
@@ -3939,6 +3989,10 @@ on luettu %4.</translation>
             <source>The printer couldn't be reached.</source>
             <translation>Tulostimeen ei saatu yhteyttä.</translation>
         </message>
+        <message>
+            <source>Saved to %1</source>
+            <translation>Tallennettu kohteeseen %1</translation>
+        </message>
     </context>
     <context>
         <name>MicrosoftSignIn</name>
@@ -4998,6 +5052,10 @@ on luettu %4.</translation>
         <message>
             <source>Cancel</source>
             <translation>Peruuta</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation>Esikatselu</translation>
         </message>
     </context>
     <context>
