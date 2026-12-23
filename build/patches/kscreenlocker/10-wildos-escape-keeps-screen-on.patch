@@ -1,0 +1,55 @@
+Description: Escape at the lock screen leaves the monitor on
+ The greeter turned every monitor off when Escape was let go, so pressing
+ it to leave the password box looked like the screen had died. Escape now
+ reaches the lock screen like any other key, and the lock screen goes back
+ to its clock, as on Windows.
+Author: Wild OS Developers <dev@wildos.io>
+Forwarded: no
+
+--- a/greeter/greeterapp.cpp
++++ b/greeter/greeterapp.cpp
+@@ -23,7 +23,6 @@
+ #include <KCrash>
+ #include <KLocalizedContext>
+ #include <KLocalizedQmlContext>
+-#include <KScreenDpms/Dpms>
+ #include <KWindowSystem>
+ #include <PlasmaQuick/QuickViewSharedEngine>
+ 
+@@ -35,7 +34,6 @@
+ #include <QAbstractNativeEventFilter>
+ #include <QClipboard>
+ #include <QDBusConnection>
+-#include <QKeyEvent>
+ #include <QMimeData>
+ #include <QSocketNotifier>
+ #include <QThread>
+@@ -611,28 +609,6 @@
+         return false;
+     }
+ 
+-    if (event->type() == QEvent::KeyPress) { // react if saver is visible
+-        return false; // we don't care
+-    } else if (event->type() == QEvent::KeyRelease) { // conditionally reshow the saver
+-        QKeyEvent *ke = static_cast<QKeyEvent *>(event);
+-        if (ke->key() != Qt::Key_Escape) {
+-            return false; // irrelevant
+-        } else if (!m_testing) { // don't turn screen off in testing mode.
+-            auto dpms = new KScreen::Dpms(this);
+-            if (dpms->isSupported()) {
+-                connect(dpms, &KScreen::Dpms::hasPendingChangesChanged, this, [dpms](bool hasPendingChanges) {
+-                    if (!hasPendingChanges) {
+-                        dpms->deleteLater();
+-                    }
+-                });
+-                dpms->switchMode(KScreen::Dpms::Off);
+-            } else {
+-                dpms->deleteLater();
+-            }
+-        }
+-        return true; // don't pass
+-    }
+-
+     return false;
+ }
+ 

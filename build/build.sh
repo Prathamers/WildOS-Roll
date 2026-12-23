@@ -1837,6 +1837,52 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
     fi
     cp "$cached"/*.deb "$WORK/repo/"
 )
+# The lock screen's greeter with the patch from build/patches/kscreenlocker:
+# Escape goes back to the lock screen's clock instead of turning the monitors
+# off.
+(
+    cd "$WORK"
+    version=$(apt-cache policy libkscreenlocker6 | sed -n 's/^  Candidate: //p')
+    if [ -z "$version" ] || [ "$version" = "(none)" ]; then
+        apt-get update -qq
+        version=$(apt-cache policy libkscreenlocker6 | sed -n 's/^  Candidate: //p')
+    fi
+    stamp=$(cat "$SRC"/build/patches/kscreenlocker/*.patch | sha256sum | cut -c1-12)
+    cached="$REBUILDS/kscreenlocker/$version$(wildos_suffix kscreenlocker)-$stamp"
+    if [ ! -d "$cached" ]; then
+        log "Building patched kscreenlocker $version"
+        echo "deb-src http://deb.debian.org/debian $SUITE main" > /etc/apt/sources.list.d/wildos-src.list
+        apt-get update -qq
+        DEBIAN_FRONTEND=noninteractive apt-get build-dep -y -qq "kscreenlocker=$version" >/dev/null
+        rm -rf kscreenlocker-src && mkdir kscreenlocker-src && cd kscreenlocker-src
+        apt-get source -qq "kscreenlocker=$version" >/dev/null
+        cd kscreenlocker-*/
+        mkdir -p debian/patches
+        for patch in "$SRC"/build/patches/kscreenlocker/*.patch; do
+            # dpkg-source leaves out a patch that no longer fits Debian's
+            # source without a word; this stops the build instead.
+            patch -p1 --dry-run --quiet < "$patch"
+            cp "$patch" debian/patches/
+            basename "$patch" >> debian/patches/series
+        done
+        {
+            printf 'kscreenlocker (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix kscreenlocker)" "$SUITE"
+            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/kscreenlocker" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            cat debian/changelog
+        } > debian/changelog.new
+        mv debian/changelog.new debian/changelog
+        DEB_BUILD_OPTIONS="nocheck nodoc parallel=$BUILD_THREADS" dpkg-buildpackage -us -uc -b >/dev/null
+        fill="$cached.part.$BASHPID"
+        rm -rf "$fill" && mkdir -p "$fill"
+        cp ../*+wildos[0-9]*_*.deb "$fill/"
+        rm -f "$fill"/*dbgsym*
+        cd "$WORK" && rm -rf kscreenlocker-src
+        # Another build may have made the same one meanwhile; either copy is good.
+        mv -T "$fill" "$cached" 2>/dev/null || rm -rf "$fill"
+    fi
+    cp "$cached"/*.deb "$WORK/repo/"
+)
 # The desktop portal with the patch from build/patches/xdg-desktop-portal:
 # a Store app's question for the location waits for the person's answer
 # instead of giving up after 25 seconds, which left Maps without a location
