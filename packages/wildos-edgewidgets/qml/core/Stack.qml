@@ -260,10 +260,22 @@ Item {
         }
     }
 
-    // A right click between widgets still offers to edit them.
+    function hostAt(point) {
+        for (let i = 0; i < slots.count; ++i) {
+            const slot = slots.itemAt(i);
+            if (slot && slot.visible && slot.hostItem.contains(slot.hostItem.mapFromItem(stack, point))) {
+                return slot.hostItem;
+            }
+        }
+        return null;
+    }
+
+    // The right-click menu, on a widget or between two. One handler for
+    // both: with another on each widget one click reached the two of them,
+    // and the second closed the menu the first had just opened (#459).
     TapHandler {
         enabled: !stack.editing && stack.controller !== null
         acceptedButtons: Qt.RightButton
-        onTapped: (point) => stack.controller.openMenu(null, point.position.x, point.position.y)
+        onTapped: (point) => stack.controller.openMenu(stack.hostAt(point.position), point.position)
     }
 }

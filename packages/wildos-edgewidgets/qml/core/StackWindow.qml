@@ -64,7 +64,8 @@ Window {
 
     property string menuId: ""
 
-    function openMenu(host, x, y) {
+    // `point` is in the stack's coordinates.
+    function openMenu(host, point) {
         menuId = host ? host.widgetId : "";
         const entries = [{ text: qsTr("Edit widgets"), icon: "pencil", run: () => EdgeApp.edit() }];
         if (host) {
@@ -72,7 +73,7 @@ Window {
         }
         menu.close();
         menu.entries = entries;
-        menu.popup(host || stack, x, y);
+        menu.popup(stack, point.x, point.y);
     }
 
     function removeWidget(edge, id) {

@@ -4,10 +4,8 @@ import "../widgets/registry.js" as Registry
 import org.wildos.edgewidgets
 
 // One widget, loaded by id from the registry, with what the core draws over
-// it: the remove button and the pointer handling of edit mode, and the
-// right-click menu otherwise. `controller` is the window that owns the
-// stack (StackWindow or EditOverlay); the host calls it to drag, remove and
-// open menus.
+// it: the remove button and the pointer handling of edit mode. `controller` is the window that owns the
+// stack (StackWindow or EditOverlay); the host calls it to drag and remove.
 Item {
     id: host
 
@@ -56,14 +54,6 @@ Item {
     Binding { target: host.widget; when: host.ready; property: "animate"; value: host.animate && host.visible }
     Binding { target: host.widget; when: host.ready; property: "editing"; value: host.editing }
     Binding { target: host.widget; when: host.ready; property: "bare"; value: host.bare }
-
-    // Normal mode: the widget takes left clicks itself; a right click
-    // anywhere on it opens the core's menu.
-    TapHandler {
-        enabled: !host.editing && host.controller !== null
-        acceptedButtons: Qt.RightButton
-        onTapped: (point) => host.controller.openMenu(host, point.position.x, point.position.y)
-    }
 
     // Edit mode: the whole widget is a handle to drag it by.
     MouseArea {
