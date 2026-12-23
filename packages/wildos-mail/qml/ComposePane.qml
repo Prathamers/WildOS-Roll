@@ -136,6 +136,10 @@ Rectangle {
     // The words into the editor, never fetching a picture from the web.
     function fill(originalAt) {
         spelling.setOriginalAt(-1);
+        // Emptied, the box goes on in the font and bold at its caret, which
+        // would be the last message's. Beside a plain letter it has neither.
+        editor.text = "<p>.</p>";
+        editor.cursorPosition = 1;
         editor.text = "";
         editor.text = composer.bodyHtml.length > 0 ? formatter.safe(composer.bodyHtml)
             : composer.bodyText.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/\n/g, "<br>");
@@ -315,6 +319,18 @@ Rectangle {
         writeMenu.entries = pane.writingEntries(found);
         editor.forceActiveFocus(Qt.PopupFocusReason);
         writeMenu.popup(editor, x, y);
+    }
+    function lookForMention() {
+        mentions.originalAt = spelling.originalAt();
+        mentions.look(true);
+    }
+    // Someone named with "@" in the message gets it too.
+    function mention(person, start, end) {
+        editor.cursorPosition = formatter.insertMention(start, end, person.name, person.address);
+        if (![to, cc, bcc].some(field => field.includes(person.address))) {
+            to.addPerson(person);
+        }
+        editor.forceActiveFocus();
     }
     function writingEntries(found) {
         const f = found;
@@ -651,6 +667,13 @@ Rectangle {
         cursorPosition: editor.cursorPosition
         ink: UI.Style.ink
         surface: MailStyle.paneSolid
+    }
+
+    MentionPopup {
+        id: mentions
+        editor: editor
+        formatter: formatter
+        onPicked: (person, start, end) => pane.mention(person, start, end)
     }
 
     UI.Menu {
@@ -1167,16 +1190,27 @@ Rectangle {
                     placeholderText: qsTr("Write your message")
                     placeholderTextColor: UI.Style.inkPlaceholder
                     background: null
-                    onTextChanged: pane.wordsChanged()
+                    onTextChanged: {
+                        pane.wordsChanged();
+                        if (!pane.filling && activeFocus) {
+                            // Once the caret has caught up with the words.
+                            Qt.callLater(pane.lookForMention);
+                        }
+                    }
                     onLinkActivated: function (link) {
-                        Qt.openUrlExternally(link);
+                        // A person named in the words, not somewhere to go.
+                        if (!link.startsWith("mailto:")) {
+                            Qt.openUrlExternally(link);
+                        }
                     }
                     Keys.onPressed: function (event) {
                         const chord = event.modifiers & (Qt.ControlModifier | Qt.ShiftModifier | Qt.AltModifier | Qt.MetaModifier);
                         const ctrl = chord === Qt.ControlModifier;
                         const inList = formatter.bulleted || formatter.numbered;
                         event.accepted = true;
-                        if (ctrl && (event.key === Qt.Key_Return || event.key === Qt.Key_Enter)) {
+                        if (mentions.key(event)) {
+                            return;
+                        } else if (ctrl && (event.key === Qt.Key_Return || event.key === Qt.Key_Enter)) {
                             pane.send();
                         } else if (ctrl && event.key === Qt.Key_B) {
                             formatter.toggleBold();

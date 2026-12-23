@@ -393,6 +393,67 @@ void Formatter::insertText(const QString &text)
     }
 }
 
+QVariantMap Formatter::mentionAt(int position) const
+{
+    if (!m_document || position < 1) {
+        return {};
+    }
+    QTextCursor c(m_document->textDocument());
+    if (position >= m_document->textDocument()->characterCount()) {
+        return {};
+    }
+    c.setPosition(position);
+    if (c.charFormat().isAnchor()) {
+        return {};
+    }
+    const QString text = c.block().text().left(c.positionInBlock());
+    const qsizetype at = text.lastIndexOf(QLatin1Char('@'));
+    if (at < 0 || at + 1 >= text.size() || text.size() - at > 40 || !text.at(at + 1).isLetter()) {
+        return {};
+    }
+    if (at > 0 && !text.at(at - 1).isSpace() && text.at(at - 1) != QLatin1Char('(')) {
+        return {};
+    }
+    const QString typed = text.mid(at + 1);
+    if (typed.count(QLatin1Char(' ')) > 2 || typed.contains(QLatin1String("  "))) {
+        return {};
+    }
+    for (const QChar ch : typed) {
+        if (!ch.isLetterOrNumber() && !ch.isMark() && !QStringLiteral(" .'\u2019-").contains(ch)) {
+            return {};
+        }
+    }
+    return {{QStringLiteral("start"), c.block().position() + int(at)}, {QStringLiteral("text"), typed}};
+}
+
+int Formatter::insertMention(int start, int end, const QString &name, const QString &address)
+{
+    QTextDocument *doc = m_document ? m_document->textDocument() : nullptr;
+    if (!doc || start < 0 || end <= start || end >= doc->characterCount()) {
+        return end;
+    }
+    QTextCursor c(doc);
+    c.setPosition(start + 1);
+    const QTextCharFormat around = c.charFormat();
+    QTextCharFormat link = around;
+    link.setAnchor(true);
+    link.setAnchorHref(QStringLiteral("mailto:") + QString::fromLatin1(QUrl::toPercentEncoding(address, "@")));
+    link.setFontUnderline(true);
+    link.setForeground(QColor(0x1a, 0x5f, 0xd0));
+    c.beginEditBlock();
+    c.setPosition(start);
+    c.setPosition(end, QTextCursor::KeepAnchor);
+    c.insertText(QLatin1Char('@') + name, link);
+    // What is typed next belongs to the sentence, not the link.
+    if (doc->characterAt(c.position()) == QLatin1Char(' ')) {
+        c.movePosition(QTextCursor::Right);
+    } else {
+        c.insertText(QStringLiteral(" "), around);
+    }
+    c.endEditBlock();
+    return c.position();
+}
+
 QString Formatter::html() const
 {
     if (!m_document) {

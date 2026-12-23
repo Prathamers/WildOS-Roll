@@ -5,6 +5,7 @@
 #include <QQuickTextDocument>
 #include <QTextCharFormat>
 #include <QTextFormat>
+#include <QVariantMap>
 #include <QtQml/qqmlregistration.h>
 
 #include "htmlview.h"
@@ -89,6 +90,12 @@ public:
     // A picture from a file, kept in the text itself (a signature's logo),
     // at most 320px wide.
     Q_INVOKABLE void insertPicture(const QUrl &file, int width = 320);
+    // The "@ann" the caret is at the end of, as {start, text} with the text
+    // after the "@"; empty when there is none, as in an email address.
+    Q_INVOKABLE QVariantMap mentionAt(int position) const;
+    // Puts a link to someone over the "@ann" typed, with a space after it,
+    // and says where the caret goes.
+    Q_INVOKABLE int insertMention(int start, int end, const QString &name, const QString &address);
     // The words as HTML for sending, without Qt's document boilerplate
     // and with Albert Sans as the font.
     Q_INVOKABLE QString html() const;
@@ -107,7 +114,4 @@ private:
     void list(QTextListFormat::Style style);
 
     QPointer<QQuickTextDocument> m_document;
-    int m_start = 0;
-    int m_end = 0;
-    int m_cursor = 0;
 };

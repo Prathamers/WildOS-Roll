@@ -41,18 +41,19 @@ FocusScope {
         if (!s) {
             return;
         }
-        let added;
-        if (s.kind === "group") {
-            added = s.members;
-        } else {
-            // A comma in a name would split it in two at the next read.
-            const name = s.name.replace(/[,;"]/g, " ").trim();
-            added = [name.length > 0 && name !== s.address ? name + " <" + s.address + ">" : s.address];
-        }
         input.text = "";
         suggestions = [];
         suggestionPopup.close();
-        add(added);
+        if (s.kind === "group") {
+            add(s.members);
+        } else {
+            addPerson(s);
+        }
+    }
+    function addPerson(person) {
+        // A comma in a name would split it in two at the next read.
+        const name = person.name.replace(/[,;"]/g, " ").trim();
+        add([name.length > 0 && name !== person.address ? name + " <" + person.address + ">" : person.address]);
     }
     // Puts people in, once each however their name is written.
     function add(added) {
