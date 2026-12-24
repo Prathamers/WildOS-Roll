@@ -24044,6 +24044,10 @@
             <source>Some updates were kept back</source>
             <translation>Kai kurie naujinimai sulaikyti</translation>
         </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>„%1“ parinktys</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

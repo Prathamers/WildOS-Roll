@@ -24012,6 +24012,10 @@
             <source>Some updates were kept back</source>
             <translation>일부 업데이트가 보류되었습니다</translation>
         </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>%1 옵션</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

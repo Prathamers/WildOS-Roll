@@ -24044,6 +24044,10 @@
             <source>Some updates were kept back</source>
             <translation>Niektóre aktualizacje zostały wstrzymane</translation>
         </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>Opcje: %1</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

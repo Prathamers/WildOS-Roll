@@ -24012,6 +24012,10 @@
             <source>Some updates were kept back</source>
             <translation>一部の更新が保留されました</translation>
         </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>%1 のオプション</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

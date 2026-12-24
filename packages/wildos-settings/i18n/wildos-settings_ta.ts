@@ -24028,6 +24028,10 @@
             <source>Some updates were kept back</source>
             <translation>சில புதுப்பிப்புகள் நிறுத்தி வைக்கப்பட்டன</translation>
         </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>%1 க்கான விருப்பங்கள்</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

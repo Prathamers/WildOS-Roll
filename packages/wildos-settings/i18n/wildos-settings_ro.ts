@@ -24044,6 +24044,10 @@
             <source>Some updates were kept back</source>
             <translation>Unele actualizări au fost amânate</translation>
         </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>Opțiuni pentru %1</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

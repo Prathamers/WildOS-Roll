@@ -24028,6 +24028,10 @@
             <source>Some updates were kept back</source>
             <translation>Vissa uppdateringar hölls tillbaka</translation>
         </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>Alternativ för %1</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

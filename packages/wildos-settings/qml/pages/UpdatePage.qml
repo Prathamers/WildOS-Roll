@@ -349,18 +349,6 @@ PageScroll {
         }
 
         UI.Button {
-            visible: Updates.restartNeeded && !page.busy
-            text: qsTr("Update and shut down")
-            onClicked: Updates.shutDown()
-        }
-
-        UI.Button {
-            visible: Updates.restartNeeded && !page.busy && System.hasProgram(page.restartPrompt)
-            text: page.restartAt.length > 0 ? qsTr("Change time") : qsTr("Schedule restart")
-            onClicked: System.launch(page.restartPrompt, ["restart"])
-        }
-
-        UI.Button {
             visible: statusBanner.showPaused
             enabled: page.scheduleAvailable
             text: qsTr("Resume updates")
@@ -378,7 +366,7 @@ PageScroll {
         // Stays beside Install now, so a list found a while ago can be
         // brought up to date before installing it.
         UI.Button {
-            visible: Updates.state !== "installing" && !statusBanner.showPaused
+            visible: Updates.state !== "installing" && !statusBanner.showPaused && !moreButton.visible
             enabled: Updates.available && !page.busy
             text: Updates.state === "checking" ? (Updates.clockWaiting ? qsTr("Waiting for the clock") : qsTr("Checking"))
                 : Updates.state === "error" && Updates.checkFailed ? qsTr("Try again")
@@ -392,6 +380,34 @@ PageScroll {
             text: qsTr("Date and time")
             onClicked: Navigator.open("datetime")
         }
+
+        // With a restart waiting there are four things to do here, too many
+        // for one row in most languages. The rest wait in this menu.
+        UI.IconButton {
+            id: moreButton
+            visible: Updates.restartNeeded && !page.busy
+            iconName: "more"
+            tip: qsTr("Options for %1").arg(qsTr("Updates"))
+            onClicked: {
+                const entries = [{ text: qsTr("Update and shut down"), icon: "power", run: () => Updates.shutDown() }];
+                if (System.hasProgram(page.restartPrompt)) {
+                    entries.push({
+                        text: page.restartAt.length > 0 ? qsTr("Change time") : qsTr("Schedule restart"),
+                        icon: "clock",
+                        run: () => System.launch(page.restartPrompt, ["restart"])
+                    });
+                }
+                if (!statusBanner.showPaused) {
+                    entries.push({ text: qsTr("Check again"), icon: "refresh", enabled: Updates.available, run: () => Updates.check() });
+                }
+                moreMenu.entries = entries;
+                moreMenu.popup(moreButton, 0, moreButton.height + 4);
+            }
+        }
+    }
+
+    UI.Menu {
+        id: moreMenu
     }
 
     // PackageKit's error and apt's lines, for anyone helping to fix a check

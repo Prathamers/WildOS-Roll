@@ -24012,6 +24012,10 @@
             <source>Some updates were kept back</source>
             <translation>部分更新已暫緩</translation>
         </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>%1 的選項</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

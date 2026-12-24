@@ -24028,6 +24028,10 @@
             <source>Some updates were kept back</source>
             <translation>May ilang update na pinigil</translation>
         </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>Mga opsyon para sa %1</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

@@ -24044,6 +24044,10 @@
             <source>Some updates were kept back</source>
             <translation>Neka su ažuriranja zadržana</translation>
         </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>Mogućnosti za %1</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

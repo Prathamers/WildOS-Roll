@@ -24012,6 +24012,10 @@
             <source>Some updates were kept back</source>
             <translation>Bazı güncellemeler bekletildi</translation>
         </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>%1 seçenekleri</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

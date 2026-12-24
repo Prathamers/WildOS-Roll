@@ -24044,6 +24044,10 @@
             <source>Some updates were kept back</source>
             <translation>Některé aktualizace byly odloženy</translation>
         </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>Možnosti pro %1</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

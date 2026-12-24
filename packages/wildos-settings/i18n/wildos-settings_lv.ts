@@ -24044,6 +24044,10 @@
             <source>Some updates were kept back</source>
             <translation>Daži atjauninājumi tika aizturēti</translation>
         </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>%1 opcijas</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

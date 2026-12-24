@@ -24060,6 +24060,10 @@
             <source>Some updates were kept back</source>
             <translation>Nekatere posodobitve so bile zadržane</translation>
         </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>Možnosti za %1</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

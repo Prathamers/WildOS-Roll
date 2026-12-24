@@ -1,3 +1,10 @@
+wildos-settings (0.1.328) trixie; urgency=medium
+
+  * Updates: with a restart waiting, shutting down, choosing a time and
+    checking again are in a menu, so the buttons stay on one row.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 17:20:38 +0000
+
 wildos-settings (0.1.327) trixie; urgency=medium
 
   * Edge widgets: choose lively widget colours or the theme colour only.

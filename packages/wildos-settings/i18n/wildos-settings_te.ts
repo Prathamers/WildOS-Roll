@@ -24028,6 +24028,10 @@
             <source>Some updates were kept back</source>
             <translation>కొన్ని అప్‌డేట్‌లు నిలిపి ఉంచబడ్డాయి</translation>
         </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>%1 కోసం ఎంపికలు</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>
