@@ -1971,6 +1971,18 @@ Conserva todo lo que haces.</translation>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS pedirá la contraseña de administrador.</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>Anclar a Inicio</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>Desanclar de Inicio</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>No se pudo acceder a Inicio, así que no se ancló nada. Inténtalo de nuevo en un momento.</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

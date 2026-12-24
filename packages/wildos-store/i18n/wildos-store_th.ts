@@ -1971,6 +1971,18 @@ Keep everything you do.</source>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS จะขอรหัสผ่านผู้ดูแลระบบ</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>ปักหมุดกับ เริ่ม</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>เลิกปักหมุดจาก เริ่ม</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>ไม่สามารถเข้าถึง เริ่ม ได้ จึงไม่ได้ปักหมุดอะไร ลองอีกครั้งในอีกสักครู่</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

@@ -175,6 +175,14 @@ UI.AppWindow {
         if (a.installed && a.canOpen) {
             entries.push({ text: qsTr("Open"), icon: "open", run: () => a.open() });
         }
+        if (a.installed && a.canOpen && a.inStart) {
+            const pinned = a.pinnedToStart();
+            entries.push({ text: pinned ? qsTr("Unpin from Start") : qsTr("Pin to Start"), icon: pinned ? "menu-unpin" : "menu-pin", run: () => {
+                if (!a.pinToStart(!pinned) && !pinned) {
+                    toast.note(qsTr("Start could not be reached, so nothing was pinned. Try again in a moment."));
+                }
+            } });
+        }
         if (a.installed && a.updateAvailable && !a.busy && !a.queued) {
             entries.push({ text: qsTr("Update"), icon: "update", run: () => a.update() });
         }

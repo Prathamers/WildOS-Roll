@@ -1971,6 +1971,18 @@ Obdržite vse, kar počnete.</translation>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS bo zahteval skrbniško geslo.</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>Pripni na Začetek</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>Odpni z Začetka</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>Začetka ni bilo mogoče doseči, zato nič ni bilo pripeto. Poskusite znova čez trenutek.</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

@@ -1971,6 +1971,18 @@ Tartsa meg mindent, amit csinál.</translation>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>A Wild OS rendszergazdai jelszót fog kérni.</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>Rögzítés a Start menün</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>Eltávolítás a Start menüből</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>A Start menü nem érhető el, ezért semmi nem lett rögzítve. Próbálja újra egy pillanat múlva.</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

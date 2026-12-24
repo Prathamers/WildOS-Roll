@@ -1971,6 +1971,18 @@ Keep everything you do.</source>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS প্রশাসকের পাসওয়ার্ড চাইবে।</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>শুরুতে পিন করুন</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>শুরু থেকে আনপিন করুন</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>শুরুর নাগাল পাওয়া যায়নি, তাই কিছু পিন করা হয়নি। একটু পরে আবার চেষ্টা করুন।</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

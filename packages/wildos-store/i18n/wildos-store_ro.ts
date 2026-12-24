@@ -1971,6 +1971,18 @@ Păstrați tot ce faceți.</translation>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS va cere parola de administrator.</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>Fixare în Start</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>Anulare fixare din Start</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>Start nu a putut fi accesat, deci nu s-a fixat nimic. Încercați din nou peste puțin timp.</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

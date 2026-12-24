@@ -1971,6 +1971,18 @@ Säilytä kaikki, mitä teet.</translation>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS kysyy järjestelmänvalvojan salasanaa.</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>Kiinnitä Käynnistä-valikkoon</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>Poista kiinnitys Käynnistä-valikosta</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>Käynnistä-valikkoon ei saatu yhteyttä, joten mitään ei kiinnitetty. Yritä hetken kuluttua uudelleen.</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

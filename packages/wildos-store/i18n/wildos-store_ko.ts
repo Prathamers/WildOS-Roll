@@ -1971,6 +1971,18 @@ Keep everything you do.</source>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS에서 관리자 암호를 묻습니다.</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>시작에 고정</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>시작에서 고정 해제</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>시작에 연결할 수 없어서 고정된 항목이 없습니다. 잠시 후에 다시 시도하세요.</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

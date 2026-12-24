@@ -1971,6 +1971,18 @@ Houd alles wat je doet.</translation>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS vraagt om het beheerderswachtwoord.</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>Vastmaken aan Start</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>Losmaken van Start</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>Start was niet bereikbaar, dus er is niets vastgemaakt. Probeer het zo meteen opnieuw.</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

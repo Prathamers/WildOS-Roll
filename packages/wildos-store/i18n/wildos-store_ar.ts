@@ -1971,6 +1971,18 @@ Keep everything you do.</source>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>سيطلب Wild OS كلمة مرور المسؤول.</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>تثبيت في ابدأ</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>إلغاء التثبيت من ابدأ</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>تعذر الوصول إلى ابدأ، لذلك لم يُثبَّت شيء. حاول مرة أخرى بعد قليل.</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

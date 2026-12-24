@@ -1971,6 +1971,18 @@ Keep everything you do.</source>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS запросит пароль администратора.</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>Закрепить на начальном экране</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>Открепить от начального экрана</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>Не удалось связаться с меню «Пуск», поэтому ничего не закреплено. Повторите попытку через мгновение.</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

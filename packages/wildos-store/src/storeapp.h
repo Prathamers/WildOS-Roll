@@ -36,7 +36,7 @@ class StoreApp : public QObject
     Q_PROPERTY(QString adviceLinkText READ adviceLinkText NOTIFY dataChanged)
     Q_PROPERTY(bool vendorOnly READ vendorOnly NOTIFY dataChanged)
     // A Flatpak app that can run programs outside its sandbox.
-    Q_PROPERTY(bool unsandboxed READ unsandboxed NOTIFY dataChanged)
+    Q_PROPERTY(bool unsandboxed READ unsandboxed NOTIFY stateChanged)
     // Get adds the app's own source first.
     Q_PROPERTY(bool needsSource READ needsSource NOTIFY stateChanged)
     // "steam" when Get runs Settings' Steam helper instead of PackageKit.
@@ -209,6 +209,9 @@ public:
     Q_INVOKABLE void removeCopies(const QStringList &copies);
     Q_INVOKABLE void update();
     Q_INVOKABLE bool open();
+    // Only for an app Start lists (inStart).
+    Q_INVOKABLE bool pinnedToStart() const;
+    Q_INVOKABLE bool pinToStart(bool pinned);
     Q_INVOKABLE void useSource(const QString &source);
     Q_INVOKABLE void useRemote(const QString &remote);
     Q_INVOKABLE void loadDetails();

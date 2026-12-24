@@ -1,3 +1,11 @@
+wildos-store (0.1.53) trixie; urgency=medium
+
+  * The menu on an installed app can pin it to Start, or unpin it.
+  * An app that can start programs outside its sandbox no longer shows as
+    sandboxed.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 11:15:00 +0000
+
 wildos-store (0.1.52) trixie; urgency=medium
 
   * ArtCraft Launcher and ArtCraft Studio are in the Store. They come from

@@ -1971,6 +1971,18 @@ Kekalkan semua yang anda lakukan.</translation>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS akan meminta kata laluan pentadbir.</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>Sematkan pada Mula</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>Nyahsemat daripada Mula</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>Mula tidak dapat dicapai, jadi tiada apa-apa yang disematkan. Cuba lagi sebentar lagi.</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

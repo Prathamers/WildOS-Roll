@@ -1971,6 +1971,18 @@ Keep everything you do.</source>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS ће тражити администраторску лозинку.</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>Закачи на Старт</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>Откачи са Старта</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>Старт није могао да се досегне, па ништа није закачено. Покушајте поново за тренутак.</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

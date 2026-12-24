@@ -1971,6 +1971,18 @@ Conserva tot el que fas.</translation>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS et demanarà la contrasenya d'administrador.</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>Fixa a Inici</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>Desafixa d'Inici</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>No s'ha pogut accedir a Inici, així que no s'ha fixat res. Torna-ho a provar d'aquí a un moment.</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

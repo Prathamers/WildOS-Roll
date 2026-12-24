@@ -1971,6 +1971,18 @@ Zachovajte všetko, čo robíte.</translation>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS si vypýta heslo správcu.</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>Pripnúť do ponuky Štart</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>Odopnúť z ponuky Štart</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>Ponuka Štart nebola dostupná, takže sa nič nepripnulo. Skúste to znova o chvíľu.</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

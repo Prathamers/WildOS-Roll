@@ -1971,6 +1971,18 @@ Behalten Sie alles, was Sie tun.</translation>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS fragt nach dem Administratorkennwort.</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>An Start anheften</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>Von Start lösen</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>Start war nicht erreichbar, daher wurde nichts angeheftet. Versuchen Sie es gleich noch einmal.</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

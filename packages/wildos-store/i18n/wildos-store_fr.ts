@@ -1971,6 +1971,18 @@ Gardez tout ce que vous faites.</translation>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS demandera le mot de passe administrateur.</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>Épingler au menu Démarrer</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>Détacher du menu Démarrer</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>Démarrer est injoignable, rien n'a donc été épinglé. Réessayez dans un instant.</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

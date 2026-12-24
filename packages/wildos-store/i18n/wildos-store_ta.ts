@@ -1971,6 +1971,18 @@ Keep everything you do.</source>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS நிர்வாகி கடவுச்சொல்லைக் கேட்கும்.</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>தொடக்கத்தில் பின் செய்</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>தொடக்கத்திலிருந்து பின்னை நீக்கு</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>தொடக்கத்தை அணுக முடியவில்லை, அதனால் எதுவும் பின் செய்யப்படவில்லை. சிறிது நேரம் கழித்து மீண்டும் முயலவும்.</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

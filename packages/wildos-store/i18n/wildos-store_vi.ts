@@ -1971,6 +1971,18 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS sẽ hỏi mật khẩu quản trị viên.</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>Ghim vào Bắt đầu</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>Bỏ ghim khỏi Bắt đầu</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>Không kết nối được với Bắt đầu nên chưa ghim gì. Hãy thử lại sau giây lát.</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

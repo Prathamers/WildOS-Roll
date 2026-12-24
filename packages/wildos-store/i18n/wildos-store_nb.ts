@@ -1971,6 +1971,18 @@ Behold alt du gjør.</translation>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS ber om administratorpassordet.</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>Fest til Start</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>Løsne fra Start</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>Fikk ikke kontakt med Start, så ingenting ble festet. Prøv igjen om et øyeblikk.</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

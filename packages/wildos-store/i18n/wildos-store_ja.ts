@@ -1971,6 +1971,18 @@ Keep everything you do.</source>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS が管理者パスワードを求めます。</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>スタートにピン留めする</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>スタートからピン留めを外す</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>スタートに接続できなかったため、何もピン留めされませんでした。しばらくしてから、もう一度お試しください。</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

@@ -1971,6 +1971,18 @@ Yaptığınız her şeyi koruyun.</translation>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS yönetici parolasını soracak.</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>Başlat'a sabitle</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>Başlat'tan kaldır</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>Başlat'a ulaşılamadı, bu yüzden hiçbir şey sabitlenmedi. Biraz sonra yeniden deneyin.</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

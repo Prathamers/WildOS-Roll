@@ -16,6 +16,8 @@
 #include <KSycoca>
 
 #include <QCoreApplication>
+#include <QDBusConnection>
+#include <QDBusMessage>
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>
@@ -452,10 +454,67 @@ bool StoreApp::needsRestart() const
     return m_catalog->needsRestart(m_key);
 }
 
+namespace
+{
+bool startsHostPrograms(const QString &metadata)
+{
+    GKeyFile *meta = g_key_file_new();
+    const QByteArray data = metadata.toUtf8();
+    g_key_file_load_from_data(meta, data.constData(), data.size(), G_KEY_FILE_NONE, nullptr);
+    gchar *policy = g_key_file_get_string(meta, "Session Bus Policy", "org.freedesktop.Flatpak", nullptr);
+    const bool can = g_strcmp0(policy, "talk") == 0 || g_strcmp0(policy, "own") == 0;
+    g_free(policy);
+    g_key_file_free(meta);
+    return can;
+}
+
+// Start's pinned apps are the activity manager's favourites, the list
+// Start's own "Pin to Start" adds to.
+// Pins from before the "applications:" form are kept without it.
+QDBusMessage startPins(const char *method, const QString &pin)
+{
+    QDBusMessage call = QDBusMessage::createMethodCall(QStringLiteral("org.kde.ActivityManager"), QStringLiteral("/ActivityManager/Resources/Linking"),
+                                                       QStringLiteral("org.kde.ActivityManager.ResourcesLinking"), QString::fromLatin1(method));
+    call << QStringLiteral("org.kde.plasma.favorites.applications") << pin << QStringLiteral(":global");
+    return QDBusConnection::sessionBus().call(call, QDBus::Block, 1000);
+}
+}
+
+bool StoreApp::pinnedToStart() const
+{
+    for (const QString &pin : {QStringLiteral("applications:") + desktopId(), desktopId()}) {
+        const QDBusMessage reply = startPins("IsResourceLinkedToActivity", pin);
+        if (reply.type() == QDBusMessage::ReplyMessage && !reply.arguments().isEmpty() && reply.arguments().constFirst().toBool()) {
+            return true;
+        }
+    }
+    return false;
+}
+
+bool StoreApp::pinToStart(bool pinned)
+{
+    const QString pin = QStringLiteral("applications:") + desktopId();
+    if (pinned) {
+        return startPins("LinkResourceToActivity", pin).type() == QDBusMessage::ReplyMessage;
+    }
+    startPins("UnlinkResourceFromActivity", desktopId());
+    return startPins("UnlinkResourceFromActivity", pin).type() == QDBusMessage::ReplyMessage;
+}
+
 bool StoreApp::unsandboxed() const
 {
     const Record *r = m_catalog->record(m_key);
-    return r && r->curated && r->curated->unsandboxed && source() == QLatin1String("flatpak");
+    if (!r || source() != QLatin1String("flatpak")) {
+        return false;
+    }
+    if (r->curated && r->curated->unsandboxed) {
+        return true;
+    }
+    // Talking to Flatpak's own service is how an app starts programs outside
+    // its sandbox, so such an app isn't held by it. Known once the Store has
+    // read the app's permissions.
+    const QString metadata = m_catalog->state(m_key).flatpakMetadata;
+    return !metadata.isEmpty() && startsHostPrograms(metadata);
 }
 
 bool StoreApp::needsSource() const

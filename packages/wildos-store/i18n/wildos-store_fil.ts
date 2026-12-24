@@ -1971,6 +1971,18 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Hihingin ng Wild OS ang password ng administrator.</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>I-pin sa Start</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>I-unpin sa Start</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>Hindi maabot ang Start, kaya walang na-pin. Subukan ulit sandali.</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

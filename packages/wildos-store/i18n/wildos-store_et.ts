@@ -1971,6 +1971,18 @@ Säilita kõik, mida teed.</translation>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS küsib administraatori parooli.</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>Kinnita Startile</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>Eemalda Startist</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>Startiga ei saanud ühendust, seega midagi ei kinnitatud. Proovi hetke pärast uuesti.</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

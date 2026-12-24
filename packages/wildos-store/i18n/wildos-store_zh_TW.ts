@@ -1971,6 +1971,18 @@ Keep everything you do.</source>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS 會要求輸入系統管理員密碼。</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>釘選到「開始」</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>從「開始」取消釘選</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>無法連線到「開始」，因此未釘選任何項目。請稍後再試一次。</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

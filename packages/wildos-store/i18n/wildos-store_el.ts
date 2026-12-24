@@ -1971,6 +1971,18 @@ Keep everything you do.</source>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Το Wild OS θα ζητήσει τον κωδικό διαχειριστή.</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>Καρφίτσωμα στην Έναρξη</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>Ξεκαρφίτσωμα από την Έναρξη</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>Δεν ήταν δυνατή η πρόσβαση στην Έναρξη, επομένως δεν καρφιτσώθηκε τίποτα. Δοκιμάστε ξανά σε λίγο.</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

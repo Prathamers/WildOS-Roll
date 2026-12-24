@@ -1971,6 +1971,18 @@ Pasilaikykite viską, ką darote.</translation>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS paprašys administratoriaus slaptažodžio.</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>Prisegti prie Pradžios</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>Atsegti nuo Pradžios</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>Pradžios pasiekti nepavyko, todėl niekas neprisegta. Bandykite dar kartą po akimirkos.</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

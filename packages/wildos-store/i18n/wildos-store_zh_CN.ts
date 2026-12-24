@@ -1971,6 +1971,18 @@ Keep everything you do.</source>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS 会要求输入管理员密码。</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>固定到“开始”</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>从“开始”取消固定</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>无法连接到“开始”，因此未固定任何内容。请稍后重试。</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>

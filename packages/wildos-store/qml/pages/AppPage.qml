@@ -300,7 +300,7 @@ PageFlick {
             out.push(a.openSource ? { label: qsTr("Licence"), value: qsTr("Open source"), sub: a.licence } : { label: qsTr("Licence"), value: qsTr("Free to use"), sub: "" });
             if (page.sandboxed && a.unsandboxed) {
                 out.push({ label: qsTr("Safety"), value: "", icon: "info", sub: qsTr("Runs without a sandbox") });
-            } else if (page.sandboxed) {
+            } else if (page.sandboxed && a.reachKnown) {
                 out.push({ label: qsTr("Safety"), value: "", icon: "shield-check", sub: a.checked ? qsTr("Checked and sandboxed") : qsTr("Sandboxed") });
             }
             return out;

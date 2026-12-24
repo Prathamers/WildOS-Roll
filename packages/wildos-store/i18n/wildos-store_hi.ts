@@ -1971,6 +1971,18 @@ Keep everything you do.</source>
             <source>Wild OS will ask for the administrator password.</source>
             <translation>Wild OS व्यवस्थापक पासवर्ड माँगेगा।</translation>
         </message>
+        <message>
+            <source>Pin to Start</source>
+            <translation>प्रारंभ पर पिन करें</translation>
+        </message>
+        <message>
+            <source>Unpin from Start</source>
+            <translation>प्रारंभ से अनपिन करें</translation>
+        </message>
+        <message>
+            <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
+            <translation>प्रारंभ तक पहुँचा नहीं जा सका, इसलिए कुछ भी पिन नहीं हुआ। थोड़ी देर में दोबारा कोशिश करें।</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
