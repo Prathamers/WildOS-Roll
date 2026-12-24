@@ -1,3 +1,11 @@
+wildos-settings (0.1.324) trixie; urgency=medium
+
+  * Turning Bluetooth off lets it power down before the radio is blocked, so
+    ThinkPads no longer spend ten seconds resetting it (#505).
+  * An OpenVPN connection has a Username, asked for as its file is imported.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 15:45:32 +0000
+
 wildos-settings (0.1.323) trixie; urgency=medium
 
   * Gaming > Steam and games: Smoother games when the PC is busy puts a Steam

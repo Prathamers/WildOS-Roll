@@ -12326,6 +12326,14 @@
             <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
             <translation>Ak je zapnutá, odpojí sa. Na opätovné pridanie potrebujete súbor alebo údaje od poskytovateľa VPN.</translation>
         </message>
+        <message>
+            <source>Username</source>
+            <translation>Používateľské meno</translation>
+        </message>
+        <message>
+            <source>The username your VPN provider or workplace gave you. The password is asked for when you connect.</source>
+            <translation>Používateľské meno, ktoré ste dostali od poskytovateľa VPN alebo v práci. Heslo sa vyžiada pri pripájaní.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12575,6 +12583,10 @@
         <message>
             <source>The VPN was not removed</source>
             <translation>VPN sa neodstránila</translation>
+        </message>
+        <message>
+            <source>The username was not saved</source>
+            <translation>Používateľské meno sa neuložilo</translation>
         </message>
     </context>
     <context>

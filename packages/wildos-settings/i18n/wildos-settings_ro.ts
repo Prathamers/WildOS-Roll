@@ -12326,6 +12326,14 @@
             <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
             <translation>Dacă este activat, se deconectează. Pentru a-l adăuga din nou aveți nevoie de fișierul sau detaliile de la furnizorul de VPN.</translation>
         </message>
+        <message>
+            <source>Username</source>
+            <translation>Nume de utilizator</translation>
+        </message>
+        <message>
+            <source>The username your VPN provider or workplace gave you. The password is asked for when you connect.</source>
+            <translation>Numele de utilizator primit de la furnizorul VPN sau de la locul de muncă. Parola este cerută la conectare.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12575,6 +12583,10 @@
         <message>
             <source>The VPN was not removed</source>
             <translation>VPN-ul nu a fost eliminat</translation>
+        </message>
+        <message>
+            <source>The username was not saved</source>
+            <translation>Numele de utilizator nu a fost salvat</translation>
         </message>
     </context>
     <context>

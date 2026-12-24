@@ -21,11 +21,38 @@ Item {
         Component.onCompleted: sourceModel = PlasmaBt.SharedDevicesStateProxyModel
     }
 
+    // Off is two steps: the adapter powers down, then the radio is blocked,
+    // which keeps it off after a restart. Blocking it straight away cuts the
+    // power on laptops with a radio switch of their own (ThinkPads) while the
+    // adapter still has commands to answer, and the kernel then spends ten
+    // seconds resetting it (#505). Settings does the same in BluetoothSwitch.
     function setEnabled(on: bool): void {
-        BluezQt.Manager.bluetoothBlocked = !on;
+        blockRadio.stop();
+        if (on) {
+            BluezQt.Manager.bluetoothBlocked = false;
+        }
         BluezQt.Manager.adapters.forEach(adapter => {
             adapter.powered = on;
         });
+        if (!on) {
+            blockRadio.waited = 0;
+            blockRadio.start();
+        }
+    }
+
+    Timer {
+        id: blockRadio
+        property int waited: 0
+        interval: 100
+        repeat: true
+        onTriggered: {
+            waited += interval;
+            // An adapter that never answers is blocked all the same.
+            if (waited >= 3000 || !BluezQt.Manager.adapters.some(adapter => adapter.powered)) {
+                stop();
+                BluezQt.Manager.bluetoothBlocked = true;
+            }
+        }
     }
 
     // A device found while looking is paired first, then connected once

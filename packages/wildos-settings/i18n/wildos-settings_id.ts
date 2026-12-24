@@ -12310,6 +12310,14 @@
             <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
             <translation>Jika aktif, koneksinya diputus. Untuk menambahkannya lagi, Anda memerlukan file atau detail dari penyedia VPN Anda.</translation>
         </message>
+        <message>
+            <source>Username</source>
+            <translation>Nama pengguna</translation>
+        </message>
+        <message>
+            <source>The username your VPN provider or workplace gave you. The password is asked for when you connect.</source>
+            <translation>Nama pengguna yang diberikan penyedia VPN atau tempat kerja Anda. Kata sandi diminta saat Anda terhubung.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12559,6 +12567,10 @@
         <message>
             <source>The VPN was not removed</source>
             <translation>VPN tidak dihapus</translation>
+        </message>
+        <message>
+            <source>The username was not saved</source>
+            <translation>Nama pengguna tidak disimpan</translation>
         </message>
     </context>
     <context>

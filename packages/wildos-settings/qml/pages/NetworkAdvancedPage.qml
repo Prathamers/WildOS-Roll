@@ -244,6 +244,14 @@ PageScroll {
 
                                 UI.LinkButton {
                                     anchors.verticalCenter: parent.verticalCenter
+                                    visible: vpnRow.modelData.usesUser
+                                    text: qsTr("Username")
+                                    enabled: page.busy.length === 0
+                                    onClicked: vpnUserDialog.ask(vpnRow.modelData.uuid, vpnRow.modelData.name, vpnRow.modelData.user)
+                                }
+
+                                UI.LinkButton {
+                                    anchors.verticalCenter: parent.verticalCenter
                                     text: qsTr("Remove")
                                     enabled: page.busy.length === 0
                                     Accessible.name: qsTr("Remove %1").arg(vpnRow.modelData.name)
@@ -775,6 +783,57 @@ PageScroll {
             UI.Button {
                 text: qsTr("Cancel")
                 onClicked: removeVpnDialog.close()
+            }
+        ]
+    }
+
+    Connections {
+        target: NetworkSettings
+        function onVpnUserNeeded(uuid, name) {
+            vpnUserDialog.ask(uuid, name, "");
+        }
+    }
+
+    UI.Dialog {
+        id: vpnUserDialog
+
+        property string uuid: ""
+
+        function ask(uuid: string, name: string, user: string): void {
+            vpnUserDialog.uuid = uuid;
+            title = name;
+            vpnUser.text = user;
+            open();
+            vpnUser.forceActiveFocus();
+        }
+
+        function save(): void {
+            close();
+            NetworkSettings.setVpnUser(uuid, vpnUser.text.trim());
+        }
+
+        text: qsTr("The username your VPN provider or workplace gave you. The password is asked for when you connect.")
+
+        FieldLabel {
+            text: qsTr("Username")
+        }
+
+        UI.TextField {
+            id: vpnUser
+            Accessible.name: qsTr("Username")
+            Layout.fillWidth: true
+            onAccepted: vpnUserDialog.save()
+        }
+
+        buttons: [
+            UI.Button {
+                text: qsTr("Save")
+                kind: "primary"
+                onClicked: vpnUserDialog.save()
+            },
+            UI.Button {
+                text: qsTr("Cancel")
+                onClicked: vpnUserDialog.close()
             }
         ]
     }

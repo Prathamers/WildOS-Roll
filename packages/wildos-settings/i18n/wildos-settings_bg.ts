@@ -12318,6 +12318,14 @@
             <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
             <translation>Ако е включена, връзката се прекъсва. За да я добавите отново, ви трябва файлът или данните от доставчика на VPN.</translation>
         </message>
+        <message>
+            <source>Username</source>
+            <translation>Потребителско име</translation>
+        </message>
+        <message>
+            <source>The username your VPN provider or workplace gave you. The password is asked for when you connect.</source>
+            <translation>Потребителското име, което сте получили от доставчика на VPN или от работното си място. Паролата се иска при свързване.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12567,6 +12575,10 @@
         <message>
             <source>The VPN was not removed</source>
             <translation>VPN не е премахната</translation>
+        </message>
+        <message>
+            <source>The username was not saved</source>
+            <translation>Потребителското име не беше запазено</translation>
         </message>
     </context>
     <context>

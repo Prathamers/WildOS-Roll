@@ -12318,6 +12318,14 @@
             <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
             <translation>Αν είναι ενεργό, αποσυνδέεται. Για να το προσθέσετε ξανά, χρειάζεστε το αρχείο ή τις λεπτομέρειες από τον πάροχο VPN.</translation>
         </message>
+        <message>
+            <source>Username</source>
+            <translation>Όνομα χρήστη</translation>
+        </message>
+        <message>
+            <source>The username your VPN provider or workplace gave you. The password is asked for when you connect.</source>
+            <translation>Το όνομα χρήστη που σας έδωσε ο πάροχος VPN ή η εργασία σας. Ο κωδικός πρόσβασης ζητείται κατά τη σύνδεση.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12567,6 +12575,10 @@
         <message>
             <source>The VPN was not removed</source>
             <translation>Το VPN δεν καταργήθηκε</translation>
+        </message>
+        <message>
+            <source>The username was not saved</source>
+            <translation>Το όνομα χρήστη δεν αποθηκεύτηκε</translation>
         </message>
     </context>
     <context>

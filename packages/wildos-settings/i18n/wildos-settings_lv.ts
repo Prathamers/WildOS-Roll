@@ -12326,6 +12326,14 @@
             <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
             <translation>Ja tas ir ieslēgts, savienojums tiek pārtraukts. Lai to pievienotu vēlreiz, vajadzīgs fails vai informācija no jūsu VPN pakalpojumu sniedzēja.</translation>
         </message>
+        <message>
+            <source>Username</source>
+            <translation>Lietotājvārds</translation>
+        </message>
+        <message>
+            <source>The username your VPN provider or workplace gave you. The password is asked for when you connect.</source>
+            <translation>Lietotājvārds, ko iedeva VPN nodrošinātājs vai darbavieta. Parole tiek prasīta, kad veidojat savienojumu.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12575,6 +12583,10 @@
         <message>
             <source>The VPN was not removed</source>
             <translation>VPN netika noņemts</translation>
+        </message>
+        <message>
+            <source>The username was not saved</source>
+            <translation>Lietotājvārds netika saglabāts</translation>
         </message>
     </context>
     <context>

@@ -251,6 +251,8 @@ void NetworkSettings::refresh()
                     break;
                 }
             }
+            const auto vpnData = NetShared::unpack<QMap<QString, QString>>(p.value(QStringLiteral("vpn")).value(QStringLiteral("data")));
+            const QString user = vpnData.value(QStringLiteral("username"), str(p.value(QStringLiteral("vpn")), "user-name"));
             QString vpnState = QStringLiteral("off");
             if (state == activated) {
                 vpnState = QStringLiteral("on");
@@ -274,6 +276,9 @@ void NetworkSettings::refresh()
                 {QStringLiteral("server"), server},
                 {QStringLiteral("state"), vpnState},
                 {QStringLiteral("since"), m_vpnSince.value(uuid, 0)},
+                {QStringLiteral("usesUser"),
+                 kind == QLatin1String("OpenVPN") && vpnData.value(QStringLiteral("connection-type")).startsWith(QLatin1String("password"))},
+                {QStringLiteral("user"), user},
             });
         } else if (type == wifiType) {
             // A hotspot this computer shares is not a network it joins.
@@ -678,6 +683,28 @@ void NetworkSettings::removeVpn(const QString &uuid)
     });
 }
 
+void NetworkSettings::setVpnUser(const QString &uuid, const QString &user)
+{
+    if (!m_busy.isEmpty()) {
+        return;
+    }
+    setBusy(QStringLiteral("vpn:") + uuid);
+    // In both places NetworkManager looks: KDE's editor writes the plugin's
+    // own "username", which wins over user-name. nmcli splits data on commas.
+    QString value = user;
+    value.replace(QLatin1Char('\\'), QLatin1String("\\\\")).replace(QLatin1Char(','), QLatin1String("\\,"));
+    nmcli({QStringLiteral("connection"), QStringLiteral("modify"), QStringLiteral("uuid"), uuid, QStringLiteral("vpn.user-name"), user,
+           user.isEmpty() ? QStringLiteral("-vpn.data") : QStringLiteral("+vpn.data"),
+           user.isEmpty() ? QStringLiteral("username") : QStringLiteral("username=") + value},
+          [this](bool ok, const QString &) {
+              setBusy(QString());
+              if (!ok) {
+                  Q_EMIT failed(tr("The username was not saved"), tr("Wild OS could not change it. Try again."));
+              }
+              scheduleRefresh();
+          });
+}
+
 void NetworkSettings::releaseKillSwitch(const QString &uuid)
 {
     QDBusMessage release = QDBusMessage::createMethodCall(QStringLiteral("org.wildos.Network"), QStringLiteral("/org/wildos/Network"),
@@ -853,7 +880,7 @@ void NetworkSettings::importVpn(const QUrl &url)
         Q_EMIT failed(tr("The VPN was not added"), tr("That file is not a WireGuard or OpenVPN connection."));
         return;
     }
-    importFile(path, type, QFileInfo(path).completeBaseName());
+    importFile(path, type, QFileInfo(path).completeBaseName(), text);
 }
 
 // nmcli's import is NetworkManager's own: WireGuard files are read by
@@ -861,7 +888,7 @@ void NetworkSettings::importVpn(const QUrl &url)
 // finds certificates the file names beside it. WireGuard takes the
 // interface name from the file name, so that file is copied under a name
 // Linux accepts first.
-void NetworkSettings::importFile(const QString &path, const QString &type, const QString &name)
+void NetworkSettings::importFile(const QString &path, const QString &type, const QString &name, const QString &text)
 {
     setBusy(QStringLiteral("import"));
     auto dir = std::make_shared<QTemporaryDir>();
@@ -880,7 +907,7 @@ void NetworkSettings::importFile(const QString &path, const QString &type, const
         QFile::setPermissions(source, QFileDevice::ReadOwner | QFileDevice::WriteOwner);
     }
     nmcli({QStringLiteral("connection"), QStringLiteral("import"), QStringLiteral("type"), type, QStringLiteral("file"), source},
-          [this, dir, name, type](bool ok, const QString &output) {
+          [this, dir, name, type, text](bool ok, const QString &output) {
               const auto match = QRegularExpression(QStringLiteral("\\(([0-9a-fA-F-]{36})\\)")).match(output);
               if (!ok || !match.hasMatch()) {
                   setBusy(QString());
@@ -892,9 +919,13 @@ void NetworkSettings::importFile(const QString &path, const QString &type, const
               // A VPN starts only when the person turns it on.
               nmcli({QStringLiteral("connection"), QStringLiteral("modify"), match.captured(1), QStringLiteral("connection.id"), name,
                      QStringLiteral("connection.autoconnect"), QStringLiteral("no")},
-                    [this, name](bool, const QString &) {
+                    [this, name, type, text, uuid = match.captured(1)](bool, const QString &) {
                         setBusy(QString());
                         scheduleRefresh();
+                        static const QRegularExpression asksUser(QStringLiteral("^\\s*auth-user-pass\\b"), QRegularExpression::MultilineOption);
+                        if (type == QLatin1String("openvpn") && text.contains(asksUser)) {
+                            Q_EMIT vpnUserNeeded(uuid, name);
+                        }
                         Q_EMIT done(tr("%1 added").arg(name), tr("Turn it on with its switch whenever you want to use it."));
                     });
           });

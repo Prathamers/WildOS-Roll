@@ -12310,6 +12310,14 @@
             <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
             <translation>Nếu đang bật, VPN sẽ bị ngắt kết nối. Để thêm lại, bạn cần tệp hoặc thông tin từ nhà cung cấp VPN.</translation>
         </message>
+        <message>
+            <source>Username</source>
+            <translation>Tên người dùng</translation>
+        </message>
+        <message>
+            <source>The username your VPN provider or workplace gave you. The password is asked for when you connect.</source>
+            <translation>Tên người dùng do nhà cung cấp VPN hoặc nơi làm việc cấp cho bạn. Mật khẩu sẽ được hỏi khi bạn kết nối.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12559,6 +12567,10 @@
         <message>
             <source>The VPN was not removed</source>
             <translation>VPN chưa được xóa</translation>
+        </message>
+        <message>
+            <source>The username was not saved</source>
+            <translation>Tên người dùng chưa được lưu</translation>
         </message>
     </context>
     <context>

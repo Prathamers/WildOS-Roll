@@ -12310,6 +12310,14 @@
             <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
             <translation>オンの場合は切断されます。もう一度追加するには、VPN プロバイダーのファイルまたは詳細が必要です。</translation>
         </message>
+        <message>
+            <source>Username</source>
+            <translation>ユーザー名</translation>
+        </message>
+        <message>
+            <source>The username your VPN provider or workplace gave you. The password is asked for when you connect.</source>
+            <translation>VPN プロバイダーまたは勤務先から渡されたユーザー名です。パスワードは接続時に尋ねられます。</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12559,6 +12567,10 @@
         <message>
             <source>The VPN was not removed</source>
             <translation>VPN は削除されませんでした</translation>
+        </message>
+        <message>
+            <source>The username was not saved</source>
+            <translation>ユーザー名は保存されませんでした</translation>
         </message>
     </context>
     <context>

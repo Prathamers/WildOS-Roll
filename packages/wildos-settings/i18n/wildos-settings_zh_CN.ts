@@ -12310,6 +12310,14 @@
             <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
             <translation>如果它已开启，将断开连接。要重新添加，你需要 VPN 提供商给你的文件或详细信息。</translation>
         </message>
+        <message>
+            <source>Username</source>
+            <translation>用户名</translation>
+        </message>
+        <message>
+            <source>The username your VPN provider or workplace gave you. The password is asked for when you connect.</source>
+            <translation>VPN 提供商或工作单位给您的用户名。连接时会询问密码。</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12559,6 +12567,10 @@
         <message>
             <source>The VPN was not removed</source>
             <translation>VPN 未移除</translation>
+        </message>
+        <message>
+            <source>The username was not saved</source>
+            <translation>用户名未保存</translation>
         </message>
     </context>
     <context>

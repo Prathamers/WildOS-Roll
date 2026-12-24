@@ -12318,6 +12318,14 @@
             <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
             <translation>Se estiver ativada, ela será desconectada. Para adicioná-la de novo, você precisa do arquivo ou dos detalhes do seu provedor de VPN.</translation>
         </message>
+        <message>
+            <source>Username</source>
+            <translation>Nome de usuário</translation>
+        </message>
+        <message>
+            <source>The username your VPN provider or workplace gave you. The password is asked for when you connect.</source>
+            <translation>O nome de usuário que seu provedor de VPN ou seu trabalho forneceu. A senha é pedida ao conectar.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12567,6 +12575,10 @@
         <message>
             <source>The VPN was not removed</source>
             <translation>A VPN não foi removida</translation>
+        </message>
+        <message>
+            <source>The username was not saved</source>
+            <translation>O nome de usuário não foi salvo</translation>
         </message>
     </context>
     <context>

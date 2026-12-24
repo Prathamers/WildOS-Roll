@@ -12318,6 +12318,14 @@
             <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
             <translation>চালু থাকলে এটি সংযোগ বিচ্ছিন্ন হবে। আবার যোগ করতে আপনার VPN প্রদানকারীর ফাইল বা বিবরণ লাগবে।</translation>
         </message>
+        <message>
+            <source>Username</source>
+            <translation>ইউজারনেম</translation>
+        </message>
+        <message>
+            <source>The username your VPN provider or workplace gave you. The password is asked for when you connect.</source>
+            <translation>আপনার VPN প্রদানকারী বা কর্মস্থল যে ইউজারনেম দিয়েছে। সংযোগ করার সময় পাসওয়ার্ড চাওয়া হবে।</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12567,6 +12575,10 @@
         <message>
             <source>The VPN was not removed</source>
             <translation>VPN সরানো হয়নি</translation>
+        </message>
+        <message>
+            <source>The username was not saved</source>
+            <translation>ইউজারনেম সংরক্ষণ করা হয়নি</translation>
         </message>
     </context>
     <context>

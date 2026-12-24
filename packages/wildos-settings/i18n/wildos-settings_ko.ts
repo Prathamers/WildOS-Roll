@@ -12310,6 +12310,14 @@
             <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
             <translation>켜져 있으면 연결이 끊어집니다. 다시 추가하려면 VPN 공급자가 제공한 파일이나 세부 정보가 필요합니다.</translation>
         </message>
+        <message>
+            <source>Username</source>
+            <translation>사용자 이름</translation>
+        </message>
+        <message>
+            <source>The username your VPN provider or workplace gave you. The password is asked for when you connect.</source>
+            <translation>VPN 제공업체나 직장에서 받은 사용자 이름입니다. 비밀번호는 연결할 때 묻습니다.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12559,6 +12567,10 @@
         <message>
             <source>The VPN was not removed</source>
             <translation>VPN을 제거하지 못했습니다</translation>
+        </message>
+        <message>
+            <source>The username was not saved</source>
+            <translation>사용자 이름이 저장되지 않았습니다</translation>
         </message>
     </context>
     <context>

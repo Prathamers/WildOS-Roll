@@ -12350,6 +12350,14 @@
             <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
             <translation>إذا كانت قيد التشغيل، فسيتم قطع اتصالها. لإضافتها مرة أخرى تحتاج إلى الملف أو التفاصيل من مزود VPN.</translation>
         </message>
+        <message>
+            <source>Username</source>
+            <translation>اسم المستخدم</translation>
+        </message>
+        <message>
+            <source>The username your VPN provider or workplace gave you. The password is asked for when you connect.</source>
+            <translation>اسم المستخدم الذي أعطاك إياه مزود VPN أو جهة عملك. ستُطلب كلمة المرور عند الاتصال.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12599,6 +12607,10 @@
         <message>
             <source>The VPN was not removed</source>
             <translation>لم تتم إزالة VPN</translation>
+        </message>
+        <message>
+            <source>The username was not saved</source>
+            <translation>لم يتم حفظ اسم المستخدم</translation>
         </message>
     </context>
     <context>

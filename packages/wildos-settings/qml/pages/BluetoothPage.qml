@@ -16,11 +16,8 @@ PageScroll {
     readonly property bool on: manager.bluetoothOperational
     readonly property var adapter: manager.usableAdapter || (manager.adapters.length > 0 ? manager.adapters[0] : null)
 
-    function setOn(enabled) {
-        manager.bluetoothBlocked = !enabled;
-        for (const a of manager.adapters) {
-            a.powered = enabled;
-        }
+    BluetoothSwitch {
+        id: power
     }
 
     // BluezQt device types: 2 computer, 3 phone, 4 to 6 audio, 7 keyboard,
@@ -59,7 +56,7 @@ PageScroll {
                     anchors.verticalCenter: parent.verticalCenter
                     checked: page.on
                     Accessible.name: "Bluetooth"
-                    onToggled: page.setOn(checked)
+                    onToggled: power.set(checked)
                 }
             }
 

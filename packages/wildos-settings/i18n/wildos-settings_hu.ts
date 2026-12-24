@@ -12310,6 +12310,14 @@
             <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
             <translation>Ha be van kapcsolva, bontja a kapcsolatot. Az ismételt hozzáadáshoz a VPN-szolgáltatótól kapott fájlra vagy adatokra van szükség.</translation>
         </message>
+        <message>
+            <source>Username</source>
+            <translation>Felhasználónév</translation>
+        </message>
+        <message>
+            <source>The username your VPN provider or workplace gave you. The password is asked for when you connect.</source>
+            <translation>A VPN-szolgáltatótól vagy a munkahelyedtől kapott felhasználónév. A jelszót a csatlakozáskor kéri.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12559,6 +12567,10 @@
         <message>
             <source>The VPN was not removed</source>
             <translation>A VPN nem lett eltávolítva</translation>
+        </message>
+        <message>
+            <source>The username was not saved</source>
+            <translation>A felhasználónév nem lett mentve</translation>
         </message>
     </context>
     <context>

@@ -87,6 +87,8 @@ public:
 
     Q_INVOKABLE void forget(const QString &uuid);
     Q_INVOKABLE void removeVpn(const QString &uuid);
+    // The name an OpenVPN connection signs in with; .ovpn files never hold it.
+    Q_INVOKABLE void setVpnUser(const QString &uuid, const QString &user);
 
     // choice: automatic, quad9, cloudflare, mullvad or custom (servers
     // separated by commas or spaces, each optionally "address#tls-name").
@@ -112,6 +114,8 @@ Q_SIGNALS:
     void busyChanged();
     void proxyChanged();
     void done(const QString &title, const QString &message);
+    // An imported VPN that signs in with a username, which isn't set yet.
+    void vpnUserNeeded(const QString &uuid, const QString &name);
     void failed(const QString &title, const QString &reason);
 
 private Q_SLOTS:
@@ -127,7 +131,7 @@ private:
     // work: reapplied in place where NetworkManager can, else by
     // reconnecting.
     void modifyCurrent(const QString &busyKey, const QStringList &settings, bool reconnect, const QString &failTitle);
-    void importFile(const QString &path, const QString &type, const QString &name);
+    void importFile(const QString &path, const QString &type, const QString &name, const QString &text = QString());
     QVariantMap readCurrent();
     void readKillSwitch();
     void releaseKillSwitch(const QString &uuid);

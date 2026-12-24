@@ -12318,6 +12318,14 @@
             <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
             <translation>இது இயக்கத்தில் இருந்தால், துண்டிக்கப்படும். மீண்டும் சேர்க்க, உங்கள் VPN வழங்குநரின் கோப்பு அல்லது விவரங்கள் தேவை.</translation>
         </message>
+        <message>
+            <source>Username</source>
+            <translation>பயனர்பெயர்</translation>
+        </message>
+        <message>
+            <source>The username your VPN provider or workplace gave you. The password is asked for when you connect.</source>
+            <translation>உங்கள் VPN வழங்குநர் அல்லது பணியிடம் வழங்கிய பயனர்பெயர். இணைக்கும்போது கடவுச்சொல் கேட்கப்படும்.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12567,6 +12575,10 @@
         <message>
             <source>The VPN was not removed</source>
             <translation>VPN அகற்றப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>The username was not saved</source>
+            <translation>பயனர்பெயர் சேமிக்கப்படவில்லை</translation>
         </message>
     </context>
     <context>

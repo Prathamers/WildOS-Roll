@@ -12318,6 +12318,14 @@
             <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
             <translation>Hvis den er på, kobles den fra. For å legge den til igjen trenger du filen eller detaljene fra VPN-leverandøren din.</translation>
         </message>
+        <message>
+            <source>Username</source>
+            <translation>Brukernavn</translation>
+        </message>
+        <message>
+            <source>The username your VPN provider or workplace gave you. The password is asked for when you connect.</source>
+            <translation>Brukernavnet du har fått fra VPN-leverandøren eller arbeidsplassen. Du blir spurt om passordet når du kobler til.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12567,6 +12575,10 @@
         <message>
             <source>The VPN was not removed</source>
             <translation>VPN-en ble ikke fjernet</translation>
+        </message>
+        <message>
+            <source>The username was not saved</source>
+            <translation>Brukernavnet ble ikke lagret</translation>
         </message>
     </context>
     <context>

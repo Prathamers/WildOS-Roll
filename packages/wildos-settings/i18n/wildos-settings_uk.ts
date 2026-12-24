@@ -12326,6 +12326,14 @@
             <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
             <translation>Якщо він увімкнений, з'єднання буде розірвано. Щоб додати його знову, потрібен файл або дані від постачальника VPN.</translation>
         </message>
+        <message>
+            <source>Username</source>
+            <translation>Ім'я користувача</translation>
+        </message>
+        <message>
+            <source>The username your VPN provider or workplace gave you. The password is asked for when you connect.</source>
+            <translation>Ім'я користувача, яке вам надав постачальник VPN або роботодавець. Пароль запитується під час підключення.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12575,6 +12583,10 @@
         <message>
             <source>The VPN was not removed</source>
             <translation>VPN не вилучено</translation>
+        </message>
+        <message>
+            <source>The username was not saved</source>
+            <translation>Ім'я користувача не збережено</translation>
         </message>
     </context>
     <context>

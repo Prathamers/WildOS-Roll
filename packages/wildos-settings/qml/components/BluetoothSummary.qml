@@ -3,8 +3,7 @@ import org.kde.bluezqt as BluezQt
 import org.kde.plasma.private.bluetooth as PlasmaBt
 
 // Bluetooth state for Home: whether there is an adapter, whether it is on,
-// and the devices this computer knows. Switching it uses rfkill the way the
-// tray icon does.
+// and the devices this computer knows.
 QtObject {
     id: summary
 
@@ -33,11 +32,10 @@ QtObject {
         devices = known;
     }
 
+    readonly property BluetoothSwitch power: BluetoothSwitch {}
+
     function setOn(enabled) {
-        manager.bluetoothBlocked = !enabled;
-        for (const adapter of manager.adapters) {
-            adapter.powered = enabled;
-        }
+        power.set(enabled);
     }
 
     function addDevice() {

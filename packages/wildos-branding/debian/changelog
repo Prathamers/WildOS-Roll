@@ -1,3 +1,11 @@
+wildos-branding (0.1.297) trixie; urgency=medium
+
+  * Turning Bluetooth off lets it power down before the radio is blocked, so
+    ThinkPads no longer spend ten seconds resetting it (#505).
+  * Searching Start for quick settings opens them.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 15:45:32 +0000
+
 wildos-branding (0.1.296) trixie; urgency=medium
 
   * Quick settings no longer has a Cast button, as Wild OS can't show the

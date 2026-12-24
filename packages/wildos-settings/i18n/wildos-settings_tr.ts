@@ -12310,6 +12310,14 @@
             <source>If it is on, it disconnects. To add it again you need the file or the details from your VPN provider.</source>
             <translation>Açıksa bağlantısı kesilir. Yeniden eklemek için VPN sağlayıcınızdan aldığınız dosya veya ayrıntılar gerekir.</translation>
         </message>
+        <message>
+            <source>Username</source>
+            <translation>Kullanıcı adı</translation>
+        </message>
+        <message>
+            <source>The username your VPN provider or workplace gave you. The password is asked for when you connect.</source>
+            <translation>VPN sağlayıcınızın veya iş yerinizin verdiği kullanıcı adı. Parola, bağlanırken sorulur.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12559,6 +12567,10 @@
         <message>
             <source>The VPN was not removed</source>
             <translation>VPN kaldırılmadı</translation>
+        </message>
+        <message>
+            <source>The username was not saved</source>
+            <translation>Kullanıcı adı kaydedilmedi</translation>
         </message>
     </context>
     <context>
