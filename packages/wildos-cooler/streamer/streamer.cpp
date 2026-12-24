@@ -255,6 +255,7 @@ void Streamer::begin()
     }
 
     m_screen = m_client.device().screen;
+    m_renderer->setOutputSize(m_screen - 2 * shiftMargin);
     m_showing = true;
     m_warning = m_liquidHot = m_cpuHot = false;
     m_secondsAtLimit = m_secondsCooler = 0;
@@ -415,7 +416,9 @@ void Streamer::flush()
 QImage Streamer::turned(const QImage &face) const
 {
     const int side = m_screen - 2 * shiftMargin;
-    const QImage scaled = face.scaled(side, side, Qt::IgnoreAspectRatio, Qt::SmoothTransformation);
+    // The renderer hands it over at this size already, unless the graphics
+    // card could not do that.
+    const QImage scaled = face.width() == side ? face : face.scaled(side, side, Qt::IgnoreAspectRatio, Qt::SmoothTransformation);
     const QPoint shift = shifts[(m_clock.elapsed() / shiftEveryMs()) % std::size(shifts)];
 
     QImage out(m_screen, m_screen, QImage::Format_RGBX8888);

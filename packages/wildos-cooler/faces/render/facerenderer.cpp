@@ -81,6 +81,8 @@ FaceRenderer::~FaceRenderer()
     m_engine.reset();
     m_window.reset();
     m_control.reset();
+    m_half.reset();
+    m_output.reset();
     m_target.reset();
     if (m_context)
         m_context->doneCurrent();
@@ -122,6 +124,25 @@ void FaceRenderer::setCircular(bool circular)
         m_view->setProperty("circular", circular);
 }
 
+void FaceRenderer::setOutputSize(int size)
+{
+    if (!m_view || !m_context->makeCurrent(m_surface.get()))
+        return;
+    m_half.reset();
+    m_output.reset();
+    if (size <= 0 || size == m_size)
+        return;
+    m_output = std::make_unique<QOpenGLFramebufferObject>(QSize(size, size));
+    if (!m_output->isValid()) {
+        m_output.reset();
+        return;
+    }
+    // Each pixel is made from four, so going much below half in one step
+    // would skip some of the drawing and leave edges rough.
+    if (size * 2.1 < m_size)
+        m_half = std::make_unique<QOpenGLFramebufferObject>(QSize(m_size / 2, m_size / 2));
+}
+
 QImage FaceRenderer::render(qreal seconds)
 {
     if (!m_view)
@@ -137,6 +158,16 @@ QImage FaceRenderer::render(qreal seconds)
     m_control->sync();
     m_control->render();
     m_control->endFrame();
+    if (m_output) {
+        const auto shrink = [](QOpenGLFramebufferObject *from, QOpenGLFramebufferObject *to) {
+            QOpenGLFramebufferObject::blitFramebuffer(to, QRect(QPoint(), to->size()), from, QRect(QPoint(), from->size()),
+                                                      GL_COLOR_BUFFER_BIT, GL_LINEAR);
+        };
+        if (m_half)
+            shrink(m_target.get(), m_half.get());
+        shrink(m_half ? m_half.get() : m_target.get(), m_output.get());
+        return m_output->toImage();
+    }
     m_context->functions()->glFlush();
 
     return m_target->toImage().convertToFormat(QImage::Format_RGB888);

@@ -38,6 +38,10 @@ public:
     // and the face costs one pass less.
     void setCircular(bool circular);
 
+    /// The size render() hands pictures back at, the drawn size unless set.
+    /// The graphics card does the shrinking, so there is less to copy back
+    /// and nothing left to scale on the processor.
+    void setOutputSize(int size);
     QImage render(qreal seconds);
 
     // For a caller that wants to bind something of its own to the face, as
@@ -56,5 +60,7 @@ private:
     std::unique_ptr<QQuickWindow> m_window;
     std::unique_ptr<QQmlEngine> m_engine;
     std::unique_ptr<QOpenGLFramebufferObject> m_target;
+    std::unique_ptr<QOpenGLFramebufferObject> m_half;
+    std::unique_ptr<QOpenGLFramebufferObject> m_output;
     QQuickItem *m_view = nullptr;
 };
