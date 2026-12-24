@@ -1,0 +1,44 @@
+Description: Free space can't be moved or resized
+ Resize/Move was on offer for unallocated space. The partition table
+ deletes and remakes its unallocated entries after every change, so the
+ queued operation was left pointing at freed memory, and Disks crashed as
+ soon as the changes were applied (wildos#508).
+Author: Wild OS Developers <dev@wildos.io>
+Forwarded: no
+
+--- a/src/ops/resizeoperation.cpp
++++ b/src/ops/resizeoperation.cpp
+@@ -326,6 +326,11 @@
+     if (p == nullptr)
+         return false;
+ 
++    // Free space is not a partition: the table makes it anew after every
++    // change, so an operation on it points at nothing from then on.
++    if (p->roles().has(PartitionRole::Unallocated))
++        return false;
++
+     // Whole block device filesystems cannot be resized
+     if (p->partitionTable()->type() == PartitionTable::TableType::none)
+         return false;
+@@ -352,6 +357,10 @@
+     if (p == nullptr)
+         return false;
+ 
++    // see canGrow
++    if (p->roles().has(PartitionRole::Unallocated))
++        return false;
++
+     // Whole block device filesystems cannot be resized
+     if (p->partitionTable()->type() == PartitionTable::TableType::none)
+         return false;
+@@ -381,6 +390,10 @@
+     if (p == nullptr)
+         return false;
+ 
++    // see canGrow
++    if (p->roles().has(PartitionRole::Unallocated))
++        return false;
++
+     // Whole block device filesystems cannot be moved
+     if (p->partitionTable()->type() == PartitionTable::TableType::none)
+         return false;
