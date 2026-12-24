@@ -1,0 +1,35 @@
+Description: A short key sequence over D-Bus doesn't crash the desktop
+ Reading a shortcut took four numbers without looking whether four were
+ sent. libdbus aborts the process that reads past the end, and that process
+ is KWin, so one malformed call from any program closed every window
+ (wildos#517).
+Author: Wild OS Developers <dev@wildos.io>
+Forwarded: no
+
+--- a/src/kglobalshortcutinfo_dbus.cpp
++++ b/src/kglobalshortcutinfo_dbus.cpp
+@@ -21,14 +21,18 @@
+ 
+ const QDBusArgument &operator>>(const QDBusArgument &argument, QKeySequence &sequence)
+ {
+-    int s1;
+-    int s2;
+-    int s3;
+-    int s4;
++    // A caller can send fewer than four, and reading past the end of what it
++    // sent makes libdbus abort the whole process, which is the compositor.
++    int keys[maxSequenceLength] = {};
+     argument.beginStructure();
+     argument.beginArray();
+-    argument >> s1 >> s2 >> s3 >> s4;
+-    sequence = QKeySequence(s1, s2, s3, s4);
++    for (int &key : keys) {
++        if (argument.atEnd()) {
++            break;
++        }
++        argument >> key;
++    }
++    sequence = QKeySequence(keys[0], keys[1], keys[2], keys[3]);
+     argument.endArray();
+     argument.endStructure();
+     return argument;
