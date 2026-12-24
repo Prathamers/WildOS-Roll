@@ -1,4 +1,4 @@
-//! Wild OS's game mode: while a Steam game runs, the processor stays on
+//! Wild OS's game mode: while a game runs, the processor stays on
 //! Performance and nothing pops up over the game, as Windows does.
 //!
 //! Windows gives a running game the processor's full speed; on Linux the
@@ -13,6 +13,9 @@
 //! the same hold a video call or a game asking for it would take; it is let
 //! go when the last game closes, or by the daemon itself if this process ever
 //! dies.
+//!
+//! Games from Heroic, Lutris and umu-launcher count as well; game_from and
+//! from_heroic say how each is told apart.
 //!
 //! While a game runs it also holds back notifications (the notification
 //! server's own inhibit, as a full-screen video does, let go the same way),
@@ -185,9 +188,46 @@ fn windows_idle(status: &str) -> bool {
         && json_value(status, "appsOpen") == Some("false")
 }
 
+/// The last part of a path, or the whole of a bare name.
+fn file_name(arg: &[u8]) -> &[u8] {
+    arg.rsplit(|&b| b == b'/').next().unwrap_or(arg)
+}
+
+/// The game a process's command line shows is running: Steam's app id, or the
+/// launcher that started it.
+fn game_from(args: &[&[u8]]) -> Option<String> {
+    let first = *args.first()?;
+    if first.ends_with(b"reaper") && args.contains(&b"SteamLaunch".as_slice()) {
+        let app = args.iter().find_map(|a| a.strip_prefix(b"AppId="))?;
+        return Some(String::from_utf8_lossy(app).into_owned());
+    }
+    // Lutris keeps this wrapper around for as long as the game runs. It
+    // renames itself after the game where it can, and otherwise shows as the
+    // script Python was given.
+    if first.starts_with(b"lutris-wrapper: ") || args.iter().take(3).any(|a| file_name(a) == b"lutris-wrapper") {
+        return Some("lutris".into());
+    }
+    // umu-run waits for its game too. It also installs winetricks verbs.
+    if let Some(at) = args.iter().take(3).position(|a| file_name(a) == b"umu-run") {
+        if args.get(at + 1).is_some_and(|a| !a.is_empty() && *a != b"winetricks") {
+            return Some("umu".into());
+        }
+    }
+    None
+}
+
+/// Whether an environment is one Heroic gives a game. Its helper for Epic
+/// games leaves as soon as the game has started, so the game's own processes
+/// are all there is to go by.
+fn from_heroic(environ: &[u8]) -> bool {
+    environ.split(|&b| b == 0).any(|v| v.strip_prefix(b"HEROIC_APP_NAME=").is_some_and(|name| !name.is_empty()))
+}
+
 fn running_game() -> Option<String> {
     let uid = uid();
     let entries = fs::read_dir("/proc").ok()?;
+    let mut mine = Vec::new();
+    let mut heroic = false;
     for entry in entries.flatten() {
         let name = entry.file_name();
         let pid = name.to_string_lossy();
@@ -201,13 +241,14 @@ fn running_game() -> Option<String> {
         }
         let Ok(cmdline) = fs::read(path.join("cmdline")) else { continue };
         let args: Vec<&[u8]> = cmdline.split(|&b| b == 0).collect();
-        if args[0].ends_with(b"reaper") && args.iter().any(|a| *a == b"SteamLaunch") {
-            if let Some(app) = args.iter().find_map(|a| a.strip_prefix(b"AppId=")) {
-                return Some(String::from_utf8_lossy(app).into_owned());
-            }
+        if let Some(game) = game_from(&args) {
+            return Some(game);
         }
+        heroic |= file_name(args[0]) == b"heroic";
+        mine.push(path);
     }
-    None
+    // Environments are only worth reading while Heroic is open.
+    (heroic && mine.iter().any(|p| fs::read(p.join("environ")).is_ok_and(|e| from_heroic(&e)))).then(|| "heroic".into())
 }
 
 /// On unless set to false, as Windows has it.
@@ -580,9 +621,33 @@ fn main() {
 
 #[cfg(test)]
 mod tests {
-    use super::{switch, windows_idle};
+    use super::{from_heroic, game_from, switch, windows_idle};
 
     const RUNNING: &str = r#"{"state": "ready", "lifecycle": "Running", "removing": false, "windows": 2, "appsOpen": false}"#;
+
+    #[test]
+    fn games_are_told_from_other_programs() {
+        let game = |line: &str| {
+            let args: Vec<&[u8]> = line.split('|').map(str::as_bytes).collect();
+            game_from(&args)
+        };
+        assert_eq!(game("/home/a/.steam/ubuntu12_32/reaper|SteamLaunch|AppId=2215430|--|x"), Some("2215430".into()));
+        assert_eq!(game("lutris-wrapper: Celeste"), Some("lutris".into()));
+        assert_eq!(game("/usr/bin/python3|/app/share/lutris/bin/lutris-wrapper|Celeste|0|0|x"), Some("lutris".into()));
+        assert_eq!(game("python3|/usr/bin/umu-run|/games/game.exe"), Some("umu".into()));
+        assert_eq!(game("umu-run|winetricks|vcrun2022"), None);
+        assert_eq!(game("umu-run|"), None);
+        assert_eq!(game("/usr/bin/python3|/usr/bin/lutris"), None);
+        assert_eq!(game("vim|a|b|/usr/bin/umu-run|x"), None);
+        assert_eq!(game(""), None);
+    }
+
+    #[test]
+    fn heroic_marks_its_games() {
+        assert!(from_heroic(b"HOME=/home/a\0HEROIC_APP_NAME=Quail\0"));
+        assert!(!from_heroic(b"HOME=/home/a\0HEROIC_APP_NAME=\0"));
+        assert!(!from_heroic(b"X=HEROIC_APP_NAME=Quail\0"));
+    }
 
     #[test]
     fn switches_are_read_from_their_own_group() {
