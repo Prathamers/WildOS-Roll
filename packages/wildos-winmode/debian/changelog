@@ -1,3 +1,10 @@
+wildos-winmode (0.3.80) trixie; urgency=medium
+
+  * Windows' own upkeep script can be replaced by a newer one. It came off
+    the setup disc marked read-only, so every update of it was refused (#491).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 10:15:00 +0000
+
 wildos-winmode (0.3.79) trixie; urgency=medium
 
   * Windows Setup is asked for a language its disc has. Asked for another,

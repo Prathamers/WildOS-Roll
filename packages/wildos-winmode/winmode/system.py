@@ -1414,7 +1414,11 @@ class Service:
 
         def work():
             if name == "tune":
-                qga.powershell(self.domain, f"New-Item -ItemType Directory -Force '{TUNE_DIR}' | Out-Null", 60)
+                # Setup copied tune.ps1 off its disc, and Windows marks files
+                # from a disc read-only, so replacing it was refused (#491).
+                qga.powershell(self.domain, f"New-Item -ItemType Directory -Force '{TUNE_DIR}' | Out-Null; "
+                               f"Get-Item '{TUNE_DIR}\\tune.ps1' -ErrorAction SilentlyContinue | "
+                               "ForEach-Object { $_.IsReadOnly = $false }", 60)
                 qga.write_file(self.domain, TUNE_DIR + r"\tune.ps1", script.encode("utf-8"))
                 # Removing Windows capabilities alone took ten minutes once.
                 code, out, err = qga.powershell(self.domain, f"& '{TUNE_DIR}\\tune.ps1' -Install", 1800)
