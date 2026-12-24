@@ -24,6 +24,7 @@
 # own and so never waits behind a development build.
 set -euo pipefail
 cd "$(dirname "$0")"
+. tools/game-lib.sh
 
 # A worktree made from Windows records its git directory as a Windows path
 # (gitdir: C:/...), which git under WSL cannot follow. Without git the patch
@@ -99,7 +100,23 @@ rights=()
 if [ "${1:-}" != --packages ]; then
     rights=(--cap-add SYS_ADMIN --security-opt apparmor=unconfined)
 fi
-docker run --rm ${rights[@]+"${rights[@]}"} \
+# A game started while this builds gets the processor: nice doesn't reach a
+# container, so the build is held to a few cores until the game closes.
+name=wildos-build-$$
+cores=$(nproc)
+(
+    slow=
+    while sleep 5; do
+        if game_running; then
+            [ -n "$slow" ] || { docker update --cpus 3 "$name" >/dev/null 2>&1 && slow=1; }
+        elif [ -n "$slow" ]; then
+            docker update --cpus "$cores" "$name" >/dev/null 2>&1 && slow=
+        fi
+    done
+) &
+watcher=$!
+trap 'kill "$watcher" 2>/dev/null || true' EXIT
+docker run --rm --name "$name" ${rights[@]+"${rights[@]}"} \
     --memory "${WILDOS_BUILD_MEMORY:-10g}" --memory-swap "${WILDOS_BUILD_MEMORY:-10g}" \
     -e WILDOS_REVISION="${WILDOS_REVISION:-}" \
     -e WILDOS_PATCH_COUNTS="$patch_counts" \
