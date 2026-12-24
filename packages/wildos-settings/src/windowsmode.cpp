@@ -6,6 +6,7 @@
 #include <QDBusConnection>
 #include <QDBusConnectionInterface>
 #include <QDBusInterface>
+#include <QDBusMessage>
 #include <QDBusPendingCallWatcher>
 #include <QDBusPendingReply>
 #include <QDBusReply>
@@ -94,10 +95,13 @@ bool WindowsMode::installed() const
 
 void WindowsMode::refresh()
 {
-    if (!serviceInterface()) {
+    if (!installed()) {
         return;
     }
-    auto *watcher = new QDBusPendingCallWatcher(serviceInterface()->asyncCall(QStringLiteral("Status")), this);
+    // Not through serviceInterface(): making that waits for the service to
+    // describe itself, and so to start, while Settings is opening.
+    auto *watcher = new QDBusPendingCallWatcher(
+        QDBusConnection::sessionBus().asyncCall(QDBusMessage::createMethodCall(service, path, service, QStringLiteral("Status"))), this);
     connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, watcher] {
         watcher->deleteLater();
         const QDBusPendingReply<QString> reply = *watcher;

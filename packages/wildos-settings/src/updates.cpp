@@ -508,7 +508,9 @@ Updates::Updates(QObject *parent)
         m_recordWatch = new QFileSystemWatcher({QStringLiteral("/var/lib/wildos/history")}, this);
         connect(m_recordWatch, &QFileSystemWatcher::directoryChanged, m_recordSettle, qOverload<>(&QTimer::start));
         loadHistory();
-        fetchNotes();
+        // After the window has been drawn: the first secure connection reads
+        // every certificate on the PC, and the last notes are shown until then.
+        QTimer::singleShot(1000, this, &Updates::fetchNotes);
     }
 }
 

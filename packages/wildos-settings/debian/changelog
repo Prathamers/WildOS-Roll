@@ -1,3 +1,10 @@
+wildos-settings (0.1.329) trixie; urgency=medium
+
+  * Opens sooner: no longer waits for Windows mode to answer, or sets up
+    the release notes download, before the window is drawn.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 18:52:36 +0000
+
 wildos-settings (0.1.328) trixie; urgency=medium
 
   * Updates: with a restart waiting, shutting down, choosing a time and
