@@ -1201,9 +1201,24 @@ Item {
         if (url.toString().startsWith("file:")) {
             entries.push({ text: qsTr("Open in Terminal"), icon: "terminal", run: () => FileOps.openTerminal(url) });
         }
+        entries.push({ text: qsTr("Copy as path"), icon: "link", run: () => FileOps.copyPaths([url]) });
         entries.push({ separator: true });
         entries.push({ text: qsTr("Properties"), icon: "properties", run: () => root.properties([url]) });
         openMenu(entries, item, false, x, y, 260);
+    }
+
+    // A folder in the address bar, or the bar itself for the folder open.
+    function openAddressMenu(item, x, y, url) {
+        // Home, This PC and the like are pages, not places with a path.
+        if (url.toString().startsWith("wildos:")) {
+            return;
+        }
+        openMenu([
+            { text: qsTr("Copy as path"), icon: "link", run: () => FileOps.copyPaths([url]) },
+            { separator: true },
+            { text: qsTr("Open in new tab"), icon: "new-tab", run: () => root.newTab(url, false) },
+            { text: qsTr("Open in new window"), icon: "new-window", run: () => App.openWindow([url]) }
+        ], item, false, x, y, 260);
     }
 
     // Share from the row of icons at the top of the file menu. It has a
@@ -1263,6 +1278,7 @@ Item {
             if (local) {
                 rows.push({ text: qsTr("Open in Terminal"), icon: "terminal", run: () => FileOps.openTerminal(root.folder.url) });
             }
+            rows.push({ text: qsTr("Copy as path"), icon: "link", run: () => FileOps.copyPaths([root.folder.url]) });
             if (PlacesModel.isPinned(f.url)) {
                 rows.push({ text: qsTr("Unpin from sidebar"), icon: "unpin", run: () => PlacesModel.unpin(root.folder.url) });
             } else if (PlacesModel.canPin(f.url)) {
@@ -1359,6 +1375,9 @@ Item {
         if (place.kind === "place" || place.kind === "pinned" || (place.kind === "drive" && hasUrl)) {
             const target = place.url;
             entries.push({ separator: true });
+            if (hasUrl && !target.toString().startsWith("wildos:")) {
+                entries.push({ text: qsTr("Copy as path"), icon: "link", run: () => FileOps.copyPaths([target]) });
+            }
             entries.push({ text: qsTr("Properties"), icon: "properties", run: () => root.properties([target]) });
         }
         openMenu(entries, item, false, x, y, 280);

@@ -1,3 +1,10 @@
+wildos-files (0.1.85) trixie; urgency=medium
+
+  * Copy as path is also in the menu of empty space in a folder, Quick
+    access, the sidebar and the address bar.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 11:45:00 +0000
+
 wildos-files (0.1.84) trixie; urgency=medium
 
   * PDF and Office pages sit in the middle of the preview, not off to the

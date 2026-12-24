@@ -102,7 +102,14 @@ FocusScope {
 
     MouseArea {
         anchors.fill: parent
-        onClicked: address.edit()
+        acceptedButtons: Qt.LeftButton | Qt.RightButton
+        onClicked: event => {
+            if (event.button === Qt.LeftButton) {
+                address.edit();
+            } else if (address.folder && !address.editing) {
+                address.view.openAddressMenu(address, event.x, event.y, address.folder.url);
+            }
+        }
     }
 
     Row {
@@ -168,6 +175,11 @@ FocusScope {
                     TapHandler {
                         acceptedButtons: Qt.MiddleButton
                         onTapped: address.view.newTab(crumb.modelData.url, false)
+                    }
+
+                    TapHandler {
+                        acceptedButtons: Qt.RightButton
+                        onTapped: point => address.view.openAddressMenu(label, point.position.x, point.position.y, crumb.modelData.url)
                     }
 
                     UI.Label {
