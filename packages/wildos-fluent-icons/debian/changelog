@@ -1,3 +1,10 @@
+wildos-fluent-icons (0.1.5) trixie; urgency=medium
+
+  * Apps that Fluent only had another app's icon for keep their own, so
+    Parabolic and Video Downloader no longer look the same (#473).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 11:15:00 +0000
+
 wildos-fluent-icons (0.1.4) trixie; urgency=medium
 
   * Steam and Steam games keep their own icons instead of the icon theme's

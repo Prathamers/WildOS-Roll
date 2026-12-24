@@ -30,6 +30,10 @@ override_dh_auto_install:
 	# games' own art. App icons only; the tray glyph and the Steam folder
 	# keep Fluent's look, which matches the taskbar.
 	find $(ICONS) -path '*/apps/*' \( -name 'steam*' -o -name 'com.valvesoftware.Steam*' \) -delete
+	# And the apps Fluent has no drawing for, only another app's.
+	set -e; for name in $$(grep -v '^#' debian/borrowed-names); do \
+		find $(ICONS) -path '*/apps/*' -name "$$name.svg" -delete; \
+	done
 	# Names that pointed at them (com.brave.Browser and so on) would be
 	# broken links.
 	find $(ICONS) -xtype l -delete
