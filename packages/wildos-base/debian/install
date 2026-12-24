@@ -23,6 +23,7 @@ files/systemd/* usr/lib/systemd/system/
 files/performance/50-wildos.conf usr/lib/systemd/zram-generator.conf.d/
 files/performance/999-wildos-performance.conf usr/lib/sysctl.d/
 files/performance/wildos-mglru.conf usr/lib/tmpfiles.d/
+files/performance/wildos-damon.conf usr/lib/tmpfiles.d/
 files/performance/90-wildos-initramfs.conf usr/lib/dracut/dracut.conf.d/
 files/libexec/crypttab-speed usr/libexec/wildos/
 files/libexec/windows-clock usr/libexec/wildos/

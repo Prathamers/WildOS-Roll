@@ -1,3 +1,12 @@
+wildos-base (0.1.50) trixie; urgency=medium
+
+  * A kernel memory monitor nothing used is off. It had taken 30 minutes of
+    processor time in 7 hours on one PC.
+  * Memory is freed in the background sooner, so apps and games are held up
+    less when a lot is needed at once.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 15:45:32 +0000
+
 wildos-base (0.1.49) trixie; urgency=medium
 
   * Wi-Fi networks saved as WPA3 only that never connected are changed to
