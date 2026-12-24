@@ -26,6 +26,7 @@
 #include <QDBusVariant>
 
 #include <cmath>
+#include <utility>
 
 using namespace std::chrono_literals;
 
@@ -119,6 +120,7 @@ ScreenSaverEffect::ScreenSaverEffect()
     // wait, Win+L) starts the saver over the lock screen at once; waking it
     // shows the lock screen, which still wants the password.
     connect(KWin::effects, &KWin::EffectsHandler::screenLockingChanged, this, [this](bool locked) {
+        watchLockedIdle();
         if (!locked) {
             return;
         }
@@ -158,6 +160,9 @@ ScreenSaverEffect::~ScreenSaverEffect()
     if (m_idle) {
         KWin::input()->removeIdleDetector(m_idle.get());
     }
+    if (m_lockedIdle) {
+        KWin::input()->removeIdleDetector(m_lockedIdle.get());
+    }
     if (m_spy) {
         KWin::input()->uninstallInputEventSpy(m_spy.get());
     }
@@ -178,12 +183,13 @@ void ScreenSaverEffect::loadConfig()
     const int minutes = qBound(1, fresh.readEntry("StartAfter", 5), 120);
     m_askPassword = fresh.readEntry("AskPassword", false);
     m_onLock = fresh.readEntry("OnLock", false);
+    const bool wasEnabled = std::exchange(m_enabled, enabled);
+    const int hadMinutes = std::exchange(m_minutes, minutes);
+    watchLockedIdle();
 
-    if (enabled == m_enabled && minutes == m_minutes && (m_idle != nullptr) == enabled) {
+    if (enabled == wasEnabled && minutes == hadMinutes && (m_idle != nullptr) == enabled) {
         return;
     }
-    m_enabled = enabled;
-    m_minutes = minutes;
     if (m_idle) {
         KWin::input()->removeIdleDetector(m_idle.get());
         m_idle.reset();
@@ -205,6 +211,29 @@ void ScreenSaverEffect::loadConfig()
         m_retry.stop();
     });
     KWin::input()->addIdleDetector(m_idle.get());
+}
+
+// With the saver chosen for the lock screen, a lock screen left alone for a
+// minute goes back to it, instead of waiting the whole time set for the
+// desktop (#453).
+void ScreenSaverEffect::watchLockedIdle()
+{
+    const bool want = m_enabled && m_onLock && m_minutes > 1 && KWin::effects->isScreenLocked();
+    if (want == (m_lockedIdle != nullptr)) {
+        return;
+    }
+    if (!want) {
+        KWin::input()->removeIdleDetector(m_lockedIdle.get());
+        m_lockedIdle.reset();
+        return;
+    }
+    m_lockedIdle = std::make_unique<KWin::IdleDetector>(1min);
+    connect(m_lockedIdle.get(), &KWin::IdleDetector::idle, this, [this]() {
+        if (!isRunning() && m_screensOn && !blocked()) {
+            start();
+        }
+    });
+    KWin::input()->addIdleDetector(m_lockedIdle.get());
 }
 
 void ScreenSaverEffect::becameIdle()

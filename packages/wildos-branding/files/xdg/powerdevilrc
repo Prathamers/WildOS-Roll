@@ -39,3 +39,16 @@ UseProfileSpecificKeyboardBrightness=false
 
 [LowBattery][Keyboard]
 UseProfileSpecificKeyboardBrightness=false
+
+# While locked, the screen turns off after the time chosen in Settings >
+# Power and battery, the same as unlocked. powerdevil's own answer is one
+# minute, which no setting mentioned and which cut the screen saver short
+# (#453). -1 means the same time as unlocked.
+[AC][Display]
+TurnOffDisplayIdleTimeoutWhenLockedSec=-1
+
+[Battery][Display]
+TurnOffDisplayIdleTimeoutWhenLockedSec=-1
+
+[LowBattery][Display]
+TurnOffDisplayIdleTimeoutWhenLockedSec=-1

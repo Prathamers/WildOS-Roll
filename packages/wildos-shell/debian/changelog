@@ -1,3 +1,10 @@
+wildos-shell (0.1.124) trixie; urgency=medium
+
+  * With the screen saver chosen for the lock screen, a lock screen left
+    alone for a minute goes back to it (#453).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 11:15:00 +0000
+
 wildos-shell (0.1.123) trixie; urgency=medium
 
   * The pointer disappears while the screen saver runs (#496).

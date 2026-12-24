@@ -98,6 +98,7 @@ private Q_SLOTS:
 
 private:
     void loadConfig();
+    void watchLockedIdle();
     void becameIdle();
     void tryStart();
     // grace: input in the first moment doesn't stop it (the click on
@@ -114,6 +115,8 @@ private:
 
     KConfigWatcher::Ptr m_configWatcher;
     std::unique_ptr<KWin::IdleDetector> m_idle;
+    // The shorter wait back to the saver from a lock screen nobody uses.
+    std::unique_ptr<KWin::IdleDetector> m_lockedIdle;
     bool m_enabled = false;
     int m_minutes = 5;
     bool m_askPassword = false;
