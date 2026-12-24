@@ -3124,6 +3124,10 @@
             <source>Customise</source>
             <translation>Προσαρμογή</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>Άνοιγμα των Ρυθμίσεων</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

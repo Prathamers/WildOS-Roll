@@ -194,6 +194,8 @@ public:
     Q_INVOKABLE void pinToStart(const QList<QUrl> &urls);
     // Properties: network sharing through Samba user shares.
     Q_INVOKABLE QVariantMap networkShare(const QUrl &folder) const;
+    // Settings at Firewall, where File sharing installs what sharing needs.
+    Q_INVOKABLE void openSharingSettings() const;
     Q_INVOKABLE void setNetworkShare(const QUrl &folder, bool shared);
     Q_INVOKABLE void applyProperties(const QUrl &url, const QString &fileName, bool isDir, const QString &typed, bool hidden);
 

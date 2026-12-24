@@ -3130,6 +3130,10 @@
             <source>Customise</source>
             <translation>Tinkinti</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>Atidaryti Parametrus</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

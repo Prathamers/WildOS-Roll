@@ -3124,6 +3124,10 @@
             <source>Customise</source>
             <translation>Mukauta</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>Avaa Asetukset</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

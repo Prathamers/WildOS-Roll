@@ -3124,6 +3124,10 @@
             <source>Customise</source>
             <translation>தனிப்பயனாக்கு</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>அமைப்புகளைத் திற</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

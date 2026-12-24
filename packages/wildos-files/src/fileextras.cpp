@@ -12,6 +12,7 @@
 #include "zipjob.h"
 
 #include <KApplicationTrader>
+#include <KIO/CommandLauncherJob>
 #include <KIO/CopyJob>
 #include <KIO/JobTracker>
 #include <KJobTrackerInterface>
@@ -530,6 +531,13 @@ void FileOps::pinToStart(const QList<QUrl> &urls)
         }
     }
     Q_EMIT notice(QCoreApplication::translate("FileOps", "Pinned to Start"));
+}
+
+void FileOps::openSharingSettings() const
+{
+    auto job = new KIO::CommandLauncherJob(QStringLiteral("wildos-settings"), {QStringLiteral("--page"), QStringLiteral("firewall")});
+    job->setDesktopName(QStringLiteral("org.wildos.settings"));
+    job->start();
 }
 
 QVariantMap FileOps::networkShare(const QUrl &folder) const

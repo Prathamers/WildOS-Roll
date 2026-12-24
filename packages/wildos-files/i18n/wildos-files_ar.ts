@@ -3148,6 +3148,10 @@
             <source>Customise</source>
             <translation>تخصيص</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>فتح الإعدادات</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

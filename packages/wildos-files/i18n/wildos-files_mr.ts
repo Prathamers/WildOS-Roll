@@ -3124,6 +3124,10 @@
             <source>Customise</source>
             <translation>सानुकूलित करा</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>सेटिंग्ज उघडा</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

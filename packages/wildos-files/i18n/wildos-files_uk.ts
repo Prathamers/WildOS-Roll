@@ -3130,6 +3130,10 @@
             <source>Customise</source>
             <translation>Налаштування</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>Відкрити параметри</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

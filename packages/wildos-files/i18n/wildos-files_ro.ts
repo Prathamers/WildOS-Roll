@@ -3130,6 +3130,10 @@
             <source>Customise</source>
             <translation>Particularizare</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>Deschidere Setări</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

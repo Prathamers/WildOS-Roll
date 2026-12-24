@@ -3130,6 +3130,10 @@
             <source>Customise</source>
             <translation>Dostosowywanie</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>Otwórz Ustawienia</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

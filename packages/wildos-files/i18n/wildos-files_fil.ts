@@ -3124,6 +3124,10 @@
             <source>Customise</source>
             <translation>I-customize</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>Buksan ang Mga Setting</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

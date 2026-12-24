@@ -3118,6 +3118,10 @@
             <source>Customise</source>
             <translation>กำหนดเอง</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>เปิดการตั้งค่า</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

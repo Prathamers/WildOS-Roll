@@ -392,6 +392,13 @@ UI.AppWindow {
                             : qsTr("Not shared. Other computers on your network cannot see it.")
                     }
                     UI.LinkButton {
+                        visible: info.isDir && props.share.available !== true
+                        Layout.leftMargin: -4
+                        size: 12
+                        text: qsTr("Open Settings")
+                        onClicked: FileOps.openSharingSettings()
+                    }
+                    UI.LinkButton {
                         visible: !info.isDir
                         Layout.leftMargin: -4
                         size: 12

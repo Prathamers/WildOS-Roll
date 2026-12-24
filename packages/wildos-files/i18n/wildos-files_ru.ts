@@ -3130,6 +3130,10 @@
             <source>Customise</source>
             <translation>Настройка</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>Открыть параметры</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

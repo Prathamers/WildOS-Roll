@@ -3136,6 +3136,10 @@
             <source>Customise</source>
             <translation>Prilagodi</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>Odpri Nastavitve</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

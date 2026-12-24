@@ -3124,6 +3124,10 @@
             <source>Customise</source>
             <translation>అనుకూలీకరించు</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>సెట్టింగ్‌లను తెరువు</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

@@ -3124,6 +3124,10 @@
             <source>Customise</source>
             <translation>Anpassa</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>Öppna Inställningar</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

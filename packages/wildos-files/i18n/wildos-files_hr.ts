@@ -3130,6 +3130,10 @@
             <source>Customise</source>
             <translation>Prilagodba</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>Otvori Postavke</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

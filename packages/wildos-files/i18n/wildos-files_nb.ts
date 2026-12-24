@@ -3124,6 +3124,10 @@
             <source>Customise</source>
             <translation>Tilpass</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>Åpne Innstillinger</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

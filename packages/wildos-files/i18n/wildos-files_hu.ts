@@ -3118,6 +3118,10 @@
             <source>Customise</source>
             <translation>Testreszabás</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>Beállítások megnyitása</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

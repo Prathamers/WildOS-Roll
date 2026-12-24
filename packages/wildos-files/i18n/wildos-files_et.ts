@@ -3124,6 +3124,10 @@
             <source>Customise</source>
             <translation>Kohanda</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>Ava Sätted</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

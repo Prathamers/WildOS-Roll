@@ -3118,6 +3118,10 @@
             <source>Customise</source>
             <translation>사용자 지정</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>설정 열기</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

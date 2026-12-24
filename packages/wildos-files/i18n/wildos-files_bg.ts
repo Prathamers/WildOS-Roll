@@ -3124,6 +3124,10 @@
             <source>Customise</source>
             <translation>Персонализиране</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>Отваряне на Настройки</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

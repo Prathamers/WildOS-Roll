@@ -3130,6 +3130,10 @@
             <source>Customise</source>
             <translation>Pielāgot</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>Atvērt iestatījumus</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

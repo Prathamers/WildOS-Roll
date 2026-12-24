@@ -3118,6 +3118,10 @@
             <source>Customise</source>
             <translation>Özelleştir</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>Ayarlar'ı aç</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

@@ -3118,6 +3118,10 @@
             <source>Customise</source>
             <translation>Sesuaikan</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>Buka Tetapan</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

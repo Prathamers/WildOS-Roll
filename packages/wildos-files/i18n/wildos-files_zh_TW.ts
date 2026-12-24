@@ -3118,6 +3118,10 @@
             <source>Customise</source>
             <translation>自訂</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>開啟設定</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>

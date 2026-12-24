@@ -3124,6 +3124,10 @@
             <source>Customise</source>
             <translation>কাস্টমাইজ করুন</translation>
         </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>সেটিংস খুলুন</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
