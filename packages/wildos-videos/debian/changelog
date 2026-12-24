@@ -1,3 +1,9 @@
+wildos-videos (0.1.17) trixie; urgency=medium
+
+  * Chapter titles too long for the panel show in full under the pointer.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 14:00:00 +0000
+
 wildos-videos (0.1.16) trixie; urgency=medium
 
   * Translations for the newest strings.

@@ -69,7 +69,10 @@ Rectangle {
             }
         }
         UI.Label {
+            id: title
             Layout.fillWidth: true
+            // The row's own tooltip has it: this never sees the pointer.
+            tipWhenTruncated: false
             text: row.modelData.title
             size: 13
             font.weight: row.current ? UI.Style.weightSemiBold : UI.Style.weightRegular
@@ -83,5 +86,11 @@ Rectangle {
         hoverEnabled: true
         cursorShape: Qt.PointingHandCursor
         onClicked: row.jump()
+    }
+
+    // The whole title when the panel is too narrow for it.
+    UI.Tooltip {
+        visible: (mouse.containsMouse || row.activeFocus) && title.truncated
+        text: row.modelData.title
     }
 }
