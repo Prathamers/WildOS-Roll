@@ -584,6 +584,7 @@ Rectangle {
     // A folder still being read for the first time: the shapes of a few
     // rows, rather than "This folder is empty" flashing before the mail.
     Column {
+        id: shapes
         anchors.left: parent.left
         anchors.right: parent.right
         y: list.mapToItem(pane, 0, 0).y + 8
@@ -591,7 +592,9 @@ Rectangle {
         spacing: 0
 
         SequentialAnimation on opacity {
-            running: parent.visible && !UI.Style.reducedMotion
+            // By name: "parent" in here is not this column, and the animation
+            // then never stops.
+            running: shapes.visible && !UI.Style.reducedMotion
             loops: Animation.Infinite
             NumberAnimation { from: 1; to: 0.55; duration: 700; easing.type: Easing.InOutSine }
             NumberAnimation { from: 0.55; to: 1; duration: 700; easing.type: Easing.InOutSine }
