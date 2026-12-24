@@ -403,6 +403,11 @@ CatalogData buildCatalog(const BuildInput &in)
             r.flatpakRef = QStringLiteral("app/%1/x86_64/stable").arg(c.flatpak);
         }
         r.quality += 10;
+        // An app of ours that isn't installed has no catalogue entry to say
+        // it belongs with the games, and Play lists what does.
+        if (c.category == QLatin1String("games") && !r.categories.contains(QStringLiteral("Game"))) {
+            r.categories << QStringLiteral("Game");
+        }
         aliases.insert(c.key, home);
         for (const QString &id : c.ids) {
             aliases.insert(normalise(id), home);

@@ -1,3 +1,9 @@
+wildos-store (0.1.55) trixie; urgency=medium
+
+  * Games is on the Play page before it is installed too.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 15:30:00 +0000
+
 wildos-store (0.1.54) trixie; urgency=medium
 
   * Games, one place for the games from every launcher, is in the Wild OS
