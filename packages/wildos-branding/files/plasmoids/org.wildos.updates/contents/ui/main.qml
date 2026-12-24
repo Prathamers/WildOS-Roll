@@ -261,7 +261,7 @@ PlasmoidItem {
 
     function refreshStatus(): void {
         checker.disconnectSource(checker.current);
-        readCount += 1;
+        readCount = (readCount + 1) % 20;
         checker.current = checker.command + " #" + readCount;
         checker.connectSource(checker.current);
     }
@@ -298,6 +298,9 @@ PlasmoidItem {
     // it) every few seconds.
     property string sharedStamp: ""
     readonly property bool packageKitUp: / (active|activating)/.test(sharedStamp)
+    // The numbers go round: a DataSource keeps every name it was ever given,
+    // and each new one costs more than the last, so counting up for ever made
+    // the taskbar slower the longer somebody stayed signed in.
     property int stampCount: 0
 
     P5Support.DataSource {
@@ -321,7 +324,7 @@ PlasmoidItem {
         repeat: true
         interval: 5000
         onTriggered: {
-            updates.stampCount += 1;
+            updates.stampCount = (updates.stampCount + 1) % 20;
             stamp.connectSource("{ stat -c %.9Y \"${XDG_RUNTIME_DIR:-/tmp}/wildos-updates\" 2>/dev/null || echo none; "
                 + "systemctl is-active packagekit.service apt-daily-upgrade.service; } | tr '\n' ' ' #" + updates.stampCount);
         }

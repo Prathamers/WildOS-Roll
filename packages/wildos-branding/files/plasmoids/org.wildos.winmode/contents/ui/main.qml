@@ -386,7 +386,8 @@ PlasmoidItem {
         if (reader.current !== "") {
             return;
         }
-        readCount += 1;
+        // Round and round, as a DataSource never forgets a name.
+        readCount = (readCount + 1) % 60;
         reader.current = statusCommand + " #" + readCount;
         reader.connectSource(reader.current);
     }

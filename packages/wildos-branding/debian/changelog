@@ -1,3 +1,10 @@
+wildos-branding (0.1.299) trixie; urgency=medium
+
+  * The Updates icon's five second check no longer makes the taskbar use
+    more of the processor the longer somebody stays signed in.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 16:37:16 +0000
+
 wildos-branding (0.1.298) trixie; urgency=medium
 
   * Latvian: amounts use the right form of the word, as in "2 minutes ago".

@@ -224,7 +224,8 @@ PlasmoidItem {
 
     function refreshStatus(): void {
         checker.disconnectSource(checker.current);
-        checkCount += 1;
+        // Round and round, as a DataSource never forgets a name.
+        checkCount = (checkCount + 1) % 20;
         checker.current = checker.command + " #" + checkCount;
         checker.connectSource(checker.current);
     }
