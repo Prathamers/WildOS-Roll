@@ -846,10 +846,14 @@ int FileOps::dropAction(const QList<QUrl> &urls, const QUrl &folder, int modifie
     if (modifiers & Qt::ShiftModifier) {
         return Qt::MoveAction;
     }
-    if (urls.isEmpty() || !folder.isLocalFile() || folder.scheme() == QStringLiteral("trash")) {
-        return folder.scheme() == QStringLiteral("trash") ? Qt::MoveAction : Qt::CopyAction;
+    if (folder.scheme() == QStringLiteral("trash")) {
+        return Qt::MoveAction;
     }
-    // Windows moves within a drive and copies between drives.
+    // Windows moves within a drive or a network share and copies between
+    // them.
+    if (urls.isEmpty() || !folder.isLocalFile()) {
+        return SafeTransfer::staysOnShare(urls, folder) ? Qt::MoveAction : Qt::CopyAction;
+    }
     const QStorageInfo target(folder.toLocalFile());
     for (const QUrl &url : urls) {
         if (!url.isLocalFile() || QStorageInfo(url.toLocalFile()).rootPath() != target.rootPath()) {

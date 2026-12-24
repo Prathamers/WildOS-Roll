@@ -282,6 +282,31 @@ private Q_SLOTS:
         Q_UNUSED(kept);
     }
 
+    void dropsMoveWithinOneShare()
+    {
+        const QUrl folder(QStringLiteral("smb://nas/Films/New"));
+        const QUrl item(QStringLiteral("smb://nas/Films/a.mkv"));
+        QVERIFY(SafeTransfer::staysOnShare({item}, folder));
+        QVERIFY(SafeTransfer::staysOnShare({QUrl(QStringLiteral("smb://NAS/films/a.mkv"))}, folder));
+        QVERIFY(SafeTransfer::staysOnShare({QUrl(QStringLiteral("sftp://nas/home/a"))}, QUrl(QStringLiteral("sftp://nas/home/b"))));
+        QVERIFY(!SafeTransfer::staysOnShare({}, folder));
+        QVERIFY(!SafeTransfer::staysOnShare({QUrl(QStringLiteral("smb://nas/Music/a.flac"))}, folder));
+        QVERIFY(!SafeTransfer::staysOnShare({item, QUrl(QStringLiteral("smb://nas/Music/a.flac"))}, folder));
+        QVERIFY(!SafeTransfer::staysOnShare({QUrl(QStringLiteral("smb://other/Films/a.mkv"))}, folder));
+        QVERIFY(!SafeTransfer::staysOnShare({QUrl(QStringLiteral("file:///home/a.mkv"))}, folder));
+        QVERIFY(!SafeTransfer::staysOnShare({QUrl(QStringLiteral("trash:/0-a"))}, folder));
+        QVERIFY(!SafeTransfer::staysOnShare({QUrl(QStringLiteral("mtp:/Phone/Card/a"))}, QUrl(QStringLiteral("mtp:/Phone/Card/b"))));
+    }
+
+    void renamesOnlyWithinOneShare()
+    {
+        const QUrl item(QStringLiteral("smb://nas/Films/Old/a.mkv"));
+        QVERIFY(SafeTransfer::movesByRenaming(item, QUrl(QStringLiteral("smb://nas/Films"))));
+        QVERIFY(SafeTransfer::movesByRenaming(item, QUrl(QStringLiteral("smb://nas/Films/New"))));
+        // The same folder name on another share.
+        QVERIFY(!SafeTransfer::movesByRenaming(item, QUrl(QStringLiteral("smb://nas/Music/Old"))));
+    }
+
     void findsTheSamePlaceUnderTwoAddresses()
     {
         if (env("SAFETRANSFER_SMB_ALIAS").isEmpty()) {

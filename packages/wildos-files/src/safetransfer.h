@@ -55,6 +55,10 @@ public:
     // A move the system does by renaming, where nothing is copied: within
     // one local drive, or within one share or server under one address.
     static bool movesByRenaming(const QUrl &source, const QUrl &folder);
+    // Whether dropping these on a folder of a server moves them, as within
+    // a drive: they are on the same share (#515). Phones have no host in
+    // their address, so two of them can't be told apart here and copy.
+    static bool staysOnShare(const QList<QUrl> &sources, const QUrl &folder);
     // The parent of the first source that is in folder already, reached
     // under another address of the same server (by name and by IP address,
     // or with and without the user name that signing in adds). KIO sees

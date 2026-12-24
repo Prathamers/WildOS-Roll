@@ -110,7 +110,7 @@ bool samePath(const QUrl &a, const QUrl &b)
 
 QString shareOf(const QUrl &url)
 {
-    return url.path().section(QLatin1Char('/'), 1, 1, QString::SectionSkipEmpty);
+    return url.path().section(QLatin1Char('/'), 0, 0, QString::SectionSkipEmpty);
 }
 
 // A link to a folder on this PC: copied anywhere that cannot hold links,
@@ -430,6 +430,13 @@ bool SafeTransfer::movesByRenaming(const QUrl &source, const QUrl &folder)
         return shareOf(source).compare(shareOf(folder), Qt::CaseInsensitive) == 0;
     }
     return true;
+}
+
+bool SafeTransfer::staysOnShare(const QList<QUrl> &sources, const QUrl &folder)
+{
+    return !sources.isEmpty() && !folder.host().isEmpty() && std::all_of(sources.cbegin(), sources.cend(), [&folder](const QUrl &source) {
+        return movesByRenaming(source, folder);
+    });
 }
 
 QUrl SafeTransfer::otherAddress(const QList<QUrl> &sources, const QUrl &folder)
