@@ -1,3 +1,13 @@
+wildos-branding (0.1.296) trixie; urgency=medium
+
+  * Quick settings no longer has a Cast button, as Wild OS can't show the
+    screen on a wireless display yet and it only opened display settings
+    (#513).
+  * The Wi-Fi list keeps the chosen network's buttons open while it
+    re-sorts, and a right click shows Forget too (#506).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 13:10:00 +0000
+
 wildos-branding (0.1.295) trixie; urgency=medium
 
   * While locked, the screen turns off after the time chosen in Settings >

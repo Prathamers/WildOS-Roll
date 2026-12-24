@@ -6,11 +6,11 @@
     <kcfgfile name=""/>
     <group name="General">
         <entry name="hiddenTiles" type="StringList">
-            <label>Quick settings tiles the person has removed with "Edit quick settings". Ids: wifi, ethernet, bluetooth, flight, dnd, nightlight, vpn, cast, accessibility.</label>
+            <label>Quick settings tiles the person has removed with "Edit quick settings". Ids: wifi, ethernet, bluetooth, flight, dnd, nightlight, vpn, accessibility.</label>
             <default></default>
         </entry>
         <entry name="addedTiles" type="StringList">
-            <label>Tiles that only fill free slots (cast, accessibility) which the person has added with "Edit quick settings", so they stay even when the grid is full.</label>
+            <label>Tiles that only fill free slots (accessibility, awake, arrange) which the person has added with "Edit quick settings", so they stay even when the grid is full.</label>
             <default></default>
         </entry>
         <entry name="tileOrder" type="StringList">

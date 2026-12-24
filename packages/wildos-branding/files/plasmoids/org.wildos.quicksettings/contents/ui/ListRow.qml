@@ -21,6 +21,7 @@ FocusScope {
     default property alias details: detailsColumn.data
 
     signal clicked()
+    signal rightClicked()
 
     // Stays true while the details slide away.
     property bool open: false
@@ -93,6 +94,11 @@ FocusScope {
         Accessible.name: row.title
         Accessible.description: row.subtitle
         onClicked: row.clicked()
+
+        TapHandler {
+            acceptedButtons: Qt.RightButton
+            onTapped: row.rightClicked()
+        }
 
         background: Item {
             UI.FocusRing {

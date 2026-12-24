@@ -197,16 +197,17 @@ FocusScope {
 
     // Tiles for hardware the computer does not have are left out, as Windows
     // does, rather than shown greyed out (EmptyStates.dc): on a desktop PC
-    // Ethernet moves up to the first slot. Cast and Accessibility fill the
-    // free slots of a six-tile grid, or stay once someone adds them.
-    readonly property var builtInTiles: ["wifi", "ethernet", "bluetooth", "flight", "dnd", "nightlight", "vpn", "cast", "accessibility", "awake", "arrange"]
+    // Ethernet moves up to the first slot. The fillers below take the free
+    // slots of a six-tile grid, or stay once someone adds them. There is no
+    // Cast tile until Wild OS can show the screen on a wireless display (#513).
+    readonly property var builtInTiles: ["wifi", "ethernet", "bluetooth", "flight", "dnd", "nightlight", "vpn", "accessibility", "awake", "arrange"]
     // In the order they were dragged into in edit mode, with any tile that
     // order does not name after them.
     readonly property var allTiles: {
         const saved = Array.from(quick.tileOrder || []).filter(id => builtInTiles.indexOf(id) >= 0);
         return saved.concat(builtInTiles.filter(id => saved.indexOf(id) < 0));
     }
-    readonly property var fillers: ["cast", "accessibility", "awake", "arrange"]
+    readonly property var fillers: ["accessibility", "awake", "arrange"]
     readonly property var presentTiles: allTiles.filter(id => tileApplies(id))
 
     // Edit mode: the tile being dragged and the one whose place it would take.
@@ -275,8 +276,6 @@ FocusScope {
             return power !== null && power.nightLightAvailable;
         case "vpn":
             return network !== null;
-        case "cast":
-            return true;
         case "accessibility":
             return quick.access !== null;
         case "awake":
@@ -382,21 +381,6 @@ FocusScope {
                 description: net.vpnConnected ? qsTr("VPN, connected to %1").arg(net.connectedVpnName) : qsTr("VPN, %1").arg(status.toLowerCase())
             };
         }
-        // Wild OS has no wireless display (Miracast) support yet, so Cast
-        // opens the display settings, where a second screen plugged in by
-        // cable is set up, rather than pretending to search.
-        case "cast":
-            return {
-                label: qsTr("Cast"),
-                status: "",
-                icon: Icons.cast,
-                fill: "",
-                checked: false,
-                switchable: false,
-                hasPage: false,
-                pageName: "",
-                description: qsTr("Opens display settings to set up another screen")
-            };
         case "accessibility":
             return {
                 label: qsTr("Accessibility"),
@@ -472,9 +456,6 @@ FocusScope {
                 showPage("vpn");
             }
             break;
-        case "cast":
-            quick.openSettings("display");
-            break;
         case "accessibility":
             showPage("accessibility");
             break;
@@ -498,7 +479,6 @@ FocusScope {
         "bluetooth": [qsTr("Bluetooth settings"), "bluetooth"],
         "dnd": [qsTr("Notification settings"), "notifications"],
         "nightlight": [qsTr("Night light settings"), "nightlight"],
-        "cast": [qsTr("Display settings"), "display"],
         "arrange": [qsTr("Arrange windows settings"), "arrange"]
     })
 

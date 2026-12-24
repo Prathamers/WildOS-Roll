@@ -48,8 +48,7 @@ QtObject {
     readonly property string headphones: "M4 15v-3a8 8 0 0 1 16 0v3M4 15h3v5H4zM17 15h3v5h-3z"
     readonly property string keyboard: "M3 7h18v10H3zM6.5 10.5h1M10.5 10.5h1M14.5 10.5h1M8 14h8"
     readonly property string mouse: "M12 3a6 6 0 0 1 6 6v6a6 6 0 0 1-12 0V9a6 6 0 0 1 6-6zM12 7v3"
-    // Cast and Accessibility, as EmptyStates.dc draws them.
-    readonly property string cast: "M3 17a4 4 0 0 1 4 4M3 13a8 8 0 0 1 8 8M3 9v-2a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-4"
+    // Accessibility, as EmptyStates.dc draws them.
     readonly property string accessibility: "M13.8 4.5a1.8 1.8 0 1 1-3.6 0a1.8 1.8 0 1 1 3.6 0zM5 8.5l7 1.5 7-1.5M12 10v5M9 21l3-6 3 6"
     readonly property string bolt: "M13 3L5 14h6l-1 7 8-11h-6z"
     readonly property string device: "M7 3h10v18H7zM11 18h2"

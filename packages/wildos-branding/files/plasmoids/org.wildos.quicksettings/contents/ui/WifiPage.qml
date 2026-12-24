@@ -17,9 +17,11 @@ FocusScope {
     required property var quick
     readonly property var network: quick.network
 
-    property int openRow: -1
-    onOpenRowChanged: {
-        if (openRow >= 0) {
+    // The open network, by name: the list re-sorts as signals change and as
+    // a connection is tried again, which moved the buttons to another row (#506).
+    property string openNetwork: ""
+    onOpenNetworkChanged: {
+        if (openNetwork.length > 0) {
             wiredRows.close();
         }
     }
@@ -136,7 +138,7 @@ FocusScope {
             Layout.fillWidth: true
             visible: page.network !== null && page.network.wired.count > 0 && !page.joiningHidden
             network: page.network
-            onOpened: page.openRow = -1
+            onOpened: page.openNetwork = ""
         }
 
         // A linked phone's instant hotspot, above the networks nearby: one
@@ -209,7 +211,7 @@ FocusScope {
                     width: ListView.view.width - 8
                     title: model.ItemUniqueName
                     active: connState === PlasmaNM.Enums.Activated
-                    expanded: page.openRow === index
+                    expanded: page.openNetwork.length > 0 && page.openNetwork === title
                     subtitle: connState === PlasmaNM.Enums.Activated && page.network.address.missing
                             && page.network.address.problem.uuid === model.Uuid ? qsTr("Connected, no internet")
                         : connState === PlasmaNM.Enums.Activated ? (secured ? qsTr("Connected, secured") : qsTr("Connected"))
@@ -226,11 +228,13 @@ FocusScope {
                     }
 
                     onClicked: {
-                        page.openRow = expanded ? -1 : index;
+                        page.openNetwork = expanded ? "" : title;
                         if (expanded && needsPassword) {
                             password.forceActiveFocus();
                         }
                     }
+                    // Where Windows has Forget.
+                    onRightClicked: page.openNetwork = title
                     onExpandedChanged: {
                         // Holding the row still while a password is typed
                         // stops the list re-sorting under the pointer.
@@ -252,7 +256,7 @@ FocusScope {
                             page.network.addAndActivate(model.DevicePath, model.SpecificPath, needsPassword ? password.text : "");
                         }
                         page.failure = "";
-                        page.openRow = -1;
+                        page.openNetwork = "";
                     }
 
                     UI.TextField {
@@ -295,7 +299,7 @@ FocusScope {
                             text: row.connState === PlasmaNM.Enums.Activating ? qsTr("Cancel") : qsTr("Disconnect")
                             onClicked: {
                                 page.network.deactivate(row.model.ConnectionPath, row.model.DevicePath);
-                                page.openRow = -1;
+                                page.openNetwork = "";
                             }
                         }
 
@@ -306,7 +310,7 @@ FocusScope {
                             text: qsTr("Forget")
                             onClicked: {
                                 page.network.forget(row.model.ConnectionPath);
-                                page.openRow = -1;
+                                page.openNetwork = "";
                             }
                         }
                     }
