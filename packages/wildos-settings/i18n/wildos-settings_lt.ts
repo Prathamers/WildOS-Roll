@@ -5189,6 +5189,22 @@
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
             <translation>Rodmenys gaunami iš šio kompiuterio ir pačios Wild OS programų. Į internetą jungiasi tik Orai, kad gautų jūsų įvestos vietos prognozę.</translation>
         </message>
+        <message>
+            <source>Widget colours</source>
+            <translation>Valdiklių spalvos</translation>
+        </message>
+        <message>
+            <source>A colour for each reading that changes as it runs hot or fills up, or your theme colour for everything</source>
+            <translation>Kiekvienam rodmeniui sava spalva, kuri keičiasi jam kaistant ar pildantis, arba temos spalva viskam</translation>
+        </message>
+        <message>
+            <source>Lively</source>
+            <translation>Gyvos</translation>
+        </message>
+        <message>
+            <source>Theme colour only</source>
+            <translation>Tik temos spalva</translation>
+        </message>
     </context>
     <context>
         <name>FaceTimeCamera</name>

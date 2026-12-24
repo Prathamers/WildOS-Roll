@@ -696,6 +696,22 @@
             <source>Nothing planned today</source>
             <translation>Ei mitään tänään</translation>
         </message>
+        <message>
+            <source>in %1 min</source>
+            <translation>%1 min kuluttua</translation>
+        </message>
+        <message>
+            <source>in %1 h</source>
+            <translation>%1 h kuluttua</translation>
+        </message>
+        <message>
+            <source>in %1 h %2 min</source>
+            <translation>%1 h %2 min kuluttua</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Nyt</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>

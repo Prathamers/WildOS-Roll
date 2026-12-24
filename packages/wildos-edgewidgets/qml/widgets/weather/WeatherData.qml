@@ -52,7 +52,9 @@ Item {
         return today.length === 6 && today[1] !== "N/U" ? today[1] : "";
     }
 
-    // The days after today: [{ name, high, iconName }], at most four.
+    // The days after today: [{ name, high, highest, lowest,
+    // iconName }], at most four. highest and lowest are numbers in the
+    // report's own unit, NaN when the provider leaves one out.
     readonly property var days: {
         const list = [];
         if (!report) {
@@ -65,7 +67,7 @@ Item {
             }
             // Some providers leave the high out at night; the low stands in.
             const high = temperatureText(t[3]) || temperatureText(t[4]);
-            list.push({ name: dayName(t[0]), high: high.replace(/[CF]$/, ""), iconName: t[1] });
+            list.push({ name: dayName(t[0]), high: high.replace(/[CF]$/, ""), highest: parseFloat(t[3]), lowest: parseFloat(t[4]), iconName: t[1] });
         }
         return list;
     }

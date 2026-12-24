@@ -696,6 +696,22 @@
             <source>Nothing planned today</source>
             <translation>Niets gepland vandaag</translation>
         </message>
+        <message>
+            <source>in %1 min</source>
+            <translation>over %1 min</translation>
+        </message>
+        <message>
+            <source>in %1 h</source>
+            <translation>over %1 u</translation>
+        </message>
+        <message>
+            <source>in %1 h %2 min</source>
+            <translation>over %1 u %2 min</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Nu</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>

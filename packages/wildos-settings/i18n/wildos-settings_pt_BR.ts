@@ -5186,6 +5186,22 @@
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
             <translation>As leituras vêm deste PC e dos próprios aplicativos do Wild OS. Só o Clima acessa a internet, para buscar a previsão do lugar que você digitar.</translation>
         </message>
+        <message>
+            <source>Widget colours</source>
+            <translation>Cores dos widgets</translation>
+        </message>
+        <message>
+            <source>A colour for each reading that changes as it runs hot or fills up, or your theme colour for everything</source>
+            <translation>Uma cor para cada leitura, que muda quando esquenta ou enche, ou a cor do tema para tudo</translation>
+        </message>
+        <message>
+            <source>Lively</source>
+            <translation>Vivas</translation>
+        </message>
+        <message>
+            <source>Theme colour only</source>
+            <translation>Só a cor do tema</translation>
+        </message>
     </context>
     <context>
         <name>FaceTimeCamera</name>

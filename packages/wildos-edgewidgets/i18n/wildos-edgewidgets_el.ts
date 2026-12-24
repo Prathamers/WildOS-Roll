@@ -696,6 +696,22 @@
             <source>Nothing planned today</source>
             <translation>Τίποτα για σήμερα</translation>
         </message>
+        <message>
+            <source>in %1 min</source>
+            <translation>σε %1 λ.</translation>
+        </message>
+        <message>
+            <source>in %1 h</source>
+            <translation>σε %1 ώ.</translation>
+        </message>
+        <message>
+            <source>in %1 h %2 min</source>
+            <translation>σε %1 ώ. %2 λ.</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Τώρα</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>

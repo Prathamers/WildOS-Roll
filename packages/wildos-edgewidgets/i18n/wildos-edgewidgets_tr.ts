@@ -696,6 +696,22 @@
             <source>Nothing planned today</source>
             <translation>Bugün etkinlik yok</translation>
         </message>
+        <message>
+            <source>in %1 min</source>
+            <translation>%1 dk sonra</translation>
+        </message>
+        <message>
+            <source>in %1 h</source>
+            <translation>%1 sa sonra</translation>
+        </message>
+        <message>
+            <source>in %1 h %2 min</source>
+            <translation>%1 sa %2 dk sonra</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Şimdi</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>

@@ -5189,6 +5189,22 @@
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
             <translation>Показатели берутся с этого компьютера и из собственных приложений Wild OS. В интернет выходит только «Погода», чтобы получить прогноз для указанного вами места.</translation>
         </message>
+        <message>
+            <source>Widget colours</source>
+            <translation>Цвета мини-приложений</translation>
+        </message>
+        <message>
+            <source>A colour for each reading that changes as it runs hot or fills up, or your theme colour for everything</source>
+            <translation>Свой цвет для каждого показателя, который меняется при нагреве или заполнении, или цвет темы для всего</translation>
+        </message>
+        <message>
+            <source>Lively</source>
+            <translation>Яркие</translation>
+        </message>
+        <message>
+            <source>Theme colour only</source>
+            <translation>Только цвет темы</translation>
+        </message>
     </context>
     <context>
         <name>FaceTimeCamera</name>

@@ -696,6 +696,22 @@
             <source>Nothing planned today</source>
             <translation>今天没有日程</translation>
         </message>
+        <message>
+            <source>in %1 min</source>
+            <translation>%1 分钟后</translation>
+        </message>
+        <message>
+            <source>in %1 h</source>
+            <translation>%1 小时后</translation>
+        </message>
+        <message>
+            <source>in %1 h %2 min</source>
+            <translation>%1 小时 %2 分钟后</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>现在</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>

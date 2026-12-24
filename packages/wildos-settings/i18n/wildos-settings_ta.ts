@@ -5186,6 +5186,22 @@
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
             <translation>அளவீடுகள் இந்தக் கணினியிலிருந்தும் Wild OS இன் சொந்தப் பயன்பாடுகளிலிருந்தும் வருகின்றன. நீங்கள் தட்டச்சு செய்யும் இடத்திற்கான முன்னறிவிப்பைப் பெற வானிலை மட்டுமே ஆன்லைனுக்குச் செல்லும்.</translation>
         </message>
+        <message>
+            <source>Widget colours</source>
+            <translation>விட்ஜெட் நிறங்கள்</translation>
+        </message>
+        <message>
+            <source>A colour for each reading that changes as it runs hot or fills up, or your theme colour for everything</source>
+            <translation>ஒவ்வொரு அளவீட்டுக்கும் ஒரு நிறம், சூடாகும்போது அல்லது நிரம்பும்போது மாறும், அல்லது அனைத்துக்கும் உங்கள் தீம் நிறம்</translation>
+        </message>
+        <message>
+            <source>Lively</source>
+            <translation>துடிப்பானது</translation>
+        </message>
+        <message>
+            <source>Theme colour only</source>
+            <translation>தீம் நிறம் மட்டும்</translation>
+        </message>
     </context>
     <context>
         <name>FaceTimeCamera</name>

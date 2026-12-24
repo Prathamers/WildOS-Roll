@@ -696,6 +696,22 @@
             <source>Nothing planned today</source>
             <translation>Hôm nay không có sự kiện</translation>
         </message>
+        <message>
+            <source>in %1 min</source>
+            <translation>sau %1 phút</translation>
+        </message>
+        <message>
+            <source>in %1 h</source>
+            <translation>sau %1 giờ</translation>
+        </message>
+        <message>
+            <source>in %1 h %2 min</source>
+            <translation>sau %1 giờ %2 phút</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Bây giờ</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>

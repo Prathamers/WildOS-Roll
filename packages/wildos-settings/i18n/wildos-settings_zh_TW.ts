@@ -5183,6 +5183,22 @@
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
             <translation>讀數來自這部電腦和 Wild OS 自己的應用程式。只有天氣會連線，以取得您輸入地點的天氣預報。</translation>
         </message>
+        <message>
+            <source>Widget colours</source>
+            <translation>小工具色彩</translation>
+        </message>
+        <message>
+            <source>A colour for each reading that changes as it runs hot or fills up, or your theme colour for everything</source>
+            <translation>每項讀數使用各自的色彩，變熱或快滿時會改變，或全部使用主題色彩</translation>
+        </message>
+        <message>
+            <source>Lively</source>
+            <translation>鮮明</translation>
+        </message>
+        <message>
+            <source>Theme colour only</source>
+            <translation>僅主題色彩</translation>
+        </message>
     </context>
     <context>
         <name>FaceTimeCamera</name>

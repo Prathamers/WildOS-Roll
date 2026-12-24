@@ -5183,6 +5183,22 @@
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
             <translation>測定値はこの PC と Wild OS 自体のアプリから取得されます。オンラインになるのは天気だけで、入力した場所の予報を取得します。</translation>
         </message>
+        <message>
+            <source>Widget colours</source>
+            <translation>ウィジェットの色</translation>
+        </message>
+        <message>
+            <source>A colour for each reading that changes as it runs hot or fills up, or your theme colour for everything</source>
+            <translation>項目ごとに色を分け、熱くなったりいっぱいになったりすると色が変わります。すべてをテーマの色にすることもできます</translation>
+        </message>
+        <message>
+            <source>Lively</source>
+            <translation>カラフル</translation>
+        </message>
+        <message>
+            <source>Theme colour only</source>
+            <translation>テーマの色のみ</translation>
+        </message>
     </context>
     <context>
         <name>FaceTimeCamera</name>

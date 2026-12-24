@@ -5186,6 +5186,22 @@
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
             <translation>Avläsningar kommer från den här datorn och Wild OS egna appar. Bara Väder går ut på nätet, för att hämta prognosen för platsen du anger.</translation>
         </message>
+        <message>
+            <source>Widget colours</source>
+            <translation>Widgetfärger</translation>
+        </message>
+        <message>
+            <source>A colour for each reading that changes as it runs hot or fills up, or your theme colour for everything</source>
+            <translation>En färg för varje mätvärde som ändras när det blir varmt eller fullt, eller temafärgen för allt</translation>
+        </message>
+        <message>
+            <source>Lively</source>
+            <translation>Livfulla</translation>
+        </message>
+        <message>
+            <source>Theme colour only</source>
+            <translation>Bara temafärgen</translation>
+        </message>
     </context>
     <context>
         <name>FaceTimeCamera</name>

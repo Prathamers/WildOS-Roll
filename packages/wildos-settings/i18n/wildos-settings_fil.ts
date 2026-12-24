@@ -5186,6 +5186,22 @@
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
             <translation>Mula sa PC na ito at sa sariling mga app ng Wild OS ang mga reading. Ang Panahon lang ang nag-o-online, para kunin ang forecast para sa lugar na tina-type mo.</translation>
         </message>
+        <message>
+            <source>Widget colours</source>
+            <translation>Mga kulay ng widget</translation>
+        </message>
+        <message>
+            <source>A colour for each reading that changes as it runs hot or fills up, or your theme colour for everything</source>
+            <translation>Isang kulay para sa bawat reading na nagbabago kapag umiinit o napupuno, o ang kulay ng theme para sa lahat</translation>
+        </message>
+        <message>
+            <source>Lively</source>
+            <translation>Makulay</translation>
+        </message>
+        <message>
+            <source>Theme colour only</source>
+            <translation>Kulay ng theme lang</translation>
+        </message>
     </context>
     <context>
         <name>FaceTimeCamera</name>

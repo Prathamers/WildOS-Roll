@@ -13,6 +13,7 @@ Item {
     property string edge: "right"
     property string shape: "card"
     property bool animate: false
+    property bool showing: animate
     property bool editing: false
     property bool bare: false
     property var controller: null
@@ -52,6 +53,7 @@ Item {
     Binding { target: host.widget; when: host.ready; property: "stackWidth"; value: EdgeMetrics.stackWidth }
     Binding { target: host.widget; when: host.ready; property: "stripHeight"; value: EdgeMetrics.stripHeight }
     Binding { target: host.widget; when: host.ready; property: "animate"; value: host.animate && host.visible }
+    Binding { target: host.widget; when: host.ready; property: "showing"; value: host.showing && host.visible }
     Binding { target: host.widget; when: host.ready; property: "editing"; value: host.editing }
     Binding { target: host.widget; when: host.ready; property: "bare"; value: host.bare }
 

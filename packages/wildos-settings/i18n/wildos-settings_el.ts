@@ -5186,6 +5186,22 @@
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
             <translation>Οι ενδείξεις προέρχονται από αυτόν τον υπολογιστή και τις εφαρμογές του ίδιου του Wild OS. Μόνο ο Καιρός συνδέεται στο Διαδίκτυο, για να φέρει την πρόγνωση για το μέρος που πληκτρολογείτε.</translation>
         </message>
+        <message>
+            <source>Widget colours</source>
+            <translation>Χρώματα γραφικών στοιχείων</translation>
+        </message>
+        <message>
+            <source>A colour for each reading that changes as it runs hot or fills up, or your theme colour for everything</source>
+            <translation>Ένα χρώμα για κάθε ένδειξη, που αλλάζει όσο ζεσταίνεται ή γεμίζει, ή το χρώμα του θέματος για όλα</translation>
+        </message>
+        <message>
+            <source>Lively</source>
+            <translation>Ζωντανά</translation>
+        </message>
+        <message>
+            <source>Theme colour only</source>
+            <translation>Μόνο το χρώμα του θέματος</translation>
+        </message>
     </context>
     <context>
         <name>FaceTimeCamera</name>

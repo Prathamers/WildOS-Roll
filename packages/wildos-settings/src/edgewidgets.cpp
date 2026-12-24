@@ -36,10 +36,12 @@ void EdgeWidgets::read()
     const KConfigGroup group = m_config->group(general);
     const bool enabled = group.readEntry("Enabled", false);
     const QString style = group.readEntry("Style", QStringLiteral("cards")) == QLatin1String("bare") ? QStringLiteral("bare") : QStringLiteral("cards");
+    const QString colours = group.readEntry("Colours", QStringLiteral("lively")) == QLatin1String("theme") ? QStringLiteral("theme") : QStringLiteral("lively");
     const bool reserve = group.readEntry("Reserve", false);
-    if (enabled != m_enabled || style != m_style || reserve != m_reserve) {
+    if (enabled != m_enabled || style != m_style || colours != m_colours || reserve != m_reserve) {
         m_enabled = enabled;
         m_style = style;
+        m_colours = colours;
         m_reserve = reserve;
         Q_EMIT changed();
     }
@@ -89,6 +91,17 @@ void EdgeWidgets::setStyle(const QString &style)
     }
     write("Style", value);
     m_style = value;
+    Q_EMIT changed();
+}
+
+void EdgeWidgets::setColours(const QString &colours)
+{
+    const QString value = colours == QLatin1String("theme") ? QStringLiteral("theme") : QStringLiteral("lively");
+    if (value == m_colours) {
+        return;
+    }
+    write("Colours", value);
+    m_colours = value;
     Q_EMIT changed();
 }
 

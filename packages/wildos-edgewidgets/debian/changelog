@@ -1,3 +1,14 @@
+wildos-edgewidgets (0.1.31) trixie; urgency=medium
+
+  * A colour for each reading, one that changes as it runs hot or fills up,
+    with the theme colour alone as a choice.
+  * Weather over a moving sky, with each day's low to high.
+  * The day as a line in Calendar, and how long until the next event.
+  * The album's art behind Now playing, with elapsed and total time.
+  * Seconds and day or night on the Clock.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 16:46:57 +0000
+
 wildos-edgewidgets (0.1.30) trixie; urgency=medium
 
   * A widget's right-click menu stays open instead of closing at once (#459).

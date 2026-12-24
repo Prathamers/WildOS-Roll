@@ -5198,6 +5198,22 @@
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
             <translation>تأتي القراءات من هذا الكمبيوتر ومن تطبيقات Wild OS نفسها. الطقس وحده يتصل بالإنترنت، لجلب توقعات المكان الذي تكتبه.</translation>
         </message>
+        <message>
+            <source>Widget colours</source>
+            <translation>ألوان الأدوات المصغرة</translation>
+        </message>
+        <message>
+            <source>A colour for each reading that changes as it runs hot or fills up, or your theme colour for everything</source>
+            <translation>لون لكل قراءة يتغير كلما ارتفعت حرارتها أو امتلأت، أو لون السمة لكل شيء</translation>
+        </message>
+        <message>
+            <source>Lively</source>
+            <translation>نابضة بالحياة</translation>
+        </message>
+        <message>
+            <source>Theme colour only</source>
+            <translation>لون السمة فقط</translation>
+        </message>
     </context>
     <context>
         <name>FaceTimeCamera</name>

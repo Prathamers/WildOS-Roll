@@ -696,6 +696,22 @@
             <source>Nothing planned today</source>
             <translation>Res per avui</translation>
         </message>
+        <message>
+            <source>in %1 min</source>
+            <translation>d'aquí a %1 min</translation>
+        </message>
+        <message>
+            <source>in %1 h</source>
+            <translation>d'aquí a %1 h</translation>
+        </message>
+        <message>
+            <source>in %1 h %2 min</source>
+            <translation>d'aquí a %1 h %2 min</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Ara</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>

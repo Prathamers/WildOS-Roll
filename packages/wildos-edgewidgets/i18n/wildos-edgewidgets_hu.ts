@@ -696,6 +696,22 @@
             <source>Nothing planned today</source>
             <translation>Ma nincs semmi</translation>
         </message>
+        <message>
+            <source>in %1 min</source>
+            <translation>%1 p múlva</translation>
+        </message>
+        <message>
+            <source>in %1 h</source>
+            <translation>%1 ó múlva</translation>
+        </message>
+        <message>
+            <source>in %1 h %2 min</source>
+            <translation>%1 ó %2 p múlva</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Most</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>

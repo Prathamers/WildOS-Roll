@@ -696,6 +696,22 @@
             <source>Nothing planned today</source>
             <translation>Dnes nic není</translation>
         </message>
+        <message>
+            <source>in %1 min</source>
+            <translation>za %1 min</translation>
+        </message>
+        <message>
+            <source>in %1 h</source>
+            <translation>za %1 h</translation>
+        </message>
+        <message>
+            <source>in %1 h %2 min</source>
+            <translation>za %1 h %2 min</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Teď</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>

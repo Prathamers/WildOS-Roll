@@ -5,6 +5,7 @@ Item {
     property real stackWidth
     property real stripHeight
     property bool animate
+    property bool showing
     property bool editing
     property bool bare
     property string title: "Widget"

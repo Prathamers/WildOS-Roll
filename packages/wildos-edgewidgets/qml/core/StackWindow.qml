@@ -58,7 +58,8 @@ Window {
         edge: window.edge
         ids: window.ids
         bare: EdgeConfig.bare
-        animate: !UI.Style.reducedMotion && !EdgeApp.locked && !EdgeApp.gaming && surface.exposed && window.shown
+        showing: !EdgeApp.locked && !EdgeApp.gaming && surface.exposed && window.shown
+        animate: showing && !UI.Style.reducedMotion
         controller: window
     }
 

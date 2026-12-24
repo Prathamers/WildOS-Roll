@@ -5183,6 +5183,22 @@
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
             <translation>Số đo lấy từ PC này và các ứng dụng riêng của Wild OS. Chỉ Thời tiết kết nối mạng, để lấy dự báo cho nơi bạn nhập.</translation>
         </message>
+        <message>
+            <source>Widget colours</source>
+            <translation>Màu tiện ích</translation>
+        </message>
+        <message>
+            <source>A colour for each reading that changes as it runs hot or fills up, or your theme colour for everything</source>
+            <translation>Mỗi chỉ số một màu, thay đổi khi nóng lên hoặc đầy dần, hoặc dùng màu chủ đề cho mọi thứ</translation>
+        </message>
+        <message>
+            <source>Lively</source>
+            <translation>Sống động</translation>
+        </message>
+        <message>
+            <source>Theme colour only</source>
+            <translation>Chỉ màu chủ đề</translation>
+        </message>
     </context>
     <context>
         <name>FaceTimeCamera</name>

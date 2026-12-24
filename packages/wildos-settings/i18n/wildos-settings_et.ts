@@ -5186,6 +5186,22 @@
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
             <translation>Näidud tulevad sellest arvutist ja Wild OS-i enda rakendustest. Ainult Ilm läheb võrku, et tuua ilmateade sinu sisestatud kohale.</translation>
         </message>
+        <message>
+            <source>Widget colours</source>
+            <translation>Vidinate värvid</translation>
+        </message>
+        <message>
+            <source>A colour for each reading that changes as it runs hot or fills up, or your theme colour for everything</source>
+            <translation>Igal näidul oma värv, mis muutub kuumenedes või täitudes, või kõigel teema värv</translation>
+        </message>
+        <message>
+            <source>Lively</source>
+            <translation>Elavad</translation>
+        </message>
+        <message>
+            <source>Theme colour only</source>
+            <translation>Ainult teema värv</translation>
+        </message>
     </context>
     <context>
         <name>FaceTimeCamera</name>

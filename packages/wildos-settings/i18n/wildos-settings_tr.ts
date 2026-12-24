@@ -5183,6 +5183,22 @@
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
             <translation>Ölçümler bu bilgisayardan ve Wild OS'un kendi uygulamalarından gelir. Yalnızca Hava Durumu, yazdığınız yerin tahminini almak için internete bağlanır.</translation>
         </message>
+        <message>
+            <source>Widget colours</source>
+            <translation>Pencere öğesi renkleri</translation>
+        </message>
+        <message>
+            <source>A colour for each reading that changes as it runs hot or fills up, or your theme colour for everything</source>
+            <translation>Her değer için ısındıkça veya doldukça değişen bir renk ya da her şey için tema renginiz</translation>
+        </message>
+        <message>
+            <source>Lively</source>
+            <translation>Canlı</translation>
+        </message>
+        <message>
+            <source>Theme colour only</source>
+            <translation>Yalnızca tema rengi</translation>
+        </message>
     </context>
     <context>
         <name>FaceTimeCamera</name>

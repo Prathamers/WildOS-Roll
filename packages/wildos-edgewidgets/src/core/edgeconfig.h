@@ -9,7 +9,8 @@
 
 // ~/.config/wildosedgewidgetsrc, shared with Settings:
 //
-//   [General]            Enabled, Style (cards or bare), Reserve
+//   [General]            Enabled, Style (cards or bare), Colours (lively
+//                        or theme), Reserve
 //   [Display][<output>]  Top, Bottom, Left, Right: ordered widget ids
 //   [Widget][<id>]       each widget's own settings
 //
@@ -24,6 +25,8 @@ class EdgeConfig : public QObject
 
     Q_PROPERTY(bool enabled READ enabled WRITE setEnabled NOTIFY settingsChanged)
     Q_PROPERTY(bool bare READ bare NOTIFY settingsChanged)
+    // A colour for each reading; off, everything is the theme's accent.
+    Q_PROPERTY(bool lively READ lively NOTIFY settingsChanged)
     Q_PROPERTY(bool reserve READ reserve NOTIFY settingsChanged)
 
 public:
@@ -35,6 +38,7 @@ public:
     bool enabled() const { return m_enabled; }
     void setEnabled(bool on);
     bool bare() const { return m_bare; }
+    bool lively() const { return m_lively; }
     bool reserve() const { return m_reserve; }
 
     // { top: [ids], bottom: [ids], left: [ids], right: [ids] }
@@ -63,6 +67,7 @@ private:
     KConfigWatcher::Ptr m_watcher;
     bool m_enabled = false;
     bool m_bare = false;
+    bool m_lively = true;
     bool m_reserve = false;
     // What QML was last told, so a change written back by this process (or
     // a reread that changes nothing) never rebuilds a stack.

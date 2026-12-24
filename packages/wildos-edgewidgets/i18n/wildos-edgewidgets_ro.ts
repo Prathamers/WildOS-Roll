@@ -696,6 +696,22 @@
             <source>Nothing planned today</source>
             <translation>Nimic programat azi</translation>
         </message>
+        <message>
+            <source>in %1 min</source>
+            <translation>în %1 min</translation>
+        </message>
+        <message>
+            <source>in %1 h</source>
+            <translation>în %1 h</translation>
+        </message>
+        <message>
+            <source>in %1 h %2 min</source>
+            <translation>în %1 h %2 min</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Acum</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>

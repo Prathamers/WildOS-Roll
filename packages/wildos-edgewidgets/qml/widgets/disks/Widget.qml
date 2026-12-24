@@ -62,7 +62,7 @@ EdgeWidget {
                 width: 13
                 height: 13
                 path: "M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2zM3 14h18M7 17h.01"
-                color: EdgeInk.sub
+                color: widget.diskColour
             }
 
             Label {
@@ -94,6 +94,8 @@ EdgeWidget {
                 required property int index
                 readonly property var entry: Disks.disks[index] || ({ name: "", total: 0, free: 0 })
 
+                readonly property real full: entry.total > 0 ? 1 - entry.free / entry.total : 0
+
                 width: content.width
                 spacing: widget.strip ? 4 : 6
 
@@ -120,25 +122,13 @@ EdgeWidget {
                     }
                 }
 
-                Rectangle {
+                EdgeBar {
                     width: parent.width
                     // A strip squeezes the bars to fit two disks.
-                    height: widget.strip ? 3 : 5
-                    radius: height / 2
-                    color: EdgeInk.track
-                    clip: true
-
-                    Rectangle {
-                        height: parent.height
-                        width: disk.entry.total > 0 ? parent.width * (1 - disk.entry.free / disk.entry.total) : 0
-                        radius: parent.radius
-                        color: EdgeInk.accent
-
-                        Behavior on width {
-                            enabled: widget.animate
-                            NumberAnimation { duration: 800; easing: UI.Style.easeOut }
-                        }
-                    }
+                    height: widget.strip ? 3 : 6
+                    value: disk.full
+                    colour: disk.full > 0.9 ? widget.dangerColour : disk.full > 0.8 ? widget.cautionColour : widget.diskColour
+                    animate: widget.animate
                 }
             }
         }

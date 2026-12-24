@@ -3,7 +3,8 @@ import QtQuick.Window
 import WildOS.UI as UI
 import org.wildos.edgewidgets
 
-// Memory in use out of what the PC has, with a bar.
+// Memory in use out of what the PC has: a row of blocks that fill in a card,
+// a bar in a strip. Both turn red when nearly all of it is in use.
 EdgeWidget {
     id: widget
 
@@ -12,6 +13,9 @@ EdgeWidget {
     readonly property real padX: strip ? 12 : 13
     readonly property real padY: strip ? 9 : 11
     readonly property real gib: 1024 * 1024 * 1024
+
+    readonly property real share: Memory.total > 0 ? Memory.used / Memory.total : 0
+    readonly property color colour: share > 0.85 ? dangerColour : memoryColour
 
     title: qsTr("Memory")
     iconName: "memory"
@@ -39,20 +43,35 @@ EdgeWidget {
         width: widget.width - 2 * widget.padX
         spacing: widget.strip ? 4 : 6
 
-        Row {
+        Item {
+            width: parent.width
             height: 15
-            spacing: 6
 
-            UI.Icon {
+            Row {
                 anchors.verticalCenter: parent.verticalCenter
-                name: widget.iconName
-                size: 13
-                color: EdgeInk.sub
+                spacing: 6
+
+                UI.Icon {
+                    anchors.verticalCenter: parent.verticalCenter
+                    name: widget.iconName
+                    size: 13
+                    color: widget.memoryColour
+                }
+
+                Label {
+                    anchors.verticalCenter: parent.verticalCenter
+                    text: widget.title
+                    font.pixelSize: 12
+                    font.weight: UI.Style.weightMedium
+                    color: EdgeInk.sub
+                }
             }
 
             Label {
+                anchors.right: parent.right
                 anchors.verticalCenter: parent.verticalCenter
-                text: widget.title
+                visible: !widget.strip && Memory.total > 0
+                text: qsTr("%1%").arg(Math.round(widget.share * 100))
                 font.pixelSize: 12
                 font.weight: UI.Style.weightMedium
                 color: EdgeInk.sub
@@ -77,22 +96,40 @@ EdgeWidget {
             visible: Memory.total > 0
         }
 
-        Rectangle {
+        EdgeBar {
+            visible: widget.strip
             width: parent.width
             height: 5
-            radius: 3
-            color: EdgeInk.track
-            clip: true
+            value: widget.share
+            colour: widget.colour
+            animate: widget.animate
+        }
 
-            Rectangle {
-                height: parent.height
-                width: Memory.total > 0 ? parent.width * Memory.used / Memory.total : 0
-                radius: 3
-                color: EdgeInk.accent
+        Row {
+            id: blocks
 
-                Behavior on width {
-                    enabled: widget.animate
-                    NumberAnimation { duration: 800; easing: UI.Style.easeOut }
+            readonly property int count: 24
+
+            visible: !widget.strip
+            width: parent.width
+            height: 14
+            spacing: 2
+
+            Repeater {
+                model: widget.strip ? 0 : blocks.count
+
+                Rectangle {
+                    required property int index
+
+                    width: (blocks.width - blocks.spacing * (blocks.count - 1)) / blocks.count
+                    height: blocks.height
+                    radius: 2
+                    color: index < Math.round(widget.share * blocks.count) ? widget.colour : EdgeInk.track
+
+                    Behavior on color {
+                        enabled: widget.animate
+                        ColorAnimation { duration: 500 }
+                    }
                 }
             }
         }

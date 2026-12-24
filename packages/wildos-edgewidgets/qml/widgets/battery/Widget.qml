@@ -32,6 +32,8 @@ EdgeWidget {
         return ""
     }
 
+    readonly property bool charging: Battery.state === "charging"
+
     title: qsTr("Battery")
     iconName: "battery"
     stripWidth: 170
@@ -69,7 +71,7 @@ EdgeWidget {
                 width: 13
                 height: 13
                 path: "M4 7h13a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-13a2 2 0 0 1 -2 -2v-6a2 2 0 0 1 2 -2zM22 10.5v3"
-                color: EdgeInk.sub
+                color: widget.batteryColour
             }
 
             Label {
@@ -114,11 +116,37 @@ EdgeWidget {
                         height: parent.height - 6
                         width: (parent.width - 6) * Math.max(0, Math.min(1, Battery.level / 100))
                         radius: 2
-                        color: EdgeInk.accent
+                        color: Battery.level < 10 ? widget.dangerColour : Battery.level < 20 ? widget.cautionColour : widget.batteryColour
+                        clip: true
 
                         Behavior on width {
                             enabled: widget.animate
                             NumberAnimation { duration: 800; easing: UI.Style.easeOut }
+                        }
+
+                        Rectangle {
+                            id: shimmer
+
+                            visible: shimmerMotion.running
+                            width: parent.width
+                            height: parent.height
+                            gradient: Gradient {
+                                orientation: Gradient.Horizontal
+                                GradientStop { position: 0; color: Qt.rgba(1, 1, 1, 0) }
+                                GradientStop { position: 0.5; color: Qt.rgba(1, 1, 1, 0.55) }
+                                GradientStop { position: 1; color: Qt.rgba(1, 1, 1, 0) }
+                            }
+
+                            NumberAnimation {
+                                id: shimmerMotion
+                                target: shimmer
+                                property: "x"
+                                running: widget.charging && widget.animate
+                                loops: Animation.Infinite
+                                from: -shimmer.width
+                                to: shimmer.width
+                                duration: 1800
+                            }
                         }
                     }
                 }
@@ -132,6 +160,15 @@ EdgeWidget {
                     bottomRightRadius: 2
                     color: EdgeInk.sub
                 }
+            }
+
+            UI.Glyph {
+                anchors.verticalCenter: parent.verticalCenter
+                visible: widget.charging && !widget.strip
+                width: 14
+                height: 14
+                fillPath: "M13 3L5 13.5h6L10 21l8-10.5h-6z"
+                color: widget.batteryColour
             }
         }
 

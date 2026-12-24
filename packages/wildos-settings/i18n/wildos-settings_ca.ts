@@ -5186,6 +5186,22 @@
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
             <translation>Les lectures vénen d'aquest PC i de les aplicacions pròpies de Wild OS. Només Temps es connecta a Internet, per obtenir la previsió del lloc que escriguis.</translation>
         </message>
+        <message>
+            <source>Widget colours</source>
+            <translation>Colors dels ginys</translation>
+        </message>
+        <message>
+            <source>A colour for each reading that changes as it runs hot or fills up, or your theme colour for everything</source>
+            <translation>Un color per a cada lectura, que canvia quan s'escalfa o s'omple, o el color del tema per a tot</translation>
+        </message>
+        <message>
+            <source>Lively</source>
+            <translation>Vius</translation>
+        </message>
+        <message>
+            <source>Theme colour only</source>
+            <translation>Només el color del tema</translation>
+        </message>
     </context>
     <context>
         <name>FaceTimeCamera</name>

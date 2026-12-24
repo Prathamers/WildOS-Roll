@@ -5183,6 +5183,22 @@
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
             <translation>Pembacaan berasal dari PC ini dan aplikasi Wild OS sendiri. Hanya Cuaca yang online, untuk mengambil prakiraan bagi tempat yang Anda ketik.</translation>
         </message>
+        <message>
+            <source>Widget colours</source>
+            <translation>Warna widget</translation>
+        </message>
+        <message>
+            <source>A colour for each reading that changes as it runs hot or fills up, or your theme colour for everything</source>
+            <translation>Satu warna untuk tiap pembacaan yang berubah saat memanas atau terisi, atau warna tema untuk semuanya</translation>
+        </message>
+        <message>
+            <source>Lively</source>
+            <translation>Hidup</translation>
+        </message>
+        <message>
+            <source>Theme colour only</source>
+            <translation>Hanya warna tema</translation>
+        </message>
     </context>
     <context>
         <name>FaceTimeCamera</name>

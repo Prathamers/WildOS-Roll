@@ -5189,6 +5189,22 @@
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
             <translation>Valorile provin de la acest PC și de la aplicațiile proprii Wild OS. Doar Vremea se conectează la internet, pentru a obține prognoza locului pe care îl tastați.</translation>
         </message>
+        <message>
+            <source>Widget colours</source>
+            <translation>Culorile widgeturilor</translation>
+        </message>
+        <message>
+            <source>A colour for each reading that changes as it runs hot or fills up, or your theme colour for everything</source>
+            <translation>O culoare pentru fiecare valoare, care se schimbă când se încălzește sau se umple, sau culoarea temei pentru tot</translation>
+        </message>
+        <message>
+            <source>Lively</source>
+            <translation>Vii</translation>
+        </message>
+        <message>
+            <source>Theme colour only</source>
+            <translation>Doar culoarea temei</translation>
+        </message>
     </context>
     <context>
         <name>FaceTimeCamera</name>

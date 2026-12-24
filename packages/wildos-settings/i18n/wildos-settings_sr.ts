@@ -5189,6 +5189,22 @@
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
             <translation>Очитавања долазе са овог рачунара и из Wild OS апликација. Само Време иде на интернет, да преузме прогнозу за место које унесете.</translation>
         </message>
+        <message>
+            <source>Widget colours</source>
+            <translation>Боје виџета</translation>
+        </message>
+        <message>
+            <source>A colour for each reading that changes as it runs hot or fills up, or your theme colour for everything</source>
+            <translation>Боја за свако очитавање која се мења кад се загреје или напуни, или боја теме за све</translation>
+        </message>
+        <message>
+            <source>Lively</source>
+            <translation>Живе</translation>
+        </message>
+        <message>
+            <source>Theme colour only</source>
+            <translation>Само боја теме</translation>
+        </message>
     </context>
     <context>
         <name>FaceTimeCamera</name>

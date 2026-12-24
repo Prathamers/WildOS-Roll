@@ -10,7 +10,9 @@ import org.wildos.edgewidgets
 // Whatever is playing, from MPRIS on the session bus through Plasma's media
 // module: the player Plasma treats as current, the one the media keys and
 // the lock screen control. Art, title and artist, a level meter, previous,
-// play or pause, next, and how far through the track is (model .w-play).
+// play or pause, next, and how far through the track is. In a card the art,
+// blurred and darkened, fills the plate, and the meter and the bar take a
+// colour from it.
 // The meter is decoration: it moves only while something plays and
 // `animate` is true, and is never driven by the sound itself.
 EdgeWidget {
@@ -28,6 +30,49 @@ EdgeWidget {
     readonly property bool hasTrack: current !== null && current.playbackStatus > Mpris.PlaybackStatus.Stopped
     readonly property real length: container ? Number(container.length) || 0 : 0
     readonly property real position: container ? Number(container.position) || 0 : 0
+
+    readonly property bool hasArt: art.status === Image.Ready
+    property color picked: "#c9cdd6"
+    readonly property color colour: lively && hasArt ? legibleText(picked) : accent
+
+    // Minutes and seconds of a time in microseconds, as players show it.
+    function clock(time: real): string {
+        const seconds = Math.max(0, Math.floor(time / 1000000));
+        const pad = n => String(n).padStart(2, "0");
+        const hours = Math.floor(seconds / 3600);
+        const minutes = Math.floor(seconds / 60) % 60;
+        return (hours > 0 ? hours + ":" + pad(minutes) : minutes) + ":" + pad(seconds % 60);
+    }
+
+    backdrop: strip || !hasArt ? null : artBackdrop
+
+    Component {
+        id: artBackdrop
+
+        Rectangle {
+            color: "#14161e"
+
+            Image {
+                id: wide
+                anchors.fill: parent
+                anchors.margins: -30
+                fillMode: Image.PreserveAspectCrop
+                sourceSize: art.sourceSize
+                source: art.source
+                visible: false
+            }
+            MultiEffect {
+                anchors.fill: wide
+                source: wide
+                autoPaddingEnabled: false
+                blurEnabled: true
+                blur: 1
+                blurMax: 64
+                saturation: 0.3
+                opacity: 0.4
+            }
+        }
+    }
 
     Repeater {
         model: Mpris.MultiplexerModel {}
@@ -70,8 +115,17 @@ EdgeWidget {
 
             Item {
                 id: artBox
-                width: 42
-                height: 42
+                width: widget.strip ? 42 : 52
+                height: width
+
+                UI.BoxShadow {
+                    anchors.fill: parent
+                    visible: !widget.strip
+                    radius: 9
+                    color: Qt.rgba(0, 0, 0, 0.4)
+                    verticalOffset: 6
+                    blurMax: 16
+                }
 
                 // No cover: a tile in the theme's accent with a note on it,
                 // where the model has its gradient.
@@ -96,7 +150,7 @@ EdgeWidget {
                         PathRectangle {
                             width: artBox.width
                             height: artBox.height
-                            radius: 8
+                            radius: widget.strip ? 8 : 9
                         }
                     }
                 }
@@ -106,9 +160,14 @@ EdgeWidget {
                     anchors.fill: parent
                     asynchronous: true
                     fillMode: Image.PreserveAspectCrop
-                    sourceSize: Qt.size(84, 84)
+                    sourceSize: Qt.size(104, 104)
                     source: widget.current ? widget.current.artUrl : ""
                     visible: false
+                    onStatusChanged: {
+                        if (status === Image.Ready) {
+                            grabToImage(result => widget.picked = ArtColour.pick(result.image), Qt.size(32, 32));
+                        }
+                    }
                 }
 
                 // Rounded like the model's tile.
@@ -124,7 +183,7 @@ EdgeWidget {
                     id: artMask
                     width: artBox.width
                     height: artBox.height
-                    radius: 8
+                    radius: widget.strip ? 8 : 9
                     visible: false
                     layer.enabled: true
                 }
@@ -185,7 +244,7 @@ EdgeWidget {
                         height: meter.height * level
                         y: meter.height - height
                         radius: width / 2
-                        color: EdgeInk.accent
+                        color: widget.colour
                     }
                 }
             }
@@ -222,20 +281,34 @@ EdgeWidget {
                 }
             }
 
-            Rectangle {
+            EdgeBar {
                 anchors.verticalCenter: parent.verticalCenter
                 width: parent.width - buttons.width - parent.spacing
-                height: 5
-                radius: 3
-                color: EdgeInk.track
+                height: widget.strip ? 5 : 6
                 visible: widget.length > 0
+                value: widget.length > 0 ? widget.position / widget.length : 0
+                colour: widget.colour
+            }
+        }
 
-                Rectangle {
-                    width: parent.width * Math.max(0, Math.min(1, widget.position / widget.length))
-                    height: parent.height
-                    radius: 3
-                    color: EdgeInk.accent
-                }
+        Item {
+            visible: !widget.strip && widget.length > 0
+            width: parent.width
+            height: elapsed.implicitHeight
+
+            UI.Label {
+                id: elapsed
+                size: 11
+                color: EdgeInk.sub
+                font.features: { "tnum": 1 }
+                text: widget.clock(widget.position)
+            }
+            UI.Label {
+                anchors.right: parent.right
+                size: 11
+                color: EdgeInk.sub
+                font.features: { "tnum": 1 }
+                text: widget.clock(widget.length)
             }
         }
     }

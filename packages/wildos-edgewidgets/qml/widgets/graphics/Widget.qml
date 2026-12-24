@@ -50,8 +50,10 @@ EdgeWidget {
             // The model fills the liquid down to each theme's deeper accent
             // (#3f6fe0 under #8fb4ff): as saturated, about 60% as light.
             // Qt.darker greyed it into navy.
-            readonly property color deep: Qt.hsla(EdgeInk.accent.hslHue, Math.min(1, EdgeInk.accent.hslSaturation * 0.85),
-                EdgeInk.accent.hslLightness * (EdgeInk.dark ? 0.62 : 0.72), 1)
+            readonly property color deep: Qt.hsla(liquid.hslHue, Math.min(1, liquid.hslSaturation * 0.85),
+                liquid.hslLightness * (EdgeInk.dark ? 0.62 : 0.72), 1)
+            readonly property color ring: widget.graphicsColour
+            property color liquid: Graphics.temperature > 0 ? widget.heat((Graphics.temperature - 30) / 60) : widget.graphicsColour
             property real time: 0
 
             anchors.verticalCenter: parent.verticalCenter
@@ -61,6 +63,12 @@ EdgeWidget {
             onLevelChanged: canvas.requestPaint()
             onLoadChanged: canvas.requestPaint()
             onDeepChanged: canvas.requestPaint()
+            onRingChanged: canvas.requestPaint()
+
+            Behavior on liquid {
+                enabled: widget.animate
+                ColorAnimation { duration: 800 }
+            }
 
             Canvas {
                 id: canvas
@@ -83,7 +91,7 @@ EdgeWidget {
                     ctx.stroke()
 
                     if (dial.load > 0) {
-                        ctx.strokeStyle = EdgeInk.accent
+                        ctx.strokeStyle = dial.ring
                         ctx.lineCap = "round"
                         ctx.beginPath()
                         ctx.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * dial.load)
@@ -107,7 +115,7 @@ EdgeWidget {
                         ctx.lineTo(w, h)
                         ctx.closePath()
                         const fill = ctx.createLinearGradient(0, y0, 0, h)
-                        fill.addColorStop(0, EdgeInk.accent)
+                        fill.addColorStop(0, dial.liquid)
                         fill.addColorStop(1, dial.deep)
                         ctx.globalAlpha = alpha
                         ctx.fillStyle = fill
@@ -156,7 +164,7 @@ EdgeWidget {
                     anchors.verticalCenter: parent.verticalCenter
                     name: widget.iconName
                     size: 13
-                    color: EdgeInk.sub
+                    color: widget.graphicsColour
                 }
 
                 Label {
@@ -184,6 +192,15 @@ EdgeWidget {
                     : ""
                 font.pixelSize: 12
                 color: EdgeInk.sub
+            }
+
+            EdgeBar {
+                visible: !widget.strip && !Graphics.asleep && Graphics.memoryTotal > 0
+                width: parent.width
+                height: 4
+                value: Graphics.memoryTotal > 0 ? Graphics.memoryUsed / Graphics.memoryTotal : 0
+                colour: widget.graphicsColour
+                animate: widget.animate
             }
         }
     }

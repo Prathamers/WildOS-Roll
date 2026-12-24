@@ -16,6 +16,7 @@ Item {
     property string edge: "right"
     property var ids: []
     property bool animate: false
+    property bool showing: animate
     property bool editing: false
     property bool bare: false
     property var controller: null
@@ -236,6 +237,7 @@ Item {
                         edge: stack.edge
                         shape: stack.vertical ? "card" : "strip"
                         animate: stack.animate
+                        showing: stack.showing
                         editing: stack.editing
                         bare: stack.bare
                         controller: stack.controller

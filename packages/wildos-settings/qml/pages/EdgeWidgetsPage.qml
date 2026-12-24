@@ -82,6 +82,23 @@ PageScroll {
                 }
 
                 UI.SettingRow {
+                    title: qsTr("Widget colours")
+                    description: qsTr("A colour for each reading that changes as it runs hot or fills up, or your theme colour for everything")
+
+                    UI.ComboBox {
+                        anchors.verticalCenter: parent.verticalCenter
+                        Accessible.name: qsTr("Widget colours")
+                        model: [
+                            { value: "lively", text: qsTr("Lively") },
+                            { value: "theme", text: qsTr("Theme colour only") }
+                        ]
+                        readonly property string choice: EdgeWidgets.colours
+                        currentIndex: model ? model.findIndex(o => o.value === choice) : -1
+                        onActivated: index => EdgeWidgets.colours = model[index].value
+                    }
+                }
+
+                UI.SettingRow {
                     title: qsTr("Windows and widgets")
                     description: qsTr("Windows can go over the widgets, or stop at them so the widgets always show")
 

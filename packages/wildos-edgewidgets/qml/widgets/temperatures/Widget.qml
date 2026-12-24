@@ -16,6 +16,10 @@ EdgeWidget {
     // A strip has room for two lines.
     readonly property var rows: strip ? Temperatures.rows.slice(0, 4) : Temperatures.rows
 
+    function numberColour(degrees: real): color {
+        return lively ? heatText((degrees - 30) / 60) : ink;
+    }
+
     title: qsTr("Temperatures")
     iconName: "temperature"
     stripWidth: 230
@@ -37,6 +41,7 @@ EdgeWidget {
     // One temperature: its name on the left, degrees on the right.
     component Reading: Item {
         required property var entry
+        property color colour: EdgeInk.ink
 
         height: 17
 
@@ -54,6 +59,7 @@ EdgeWidget {
             anchors.right: parent.right
             anchors.verticalCenter: parent.verticalCenter
             text: qsTr("%1°").arg(Math.round(parent.entry.degrees))
+            color: parent.colour
         }
     }
 
@@ -73,7 +79,7 @@ EdgeWidget {
                 anchors.verticalCenter: parent.verticalCenter
                 name: widget.iconName
                 size: 13
-                color: EdgeInk.sub
+                color: EdgeInk.accent
             }
 
             Label {
@@ -107,27 +113,15 @@ EdgeWidget {
                     Reading {
                         width: parent.width
                         entry: row.entry
+                        colour: widget.numberColour(row.entry.degrees)
                     }
 
                     // 20 degrees reads as empty and 90 as full.
-                    Rectangle {
+                    EdgeBar {
                         width: parent.width
-                        height: 5
-                        radius: 3
-                        color: EdgeInk.track
-                        clip: true
-
-                        Rectangle {
-                            height: parent.height
-                            width: parent.width * Math.max(0, Math.min(1, (row.entry.degrees - 20) / 70))
-                            radius: 3
-                            color: EdgeInk.accent
-
-                            Behavior on width {
-                                enabled: widget.animate
-                                NumberAnimation { duration: 800; easing: UI.Style.easeOut }
-                            }
-                        }
+                        value: (row.entry.degrees - 20) / 70
+                        colour: widget.heat((row.entry.degrees - 30) / 60)
+                        animate: widget.animate
                     }
                 }
             }
@@ -148,6 +142,7 @@ EdgeWidget {
 
                     width: (content.width - 10) / 2
                     entry: widget.rows[index] || ({ name: "", degrees: 0 })
+                    colour: widget.numberColour(entry.degrees)
                 }
             }
         }

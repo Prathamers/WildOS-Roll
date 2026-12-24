@@ -54,10 +54,12 @@ void EdgeConfig::readGeneral()
     const KConfigGroup group = m_config->group(general);
     const bool enabled = group.readEntry("Enabled", false);
     const bool bare = group.readEntry("Style", QStringLiteral("cards")) == QLatin1String("bare");
+    const bool lively = group.readEntry("Colours", QStringLiteral("lively")) != QLatin1String("theme");
     const bool reserve = group.readEntry("Reserve", false);
-    if (enabled != m_enabled || bare != m_bare || reserve != m_reserve) {
+    if (enabled != m_enabled || bare != m_bare || lively != m_lively || reserve != m_reserve) {
         m_enabled = enabled;
         m_bare = bare;
+        m_lively = lively;
         m_reserve = reserve;
         Q_EMIT settingsChanged();
     }

@@ -5186,6 +5186,22 @@
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
             <translation>रीडिंग्ज या PC कडून आणि Wild OS च्या स्वतःच्या ॲप्सकडून येतात. फक्त हवामान ऑनलाइन जाते, तुम्ही टाइप केलेल्या ठिकाणाचा अंदाज आणण्यासाठी.</translation>
         </message>
+        <message>
+            <source>Widget colours</source>
+            <translation>विजेटचे रंग</translation>
+        </message>
+        <message>
+            <source>A colour for each reading that changes as it runs hot or fills up, or your theme colour for everything</source>
+            <translation>प्रत्येक रीडिंगसाठी वेगळा रंग, जो गरम झाल्यावर किंवा भरल्यावर बदलतो, किंवा सर्वांसाठी तुमच्या थीमचा रंग</translation>
+        </message>
+        <message>
+            <source>Lively</source>
+            <translation>चैतन्यमय</translation>
+        </message>
+        <message>
+            <source>Theme colour only</source>
+            <translation>फक्त थीमचा रंग</translation>
+        </message>
     </context>
     <context>
         <name>FaceTimeCamera</name>

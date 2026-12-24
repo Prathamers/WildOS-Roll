@@ -696,6 +696,22 @@
             <source>Nothing planned today</source>
             <translation>Tiada acara hari ini</translation>
         </message>
+        <message>
+            <source>in %1 min</source>
+            <translation>%1 min lagi</translation>
+        </message>
+        <message>
+            <source>in %1 h</source>
+            <translation>%1 j lagi</translation>
+        </message>
+        <message>
+            <source>in %1 h %2 min</source>
+            <translation>%1 j %2 min lagi</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Sekarang</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>

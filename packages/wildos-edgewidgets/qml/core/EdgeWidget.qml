@@ -25,6 +25,9 @@ Item {
     // Every animation, and every timer that only drives drawing, runs only
     // while this is true.
     property bool animate: false
+    // On screen, unlocked and with no game running, whether or not motion is
+    // reduced: for a timer that shows something new, as the clock's seconds.
+    property bool showing: false
     // Edit mode: content shows but takes no clicks.
     property bool editing: false
     // The Bare style: no plate, the widget sits on the wallpaper.
@@ -36,6 +39,11 @@ Item {
     property real stripWidth: 200
     property bool available: true
     property bool online: false
+    // A picture that fills the plate behind the content (Weather's sky, Now
+    // playing's album art). It is clipped to the plate, and the ink over it
+    // is light in either scheme. A bare widget has no plate to fill.
+    property Component backdrop: null
+    readonly property bool pictured: backdrop !== null && !bare
 
     readonly property bool strip: shape === "strip"
     readonly property bool overclock: Theme.themeId === "overclock"
@@ -54,7 +62,7 @@ Item {
     // sits on the wallpaper, not on a light plate, so it keeps the dark
     // scheme's light ink and accent in light mode too, the way desktop icon
     // labels stay white in a light Windows; dark ink on a photo is lost.
-    readonly property bool wallpaperInk: bare && !Style.dark
+    readonly property bool wallpaperInk: (bare || pictured) && !Style.dark
     readonly property bool inkOnDark: Style.dark || wallpaperInk
     readonly property color ink: wallpaperInk ? "#ffffff" : Style.ink
     readonly property color sub: wallpaperInk ? Qt.rgba(1, 1, 1, Style.legible(0.786)) : Style.inkMuted
@@ -64,6 +72,59 @@ Item {
     readonly property color accent: wallpaperInk ? Style.lift(Style.systemAccent, 4.5) : Style.accent
     readonly property color warning: wallpaperInk ? "#f2c46b" : Style.warning
     readonly property color accentDeep: Qt.darker(accent, inkOnDark ? 1.5 : 1.15)
+
+    // Settings > Personalisation > Widgets > Widget colours: a colour for
+    // each reading, or the theme's accent for everything.
+    readonly property bool lively: EdgeConfig.lively
+    readonly property color memoryColour: reading("#b79cff")
+    readonly property color graphicsColour: reading("#5ee6a8")
+    readonly property color downColour: reading("#62d2ff")
+    readonly property color upColour: reading("#ff8cc3")
+    readonly property color batteryColour: reading("#5ee6a8")
+    readonly property color diskColour: reading("#4fd6c4")
+    readonly property color cautionColour: reading("#ffc266")
+    readonly property color dangerColour: reading("#ff6b6b")
+    readonly property color dayColour: reading("#ffc266")
+    readonly property color nightColour: reading("#9db8ff")
+
+    // The colours are drawn for a dark plate. On a light one they are
+    // deepened, as the accent is, until they stand out from it: 3:1 for a
+    // bar or an icon, 4.5:1 for text. The plate is a little darker than the
+    // white Style.deepen measures against, hence the higher figures.
+    function reading(colour: color): color {
+        return !lively ? accent : legibleMark(colour);
+    }
+    function legibleMark(colour: color): color {
+        return inkOnDark ? colour : Style.deepen(colour, 0.62, Math.min(0.5, colour.hslLightness), 3.5);
+    }
+    // For text in a colour that may be any at all, such as a calendar's.
+    // With no plate the wallpaper may be nearly as light as the text, so a
+    // bare widget's goes most of the way to white.
+    function legibleText(colour: color): color {
+        return inkOnDark ? Style.lift(colour, bare ? 11 : pictured ? 7 : 5.5) : Style.deepen(colour, 0.7, Math.min(0.45, colour.hslLightness), 5.2);
+    }
+
+    // The heat scale, 0 cool to 1 hot, for a reading that can be too high.
+    readonly property var heatStops: ["#62d2ff", "#5ee6a8", "#ffc266", "#ff6b6b"].map(c => Qt.color(c))
+    readonly property var heatMarks: heatStops.map(c => legibleMark(c))
+    readonly property var heatTexts: heatStops.map(c => legibleText(c))
+    function blend(stops: var, amount: real): color {
+        if (!lively) {
+            return accent;
+        }
+        const at = Math.max(0, Math.min(1, amount)) * (stops.length - 1);
+        const i = Math.min(stops.length - 2, Math.floor(at));
+        const a = stops[i];
+        const b = stops[i + 1];
+        const k = at - i;
+        return Qt.rgba(a.r + (b.r - a.r) * k, a.g + (b.g - a.g) * k, a.b + (b.b - a.b) * k, 1);
+    }
+    function heat(amount: real): color {
+        return blend(heatMarks, amount);
+    }
+    function heatText(amount: real): color {
+        return blend(heatTexts, amount);
+    }
 
     // Everything inside, inline components included, reads these as
     // EdgeInk.ink and so on.
@@ -103,6 +164,39 @@ Item {
         blurMax: widget.overclock ? 22 : 24
     }
 
+    Loader {
+        id: picture
+        anchors.fill: parent
+        active: widget.pictured
+        sourceComponent: widget.backdrop
+        visible: false
+        layer.enabled: active
+    }
+    Rectangle {
+        id: pictureShape
+        anchors.fill: parent
+        radius: 12
+        visible: false
+        layer.enabled: picture.active
+    }
+    MultiEffect {
+        anchors.fill: parent
+        visible: picture.active
+        source: picture
+        maskEnabled: true
+        maskSource: pictureShape
+        maskThresholdMin: 0.5
+        maskSpreadAtMin: 1
+    }
+    Rectangle {
+        anchors.fill: parent
+        visible: picture.active
+        radius: 12
+        color: "transparent"
+        border.width: 1
+        border.color: widget.overclock ? Qt.alpha(Style.accent, 0.28) : Qt.rgba(1, 1, 1, 0.16)
+    }
+
     Item {
         id: body
         x: widget.leftPadding
@@ -110,9 +204,10 @@ Item {
         width: widget.availableWidth
         height: widget.availableHeight
 
-        // Bare text needs a soft shadow to read on any wallpaper. Its ink is
-        // always light, so the shadow is always dark.
-        layer.enabled: widget.bare
+        // Text on the wallpaper or a picture needs a soft shadow to read on
+        // whatever is behind it. Its ink is always light, so the shadow is
+        // always dark.
+        layer.enabled: widget.bare || widget.pictured
         layer.effect: MultiEffect {
             shadowEnabled: true
             shadowColor: Qt.rgba(0, 0, 0, 0.45)

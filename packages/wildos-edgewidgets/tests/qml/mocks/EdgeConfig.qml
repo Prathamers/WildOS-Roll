@@ -5,6 +5,7 @@ import QtQuick
 QtObject {
     property bool enabled: true
     property bool bare: false
+    property bool lively: true
     property bool reserve: false
     property var saved: ({})
     signal layoutChanged(string display)

@@ -17,6 +17,7 @@ EdgeWidget {
     implicitHeight: topPadding + bottomPadding + column.implicitHeight
 
     property date now: new Date()
+    property int second: now.getSeconds()
     property var cities: []
 
     readonly property bool twelveHour: /a/i.test(UI.TimeFormat.shortFormat.replace(/'[^']*'/g, ""))
@@ -32,25 +33,34 @@ EdgeWidget {
         onChanged: widget.cities = config.list("Cities").slice(0, 2)
     }
 
-    Component.onCompleted: cities = config.list("Cities").slice(0, 2)
+    Component.onCompleted: {
+        cities = config.list("Cities").slice(0, 2);
+        tick();
+    }
 
-    // Ticks on the minute. The time is information, not decoration, so it
-    // keeps going whatever `animate` says; coming back into view catches up
-    // at once in case the PC slept.
+    // Ticks on the second in a card that can be seen, and on the minute
+    // otherwise. The time is information, not decoration, so it keeps going
+    // whatever `animate` says; coming back into view catches up at once in
+    // case the PC slept. A second only moves the seconds and their line: the
+    // rest is worked out again when the minute turns.
+    readonly property bool seconds: showing && !strip
+
+    function tick(): void {
+        const time = new Date();
+        if (Math.floor(time.getTime() / 60000) !== Math.floor(now.getTime() / 60000)) {
+            now = time;
+        }
+        second = time.getSeconds();
+        const unit = seconds ? 1000 : 60000;
+        ticker.interval = unit - (time.getTime() % unit) + (seconds ? 5 : 50);
+        ticker.restart();
+    }
+
     Timer {
-        running: true
-        interval: 60000 - (Date.now() % 60000) + 50
-        onTriggered: {
-            widget.now = new Date();
-            interval = 60000 - (widget.now.getTime() % 60000) + 50;
-            restart();
-        }
+        id: ticker
+        onTriggered: widget.tick()
     }
-    onAnimateChanged: {
-        if (animate) {
-            now = new Date();
-        }
-    }
+    onSecondsChanged: tick()
 
     HoverHandler {
         id: hover
@@ -82,6 +92,25 @@ EdgeWidget {
                 color: EdgeInk.sub
                 text: widget.marker
             }
+
+            // Hidden, with their line below, while nothing moves them on.
+            UI.Label {
+                visible: !widget.strip
+                opacity: widget.seconds ? 1 : 0
+                anchors.baseline: timeLabel.baseline
+                size: 15
+                font.features: { "tnum": 1 }
+                color: EdgeInk.faint
+                text: String(widget.second).padStart(2, "0")
+            }
+        }
+
+        EdgeBar {
+            visible: !widget.strip
+            width: parent.width
+            height: 2
+            value: widget.seconds ? widget.second / 59 : 0
+            colour: EdgeInk.accent
         }
 
         UI.Label {
@@ -91,9 +120,11 @@ EdgeWidget {
             text: EdgeLocale.date(widget.now, widget.dateFormat)
         }
 
-        Row {
+        // Two long names take a line each.
+        Flow {
             visible: !widget.strip && widget.cities.length > 0
-            spacing: 12
+            width: parent.width
+            spacing: widget.spacing + 4
 
             Repeater {
                 model: widget.cities
@@ -101,7 +132,19 @@ EdgeWidget {
                 Row {
                     id: city
                     required property string modelData
-                    spacing: 4
+                    readonly property bool day: {
+                        widget.now;
+                        const hour = Number(WorldClock.timeIn(modelData, "H"));
+                        return hour >= 7 && hour < 19;
+                    }
+                    spacing: 3
+
+                    UI.Icon {
+                        anchors.verticalCenter: parent.verticalCenter
+                        name: city.day ? "sun" : "moon"
+                        size: 11
+                        color: city.day ? widget.dayColour : widget.nightColour
+                    }
 
                     UI.Label {
                         size: 12

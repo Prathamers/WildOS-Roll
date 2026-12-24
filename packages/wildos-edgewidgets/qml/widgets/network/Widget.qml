@@ -5,7 +5,8 @@ import WildOS.UI as UI
 import org.wildos.edgewidgets
 
 // Download and upload speed now, and the last minute of both as a
-// scrolling graph: download filled in the accent, upload as a quieter line.
+// scrolling graph: in a card download rises from a faint line and upload
+// hangs below it, each to its own scale; in a strip they share one.
 EdgeWidget {
     id: widget
 
@@ -45,6 +46,7 @@ EdgeWidget {
         id: arrow
 
         property bool down
+        property color colour: EdgeInk.sub
 
         width: 11
         height: 11
@@ -59,7 +61,7 @@ EdgeWidget {
             }
 
             ShapePath {
-                strokeColor: arrow.EdgeInk.sub
+                strokeColor: arrow.colour
                 strokeWidth: 2
                 fillColor: "transparent"
                 capStyle: ShapePath.RoundCap
@@ -88,7 +90,7 @@ EdgeWidget {
                 anchors.verticalCenter: parent.verticalCenter
                 name: widget.iconName
                 size: 13
-                color: EdgeInk.sub
+                color: widget.downColour
             }
 
             Label {
@@ -109,6 +111,7 @@ EdgeWidget {
                 Arrow {
                     anchors.verticalCenter: parent.verticalCenter
                     down: true
+                    colour: widget.downColour
                 }
 
                 Label {
@@ -123,6 +126,7 @@ EdgeWidget {
                 Arrow {
                     anchors.verticalCenter: parent.verticalCenter
                     down: false
+                    colour: widget.lively ? widget.upColour : EdgeInk.sub
                 }
 
                 Label {
@@ -138,119 +142,47 @@ EdgeWidget {
             }
         }
 
-        // Drawn once a second one step wider than the widget, then slid
-        // left by that step over the second, so the motion costs the GPU a
-        // move and not a repaint each frame.
         Item {
             id: graph
 
-            readonly property real step: width / Math.max(1, Network.downHistory.length - 2)
-            // Both lines share a scale that follows the busiest moment of
-            // the minute, never under 1 MB/s so an idle line stays low.
-            readonly property real ceiling: {
-                const down = Network.downHistory
-                const up = Network.upHistory
-                let peak = widget.megabyte
-                for (let i = 0; i < down.length; ++i) {
-                    peak = Math.max(peak, down[i])
-                }
-                for (let i = 0; i < up.length; ++i) {
-                    peak = Math.max(peak, up[i])
-                }
-                return peak * 1.15
-            }
-
-            function refresh() {
-                canvas.requestPaint()
-                if (widget.animate) {
-                    slide.restart()
-                } else {
-                    slide.stop()
-                    canvas.x = -step
-                }
-            }
+            readonly property real downPeak: Network.downHistory.reduce((most, value) => Math.max(most, value), 0)
+            readonly property real upPeak: Network.upHistory.reduce((most, value) => Math.max(most, value), 0)
+            // The scale follows the busiest moment of the minute, never
+            // under 1 MB/s so an idle line stays low.
+            readonly property real downCeiling: Math.max(widget.megabyte, downPeak, widget.strip ? upPeak : 0) * 1.15
+            readonly property real upCeiling: widget.strip ? downCeiling : Math.max(widget.megabyte / 2, upPeak) * 1.15
 
             width: parent.width
-            height: widget.strip ? 26 : 34
-            clip: true
+            height: widget.strip ? 26 : 44
 
-            Connections {
-                target: Network
-                function onChanged() {
-                    graph.refresh()
-                }
+            EdgeGraph {
+                width: parent.width
+                height: widget.strip ? parent.height : Math.round(parent.height * 0.68)
+                values: Network.downHistory
+                ceiling: graph.downCeiling
+                colour: widget.downColour
+                moving: widget.animate
             }
 
-            Connections {
-                target: widget
-                function onAnimateChanged() {
-                    if (!widget.animate) {
-                        slide.stop()
-                        canvas.x = -graph.step
-                    }
-                }
+            Rectangle {
+                visible: !widget.strip
+                y: Math.round(parent.height * 0.68)
+                width: parent.width
+                height: 1
+                color: EdgeInk.track
             }
 
-            Connections {
-                target: UI.Style
-                function onAccentChanged() {
-                    canvas.requestPaint()
-                }
-                function onInkMutedChanged() {
-                    canvas.requestPaint()
-                }
-            }
-
-            Canvas {
-                id: canvas
-
-                width: graph.width + graph.step
-                height: graph.height
-                onWidthChanged: requestPaint()
-                onPaint: {
-                    const ctx = getContext("2d")
-                    ctx.reset()
-                    const h = height
-                    const line = (values, colour, filled) => {
-                        if (values.length < 2) {
-                            return
-                        }
-                        ctx.beginPath()
-                        for (let i = 0; i < values.length; ++i) {
-                            const px = i * graph.step
-                            const py = h - 2 - Math.min(1, values[i] / graph.ceiling) * (h - 5)
-                            if (i === 0) {
-                                ctx.moveTo(px, py)
-                            } else {
-                                ctx.lineTo(px, py)
-                            }
-                        }
-                        ctx.strokeStyle = colour
-                        ctx.lineWidth = Math.max(1.5, h / 22)
-                        ctx.lineJoin = "round"
-                        ctx.stroke()
-                        if (filled) {
-                            ctx.lineTo((values.length - 1) * graph.step, h)
-                            ctx.lineTo(0, h)
-                            ctx.closePath()
-                            ctx.globalAlpha = 0.16
-                            ctx.fillStyle = colour
-                            ctx.fill()
-                            ctx.globalAlpha = 1
-                        }
-                    }
-                    line(Network.downHistory, EdgeInk.accent, true)
-                    line(Network.upHistory, EdgeInk.sub, false)
-                }
-            }
-
-            NumberAnimation {
-                id: slide
-                target: canvas
-                property: "x"
-                from: 0
-                to: -graph.step
-                duration: 1000
+            EdgeGraph {
+                y: widget.strip ? 0 : Math.round(parent.height * 0.68) + 1
+                width: parent.width
+                height: parent.height - y
+                values: Network.upHistory
+                ceiling: graph.upCeiling
+                colour: widget.lively ? widget.upColour : EdgeInk.sub
+                downward: !widget.strip
+                fill: widget.strip ? 0 : 0.42
+                point: !widget.strip
+                moving: widget.animate
             }
         }
     }

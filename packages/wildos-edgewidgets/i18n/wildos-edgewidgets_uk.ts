@@ -696,6 +696,22 @@
             <source>Nothing planned today</source>
             <translation>Сьогодні нічого немає</translation>
         </message>
+        <message>
+            <source>in %1 min</source>
+            <translation>через %1 хв</translation>
+        </message>
+        <message>
+            <source>in %1 h</source>
+            <translation>через %1 год</translation>
+        </message>
+        <message>
+            <source>in %1 h %2 min</source>
+            <translation>через %1 год %2 хв</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Зараз</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>

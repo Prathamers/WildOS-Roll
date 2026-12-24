@@ -696,6 +696,22 @@
             <source>Nothing planned today</source>
             <translation>ఈ రోజు ఏమీ లేదు</translation>
         </message>
+        <message>
+            <source>in %1 min</source>
+            <translation>%1 నిమిషాలు తర్వాత</translation>
+        </message>
+        <message>
+            <source>in %1 h</source>
+            <translation>%1 గంటలు తర్వాత</translation>
+        </message>
+        <message>
+            <source>in %1 h %2 min</source>
+            <translation>%1 గంటలు %2 నిమిషాలు తర్వాత</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>ఇప్పుడు</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>

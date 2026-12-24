@@ -5183,6 +5183,22 @@
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
             <translation>A mérések ebből a számítógépből és a Wild OS saját alkalmazásaiból származnak. Csak az Időjárás csatlakozik az internethez, hogy lekérje a megadott hely előrejelzését.</translation>
         </message>
+        <message>
+            <source>Widget colours</source>
+            <translation>Widgetek színei</translation>
+        </message>
+        <message>
+            <source>A colour for each reading that changes as it runs hot or fills up, or your theme colour for everything</source>
+            <translation>Minden értéknek saját színe van, amely melegedéskor vagy telítődéskor változik, vagy a téma színe mindenhez</translation>
+        </message>
+        <message>
+            <source>Lively</source>
+            <translation>Élénk</translation>
+        </message>
+        <message>
+            <source>Theme colour only</source>
+            <translation>Csak a téma színe</translation>
+        </message>
     </context>
     <context>
         <name>FaceTimeCamera</name>

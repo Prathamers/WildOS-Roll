@@ -696,6 +696,22 @@
             <source>Nothing planned today</source>
             <translation>आज कुछ नहीं है</translation>
         </message>
+        <message>
+            <source>in %1 min</source>
+            <translation>%1 मिनट में</translation>
+        </message>
+        <message>
+            <source>in %1 h</source>
+            <translation>%1 घंटे में</translation>
+        </message>
+        <message>
+            <source>in %1 h %2 min</source>
+            <translation>%1 घंटे %2 मिनट में</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>अभी</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>

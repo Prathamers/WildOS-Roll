@@ -696,6 +696,22 @@
             <source>Nothing planned today</source>
             <translation>Няма нищо за днес</translation>
         </message>
+        <message>
+            <source>in %1 min</source>
+            <translation>след %1 мин</translation>
+        </message>
+        <message>
+            <source>in %1 h</source>
+            <translation>след %1 ч</translation>
+        </message>
+        <message>
+            <source>in %1 h %2 min</source>
+            <translation>след %1 ч %2 мин</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Сега</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>
