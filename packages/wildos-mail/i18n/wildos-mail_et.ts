@@ -5657,6 +5657,14 @@ on loetud %4.</translation>
             <source>Find in this message</source>
             <translation>Otsi sellest sõnumist</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>Uus sõnum</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>Lisa kontaktidesse</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

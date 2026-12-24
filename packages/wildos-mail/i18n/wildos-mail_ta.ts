@@ -5657,6 +5657,14 @@ was read on %4.</source>
             <source>Find in this message</source>
             <translation>இந்தச் செய்தியில் கண்டுபிடி</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>புதிய செய்தி</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>தொடர்புகளில் சேர்</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

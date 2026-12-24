@@ -224,6 +224,8 @@ public:
     // The folder that was open when Mail last closed, or the Inbox.
     Q_INVOKABLE void openLastFolder();
     Q_INVOKABLE void toggleExpanded(const QString &accountId);
+    // Opens or closes a folder that has others in it.
+    Q_INVOKABLE void toggleFolder(const QString &accountId, const QString &fullName);
     // The folder pane's order of accounts: this one goes to place `to`,
     // counting from 0, and stays there the next time Mail opens.
     Q_INVOKABLE void moveAccount(const QString &accountId, int to);
@@ -778,6 +780,8 @@ private:
     MessageModel *m_messageModel;
     QHash<QString, Live> m_live;
     QHash<QString, bool> m_expanded;
+    // Folders closed in the folder pane, account and full name.
+    QSet<QString> m_closedFolders;
 
     mutable QMutex m_folderLock;
     QHash<QString, CamelFolder *> m_folderCache;

@@ -7,6 +7,52 @@
 
 #include <algorithm>
 
+QList<FolderEntry> nestFolders(const QList<FolderEntry> &folders, const std::function<bool(const QString &)> &closed)
+{
+    QHash<QString, int> places;
+    for (int i = 0; i < folders.size(); ++i) {
+        places.insert(folders.at(i).fullName, i);
+    }
+    // -1 holds the ones at the top. Sent items and the like stay there even
+    // on servers that keep every folder inside the Inbox. A folder that
+    // can't be opened isn't listed, so what it holds goes to the next one up.
+    QHash<int, QList<int>> inside;
+    for (int i = 0; i < folders.size(); ++i) {
+        int parent = -1;
+        if (folders.at(i).role == QLatin1String("folder")) {
+            QString path = folders.at(i).fullName;
+            for (int slash = path.lastIndexOf(QLatin1Char('/')); slash > 0 && parent < 0; slash = path.lastIndexOf(QLatin1Char('/'))) {
+                path.truncate(slash);
+                parent = places.value(path, -1);
+            }
+        }
+        inside[parent].append(i);
+    }
+    QList<FolderEntry> out;
+    std::function<int(int, int, bool)> add = [&](int from, int depth, bool shown) {
+        int unread = 0;
+        const QList<int> list = inside.value(from);
+        for (int i : list) {
+            FolderEntry e = folders.at(i);
+            e.depth = depth;
+            e.parent = inside.contains(i);
+            e.expanded = !(e.parent && closed(e.fullName));
+            const int at = out.size();
+            if (shown) {
+                out.append(e);
+            }
+            const int hidden = add(i, depth + 1, shown && e.expanded);
+            if (shown && !e.expanded) {
+                out[at].unread += hidden;
+            }
+            unread += e.unread + hidden;
+        }
+        return unread;
+    };
+    add(-1, 0, true);
+    return out;
+}
+
 int FolderModel::rowCount(const QModelIndex &parent) const
 {
     return parent.isValid() ? 0 : m_entries.size();
@@ -38,6 +84,8 @@ QVariant FolderModel::data(const QModelIndex &index, int role) const
         return e.role == QLatin1String("drafts") || e.role == QLatin1String("outbox") ? e.total : e.unread;
     case ExpandedRole:
         return e.expanded;
+    case ParentRole:
+        return e.parent;
     }
     return {};
 }
@@ -53,6 +101,7 @@ QHash<int, QByteArray> FolderModel::roleNames() const
         {DepthRole, "depth"},
         {UnreadRole, "count"},
         {ExpandedRole, "expanded"},
+        {ParentRole, "hasFolders"},
     };
 }
 

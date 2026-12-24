@@ -5649,6 +5649,14 @@ Chủ đề: %2
             <source>Find in this message</source>
             <translation>Tìm trong thư này</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>Thư mới</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>Thêm vào danh bạ</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

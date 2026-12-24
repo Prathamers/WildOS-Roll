@@ -5649,6 +5649,14 @@ Gönderilme: %3
             <source>Find in this message</source>
             <translation>Bu iletide bul</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>Yeni ileti</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>Kişilere ekle</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

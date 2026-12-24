@@ -215,6 +215,8 @@ Rectangle {
     signal moreMenu(real x, real y, Item from)
     // text is what the message shows for the link.
     signal openLink(string url, string text)
+    // Add to contacts, from the sender's menu.
+    signal addContact(string name, string address)
     // An invitation's Forward: the .ics to attach to a new message.
     signal forwardInvitation(url file, string title)
     signal saved(string path)
@@ -425,6 +427,8 @@ Rectangle {
                     pane.moreMenu(x, y, from);
                 }
                 onEditDraft: pane.editDraft()
+                onWriteTo: address => pane.openLink("mailto:" + address, address)
+                onAddContact: (name, address) => pane.addContact(name, address)
                 onPreview: function (index) {
                     pane.previewAttachment(message, index);
                 }
@@ -616,6 +620,7 @@ Rectangle {
                     onOpenLink: function (url, text) {
                         pane.openLink(url, text);
                     }
+                    onAddContact: (name, address) => pane.addContact(name, address)
                     onForwardInvitation: function (file, title) {
                         pane.forwardInvitation(file, title);
                     }
@@ -736,6 +741,7 @@ Rectangle {
         Component.onCompleted: unfolded = info.unread === true
         signal reply(string mode, var source)
         signal openLink(string url, string text)
+        signal addContact(string name, string address)
         signal find()
         signal preview(var source, int index)
         signal forwardInvitation(url file, string title)
@@ -837,6 +843,8 @@ Rectangle {
                     canMore: false
                     foldable: true
                     onFold: card.unfolded = false
+                    onWriteTo: address => card.openLink("mailto:" + address, address)
+                    onAddContact: (name, address) => card.addContact(name, address)
                     onPreview: function (index) {
                         card.preview(cardMail, index);
                     }
@@ -954,6 +962,8 @@ Rectangle {
         signal reply(string mode)
         signal moreMenu(real x, real y, Item from)
         signal editDraft()
+        signal writeTo(string address)
+        signal addContact(string name, string address)
         signal preview(int index)
         signal forwardInvitation(url file, string title)
         signal fold()
@@ -989,6 +999,26 @@ Rectangle {
                 anchors.margins: 12
                 spacing: 12
 
+                TapHandler {
+                    acceptedButtons: Qt.RightButton
+                    enabled: details.mail.fromAddress.indexOf("@") > 0
+                    onTapped: eventPoint => {
+                        // The name and picture, not the space beside them.
+                        if (eventPoint.position.x <= fromLabel.mapToItem(senderRow, 0, 0).x + Math.max(fromLabel.implicitWidth, 60)) {
+                            senderMenu.popup(senderRow, eventPoint.position.x, eventPoint.position.y);
+                        }
+                    }
+                }
+                UI.Menu {
+                    id: senderMenu
+                    entries: [
+                        { text: qsTr("New message"), icon: "mail", run: () => details.writeTo(details.mail.fromAddress) },
+                        { text: qsTr("Add to contacts"), icon: "account", run: () => details.addContact(details.mail.fromName, details.mail.fromAddress) },
+                        { separator: true },
+                        { text: qsTr("Copy"), icon: "copy", run: () => details.mail.copyToClipboard(details.mail.fromAddress) }
+                    ]
+                }
+
                 SenderBadge {
                     id: senderBadge
                     size: 40
@@ -1013,6 +1043,7 @@ Rectangle {
                     spacing: 2
 
                     UI.Label {
+                        id: fromLabel
                         Layout.fillWidth: true
                         text: details.mail.fromName
                         size: 14
@@ -1020,8 +1051,10 @@ Rectangle {
                         elide: Text.ElideRight
 
                         UI.Tooltip {
-                            visible: fromHover.hovered
+                            visible: fromHover.hovered && !senderMenu.opened
                             text: details.mail.fromAddress
+                            // By the name, not halfway along the row.
+                            x: Math.min(fromLabel.implicitWidth, fromLabel.width) / 2 - width / 2
                         }
                         HoverHandler {
                             id: fromHover

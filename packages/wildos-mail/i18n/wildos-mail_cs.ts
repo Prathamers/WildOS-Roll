@@ -5665,6 +5665,14 @@ byla přečtena %4.</translation>
             <source>Find in this message</source>
             <translation>Najít v této zprávě</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>Nová zpráva</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>Přidat do kontaktů</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

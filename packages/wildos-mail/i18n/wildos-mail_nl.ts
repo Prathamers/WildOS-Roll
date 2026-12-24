@@ -5657,6 +5657,14 @@ is gelezen op %4.</translation>
             <source>Find in this message</source>
             <translation>Zoeken in dit bericht</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>Nieuw bericht</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>Toevoegen aan contactpersonen</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

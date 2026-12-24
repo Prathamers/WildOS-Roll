@@ -162,6 +162,8 @@ Item {
                     pane.moveSearchBy(item.fullName, 1);
                 } else if (item.kind === "header" && ((event.key === Qt.Key_Left && item.expanded) || (event.key === Qt.Key_Right && !item.expanded))) {
                     item.activate();
+                } else if (item.hasFolders && ((event.key === Qt.Key_Left && item.expanded) || (event.key === Qt.Key_Right && !item.expanded))) {
+                    MailEngine.toggleFolder(item.accountId, item.fullName);
                 } else {
                     return;
                 }
@@ -180,6 +182,7 @@ Item {
                 required property int depth
                 required property int count
                 required property bool expanded
+                required property bool hasFolders
 
                 // The heading over the saved searches isn't an account.
                 readonly property bool account: kind === "header" && accountId.length > 0 && accountId !== ":searches"
@@ -283,6 +286,12 @@ Item {
                     anchors.fill: parent
                     enabled: row.kind === "folder" && row.accountId.length > 0 && row.folderRole !== "outbox"
                     keys: ["wildos-mail-messages"]
+                    // Held over a closed folder, it opens, as an account does.
+                    Timer {
+                        interval: 700
+                        running: drop.containsDrag && row.hasFolders && !row.expanded
+                        onTriggered: MailEngine.toggleFolder(row.accountId, row.fullName)
+                    }
                     onDropped: function (event) {
                         const keys = event.source.keys || [];
                         const here = keys.filter(k => k.split("\x1f")[0] === row.accountId);
@@ -442,6 +451,33 @@ Item {
                         size: 12
                         font.weight: UI.Style.weightSemiBold
                         color: row.folderRole === "drafts" || row.folderRole === "outbox" ? UI.Style.inkMuted : UI.Style.accentText
+                    }
+                }
+
+                // Opens and closes a folder with others in it, without going
+                // to it. Over the row's own mouse area.
+                Item {
+                    visible: row.hasFolders
+                    x: 12 + Math.max(0, row.depth - 1) * 14
+                    width: 20
+                    height: parent.height
+
+                    MailIcon {
+                        anchors.centerIn: parent
+                        name: "chevron-right"
+                        size: 12
+                        color: arrow.containsMouse ? UI.Style.iconInk : UI.Style.inkMuted
+                        rotation: row.expanded ? 90 : 0
+                        Behavior on rotation {
+                            NumberAnimation { duration: UI.Style.motionFast; easing: UI.Style.easeOut }
+                        }
+                    }
+                    MouseArea {
+                        id: arrow
+                        anchors.fill: parent
+                        hoverEnabled: true
+                        cursorShape: Qt.PointingHandCursor
+                        onClicked: MailEngine.toggleFolder(row.accountId, row.fullName)
                     }
                 }
 

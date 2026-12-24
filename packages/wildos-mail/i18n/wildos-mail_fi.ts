@@ -5657,6 +5657,14 @@ on luettu %4.</translation>
             <source>Find in this message</source>
             <translation>Etsi tästä viestistä</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>Uusi viesti</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>Lisää yhteystietoihin</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

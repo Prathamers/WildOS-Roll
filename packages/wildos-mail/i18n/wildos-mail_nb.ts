@@ -5657,6 +5657,14 @@ ble lest %4.</translation>
             <source>Find in this message</source>
             <translation>Søk i denne meldingen</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>Ny melding</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>Legg til i kontakter</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

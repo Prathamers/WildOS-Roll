@@ -5665,6 +5665,14 @@ was read on %4.</source>
             <source>Find in this message</source>
             <translation>Пронађи у овој поруци</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>Нова порука</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>Додај у контакте</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

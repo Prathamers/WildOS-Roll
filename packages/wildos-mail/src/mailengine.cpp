@@ -393,6 +393,12 @@ MailEngine::MailEngine(QObject *parent)
             }
         }, Qt::QueuedConnection);
     });
+    const QVariantMap expanded = QSettings().value(QStringLiteral("mail/expanded")).toMap();
+    for (auto it = expanded.cbegin(); it != expanded.cend(); ++it) {
+        m_expanded.insert(it.key(), it.value().toBool());
+    }
+    const QStringList closed = QSettings().value(QStringLiteral("mail/closedFolders")).toStringList();
+    m_closedFolders = QSet<QString>(closed.cbegin(), closed.cend());
     loadRules();
     loadJunkLists();
     loadSignatures();
@@ -1384,7 +1390,10 @@ void MailEngine::rebuildFolderModel()
             }
             folders.insert(at, outbox);
         }
-        for (FolderEntry f : folders) {
+        const QList<FolderEntry> nested = nestFolders(folders, [this, &a](const QString &fullName) {
+            return m_closedFolders.contains(a.id + keySep + fullName);
+        });
+        for (FolderEntry f : nested) {
             f.depth += 1;
             entries.append(f);
         }
@@ -1402,6 +1411,21 @@ void MailEngine::toggleExpanded(const QString &accountId)
     const bool now = m_expanded.value(accountId, accountId.isEmpty() || accountId == SavedSearches::group || m_store.accounts().size() == 1
                                                      || (!m_store.accounts().isEmpty() && m_store.accounts().first().id == accountId));
     m_expanded.insert(accountId, !now);
+    QVariantMap kept;
+    for (auto it = m_expanded.cbegin(); it != m_expanded.cend(); ++it) {
+        kept.insert(it.key(), it.value());
+    }
+    QSettings().setValue(QStringLiteral("mail/expanded"), kept);
+    rebuildFolderModel();
+}
+
+void MailEngine::toggleFolder(const QString &accountId, const QString &fullName)
+{
+    const QString key = accountId + keySep + fullName;
+    if (!m_closedFolders.remove(key)) {
+        m_closedFolders.insert(key);
+    }
+    QSettings().setValue(QStringLiteral("mail/closedFolders"), QStringList(m_closedFolders.cbegin(), m_closedFolders.cend()));
     rebuildFolderModel();
 }
 

@@ -5657,6 +5657,14 @@ was read on %4.</source>
             <source>Find in this message</source>
             <translation>Εύρεση σε αυτό το μήνυμα</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>Νέο μήνυμα</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>Προσθήκη στις επαφές</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

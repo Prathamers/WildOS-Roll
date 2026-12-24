@@ -115,6 +115,19 @@ Item {
     function newContact() {
         editor.start({});
     }
+    // From a message's sender: opens whoever has the address already.
+    function addPerson(name, address) {
+        const wanted = address.toLowerCase();
+        const known = PeopleEngine.list("all", "", address).find(row => row.key
+            && (PeopleEngine.contact(row.key).emails || []).some(e => e.value.toLowerCase() === wanted));
+        if (known) {
+            clearSearch();
+            pick("all");
+            open(known.key);
+        } else {
+            editor.start({ name: name === address ? "" : name, emails: [{ type: "HOME", value: address }] });
+        }
+    }
     function emailTheGroup(g) {
         page.emailGroup(PeopleEngine.recipients(g.kind, g.value));
     }

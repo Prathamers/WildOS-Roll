@@ -5657,6 +5657,14 @@ was read on %4.</source>
             <source>Find in this message</source>
             <translation>इस संदेश में खोजें</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>नया संदेश</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>संपर्कों में जोड़ें</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

@@ -5657,6 +5657,14 @@ lästes %4.</translation>
             <source>Find in this message</source>
             <translation>Sök i det här meddelandet</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>Nytt meddelande</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>Lägg till i kontakter</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

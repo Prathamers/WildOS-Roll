@@ -5657,6 +5657,14 @@ s'ha llegit el %4.</translation>
             <source>Find in this message</source>
             <translation>Cerca en aquest missatge</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>Missatge nou</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>Afegeix als contactes</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

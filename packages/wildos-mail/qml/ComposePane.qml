@@ -1394,6 +1394,22 @@ Rectangle {
                         }
                     }
 
+                    // The empty space under the words is part of the page, so
+                    // a click there writes on from the end.
+                    MouseArea {
+                        parent: scroller
+                        z: 1
+                        y: Math.min(scroller.contentHeight, scroller.height)
+                        width: scroller.width
+                        height: scroller.height - y
+                        visible: height > 0 && !originalLoader.active
+                        cursorShape: Qt.IBeamCursor
+                        onPressed: {
+                            editor.forceActiveFocus();
+                            editor.cursorPosition = editor.length;
+                        }
+                    }
+
                     // Misspelt words, underlined as Outlook does it.
                     Repeater {
                         model: spelling.marks

@@ -5657,6 +5657,14 @@ Inviato: %3
             <source>Find in this message</source>
             <translation>Trova in questo messaggio</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>Nuovo messaggio</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>Aggiungi ai contatti</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

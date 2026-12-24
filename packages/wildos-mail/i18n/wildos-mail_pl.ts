@@ -5665,6 +5665,14 @@ została przeczytana %4.</translation>
             <source>Find in this message</source>
             <translation>Znajdź w tej wiadomości</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>Nowa wiadomość</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>Dodaj do kontaktów</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

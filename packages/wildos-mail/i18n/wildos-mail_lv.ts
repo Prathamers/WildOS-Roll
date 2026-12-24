@@ -5665,6 +5665,14 @@ tika izlasīts %4.</translation>
             <source>Find in this message</source>
             <translation>Atrast šajā ziņojumā</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>Jauns ziņojums</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>Pievienot kontaktpersonām</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

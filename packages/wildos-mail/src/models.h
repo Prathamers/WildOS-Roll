@@ -27,7 +27,14 @@ struct FolderEntry {
     int unread = 0;
     int total = 0;
     bool expanded = true;
+    // A folder with others in it, which can be closed.
+    bool parent = false;
 };
+
+// An account's folders with each one's own under it, whatever order the
+// server lists them in, and those in closed folders left out. A closed
+// folder counts the unread mail it hides.
+QList<FolderEntry> nestFolders(const QList<FolderEntry> &folders, const std::function<bool(const QString &fullName)> &closed);
 
 class FolderModel : public QAbstractListModel
 {
@@ -45,6 +52,7 @@ public:
         DepthRole,
         UnreadRole,
         ExpandedRole,
+        ParentRole,
     };
 
     using QAbstractListModel::QAbstractListModel;

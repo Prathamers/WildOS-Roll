@@ -5689,6 +5689,14 @@ was read on %4.</source>
             <source>Find in this message</source>
             <translation>البحث في هذه الرسالة</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>رسالة جديدة</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>إضافة إلى جهات الاتصال</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

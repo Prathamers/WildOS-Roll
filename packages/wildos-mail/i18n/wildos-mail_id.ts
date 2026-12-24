@@ -5649,6 +5649,14 @@ telah dibaca pada %4.</translation>
             <source>Find in this message</source>
             <translation>Cari di pesan ini</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>Pesan baru</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>Tambahkan ke kontak</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

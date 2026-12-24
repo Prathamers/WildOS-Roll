@@ -5657,6 +5657,14 @@ wurde am %4 gelesen.</translation>
             <source>Find in this message</source>
             <translation>In dieser Nachricht suchen</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>Neue Nachricht</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>Zu Kontakten hinzufügen</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

@@ -137,6 +137,13 @@ UI.AppWindow {
                     window.main.openLink(url, text);
                 }
             }
+            onAddContact: (name, address) => {
+                if (window.main) {
+                    window.main.addContact(name, address);
+                    window.main.raise();
+                    window.main.requestActivate();
+                }
+            }
             onMoreMenu: function (x, y, from) {
                 moreMenu.popup(from, x, y);
             }

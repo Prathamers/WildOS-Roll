@@ -5649,6 +5649,14 @@ was read on %4.</source>
             <source>Find in this message</source>
             <translation>在此邮件中查找</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>新邮件</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>添加到联系人</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

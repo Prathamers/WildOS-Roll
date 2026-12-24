@@ -5665,6 +5665,14 @@ perskaitytas %4.</translation>
             <source>Find in this message</source>
             <translation>Rasti šiame laiške</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>Naujas laiškas</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>Pridėti prie kontaktų</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

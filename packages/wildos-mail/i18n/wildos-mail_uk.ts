@@ -5665,6 +5665,14 @@ was read on %4.</source>
             <source>Find in this message</source>
             <translation>Знайти в цьому повідомленні</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>Нове повідомлення</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>Додати до контактів</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

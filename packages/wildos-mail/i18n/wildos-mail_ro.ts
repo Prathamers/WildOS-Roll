@@ -5665,6 +5665,14 @@ a fost citit la %4.</translation>
             <source>Find in this message</source>
             <translation>Găsire în acest mesaj</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>Mesaj nou</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>Adăugare la contacte</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

@@ -5657,6 +5657,14 @@ foi lida em %4.</translation>
             <source>Find in this message</source>
             <translation>Localizar nesta mensagem</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>Nova mensagem</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>Adicionar aos contactos</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

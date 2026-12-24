@@ -5649,6 +5649,14 @@ was read on %4.</source>
             <source>Find in this message</source>
             <translation>이 메시지에서 찾기</translation>
         </message>
+        <message>
+            <source>New message</source>
+            <translation>새 메시지</translation>
+        </message>
+        <message>
+            <source>Add to contacts</source>
+            <translation>연락처에 추가</translation>
+        </message>
     </context>
     <context>
         <name>Reminders</name>

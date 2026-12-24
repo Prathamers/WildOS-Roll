@@ -58,6 +58,10 @@ watch_for() { (while [ ! -e /tmp/watched ]; do holding "$1" >>/tmp/leaks; sleep 
 for part in "$@"; do
     case $part in
     servers) run servers ;;
+    sender)
+        for f in Bills Bills/2026 Clients; do doveadm -c "$WORK/dovecot.conf" mailbox create -u me@good.test -s "$f"; done
+        run sender
+        ;;
     edit)
         run edit1
         mail=$(kept)

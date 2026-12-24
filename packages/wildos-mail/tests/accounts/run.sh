@@ -4,7 +4,8 @@
 #
 #   run.sh <image> <build folder> <output folder> [servers] [edit] [forward] [reply] [preview]
 #          [warnings] [find] [groups] [writing] [mute] [searches] [crypt-read] [crypt-write] [crypt-keys] [crypt-auto]
-# crypt-files and crypt-pinentry are run by name, on an image with strace,
+# sender is run by name, in a home with no account yet. crypt-files and
+# crypt-pinentry are too, on an image with strace,
 # pinentry-qt, xvfb, xdotool, imagemagick, weston and qt6-wayland as well.
 #
 # The image is the builder image with Mail's build dependencies, wildos-ui,

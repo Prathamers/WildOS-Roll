@@ -341,6 +341,11 @@ UI.AppWindow {
             linkConfirm.ask(url, text);
         }
     }
+    // The sender in People: a new contact filled in, or the one there is.
+    function addContact(name, address) {
+        section = "people";
+        whenLoaded(peopleLoader, page => page.addPerson(name, address));
+    }
     // The account's signature where the cursor is, or Settings to make one.
     function insertSignature() {
         composePane.insertSignature();
@@ -1616,6 +1621,7 @@ UI.AppWindow {
                             onOpenLink: function (url, text) {
                                 window.openLink(url, text);
                             }
+                            onAddContact: (name, address) => window.addContact(name, address)
                             onForwardInvitation: function (file, title) {
                                 window.forwardInvitation(file, title);
                             }
