@@ -1,0 +1,2 @@
+# A Wi-Fi card came up: tell the kernel which country's channels it may use.
+ACTION=="add", SUBSYSTEM=="ieee80211", TAG+="systemd", ENV{SYSTEMD_WANTS}+="wildos-wifi-country.service"

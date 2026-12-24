@@ -1,0 +1,17 @@
+[Unit]
+Description=Wi-Fi channels for the country of the time zone
+# Started by udev when a Wi-Fi card appears (70-wildos-wifi-country.rules)
+# and when systemd-timedated, which changes the time zone, has finished
+# (systemd-timedated.service.d). Not by a .path unit on /etc/localtime: that
+# is a symlink, and systemd doesn't notice one being replaced.
+ConditionPathExistsGlob=/sys/class/ieee80211/*
+
+[Service]
+Type=oneshot
+ExecStart=/usr/libexec/wildos/wifi-country
+CapabilityBoundingSet=CAP_NET_ADMIN
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+RestrictAddressFamilies=AF_NETLINK

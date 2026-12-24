@@ -1,0 +1,54 @@
+#!/bin/sh
+# Tells the kernel which country the PC is in, worked out from its time zone
+# alone, with nothing asked over the network. Until it knows, Linux keeps to
+# the limits that are legal everywhere: many 5 GHz channels may only listen,
+# most 6 GHz ones are off and the power is low. Cards that carry their own
+# country setting (many Intel ones) ignore this.
+#
+# zone.tab rather than zone1970.tab: it names one country per zone, where
+# zone1970.tab lists Norway, Sweden and Denmark under Europe/Berlin.
+#
+# A two-letter country code in /etc/wildos/wifi-country is used instead of the
+# time zone, and "off" there leaves the setting alone.
+set -eu
+
+root=${WILDOS_TEST_ROOT:-}
+iw=${WILDOS_TEST_IW:-/usr/sbin/iw}
+zones=$root/usr/share/zoneinfo
+
+# Someone's own choice in a modprobe.d file stands.
+own=$(cat "$root/sys/module/cfg80211/parameters/ieee80211_regdom" 2>/dev/null || true)
+case "$own" in
+'' | 00) ;;
+*) exit 0 ;;
+esac
+
+country=$(head -n 1 "$root/etc/wildos/wifi-country" 2>/dev/null | tr -d '[:space:]' | tr '[:lower:]' '[:upper:]' || true)
+[ "$country" != OFF ] || exit 0
+
+if [ -z "$country" ]; then
+    zone=$(readlink "$root/etc/localtime" || true)
+    case "$zone" in
+    */zoneinfo/*) zone=${zone##*/zoneinfo/} ;;
+    *) exit 0 ;;
+    esac
+    find_country() {
+        awk -F '\t' -v zone="$1" '!/^#/ && $3 == zone { print $1; exit }' "$zones/zone.tab"
+    }
+    country=$(find_country "$zone")
+    if [ -z "$country" ]; then
+        # An older name, such as Europe/Kiev for Europe/Kyiv.
+        zone=$(awk -v zone="$zone" '$1 == "L" && $3 == zone { print $2; exit }' "$zones/tzdata.zi")
+        [ -z "$zone" ] || country=$(find_country "$zone")
+    fi
+fi
+
+# UTC and the like belong to no country, and a guess could switch on channels
+# that aren't legal here.
+case "$country" in
+[A-Z][A-Z]) ;;
+*) exit 0 ;;
+esac
+
+"$iw" reg set "$country"
+echo "Wi-Fi country $country"

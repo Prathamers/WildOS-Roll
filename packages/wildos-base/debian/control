@@ -2,7 +2,7 @@ Source: wildos-base
 Section: metapackages
 Priority: optional
 Maintainer: Wild OS Developers <dev@wildos.io>
-Build-Depends: debhelper-compat (= 13)
+Build-Depends: debhelper-compat (= 13), tzdata
 Standards-Version: 4.7.0
 Rules-Requires-Root: no
 
@@ -25,6 +25,11 @@ Depends:
  systemd-zram-generator,
  systemd-oomd,
  systemd-timesyncd,
+# Tells the kernel the Wi-Fi country (wifi-country), whose rules come from
+# wireless-regdb.
+ iw,
+ wireless-regdb,
+ tzdata,
  wildos-zlib-ng,
 Description: Wild OS base system
  Identity and security layer of Wild OS. Pulls in the Kicksecure hardening

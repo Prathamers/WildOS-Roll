@@ -10,6 +10,7 @@ execute_after_dh_fixperms:
 	chmod 0755 debian/wildos-base/usr/libexec/wildos/crypttab-speed
 	chmod 0755 debian/wildos-base/usr/libexec/wildos/windows-clock
 	chmod 0755 debian/wildos-base/usr/libexec/wildos/memory-mode
+	chmod 0755 debian/wildos-base/usr/libexec/wildos/wifi-country
 	chmod 0755 debian/wildos-base/usr/libexec/wildos/fstab-cifs
 	chmod 0755 debian/wildos-base/usr/libexec/wildos/live-mode-apparmor-needed
 	chmod 0755 debian/wildos-base/usr/libexec/wildos/update-grub
@@ -21,4 +22,5 @@ override_dh_auto_test:
 ifeq (,$(filter nocheck,$(DEB_BUILD_OPTIONS)))
 	sh tests/mount-ntfs3-test.sh
 	sh tests/fstab-cifs-test.sh
+	sh tests/wifi-country-test.sh
 endif

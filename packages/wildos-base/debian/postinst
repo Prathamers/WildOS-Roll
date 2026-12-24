@@ -192,6 +192,8 @@ if [ "$1" = "configure" ] && [ -d /run/systemd/system ]; then
     systemctl try-restart systemd-timesyncd.service || true
     # Huge pages follow the power mode from now, not only after a restart.
     systemctl start wildos-memory-mode.path wildos-memory-mode.service || true
+    # The Wi-Fi country, which udev asks for only when a card appears.
+    systemctl start --no-block wildos-wifi-country.service || true
 elif [ "$1" = "configure" ]; then
     systemctl enable systemd-oomd.service || true
 fi
