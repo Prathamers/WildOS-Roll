@@ -37,6 +37,22 @@ PageScroll {
         id: colours
     }
 
+    // Games is ours but comes from the Store, whose page offers Install, or Open once it is
+    // on this PC.
+    UI.Card {
+        Layout.fillWidth: true
+        visible: page.pageId === "gaming"
+
+        UI.SettingRow {
+            width: parent.width
+            iconName: "store"
+            title: qsTr("Games")
+            description: qsTr("All your games from every launcher in one place. Get it from the Store")
+            external: true
+            onClicked: Qt.openUrlExternally("appstream://org.wildos.games")
+        }
+    }
+
     UI.Card {
         Layout.fillWidth: true
 

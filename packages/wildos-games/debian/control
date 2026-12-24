@@ -1,0 +1,51 @@
+Source: wildos-games
+Section: games
+Priority: optional
+Maintainer: Wild OS Developers <dev@wildos.io>
+Build-Depends:
+ debhelper-compat (= 13),
+ cmake,
+ pkgconf,
+ qt6-base-dev,
+ qt6-base-private-dev,
+ qt6-declarative-dev,
+ qt6-tools-dev,
+ qt6-l10n-tools,
+ liblayershellqtinterface-dev,
+ libsdl3-dev,
+ libsecret-1-dev,
+ libssl-dev,
+ libwayland-dev,
+ libzip-dev,
+ libzstd-dev,
+ wayland-protocols,
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+
+Package: wildos-games
+Architecture: any
+Depends:
+ ${shlibs:Depends},
+ ${misc:Depends},
+ wildos-ui (>= 0.1.86),
+ qml6-module-qtcore,
+ qml6-module-qtquick,
+ qml6-module-qtquick-controls,
+ qml6-module-qtquick-templates,
+ qml6-module-qtquick-layouts,
+ qml6-module-qtquick-shapes,
+ qml6-module-qtquick-effects,
+ qml6-module-qtquick-window,
+ qml6-module-qtquick-dialogs,
+ qml6-module-qtqml-workerscript,
+ qml6-module-qtqml,
+ libqt6sql6-sqlite,
+ qt6-svg-plugins,
+ qt6-image-formats-plugins,
+ qt6-wayland,
+ xdg-utils,
+Description: Wild OS Games
+ Games gathers the games from Steam, Heroic, Lutris, Epic, GOG, itch.io and
+ other launchers into one library, with their artwork, play time and
+ achievements, and starts them with the keyboard, the mouse or a controller.
+ It is built on Omakade by Tyler South.

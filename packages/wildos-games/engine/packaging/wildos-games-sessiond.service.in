@@ -1,0 +1,12 @@
+[Unit]
+Description=Play time recorder for Games
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+ExecStart=@CMAKE_INSTALL_FULL_BINDIR@/wildos-games-sessiond
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=graphical-session.target

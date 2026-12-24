@@ -1,0 +1,38 @@
+{
+  "romExtensions": [
+    "3ds", "7z", "app", "bin", "ccd", "cci", "chd", "ciso", "cue", "cxi", "dsk", "dol", "dmg",
+    "elf", "fds", "fig", "gb", "gba", "gbc", "gcm", "gdi", "gen", "gg", "img", "iso", "lha",
+    "m3u", "md", "n64", "nds", "nes", "nro", "nso", "nsp", "nsz", "nup", "pbp", "pce", "rpx",
+    "rvz", "sfc", "smc", "smd", "sms", "swc", "v64", "wad", "wbfs", "wua", "wud", "wux", "xci",
+    "xcz", "xex", "xiso", "z64", "zar", "zip"
+  ],
+  "emulators": [
+    { "name": "RetroArch", "binaries": ["retroarch", "RetroArch"], "rescanSource": "RetroArch" },
+    { "name": "PCSX2", "binaries": ["pcsx2", "pcsx2-qt", "pcsx2-avx2", "pcsx2-avx", "pcsx2-sse4"], "rescanSource": "PCSX2" },
+    { "name": "Ryujinx", "binaries": ["Ryujinx", "ryujinx"], "rescanSource": "Ryujinx" },
+    { "name": "Eden", "binaries": ["eden", "suyu", "sudachi", "citron", "yuzu", "yuzu-mainline", "torzu"] },
+    { "name": "Lichii", "binaries": ["lichii", "Lichii"], "rescanSource": "Lichii" },
+    { "name": "Dolphin", "binaries": ["dolphin-emu", "dolphin-emu-nogui"], "rescanSource": "Dolphin" },
+    { "name": "Cemu", "binaries": ["cemu", "cemu_qt"] },
+    { "name": "shadPS4", "binaries": ["shadps4", "Shadps4", "shadPS4"] },
+    { "name": "melonDS", "binaries": ["melonDS", "melonds"], "rescanSource": "melonDS" },
+    { "name": "mGBA", "binaries": ["mgba", "mGBA", "mgba-qt"] },
+    { "name": "SameBoy", "binaries": ["sameboy"] },
+    { "name": "bsnes", "binaries": ["bsnes"] },
+    { "name": "Snes9x", "binaries": ["snes9x", "snes9x-gtk"] },
+    { "name": "Nestopia", "binaries": ["nestopia"] },
+    { "name": "FCEUX", "binaries": ["fceux"] },
+    { "name": "Mednafen", "binaries": ["mednafen"] },
+    { "name": "Mupen64Plus", "binaries": ["mupen64plus"] },
+    { "name": "BlastEm", "binaries": ["blastem"] },
+    { "name": "Gens", "binaries": ["gens"] },
+    { "name": "Flycast", "binaries": ["flycast"] },
+    { "name": "DuckStation", "binaries": ["duckstation", "duckstation-qt", "duckstation-nogui"] },
+    { "name": "Azahar", "binaries": ["azahar", "azahar-qt", "citra", "citra-qt"] },
+    { "name": "PPSSPP", "binaries": ["PPSSPPSDL", "ppsspp", "PPSSPP", "ppsspp-qt"], "rescanSource": "PPSSPP" },
+    { "name": "RPCS3", "binaries": ["rpcs3", "RPCS3"], "executablePaths": ["/opt/rpcs3/AppRun.wrapped", "/opt/rpcs3/AppRun"], "rescanSource": "RPCS3" },
+    { "name": "ScummVM", "binaries": ["scummvm"], "rescanSource": "ScummVM" },
+    { "name": "xemu", "binaries": ["xemu"] },
+    { "name": "Xenia", "binaries": ["xenia_canary", "xenia-canary", "xenia_canary_linux", "xenia_canary_linux.AppImage", "xenia"] }
+  ]
+}

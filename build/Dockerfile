@@ -210,3 +210,9 @@ RUN apt-get update \
 RUN apt-get update \
     && apt-get install -y --no-install-recommends libgovarnam1 \
     && rm -rf /var/lib/apt/lists/*
+
+# wildos-games reads controllers through SDL 3 and backs up saves as zip
+# files. Last, so no layer above is built again.
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends libsdl3-dev libzip-dev \
+    && rm -rf /var/lib/apt/lists/*

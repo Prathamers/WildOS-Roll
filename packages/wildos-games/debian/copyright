@@ -1,0 +1,31 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Omakade
+Upstream-Contact: Tyler South
+Source: https://github.com/btsouth/omakade
+Comment: The engine folder is Omakade, changed to run on Wild OS. README.md
+ lists the changes. The rest is Wild OS's own.
+
+Files: *
+Copyright: 2026 Wild OS Developers
+License: GPL-3+
+
+Files: engine/*
+Copyright: 2026 Tyler South
+           2026 Wild OS Developers
+License: GPL-3+
+
+Files: engine/resources/consoles/*
+Copyright: The photographers named in engine/resources/consoles/ARTWORK.md
+License: CC-BY-SA-3.0
+ The console pictures are used under the Creative Commons
+ Attribution-ShareAlike 3.0 licence, except where ARTWORK.md says otherwise.
+ That file, installed in /usr/share/doc/wildos-games, credits each one. The
+ licence is at https://creativecommons.org/licenses/by-sa/3.0/
+
+License: GPL-3+
+ This program is free software: you can redistribute it and/or modify it
+ under the terms of the GNU General Public License as published by the Free
+ Software Foundation, either version 3 of the License, or (at your option)
+ any later version.
+ .
+ The full text of the licence is in /usr/share/common-licenses/GPL-3.

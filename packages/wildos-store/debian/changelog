@@ -1,3 +1,10 @@
+wildos-store (0.1.54) trixie; urgency=medium
+
+  * Games, one place for the games from every launcher, is in the Wild OS
+    section and under Play.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 14:00:00 +0000
+
 wildos-store (0.1.53) trixie; urgency=medium
 
   * The menu on an installed app can pin it to Start, or unpin it.

@@ -31,6 +31,7 @@
         ],
         "games": [
             "steam",
+            "org.wildos.games",
             "org.supertuxkart.SuperTuxKart",
             "net.minetest.Minetest",
             "com.play0ad.zeroad",
@@ -73,7 +74,8 @@
         "org.kde.kcalc",
         "org.wildos.terminal",
         "org.wildos.cooler",
-        "io.wildos.ganger"
+        "io.wildos.ganger",
+        "org.wildos.games"
     ],
     "apps": [
         {
@@ -817,6 +819,23 @@
             "name": "Cooler",
             "tagline": "The screen, pump and fans of an NZXT Kraken.",
             "icon": "wildos-cooler",
+            "optional": true
+        },
+        {
+            "key": "org.wildos.games",
+            "ids": [
+                "org.wildos.games"
+            ],
+            "packages": [
+                "wildos-games"
+            ],
+            "desktop": "org.wildos.games",
+            "name": "Games",
+            "tagline": "All your games from every launcher in one place.",
+            "description": "Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.",
+            "icon": "wildos-games",
+            "category": "games",
+            "onlyIfAvailable": true,
             "optional": true
         }
     ]

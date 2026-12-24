@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.wildos.games</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Games</name>
+  <summary>All your games from every launcher in one place</summary>
+  <description>
+    <p>
+      Games finds what you have in Steam, Heroic, Lutris, Epic, GOG, itch.io
+      and other launchers and puts it in one library. Pick up the last thing
+      you played, or search for something you had forgotten about.
+    </p>
+    <p>
+      The whole window is the game you are looking at, with its own artwork,
+      how long you have played, your achievements and your screenshots. Use
+      the keyboard, the mouse or a controller, in a window or full screen.
+    </p>
+    <p>Games is built on Omakade by Tyler South.</p>
+  </description>
+  <launchable type="desktop-id">org.wildos.games.desktop</launchable>
+  <icon type="stock">wildos-games</icon>
+  <categories>
+    <category>Game</category>
+  </categories>
+  <provides>
+    <binary>wildos-games</binary>
+  </provides>
+  <pkgname>wildos-games</pkgname>
+  <url type="homepage">https://wildos.io</url>
+  <developer id="io.wildos">
+    <name>Wild OS</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.6" date="2026-12-24"/>
+    <release version="0.1.5" date="2026-12-24"/>
+    <release version="0.1.4" date="2026-12-24"/>
+    <release version="0.1.3" date="2026-12-24"/>
+    <release version="0.1.2" date="2026-12-24"/>
+    <release version="0.1.1" date="2026-12-24"/>
+    <release version="0.1.0" date="2026-12-24"/>
+  </releases>
+</component>

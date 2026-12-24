@@ -1,0 +1,12 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_configure:
+	dh_auto_configure -- -Wno-dev -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF
+
+# Games turns its own play time recorder on for the person who opens it, so
+# installing it does not start one for every account.
+override_dh_installsystemduser:
+	dh_installsystemduser --no-enable

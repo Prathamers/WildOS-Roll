@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Games
+GenericName=Game launcher
+Comment=All your games from every launcher in one place
+Exec=wildos-games
+Icon=wildos-games
+Terminal=false
+StartupNotify=true
+StartupWMClass=org.wildos.games
+Categories=Qt;Game;
+Keywords=game;games;launcher;library;steam;heroic;lutris;epic;gog;itch;emulator;controller;achievements;

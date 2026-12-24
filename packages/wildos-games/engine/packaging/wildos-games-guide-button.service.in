@@ -1,0 +1,14 @@
+[Unit]
+Description=Controller Home button for Games
+PartOf=graphical-session.target
+Wants=wildos-games-sessiond.service
+After=graphical-session.target wildos-games-sessiond.service
+
+[Service]
+ExecStart=@CMAKE_INSTALL_FULL_BINDIR@/wildos-games-guide-button
+Restart=on-failure
+RestartSec=5
+RestartPreventExitStatus=78
+
+[Install]
+WantedBy=graphical-session.target
