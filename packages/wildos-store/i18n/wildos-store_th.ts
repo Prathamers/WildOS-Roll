@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>ติดตั้งแอปฟรีของ ArtCraft เช่น WordCraft, GridCraft, PhotoCraft และ PdfCraft และอัปเดตให้เป็นรุ่นล่าสุดอยู่เสมอ</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>เกม</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>เกมทั้งหมดของคุณจากทุกตัวเปิดเกม รวมไว้ในที่เดียว</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Games รวมเกมที่คุณมีใน Steam, Heroic, Lutris, Epic, GOG และ itch.io ไว้ในคลังเดียว พร้อมภาพ เวลาเล่น และรางวัลความสำเร็จ เปิดเกมได้ด้วยคีย์บอร์ด เมาส์ หรือคอนโทรลเลอร์</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>หน้าแรกเปิดมาที่เกมที่คุณเล่นล่าสุด</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>ทุกเกมที่คุณมี จากทุกตัวเปิดเกม ในคลังเดียว</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>เวลาเล่น รางวัลความสำเร็จ ภาพและคลิปที่บันทึกไว้ของแต่ละเกม</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>เลื่อนไปตามแถว แล้วทั้งหน้าต่างจะเปลี่ยนเป็นเกมนั้น</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>คลิกขวาที่เกมเพื่อเล่น ซ่อน หรือถอนการติดตั้ง</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

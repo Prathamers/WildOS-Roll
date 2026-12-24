@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>WordCraft, GridCraft, PhotoCraft, PdfCraft వంటి ArtCraft ఉచిత యాప్‌లను ఇన్‌స్టాల్ చేసి, వాటిని తాజాగా ఉంచుతుంది.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>గేమ్‌లు</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>అన్ని లాంచర్‌లలోని మీ గేమ్‌లన్నీ ఒకే చోట.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Steam, Heroic, Lutris, Epic, GOG, itch.ioలో మీకు ఉన్నవాటిని ఆర్ట్‌వర్క్, ఆడిన సమయం, విజయాలతో సహా Games ఒకే లైబ్రరీలోకి తెస్తుంది. కీబోర్డ్, మౌస్ లేదా కంట్రోలర్‌తో వాటిని ప్రారంభించండి.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>మీరు చివరిగా ఆడిన గేమ్‌తో హోమ్ తెరుచుకుంటుంది</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>అన్ని లాంచర్‌లలోని మీ ప్రతి గేమ్, ఒకే లైబ్రరీలో</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>ప్రతి గేమ్‌కు ఆడిన సమయం, విజయాలు, క్యాప్చర్‌లు</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>వరుసలో ముందుకు కదిలితే, విండో మొత్తం ఆ గేమ్‌లా మారిపోతుంది</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>ఆడటానికి, దాచడానికి లేదా అన్‌ఇన్‌స్టాల్ చేయడానికి గేమ్‌పై కుడి-క్లిక్ చేయండి</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

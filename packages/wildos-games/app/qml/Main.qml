@@ -173,7 +173,7 @@ UI.AppWindow {
     function openInSource(key) {
         const copy = Shelves.installation(key);
         if (!Launcher.manage(copy.source, copy.appId, copy.flatpak || false, copy.runner || "", copy.launchTarget || "")) {
-            showToast(Launcher.lastError);
+            showToast(Say.engine(Launcher.lastError));
         }
     }
 
@@ -201,7 +201,7 @@ UI.AppWindow {
         if (!okay) {
             startingKey = "";
             pendingKey = "";
-            showToast(Launcher.lastError || qsTr("%1 could not be started. Try again.").arg(name));
+            showToast(Say.engine(Launcher.lastError) || qsTr("%1 could not be started. Try again.").arg(name));
             return;
         }
         if (saveWarning.length > 0) {
@@ -341,6 +341,22 @@ UI.AppWindow {
 
     readonly property var openPopup: settings.opened ? settings : about.opened ? about : stopDialog.opened ? stopDialog : uninstallDialog.opened ? uninstallDialog : gameMenu.opened ? gameMenu : userMenu.opened ? userMenu : null
 
+    // To the next row that can be chosen, past the lines between them and the rows left out.
+    function stepInMenu(menu, by) {
+        for (let i = menu.currentIndex + by; i >= 0 && i < menu.count; i += by) {
+            const row = menu.itemAt(i);
+            if (row?.visible && row.enabled && row instanceof UI.MenuItem) {
+                menu.currentIndex = i;
+                return;
+            }
+        }
+    }
+
+    // The shapes on a PlayStation controller rather than their names, which are in English.
+    function buttonSign(name) {
+        return { CROSS: "✕", CIRCLE: "○", SQUARE: "□", TRIANGLE: "△" }[name] ?? name;
+    }
+
     // Inside a dialog a controller walks from control to control and presses them.
     function actInPopup(what) {
         if (what === "back") {
@@ -350,10 +366,10 @@ UI.AppWindow {
         const item = activeFocusItem;
         if (openPopup === userMenu || openPopup === gameMenu) {
             const menu = openPopup;
-            if (what === Qt.Key_Up) {
-                menu.decrementCurrentIndex();
-            } else if (what === Qt.Key_Down) {
-                menu.incrementCurrentIndex();
+            if (what === "menu") {
+                menu.close();
+            } else if (what === Qt.Key_Up || what === Qt.Key_Down) {
+                stepInMenu(menu, what === Qt.Key_Down ? 1 : -1);
             } else if (what === "play") {
                 const chosen = menu.itemAt(menu.currentIndex);
                 menu.close();
@@ -392,7 +408,8 @@ UI.AppWindow {
         function onBackRequested() { window.controllerDid("back") }
         function onFavoriteRequested() { window.controllerDid("favourite") }
         function onToolbarRequested() { window.controllerDid("details") }
-        function onStartRequested() { window.controllerDid("fullscreen") }
+        function onStartRequested() { window.controllerDid("menu") }
+        function onSelectRequested() { window.controllerDid("fullscreen") }
     }
 
     Connections {
@@ -400,7 +417,7 @@ UI.AppWindow {
         function onGameClosedEarly(closed) {
             window.startingKey = "";
             window.pendingKey = "";
-            window.showToast(closed.reason === "notOpened" && closed.message ? closed.message
+            window.showToast(closed.reason === "notOpened" && closed.message ? Say.engine(closed.message)
                 : qsTr("The game closed right after it started."));
         }
     }
@@ -689,7 +706,7 @@ UI.AppWindow {
                 opacity: 0.75
                 visible: home.rows.length > 0
                 text: Controller.connected
-                    ? qsTr("%1 to play, %2 for details, %3 for favourite").arg(Controller.primaryGlyph).arg(Controller.toolbarGlyph).arg(Controller.favoriteGlyph)
+                    ? qsTr("%1 to play, %2 for details, %3 for favourite, %4 for more").arg(window.buttonSign(Controller.primaryGlyph)).arg(window.buttonSign(Controller.toolbarGlyph)).arg(window.buttonSign(Controller.favoriteGlyph)).arg(Controller.startGlyph)
                     : qsTr("Arrow keys to browse, Enter to play, Space for details")
             }
 
@@ -1008,7 +1025,7 @@ UI.AppWindow {
                 onClicked: {
                     uninstallDialog.close();
                     if (!Launcher.uninstall("Steam", uninstallDialog.appId)) {
-                        window.showToast(Launcher.lastError);
+                        window.showToast(Say.engine(Launcher.lastError));
                     }
                 }
             }

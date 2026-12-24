@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>يثبّت تطبيقات ArtCraft المجانية، مثل WordCraft وGridCraft وPhotoCraft وPdfCraft، ويبقيها محدّثة.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>الألعاب</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>كل ألعابك من جميع المشغّلات في مكان واحد.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>يجمع Games ما لديك في Steam وHeroic وLutris وEpic وGOG وitch.io في مكتبة واحدة، مع الصور ووقت اللعب والإنجازات. شغّل ألعابك بلوحة المفاتيح أو الماوس أو وحدة التحكم.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>تفتح الصفحة الرئيسية على آخر لعبة لعبتها</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>كل لعبة تملكها، من أي مشغّل، في مكتبة واحدة</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>وقت اللعب والإنجازات واللقطات لكل لعبة</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>تنقّل بين الألعاب في الصف لتملأ كل لعبة النافذة بأكملها</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>انقر بزر الماوس الأيمن فوق لعبة لتشغيلها أو إخفائها أو إلغاء تثبيتها</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

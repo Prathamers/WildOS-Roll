@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>WordCraft, GridCraft, PhotoCraft, PdfCraft போன்ற ArtCraft இன் இலவசச் செயலிகளை நிறுவி, அவற்றைப் புதுப்பித்த நிலையில் வைத்திருக்கும்.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>விளையாட்டுகள்</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>எல்லாத் துவக்கிகளிலும் உள்ள உங்கள் விளையாட்டுகள் அனைத்தும் ஒரே இடத்தில்.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Steam, Heroic, Lutris, Epic, GOG மற்றும் itch.io இல் உங்களிடம் உள்ளவற்றைப் படங்கள், விளையாடிய நேரம், சாதனைகளுடன் Games ஒரே நூலகத்தில் சேர்க்கிறது. விசைப்பலகை, மவுஸ் அல்லது கட்டுப்படுத்தி மூலம் அவற்றைத் தொடங்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>நீங்கள் கடைசியாக விளையாடிய விளையாட்டுடன் முகப்பு திறக்கும்</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>எல்லாத் துவக்கிகளிலும் உள்ள உங்கள் ஒவ்வொரு விளையாட்டும் ஒரே நூலகத்தில்</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>ஒவ்வொரு விளையாட்டுக்கும் விளையாடிய நேரம், சாதனைகள், பிடிப்புகள்</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>வரிசையில் நகர்ந்தால், முழுச் சாளரமும் அந்த விளையாட்டாகவே மாறும்</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>விளையாட, மறைக்க அல்லது நிறுவல் நீக்க விளையாட்டின் மீது வலது கிளிக் செய்யவும்</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>Instaluje bezplatné aplikace ArtCraftu, například WordCraft, GridCraft, PhotoCraft a PdfCraft, a udržuje je aktuální.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>Hry</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>Všechny vaše hry ze všech launcherů na jednom místě.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Games spojí vše, co máte ve Steamu, Heroicu, Lutrisu, Epicu, GOG a itch.io, do jedné knihovny s obrázky, herní dobou a achievementy. Hry spustíte klávesnicí, myší nebo ovladačem.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>Domovská stránka se otevře na hře, kterou jste hráli naposledy</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>Všechny vaše hry ze všech launcherů v jedné knihovně</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>Herní doba, achievementy a záznamy ke každé hře</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>Procházejte řadu her a celé okno se pokaždé promění podle vybrané hry</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>Kliknutím pravým tlačítkem hru spustíte, skryjete nebo odinstalujete</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

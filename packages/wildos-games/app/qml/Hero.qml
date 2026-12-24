@@ -51,7 +51,8 @@ Column {
                         parts.push(Say.added(hero.game.added));
                     }
                 }
-                return parts.map(p => " · " + p).join("");
+                // The mark at the front keeps the dots between the parts when they are in Arabic.
+                return parts.length > 0 ? "\u200e" + parts.map(p => " · " + p + "\u200e").join("") : "";
             }
         }
     }

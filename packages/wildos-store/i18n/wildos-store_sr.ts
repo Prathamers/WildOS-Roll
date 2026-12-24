@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>Инсталира бесплатне ArtCraft апликације, као што су WordCraft, GridCraft, PhotoCraft и PdfCraft, и одржава их ажурним.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>Игре</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>Све ваше игре из свих покретача на једном месту.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Games у једној библиотеци окупља све што имате у програмима и продавницама Steam, Heroic, Lutris, Epic, GOG и itch.io, уз омоте, време играња и достигнућа. Покрећите игре тастатуром, мишем или контролером.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>Почетна се отвара на игри коју сте последњу играли</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>Све игре које имате, из свих покретача, у једној библиотеци</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>Време играња, достигнућа и снимци за сваку игру</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>Крећите се кроз ред и цео прозор се претвара у изабрану игру</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>Кликните десним тастером на игру да бисте је покренули, сакрили или деинсталирали</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

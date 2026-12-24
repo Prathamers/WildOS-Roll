@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>WordCraft, GridCraft, PhotoCraft, PdfCraft 등 ArtCraft의 무료 앱을 설치하고 최신 상태로 유지합니다.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>게임</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>모든 런처의 게임을 한곳에서.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Games는 Steam, Heroic, Lutris, Epic, GOG, itch.io의 게임을 하나의 라이브러리에 모아 아트워크, 플레이 시간, 도전 과제와 함께 보여 줍니다. 키보드, 마우스, 컨트롤러로 게임을 시작하세요.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>홈을 열면 마지막으로 플레이한 게임이 나타납니다</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>모든 런처의 보유 게임을 하나의 라이브러리에서</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>게임별 플레이 시간, 도전 과제, 캡처</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>목록에서 이동하면 창 전체가 선택한 게임으로 바뀝니다</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>게임을 마우스 오른쪽 단추로 클릭해 플레이하거나 숨기거나 제거할 수 있습니다</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

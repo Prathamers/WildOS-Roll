@@ -29,6 +29,7 @@ ControllerInput::ControllerInput(QObject* parent) : QObject(parent) {
   connect(this, &ControllerInput::favoriteRequested, this, [this] { setDriving(true); });
   connect(this, &ControllerInput::toolbarRequested, this, [this] { setDriving(true); });
   connect(this, &ControllerInput::startRequested, this, [this] { setDriving(true); });
+  connect(this, &ControllerInput::selectRequested, this, [this] { setDriving(true); });
   m_pollTimer.setInterval(8);
   connect(&m_pollTimer, &QTimer::timeout, this, &ControllerInput::pollEvents);
   m_repeatTimer.setTimerType(Qt::PreciseTimer);
@@ -106,6 +107,25 @@ QString ControllerInput::favoriteGlyph() const {
 
 QString ControllerInput::toolbarGlyph() const {
   return nintendoFaceButtons() ? QStringLiteral("Y") : buttonLabel(SDL_GAMEPAD_BUTTON_NORTH, QStringLiteral("Y"));
+}
+
+QString ControllerInput::startGlyph() const {
+  SDL_Gamepad* pad = m_controllers.isEmpty()
+                         ? nullptr
+                         : m_controllers.value(m_activeController, m_controllers.cbegin().value());
+  switch (pad == nullptr ? SDL_GAMEPAD_TYPE_UNKNOWN : SDL_GetGamepadType(pad)) {
+  case SDL_GAMEPAD_TYPE_PS4:
+  case SDL_GAMEPAD_TYPE_PS5:
+    return QStringLiteral("Options");
+  case SDL_GAMEPAD_TYPE_NINTENDO_SWITCH_PRO:
+  case SDL_GAMEPAD_TYPE_NINTENDO_SWITCH_JOYCON_RIGHT:
+  case SDL_GAMEPAD_TYPE_NINTENDO_SWITCH_JOYCON_PAIR:
+    return QStringLiteral("+");
+  case SDL_GAMEPAD_TYPE_XBOXONE:
+    return QStringLiteral("Menu");
+  default:
+    return QStringLiteral("Start");
+  }
 }
 
 bool ControllerInput::focusNavigation() const { return m_focusNavigation; }
@@ -289,6 +309,9 @@ void ControllerInput::handleButtonPressed(int button) {
     break;
   case SDL_GAMEPAD_BUTTON_START:
     emit startRequested();
+    break;
+  case SDL_GAMEPAD_BUTTON_BACK:
+    emit selectRequested();
     break;
   case SDL_GAMEPAD_BUTTON_DPAD_UP:
     setDpadPressed(Qt::Key_Up, true);

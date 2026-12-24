@@ -3558,11 +3558,11 @@
         </message>
         <message>
             <source>Games</source>
-            <translation type="unfinished" />
+            <translation>Gry</translation>
         </message>
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
-            <translation type="unfinished" />
+            <translation>Wszystkie Twoje gry z każdego launchera w jednym miejscu. Pobierz ze Store</translation>
         </message>
     </context>
     <context>

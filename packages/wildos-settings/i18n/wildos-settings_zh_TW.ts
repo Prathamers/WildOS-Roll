@@ -3552,11 +3552,11 @@
         </message>
         <message>
             <source>Games</source>
-            <translation type="unfinished" />
+            <translation>遊戲</translation>
         </message>
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
-            <translation type="unfinished" />
+            <translation>所有啟動器的遊戲，全在一處。從 Store 取得</translation>
         </message>
     </context>
     <context>

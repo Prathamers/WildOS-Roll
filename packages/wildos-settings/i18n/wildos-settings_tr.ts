@@ -3552,11 +3552,11 @@
         </message>
         <message>
             <source>Games</source>
-            <translation type="unfinished" />
+            <translation>Oyunlar</translation>
         </message>
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
-            <translation type="unfinished" />
+            <translation>Tüm başlatıcılardaki oyunlarınız tek bir yerde. Store'dan edinin</translation>
         </message>
     </context>
     <context>

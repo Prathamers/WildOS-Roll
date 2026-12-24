@@ -24,6 +24,8 @@ class ControllerInput final : public QObject {
   Q_PROPERTY(QString backGlyph READ backGlyph NOTIFY controllerChanged)
   Q_PROPERTY(QString favoriteGlyph READ favoriteGlyph NOTIFY controllerChanged)
   Q_PROPERTY(QString toolbarGlyph READ toolbarGlyph NOTIFY controllerChanged)
+  // The button the interface opens a game's menu with, by the name printed on it.
+  Q_PROPERTY(QString startGlyph READ startGlyph NOTIFY controllerChanged)
   Q_PROPERTY(bool focusNavigation READ focusNavigation WRITE setFocusNavigation NOTIFY
                  focusNavigationChanged)
   // True while the controller is the thing being used. The on screen keyboard follows this
@@ -47,6 +49,7 @@ public:
   [[nodiscard]] QString backGlyph() const;
   [[nodiscard]] QString favoriteGlyph() const;
   [[nodiscard]] QString toolbarGlyph() const;
+  [[nodiscard]] QString startGlyph() const;
   [[nodiscard]] bool focusNavigation() const;
   void setFocusNavigation(bool enabled);
   void setInputEnabled(bool enabled);
@@ -72,6 +75,7 @@ signals:
   void favoriteRequested();
   void toolbarRequested();
   void startRequested();
+  void selectRequested();
   void focusDirectionRequested(int key);
   void acceptRequested();
   void backRequested();

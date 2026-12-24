@@ -3552,11 +3552,11 @@
         </message>
         <message>
             <source>Games</source>
-            <translation type="unfinished" />
+            <translation>Játékok</translation>
         </message>
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
-            <translation type="unfinished" />
+            <translation>Az összes játék, minden indítóprogramból, egy helyen. Letölthető a Store-ból</translation>
         </message>
     </context>
     <context>

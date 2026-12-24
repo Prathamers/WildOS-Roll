@@ -3558,11 +3558,11 @@
         </message>
         <message>
             <source>Games</source>
-            <translation type="unfinished" />
+            <translation>Spēles</translation>
         </message>
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
-            <translation type="unfinished" />
+            <translation>Visas jūsu spēles no visiem palaidējiem vienuviet. Iegūstiet to no Store</translation>
         </message>
     </context>
     <context>

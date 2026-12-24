@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>WordCraft、GridCraft、PhotoCraft、PdfCraft など ArtCraft の無料アプリをインストールし、最新の状態に保ちます。</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>ゲーム</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>すべてのランチャーのゲームを 1 か所に。</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Games は、Steam、Heroic、Lutris、Epic、GOG、itch.io のゲームを 1 つのライブラリにまとめ、アートワーク、プレイ時間、実績も表示します。キーボード、マウス、コントローラーのどれでも起動できます。</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>ホームを開くと、最後にプレイしたゲームが表示されます</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>どのランチャーのゲームも、すべて 1 つのライブラリに</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>ゲームごとのプレイ時間、実績、キャプチャ</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>列を移動すると、ウィンドウ全体が選んだゲームの画面に変わります</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>ゲームを右クリックして、プレイ、非表示、アンインストール</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

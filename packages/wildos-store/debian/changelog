@@ -1,3 +1,9 @@
+wildos-store (0.1.57) trixie; urgency=medium
+
+  * What the Store says about Games is translated.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 16:45:00 +0000
+
 wildos-store (0.1.56) trixie; urgency=medium
 
   * An app of ours can show its pictures before it is installed. Games does.

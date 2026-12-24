@@ -3552,11 +3552,11 @@
         </message>
         <message>
             <source>Games</source>
-            <translation type="unfinished" />
+            <translation>Trò chơi</translation>
         </message>
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
-            <translation type="unfinished" />
+            <translation>Mọi trò chơi từ mọi trình khởi chạy, ở cùng một nơi. Tải từ Store</translation>
         </message>
     </context>
     <context>

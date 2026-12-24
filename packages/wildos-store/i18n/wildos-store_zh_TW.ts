@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>安裝 ArtCraft 的免費應用程式，例如 WordCraft、GridCraft、PhotoCraft 和 PdfCraft，並保持更新。</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>遊戲</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>所有啟動器的遊戲，全在一處。</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Games 將你在 Steam、Heroic、Lutris、Epic、GOG 和 itch.io 的遊戲放進同一個收藏庫，並顯示封面圖、遊戲時數和成就。用鍵盤、滑鼠或控制器都能啟動。</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>開啟首頁就能看到你上次玩的遊戲</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>所有啟動器中你擁有的每款遊戲，都在同一個收藏庫裡</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>每款遊戲的時數、成就、擷取畫面與錄影</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>在一列中移動時，整個視窗會隨之變成所選遊戲的畫面</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>以滑鼠右鍵按一下遊戲，即可開始、隱藏或解除安裝</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

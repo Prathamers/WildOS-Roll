@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>Installerer de gratis appene fra ArtCraft, som WordCraft, GridCraft, PhotoCraft og PdfCraft, og holder dem oppdatert.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>Spill</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>Alle spillene dine fra alle spillstartere på ett sted.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Games samler det du har i Steam, Heroic, Lutris, Epic, GOG og itch.io i ett bibliotek, med bilder, spilletid og prestasjoner. Start spillene med tastaturet, musen eller en kontroller.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>Startsiden åpnes med spillet du spilte sist</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>Alle spillene du eier, fra alle spillstartere, i ett bibliotek</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>Spilletid, prestasjoner og skjermbilder for hvert spill</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>Bla bortover en rad, så viser hele vinduet det valgte spillet</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>Høyreklikk på et spill for å spille, skjule eller avinstallere det</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

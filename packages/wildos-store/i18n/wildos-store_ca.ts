@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>Instal·la les aplicacions gratuïtes d'ArtCraft, com ara WordCraft, GridCraft, PhotoCraft i PdfCraft, i les manté actualitzades.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>Jocs</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>Tots els teus jocs, de tots els llançadors, en un sol lloc.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Games reuneix el que tens a Steam, Heroic, Lutris, Epic, GOG i itch.io en una sola biblioteca, amb il·lustracions, temps de joc i assoliments. Inicia els jocs amb el teclat, el ratolí o un comandament.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>Inici s'obre amb l'últim joc a què has jugat</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>Tots els jocs que tens, de tots els llançadors, en una sola biblioteca</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>Temps de joc, assoliments i captures de cada joc</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>Mou-te per una fila i tota la finestra es converteix en aquell joc</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>Fes clic amb el botó dret en un joc per jugar-hi, amagar-lo o desinstal·lar-lo</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

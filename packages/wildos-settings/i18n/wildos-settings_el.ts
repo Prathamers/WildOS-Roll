@@ -3555,11 +3555,11 @@
         </message>
         <message>
             <source>Games</source>
-            <translation type="unfinished" />
+            <translation>Παιχνίδια</translation>
         </message>
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
-            <translation type="unfinished" />
+            <translation>Όλα σας τα παιχνίδια, από κάθε εφαρμογή, σε ένα μέρος. Αποκτήστε το από το Store</translation>
         </message>
     </context>
     <context>

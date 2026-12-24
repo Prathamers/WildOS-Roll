@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>Cài đặt các ứng dụng miễn phí của ArtCraft như WordCraft, GridCraft, PhotoCraft và PdfCraft, đồng thời giữ chúng luôn mới.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>Trò chơi</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>Mọi trò chơi từ mọi trình khởi chạy, ở cùng một nơi.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Games gom trò chơi của bạn trên Steam, Heroic, Lutris, Epic, GOG và itch.io vào một thư viện, kèm hình ảnh, thời gian chơi và thành tựu. Khởi chạy bằng bàn phím, chuột hoặc tay cầm.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>Trang chủ mở ra với trò chơi bạn chơi gần nhất</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>Mọi trò chơi bạn sở hữu, từ mọi trình khởi chạy, trong một thư viện</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>Thời gian chơi, thành tựu, ảnh chụp và video của từng trò chơi</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>Di chuyển trên một hàng và cả cửa sổ sẽ đổi theo trò chơi đó</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>Bấm chuột phải vào trò chơi để chơi, ẩn hoặc gỡ cài đặt</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

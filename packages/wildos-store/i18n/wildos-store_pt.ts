@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>Instala as aplicações gratuitas da ArtCraft, como WordCraft, GridCraft, PhotoCraft e PdfCraft, e mantém-nas atualizadas.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>Jogos</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>Todos os seus jogos, de todos os iniciadores, num só lugar.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>O Games reúne o que tem no Steam, Heroic, Lutris, Epic, GOG e itch.io numa única biblioteca, com imagens, tempo de jogo e proezas. Inicie os jogos com o teclado, o rato ou um comando.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>O Início abre no último jogo que jogou</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>Todos os jogos que tem, de todos os iniciadores, numa única biblioteca</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>Tempo de jogo, proezas e capturas de cada jogo</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>Percorra uma fila e toda a janela se transforma nesse jogo</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>Clique com o botão direito num jogo para jogar, ocultar ou desinstalar</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

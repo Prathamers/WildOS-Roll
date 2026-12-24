@@ -3552,11 +3552,11 @@
         </message>
         <message>
             <source>Games</source>
-            <translation type="unfinished" />
+            <translation>ゲーム</translation>
         </message>
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
-            <translation type="unfinished" />
+            <translation>すべてのランチャーのゲームを 1 か所に。Store から入手できます</translation>
         </message>
     </context>
     <context>

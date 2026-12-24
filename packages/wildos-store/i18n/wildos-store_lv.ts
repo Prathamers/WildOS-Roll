@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>Instalē ArtCraft bezmaksas lietotnes, piemēram, WordCraft, GridCraft, PhotoCraft un PdfCraft, un uztur tās atjauninātas.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>Spēles</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>Visas jūsu spēles no visiem palaidējiem vienuviet.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Games apkopo jūsu Steam, Heroic, Lutris, Epic, GOG un itch.io spēles vienā bibliotēkā ar attēliem, spēlēšanas laiku un sasniegumiem. Palaidiet tās ar tastatūru, peli vai kontrolleri.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>Sākumā jūs sagaida pēdējā spēlētā spēle</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>Visas jums piederošās spēles no visiem palaidējiem vienā bibliotēkā</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>Spēlēšanas laiks, sasniegumi un tvērumi katrai spēlei</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>Pārvietojieties pa rindu, un viss logs pielāgojas izvēlētajai spēlei</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>Ar peles labo pogu noklikšķiniet uz spēles, lai to spēlētu, paslēptu vai atinstalētu</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

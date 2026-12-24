@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>Ini-install ang mga libreng app ng ArtCraft, gaya ng WordCraft, GridCraft, PhotoCraft at PdfCraft, at pinananatiling updated ang mga ito.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>Mga Laro</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>Lahat ng laro mo mula sa bawat launcher, nasa iisang lugar.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Pinagsasama ng Games sa iisang library ang mga laro mo sa Steam, Heroic, Lutris, Epic, GOG, at itch.io, kasama ang artwork, oras ng paglalaro, at mga achievement. Simulan ang mga ito gamit ang keyboard, mouse, o controller.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>Bumubukas ang Home sa huling larong nilaro mo</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>Lahat ng larong pag-aari mo, mula sa bawat launcher, sa iisang library</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>Oras ng paglalaro, mga achievement, at mga capture para sa bawat laro</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>Lumipat sa isang hilera at magiging larong iyon ang buong window</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>Mag-right-click sa isang laro para laruin, itago, o i-uninstall ito</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

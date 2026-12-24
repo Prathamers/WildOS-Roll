@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>Устанавливает бесплатные приложения ArtCraft, такие как WordCraft, GridCraft, PhotoCraft и PdfCraft, и обновляет их.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>Игры</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>Все ваши игры из всех лаунчеров в одном месте.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Games собирает в одной библиотеке всё, что у вас есть в Steam, Heroic, Lutris, Epic, GOG и itch.io, с обложками, временем в игре и достижениями. Запускайте игры с клавиатуры, мышью или контроллером.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>На главной вас встречает последняя игра, в которую вы играли</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>Все ваши игры из всех лаунчеров в одной библиотеке</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>Время в игре, достижения, снимки и записи для каждой игры</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>Листайте ряд, и всё окно меняется под выбранную игру</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>Щёлкните игру правой кнопкой мыши, чтобы запустить, скрыть или удалить её</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

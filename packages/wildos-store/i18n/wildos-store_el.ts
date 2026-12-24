@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>Εγκαθιστά τις δωρεάν εφαρμογές της ArtCraft, όπως WordCraft, GridCraft, PhotoCraft και PdfCraft, και τις διατηρεί ενημερωμένες.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>Παιχνίδια</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>Όλα σας τα παιχνίδια, από κάθε εφαρμογή, σε ένα μέρος.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Το Games συγκεντρώνει ό,τι έχετε σε Steam, Heroic, Lutris, Epic, GOG και itch.io σε μία βιβλιοθήκη, με εξώφυλλα, χρόνο παιχνιδιού και επιτεύγματα. Ξεκινήστε τα παιχνίδια με το πληκτρολόγιο, το ποντίκι ή ένα χειριστήριο.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>Η Αρχική ανοίγει στο παιχνίδι που παίξατε τελευταία</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>Όλα τα παιχνίδια που έχετε, από κάθε εφαρμογή, σε μία βιβλιοθήκη</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>Χρόνος παιχνιδιού, επιτεύγματα και στιγμιότυπα για κάθε παιχνίδι</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>Μετακινηθείτε σε μια σειρά και όλο το παράθυρο παίρνει την όψη του παιχνιδιού</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>Κάντε δεξί κλικ σε ένα παιχνίδι για να το παίξετε, να το αποκρύψετε ή να καταργήσετε την εγκατάστασή του</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

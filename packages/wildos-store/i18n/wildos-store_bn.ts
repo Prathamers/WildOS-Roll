@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>WordCraft, GridCraft, PhotoCraft ও PdfCraft-এর মতো ArtCraft-এর বিনামূল্যের অ্যাপ ইনস্টল করে এবং হালনাগাদ রাখে।</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>গেম</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>সব লঞ্চারের সব গেম এক জায়গায়।</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Steam, Heroic, Lutris, Epic, GOG ও itch.io-তে আপনার যত গেম আছে, Games সেগুলো আর্টওয়ার্ক, খেলার সময় ও অর্জনসহ এক লাইব্রেরিতে নিয়ে আসে। কীবোর্ড, মাউস বা কন্ট্রোলার দিয়ে গেম চালু করুন।</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>হোম খুললেই সবশেষে খেলা গেমটি দেখা যায়</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>সব লঞ্চারের প্রতিটি গেম, এক লাইব্রেরিতে</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>প্রতিটি গেমের খেলার সময়, অর্জন ও ক্যাপচার</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>সারি ধরে এগোলেই পুরো উইন্ডো সেই গেমের রূপ নেয়</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>খেলতে, লুকাতে বা আনইনস্টল করতে গেমে রাইট-ক্লিক করুন</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

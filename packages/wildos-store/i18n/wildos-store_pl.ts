@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>Instaluje bezpłatne aplikacje ArtCraft, takie jak WordCraft, GridCraft, PhotoCraft i PdfCraft, i dba o ich aktualizacje.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>Gry</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>Wszystkie Twoje gry z każdego launchera w jednym miejscu.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Games zbiera gry ze Steam, Heroic, Lutris, Epic, GOG i itch.io w jednej bibliotece, z grafikami, czasem gry i osiągnięciami. Uruchamiaj je klawiaturą, myszą lub kontrolerem.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>Strona główna otwiera się na ostatnio uruchamianej grze</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>Wszystkie Twoje gry z każdego launchera w jednej bibliotece</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>Czas gry, osiągnięcia oraz zrzuty i nagrania dla każdej gry</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>Przechodź między grami w rzędzie, a całe okno zmieni się razem z nimi</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>Kliknij grę prawym przyciskiem myszy, aby zagrać, ukryć ją lub odinstalować</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

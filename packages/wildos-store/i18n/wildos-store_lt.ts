@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>Įdiegia nemokamas „ArtCraft“ programas, tokias kaip WordCraft, GridCraft, PhotoCraft ir PdfCraft, ir jas atnaujina.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>Žaidimai</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>Visi jūsų žaidimai iš visų paleidyklių vienoje vietoje.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>„Games“ sudeda jūsų „Steam“, „Heroic“, „Lutris“, „Epic“, „GOG“ ir „itch.io“ žaidimus į vieną biblioteką su iliustracijomis, žaidimo laiku ir pasiekimais. Paleiskite juos klaviatūra, pele arba valdikliu.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>Pagrindiniame puslapyje pasitinka paskutinis žaistas žaidimas</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>Visi jūsų turimi žaidimai iš visų paleidyklių vienoje bibliotekoje</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>Kiekvieno žaidimo laikas, pasiekimai ir užfiksuoti vaizdai</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>Judėkite eilute ir visas langas prisitaikys prie pasirinkto žaidimo</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>Spustelėkite žaidimą dešiniuoju pelės mygtuku, kad jį žaistumėte, paslėptumėte ar pašalintumėte</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

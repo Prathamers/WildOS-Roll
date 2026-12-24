@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>Paigaldab ArtCrafti tasuta rakendusi, nagu WordCraft, GridCraft, PhotoCraft ja PdfCraft, ning hoiab need ajakohased.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>Mängud</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>Kõigi käivitite mängud ühes kohas.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Games koondab sinu Steami, Heroicu, Lutrise, Epicu, GOG-i ja itch.io mängud ühte kogusse koos piltide, mänguaja ja saavutustega. Käivita neid klaviatuuri, hiire või puldiga.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>Avalehel ootab mäng, mida viimati mängisid</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>Kõik sinu mängud kõigist käivititest ühes kogus</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>Iga mängu mänguaeg, saavutused ja jäädvustused</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>Liigu mööda rida ja kogu aken võtab valitud mängu ilme</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>Paremklõpsa mängul, et seda mängida, peita või desinstallida</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

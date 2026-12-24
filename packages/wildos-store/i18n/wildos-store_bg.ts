@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>Инсталира безплатните приложения на ArtCraft, като WordCraft, GridCraft, PhotoCraft и PdfCraft, и ги поддържа актуални.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>Игри</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>Всичките ви игри от всички стартери на едно място.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Games събира в една библиотека всичко, което имате в Steam, Heroic, Lutris, Epic, GOG и itch.io, с обложки, време за игра и постижения. Стартирайте игрите с клавиатурата, мишката или контролер.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>Началната страница се отваря с последната игра, която сте играли</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>Всички игри, които притежавате, от всички стартери, в една библиотека</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>Време за игра, постижения, снимки и клипове за всяка игра</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>Придвижете се по реда и целият прозорец се преобразява според играта</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>Щракнете с десния бутон върху игра, за да я пуснете, скриете или деинсталирате</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

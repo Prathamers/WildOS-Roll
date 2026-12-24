@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>Instalează aplicațiile gratuite ArtCraft, precum WordCraft, GridCraft, PhotoCraft și PdfCraft, și le ține la zi.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>Jocuri</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>Toate jocurile, din orice lansator, într-un singur loc.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Games adună ce aveți în Steam, Heroic, Lutris, Epic, GOG și itch.io într-o singură bibliotecă, cu imagini, timp de joc și realizări. Porniți jocurile de la tastatură, cu mouse-ul sau cu un controller.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>Pagina de pornire se deschide la ultimul joc jucat</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>Toate jocurile, din orice lansator, într-o singură bibliotecă</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>Timp de joc, realizări și capturi pentru fiecare joc</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>Treceți de la un joc la altul și toată fereastra se schimbă odată cu el</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>Faceți clic dreapta pe un joc pentru a-l porni, ascunde sau dezinstala</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

@@ -204,7 +204,7 @@ UI.Dialog {
             Field {
                 visible: SteamAccount !== null
                 label: qsTr("Steam Web API key")
-                note: (SteamAccount?.statusText ?? "") + "\n" + qsTr("Brings in your achievements and the games you own but have not installed. Get a key at steamcommunity.com/dev/apikey.")
+                note: Say.engine(SteamAccount?.statusText) + "\n" + qsTr("Brings in your achievements and the games you own but have not installed. Get a key at steamcommunity.com/dev/apikey.")
                 secret: true
                 saved: SteamAccount?.hasApiKey ?? false
                 onSave: text => SteamAccount.storeApiKey(text)
@@ -222,7 +222,7 @@ UI.Dialog {
                 wrapMode: Text.Wrap
                 bottomPadding: 8
                 color: UI.Style.inkMuted
-                text: (EpicAchievements?.statusText ?? "") + "\n" + qsTr("Sign in on Epic's page, select all the text it then shows, copy it, and choose Use the copied page.")
+                text: Say.engine(EpicAchievements?.statusText) + "\n" + qsTr("Sign in on Epic's page, select all the text it then shows, copy it, and choose Use the copied page.")
             }
 
             Row {
@@ -261,7 +261,7 @@ UI.Dialog {
             Field {
                 visible: RetroAchievements !== null
                 label: qsTr("Web API key")
-                note: RetroAchievements?.statusText ?? ""
+                note: Say.engine(RetroAchievements?.statusText)
                 secret: true
                 saved: RetroAchievements?.hasApiKey ?? false
                 onSave: text => RetroAchievements.storeApiKey(text)
@@ -328,7 +328,7 @@ UI.Dialog {
                     width: parent.width
                     wrapMode: Text.Wrap
                     color: UI.Style.inkMuted
-                    text: Insights?.statusText ?? ""
+                    text: Say.engine(Insights?.statusText)
                 }
             }
         }

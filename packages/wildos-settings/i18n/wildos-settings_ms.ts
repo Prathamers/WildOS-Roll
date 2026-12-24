@@ -3552,11 +3552,11 @@
         </message>
         <message>
             <source>Games</source>
-            <translation type="unfinished" />
+            <translation>Permainan</translation>
         </message>
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
-            <translation type="unfinished" />
+            <translation>Semua permainan anda daripada setiap pelancar di satu tempat. Dapatkannya daripada Store</translation>
         </message>
     </context>
     <context>

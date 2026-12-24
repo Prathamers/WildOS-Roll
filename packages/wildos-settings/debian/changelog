@@ -1,3 +1,9 @@
+wildos-settings (0.1.325) trixie; urgency=medium
+
+  * What Gaming says about Games is translated.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 16:45:00 +0000
+
 wildos-settings (0.1.324) trixie; urgency=medium
 
   * Turning Bluetooth off lets it power down before the radio is blocked, so

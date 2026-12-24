@@ -3567,11 +3567,11 @@
         </message>
         <message>
             <source>Games</source>
-            <translation type="unfinished" />
+            <translation>الألعاب</translation>
         </message>
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
-            <translation type="unfinished" />
+            <translation>كل ألعابك من جميع المشغّلات في مكان واحد. احصل عليه من Store</translation>
         </message>
     </context>
     <context>

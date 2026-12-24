@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>Memasang aplikasi percuma ArtCraft, seperti WordCraft, GridCraft, PhotoCraft dan PdfCraft, serta memastikannya sentiasa terkini.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>Permainan</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>Semua permainan anda daripada setiap pelancar di satu tempat.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Games mengumpulkan permainan anda daripada Steam, Heroic, Lutris, Epic, GOG dan itch.io dalam satu pustaka, lengkap dengan gambar, masa bermain dan pencapaian. Mulakannya dengan papan kekunci, tetikus atau pengawal.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>Halaman utama dibuka pada permainan yang terakhir anda mainkan</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>Setiap permainan yang anda miliki, daripada setiap pelancar, dalam satu pustaka</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>Masa bermain, pencapaian dan tangkapan bagi setiap permainan</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>Bergerak di sepanjang baris dan seluruh tetingkap bertukar mengikut permainan itu</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>Klik kanan permainan untuk memainkan, menyembunyikan atau menyahpasangnya</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

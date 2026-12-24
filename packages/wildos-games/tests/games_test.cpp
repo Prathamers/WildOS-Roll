@@ -1,4 +1,6 @@
 #include "artcolour.h"
+#include "enginewords.h"
+#include "input/ControllerInput.h"
 #include "gameshelves.h"
 #include "library/GameRoles.h"
 #include "library/SteamArtwork.h"
@@ -16,6 +18,8 @@
 #include <QTemporaryDir>
 #include <QTest>
 #include <QtEndian>
+
+#include <SDL3/SDL.h>
 
 class GamesTests final : public QObject {
     Q_OBJECT
@@ -314,6 +318,58 @@ private Q_SLOTS:
         steam.item(1)->setData(false, GameRoles::Hidden);
         QTRY_COMPARE(shelves.hiddenCount(), 0);
         QCOMPARE(shelves.gameCount(), 2);
+    }
+
+    // Through SDL itself, with a controller that exists only in this process.
+    void everyControllerButtonAsksForSomething()
+    {
+        ControllerInput input;
+        QSignalSpy connected(&input, &ControllerInput::controllerChanged);
+        QSignalSpy menu(&input, &ControllerInput::startRequested);
+        QSignalSpy fullScreen(&input, &ControllerInput::selectRequested);
+        QSignalSpy play(&input, &ControllerInput::acceptRequested);
+        input.start();
+        SDL_VirtualJoystickDesc pad;
+        SDL_INIT_INTERFACE(&pad);
+        pad.type = SDL_JOYSTICK_TYPE_GAMEPAD;
+        pad.naxes = SDL_GAMEPAD_AXIS_COUNT;
+        pad.nbuttons = SDL_GAMEPAD_BUTTON_COUNT;
+        QTRY_VERIFY(SDL_WasInit(SDL_INIT_GAMEPAD));
+        const SDL_JoystickID id = SDL_AttachVirtualJoystick(&pad);
+        QVERIFY2(id != 0, SDL_GetError());
+        QTRY_VERIFY(input.connected());
+        QCOMPARE(input.startGlyph(), QStringLiteral("Start"));
+        SDL_Joystick *stick = SDL_OpenJoystick(id);
+        QVERIFY(stick);
+        for (const int button : {SDL_GAMEPAD_BUTTON_START, SDL_GAMEPAD_BUTTON_BACK, SDL_GAMEPAD_BUTTON_SOUTH}) {
+            QVERIFY(SDL_SetJoystickVirtualButton(stick, button, true));
+            QTest::qWait(60);
+            QVERIFY(SDL_SetJoystickVirtualButton(stick, button, false));
+            QTest::qWait(60);
+        }
+        QCOMPARE(menu.count(), 1);
+        QCOMPARE(fullScreen.count(), 1);
+        QCOMPARE(play.count(), 1);
+        SDL_CloseJoystick(stick);
+        SDL_DetachVirtualJoystick(id);
+        QTRY_VERIFY(!input.connected());
+    }
+
+    void theEngineStillSaysWhatIsTranslated()
+    {
+        QByteArray source;
+        QDirIterator files(QStringLiteral(GAMES_SOURCE_DIR "/engine/src"), {QStringLiteral("*.cpp")}, QDir::Files,
+                           QDirIterator::Subdirectories);
+        while (files.hasNext()) {
+            QFile file(files.next());
+            QVERIFY(file.open(QIODevice::ReadOnly));
+            source += file.readAll();
+        }
+        source.replace(QByteArray("\r"), QByteArray());
+        const QString joined = QString::fromUtf8(source).replace(QRegularExpression(QStringLiteral("\"\\s*\"")), QString());
+        for (const char *words : engineWords) {
+            QVERIFY2(joined.contains(QLatin1Char('"') + QString::fromUtf8(words) + QLatin1Char('"')), words);
+        }
     }
 
     // Titles and descriptions come from shops and files, so none may be read as markup.

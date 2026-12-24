@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>WordCraft, GridCraft, PhotoCraft आणि PdfCraft यांसारखी ArtCraft ची मोफत अ‍ॅप्स इंस्टॉल करते आणि अद्ययावत ठेवते.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>गेम</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>प्रत्येक लाँचरमधील तुमचे सर्व गेम एकाच ठिकाणी.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Steam, Heroic, Lutris, Epic, GOG आणि itch.io मधील तुमचे गेम Games एकाच लायब्ररीत आणते, आर्टवर्क, खेळण्याचा वेळ आणि उपलब्धींसह. ते कीबोर्ड, माउस किंवा कंट्रोलरने सुरू करा.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>होमवर तुम्ही शेवटचा खेळलेला गेम सर्वात आधी दिसतो</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>प्रत्येक लाँचरमधील तुमचा प्रत्येक गेम, एकाच लायब्ररीत</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>प्रत्येक गेमचा खेळण्याचा वेळ, उपलब्धी आणि कॅप्चर</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>ओळीत पुढे जा आणि संपूर्ण विंडो त्या गेमचे रूप घेते</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>गेम खेळण्यासाठी, लपवण्यासाठी किंवा अनइंस्टॉल करण्यासाठी त्यावर राइट-क्लिक करा</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

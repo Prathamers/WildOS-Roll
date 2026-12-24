@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>Asentaa ArtCraftin ilmaisia sovelluksia, kuten WordCraft, GridCraft, PhotoCraft ja PdfCraft, ja pitää ne ajan tasalla.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>Pelit</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>Kaikkien käynnistimien pelit yhdessä paikassa.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Games kokoaa Steamin, Heroicin, Lutrisin, Epicin, GOGin ja itch.io:n pelisi yhteen kirjastoon kuvituksineen, peliaikoineen ja saavutuksineen. Käynnistä pelit näppäimistöllä, hiirellä tai ohjaimella.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>Aloitussivulla on ensimmäisenä viimeksi pelaamasi peli</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>Kaikki omistamasi pelit kaikista käynnistimistä yhdessä kirjastossa</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>Jokaisen pelin peliaika, saavutukset ja kaappaukset</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>Kun selaat riviä, koko ikkuna muuttuu valitun pelin näköiseksi</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>Napsauta peliä hiiren kakkospainikkeella, niin voit pelata sitä, piilottaa sen tai poistaa sen asennuksen</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

@@ -32,6 +32,11 @@ FocusScope {
             id: name
             em: view.em
             size: 1.35
+            width: parent.width
+            // Some languages need more room than the column has.
+            fontSizeMode: Text.HorizontalFit
+            minimumPixelSize: Math.max(1, 1 * view.em)
+            elide: Text.ElideRight
             opacity: 0.65
         }
 

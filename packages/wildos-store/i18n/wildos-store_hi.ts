@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>ArtCraft के मुफ़्त ऐप, जैसे WordCraft, GridCraft, PhotoCraft और PdfCraft, इंस्टॉल करता है और उन्हें अपडेट रखता है।</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>गेम</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>हर लॉन्चर के आपके सभी गेम एक ही जगह।</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Steam, Heroic, Lutris, Epic, GOG और itch.io में आपके जो भी गेम हैं, Games उन्हें आर्टवर्क, खेलने के समय और उपलब्धियों के साथ एक ही लाइब्रेरी में ले आता है। उन्हें कीबोर्ड, माउस या कंट्रोलर से शुरू करें।</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>होम पर सबसे पहले वही गेम दिखता है जो आपने पिछली बार खेला था</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>हर लॉन्चर का आपका हर गेम, एक ही लाइब्रेरी में</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>हर गेम का खेलने का समय, उपलब्धियाँ और कैप्चर</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>किसी पंक्ति में आगे बढ़ें और पूरी विंडो उसी गेम के रंग में ढल जाती है</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>गेम को खेलने, छिपाने या अनइंस्टॉल करने के लिए उस पर राइट-क्लिक करें</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

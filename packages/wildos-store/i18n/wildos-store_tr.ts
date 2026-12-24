@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>WordCraft, GridCraft, PhotoCraft ve PdfCraft gibi ücretsiz ArtCraft uygulamalarını yükler ve güncel tutar.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>Oyunlar</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>Tüm başlatıcılardaki oyunlarınız tek bir yerde.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>Games; Steam, Heroic, Lutris, Epic, GOG ve itch.io'daki oyunlarınızı görselleri, oynama süreleri ve başarımlarıyla tek bir kütüphanede toplar. Oyunları klavyeyle, fareyle veya oyun koluyla başlatın.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>Ana sayfa, son oynadığınız oyunla açılır</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>Tüm başlatıcılardan sahip olduğunuz her oyun tek bir kütüphanede</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>Her oyun için oynama süresi, başarımlar ve yakalamalar</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>Bir satırda ilerleyin, tüm pencere o oyunun görünümünü alsın</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>Oynamak, gizlemek veya kaldırmak için oyuna sağ tıklayın</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

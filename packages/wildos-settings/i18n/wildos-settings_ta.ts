@@ -3555,11 +3555,11 @@
         </message>
         <message>
             <source>Games</source>
-            <translation type="unfinished" />
+            <translation>விளையாட்டுகள்</translation>
         </message>
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
-            <translation type="unfinished" />
+            <translation>எல்லாத் துவக்கிகளிலும் உள்ள உங்கள் விளையாட்டுகள் அனைத்தும் ஒரே இடத்தில். Store இலிருந்து பெறவும்</translation>
         </message>
     </context>
     <context>

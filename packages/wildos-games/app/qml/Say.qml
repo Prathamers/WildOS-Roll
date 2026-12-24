@@ -3,6 +3,12 @@ import QtQuick
 
 // The words for times and amounts, each a whole phrase so that it can be translated.
 QtObject {
+    // What the engine says comes in English. The sentences people meet are listed in
+    // enginewords.h for translation, and any other is shown as it is.
+    function engine(text: string): string {
+        return text ? qsTranslate("Engine", text) : "";
+    }
+
     function daysAgo(seconds: real): int {
         const then = new Date(seconds * 1000);
         const now = new Date();

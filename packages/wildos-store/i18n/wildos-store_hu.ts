@@ -1267,6 +1267,38 @@
             <source>Installs ArtCraft's free apps, such as WordCraft, GridCraft, PhotoCraft and PdfCraft, and keeps them up to date.</source>
             <translation>Telepíti az ArtCraft ingyenes alkalmazásait, például a WordCraft, GridCraft, PhotoCraft és PdfCraft alkalmazást, és naprakészen tartja őket.</translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation>Játékok</translation>
+        </message>
+        <message>
+            <source>All your games from every launcher in one place.</source>
+            <translation>Az összes játék, minden indítóprogramból, egy helyen.</translation>
+        </message>
+        <message>
+            <source>Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.</source>
+            <translation>A Games egyetlen könyvtárba gyűjti a Steam, a Heroic, a Lutris, az Epic, a GOG és az itch.io játékait, borítóképekkel, játékidővel és teljesítményekkel. Indításuk billentyűzettel, egérrel vagy kontrollerrel is megy.</translation>
+        </message>
+        <message>
+            <source>Home opens on the game you played last</source>
+            <translation>A kezdőlap a legutóbb játszott játékkal nyílik meg</translation>
+        </message>
+        <message>
+            <source>Every game you own, from every launcher, in one library</source>
+            <translation>Az összes játék, minden indítóprogramból, egy könyvtárban</translation>
+        </message>
+        <message>
+            <source>Play time, achievements and captures for each game</source>
+            <translation>Játékidő, teljesítmények és felvételek minden játékhoz</translation>
+        </message>
+        <message>
+            <source>Move along a row and the whole window becomes that game</source>
+            <translation>A sorban lépkedve az egész ablak az éppen kijelölt játékhoz igazodik</translation>
+        </message>
+        <message>
+            <source>Right-click a game to play, hide or uninstall it</source>
+            <translation>Jobb gombbal a játékra kattintva elindítható, elrejthető vagy eltávolítható</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>
