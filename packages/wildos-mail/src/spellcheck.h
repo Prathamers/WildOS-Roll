@@ -12,6 +12,8 @@
 
 #include <Sonnet/Speller>
 
+#include <memory>
+
 // Spell checking for the message being written. Misspelt words are marked
 // over the text and never in it, so nothing of it is sent. What to check comes from Settings > Typing,
 // which keeps it where KDE's Sonnet does (~/.config/KDE/Sonnet.conf):
@@ -61,11 +63,11 @@ public:
     // own words say of a word.
     QString language() const
     {
-        return m_speller.language();
+        return speller().language();
     }
     bool hasDictionary() const
     {
-        return m_speller.isValid();
+        return speller().isValid();
     }
     bool misspelt(const QString &word) const;
     bool knows(const QString &word) const;
@@ -95,7 +97,10 @@ private:
     void queueMarks();
 
     QPointer<QQuickTextDocument> m_quick;
-    Sonnet::Speller m_speller;
+    // Made on first use: it reads a whole dictionary, and the box for a new
+    // message is there from the moment Mail opens.
+    Sonnet::Speller &speller() const;
+    mutable std::unique_ptr<Sonnet::Speller> m_speller;
     QColor m_ink;
     QColor m_surface;
     QTextCursor m_original;

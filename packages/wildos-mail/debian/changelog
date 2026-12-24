@@ -1,3 +1,10 @@
+wildos-mail (0.2.64) trixie; urgency=medium
+
+  * Opens sooner: the spelling dictionary is read when a message is
+    started, and the window loads while the background copy closes.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 18:52:36 +0000
+
 wildos-mail (0.2.63) trixie; urgency=medium
 
   * No longer wakes the processor 60 times a second while it is open and

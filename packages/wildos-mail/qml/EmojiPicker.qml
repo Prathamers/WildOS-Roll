@@ -19,7 +19,11 @@ ComposePopup {
         "✅", "❌", "⚠️", "📌", "📎", "📅", "☕", "🍀"
     ]
 
+    // The pictures are drawn from the first time it opens, not as Mail does.
+    property bool used: false
+
     focus: true
+    onAboutToShow: used = true
     onOpened: grid.forceActiveFocus()
 
     contentItem: GridView {
@@ -30,7 +34,7 @@ ComposePopup {
         cellHeight: 36
         interactive: false
         keyNavigationEnabled: true
-        model: picker.emoji
+        model: picker.used ? picker.emoji : []
         Accessible.role: Accessible.List
         Accessible.name: qsTr("Emoji")
 

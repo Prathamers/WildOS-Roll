@@ -258,31 +258,39 @@ void quitOnSignals(QCoreApplication *app)
 
 // Only one copy of Mail may have the accounts open at a time: both would
 // write the same mail cache. Mail's window asks the background copy to quit
-// and waits for it to be gone before starting its own.
-void stopBackground()
+// and waits for it to be gone before starting its own. Returns the copy to
+// wait for, or 0 when none is running.
+uint askBackgroundToQuit()
 {
     if (!registered(backgroundService)) {
-        return;
+        return 0;
     }
     QDBusConnection bus = QDBusConnection::sessionBus();
     const QDBusReply<uint> pid = bus.interface()->servicePid(backgroundService);
-    bus.call(QDBusMessage::createMethodCall(backgroundService, backgroundPath, backgroundService, QStringLiteral("quit")));
+    const QDBusMessage quit = QDBusMessage::createMethodCall(backgroundService, backgroundPath, backgroundService, QStringLiteral("quit"));
+    if (!pid.isValid() || pid.value() == 0) {
+        bus.call(quit);
+        return 0;
+    }
+    bus.asyncCall(quit);
+    return pid.value();
+}
+
+void waitForBackground(uint pid)
+{
     // Gone means the process has ended, not only that it gave up its name:
     // two copies must never have the mail cache open at once.
-    if (!pid.isValid() || pid.value() == 0) {
-        return;
-    }
-    const QString proc = QStringLiteral("/proc/%1").arg(pid.value());
+    const QString proc = QStringLiteral("/proc/%1").arg(pid);
     QElapsedTimer waited;
     waited.start();
     // Events keep flowing while it goes, so the splash appears if this is
     // slow.
     while (QFileInfo::exists(proc) && waited.elapsed() < 3000) {
-        QCoreApplication::processEvents(QEventLoop::AllEvents, 20);
-        QThread::msleep(10);
+        QCoreApplication::processEvents(QEventLoop::AllEvents, 5);
+        QThread::msleep(3);
     }
     if (QFileInfo::exists(proc)) {
-        ::kill(pid_t(pid.value()), SIGKILL);
+        ::kill(pid_t(pid), SIGKILL);
         while (QFileInfo::exists(proc) && waited.elapsed() < 5000) {
             QCoreApplication::processEvents(QEventLoop::AllEvents, 20);
             QThread::msleep(10);
@@ -479,8 +487,9 @@ int runCalendar(int argc, char *argv[])
 }
 }
 
-// The launch splash, drawn before the window is built so it is on screen
-// while Mail starts. Returns null if it could not be made.
+// The launch splash, for a background copy that is slow to go. Nothing can
+// be drawn while the window itself is built, so a start with nothing to
+// wait for goes without one. Returns null if it could not be made.
 QObject *showSplash(QQmlApplicationEngine *engine, bool calendar)
 {
     QQmlComponent component(engine, QStringLiteral("WildOS.UI"), QStringLiteral("LoadingSplash"));
@@ -570,9 +579,14 @@ public:
         QObject::connect(m_engine.get(), &QQmlApplicationEngine::objectCreationFailed, this, []() {
             QCoreApplication::exit(1);
         }, Qt::QueuedConnection);
-        QObject *splash = showSplash(m_engine.get(), calendarSplash);
-        if (first) {
-            stopBackground();
+        const uint background = first ? askBackgroundToQuit() : 0;
+        QObject *splash = nullptr;
+        if (background != 0) {
+            splash = showSplash(m_engine.get(), calendarSplash);
+            // Reads and compiles the window while the copy goes. Nothing in
+            // it is made yet, so no account is opened early.
+            const QQmlComponent window(m_engine.get(), QStringLiteral("WildOS.Mail"), QStringLiteral("Main"));
+            waitForBackground(background);
         }
         if (splash) {
             m_engine->setInitialProperties({{QStringLiteral("visible"), false}});

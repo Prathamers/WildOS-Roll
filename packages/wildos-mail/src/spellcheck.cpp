@@ -98,8 +98,16 @@ QString wordFrom(const QString &text, const Word &word)
 SpellCheck::SpellCheck(QObject *parent)
     : QSyntaxHighlighter(parent)
 {
+    // The settings are read by reload() as each message is started.
     connect(this, &SpellCheck::paperChanged, this, &SpellCheck::recheckAll);
-    reload();
+}
+
+Sonnet::Speller &SpellCheck::speller() const
+{
+    if (!m_speller) {
+        m_speller = std::make_unique<Sonnet::Speller>();
+    }
+    return *m_speller;
 }
 
 // Letting go of the text changes it, which would call back into this once
@@ -177,8 +185,8 @@ void SpellCheck::reload()
     m_skipUppercase = !stored.value(QStringLiteral("checkUppercase"), true).toBool();
     const QStringList own = stored.value(QStringLiteral("ignore_%1").arg(language), Sonnet::Settings::defaultIgnoreList()).toStringList();
     m_own = QSet<QString>(own.cbegin(), own.cend());
-    if (m_speller.language() != language) {
-        m_speller.setLanguage(language);
+    if (speller().language() != language) {
+        speller().setLanguage(language);
     }
     // "Check spelling" and "Check as I type" in Settings > Typing, and a
     // dictionary for the language.
@@ -187,7 +195,7 @@ void SpellCheck::reload()
     const QVariant mine = QSettings().value(QStringLiteral("writing/spelling"));
     const bool on = mine.isValid() ? mine.toBool()
                                   : stored.value(QStringLiteral("checkerEnabledByDefault"), false).toBool() && stored.value(QStringLiteral("backgroundCheckerEnabled"), true).toBool();
-    m_active = on && m_speller.isValid();
+    m_active = on && speller().isValid();
     recheckAll();
 }
 
@@ -199,14 +207,14 @@ bool SpellCheck::wrong(const QString &word) const
     if (m_skipUppercase && word.isUpper()) {
         return false;
     }
-    return m_speller.isMisspelled(word);
+    return speller().isMisspelled(word);
 }
 
 bool SpellCheck::misspelt(const QString &word) const
 {
     QString w = word;
     w.replace(QChar(0x2019), QLatin1Char('\''));
-    return !m_own.contains(w) && !m_session.contains(w) && m_speller.isMisspelled(w);
+    return !m_own.contains(w) && !m_session.contains(w) && speller().isMisspelled(w);
 }
 
 bool SpellCheck::knows(const QString &word) const
@@ -352,7 +360,7 @@ QVariantMap SpellCheck::wordAt(int position) const
             return {};
         }
         QVariantList suggestions;
-        const QStringList all = m_speller.suggest(w);
+        const QStringList all = speller().suggest(w);
         for (const QString &s : all.mid(0, 5)) {
             suggestions << s;
         }
@@ -381,7 +389,7 @@ void SpellCheck::replace(int start, int end, const QString &with)
 
 void SpellCheck::learn(const QString &word)
 {
-    m_speller.addToPersonal(word);
+    speller().addToPersonal(word);
     m_session.insert(word);
     recheckAll();
 }
