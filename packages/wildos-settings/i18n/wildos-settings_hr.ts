@@ -24726,6 +24726,14 @@
     <context>
         <name>WindowsGamesSection</name>
         <message>
+            <source>Why Wild OS has its own Proton</source>
+            <translation>Zašto Wild OS ima vlastiti Proton</translation>
+        </message>
+        <message>
+            <source>Proton is what lets Steam run Windows games. Wild OS Proton is GE-Proton, a community version with extra game fixes, set up by us so mods and HDR just work. You can still choose Valve's Proton for any game.</source>
+            <translation>Proton omogućuje Steamu pokretanje Windows igara. Wild OS Proton je GE-Proton, verzija zajednice s dodatnim popravcima za igre, koju smo postavili tako da modovi i HDR jednostavno rade. I dalje možete odabrati Valveov Proton za bilo koju igru.</translation>
+        </message>
+        <message>
             <source>Windows games</source>
             <translation>Windows igre</translation>
         </message>

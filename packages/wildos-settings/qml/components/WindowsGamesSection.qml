@@ -41,6 +41,30 @@ ColumnLayout {
                     : qsTr("Runs Windows games the way they run on Windows: mods load, HDR works on an HDR screen, and known problems are fixed for you. A %1 MB download.").arg(WindowsGames.sizeMB)
                 status: section.ready ? qsTr("Installed") : ""
 
+                // Not the button's own tip, which goes once clicked and after
+                // six seconds: this one is read, and a click keeps it up.
+                UI.IconButton {
+                    id: why
+
+                    property bool held: false
+
+                    anchors.verticalCenter: parent.verticalCenter
+                    compact: true
+                    iconName: "info"
+                    Accessible.name: qsTr("Why Wild OS has its own Proton")
+                    Accessible.description: whyTip.text
+                    onClicked: held = !held
+                    onHoveredChanged: if (!hovered) held = false
+                    onActiveFocusChanged: if (!activeFocus) held = false
+
+                    UI.Tooltip {
+                        id: whyTip
+                        timeout: -1
+                        text: qsTr("Proton is what lets Steam run Windows games. Wild OS Proton is GE-Proton, a community version with extra game fixes, set up by us so mods and HDR just work. You can still choose Valve's Proton for any game.")
+                        visible: why.hovered || why.held || why.visualFocus
+                    }
+                }
+
                 UI.Button {
                     visible: !section.ready && !section.downloading
                     anchors.verticalCenter: parent.verticalCenter

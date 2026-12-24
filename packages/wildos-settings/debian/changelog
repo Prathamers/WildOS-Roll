@@ -1,3 +1,10 @@
+wildos-settings (0.1.320) trixie; urgency=medium
+
+  * Gaming: an information button beside Wild OS Proton says what it is and
+    why Wild OS has its own.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 11:35:00 +0000
+
 wildos-settings (0.1.319) trixie; urgency=medium
 
   * A camera or other USB device given to Windows mode shows as in use by
