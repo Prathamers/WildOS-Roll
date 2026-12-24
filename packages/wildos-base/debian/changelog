@@ -1,3 +1,11 @@
+wildos-base (0.1.49) trixie; urgency=medium
+
+  * Wi-Fi networks saved as WPA3 only that never connected are changed to
+    take WPA2 as well, so older laptops join them without forgetting the
+    network first (#506).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 13:10:00 +0000
+
 wildos-base (0.1.48) trixie; urgency=medium
 
   * Wi-Fi uses the channels and power allowed in the PC's country, worked out

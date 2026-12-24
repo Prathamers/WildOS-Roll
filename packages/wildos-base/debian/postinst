@@ -88,8 +88,26 @@ retire_orphaned_brave_sources() {
     done
 }
 
+# Networks that take both WPA2 and WPA3 used to be saved as WPA3 only, which
+# older Wi-Fi cards can't join (#506). "wpa-psk" is WPA2 or WPA3, whichever
+# both sides can do. Only networks that have never connected change, so a
+# WPA3 only choice that works stays as it is.
+widen_wifi_that_never_joined() {
+    done=/var/lib/wildos/wifi-wpa3-only-checked
+    [ ! -e "$done" ] && [ -d /run/systemd/system ] && command -v nmcli >/dev/null || return 0
+    [ "$(nmcli -g RUNNING general 2>/dev/null)" = running ] || return 0
+    nmcli -g UUID,TYPE connection show 2>/dev/null | sed -n 's/:802-11-wireless$//p' | while read -r uuid; do
+        [ "$(nmcli -g 802-11-wireless-security.key-mgmt connection show "$uuid" 2>/dev/null)" = sae ] || continue
+        [ "$(nmcli -g connection.timestamp connection show "$uuid" 2>/dev/null)" = 0 ] || continue
+        nmcli connection modify "$uuid" 802-11-wireless-security.key-mgmt wpa-psk >/dev/null 2>&1 || true
+    done
+    mkdir -p /var/lib/wildos
+    : > "$done"
+}
+
 if [ "$1" = "configure" ]; then
     let_translations_in
+    widen_wifi_that_never_joined
     retire_other_brave_sources
     retire_orphaned_brave_sources
     # The update repository has i386 packages too: the 32-bit halves of what
