@@ -1,3 +1,10 @@
+wildos-settings (0.1.319) trixie; urgency=medium
+
+  * A camera or other USB device given to Windows mode shows as in use by
+    Windows in System > Devices, not as broken (#495).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 10:15:00 +0000
+
 wildos-settings (0.1.318) trixie; urgency=medium
 
   * Personalisation > Background has Choose a video, with a Pause on battery

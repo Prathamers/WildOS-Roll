@@ -4652,6 +4652,10 @@
             <source>Wild OS was started with safe graphics, which leaves graphics drivers off and draws the screen with a basic stand-in. Restart and start Wild OS normally to use this card's driver.</source>
             <translation>A Wild OS biztonságos grafikus módban indult, amely kikapcsolva hagyja a grafikus illesztőprogramokat, és egy egyszerű helyettesítővel rajzolja a képernyőt. Indítsa újra a gépet, és indítsa a Wild OS-t a szokásos módon, hogy a kártya saját illesztőprogramját használja.</translation>
         </message>
+        <message>
+            <source>In use by Windows</source>
+            <translation>A Windows használja</translation>
+        </message>
     </context>
     <context>
         <name>DevicesPage</name>

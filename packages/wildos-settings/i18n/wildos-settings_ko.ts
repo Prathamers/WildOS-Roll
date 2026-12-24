@@ -4652,6 +4652,10 @@
             <source>Wild OS was started with safe graphics, which leaves graphics drivers off and draws the screen with a basic stand-in. Restart and start Wild OS normally to use this card's driver.</source>
             <translation>Wild OS가 안전 그래픽으로 시작되었습니다. 이 모드에서는 그래픽 드라이버가 꺼진 채로 기본 대체 방식으로 화면을 그립니다. 이 카드의 드라이버를 사용하려면 다시 시작한 다음 Wild OS를 평소처럼 시작하세요.</translation>
         </message>
+        <message>
+            <source>In use by Windows</source>
+            <translation>Windows에서 사용 중</translation>
+        </message>
     </context>
     <context>
         <name>DevicesPage</name>

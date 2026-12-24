@@ -1250,6 +1250,12 @@ QVariantList scanAll(const QJsonObject &root, bool rootAnswered)
                 d.functionMissing = false;
             }
         }
+        // Lent to Windows mode (its USB devices switch): the virtual PC holds
+        // it through usbfs, so nothing here can use it and nothing is wrong.
+        if (d.bus == QLatin1String("usb") && d.drivers.contains(QLatin1String("usbfs")) && QFile::exists(QStringLiteral("/usr/bin/wildos-winmode"))) {
+            d.functionMissing = false;
+            d.line = QCoreApplication::translate("Devices", "In use by Windows");
+        }
         QStringList firmwareFiles;
         for (const auto &f : std::as_const(firmware)) {
             if (under(f.first, d.key) && !f.second.isEmpty() && !firmwareFiles.contains(f.second)) {
