@@ -3550,6 +3550,14 @@
                 <numerusform>มี %n อย่างที่ต้องแก้</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>All your games from every launcher in one place. Get it from the Store</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>ClipboardPage</name>
@@ -21396,6 +21404,18 @@
         <message>
             <source>Only when no Windows apps are open, so the game gets the memory Windows was using. With a Windows app open, Windows mode keeps running.</source>
             <translation>เฉพาะเมื่อไม่มีแอป Windows เปิดอยู่ เพื่อให้เกมได้หน่วยความจำที่ Windows เคยใช้ หากมีแอป Windows เปิดอยู่ โหมด Windows จะยังทำงานต่อ</translation>
+        </message>
+        <message>
+            <source>Performance</source>
+            <translation>ประสิทธิภาพ</translation>
+        </message>
+        <message>
+            <source>Smoother games when the PC is busy</source>
+            <translation>เกมลื่นขึ้นเมื่อพีซีทำงานหนัก</translation>
+        </message>
+        <message>
+            <source>Puts a Steam game ahead of background work, such as updates and downloads, for as long as it is open. This is new, so turn it off if a game runs worse.</source>
+            <translation>ให้เกม Steam มาก่อนงานเบื้องหลัง เช่น การอัปเดตและการดาวน์โหลด ตลอดเวลาที่เปิดเกมอยู่ ฟีเจอร์นี้ยังใหม่ จึงควรปิดหากเกมใดทำงานแย่ลง</translation>
         </message>
     </context>
     <context>

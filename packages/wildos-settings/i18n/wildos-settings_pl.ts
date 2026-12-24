@@ -3556,6 +3556,14 @@
                 <numerusform>%n rzeczy do naprawienia</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>All your games from every launcher in one place. Get it from the Store</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>ClipboardPage</name>
@@ -21426,6 +21434,18 @@
         <message>
             <source>Only when no Windows apps are open, so the game gets the memory Windows was using. With a Windows app open, Windows mode keeps running.</source>
             <translation>Tylko gdy nie jest otwarta żadna aplikacja systemu Windows, aby gra dostała pamięć używaną przez system Windows. Gdy otwarta jest aplikacja systemu Windows, tryb Windows nadal działa.</translation>
+        </message>
+        <message>
+            <source>Performance</source>
+            <translation>Wydajność</translation>
+        </message>
+        <message>
+            <source>Smoother games when the PC is busy</source>
+            <translation>Płynniejsze gry, gdy komputer jest zajęty</translation>
+        </message>
+        <message>
+            <source>Puts a Steam game ahead of background work, such as updates and downloads, for as long as it is open. This is new, so turn it off if a game runs worse.</source>
+            <translation>Daje grze ze Steama pierwszeństwo przed pracą w tle, taką jak aktualizacje i pobieranie, dopóki jest otwarta. To nowość, więc wyłącz tę opcję, jeśli któraś gra działa gorzej.</translation>
         </message>
     </context>
     <context>

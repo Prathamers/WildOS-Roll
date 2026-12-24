@@ -3550,6 +3550,14 @@
                 <numerusform>修正が %n 件必要</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>All your games from every launcher in one place. Get it from the Store</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>ClipboardPage</name>
@@ -21396,6 +21404,18 @@
         <message>
             <source>Only when no Windows apps are open, so the game gets the memory Windows was using. With a Windows app open, Windows mode keeps running.</source>
             <translation>Windows アプリが開いていないときだけで、Windows が使っていたメモリをゲームが使えるようになります。Windows アプリが開いているときは、Windows モードは動作し続けます。</translation>
+        </message>
+        <message>
+            <source>Performance</source>
+            <translation>パフォーマンス</translation>
+        </message>
+        <message>
+            <source>Smoother games when the PC is busy</source>
+            <translation>PC が忙しいときもゲームをより滑らかに</translation>
+        </message>
+        <message>
+            <source>Puts a Steam game ahead of background work, such as updates and downloads, for as long as it is open. This is new, so turn it off if a game runs worse.</source>
+            <translation>Steam ゲームを開いている間、更新やダウンロードなどのバックグラウンド作業よりゲームを優先します。新しい機能なので、ゲームの動作が悪くなった場合はオフにしてください。</translation>
         </message>
     </context>
     <context>

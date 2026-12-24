@@ -3565,6 +3565,14 @@
                 <numerusform>%n أمر للإصلاح</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>All your games from every launcher in one place. Get it from the Store</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>ClipboardPage</name>
@@ -21471,6 +21479,18 @@
         <message>
             <source>Only when no Windows apps are open, so the game gets the memory Windows was using. With a Windows app open, Windows mode keeps running.</source>
             <translation>فقط عندما لا تكون هناك تطبيقات Windows مفتوحة، لتحصل اللعبة على الذاكرة التي كان Windows يستخدمها. إذا كان أحد تطبيقات Windows مفتوحًا، يبقى وضع Windows قيد التشغيل.</translation>
+        </message>
+        <message>
+            <source>Performance</source>
+            <translation>الأداء</translation>
+        </message>
+        <message>
+            <source>Smoother games when the PC is busy</source>
+            <translation>ألعاب أكثر سلاسة عندما يكون الكمبيوتر مشغولاً</translation>
+        </message>
+        <message>
+            <source>Puts a Steam game ahead of background work, such as updates and downloads, for as long as it is open. This is new, so turn it off if a game runs worse.</source>
+            <translation>يمنح لعبة Steam الأولوية على العمل في الخلفية، مثل التحديثات والتنزيلات، طوال فترة فتحها. هذه ميزة جديدة، لذا أوقف تشغيلها إذا ساء أداء إحدى الألعاب.</translation>
         </message>
     </context>
     <context>

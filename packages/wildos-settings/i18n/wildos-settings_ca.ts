@@ -3553,6 +3553,14 @@
                 <numerusform>%n coses per corregir</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>All your games from every launcher in one place. Get it from the Store</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>ClipboardPage</name>
@@ -21411,6 +21419,18 @@
         <message>
             <source>Only when no Windows apps are open, so the game gets the memory Windows was using. With a Windows app open, Windows mode keeps running.</source>
             <translation>Només quan no hi ha cap aplicació del Windows oberta, perquè el joc tingui la memòria que feia servir el Windows. Si hi ha una aplicació del Windows oberta, el mode Windows continua funcionant.</translation>
+        </message>
+        <message>
+            <source>Performance</source>
+            <translation>Rendiment</translation>
+        </message>
+        <message>
+            <source>Smoother games when the PC is busy</source>
+            <translation>Jocs més fluids quan l'ordinador està ocupat</translation>
+        </message>
+        <message>
+            <source>Puts a Steam game ahead of background work, such as updates and downloads, for as long as it is open. This is new, so turn it off if a game runs worse.</source>
+            <translation>Dona prioritat a un joc de Steam per davant de la feina en segon pla, com ara actualitzacions i baixades, mentre és obert. És una novetat, així que desactiva-ho si un joc va pitjor.</translation>
         </message>
     </context>
     <context>

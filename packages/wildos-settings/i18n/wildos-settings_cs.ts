@@ -3556,6 +3556,14 @@
                 <numerusform>%n věcí k opravě</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>All your games from every launcher in one place. Get it from the Store</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>ClipboardPage</name>
@@ -21426,6 +21434,18 @@
         <message>
             <source>Only when no Windows apps are open, so the game gets the memory Windows was using. With a Windows app open, Windows mode keeps running.</source>
             <translation>Jen když nejsou otevřené žádné aplikace pro Windows, aby hra dostala paměť, kterou používal Windows. Když je otevřená aplikace pro Windows, režim Windows běží dál.</translation>
+        </message>
+        <message>
+            <source>Performance</source>
+            <translation>Výkon</translation>
+        </message>
+        <message>
+            <source>Smoother games when the PC is busy</source>
+            <translation>Plynulejší hry, když je počítač vytížený</translation>
+        </message>
+        <message>
+            <source>Puts a Steam game ahead of background work, such as updates and downloads, for as long as it is open. This is new, so turn it off if a game runs worse.</source>
+            <translation>Dává hře ze Steamu přednost před prací na pozadí, jako jsou aktualizace a stahování, po celou dobu, kdy je otevřená. Je to novinka, takže ji vypněte, pokud některá hra poběží hůř.</translation>
         </message>
     </context>
     <context>

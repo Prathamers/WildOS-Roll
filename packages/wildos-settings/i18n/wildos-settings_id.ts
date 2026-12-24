@@ -3550,6 +3550,14 @@
                 <numerusform>%n hal perlu diperbaiki</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>All your games from every launcher in one place. Get it from the Store</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>ClipboardPage</name>
@@ -21396,6 +21404,18 @@
         <message>
             <source>Only when no Windows apps are open, so the game gets the memory Windows was using. With a Windows app open, Windows mode keeps running.</source>
             <translation>Hanya jika tidak ada aplikasi Windows yang terbuka, agar game mendapatkan memori yang dipakai Windows. Jika ada aplikasi Windows yang terbuka, mode Windows tetap berjalan.</translation>
+        </message>
+        <message>
+            <source>Performance</source>
+            <translation>Performa</translation>
+        </message>
+        <message>
+            <source>Smoother games when the PC is busy</source>
+            <translation>Game lebih mulus saat PC sibuk</translation>
+        </message>
+        <message>
+            <source>Puts a Steam game ahead of background work, such as updates and downloads, for as long as it is open. This is new, so turn it off if a game runs worse.</source>
+            <translation>Mendahulukan game Steam daripada pekerjaan di latar belakang, seperti pembaruan dan unduhan, selama game itu terbuka. Fitur ini baru, jadi matikan jika ada game yang berjalan lebih buruk.</translation>
         </message>
     </context>
     <context>

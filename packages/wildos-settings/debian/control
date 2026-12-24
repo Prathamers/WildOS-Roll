@@ -55,7 +55,7 @@ Depends:
 # Folder colours on the Colours page are icon themes from it.
  wildos-fluent-icons (>= 0.1.3),
 # Windows games on the Steam and games page run it.
- wildos-proton (>= 0.1.0),
+ wildos-proton (>= 0.1.9),
 # The Microphone switch is carried out by its WirePlumber script.
  wildos-desktop (>= 0.1.51),
 # Anti-cheat asks whether this PC's driver key is approved, and queues it.

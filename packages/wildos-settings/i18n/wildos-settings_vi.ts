@@ -3550,6 +3550,14 @@
                 <numerusform>Còn %n việc cần sửa</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>All your games from every launcher in one place. Get it from the Store</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>ClipboardPage</name>
@@ -21396,6 +21404,18 @@
         <message>
             <source>Only when no Windows apps are open, so the game gets the memory Windows was using. With a Windows app open, Windows mode keeps running.</source>
             <translation>Chỉ khi không có ứng dụng Windows nào đang mở, để trò chơi dùng được bộ nhớ mà Windows đang chiếm. Khi có ứng dụng Windows đang mở, chế độ Windows vẫn tiếp tục chạy.</translation>
+        </message>
+        <message>
+            <source>Performance</source>
+            <translation>Hiệu năng</translation>
+        </message>
+        <message>
+            <source>Smoother games when the PC is busy</source>
+            <translation>Trò chơi mượt hơn khi PC đang bận</translation>
+        </message>
+        <message>
+            <source>Puts a Steam game ahead of background work, such as updates and downloads, for as long as it is open. This is new, so turn it off if a game runs worse.</source>
+            <translation>Ưu tiên trò chơi Steam hơn các công việc chạy nền, như cập nhật và tải xuống, trong suốt thời gian trò chơi mở. Tính năng này còn mới, nên hãy tắt nếu có trò chơi chạy kém hơn.</translation>
         </message>
     </context>
     <context>

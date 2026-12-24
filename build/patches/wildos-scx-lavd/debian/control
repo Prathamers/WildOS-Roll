@@ -1,0 +1,29 @@
+Source: wildos-scx-lavd
+Section: games
+Priority: optional
+Maintainer: Wild OS Developers <dev@wildos.io>
+Build-Depends:
+ debhelper-compat (= 13),
+ clang,
+ libclang-dev,
+ libelf-dev,
+ libseccomp-dev,
+ llvm,
+ pkgconf,
+ protobuf-compiler,
+ zlib1g-dev,
+Standards-Version: 4.7.0
+Homepage: https://github.com/sched-ext/scx
+Rules-Requires-Root: no
+
+Package: wildos-scx-lavd
+Architecture: amd64
+Depends:
+ ${misc:Depends},
+ ${shlibs:Depends},
+Description: processor scheduler that keeps games ahead of background work
+ scx_lavd from the sched_ext project, a scheduler the kernel loads while it
+ runs and drops by itself if it ever stalls. Wild OS's game mode uses it
+ while a Steam game is open, when it is turned on in Settings > Gaming.
+ .
+ This package is only the program. Nothing starts it on its own.

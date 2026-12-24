@@ -3550,6 +3550,14 @@
                 <numerusform>%n javítandó dolog</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>All your games from every launcher in one place. Get it from the Store</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>ClipboardPage</name>
@@ -21396,6 +21404,18 @@
         <message>
             <source>Only when no Windows apps are open, so the game gets the memory Windows was using. With a Windows app open, Windows mode keeps running.</source>
             <translation>Csak akkor, ha nincs megnyitva Windows-alkalmazás, hogy a játék megkapja a Windows által használt memóriát. Ha egy Windows-alkalmazás meg van nyitva, a Windows-mód tovább fut.</translation>
+        </message>
+        <message>
+            <source>Performance</source>
+            <translation>Teljesítmény</translation>
+        </message>
+        <message>
+            <source>Smoother games when the PC is busy</source>
+            <translation>Gördülékenyebb játékok, amikor a gép leterhelt</translation>
+        </message>
+        <message>
+            <source>Puts a Steam game ahead of background work, such as updates and downloads, for as long as it is open. This is new, so turn it off if a game runs worse.</source>
+            <translation>A Steam-játékot a háttérben futó munka, például a frissítések és letöltések elé helyezi, amíg nyitva van. Ez új funkció, ezért kapcsold ki, ha egy játék rosszabbul fut.</translation>
         </message>
     </context>
     <context>

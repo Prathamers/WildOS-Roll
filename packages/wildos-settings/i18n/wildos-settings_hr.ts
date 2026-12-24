@@ -3556,6 +3556,14 @@
                 <numerusform>%n stvari treba popraviti</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>All your games from every launcher in one place. Get it from the Store</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>ClipboardPage</name>
@@ -21426,6 +21434,18 @@
         <message>
             <source>Only when no Windows apps are open, so the game gets the memory Windows was using. With a Windows app open, Windows mode keeps running.</source>
             <translation>Samo kad nije otvorena nijedna Windows aplikacija, kako bi igra dobila memoriju koju je koristio Windows. Ako je otvorena Windows aplikacija, Windows način rada nastavlja raditi.</translation>
+        </message>
+        <message>
+            <source>Performance</source>
+            <translation>Performanse</translation>
+        </message>
+        <message>
+            <source>Smoother games when the PC is busy</source>
+            <translation>Glađe igre kad je računalo zauzeto</translation>
+        </message>
+        <message>
+            <source>Puts a Steam game ahead of background work, such as updates and downloads, for as long as it is open. This is new, so turn it off if a game runs worse.</source>
+            <translation>Daje igri sa Steama prednost pred radom u pozadini, poput ažuriranja i preuzimanja, sve dok je otvorena. Ovo je novo, pa isključite ako neka igra radi lošije.</translation>
         </message>
     </context>
     <context>

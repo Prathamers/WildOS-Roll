@@ -3556,6 +3556,14 @@
                 <numerusform>Потрібно виправити %n пунктів</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>All your games from every launcher in one place. Get it from the Store</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>ClipboardPage</name>
@@ -21426,6 +21434,18 @@
         <message>
             <source>Only when no Windows apps are open, so the game gets the memory Windows was using. With a Windows app open, Windows mode keeps running.</source>
             <translation>Лише коли не відкрито жодної програми Windows, щоб гра отримала пам'ять, яку використовувала Windows. Якщо програму Windows відкрито, режим Windows працює далі.</translation>
+        </message>
+        <message>
+            <source>Performance</source>
+            <translation>Продуктивність</translation>
+        </message>
+        <message>
+            <source>Smoother games when the PC is busy</source>
+            <translation>Плавніші ігри, коли комп'ютер зайнятий</translation>
+        </message>
+        <message>
+            <source>Puts a Steam game ahead of background work, such as updates and downloads, for as long as it is open. This is new, so turn it off if a game runs worse.</source>
+            <translation>Поки гра Steam відкрита, вона має пріоритет над фоновою роботою, як-от оновленнями й завантаженнями. Це нова функція, тож вимкніть її, якщо якась гра працюватиме гірше.</translation>
         </message>
     </context>
     <context>

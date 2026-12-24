@@ -3556,6 +3556,14 @@
                 <numerusform>%n dalykų, kuriuos reikia sutvarkyti</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>All your games from every launcher in one place. Get it from the Store</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>ClipboardPage</name>
@@ -21426,6 +21434,18 @@
         <message>
             <source>Only when no Windows apps are open, so the game gets the memory Windows was using. With a Windows app open, Windows mode keeps running.</source>
             <translation>Tik kai neatidaryta jokia „Windows“ programa, kad žaidimas gautų atmintį, kurią naudojo „Windows“. Kai atidaryta „Windows“ programa, „Windows“ režimas veikia toliau.</translation>
+        </message>
+        <message>
+            <source>Performance</source>
+            <translation>Našumas</translation>
+        </message>
+        <message>
+            <source>Smoother games when the PC is busy</source>
+            <translation>Sklandesni žaidimai, kai kompiuteris užimtas</translation>
+        </message>
+        <message>
+            <source>Puts a Steam game ahead of background work, such as updates and downloads, for as long as it is open. This is new, so turn it off if a game runs worse.</source>
+            <translation>„Steam“ žaidimui, kol jis atidarytas, teikia pirmenybę prieš foninius darbus, pvz., naujinimus ir atsisiuntimus. Tai nauja funkcija, todėl išjunkite ją, jei koks nors žaidimas veikia prasčiau.</translation>
         </message>
     </context>
     <context>

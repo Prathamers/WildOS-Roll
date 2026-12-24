@@ -3553,6 +3553,14 @@
                 <numerusform>%n πράγματα για διόρθωση</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>All your games from every launcher in one place. Get it from the Store</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>ClipboardPage</name>
@@ -21411,6 +21419,18 @@
         <message>
             <source>Only when no Windows apps are open, so the game gets the memory Windows was using. With a Windows app open, Windows mode keeps running.</source>
             <translation>Μόνο όταν δεν είναι ανοιχτές εφαρμογές Windows, ώστε το παιχνίδι να πάρει τη μνήμη που χρησιμοποιούσαν τα Windows. Με μια εφαρμογή Windows ανοιχτή, η λειτουργία Windows συνεχίζει να εκτελείται.</translation>
+        </message>
+        <message>
+            <source>Performance</source>
+            <translation>Απόδοση</translation>
+        </message>
+        <message>
+            <source>Smoother games when the PC is busy</source>
+            <translation>Πιο ομαλά παιχνίδια όταν ο υπολογιστής είναι απασχολημένος</translation>
+        </message>
+        <message>
+            <source>Puts a Steam game ahead of background work, such as updates and downloads, for as long as it is open. This is new, so turn it off if a game runs worse.</source>
+            <translation>Δίνει προτεραιότητα σε ένα παιχνίδι Steam έναντι των εργασιών παρασκηνίου, όπως ενημερώσεις και λήψεις, όσο είναι ανοιχτό. Είναι κάτι νέο, οπότε απενεργοποιήστε το αν κάποιο παιχνίδι τρέχει χειρότερα.</translation>
         </message>
     </context>
     <context>

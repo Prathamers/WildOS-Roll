@@ -1,0 +1,22 @@
+#!/usr/bin/make -f
+
+# cargo and rustc come from PATH: scx needs a newer Rust than Debian stable
+# has, so build/build.sh unpacks the backports one beside the source.
+export CARGO_HOME = $(CURDIR)/debian/cargo-home
+export CARGO_TARGET_DIR = $(CURDIR)/debian/cargo-target
+JOBS = $(patsubst parallel=%,%,$(filter parallel=%,$(DEB_BUILD_OPTIONS)))
+
+%:
+	dh $@
+
+override_dh_auto_configure override_dh_auto_test:
+
+override_dh_auto_build:
+	cargo build --release --locked -p scx_lavd $(if $(JOBS),-j $(JOBS))
+
+override_dh_auto_install:
+	install -D -m 0755 $(CARGO_TARGET_DIR)/release/scx_lavd \
+		debian/wildos-scx-lavd/usr/libexec/wildos/scx_lavd
+
+override_dh_auto_clean:
+	rm -rf $(CARGO_HOME) $(CARGO_TARGET_DIR)

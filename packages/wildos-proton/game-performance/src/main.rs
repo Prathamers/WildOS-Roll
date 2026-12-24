@@ -33,6 +33,12 @@
 //! removes it when done, and the launcher waits for that. A native game
 //! has no such step, so Windows is shut down as it starts.
 //!
+//! With wildosrc [Gaming] GameScheduler on (Settings > Gaming) it also starts
+//! wildos-game-scheduler.service while a game runs: scx_lavd, a processor
+//! scheduler that puts the game ahead of background work. A polkit rule lets
+//! the person at the PC start that one unit without a password. The kernel
+//! goes back to its own scheduler when the unit stops, or if it stalls.
+//!
 //! It runs all session on every PC, so it is a small native program that
 //! sleeps between checks rather than an interpreter with a main loop.
 
@@ -55,6 +61,8 @@ const HOLD_TIMEOUT: Duration = Duration::from_secs(60);
 const PPD: (&str, &str) = ("org.freedesktop.UPower.PowerProfiles", "/org/freedesktop/UPower/PowerProfiles");
 const NOTIFY: (&str, &str) = ("org.freedesktop.Notifications", "/org/freedesktop/Notifications");
 const WINMODE: (&str, &str) = ("org.wildos.WindowsMode1", "/org/wildos/WindowsMode1");
+const SYSTEMD: (&str, &str) = ("org.freedesktop.systemd1", "/org/freedesktop/systemd1");
+const SCHEDULER: &str = "wildos-game-scheduler.service";
 // Windows mode's shutdown waits for Windows itself, up to its own limit.
 const WINDOWS_TIMEOUT: Duration = Duration::from_secs(900);
 // How long a game is held back for Windows at most.
@@ -107,23 +115,43 @@ fn starting_wait() -> PathBuf {
     cache_dir().join("game-starting.wait")
 }
 
-/// wildosrc [Gaming] ShutDownWindowsMode, on unless set to false.
-fn shut_windows_for_games() -> bool {
-    let Ok(data) = fs::read(config()) else { return true };
-    let text = String::from_utf8_lossy(&data);
+/// A true or false value from the text of wildosrc, `default` when it isn't
+/// there or says anything else.
+fn switch(text: &str, group: &str, key: &str, default: bool) -> bool {
     let mut in_group = false;
     for line in text.split(['\n', '\r']) {
         let line = line.trim();
-        if line.starts_with('[') {
-            in_group = line == "[Gaming]";
+        if let Some(name) = line.strip_prefix('[') {
+            in_group = name.strip_suffix(']') == Some(group);
         } else if in_group {
-            let (key, value) = line.split_once('=').unwrap_or((line, ""));
-            if key.trim() == "ShutDownWindowsMode" {
-                return value.trim().to_lowercase() != "false";
+            let (name, value) = line.split_once('=').unwrap_or((line, ""));
+            if name.trim() == key {
+                return match value.trim().to_lowercase().as_str() {
+                    "true" => true,
+                    "false" => false,
+                    _ => default,
+                };
             }
         }
     }
-    true
+    default
+}
+
+fn setting(group: &str, key: &str, default: bool) -> bool {
+    match fs::read(config()) {
+        Ok(data) => switch(&String::from_utf8_lossy(&data), group, key, default),
+        Err(_) => default,
+    }
+}
+
+/// On unless set to false.
+fn shut_windows_for_games() -> bool {
+    setting("Gaming", "ShutDownWindowsMode", true)
+}
+
+/// Off unless set to true.
+fn scheduler_for_games() -> bool {
+    setting("Gaming", "GameScheduler", false)
 }
 
 /// A top-level value from Windows mode's Status, which is flat JSON: the
@@ -176,24 +204,9 @@ fn running_game() -> Option<String> {
     None
 }
 
-/// wildosrc [DoNotDisturb] WhenGaming, on unless set to false, as Windows
-/// has it.
+/// On unless set to false, as Windows has it.
 fn quiet_while_gaming() -> bool {
-    let Ok(data) = fs::read(config()) else { return true };
-    let text = String::from_utf8_lossy(&data);
-    let mut in_group = false;
-    for line in text.split(['\n', '\r']) {
-        let line = line.trim();
-        if line.starts_with('[') {
-            in_group = line == "[DoNotDisturb]";
-        } else if in_group {
-            let (key, value) = line.split_once('=').unwrap_or((line, ""));
-            if key.trim() == "WhenGaming" {
-                return value.trim().to_lowercase() != "false";
-            }
-        }
-    }
-    true
+    setting("DoNotDisturb", "WhenGaming", true)
 }
 
 /// A HoldProfile call whose reply hasn't come yet: its serial and when to
@@ -215,6 +228,9 @@ struct GameMode {
     profile: Option<u32>,
     hold: Option<Pending>,
     quiet: Option<u32>,
+    // Whether the gaming scheduler was asked for, so it is asked for once a
+    // game: one that stopped by itself is not started again under the game.
+    scheduler: bool,
     // Windows mode's Power("shutdown") still out.
     windows: Option<Pending>,
     // When the launcher's request was taken, while it waits.
@@ -276,6 +292,8 @@ impl GameMode {
         if self.app.take().is_none() {
             return;
         }
+        // First, as changing the power profile back can take seconds.
+        self.schedule(false);
         if let Some(cookie) = self.profile.take() {
             self.release(cookie);
         }
@@ -352,11 +370,29 @@ impl GameMode {
         }
     }
 
+    fn schedule(&mut self, on: bool) {
+        if self.scheduler == on {
+            return;
+        }
+        self.scheduler = on;
+        self.scheduler_unit(if on { "StartUnit" } else { "StopUnit" });
+    }
+
+    fn scheduler_unit(&self, method: &str) {
+        let msg = Message::new_method_call(SYSTEMD.0, SYSTEMD.1, "org.freedesktop.systemd1.Manager", method)
+            .expect("valid D-Bus names")
+            .append2(SCHEDULER, "replace");
+        if let Err(e) = self.system.send_with_reply_and_block(msg, TIMEOUT) {
+            eprintln!("wildos-game-performance: {method} {SCHEDULER}: {}", e.message().unwrap_or("failed"));
+        }
+    }
+
     fn check(&mut self) {
         self.launcher();
         match running_game() {
             Some(app) if !app.is_empty() => {
                 self.take(&app);
+                self.schedule(scheduler_for_games());
                 if quiet_while_gaming() {
                     self.hush();
                 } else {
@@ -494,6 +530,7 @@ fn main() {
         profile: None,
         hold: None,
         quiet: None,
+        scheduler: false,
         windows: None,
         held_back: None,
         launches: watch_launches(),
@@ -501,6 +538,10 @@ fn main() {
     let _ = fs::remove_file(starting_wait());
     // A marker left by a crash would keep the shell quiet with no game open.
     let _ = fs::remove_file(marker());
+    // Nor should its scheduler stay on. Asked only when one is loaded.
+    if fs::read_to_string("/sys/kernel/sched_ext/state").is_ok_and(|s| s.trim() != "disabled") {
+        hold.scheduler_unit("StopUnit");
+    }
 
     let mut next = Instant::now();
     loop {
@@ -526,9 +567,20 @@ fn main() {
 
 #[cfg(test)]
 mod tests {
-    use super::windows_idle;
+    use super::{switch, windows_idle};
 
     const RUNNING: &str = r#"{"state": "ready", "lifecycle": "Running", "removing": false, "windows": 2, "appsOpen": false}"#;
+
+    #[test]
+    fn switches_are_read_from_their_own_group() {
+        let text = "[Other]\nGameScheduler=true\n\n[Gaming]\nShutDownWindowsMode = False\n[DoNotDisturb]\nWhenGaming=false\n";
+        assert!(!switch(text, "Gaming", "GameScheduler", false));
+        assert!(!switch(text, "Gaming", "ShutDownWindowsMode", true));
+        assert!(!switch(text, "DoNotDisturb", "WhenGaming", true));
+        assert!(switch("[Gaming]\r\nGameScheduler=true\r\n", "Gaming", "GameScheduler", false));
+        assert!(switch("", "Gaming", "ShutDownWindowsMode", true));
+        assert!(!switch("[Gaming]\nGameScheduler=\n", "Gaming", "GameScheduler", false));
+    }
 
     #[test]
     fn idle_windows_is_shut_down() {

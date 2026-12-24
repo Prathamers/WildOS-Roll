@@ -3553,6 +3553,14 @@
                 <numerusform>%n ting å fikse</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>All your games from every launcher in one place. Get it from the Store</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>ClipboardPage</name>
@@ -21411,6 +21419,18 @@
         <message>
             <source>Only when no Windows apps are open, so the game gets the memory Windows was using. With a Windows app open, Windows mode keeps running.</source>
             <translation>Bare når ingen Windows-apper er åpne, slik at spillet får minnet Windows brukte. Med en Windows-app åpen fortsetter Windows-modus å kjøre.</translation>
+        </message>
+        <message>
+            <source>Performance</source>
+            <translation>Ytelse</translation>
+        </message>
+        <message>
+            <source>Smoother games when the PC is busy</source>
+            <translation>Jevnere spill når PC-en er opptatt</translation>
+        </message>
+        <message>
+            <source>Puts a Steam game ahead of background work, such as updates and downloads, for as long as it is open. This is new, so turn it off if a game runs worse.</source>
+            <translation>Setter et Steam-spill foran arbeid i bakgrunnen, som oppdateringer og nedlastinger, så lenge det er åpent. Dette er nytt, så slå det av hvis et spill går dårligere.</translation>
         </message>
     </context>
     <context>

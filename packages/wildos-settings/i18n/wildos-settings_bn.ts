@@ -3553,6 +3553,14 @@
                 <numerusform>ঠিক করার মতো %nটি জিনিস</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>All your games from every launcher in one place. Get it from the Store</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>ClipboardPage</name>
@@ -21411,6 +21419,18 @@
         <message>
             <source>Only when no Windows apps are open, so the game gets the memory Windows was using. With a Windows app open, Windows mode keeps running.</source>
             <translation>শুধু যখন কোনো Windows অ্যাপ খোলা থাকে না, যাতে Windows যে মেমরি ব্যবহার করছিল তা গেম পায়। কোনো Windows অ্যাপ খোলা থাকলে Windows মোড চলতে থাকে।</translation>
+        </message>
+        <message>
+            <source>Performance</source>
+            <translation>পারফরম্যান্স</translation>
+        </message>
+        <message>
+            <source>Smoother games when the PC is busy</source>
+            <translation>পিসি ব্যস্ত থাকলেও আরও মসৃণ গেম</translation>
+        </message>
+        <message>
+            <source>Puts a Steam game ahead of background work, such as updates and downloads, for as long as it is open. This is new, so turn it off if a game runs worse.</source>
+            <translation>Steam গেম খোলা থাকা পর্যন্ত সেটিকে আপডেট ও ডাউনলোডের মতো ব্যাকগ্রাউন্ডের কাজের আগে রাখে। এটি নতুন, তাই কোনো গেম খারাপ চললে এটি বন্ধ করুন।</translation>
         </message>
     </context>
     <context>

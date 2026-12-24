@@ -25,6 +25,46 @@ PageScroll {
 
     WindowsGamesSection {}
 
+    // The gaming scheduler (wildos-proton's wildos-game-scheduler.service).
+    // Game mode reads wildosrc [Gaming] GameScheduler every few seconds, so
+    // the switch counts in a game that is already open.
+    ColumnLayout {
+        id: schedulerSection
+
+        property int revision: 0
+        readonly property bool on: revision >= 0 && System.config("wildosrc", "Gaming", "GameScheduler", false)
+
+        Layout.fillWidth: true
+        spacing: 10
+
+        SectionTitle {
+            text: qsTr("Performance")
+        }
+
+        UI.Card {
+            Layout.fillWidth: true
+
+            UI.SettingRow {
+                width: parent.width
+                iconName: "games"
+                minHeight: 64
+                title: qsTr("Smoother games when the PC is busy")
+                description: qsTr("Puts a Steam game ahead of background work, such as updates and downloads, for as long as it is open. This is new, so turn it off if a game runs worse.")
+                status: schedulerSection.on ? qsTr("On") : qsTr("Off")
+
+                UI.Toggle {
+                    anchors.verticalCenter: parent.verticalCenter
+                    checked: schedulerSection.on
+                    Accessible.name: qsTr("Smoother games when the PC is busy")
+                    onToggled: {
+                        System.setConfig("wildosrc", "Gaming", "GameScheduler", checked);
+                        schedulerSection.revision++;
+                    }
+                }
+            }
+        }
+    }
+
     // Wild OS's game mode reads wildosrc [Gaming] ShutDownWindowsMode as each
     // game starts, so a change counts from the next game. It never shuts
     // Windows down with a Windows app open, so a game start never asks

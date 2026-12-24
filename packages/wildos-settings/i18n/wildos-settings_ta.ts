@@ -3553,6 +3553,14 @@
                 <numerusform>சரிசெய்ய %n விஷயங்கள்</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>All your games from every launcher in one place. Get it from the Store</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>ClipboardPage</name>
@@ -21411,6 +21419,18 @@
         <message>
             <source>Only when no Windows apps are open, so the game gets the memory Windows was using. With a Windows app open, Windows mode keeps running.</source>
             <translation>Windows பயன்பாடுகள் எதுவும் திறந்திருக்காதபோது மட்டும், அதனால் Windows பயன்படுத்திய நினைவகம் கேமுக்குக் கிடைக்கும். Windows பயன்பாடு திறந்திருந்தால், Windows பயன்முறை தொடர்ந்து இயங்கும்.</translation>
+        </message>
+        <message>
+            <source>Performance</source>
+            <translation>செயல்திறன்</translation>
+        </message>
+        <message>
+            <source>Smoother games when the PC is busy</source>
+            <translation>கணினி பணிமிகுதியில் இருக்கும்போதும் சீரான கேம்கள்</translation>
+        </message>
+        <message>
+            <source>Puts a Steam game ahead of background work, such as updates and downloads, for as long as it is open. This is new, so turn it off if a game runs worse.</source>
+            <translation>Steam கேம் திறந்திருக்கும் வரை, புதுப்பிப்புகள் மற்றும் பதிவிறக்கங்கள் போன்ற பின்னணிப் பணிகளை விட அதற்கு முன்னுரிமை தருகிறது. இது புதியது, எனவே ஒரு கேம் மோசமாக இயங்கினால் இதை முடக்கவும்.</translation>
         </message>
     </context>
     <context>

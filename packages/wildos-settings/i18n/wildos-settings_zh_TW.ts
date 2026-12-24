@@ -3550,6 +3550,14 @@
                 <numerusform>%n 項需要修正</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>All your games from every launcher in one place. Get it from the Store</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>ClipboardPage</name>
@@ -21396,6 +21404,18 @@
         <message>
             <source>Only when no Windows apps are open, so the game gets the memory Windows was using. With a Windows app open, Windows mode keeps running.</source>
             <translation>僅在沒有開啟任何 Windows 應用程式時關閉，讓遊戲取得 Windows 佔用的記憶體。如果有 Windows 應用程式開啟，Windows 模式會繼續執行。</translation>
+        </message>
+        <message>
+            <source>Performance</source>
+            <translation>效能</translation>
+        </message>
+        <message>
+            <source>Smoother games when the PC is busy</source>
+            <translation>電腦忙碌時遊戲更流暢</translation>
+        </message>
+        <message>
+            <source>Puts a Steam game ahead of background work, such as updates and downloads, for as long as it is open. This is new, so turn it off if a game runs worse.</source>
+            <translation>在 Steam 遊戲開啟期間，讓它優先於更新和下載等背景工作。這是新功能，如果某個遊戲執行變差，請將其關閉。</translation>
         </message>
     </context>
     <context>

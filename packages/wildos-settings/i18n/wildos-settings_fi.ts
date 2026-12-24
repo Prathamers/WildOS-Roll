@@ -3553,6 +3553,14 @@
                 <numerusform>%n korjattavaa asiaa</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>All your games from every launcher in one place. Get it from the Store</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>ClipboardPage</name>
@@ -21411,6 +21419,18 @@
         <message>
             <source>Only when no Windows apps are open, so the game gets the memory Windows was using. With a Windows app open, Windows mode keeps running.</source>
             <translation>Vain kun yhtään Windows-sovellusta ei ole auki, jotta peli saa muistin, jota Windows käytti. Kun Windows-sovellus on auki, Windows-tila pysyy käynnissä.</translation>
+        </message>
+        <message>
+            <source>Performance</source>
+            <translation>Suorituskyky</translation>
+        </message>
+        <message>
+            <source>Smoother games when the PC is busy</source>
+            <translation>Sulavammat pelit, kun tietokone on kuormittunut</translation>
+        </message>
+        <message>
+            <source>Puts a Steam game ahead of background work, such as updates and downloads, for as long as it is open. This is new, so turn it off if a game runs worse.</source>
+            <translation>Asettaa Steam-pelin taustatöiden, kuten päivitysten ja latausten, edelle niin kauan kuin peli on auki. Tämä on uutta, joten poista se käytöstä, jos jokin peli toimii huonommin.</translation>
         </message>
     </context>
     <context>

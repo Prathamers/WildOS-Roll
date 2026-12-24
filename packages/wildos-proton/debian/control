@@ -23,6 +23,7 @@ Depends:
  ntfs-3g,
  util-linux,
  policykit-1 | polkitd,
+ wildos-scx-lavd [amd64],
 Description: Wild OS Proton: Windows games in Steam, set up the way they run on Windows
  A Steam compatibility tool built on GE-Proton, downloaded at a pinned and
  checked version when it is first turned on in Settings > Gaming. Before
@@ -30,6 +31,9 @@ Description: Wild OS Proton: Windows games in Steam, set up the way they run on 
  current Microsoft C++ runtime in the game's Windows environment, turns on
  HDR when the desktop is in HDR, and works around a ray tracing hang on
  NVIDIA graphics.
+ .
+ While a Steam game runs it can also give the game a processor scheduler that
+ keeps it ahead of background work.
  .
  It also adds games installed on a Windows drive to Steam without copying
  them, with their Windows settings and saves.

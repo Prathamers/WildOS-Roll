@@ -3553,6 +3553,14 @@
                 <numerusform>%n bagay na aayusin</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>All your games from every launcher in one place. Get it from the Store</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>ClipboardPage</name>
@@ -21411,6 +21419,18 @@
         <message>
             <source>Only when no Windows apps are open, so the game gets the memory Windows was using. With a Windows app open, Windows mode keeps running.</source>
             <translation>Kapag walang bukas na Windows app lang, para makuha ng laro ang memory na ginagamit ng Windows. Kapag may bukas na Windows app, patuloy na tatakbo ang Windows mode.</translation>
+        </message>
+        <message>
+            <source>Performance</source>
+            <translation>Performance</translation>
+        </message>
+        <message>
+            <source>Smoother games when the PC is busy</source>
+            <translation>Mas maayos na mga laro kapag abala ang PC</translation>
+        </message>
+        <message>
+            <source>Puts a Steam game ahead of background work, such as updates and downloads, for as long as it is open. This is new, so turn it off if a game runs worse.</source>
+            <translation>Inuuna ang laro sa Steam kaysa sa mga gawain sa background, tulad ng mga update at download, habang nakabukas ito. Bago ito, kaya i-off kung may larong mas pumangit ang takbo.</translation>
         </message>
     </context>
     <context>

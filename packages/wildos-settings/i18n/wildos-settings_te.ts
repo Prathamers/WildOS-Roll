@@ -3553,6 +3553,14 @@
                 <numerusform>సరిచేయాల్సినవి %n</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>All your games from every launcher in one place. Get it from the Store</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>ClipboardPage</name>
@@ -21411,6 +21419,18 @@
         <message>
             <source>Only when no Windows apps are open, so the game gets the memory Windows was using. With a Windows app open, Windows mode keeps running.</source>
             <translation>Windows యాప్‌లు ఏవీ తెరిచి లేనప్పుడు మాత్రమే, దీనివల్ల Windows ఉపయోగిస్తున్న మెమరీ గేమ్‌కు లభిస్తుంది. Windows యాప్ తెరిచి ఉంటే, Windows మోడ్ నడుస్తూనే ఉంటుంది.</translation>
+        </message>
+        <message>
+            <source>Performance</source>
+            <translation>పనితీరు</translation>
+        </message>
+        <message>
+            <source>Smoother games when the PC is busy</source>
+            <translation>PC బిజీగా ఉన్నప్పుడు కూడా మరింత సాఫీగా గేమ్‌లు</translation>
+        </message>
+        <message>
+            <source>Puts a Steam game ahead of background work, such as updates and downloads, for as long as it is open. This is new, so turn it off if a game runs worse.</source>
+            <translation>Steam గేమ్ తెరిచి ఉన్నంత వరకు, అప్‌డేట్‌లు మరియు డౌన్‌లోడ్‌ల వంటి నేపథ్య పనుల కంటే దానికి ప్రాధాన్యత ఇస్తుంది. ఇది కొత్తది, కాబట్టి ఏదైనా గేమ్ మరింత అధ్వాన్నంగా నడిస్తే దీన్ని ఆఫ్ చేయండి.</translation>
         </message>
     </context>
     <context>

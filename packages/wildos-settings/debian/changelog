@@ -1,3 +1,10 @@
+wildos-settings (0.1.323) trixie; urgency=medium
+
+  * Gaming > Steam and games: Smoother games when the PC is busy puts a Steam
+    game ahead of background work while it is open. Off by default.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 15:30:47 +0000
+
 wildos-settings (0.1.322) trixie; urgency=medium
 
   * Gaming has a way to Games in the Store.

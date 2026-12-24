@@ -3550,6 +3550,14 @@
                 <numerusform>해결할 항목 %n개</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Games</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>All your games from every launcher in one place. Get it from the Store</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>ClipboardPage</name>
@@ -21396,6 +21404,18 @@
         <message>
             <source>Only when no Windows apps are open, so the game gets the memory Windows was using. With a Windows app open, Windows mode keeps running.</source>
             <translation>열려 있는 Windows 앱이 없을 때만 종료하여 Windows가 사용하던 메모리를 게임이 쓸 수 있게 합니다. Windows 앱이 열려 있으면 Windows 모드는 계속 실행됩니다.</translation>
+        </message>
+        <message>
+            <source>Performance</source>
+            <translation>성능</translation>
+        </message>
+        <message>
+            <source>Smoother games when the PC is busy</source>
+            <translation>PC가 바쁠 때도 더 부드러운 게임</translation>
+        </message>
+        <message>
+            <source>Puts a Steam game ahead of background work, such as updates and downloads, for as long as it is open. This is new, so turn it off if a game runs worse.</source>
+            <translation>Steam 게임이 열려 있는 동안 업데이트나 다운로드 같은 백그라운드 작업보다 게임을 우선합니다. 새로운 기능이므로 게임이 더 나쁘게 실행되면 끄세요.</translation>
         </message>
     </context>
     <context>

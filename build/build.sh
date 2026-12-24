@@ -1061,6 +1061,55 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
     fi
     cp "$cached"/*.deb "$WORK/repo/"
 )
+# The gaming scheduler (scx_lavd) behind Settings > Gaming, from the scx
+# release named in build/patches/wildos-scx-lavd/source, checked against the
+# SHA-256 there. It needs a newer Rust than Debian stable has. The backports
+# one is unpacked beside the source rather than installed, so everything else
+# is still built with Debian stable's. Cached like Lotus.
+(
+    cd "$WORK"
+    package=wildos-scx-lavd
+    dir="$SRC/build/patches/wildos-scx-lavd"
+    read -r tag url sum < <(grep -v '^#' "$dir/source")
+    version=${tag#v}-1
+    stamp=$(find "$dir" -type f | sort | xargs cat | sha256sum | cut -c1-12)
+    cached="$REBUILDS/wildos-scx-lavd/$version$(wildos_suffix wildos-scx-lavd)-$stamp"
+    if [ ! -d "$cached" ]; then
+        log "Building the gaming scheduler $version"
+        rm -rf scx-src && mkdir -p scx-src/debs/partial scx-src/rust && cd scx-src
+        grep -rqs "$SUITE-backports" /etc/apt/sources.list /etc/apt/sources.list.d/ || echo "deb http://deb.debian.org/debian $SUITE-backports main" > /etc/apt/sources.list.d/wildos-backports.list
+        apt-get update -qq
+        python3 -I -c 'import sys, urllib.request, shutil
+with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "wb") as f:
+    shutil.copyfileobj(r, f, 1 << 20)' "$url" scx.tar.gz
+        echo "$sum  scx.tar.gz" | sha256sum -c --quiet
+        DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --download-only -t "$SUITE-backports" \
+            -o Dir::Cache::archives="$PWD/debs" cargo rustc >/dev/null
+        for deb in debs/*.deb; do dpkg-deb -x "$deb" rust; done
+        rust=$PWD/rust/usr
+        tar xzf scx.tar.gz
+        cd "scx-${tag#v}"
+        # Asks rustup for a toolchain of its own.
+        rm -f rust-toolchain.toml
+        cp -r "$dir/debian" debian
+        chmod 0755 debian/rules
+        {
+            printf '%s (%s%s) %s; urgency=medium\n\n' "$package" "$version" "$(wildos_suffix wildos-scx-lavd)" "$SUITE"
+            printf '  * Wild OS build of scx_lavd from scx %s.\n\n' "$tag"
+            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n' "$(date -R)"
+        } > debian/changelog
+        DEBIAN_FRONTEND=noninteractive apt-get build-dep -y -qq ./ >/dev/null
+        PATH="$rust/bin:$PATH" LD_LIBRARY_PATH="$rust/lib/x86_64-linux-gnu:$rust/lib" \
+            DEB_BUILD_OPTIONS="nocheck nodoc parallel=$BUILD_THREADS" dpkg-buildpackage -us -uc -b >/dev/null
+        fill="$cached.part.$BASHPID"
+        rm -rf "$fill" && mkdir -p "$fill"
+        cp ../*+wildos[0-9]*_*.deb "$fill/"
+        rm -f "$fill"/*dbgsym*
+        cd "$WORK" && rm -rf scx-src
+        mv -T "$fill" "$cached" 2>/dev/null || rm -rf "$fill"
+    fi
+    cp "$cached"/*.deb "$WORK/repo/"
+)
 # OpenBangla Keyboard's Fcitx 5 engine (fcitx5-openbangla), behind Settings'
 # Bangla (Avro Phonetic) typing method. Debian doesn't carry it and
 # OpenBangla only publishes IBus builds, so it is built from the commits in

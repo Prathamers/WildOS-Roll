@@ -1,0 +1,13 @@
+// Game mode starts the gaming scheduler with a Steam game and stops it when
+// the game closes, with nobody there to type a password. The unit takes
+// nothing from whoever asks. Anyone may stop it, which only gives the kernel
+// its own scheduler back: at sign-out the session is no longer active.
+polkit.addRule(function (action, subject) {
+    if (action.id == "org.freedesktop.systemd1.manage-units" &&
+            action.lookup("unit") == "wildos-game-scheduler.service") {
+        var verb = action.lookup("verb");
+        if (verb == "stop" || (verb == "start" && subject.local && subject.active)) {
+            return polkit.Result.YES;
+        }
+    }
+});

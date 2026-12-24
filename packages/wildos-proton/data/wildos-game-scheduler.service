@@ -1,0 +1,13 @@
+[Unit]
+Description=Processor scheduler that keeps games ahead of background work
+ConditionPathExists=/sys/kernel/sched_ext/state
+ConditionPathExists=/usr/libexec/wildos/scx_lavd
+
+[Service]
+# The kernel takes one scheduler at a time; one somebody set up themselves
+# is left alone.
+ExecCondition=/usr/bin/grep -qx disabled /sys/kernel/sched_ext/state
+ExecStart=/usr/libexec/wildos/scx_lavd --performance
+# If the kernel drops it for stalling, it stays off until the next game.
+Restart=no
+TimeoutStopSec=10
