@@ -28,6 +28,25 @@ fi
 
 # Output goes to the journal (wildos-setup-session): the home is in /run and
 # SDDM's session log goes with it, so a setup that fails would leave no trace.
-exec systemd-cat -t wildos-setup-session \
-    kwin_wayland --drm --locale1 --no-lockscreen --no-global-shortcuts --no-kactivities \
-    --exit-with-session "/usr/bin/wildos-welcome --setup"
+pages() {
+    systemd-cat -t wildos-setup-session \
+        kwin_wayland --drm --locale1 --no-lockscreen --no-global-shortcuts --no-kactivities \
+        --exit-with-session "/usr/bin/wildos-welcome --setup"
+}
+
+started=$(cut -d. -f1 /proc/uptime)
+pages
+status=$?
+
+# Without an account there is no other way in, so pages that closed straight
+# away with setup not done get one more try, drawn by the processor in case
+# the graphics are what stopped them. The marker goes when setup is done.
+ended=$(cut -d. -f1 /proc/uptime)
+if [ -e /var/lib/wildos/first-boot-setup ] && [ $((ended - started)) -lt 30 ]; then
+    echo "setup closed after $((ended - started)) s with status $status, trying again without graphics acceleration" |
+        systemd-cat -t wildos-setup-session
+    export KWIN_COMPOSE=Q LIBGL_ALWAYS_SOFTWARE=1 QT_QUICK_BACKEND=software
+    pages
+    status=$?
+fi
+exit "$status"
