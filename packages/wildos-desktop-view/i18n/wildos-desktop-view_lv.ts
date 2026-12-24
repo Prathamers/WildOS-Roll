@@ -573,9 +573,9 @@
         <message numerus="yes">
             <source>%Ln items</source>
             <translation>
-                <numerusform>%Ln vienumu</numerusform>
                 <numerusform>%Ln vienums</numerusform>
                 <numerusform>%Ln vienumi</numerusform>
+                <numerusform>%Ln vienumu</numerusform>
             </translation>
         </message>
         <message>
@@ -605,9 +605,9 @@
         <message numerus="yes">
             <source>%Ln files</source>
             <translation>
-                <numerusform>%Ln failu</numerusform>
                 <numerusform>%Ln fails</numerusform>
                 <numerusform>%Ln faili</numerusform>
+                <numerusform>%Ln failu</numerusform>
             </translation>
         </message>
         <message>
@@ -617,9 +617,9 @@
         <message numerus="yes">
             <source>%Ln folders</source>
             <translation>
-                <numerusform>%Ln mapju</numerusform>
                 <numerusform>%Ln mape</numerusform>
                 <numerusform>%Ln mapes</numerusform>
+                <numerusform>%Ln mapju</numerusform>
             </translation>
         </message>
     </context>

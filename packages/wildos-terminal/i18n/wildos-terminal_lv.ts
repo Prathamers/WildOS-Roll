@@ -241,9 +241,9 @@
         <message numerus="yes">
             <source>This window has %n tabs open. Anything still running in them will stop.</source>
             <translation>
-                <numerusform>Šajā logā ir atvērtu cilņu: %n. Viss, kas tajās vēl darbojas, tiks apturēts.</numerusform>
                 <numerusform>Šajā logā ir atvērta %n cilne. Viss, kas tajā vēl darbojas, tiks apturēts.</numerusform>
                 <numerusform>Šajā logā ir atvērtas %n cilnes. Viss, kas tajās vēl darbojas, tiks apturēts.</numerusform>
+                <numerusform>Šajā logā ir atvērtu cilņu: %n. Viss, kas tajās vēl darbojas, tiks apturēts.</numerusform>
             </translation>
         </message>
         <message>
@@ -258,8 +258,8 @@
             <source>Paste %n lines?</source>
             <translation>
                 <numerusform>Ielīmēt %n rindu?</numerusform>
-                <numerusform>Ielīmēt %n rindu?</numerusform>
                 <numerusform>Ielīmēt %n rindas?</numerusform>
+                <numerusform>Ielīmēt %n rindu?</numerusform>
             </translation>
         </message>
         <message>

@@ -1,3 +1,9 @@
+wildos-files (0.1.87) trixie; urgency=medium
+
+  * Latvian: amounts use the right form of the word, as in "2 minutes ago".
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 17:15:00 +0000
+
 wildos-files (0.1.86) trixie; urgency=medium
 
   * A folder's Sharing page links to Settings when file sharing isn't

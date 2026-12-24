@@ -417,17 +417,17 @@
         <message numerus="yes">
             <source>%n cores · %1°</source>
             <translation>
-                <numerusform>%n kodolu · %1°</numerusform>
                 <numerusform>%n kodols · %1°</numerusform>
                 <numerusform>%n kodoli · %1°</numerusform>
+                <numerusform>%n kodolu · %1°</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n cores</source>
             <translation>
-                <numerusform>%n kodolu</numerusform>
                 <numerusform>%n kodols</numerusform>
                 <numerusform>%n kodoli</numerusform>
+                <numerusform>%n kodolu</numerusform>
             </translation>
         </message>
         <message>

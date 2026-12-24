@@ -3240,16 +3240,16 @@
         <message numerus="yes">
             <source>%n minute(s) ago</source>
             <translation>
-                <numerusform>pirms %n minūtēm</numerusform>
                 <numerusform>pirms %n minūtes</numerusform>
+                <numerusform>pirms %n minūtēm</numerusform>
                 <numerusform>pirms %n minūtēm</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n hour(s) ago</source>
             <translation>
-                <numerusform>pirms %n stundām</numerusform>
                 <numerusform>pirms %n stundas</numerusform>
+                <numerusform>pirms %n stundām</numerusform>
                 <numerusform>pirms %n stundām</numerusform>
             </translation>
         </message>
@@ -3260,32 +3260,32 @@
         <message numerus="yes">
             <source>%n day(s) ago</source>
             <translation>
-                <numerusform>pirms %n dienām</numerusform>
                 <numerusform>pirms %n dienas</numerusform>
+                <numerusform>pirms %n dienām</numerusform>
                 <numerusform>pirms %n dienām</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n week(s) ago</source>
             <translation>
-                <numerusform>pirms %n nedēļām</numerusform>
                 <numerusform>pirms %n nedēļas</numerusform>
+                <numerusform>pirms %n nedēļām</numerusform>
                 <numerusform>pirms %n nedēļām</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n month(s) ago</source>
             <translation>
-                <numerusform>pirms %n mēnešiem</numerusform>
                 <numerusform>pirms %n mēneša</numerusform>
+                <numerusform>pirms %n mēnešiem</numerusform>
                 <numerusform>pirms %n mēnešiem</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n year(s) ago</source>
             <translation>
-                <numerusform>pirms %n gadiem</numerusform>
                 <numerusform>pirms %n gada</numerusform>
+                <numerusform>pirms %n gadiem</numerusform>
                 <numerusform>pirms %n gadiem</numerusform>
             </translation>
         </message>
@@ -3767,9 +3767,9 @@
         <message numerus="yes">
             <source>%Ln items selected</source>
             <translation>
-                <numerusform>Atlasīti %Ln vienumu</numerusform>
                 <numerusform>Atlasīts %Ln vienums</numerusform>
                 <numerusform>Atlasīti %Ln vienumi</numerusform>
+                <numerusform>Atlasīti %Ln vienumu</numerusform>
             </translation>
         </message>
         <message>

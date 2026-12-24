@@ -202,8 +202,8 @@
         <message numerus="yes">
             <source>Arrow keys to choose, Enter to start. Starting the earlier version in %n seconds.</source>
             <translation>
-                <numerusform>Izmantojiet bulttaustiņus, lai izvēlētos, un Enter, lai startētu. Iepriekšējā versija startēs pēc %n sekundēm.</numerusform>
                 <numerusform>Izmantojiet bulttaustiņus, lai izvēlētos, un Enter, lai startētu. Iepriekšējā versija startēs pēc %n sekundes.</numerusform>
+                <numerusform>Izmantojiet bulttaustiņus, lai izvēlētos, un Enter, lai startētu. Iepriekšējā versija startēs pēc %n sekundēm.</numerusform>
                 <numerusform>Izmantojiet bulttaustiņus, lai izvēlētos, un Enter, lai startētu. Iepriekšējā versija startēs pēc %n sekundēm.</numerusform>
             </translation>
         </message>
@@ -218,8 +218,8 @@
         <message numerus="yes">
             <source>Pick from all %n restore points</source>
             <translation>
-                <numerusform>Izvēlēties no visiem %n atjaunošanas punktiem</numerusform>
                 <numerusform>Izvēlēties no visa %n atjaunošanas punkta</numerusform>
+                <numerusform>Izvēlēties no visiem %n atjaunošanas punktiem</numerusform>
                 <numerusform>Izvēlēties no visiem %n atjaunošanas punktiem</numerusform>
             </translation>
         </message>

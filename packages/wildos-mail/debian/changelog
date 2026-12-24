@@ -1,3 +1,9 @@
+wildos-mail (0.2.62) trixie; urgency=medium
+
+  * Latvian: amounts use the right form of the word, as in "2 minutes ago".
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 17:15:00 +0000
+
 wildos-mail (0.2.61) trixie; urgency=medium
 
   * Right-click a message's sender to write to them, add them to your

@@ -1546,9 +1546,9 @@
         <message numerus="yes">
             <source>%1 %Ln items</source>
             <translation>
-                <numerusform>%1 %Ln vienumu</numerusform>
                 <numerusform>%1 %Ln vienums</numerusform>
                 <numerusform>%1 %Ln vienumi</numerusform>
+                <numerusform>%1 %Ln vienumu</numerusform>
             </translation>
         </message>
         <message>
@@ -3140,9 +3140,9 @@
         <message numerus="yes">
             <source>%n windows</source>
             <translation>
-                <numerusform>%n logu</numerusform>
                 <numerusform>%n logs</numerusform>
                 <numerusform>%n logi</numerusform>
+                <numerusform>%n logu</numerusform>
             </translation>
         </message>
         <message>

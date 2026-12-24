@@ -1,3 +1,9 @@
+wildos-desktop-view (0.1.43) trixie; urgency=medium
+
+  * Latvian: amounts use the right form of the word, as in "2 minutes ago".
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 17:15:00 +0000
+
 wildos-desktop-view (0.1.42) trixie; urgency=medium
 
   * Copies started on the desktop show their progress on the Files taskbar

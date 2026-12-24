@@ -2609,16 +2609,16 @@
         <message numerus="yes">
             <source>%n accepted</source>
             <translation>
-                <numerusform>%n pieņēmuši</numerusform>
                 <numerusform>%n pieņēmis</numerusform>
+                <numerusform>%n pieņēmuši</numerusform>
                 <numerusform>%n pieņēmuši</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n not replied yet</source>
             <translation>
-                <numerusform>%n vēl nav atbildējuši</numerusform>
                 <numerusform>%n vēl nav atbildējis</numerusform>
+                <numerusform>%n vēl nav atbildējuši</numerusform>
                 <numerusform>%n vēl nav atbildējuši</numerusform>
             </translation>
         </message>
@@ -4177,8 +4177,8 @@ Pārvietot kontu uz augšu vai uz leju: Alt+Up, Alt+Down</translation>
         <message numerus="yes">
             <source>Move %n messages</source>
             <translation>
-                <numerusform>Pārvietot %n ziņojumus</numerusform>
                 <numerusform>Pārvietot %n ziņojumu</numerusform>
+                <numerusform>Pārvietot %n ziņojumus</numerusform>
                 <numerusform>Pārvietot %n ziņojumus</numerusform>
             </translation>
         </message>
@@ -4529,9 +4529,9 @@ tika izlasīts %4.</translation>
         <message numerus="yes">
             <source>%n new messages</source>
             <translation>
-                <numerusform>%n jaunu ziņojumu</numerusform>
                 <numerusform>%n jauns ziņojums</numerusform>
                 <numerusform>%n jauni ziņojumi</numerusform>
+                <numerusform>%n jaunu ziņojumu</numerusform>
             </translation>
         </message>
         <message>

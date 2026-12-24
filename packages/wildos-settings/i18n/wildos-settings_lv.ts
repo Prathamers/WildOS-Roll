@@ -7200,9 +7200,9 @@
         <message numerus="yes">
             <source>%n more apps</source>
             <translation>
-                <numerusform>Vēl %n lietotņu</numerusform>
                 <numerusform>Vēl %n lietotne</numerusform>
                 <numerusform>Vēl %n lietotnes</numerusform>
+                <numerusform>Vēl %n lietotņu</numerusform>
             </translation>
         </message>
         <message>
@@ -7862,9 +7862,9 @@
         <message numerus="yes">
             <source>%n minutes</source>
             <translation>
-                <numerusform>%n minūšu</numerusform>
                 <numerusform>%n minūte</numerusform>
                 <numerusform>%n minūtes</numerusform>
+                <numerusform>%n minūšu</numerusform>
             </translation>
         </message>
         <message>
@@ -7874,9 +7874,9 @@
         <message numerus="yes">
             <source>%n hours</source>
             <translation>
-                <numerusform>%n stundu</numerusform>
                 <numerusform>%n stunda</numerusform>
                 <numerusform>%n stundas</numerusform>
+                <numerusform>%n stundu</numerusform>
             </translation>
         </message>
         <message>
@@ -8674,9 +8674,9 @@
         <message numerus="yes">
             <source>%n seconds</source>
             <translation>
-                <numerusform>%n sekunžu</numerusform>
                 <numerusform>%n sekunde</numerusform>
                 <numerusform>%n sekundes</numerusform>
+                <numerusform>%n sekunžu</numerusform>
             </translation>
         </message>
         <message>
@@ -9142,9 +9142,9 @@
         <message numerus="yes">
             <source>%n errors</source>
             <translation>
-                <numerusform>%n kļūdu</numerusform>
                 <numerusform>%n kļūda</numerusform>
                 <numerusform>%n kļūdas</numerusform>
+                <numerusform>%n kļūdu</numerusform>
             </translation>
         </message>
         <message>
@@ -14607,9 +14607,9 @@
         <message numerus="yes">
             <source>%n minutes</source>
             <translation>
-                <numerusform>%n minūšu</numerusform>
                 <numerusform>%n minūte</numerusform>
                 <numerusform>%n minūtes</numerusform>
+                <numerusform>%n minūšu</numerusform>
             </translation>
         </message>
         <message>
@@ -14619,9 +14619,9 @@
         <message numerus="yes">
             <source>%n seconds</source>
             <translation>
-                <numerusform>%n sekunžu</numerusform>
                 <numerusform>%n sekunde</numerusform>
                 <numerusform>%n sekundes</numerusform>
+                <numerusform>%n sekunžu</numerusform>
             </translation>
         </message>
         <message>
@@ -14690,9 +14690,9 @@
         <message numerus="yes">
             <source>%n minutes</source>
             <translation>
-                <numerusform>%n minūšu</numerusform>
                 <numerusform>%n minūte</numerusform>
                 <numerusform>%n minūtes</numerusform>
+                <numerusform>%n minūšu</numerusform>
             </translation>
         </message>
         <message>
@@ -14702,9 +14702,9 @@
         <message numerus="yes">
             <source>%n hours</source>
             <translation>
-                <numerusform>%n stundu</numerusform>
                 <numerusform>%n stunda</numerusform>
                 <numerusform>%n stundas</numerusform>
+                <numerusform>%n stundu</numerusform>
             </translation>
         </message>
         <message>
@@ -16408,8 +16408,8 @@
         <message numerus="yes">
             <source>Checked in %n seconds. Nothing was changed.</source>
             <translation>
-                <numerusform>Pārbaudīts %n sekundēs. Nekas netika mainīts.</numerusform>
                 <numerusform>Pārbaudīts %n sekundē. Nekas netika mainīts.</numerusform>
+                <numerusform>Pārbaudīts %n sekundēs. Nekas netika mainīts.</numerusform>
                 <numerusform>Pārbaudīts %n sekundēs. Nekas netika mainīts.</numerusform>
             </translation>
         </message>
@@ -23927,8 +23927,8 @@
         <message numerus="yes">
             <source>Pause for %n weeks</source>
             <translation>
-                <numerusform>Pauzēt uz %n nedēļām</numerusform>
                 <numerusform>Pauzēt uz %n nedēļu</numerusform>
+                <numerusform>Pauzēt uz %n nedēļām</numerusform>
                 <numerusform>Pauzēt uz %n nedēļām</numerusform>
             </translation>
         </message>
@@ -24892,9 +24892,9 @@
         <message numerus="yes">
             <source>%n game(s) in Steam</source>
             <translation>
-                <numerusform>%n spēļu Steam</numerusform>
                 <numerusform>%n spēle Steam</numerusform>
                 <numerusform>%n spēles Steam</numerusform>
+                <numerusform>%n spēļu Steam</numerusform>
             </translation>
         </message>
         <message>
