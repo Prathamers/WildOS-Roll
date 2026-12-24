@@ -1,0 +1,11 @@
+[Unit]
+Description=Huge pages for apps while a game runs
+ConditionPathExists=/usr/libexec/wildos/memory-mode
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStartPre=/usr/bin/touch /run/wildos-game-memory
+ExecStart=/usr/libexec/wildos/memory-mode
+ExecStopPost=-/usr/bin/unlink /run/wildos-game-memory
+ExecStopPost=/usr/libexec/wildos/memory-mode

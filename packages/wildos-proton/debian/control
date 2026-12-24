@@ -20,6 +20,7 @@ Depends:
  ${shlibs:Depends},
  python3,
  power-profiles-daemon,
+ wildos-base (>= 0.1.50),
  ntfs-3g,
  util-linux,
  policykit-1 | polkitd,

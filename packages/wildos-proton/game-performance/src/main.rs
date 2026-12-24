@@ -39,6 +39,10 @@
 //! the person at the PC start that one unit without a password. The kernel
 //! goes back to its own scheduler when the unit stops, or if it stalls.
 //!
+//! It starts wildos-game-memory.service the same way, always: 2 MB memory
+//! pages for everything while a game runs, which wildos-base otherwise keeps
+//! for apps that ask and the Best performance power mode.
+//!
 //! It runs all session on every PC, so it is a small native program that
 //! sleeps between checks rather than an interpreter with a main loop.
 
@@ -63,6 +67,8 @@ const NOTIFY: (&str, &str) = ("org.freedesktop.Notifications", "/org/freedesktop
 const WINMODE: (&str, &str) = ("org.wildos.WindowsMode1", "/org/wildos/WindowsMode1");
 const SYSTEMD: (&str, &str) = ("org.freedesktop.systemd1", "/org/freedesktop/systemd1");
 const SCHEDULER: &str = "wildos-game-scheduler.service";
+const MEMORY: &str = "wildos-game-memory.service";
+const MEMORY_ON: &str = "/run/wildos-game-memory";
 // Windows mode's shutdown waits for Windows itself, up to its own limit.
 const WINDOWS_TIMEOUT: Duration = Duration::from_secs(900);
 // How long a game is held back for Windows at most.
@@ -251,6 +257,9 @@ impl GameMode {
             return;
         }
         self.app = Some(app.to_owned());
+        // Before the game has filled its memory: pages already handed out
+        // small are only gathered into large ones slowly.
+        self.unit("StartUnit", MEMORY);
         self.shut_windows();
         // power-profiles-daemon can take many seconds to answer while it
         // switches profile, so the reply is waited for alongside the checks
@@ -294,6 +303,7 @@ impl GameMode {
         }
         // First, as changing the power profile back can take seconds.
         self.schedule(false);
+        self.unit("StopUnit", MEMORY);
         if let Some(cookie) = self.profile.take() {
             self.release(cookie);
         }
@@ -375,15 +385,15 @@ impl GameMode {
             return;
         }
         self.scheduler = on;
-        self.scheduler_unit(if on { "StartUnit" } else { "StopUnit" });
+        self.unit(if on { "StartUnit" } else { "StopUnit" }, SCHEDULER);
     }
 
-    fn scheduler_unit(&self, method: &str) {
+    fn unit(&self, method: &str, unit: &str) {
         let msg = Message::new_method_call(SYSTEMD.0, SYSTEMD.1, "org.freedesktop.systemd1.Manager", method)
             .expect("valid D-Bus names")
-            .append2(SCHEDULER, "replace");
+            .append2(unit, "replace");
         if let Err(e) = self.system.send_with_reply_and_block(msg, TIMEOUT) {
-            eprintln!("wildos-game-performance: {method} {SCHEDULER}: {}", e.message().unwrap_or("failed"));
+            eprintln!("wildos-game-performance: {method} {unit}: {}", e.message().unwrap_or("failed"));
         }
     }
 
@@ -540,7 +550,10 @@ fn main() {
     let _ = fs::remove_file(marker());
     // Nor should its scheduler stay on. Asked only when one is loaded.
     if fs::read_to_string("/sys/kernel/sched_ext/state").is_ok_and(|s| s.trim() != "disabled") {
-        hold.scheduler_unit("StopUnit");
+        hold.unit("StopUnit", SCHEDULER);
+    }
+    if PathBuf::from(MEMORY_ON).exists() {
+        hold.unit("StopUnit", MEMORY);
     }
 
     let mut next = Instant::now();

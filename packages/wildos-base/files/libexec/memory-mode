@@ -3,13 +3,21 @@
 # ("always"), which pads every app out to whole 2 MB pages: on a desktop
 # that is hundreds of MB more in use for a little speed. Wild OS gives
 # huge pages only to apps that ask for them ("madvise", as Fedora does),
-# and to everything in the Best performance power mode.
+# and to everything in the Best performance power mode or while a game runs.
+# Windows games under Proton never ask: there, scattered reads over 1.5 GB
+# were 12 to 24% quicker with them on a 12th gen Core.
 set -eu
 THP=/sys/kernel/mm/transparent_hugepage/enabled
 STATE=/var/lib/power-profiles-daemon/state.ini
+# There while wildos-game-memory.service (wildos-proton) is on.
+GAME=/run/wildos-game-memory
 [ -w "$THP" ] || exit 0
 mode=madvise
 if [ -r "$STATE" ] && grep -qx 'Profile=performance' "$STATE"; then
     mode=always
+elif [ -e "$GAME" ]; then
+    # With less than about 12 GB the padding costs a game more than it gains.
+    total=$(awk '/^MemTotal:/ { print $2 }' /proc/meminfo)
+    [ "${total:-0}" -lt 11500000 ] || mode=always
 fi
 echo "$mode" > "$THP"
