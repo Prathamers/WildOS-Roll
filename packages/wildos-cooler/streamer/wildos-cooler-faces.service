@@ -7,6 +7,8 @@ After=graphical-session.target
 # once more after one has gone, to take Cooler out of Start.
 ConditionPathExists=|/dev/wildos-cooler
 ConditionPathExists=|%C/wildos-cooler/offered
+StartLimitIntervalSec=120
+StartLimitBurst=4
 
 [Service]
 Type=exec
@@ -15,8 +17,6 @@ ExecStart=/usr/libexec/wildos/wildos-cooler-faces
 # faces; anything else is worth a few more tries and no more.
 Restart=on-failure
 RestartSec=5
-StartLimitIntervalSec=120
-StartLimitBurst=4
 
 [Install]
 WantedBy=graphical-session.target
