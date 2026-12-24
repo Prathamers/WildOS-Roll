@@ -1,3 +1,11 @@
+wildos-base (0.1.51) trixie; urgency=medium
+
+  * A copy to a USB drive holds at most 64 MB of waiting writes.
+  * No link power saving on MediaTek MT7921 and MT7922 Wi-Fi, which could
+    drop the connection.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 16:56:21 +0000
+
 wildos-base (0.1.50) trixie; urgency=medium
 
   * A kernel memory monitor nothing used is off. It had taken 30 minutes of

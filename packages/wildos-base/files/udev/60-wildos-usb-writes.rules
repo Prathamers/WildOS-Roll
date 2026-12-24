@@ -1,0 +1,4 @@
+# A copy to a slow USB drive may have 64 MB waiting to be written, a quarter
+# of what all drives share (999-wildos-performance.conf), so it can't hold up
+# saving to the other drives and ejecting has less left to finish.
+ACTION=="add|change", SUBSYSTEM=="block", ENV{DEVTYPE}=="disk", ENV{ID_BUS}=="usb", TEST=="bdi/max_bytes", ATTR{bdi/strict_limit}="1", ATTR{bdi/max_bytes}="67108864"

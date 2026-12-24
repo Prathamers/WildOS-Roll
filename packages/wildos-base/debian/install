@@ -34,6 +34,8 @@ files/libexec/fstab-cifs usr/libexec/wildos/
 files/libexec/live-mode-apparmor-needed usr/libexec/wildos/
 files/libexec/update-grub usr/libexec/wildos/
 files/udev/60-wildos-io-scheduler.rules usr/lib/udev/rules.d/
+files/udev/60-wildos-usb-writes.rules usr/lib/udev/rules.d/
+files/modprobe/60-wildos-mt7921.conf usr/lib/modprobe.d/
 files/oomd/wildos.conf usr/lib/systemd/system/user@.service.d/
 files/oomd/oomd.conf usr/lib/systemd/oomd.conf.d/
 files/guest/guest-account usr/libexec/wildos/
