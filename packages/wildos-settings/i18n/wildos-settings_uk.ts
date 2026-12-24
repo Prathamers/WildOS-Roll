@@ -22363,6 +22363,26 @@
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Пошук</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>Значок</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>Поле</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>Відкриває «Пуск», готовий до введення. Шукає програми, файли й параметри на цьому комп'ютері, ніколи в інтернеті</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>Прихована, поки «Пуск» є єдиною кнопкою перед програмами</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

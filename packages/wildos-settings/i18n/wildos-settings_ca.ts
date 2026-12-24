@@ -22348,6 +22348,26 @@
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Cerca</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>Icona</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>Quadre</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>Obre Inici a punt per escriure. Cerca aplicacions, fitxers i configuració en aquest PC, mai a Internet</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>Amagada mentre Inici sigui l'únic botó abans de les aplicacions</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

@@ -1289,6 +1289,10 @@
             <source>Show Ethernet connections</source>
             <translation>Ethernet-Verbindungen anzeigen</translation>
         </message>
+        <message>
+            <source>Dark mode</source>
+            <translation>Dunkler Modus</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>
@@ -5285,6 +5289,14 @@
         <message>
             <source>VPN: Connected to %1</source>
             <translation>VPN: Verbunden mit %1</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Suchen</translation>
+        </message>
+        <message>
+            <source>Taskbar settings</source>
+            <translation>Taskleisteneinstellungen</translation>
         </message>
     </context>
     <context>

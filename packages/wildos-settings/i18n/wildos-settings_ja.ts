@@ -22333,6 +22333,26 @@
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>検索</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>アイコン</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>ボックス</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>すぐに入力できる状態でスタートを開きます。このPCのアプリ、ファイル、設定を検索し、インターネットは検索しません</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>アプリの前にあるボタンがスタートだけのときは非表示になります</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

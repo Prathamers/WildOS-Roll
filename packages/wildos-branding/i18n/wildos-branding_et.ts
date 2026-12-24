@@ -1289,6 +1289,10 @@
             <source>Show Ethernet connections</source>
             <translation>Näita Ethernet-ühendusi</translation>
         </message>
+        <message>
+            <source>Dark mode</source>
+            <translation>Tume režiim</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>
@@ -5285,6 +5289,14 @@
         <message>
             <source>VPN: Connected to %1</source>
             <translation>VPN: Ühendatud, %1</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Otsing</translation>
+        </message>
+        <message>
+            <source>Taskbar settings</source>
+            <translation>Tegumiriba sätted</translation>
         </message>
     </context>
     <context>

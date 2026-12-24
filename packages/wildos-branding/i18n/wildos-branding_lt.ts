@@ -1289,6 +1289,10 @@
             <source>Show Ethernet connections</source>
             <translation>Rodyti Ethernet ryšius</translation>
         </message>
+        <message>
+            <source>Dark mode</source>
+            <translation>Tamsusis režimas</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>
@@ -5287,6 +5291,14 @@
         <message>
             <source>VPN: Connected to %1</source>
             <translation>VPN: Prisijungta prie %1</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Ieškoti</translation>
+        </message>
+        <message>
+            <source>Taskbar settings</source>
+            <translation>Užduočių juostos nustatymai</translation>
         </message>
     </context>
     <context>

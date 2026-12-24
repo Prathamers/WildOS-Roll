@@ -1289,6 +1289,10 @@
             <source>Show Ethernet connections</source>
             <translation>إظهار اتصالات Ethernet</translation>
         </message>
+        <message>
+            <source>Dark mode</source>
+            <translation>الوضع الداكن</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>
@@ -5293,6 +5297,14 @@
         <message>
             <source>VPN: Connected to %1</source>
             <translation>VPN: متصل بـ %1</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>بحث</translation>
+        </message>
+        <message>
+            <source>Taskbar settings</source>
+            <translation>إعدادات شريط المهام</translation>
         </message>
     </context>
     <context>

@@ -8,7 +8,7 @@
 set -u
 
 state=${XDG_STATE_HOME:-$HOME/.local/state}/wildos
-changes="winmode-added:taskbar-winmode.js winmode-left:taskbar-winmode-left.js updates-added:taskbar-updates.js lights-added:taskbar-lights.js phone-added:taskbar-phone.js phone-moved:taskbar-phone-moved.js installs-added:taskbar-installs.js input-added:taskbar-input.js arrange-added:taskbar-arrange.js"
+changes="winmode-added:taskbar-winmode.js winmode-left:taskbar-winmode-left.js updates-added:taskbar-updates.js lights-added:taskbar-lights.js phone-added:taskbar-phone.js phone-moved:taskbar-phone-moved.js installs-added:taskbar-installs.js input-added:taskbar-input.js arrange-added:taskbar-arrange.js search-added:taskbar-search.js"
 
 # The widget each change puts on the bar.
 widget() {

@@ -1289,6 +1289,10 @@
             <source>Show Ethernet connections</source>
             <translation>Ipakita ang mga koneksyon sa Ethernet</translation>
         </message>
+        <message>
+            <source>Dark mode</source>
+            <translation>Dark mode</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>
@@ -5285,6 +5289,14 @@
         <message>
             <source>VPN: Connected to %1</source>
             <translation>VPN: Nakakonekta sa %1</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Maghanap</translation>
+        </message>
+        <message>
+            <source>Taskbar settings</source>
+            <translation>Mga setting ng taskbar</translation>
         </message>
     </context>
     <context>

@@ -22348,6 +22348,26 @@
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>खोजें</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>आइकन</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>बॉक्स</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>टाइप करने के लिए तैयार स्टार्ट खोलता है। यह इस पीसी पर ऐप, फ़ाइलें और सेटिंग खोजता है, इंटरनेट पर कभी नहीं</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>जब आपके ऐप से पहले केवल स्टार्ट बटन हो तब छिपी रहती है</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

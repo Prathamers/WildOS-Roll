@@ -86,19 +86,24 @@ void TaskbarStyle::read()
     const bool battery = taskbar.readEntry("BatteryPercent", false);
     const bool input = taskbar.readEntry("InputIndicator", false);
     const bool taskView = taskbar.readEntry("TaskView", true);
+    QString search = taskbar.readEntry("Search", QStringLiteral("off"));
+    if (search != QLatin1String("icon") && search != QLatin1String("box")) {
+        search = QStringLiteral("off");
+    }
     const bool appsDivider = taskbar.readEntry("AppsDivider", true);
     const bool securityIcon = taskbar.readEntry("SecurityIcon", true);
     const bool updatesIcon = taskbar.readEntry("UpdatesIcon", true);
     const bool phoneIcon = taskbar.readEntry("PhoneIcon", true);
     const bool arrangeIcon = taskbar.readEntry("ArrangeIcon", true);
     if (seconds != m_clockSeconds || longDate != m_clockLongDate || battery != m_batteryPercent || input != m_inputIndicator
-        || taskView != m_taskView || appsDivider != m_appsDivider || securityIcon != m_securityIcon
+        || taskView != m_taskView || search != m_search || appsDivider != m_appsDivider || securityIcon != m_securityIcon
         || updatesIcon != m_updatesIcon || phoneIcon != m_phoneIcon || arrangeIcon != m_arrangeIcon) {
         m_clockSeconds = seconds;
         m_clockLongDate = longDate;
         m_batteryPercent = battery;
         m_inputIndicator = input;
         m_taskView = taskView;
+        m_search = search;
         m_appsDivider = appsDivider;
         m_securityIcon = securityIcon;
         m_updatesIcon = updatesIcon;

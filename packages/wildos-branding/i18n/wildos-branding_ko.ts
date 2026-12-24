@@ -1289,6 +1289,10 @@
             <source>Show Ethernet connections</source>
             <translation>Ethernet 연결 표시</translation>
         </message>
+        <message>
+            <source>Dark mode</source>
+            <translation>어두운 모드</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>
@@ -5283,6 +5287,14 @@
         <message>
             <source>VPN: Connected to %1</source>
             <translation>VPN: %1에 연결됨</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>검색</translation>
+        </message>
+        <message>
+            <source>Taskbar settings</source>
+            <translation>작업 표시줄 설정</translation>
         </message>
     </context>
     <context>

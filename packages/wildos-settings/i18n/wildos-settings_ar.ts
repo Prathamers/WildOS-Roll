@@ -22408,6 +22408,26 @@
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>بحث</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>أيقونة</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>مربع</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>يفتح ابدأ جاهزًا للكتابة. يبحث عن التطبيقات والملفات والإعدادات على هذا الكمبيوتر، ولا يبحث على الإنترنت أبدًا</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>مخفي ما دام زر ابدأ هو الزر الوحيد قبل تطبيقاتك</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

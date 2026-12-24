@@ -22348,6 +22348,26 @@
             <source>%1%</source>
             <translation>%1 %</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Haku</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>Kuvake</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>Kenttä</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>Avaa Käynnistä-valikon valmiina kirjoittamiseen. Etsii sovelluksia, tiedostoja ja asetuksia tästä tietokoneesta, ei koskaan internetistä</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>Piilotettu, kun Käynnistä on ainoa painike ennen sovelluksia</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

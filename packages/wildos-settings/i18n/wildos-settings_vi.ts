@@ -22333,6 +22333,26 @@
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Tìm kiếm</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>Biểu tượng</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>Ô</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>Mở Bắt đầu sẵn sàng để gõ. Tìm ứng dụng, tệp và cài đặt trên PC này, không bao giờ tìm trên internet</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>Ẩn khi Bắt đầu là nút duy nhất trước các ứng dụng</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

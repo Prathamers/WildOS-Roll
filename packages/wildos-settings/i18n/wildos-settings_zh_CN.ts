@@ -22333,6 +22333,26 @@
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>搜索</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>图标</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>搜索框</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>打开“开始”，可直接输入。只查找这台电脑上的应用、文件和设置，从不搜索互联网</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>当应用前只有“开始”按钮时隐藏</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

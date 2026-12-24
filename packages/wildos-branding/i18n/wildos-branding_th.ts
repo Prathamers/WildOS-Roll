@@ -1289,6 +1289,10 @@
             <source>Show Ethernet connections</source>
             <translation>แสดงการเชื่อมต่อ Ethernet</translation>
         </message>
+        <message>
+            <source>Dark mode</source>
+            <translation>โหมดมืด</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>
@@ -5283,6 +5287,14 @@
         <message>
             <source>VPN: Connected to %1</source>
             <translation>VPN: เชื่อมต่อกับ %1</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>ค้นหา</translation>
+        </message>
+        <message>
+            <source>Taskbar settings</source>
+            <translation>การตั้งค่าแถบงาน</translation>
         </message>
     </context>
     <context>

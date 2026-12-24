@@ -1,0 +1,20 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "dev@wildos.io",
+                "Name": "Wild OS"
+            }
+        ],
+        "Category": "Windows and Tasks",
+        "Description": "Finds apps, files and settings on this PC",
+        "Icon": "edit-find",
+        "Id": "org.wildos.search",
+        "License": "GPL-3.0-or-later",
+        "Name": "Search",
+        "Version": "0.1.0",
+        "Website": "https://wildos.io"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

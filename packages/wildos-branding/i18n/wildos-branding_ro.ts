@@ -1289,6 +1289,10 @@
             <source>Show Ethernet connections</source>
             <translation>Afișare conexiuni Ethernet</translation>
         </message>
+        <message>
+            <source>Dark mode</source>
+            <translation>Mod întunecat</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>
@@ -5287,6 +5291,14 @@
         <message>
             <source>VPN: Connected to %1</source>
             <translation>VPN: Conectat la %1</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Căutare</translation>
+        </message>
+        <message>
+            <source>Taskbar settings</source>
+            <translation>Setările barei de activități</translation>
         </message>
     </context>
     <context>

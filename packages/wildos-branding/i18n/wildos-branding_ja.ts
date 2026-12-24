@@ -1289,6 +1289,10 @@
             <source>Show Ethernet connections</source>
             <translation>Ethernet 接続を表示</translation>
         </message>
+        <message>
+            <source>Dark mode</source>
+            <translation>ダーク モード</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>
@@ -5283,6 +5287,14 @@
         <message>
             <source>VPN: Connected to %1</source>
             <translation>VPN: %1 に接続済み</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>検索</translation>
+        </message>
+        <message>
+            <source>Taskbar settings</source>
+            <translation>タスクバーの設定</translation>
         </message>
     </context>
     <context>

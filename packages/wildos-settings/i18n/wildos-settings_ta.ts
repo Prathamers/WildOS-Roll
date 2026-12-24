@@ -22348,6 +22348,26 @@
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>தேடு</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>ஐகான்</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>பெட்டி</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>தட்டச்சு செய்யத் தயாராக தொடக்கத்தைத் திறக்கும். இந்த கணினியில் உள்ள பயன்பாடுகள், கோப்புகள், அமைப்புகளைத் தேடும், இணையத்தில் ஒருபோதும் தேடாது</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>உங்கள் பயன்பாடுகளுக்கு முன் தொடக்கம் பொத்தான் மட்டும் இருக்கும்போது மறைக்கப்படும்</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

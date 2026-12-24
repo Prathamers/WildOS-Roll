@@ -59,6 +59,14 @@ PageScroll {
         { key: "AppsDivider", title: qsTr("Show the line before your apps"), description: qsTr("The divider between Start and the app icons") }
     ]
 
+    // Search beside Start: "off", "icon" or "box".
+    readonly property string searchLook: {
+        revision;
+        return String(System.config("wildosrc", "Taskbar", "Search", "off"));
+    }
+    // With Start alone the taskbar leaves the line out whatever is chosen.
+    readonly property bool startAlone: searchLook === "off" && !taskbarOption("TaskView", true)
+
     readonly property var clockOptions: [
         { key: "ClockSeconds", title: qsTr("Show seconds in the clock") },
         { key: "ClockLongDate", title: qsTr("Show the full date"), description: qsTr("The day of the week and the month written out") },
@@ -578,19 +586,40 @@ PageScroll {
             Column {
                 width: parent.width
 
+                UI.SettingRow {
+                    title: qsTr("Search")
+                    description: qsTr("Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet")
+
+                    Segmented {
+                        anchors.verticalCenter: parent.verticalCenter
+                        Accessible.role: Accessible.Grouping
+                        Accessible.name: qsTr("Search")
+                        // The rail at the left or right has no room for the box.
+                        options: [{ value: "off", text: qsTr("Off") }, { value: "icon", text: qsTr("Icon") }]
+                            .concat(page.upright ? [] : [{ value: "box", text: qsTr("Box") }])
+                        value: page.upright && page.searchLook === "box" ? "icon" : page.searchLook
+                        onPicked: value => {
+                            System.setConfig("wildosrc", "Taskbar", "Search", value);
+                            page.revision++;
+                        }
+                    }
+                }
+
                 Repeater {
                     model: page.buttonOptions
 
                     UI.SettingRow {
                         id: buttonRow
                         required property var modelData
+                        readonly property bool moot: modelData.key === "AppsDivider" && page.startAlone
                         title: modelData.title
-                        description: modelData.description
-                        status: page.taskbarOption(modelData.key, true) ? qsTr("On") : qsTr("Off")
+                        description: moot ? qsTr("Hidden while Start is the only button before your apps") : modelData.description
+                        status: !moot && page.taskbarOption(modelData.key, true) ? qsTr("On") : qsTr("Off")
 
                         UI.Toggle {
                             anchors.verticalCenter: parent.verticalCenter
-                            checked: page.taskbarOption(buttonRow.modelData.key, true)
+                            enabled: !buttonRow.moot
+                            checked: !buttonRow.moot && page.taskbarOption(buttonRow.modelData.key, true)
                             Accessible.name: buttonRow.modelData.title
                             onToggled: page.setTaskbarOption(buttonRow.modelData.key, checked)
                         }

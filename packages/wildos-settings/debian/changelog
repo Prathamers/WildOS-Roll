@@ -6,6 +6,8 @@ wildos-settings (0.1.321) trixie; urgency=medium
     it, and stays off battery power on laptops (#232).
   * Updates shows when the last automatic install ran and how it went, and
     which app held up an automatic restart.
+  * wildos-auto-theme --set dark|light switches the theme for quick settings.
+  * Personalisation > Taskbar can put Search beside Start.
 
  -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 12:00:00 +0000
 

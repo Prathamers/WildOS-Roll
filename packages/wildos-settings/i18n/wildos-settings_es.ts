@@ -22348,6 +22348,26 @@
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Buscar</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>Icono</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>Cuadro</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>Abre Inicio listo para escribir. Busca aplicaciones, archivos y ajustes en este PC, nunca en Internet</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>Oculta mientras Inicio sea el único botón antes de las aplicaciones</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

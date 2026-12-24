@@ -72,6 +72,7 @@ function makeCopy(screen) {
     spacer.writeConfig("length", 1);
 
     bar.addWidget("org.wildos.start");
+    bar.addWidget("org.wildos.search");
     bar.addWidget("org.wildos.taskview");
 
     var divider = bar.addWidget("org.wildos.divider");

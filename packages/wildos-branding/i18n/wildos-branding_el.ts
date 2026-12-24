@@ -1289,6 +1289,10 @@
             <source>Show Ethernet connections</source>
             <translation>Εμφάνιση συνδέσεων Ethernet</translation>
         </message>
+        <message>
+            <source>Dark mode</source>
+            <translation>Σκούρα λειτουργία</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>
@@ -5285,6 +5289,14 @@
         <message>
             <source>VPN: Connected to %1</source>
             <translation>VPN: Συνδεδεμένο με %1</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Αναζήτηση</translation>
+        </message>
+        <message>
+            <source>Taskbar settings</source>
+            <translation>Ρυθμίσεις της γραμμής εργασιών</translation>
         </message>
     </context>
     <context>

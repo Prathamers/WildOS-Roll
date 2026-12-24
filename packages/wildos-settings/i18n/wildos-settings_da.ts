@@ -22348,6 +22348,26 @@
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Søg</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>Ikon</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>Felt</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>Åbner Start klar til at skrive. Den søger efter apps, filer og indstillinger på denne pc, aldrig på internettet</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>Skjult, når Start er den eneste knap før dine apps</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

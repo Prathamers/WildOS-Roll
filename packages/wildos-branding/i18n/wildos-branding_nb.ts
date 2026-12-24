@@ -1289,6 +1289,10 @@
             <source>Show Ethernet connections</source>
             <translation>Vis Ethernet-tilkoblinger</translation>
         </message>
+        <message>
+            <source>Dark mode</source>
+            <translation>Mørk modus</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>
@@ -5285,6 +5289,14 @@
         <message>
             <source>VPN: Connected to %1</source>
             <translation>VPN: Koblet til %1</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Søk</translation>
+        </message>
+        <message>
+            <source>Taskbar settings</source>
+            <translation>Innstillinger for oppgavelinjen</translation>
         </message>
     </context>
     <context>

@@ -22348,6 +22348,26 @@
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Търсене</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>Икона</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>Поле</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>Отваря Старт, готов за писане. Търси приложения, файлове и настройки на този компютър, никога в интернет</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>Скрита, докато Старт е единственият бутон преди приложенията</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

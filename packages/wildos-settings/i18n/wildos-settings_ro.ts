@@ -22363,6 +22363,26 @@
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Căutare</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>Pictogramă</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>Casetă</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>Deschide Start gata de tastare. Caută aplicații, fișiere și setări pe acest PC, niciodată pe internet</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>Ascunsă cât timp Start este singurul buton înaintea aplicațiilor</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

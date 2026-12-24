@@ -22348,6 +22348,26 @@
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Zoeken</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>Pictogram</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>Vak</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>Opent Start, klaar om te typen. Zoekt apps, bestanden en instellingen op deze pc, nooit op internet</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>Verborgen zolang Start de enige knop voor je apps is</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

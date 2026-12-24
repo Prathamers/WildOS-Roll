@@ -22348,6 +22348,26 @@
             <source>%1%</source>
             <translation>%1 %</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Rechercher</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>Icône</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>Zone</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>Ouvre Démarrer, prêt pour la saisie. Recherche des applications, des fichiers et des paramètres sur ce PC, jamais sur Internet</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>Masquée tant que Démarrer est le seul bouton avant vos applications</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

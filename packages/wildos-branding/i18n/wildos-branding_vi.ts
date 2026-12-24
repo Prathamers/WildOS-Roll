@@ -1289,6 +1289,10 @@
             <source>Show Ethernet connections</source>
             <translation>Hiện kết nối Ethernet</translation>
         </message>
+        <message>
+            <source>Dark mode</source>
+            <translation>Chế độ tối</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>
@@ -5283,6 +5287,14 @@
         <message>
             <source>VPN: Connected to %1</source>
             <translation>VPN: Đã kết nối với %1</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Tìm kiếm</translation>
+        </message>
+        <message>
+            <source>Taskbar settings</source>
+            <translation>Cài đặt thanh tác vụ</translation>
         </message>
     </context>
     <context>

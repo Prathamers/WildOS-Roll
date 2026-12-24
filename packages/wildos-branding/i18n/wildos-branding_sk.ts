@@ -1289,6 +1289,10 @@
             <source>Show Ethernet connections</source>
             <translation>Zobraziť pripojenia Ethernet</translation>
         </message>
+        <message>
+            <source>Dark mode</source>
+            <translation>Tmavý režim</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>
@@ -5287,6 +5291,14 @@
         <message>
             <source>VPN: Connected to %1</source>
             <translation>VPN: Pripojené k %1</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Hľadať</translation>
+        </message>
+        <message>
+            <source>Taskbar settings</source>
+            <translation>Nastavenia panela úloh</translation>
         </message>
     </context>
     <context>

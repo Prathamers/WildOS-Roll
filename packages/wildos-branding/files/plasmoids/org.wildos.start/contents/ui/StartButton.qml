@@ -14,6 +14,19 @@ MouseArea {
     required property PlasmoidItem launcher
 
     property bool wasExpanded: false
+    // Start closes by itself as the Search button beside it is pressed, so
+    // whether it was open is taken from just before.
+    property bool searchCloses: false
+    property double closedAt: 0
+
+    Connections {
+        target: button.launcher
+        function onExpandedChanged(): void {
+            if (!button.launcher.expanded) {
+                button.closedAt = Date.now();
+            }
+        }
+    }
     // The taskbar's size (Settings > Personalisation > Taskbar): 1 at
     // Standard, and everything here in proportion.
     readonly property real s: WildOS.TaskbarStyle.scale
@@ -54,6 +67,20 @@ MouseArea {
     Connections {
         target: WildOS.ShellRequests
         function onOpenRequested(what: string, screen: string): void {
+            // The Search button on this screen's taskbar (org.wildos.search):
+            // Start opens with its search box ready to type in.
+            if (what === "searchpressed" || what === "search") {
+                if (screen !== button.screenName) {
+                    return;
+                }
+                if (what === "searchpressed") {
+                    button.searchCloses = button.launcher.expanded || Date.now() - button.closedAt < 250;
+                } else {
+                    button.launcher.expanded = !button.searchCloses;
+                    button.searchCloses = false;
+                }
+                return;
+            }
             if (what !== "startmenu" && what !== "multitasking") {
                 return;
             }

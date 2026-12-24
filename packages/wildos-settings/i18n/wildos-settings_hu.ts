@@ -22333,6 +22333,26 @@
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Keresés</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>Ikon</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>Mező</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>Megnyitja a Start menüt, gépelésre készen. Alkalmazásokat, fájlokat és beállításokat keres ezen a gépen, soha nem az interneten</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>Rejtve, amíg a Start az egyetlen gomb az alkalmazások előtt</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

@@ -1289,6 +1289,10 @@
             <source>Show Ethernet connections</source>
             <translation>Rādīt Ethernet savienojumus</translation>
         </message>
+        <message>
+            <source>Dark mode</source>
+            <translation>Tumšais režīms</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>
@@ -5287,6 +5291,14 @@
         <message>
             <source>VPN: Connected to %1</source>
             <translation>VPN: Savienots ar %1</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Meklēt</translation>
+        </message>
+        <message>
+            <source>Taskbar settings</source>
+            <translation>Uzdevumjoslas iestatījumi</translation>
         </message>
     </context>
     <context>

@@ -5,6 +5,9 @@ wildos-branding (0.1.296) trixie; urgency=medium
     (#513).
   * The Wi-Fi list keeps the chosen network's buttons open while it
     re-sorts, and a right click shows Forget too (#506).
+  * Quick settings has a Dark mode button.
+  * Search can sit beside Start on the taskbar, as an icon or a box.
+  * The line before the apps goes when Start is the only button there.
 
  -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 13:10:00 +0000
 

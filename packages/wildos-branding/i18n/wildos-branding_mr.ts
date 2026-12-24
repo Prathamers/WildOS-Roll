@@ -1289,6 +1289,10 @@
             <source>Show Ethernet connections</source>
             <translation>Ethernet कनेक्शन्स दाखवा</translation>
         </message>
+        <message>
+            <source>Dark mode</source>
+            <translation>डार्क मोड</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>
@@ -5285,6 +5289,14 @@
         <message>
             <source>VPN: Connected to %1</source>
             <translation>VPN: %1 शी कनेक्ट केले</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>शोधा</translation>
+        </message>
+        <message>
+            <source>Taskbar settings</source>
+            <translation>टास्कबार सेटिंग्ज</translation>
         </message>
     </context>
     <context>

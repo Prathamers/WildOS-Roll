@@ -22333,6 +22333,26 @@
             <source>%1%</source>
             <translation>%%1</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Ara</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>Simge</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>Kutu</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>Başlat'ı yazmaya hazır açar. Bu bilgisayardaki uygulamaları, dosyaları ve ayarları arar, internette asla aramaz</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>Uygulamalarınızdan önceki tek düğme Başlat olduğunda gizlenir</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

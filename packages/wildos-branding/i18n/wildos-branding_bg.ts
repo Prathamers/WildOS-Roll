@@ -1289,6 +1289,10 @@
             <source>Show Ethernet connections</source>
             <translation>Показване на Ethernet връзките</translation>
         </message>
+        <message>
+            <source>Dark mode</source>
+            <translation>Тъмен режим</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>
@@ -5285,6 +5289,14 @@
         <message>
             <source>VPN: Connected to %1</source>
             <translation>VPN: Свързан с %1</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Търсене</translation>
+        </message>
+        <message>
+            <source>Taskbar settings</source>
+            <translation>Настройки на лентата на задачите</translation>
         </message>
     </context>
     <context>

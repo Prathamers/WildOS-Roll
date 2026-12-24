@@ -22348,6 +22348,26 @@
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Otsing</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>Ikoon</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>Kast</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>Avab Stardi, kuhu saab kohe kirjutada. Otsib rakendusi, faile ja sätteid sellest arvutist, mitte kunagi internetist</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>Peidetud, kui Start on ainus nupp enne rakendusi</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

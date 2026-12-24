@@ -22333,6 +22333,26 @@
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>ค้นหา</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>ไอคอน</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>กล่อง</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>เปิดเมนูเริ่มให้พร้อมพิมพ์ ค้นหาแอป ไฟล์ และการตั้งค่าบนพีซีเครื่องนี้ ไม่ค้นหาบนอินเทอร์เน็ต</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>ซ่อนไว้เมื่อปุ่มเริ่มเป็นปุ่มเดียวที่อยู่ก่อนแอปของคุณ</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

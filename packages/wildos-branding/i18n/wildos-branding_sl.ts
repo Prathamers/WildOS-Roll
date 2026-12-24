@@ -1289,6 +1289,10 @@
             <source>Show Ethernet connections</source>
             <translation>Pokaži povezave Ethernet</translation>
         </message>
+        <message>
+            <source>Dark mode</source>
+            <translation>Temni način</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>
@@ -5289,6 +5293,14 @@
         <message>
             <source>VPN: Connected to %1</source>
             <translation>VPN: Povezano z %1</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Iskanje</translation>
+        </message>
+        <message>
+            <source>Taskbar settings</source>
+            <translation>Nastavitve opravilne vrstice</translation>
         </message>
     </context>
     <context>

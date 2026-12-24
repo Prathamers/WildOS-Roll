@@ -22348,6 +22348,26 @@
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Αναζήτηση</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>Εικονίδιο</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>Πλαίσιο</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>Ανοίγει την Έναρξη έτοιμη για πληκτρολόγηση. Αναζητά εφαρμογές, αρχεία και ρυθμίσεις σε αυτόν τον υπολογιστή, ποτέ στο διαδίκτυο</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>Κρυφή όσο η Έναρξη είναι το μόνο κουμπί πριν από τις εφαρμογές σας</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

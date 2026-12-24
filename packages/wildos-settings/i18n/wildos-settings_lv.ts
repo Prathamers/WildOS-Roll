@@ -22363,6 +22363,26 @@
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Meklēt</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>Ikona</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>Lodziņš</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>Atver sākuma izvēlni, gatavu rakstīšanai. Meklē lietotnes, failus un iestatījumus šajā datorā, nekad internetā</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>Paslēpta, kamēr sākuma poga ir vienīgā pirms lietotnēm</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

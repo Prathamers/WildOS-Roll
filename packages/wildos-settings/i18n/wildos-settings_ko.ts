@@ -22333,6 +22333,26 @@
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>검색</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>아이콘</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>상자</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>바로 입력할 수 있게 시작을 엽니다. 이 PC의 앱, 파일, 설정만 찾고 인터넷은 검색하지 않습니다</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>앱 앞에 시작 버튼만 있으면 숨겨집니다</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

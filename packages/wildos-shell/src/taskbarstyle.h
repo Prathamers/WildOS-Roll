@@ -43,6 +43,8 @@ class TaskbarStyle : public QObject
     Q_PROPERTY(bool batteryPercent READ batteryPercent NOTIFY itemsChanged)
     Q_PROPERTY(bool inputIndicator READ inputIndicator NOTIFY itemsChanged)
     Q_PROPERTY(bool taskView READ taskView NOTIFY itemsChanged)
+    // Search beside Start: "off", "icon" or "box".
+    Q_PROPERTY(QString search READ search NOTIFY itemsChanged)
     Q_PROPERTY(bool appsDivider READ appsDivider NOTIFY itemsChanged)
     Q_PROPERTY(bool securityIcon READ securityIcon NOTIFY itemsChanged)
     Q_PROPERTY(bool updatesIcon READ updatesIcon NOTIFY itemsChanged)
@@ -82,6 +84,7 @@ public:
     bool batteryPercent() const { return m_batteryPercent; }
     bool inputIndicator() const { return m_inputIndicator; }
     bool taskView() const { return m_taskView; }
+    QString search() const { return m_search; }
     bool appsDivider() const { return m_appsDivider; }
     bool securityIcon() const { return m_securityIcon; }
     bool updatesIcon() const { return m_updatesIcon; }
@@ -148,6 +151,7 @@ private:
     bool m_batteryPercent = false;
     bool m_inputIndicator = false;
     bool m_taskView = true;
+    QString m_search = QStringLiteral("off");
     bool m_appsDivider = true;
     bool m_securityIcon = true;
     bool m_updatesIcon = true;

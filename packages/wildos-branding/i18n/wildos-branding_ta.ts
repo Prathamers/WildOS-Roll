@@ -1289,6 +1289,10 @@
             <source>Show Ethernet connections</source>
             <translation>Ethernet இணைப்புகளைக் காட்டு</translation>
         </message>
+        <message>
+            <source>Dark mode</source>
+            <translation>இருள் பயன்முறை</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>
@@ -5285,6 +5289,14 @@
         <message>
             <source>VPN: Connected to %1</source>
             <translation>VPN: %1 உடன் இணைக்கப்பட்டுள்ளது</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>தேடு</translation>
+        </message>
+        <message>
+            <source>Taskbar settings</source>
+            <translation>பணிப்பட்டி அமைப்புகள்</translation>
         </message>
     </context>
     <context>

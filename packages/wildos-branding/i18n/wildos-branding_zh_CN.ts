@@ -1289,6 +1289,10 @@
             <source>Show Ethernet connections</source>
             <translation>显示 Ethernet 连接</translation>
         </message>
+        <message>
+            <source>Dark mode</source>
+            <translation>深色模式</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>
@@ -5283,6 +5287,14 @@
         <message>
             <source>VPN: Connected to %1</source>
             <translation>VPN：已连接到 %1</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>搜索</translation>
+        </message>
+        <message>
+            <source>Taskbar settings</source>
+            <translation>任务栏设置</translation>
         </message>
     </context>
     <context>

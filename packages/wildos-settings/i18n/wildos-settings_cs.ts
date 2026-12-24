@@ -22363,6 +22363,26 @@
             <source>%1%</source>
             <translation>%1 %</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Hledat</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>Ikona</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>Pole</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>Otevře Start připravený k psaní. Hledá aplikace, soubory a nastavení v tomto počítači, nikdy na internetu</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>Skrytá, dokud je Start jediným tlačítkem před aplikacemi</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

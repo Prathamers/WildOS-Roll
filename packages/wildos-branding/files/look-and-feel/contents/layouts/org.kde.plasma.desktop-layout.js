@@ -50,6 +50,9 @@ leftSpacer.writeConfig("expanding", "true");
 
 var start = bar.addWidget("org.wildos.start");
 
+// Search, only there once chosen in Settings.
+bar.addWidget("org.wildos.search");
+
 // Task view straight after Start, as on Windows: Overview with the virtual
 // desktops. Win+Tab opens the same view.
 bar.addWidget("org.wildos.taskview");

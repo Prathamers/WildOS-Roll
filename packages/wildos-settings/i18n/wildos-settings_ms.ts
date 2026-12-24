@@ -22333,6 +22333,26 @@
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Cari</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>Ikon</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>Kotak</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>Membuka Mula sedia untuk menaip. Mencari apl, fail dan tetapan pada PC ini, tidak sekali-kali di internet</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>Disembunyikan apabila Mula ialah satu-satunya butang sebelum apl anda</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

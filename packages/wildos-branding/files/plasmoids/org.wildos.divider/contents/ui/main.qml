@@ -15,8 +15,10 @@ PlasmoidItem {
     Plasmoid.backgroundHints: PlasmaCore.Types.NoBackground
     preferredRepresentation: fullRepresentation
     // Only the apps divider (the 28 px one) can be turned off, in Settings >
-    // Personalisation > Taskbar; the status pill keeps its line.
-    Plasmoid.status: Plasmoid.configuration.lineHeight > 24 && WildOS.TaskbarStyle.appsDivider === false
+    // Personalisation > Taskbar; the status pill keeps its line. With Start
+    // alone before the apps there is nothing to set apart, so it goes too.
+    readonly property bool startAlone: WildOS.TaskbarStyle.taskView === false && (WildOS.TaskbarStyle.search ?? "off") === "off"
+    Plasmoid.status: Plasmoid.configuration.lineHeight > 24 && (WildOS.TaskbarStyle.appsDivider === false || startAlone)
         ? PlasmaCore.Types.HiddenStatus : PlasmaCore.Types.ActiveStatus
 
     // The taskbar's size: the line and its margins scale with it.

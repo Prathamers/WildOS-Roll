@@ -1289,6 +1289,10 @@
             <source>Show Ethernet connections</source>
             <translation>Tunjukkan sambungan Ethernet</translation>
         </message>
+        <message>
+            <source>Dark mode</source>
+            <translation>Mod gelap</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>
@@ -5283,6 +5287,14 @@
         <message>
             <source>VPN: Connected to %1</source>
             <translation>VPN: Disambungkan ke %1</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Cari</translation>
+        </message>
+        <message>
+            <source>Taskbar settings</source>
+            <translation>Tetapan bar tugas</translation>
         </message>
     </context>
     <context>

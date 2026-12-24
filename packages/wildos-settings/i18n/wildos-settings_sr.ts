@@ -22363,6 +22363,26 @@
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Претрага</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>Икона</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>Поље</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>Отвара Старт спреман за куцање. Тражи апликације, датотеке и подешавања на овом рачунару, никада на интернету</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>Скривена док је Старт једино дугме пре апликација</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

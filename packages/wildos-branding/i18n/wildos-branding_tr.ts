@@ -1289,6 +1289,10 @@
             <source>Show Ethernet connections</source>
             <translation>Ethernet bağlantılarını göster</translation>
         </message>
+        <message>
+            <source>Dark mode</source>
+            <translation>Koyu mod</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>
@@ -5283,6 +5287,14 @@
         <message>
             <source>VPN: Connected to %1</source>
             <translation>VPN: %1 ağına bağlı</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Ara</translation>
+        </message>
+        <message>
+            <source>Taskbar settings</source>
+            <translation>Görev çubuğu ayarları</translation>
         </message>
     </context>
     <context>

@@ -22348,6 +22348,26 @@
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Maghanap</translation>
+        </message>
+        <message>
+            <source>Icon</source>
+            <translation>Icon</translation>
+        </message>
+        <message>
+            <source>Box</source>
+            <translation>Kahon</translation>
+        </message>
+        <message>
+            <source>Opens Start ready to type. It looks for apps, files and settings on this PC, never on the internet</source>
+            <translation>Binubuksan ang Start na handa nang mag-type. Naghahanap ito ng mga app, file at setting sa PC na ito, hindi kailanman sa internet</translation>
+        </message>
+        <message>
+            <source>Hidden while Start is the only button before your apps</source>
+            <translation>Nakatago habang Start lang ang button bago ang iyong mga app</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>
