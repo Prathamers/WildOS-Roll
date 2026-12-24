@@ -835,6 +835,38 @@
             "description": "Games puts what you have in Steam, Heroic, Lutris, Epic, GOG and itch.io in one library, with artwork, play time and achievements. Start them with the keyboard, the mouse or a controller.",
             "icon": "wildos-games",
             "category": "games",
+            "screenshots": [
+                {
+                    "url": "https://deb.wildos.io/screenshots/org.wildos.games/1-716ac6f2.png",
+                    "caption": "Home opens on the game you played last",
+                    "width": 2080,
+                    "height": 1170
+                },
+                {
+                    "url": "https://deb.wildos.io/screenshots/org.wildos.games/2-34e2af2e.png",
+                    "caption": "Every game you own, from every launcher, in one library",
+                    "width": 2080,
+                    "height": 1170
+                },
+                {
+                    "url": "https://deb.wildos.io/screenshots/org.wildos.games/3-469d0fb0.png",
+                    "caption": "Play time, achievements and captures for each game",
+                    "width": 2080,
+                    "height": 1170
+                },
+                {
+                    "url": "https://deb.wildos.io/screenshots/org.wildos.games/4-79c283f7.png",
+                    "caption": "Move along a row and the whole window becomes that game",
+                    "width": 2080,
+                    "height": 1170
+                },
+                {
+                    "url": "https://deb.wildos.io/screenshots/org.wildos.games/5-bd2ce6cc.png",
+                    "caption": "Right-click a game to play, hide or uninstall it",
+                    "width": 2080,
+                    "height": 1170
+                }
+            ],
             "onlyIfAvailable": true,
             "optional": true
         }

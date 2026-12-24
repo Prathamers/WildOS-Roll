@@ -835,6 +835,15 @@ void Catalog::loadCurated()
         c.icon = o.value(QStringLiteral("icon")).toString();
         c.desktop = o.value(QStringLiteral("desktop")).toString();
         c.category = o.value(QStringLiteral("category")).toString();
+        for (const QJsonValue &shot : o.value(QStringLiteral("screenshots")).toArray()) {
+            const QJsonObject s = shot.toObject();
+            c.screenshots.append({
+                s.value(QStringLiteral("url")).toString(),
+                s.value(QStringLiteral("caption")).toString(),
+                s.value(QStringLiteral("width")).toInt(),
+                s.value(QStringLiteral("height")).toInt(),
+            });
+        }
         // An app from the apps repository (Ganger) is listed only where
         // apt knows its package: a PC whose wildos-base predates that
         // repository has nothing to install it from. Where the repository

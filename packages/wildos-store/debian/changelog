@@ -1,3 +1,9 @@
+wildos-store (0.1.56) trixie; urgency=medium
+
+  * An app of ours can show its pictures before it is installed. Games does.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 15:45:00 +0000
+
 wildos-store (0.1.55) trixie; urgency=medium
 
   * Games is on the Play page before it is installed too.

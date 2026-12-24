@@ -339,6 +339,21 @@ QVariantList StoreApp::screenshots() const
         c = &*r->flat;
     }
     QVariantList out;
+    if (r && r->curated && (!c || c->screenshotsAll().isEmpty())) {
+        for (const Curated::Shot &shot : r->curated->screenshots) {
+            const QVariantMap image{
+                {QStringLiteral("url"), shot.url},
+                {QStringLiteral("width"), shot.width},
+                {QStringLiteral("height"), shot.height},
+            };
+            out << QVariantMap{
+                {QStringLiteral("images"), QVariantList{image}},
+                {QStringLiteral("width"), shot.width},
+                {QStringLiteral("height"), shot.height},
+                {QStringLiteral("caption"), curatedText(shot.caption)},
+            };
+        }
+    }
     if (!c) {
         return out;
     }

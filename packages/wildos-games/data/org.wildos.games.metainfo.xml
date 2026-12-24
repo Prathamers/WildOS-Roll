@@ -31,8 +31,31 @@
   <developer id="io.wildos">
     <name>Wild OS</name>
   </developer>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Home opens on the game you played last</caption>
+      <image type="source" width="2080" height="1170">https://deb.wildos.io/screenshots/org.wildos.games/1-716ac6f2.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Every game you own, from every launcher, in one library</caption>
+      <image type="source" width="2080" height="1170">https://deb.wildos.io/screenshots/org.wildos.games/2-34e2af2e.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Play time, achievements and captures for each game</caption>
+      <image type="source" width="2080" height="1170">https://deb.wildos.io/screenshots/org.wildos.games/3-469d0fb0.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Move along a row and the whole window becomes that game</caption>
+      <image type="source" width="2080" height="1170">https://deb.wildos.io/screenshots/org.wildos.games/4-79c283f7.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Right-click a game to play, hide or uninstall it</caption>
+      <image type="source" width="2080" height="1170">https://deb.wildos.io/screenshots/org.wildos.games/5-bd2ce6cc.png</image>
+    </screenshot>
+  </screenshots>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="0.1.7" date="2026-12-24"/>
     <release version="0.1.6" date="2026-12-24"/>
     <release version="0.1.5" date="2026-12-24"/>
     <release version="0.1.4" date="2026-12-24"/>

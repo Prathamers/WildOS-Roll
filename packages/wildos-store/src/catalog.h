@@ -81,6 +81,15 @@ struct Curated {
     QString icon;
     QString desktop;
     QString category;
+    // Pictures for one of ours that isn't installed: its own metainfo, which
+    // names them too, only comes with the package.
+    struct Shot {
+        QString url;
+        QString caption;
+        int width = 0;
+        int height = 0;
+    };
+    QList<Shot> screenshots;
 };
 
 // One app as the Store shows it, joined from the Wild OS (apt) catalogue,
