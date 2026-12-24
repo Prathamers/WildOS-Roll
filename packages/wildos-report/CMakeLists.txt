@@ -37,6 +37,7 @@ qt_add_qml_module(wildos-report
         src/issuewatch.cpp src/issuewatch.h
         src/parts.cpp src/parts.h
         src/redactor.cpp src/redactor.h
+        src/summary.cpp src/summary.h
         src/sysinfo.cpp src/sysinfo.h
         src/winmodelog.cpp src/winmodelog.h
         src/videos.cpp src/videos.h
@@ -75,6 +76,10 @@ if(WILDOS_REPORT_TESTS)
     target_include_directories(crashtrace-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
     target_link_libraries(crashtrace-test PRIVATE Qt6::Core Qt6::Test)
     add_test(NAME crashtrace COMMAND crashtrace-test)
+    qt_add_executable(summary-test tests/summary_test.cpp src/summary.cpp)
+    target_include_directories(summary-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+    target_link_libraries(summary-test PRIVATE Qt6::Core Qt6::Test)
+    add_test(NAME summary COMMAND summary-test)
 endif()
 
 install(TARGETS wildos-report RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})

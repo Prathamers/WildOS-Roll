@@ -126,6 +126,16 @@ private Q_SLOTS:
         QCOMPARE(r.redact(QStringLiteral("bluetoothd: 3c-84-6a-12-9b-f0 connected")), QStringLiteral("bluetoothd: [mac-1] connected"));
     }
 
+    void drivesNamedByTheirSerialNumber()
+    {
+        Redactor r;
+        QCOMPARE(r.redact(QStringLiteral("no path “/org/freedesktop/UDisks2/drives/TOSHIBA_MQ01UBD100_77N5T92UT”")),
+                 QStringLiteral("no path “/org/freedesktop/UDisks2/drives/TOSHIBA_MQ01UBD100_[serial-1]”"));
+        QCOMPARE(r.redact(QStringLiteral("/dev/disk/by-id/ata-CT500MX500SSD1_1234E5F6A7B8-part2 ready")),
+                 QStringLiteral("/dev/disk/by-id/ata-CT500MX500SSD1_[serial-2]-part2 ready"));
+        QCOMPARE(r.redact(QStringLiteral("/org/freedesktop/UDisks2/drives/")), QStringLiteral("/org/freedesktop/UDisks2/drives/"));
+    }
+
     void serialNumbers()
     {
         Redactor r = redactor();

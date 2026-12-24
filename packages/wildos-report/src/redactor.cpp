@@ -366,6 +366,13 @@ QString Redactor::redact(const QString &text)
         const auto m = it.next();
         claim(spans, taken, m.capturedStart(1), m.capturedLength(1), QStringLiteral("serial"), m.captured(1), Serials);
     }
+    // A drive's name on D-Bus and in /dev/disk/by-id ends in its serial number.
+    static const QRegularExpression drive(QStringLiteral(
+        "(?:/UDisks2/drives/\\w+|/by-id/(?:ata|nvme|scsi|usb)-[\\w.]+)_([A-Za-z0-9]{4,})(?![A-Za-z0-9_])"));
+    for (auto it = drive.globalMatch(text); it.hasNext();) {
+        const auto m = it.next();
+        claim(spans, taken, m.capturedStart(1), m.capturedLength(1), QStringLiteral("serial"), m.captured(1), Serials);
+    }
     static const QRegularExpression iSerial(QStringLiteral("(?<![\\w])iSerial\\s+\\d+\\s+([A-Za-z0-9][A-Za-z0-9_.-]{3,})"));
     for (auto it = iSerial.globalMatch(text); it.hasNext();) {
         const auto m = it.next();

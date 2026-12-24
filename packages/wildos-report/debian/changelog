@@ -1,3 +1,13 @@
+wildos-report (0.1.37) trixie; urgency=medium
+
+  * The issue's own text carries the report's most telling lines: the
+    hardware, what crashed and where, and the errors at the time. A report
+    sent without its zip can then still be looked at. Personal details are
+    replaced as in the zip, and what is left out of the report stays out.
+  * Serial numbers in the names of drives are hidden too.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 16:30:00 +0000
+
 wildos-report (0.1.36) trixie; urgency=medium
 
   * No longer wakes the processor 60 times a second while it is open and

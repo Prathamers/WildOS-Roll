@@ -306,7 +306,8 @@ private:
     static QByteArray zip(const QList<Section> &sections, const QStringList &shots, const QStringList &videos, bool all);
     QString writeZip(const QString &path, bool all);
     QString uniquePath(const QString &folder) const;
-    QString issueBody(const QString &zipName, int budget) const;
+    // `details` is how many characters of Summary::details may go under it.
+    QString issueBody(const QString &zipName, int budget, int details) const;
     void showPreview();
     void setHandoff(const QString &state);
     void watchNext(int seconds);

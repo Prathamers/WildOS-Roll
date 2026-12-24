@@ -1,4 +1,5 @@
 #include "report.h"
+#include "summary.h"
 #include "clockformat.h"
 #include "longdate.h"
 #include "regionlocale.h"
@@ -1662,7 +1663,7 @@ void Report::suggestTitle()
     Q_EMIT titleChanged();
 }
 
-QString Report::issueBody(const QString &zipName, int budget) const
+QString Report::issueBody(const QString &zipName, int budget, int details) const
 {
     const Section *s = section(QStringLiteral("description"));
     QString words = m_description.trimmed();
@@ -1701,6 +1702,14 @@ QString Report::issueBody(const QString &zipName, int budget) const
     const Section *about = section(QStringLiteral("about"));
     if (about && about->included && !SysInfo::model().isEmpty()) {
         lines << QStringLiteral("| PC | %1 |").arg(SysInfo::model());
+    }
+    const auto shown = [this](const char *id) {
+        const Section *s = section(QString::fromLatin1(id));
+        return s && s->included ? s->redacted : QString();
+    };
+    const QString more = Summary::details(shown("about"), shown("crash"), shown("logs"), details);
+    if (!more.isEmpty()) {
+        lines << QString() << more;
     }
     return lines.join(QLatin1Char('\n'));
 }
@@ -1753,16 +1762,23 @@ void Report::openGitHub()
         const QString title = m_title.trimmed().isEmpty() ? QStringLiteral("Problem with %1").arg(partName()) : m_title.trimmed();
         const auto encode = [](const QString &value) { return QString::fromLatin1(QUrl::toPercentEncoding(value)); };
         const QString zipName = QFileInfo(path).fileName();
-        const auto address = [&](int budget) {
-            return issuesUrl + QStringLiteral("/new?title=") + encode(title) + QStringLiteral("&body=") + encode(issueBody(zipName, budget));
+        const auto address = [&](int budget, int details) {
+            return issuesUrl + QStringLiteral("/new?title=") + encode(title) + QStringLiteral("&body=") + encode(issueBody(zipName, budget, details));
         };
         // A long description is cut to fit, and the whole of it is in the zip.
-        QString url = address(-1);
+        // Their own words come before the details from the PC.
+        QString url;
+        for (int details : {3500, 2500, 1500, 800, 0}) {
+            url = address(-1, details);
+            if (url.size() <= urlBudget) {
+                break;
+            }
+        }
         for (int budget = int(m_description.size()); url.size() > urlBudget && budget > 0; budget = budget * 4 / 5) {
-            url = address(budget);
+            url = address(budget, 0);
         }
         if (url.size() > urlBudget) {
-            url = address(0);
+            url = address(0, 0);
         }
         m_handoffUrl = url;
         m_handoffZip = zipName;
@@ -2134,7 +2150,7 @@ bool Report::saveTo(const QUrl &file)
 
 void Report::copyDescription()
 {
-    QString text = issueBody(QString(), -1);
+    QString text = issueBody(QString(), -1, 3500);
     QGuiApplication::clipboard()->setText(text);
     Q_EMIT message(tr("Description copied"));
 }
