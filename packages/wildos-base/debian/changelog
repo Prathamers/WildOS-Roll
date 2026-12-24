@@ -1,3 +1,10 @@
+wildos-base (0.1.47) trixie; urgency=medium
+
+  * "Set time automatically" turned off in Settings stays off after an
+    update, which switched it back on and moved the clock.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 10:15:00 +0000
+
 wildos-base (0.1.46) trixie; urgency=medium
 
   * A TPM that the firmware lists but the kernel never starts holds start-up

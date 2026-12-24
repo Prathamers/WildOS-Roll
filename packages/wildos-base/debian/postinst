@@ -199,19 +199,23 @@ fi
 # The clock is set from a time server (systemd-timesyncd) unless Tor was
 # picked in Settings > Date and time (/etc/wildos/time-tor). Nothing else uses
 # Tor, so it doesn't run in the background then. Before this, no choice meant
-# Tor, so the update moves those PCs over too.
+# Tor, so the update moves those PCs over too. Only that move switches the
+# time server on: "Set time automatically" turned off in Settings leaves
+# systemd-timesyncd disabled, and later updates keep it that way.
 if [ "$1" = "configure" ] && [ ! -e /etc/wildos/time-tor ]; then
     mkdir -p /etc/wildos
     if [ ! -e /etc/wildos/time-server ]; then
         : > /etc/wildos/time-server
         chmod 644 /etc/wildos/time-server
+        systemctl enable systemd-timesyncd.service >/dev/null 2>&1 || true
     fi
-    systemctl enable systemd-timesyncd.service >/dev/null 2>&1 || true
     systemctl disable tor.service >/dev/null 2>&1 || true
     if [ -d /run/systemd/system ]; then
         systemctl stop sdwdate-start-anondate-set-file-watcher.service sdwdate.service || true
         systemctl stop tor.service || true
-        systemctl restart systemd-timesyncd.service || true
+        if systemctl -q is-enabled systemd-timesyncd.service 2>/dev/null; then
+            systemctl restart systemd-timesyncd.service || true
+        fi
     fi
 fi
 
