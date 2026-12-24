@@ -8,4 +8,5 @@ files/systemd/wildos-live.conf etc/systemd/system/sddm.service.d/
 files/session/live-language usr/libexec/wildos-live/
 files/languages usr/share/wildos-live/
 files/systemd/wildos-live-language.service usr/lib/systemd/system/
+files/systemd/wildos-live-messages.service usr/lib/systemd/system/
 files/systemd/user-kwin/wildos-live-locale1.conf usr/lib/systemd/user/plasma-kwin_wayland.service.d/

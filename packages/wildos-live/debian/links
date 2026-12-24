@@ -1,1 +1,2 @@
 usr/lib/systemd/system/wildos-live-language.service etc/systemd/system/multi-user.target.wants/wildos-live-language.service
+usr/lib/systemd/system/wildos-live-messages.service etc/systemd/system/sysinit.target.wants/wildos-live-messages.service

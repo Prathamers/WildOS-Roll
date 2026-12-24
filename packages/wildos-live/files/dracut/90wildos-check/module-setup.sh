@@ -16,4 +16,7 @@ install() {
     inst_multiple checkisomd5 sleep
     inst_simple "$moddir/check-usb.sh" /usr/libexec/wildos/check-usb
     inst_simple "$moddir/checkisomd5-wildos.conf" /etc/systemd/system/checkisomd5@.service.d/wildos.conf
+    # "Show start-up messages": a panic in here stays on screen as well.
+    inst_simple /usr/lib/systemd/system/wildos-live-messages.service
+    $SYSTEMCTL -q --root "$initdir" add-wants sysinit.target wildos-live-messages.service
 }

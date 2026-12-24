@@ -1,0 +1,17 @@
+# "Show start-up messages" on the USB menu is for finding out why a PC won't
+# start. Wild OS restarts at once when the kernel panics, which took the
+# message off the screen before anyone could read it, so with that entry the
+# PC stops there instead. In the initramfs too, which reads the same setting.
+[Unit]
+Description=Keep a kernel panic on screen with the start-up messages
+DefaultDependencies=no
+After=systemd-sysctl.service
+ConditionKernelCommandLine=wildos.messages
+
+[Service]
+Type=oneshot
+RemainAfterExit=no
+ExecStart=/bin/sh -c "echo 0 > /proc/sys/kernel/panic"
+
+[Install]
+WantedBy=sysinit.target

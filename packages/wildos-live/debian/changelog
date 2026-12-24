@@ -1,3 +1,10 @@
+wildos-live (0.1.4) trixie; urgency=medium
+
+  * "Show start-up messages" on the USB menu stops at a kernel panic, so
+    the message can be read, instead of restarting at once.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 11:15:00 +0000
+
 wildos-live (0.1.3) trixie; urgency=medium
 
   * The USB start-up menu offers every language Wild OS speaks, 45 in all,
