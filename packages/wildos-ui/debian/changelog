@@ -1,3 +1,10 @@
+wildos-ui (0.1.94) trixie; urgency=medium
+
+  * Apps open sooner: hover labels are made when first wanted, and
+    menus fill in once the window has been drawn.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 18:52:36 +0000
+
 wildos-ui (0.1.93) trixie; urgency=medium
 
   * A menu closes when what you pick changes the menu itself, as archiving a

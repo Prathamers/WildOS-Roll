@@ -55,8 +55,8 @@ T.AbstractButton {
         }
     }
 
-    Tooltip {
+    LazyTooltip {
         text: swatch.name
-        visible: swatch.hovered && swatch.name.length > 0
+        shown: swatch.hovered && swatch.name.length > 0
     }
 }

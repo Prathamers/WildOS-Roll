@@ -527,6 +527,19 @@ QtObject {
     // within half a second shows at once, with no wait and no fade, as
     // Windows does along a toolbar.
     readonly property int tooltipDelay: 400
+    // False until shortly after the app has first drawn its window, for work
+    // that can wait until then (Menu). The first timer runs once everything
+    // has been made, however long that took.
+    property bool started: false
+    property Timer startedSoon: Timer {
+        interval: 0
+        running: true
+        onTriggered: style.startedLater.start()
+    }
+    property Timer startedLater: Timer {
+        interval: 300
+        onTriggered: style.started = true
+    }
     property bool tooltipWarm: false
     property Timer tooltipCooling: Timer {
         interval: 500

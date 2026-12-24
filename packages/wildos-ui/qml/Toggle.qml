@@ -112,8 +112,8 @@ T.Switch {
         horizontalAlignment: Text.AlignRight
     }
 
-    Tooltip {
+    LazyTooltip {
         text: control.lockedReason
-        visible: control.locked && control.hovered && control.lockedReason.length > 0
+        shown: control.locked && control.hovered && control.lockedReason.length > 0
     }
 }

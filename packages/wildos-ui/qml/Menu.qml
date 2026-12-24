@@ -125,8 +125,28 @@ T.Menu {
     onEntriesChanged: {
         if (running) {
             stale = true;
+        } else if (!Style.started && !visible) {
+            waiting = true;
         } else {
             build();
+        }
+    }
+
+    // While its app is still opening a menu leaves its rows until the window
+    // has been drawn: a big window has dozens of menus, and none of them can
+    // be asked for before it is there.
+    property bool waiting: false
+    function buildWaiting() {
+        if (waiting) {
+            waiting = false;
+            build();
+        }
+    }
+    onAboutToShow: buildWaiting()
+    Connections {
+        target: control.waiting ? Style : null
+        function onStartedChanged() {
+            control.buildWaiting();
         }
     }
 
@@ -147,6 +167,7 @@ T.Menu {
     }
 
     function build() {
+        waiting = false;
         settledWidth = widest;
         rebuilding = true;
         for (const old of built) {

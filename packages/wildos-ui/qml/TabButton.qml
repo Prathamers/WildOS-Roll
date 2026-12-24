@@ -133,9 +133,9 @@ T.TabButton {
         onTapped: point => control.requestContextMenu(point.position.x, point.position.y)
     }
 
-    Tooltip {
+    LazyTooltip {
         text: control.text
-        visible: control.hovered && title.truncated && !close.hovered && !control.down
+        shown: control.hovered && title.truncated && !close.hovered && !control.down
     }
 
     DropArea {

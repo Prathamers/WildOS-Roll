@@ -89,9 +89,9 @@ T.Button {
         }
     }
 
-    Tooltip {
+    LazyTooltip {
         text: control.tip
-        visible: (control.hovered || control.visualFocus) && !control.tipDismissed && control.tip.length > 0
+        shown: (control.hovered || control.visualFocus) && !control.tipDismissed && control.tip.length > 0
         ownWindow: control.tipWindow
         side: control.tipSide
     }
