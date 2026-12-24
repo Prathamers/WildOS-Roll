@@ -4,7 +4,9 @@ import WildOS.UI as UI
 import org.wildos.edgewidgets
 
 // One edge's widgets in their saved order: cards down a side, strips along
-// the top or bottom. A stack longer than the screen scrolls.
+// the top or bottom. Two small cards next to each other in the order share a
+// row; one without such a neighbour keeps the left half. A stack longer than
+// the screen scrolls.
 //
 // The item is the stack's thickness plus the shadow bleed on its inner
 // side; `frame` is the stack itself. In edit mode it draws the dashed drop
@@ -26,6 +28,10 @@ Item {
     property string draggedId: ""
     property int dropIndex: -1
     property bool hot: false
+    // Whether what is dragged is small on this edge.
+    property bool dropSmall: false
+    // The size of a widget here: "small", "regular" or "large".
+    property var sizeOf: id => "regular"
 
     readonly property bool vertical: EdgeMetrics.vertical(edge)
     readonly property int thickness: EdgeMetrics.thickness(edge)
@@ -39,17 +45,22 @@ Item {
     readonly property int shownCount: ids.filter(id => id !== draggedId).length
 
     // Where a widget dropped at `point` (in this item's coordinates) would
-    // go: its index in the list without the dragged widget.
+    // go: its index in the list without the dragged widget. Something small
+    // goes to either side of each half of a row; anything else goes above or
+    // below the whole row.
     function indexAt(point) {
+        const at = line.mapFromItem(stack, point.x, point.y);
         let index = 0;
         for (let i = 0; i < slots.count; ++i) {
-            const slot = slots.itemAt(i);
-            if (!slot || slot.collapsed) {
+            if (ids[i] === draggedId) {
                 continue;
             }
-            if (slot.visible) {
-                const r = slot.hostItem.mapToItem(stack, 0, 0, slot.hostItem.width, slot.hostItem.height);
-                if (vertical ? point.y < r.y + r.height / 2 : point.x < r.x + r.width / 2) {
+            const place = plan.places[i];
+            if (place) {
+                const before = !vertical ? at.x < place.x + place.width / 2
+                    : dropSmall && place.small ? at.y < place.y || (at.y < place.y + place.height && at.x < place.x + place.width / 2)
+                    : at.y < place.y + place.height / 2;
+                if (before) {
                     return index;
                 }
             }
@@ -57,6 +68,58 @@ Item {
         }
         return index;
     }
+
+    // Where everything goes along the edge: a place for each widget that
+    // shows, by its position in `ids`, the marker's, and the empty halves
+    // beside small cards on their own.
+    readonly property var plan: {
+        const gap = EdgeMetrics.spacing;
+        const plan = { places: [], marker: null, gaps: [], length: 0 };
+        // The row waiting for a second small card.
+        let open = null;
+        const put = (small, width, height) => {
+            if (vertical && small && open) {
+                const second = { x: EdgeMetrics.half + gap, y: open.y, width: width, height: height, small: true };
+                open = null;
+                return second;
+            }
+            const start = plan.length > 0 ? plan.length + gap : 0;
+            const place = { x: vertical ? 0 : start, y: vertical ? start : 0, width: width, height: height, small: small };
+            plan.length = start + (vertical ? height : width);
+            if (vertical && open) {
+                plan.gaps.push(open);
+            }
+            open = vertical && small ? place : null;
+            return place;
+        };
+        const mark = () => {
+            plan.marker = put(dropSmall, marker.width, marker.height);
+        };
+        let index = 0;
+        for (let i = 0; i < ids.length; ++i) {
+            const slot = built >= 0 ? slots.itemAt(i) : null;
+            if (ids[i] === draggedId) {
+                continue;
+            }
+            if (index === dropIndex) {
+                mark();
+            }
+            ++index;
+            if (slot && slot.hostItem.available) {
+                plan.places[i] = put(slot.hostItem.size === "small", slot.hostItem.width, slot.hostItem.height);
+            }
+        }
+        if (dropIndex >= index) {
+            mark();
+        }
+        if (open) {
+            plan.gaps.push(open);
+        }
+        return plan;
+    }
+    // Counts the widgets made, for the plan to follow.
+    property int built: 0
+
     // How far the widgets can scroll, and where edit mode has them. Taking
     // a widget out or putting one in builds the others again, which sends
     // the list back to its start; it then returns to here. At the end it is
@@ -167,18 +230,40 @@ Item {
             onWheel: event => stack.scrollBy(-(event.pixelDelta.x || event.angleDelta.x))
         }
 
-        // Each slot carries the gap before it, so the slot of a widget
-        // being dragged can shrink to nothing while its handle keeps the
-        // pointer (hiding it would end the drag).
-        Grid {
+        Item {
             id: line
             x: stack.vertical ? stack.inner + stack.pad : stack.pad
             y: stack.vertical ? stack.pad : stack.inner + stack.pad
-            columns: stack.vertical ? 1 : Math.max(1, slots.count + 1)
+            width: stack.vertical ? EdgeMetrics.stackWidth - 2 * stack.pad : stack.plan.length
+            height: stack.vertical ? stack.plan.length : EdgeMetrics.stripTile
+
+            // Room for another small card, to drop one into.
+            Repeater {
+                model: stack.editing ? stack.plan.gaps : []
+
+                Rectangle {
+                    required property var modelData
+                    x: EdgeMetrics.half + EdgeMetrics.spacing
+                    y: modelData.y
+                    width: EdgeMetrics.half
+                    height: modelData.height
+                    radius: 12
+                    color: Qt.alpha(UI.Style.accent, 0.05)
+
+                    DashedOutline {
+                        anchors.fill: parent
+                        radius: 12
+                        strokeWidth: 1.5
+                        color: Qt.alpha(UI.Style.accent, 0.45)
+                    }
+                }
+            }
 
             Repeater {
                 id: slots
                 model: stack.ids
+                onItemAdded: ++stack.built
+                onItemRemoved: ++stack.built
 
                 Item {
                     id: slot
@@ -186,56 +271,25 @@ Item {
                     required property string modelData
                     required property int index
                     readonly property Item hostItem: host
-                    readonly property bool collapsed: modelData === stack.draggedId
-                    // Its index in the list without the dragged widget.
-                    readonly property int shownIndex: {
-                        let n = 0;
-                        for (let i = 0; i < index; ++i) {
-                            if (stack.ids[i] !== stack.draggedId) {
-                                ++n;
-                            }
-                        }
-                        return n;
-                    }
-                    readonly property bool marked: !collapsed && stack.dropIndex >= 0 && stack.dropIndex === shownIndex
-                    // The gap goes only after a widget that is showing: one
-                    // this PC can't offer (Graphics without a graphics
-                    // card, Battery on a desktop) left a gap at the top.
-                    readonly property bool afterShown: {
-                        for (let i = 0; i < index; ++i) {
-                            const before = slots.itemAt(i);
-                            if (stack.ids[i] !== stack.draggedId && (!before || before.hostItem.available)) {
-                                return true;
-                            }
-                        }
-                        return false;
-                    }
-                    readonly property real lead: afterShown ? EdgeMetrics.spacing : 0
-                    readonly property real markerLength: marked ? (stack.vertical ? marker.height : marker.width) + EdgeMetrics.spacing : 0
-                    readonly property real length: collapsed ? 0 : lead + markerLength + (stack.vertical ? host.height : host.width)
+                    readonly property var place: stack.plan.places[index] || null
 
+                    // The one being dragged shrinks to nothing rather than
+                    // being hidden, which would end the drag its handle has.
                     visible: host.available
-                    clip: collapsed
-                    width: stack.vertical ? host.width : length
-                    height: stack.vertical ? length : host.height
-
-                    DropMarker {
-                        id: marker
-                        visible: slot.marked
-                        vertical: stack.vertical
-                        x: stack.vertical ? 0 : slot.lead
-                        y: stack.vertical ? slot.lead : 0
-                    }
+                    clip: place === null
+                    x: place ? place.x : 0
+                    y: place ? place.y : 0
+                    width: place ? place.width : 0
+                    height: place ? place.height : 0
 
                     WidgetHost {
                         id: host
-                        x: stack.vertical ? 0 : slot.lead + slot.markerLength
-                        y: stack.vertical ? slot.lead + slot.markerLength : 0
                         width: implicitWidth
                         height: implicitHeight
                         widgetId: slot.modelData
                         edge: stack.edge
                         shape: stack.vertical ? "card" : "strip"
+                        size: stack.sizeOf(slot.modelData)
                         animate: stack.animate
                         showing: stack.showing
                         editing: stack.editing
@@ -245,19 +299,13 @@ Item {
                 }
             }
 
-            // The marker after the last widget.
-            Item {
-                readonly property real lead: stack.shownCount > 0 ? EdgeMetrics.spacing : 0
-                visible: stack.dropIndex >= 0 && stack.dropIndex >= stack.shownCount
-                width: stack.vertical ? endMarker.width : lead + endMarker.width
-                height: stack.vertical ? lead + endMarker.height : endMarker.height
-
-                DropMarker {
-                    id: endMarker
-                    x: stack.vertical ? 0 : parent.lead
-                    y: stack.vertical ? parent.lead : 0
-                    vertical: stack.vertical
-                }
+            DropMarker {
+                id: marker
+                visible: stack.plan.marker !== null
+                vertical: stack.vertical
+                small: stack.dropSmall
+                x: stack.plan.marker ? stack.plan.marker.x : 0
+                y: stack.plan.marker ? stack.plan.marker.y : 0
             }
         }
     }
@@ -276,7 +324,7 @@ Item {
     // both: with another on each widget one click reached the two of them,
     // and the second closed the menu the first had just opened (#459).
     TapHandler {
-        enabled: !stack.editing && stack.controller !== null
+        enabled: stack.controller !== null
         acceptedButtons: Qt.RightButton
         onTapped: (point) => stack.controller.openMenu(stack.hostAt(point.position), point.position)
     }

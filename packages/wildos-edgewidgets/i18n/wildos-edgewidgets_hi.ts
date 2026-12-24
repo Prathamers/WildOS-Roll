@@ -2,14 +2,32 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="hi">
     <context>
+        <name>BatterySmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>CalendarSmall</name>
+        <message>
+            <source>All day</source>
+            <translation>पूरे दिन</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>अभी</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>शीर्षकहीन इवेंट</translation>
+        </message>
+    </context>
+    <context>
         <name>ClockCityPicker</name>
         <message>
             <source>Clock cities</source>
             <translation>घड़ी के शहर</translation>
-        </message>
-        <message>
-            <source>Show the time in up to two other places under the clock.</source>
-            <translation>घड़ी के नीचे ज़्यादा से ज़्यादा दो और जगहों का समय दिखाएँ।</translation>
         </message>
         <message>
             <source>Remove %1</source>
@@ -22,6 +40,10 @@
         <message>
             <source>Remove a place to add another</source>
             <translation>दूसरी जगह जोड़ने के लिए कोई जगह हटाएँ</translation>
+        </message>
+        <message>
+            <source>Show the time in up to four other places. The regular clock shows the first two and the large one all of them.</source>
+            <translation>चार तक दूसरी जगहों का समय दिखाएँ। सामान्य घड़ी पहली दो दिखाती है और बड़ी घड़ी सभी।</translation>
         </message>
     </context>
     <context>
@@ -36,10 +58,87 @@
         </message>
     </context>
     <context>
+        <name>DisksSmall</name>
+        <message>
+            <source>free on %1</source>
+            <translation>%1 पर खाली</translation>
+        </message>
+        <message>
+            <source>No disks to show</source>
+            <translation>दिखाने के लिए कोई डिस्क नहीं</translation>
+        </message>
+    </context>
+    <context>
         <name>EditOverlay</name>
         <message>
             <source>Edit widgets</source>
             <translation>विजेट संपादित करें</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsDial</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsLarge</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Asleep</source>
+            <translation>स्लीप में</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaControls</name>
+        <message>
+            <source>Previous track</source>
+            <translation>पिछला ट्रैक</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>रोकें</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>चलाएँ</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>अगला ट्रैक</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkLarge</name>
+        <message>
+            <source>MB/s</source>
+            <translation>MB/s</translation>
+        </message>
+        <message>
+            <source>Highest this minute</source>
+            <translation>इस मिनट में सबसे ज़्यादा</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkSmall</name>
+        <message>
+            <source>MB/s</source>
+            <translation>MB/s</translation>
         </message>
     </context>
     <context>
@@ -105,6 +204,36 @@
         </message>
     </context>
     <context>
+        <name>ProcessorLarge</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Using the most</source>
+            <translation>सबसे ज़्यादा उपयोग</translation>
+        </message>
+        <message>
+            <source>Nothing busy right now</source>
+            <translation>अभी कुछ भी व्यस्त नहीं</translation>
+        </message>
+        <message>
+            <source>&lt;1%</source>
+            <translation>&lt;1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProcessorSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
         <name>Stack</name>
         <message>
             <source>Drop widgets here</source>
@@ -116,14 +245,6 @@
         <message>
             <source>Widgets</source>
             <translation>विजेट</translation>
-        </message>
-        <message>
-            <source>Edit widgets</source>
-            <translation>विजेट संपादित करें</translation>
-        </message>
-        <message>
-            <source>Remove</source>
-            <translation>हटाएँ</translation>
         </message>
     </context>
     <context>
@@ -147,6 +268,21 @@
         <message>
             <source>Drive %1</source>
             <translation>ड्राइव %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>TemperaturesSmall</name>
+        <message>
+            <source>Hottest</source>
+            <translation>सबसे गर्म</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>No sensors on this PC</source>
+            <translation>इस PC में कोई सेंसर नहीं</translation>
         </message>
     </context>
     <context>
@@ -200,6 +336,21 @@
         </message>
     </context>
     <context>
+        <name>WeatherLarge</name>
+        <message>
+            <source>Type a place to see its weather.</source>
+            <translation>किसी जगह का मौसम देखने के लिए उसका नाम लिखें।</translation>
+        </message>
+        <message>
+            <source>Choose a place</source>
+            <translation>जगह चुनें</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>अभी</translation>
+        </message>
+    </context>
+    <context>
         <name>WeatherPlacePicker</name>
         <message>
             <source>Weather place</source>
@@ -228,6 +379,13 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>कोई जगह नहीं मिली। वर्तनी जाँचें, या पास का कोई बड़ा शहर आज़माएँ।</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherSmall</name>
+        <message>
+            <source>Choose a place</source>
+            <translation>जगह चुनें</translation>
         </message>
     </context>
     <context>
@@ -399,22 +557,6 @@
         <message>
             <source>Untitled</source>
             <translation>शीर्षकहीन</translation>
-        </message>
-        <message>
-            <source>Previous track</source>
-            <translation>पिछला ट्रैक</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>रोकें</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>चलाएँ</translation>
-        </message>
-        <message>
-            <source>Next track</source>
-            <translation>अगला ट्रैक</translation>
         </message>
         <message>
             <source>Phone</source>
@@ -712,12 +854,43 @@
             <source>Now</source>
             <translation>अभी</translation>
         </message>
+        <message>
+            <source>%1 TB</source>
+            <translation>%1 TB</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>
         <message>
             <source>Remove %1</source>
             <translation>%1 हटाएँ</translation>
+        </message>
+    </context>
+    <context>
+        <name>WidgetMenu</name>
+        <message>
+            <source>Edit widgets</source>
+            <translation>विजेट संपादित करें</translation>
+        </message>
+        <message>
+            <source>Small</source>
+            <translation>छोटा</translation>
+        </message>
+        <message>
+            <source>Regular</source>
+            <translation>सामान्य</translation>
+        </message>
+        <message>
+            <source>Large</source>
+            <translation>बड़ा</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>आकार</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>हटाएँ</translation>
         </message>
     </context>
     <context>

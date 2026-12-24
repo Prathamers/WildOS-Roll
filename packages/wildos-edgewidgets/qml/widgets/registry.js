@@ -40,6 +40,22 @@ function file(id) {
     return system[id] || apps[id] || "";
 }
 
+// The sizes besides regular each widget comes in. One that is large on a
+// side shows as regular in a strip, and is large again back on a side.
+var small = ["clock", "weather", "calendar", "nowplaying", "processor", "graphics", "memory", "temperatures", "network", "disks", "battery"];
+var large = ["clock", "weather", "calendar", "nowplaying", "processor", "graphics", "network"];
+
+function sizes(id, vertical) {
+    if (small.indexOf(id) < 0) {
+        return [];
+    }
+    return vertical && large.indexOf(id) >= 0 ? ["small", "regular", "large"] : ["small", "regular"];
+}
+
+function sizeOn(id, saved, vertical) {
+    return sizes(id, vertical).indexOf(saved) >= 0 ? saved : "regular";
+}
+
 function ids() {
     var all = order.filter(function (id) { return file(id) !== ""; });
     Object.keys(system).concat(Object.keys(apps)).forEach(function (id) {

@@ -17,6 +17,11 @@ const QList<std::pair<QString, QString>> edges = {
     {QStringLiteral("Right"), QStringLiteral("right")},
 };
 
+// Kept apart from the ids, so a version without sizes still reads the
+// layout and shows every widget.
+const QString sizesKey = QStringLiteral("Sizes");
+const QString sizesName = QStringLiteral("sizes");
+
 const QStringList defaultRight = {
     QStringLiteral("clock"), QStringLiteral("weather"), QStringLiteral("calendar"), QStringLiteral("processor"), QStringLiteral("memory"),
 };
@@ -106,6 +111,15 @@ QVariantMap EdgeConfig::readLayout(const QString &display) const
     for (const auto &[key, edge] : edges) {
         layout.insert(edge, group.readEntry(key, QStringList()));
     }
+    QVariantMap sizes;
+    const QStringList entries = group.readEntry(sizesKey, QStringList());
+    for (const QString &entry : entries) {
+        const qsizetype colon = entry.lastIndexOf(QLatin1Char(':'));
+        if (colon > 0) {
+            sizes.insert(entry.left(colon), entry.mid(colon + 1));
+        }
+    }
+    layout.insert(sizesName, sizes);
     return layout;
 }
 
@@ -123,13 +137,31 @@ void EdgeConfig::setLayout(const QString &display, const QVariantMap &layout)
     }
     KConfigGroup group = m_config->group(displays).group(display);
     QVariantMap clean;
+    QStringList placed;
     for (const auto &[key, edge] : edges) {
         const QStringList ids = layout.value(edge).toStringList();
         // Always written, even when empty, so a display that has been set up
         // is never mistaken for a new one.
         group.writeEntry(key, ids, KConfig::Notify);
         clean.insert(edge, ids);
+        placed << ids;
     }
+    const QVariantMap wanted = layout.value(sizesName).toMap();
+    QVariantMap sizes;
+    QStringList entries;
+    for (auto it = wanted.cbegin(); it != wanted.cend(); ++it) {
+        const QString size = it.value().toString();
+        if (placed.contains(it.key()) && (size == QLatin1String("small") || size == QLatin1String("large"))) {
+            sizes.insert(it.key(), size);
+            entries << it.key() + QLatin1Char(':') + size;
+        }
+    }
+    if (entries.isEmpty()) {
+        group.deleteEntry(sizesKey, KConfig::Notify);
+    } else {
+        group.writeEntry(sizesKey, entries, KConfig::Notify);
+    }
+    clean.insert(sizesName, sizes);
     m_config->sync();
     if (clean != m_layouts.value(display)) {
         m_layouts.insert(display, clean);

@@ -12,6 +12,11 @@ import org.wildos.edgewidgets
 // `stripWidth` wide and the strip's height tall. Lay content out to the
 // item's own width and height, not to stackWidth or stripHeight.
 //
+// A widget may come small and large as well (registry.js): `smallFace` and
+// `largeFace` are then its content at those sizes, and what it puts inside
+// shows only while `regular` is true. A small one is a square half a stack
+// wide, or the height of a strip; a large one is a card as tall as its face.
+//
 // By default implicitHeight is the padding plus the implicitHeight of the
 // first item put inside, so a widget whose content is one ColumnLayout
 // needs to set nothing. Look and sizes follow the model's `.w` rules.
@@ -20,6 +25,7 @@ Item {
 
     // Set by the core.
     property string shape: "card"
+    property string size: "regular"
     property real stackWidth: 232
     property real stripHeight: 110
     // Every animation, and every timer that only drives drawing, runs only
@@ -39,6 +45,8 @@ Item {
     property real stripWidth: 200
     property bool available: true
     property bool online: false
+    property Component smallFace: null
+    property Component largeFace: null
     // A picture that fills the plate behind the content (Weather's sky, Now
     // playing's album art). It is clipped to the plate, and the ink over it
     // is light in either scheme. A bare widget has no plate to fill.
@@ -46,11 +54,15 @@ Item {
     readonly property bool pictured: backdrop !== null && !bare
 
     readonly property bool strip: shape === "strip"
+    readonly property bool small: size === "small"
+    readonly property bool large: size === "large"
+    readonly property bool regular: !small && !large
+    readonly property real largeHeight: topPadding + bottomPadding + face.implicitHeight
     readonly property bool overclock: Theme.themeId === "overclock"
 
-    readonly property real topPadding: strip ? 9 : 11
+    readonly property real topPadding: small ? 10 : strip ? 9 : 11
     readonly property real bottomPadding: topPadding
-    readonly property real leftPadding: strip ? 12 : 13
+    readonly property real leftPadding: small ? 11 : strip ? 12 : 13
     readonly property real rightPadding: leftPadding
     readonly property real availableWidth: Math.max(0, width - leftPadding - rightPadding)
     readonly property real availableHeight: Math.max(0, height - topPadding - bottomPadding)
@@ -146,7 +158,7 @@ Item {
     default property alias content: body.data
 
     implicitWidth: strip ? stripWidth : stackWidth - 16
-    implicitHeight: strip ? stripHeight - 16 : topPadding + bottomPadding + (body.children.length > 0 ? body.children[0].implicitHeight : 0)
+    implicitHeight: strip ? stripHeight - 16 : topPadding + bottomPadding + (body.children.length > 1 ? body.children[1].implicitHeight : 0)
 
     BoxShadow {
         id: plate
@@ -215,6 +227,13 @@ Item {
             shadowHorizontalOffset: 0
             shadowBlur: 0.5
             blurMax: 16
+        }
+
+        Loader {
+            id: face
+            width: parent.width
+            height: widget.small ? parent.height : implicitHeight
+            sourceComponent: widget.small ? widget.smallFace : widget.large ? widget.largeFace : null
         }
     }
 }

@@ -2,14 +2,32 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="uk">
     <context>
+        <name>BatterySmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>CalendarSmall</name>
+        <message>
+            <source>All day</source>
+            <translation>Увесь день</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Зараз</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>Подія без назви</translation>
+        </message>
+    </context>
+    <context>
         <name>ClockCityPicker</name>
         <message>
             <source>Clock cities</source>
             <translation>Міста для годинника</translation>
-        </message>
-        <message>
-            <source>Show the time in up to two other places under the clock.</source>
-            <translation>Показувати час іще у двох місцях під годинником.</translation>
         </message>
         <message>
             <source>Remove %1</source>
@@ -22,6 +40,10 @@
         <message>
             <source>Remove a place to add another</source>
             <translation>Видаліть місце, щоб додати інше</translation>
+        </message>
+        <message>
+            <source>Show the time in up to four other places. The regular clock shows the first two and the large one all of them.</source>
+            <translation>Показуйте час щонайбільше в чотирьох інших місцях. Звичайний годинник показує перші два, великий усі.</translation>
         </message>
     </context>
     <context>
@@ -36,10 +58,87 @@
         </message>
     </context>
     <context>
+        <name>DisksSmall</name>
+        <message>
+            <source>free on %1</source>
+            <translation>вільно: %1</translation>
+        </message>
+        <message>
+            <source>No disks to show</source>
+            <translation>Немає дисків для показу</translation>
+        </message>
+    </context>
+    <context>
         <name>EditOverlay</name>
         <message>
             <source>Edit widgets</source>
             <translation>Змінити віджети</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsDial</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsLarge</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Asleep</source>
+            <translation>Сплячий режим</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaControls</name>
+        <message>
+            <source>Previous track</source>
+            <translation>Попередня композиція</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Пауза</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Відтворити</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Наступна композиція</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkLarge</name>
+        <message>
+            <source>MB/s</source>
+            <translation>МБ/с</translation>
+        </message>
+        <message>
+            <source>Highest this minute</source>
+            <translation>Максимум за хвилину</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkSmall</name>
+        <message>
+            <source>MB/s</source>
+            <translation>МБ/с</translation>
         </message>
     </context>
     <context>
@@ -105,6 +204,36 @@
         </message>
     </context>
     <context>
+        <name>ProcessorLarge</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Using the most</source>
+            <translation>Найбільше ресурсів</translation>
+        </message>
+        <message>
+            <source>Nothing busy right now</source>
+            <translation>Зараз ніщо не навантажує систему</translation>
+        </message>
+        <message>
+            <source>&lt;1%</source>
+            <translation>&lt;1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProcessorSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
         <name>Stack</name>
         <message>
             <source>Drop widgets here</source>
@@ -116,14 +245,6 @@
         <message>
             <source>Widgets</source>
             <translation>Віджети</translation>
-        </message>
-        <message>
-            <source>Edit widgets</source>
-            <translation>Змінити віджети</translation>
-        </message>
-        <message>
-            <source>Remove</source>
-            <translation>Видалити</translation>
         </message>
     </context>
     <context>
@@ -147,6 +268,21 @@
         <message>
             <source>Drive %1</source>
             <translation>Диск %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>TemperaturesSmall</name>
+        <message>
+            <source>Hottest</source>
+            <translation>Найгарячіше</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>No sensors on this PC</source>
+            <translation>На цьому комп'ютері немає датчиків</translation>
         </message>
     </context>
     <context>
@@ -200,6 +336,21 @@
         </message>
     </context>
     <context>
+        <name>WeatherLarge</name>
+        <message>
+            <source>Type a place to see its weather.</source>
+            <translation>Введіть місце, щоб побачити погоду.</translation>
+        </message>
+        <message>
+            <source>Choose a place</source>
+            <translation>Вибрати місце</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Зараз</translation>
+        </message>
+    </context>
+    <context>
         <name>WeatherPlacePicker</name>
         <message>
             <source>Weather place</source>
@@ -228,6 +379,13 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Місць не знайдено. Перевірте написання або спробуйте більше місто поблизу.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherSmall</name>
+        <message>
+            <source>Choose a place</source>
+            <translation>Вибрати місце</translation>
         </message>
     </context>
     <context>
@@ -399,22 +557,6 @@
         <message>
             <source>Untitled</source>
             <translation>Без назви</translation>
-        </message>
-        <message>
-            <source>Previous track</source>
-            <translation>Попередня композиція</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Пауза</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Відтворити</translation>
-        </message>
-        <message>
-            <source>Next track</source>
-            <translation>Наступна композиція</translation>
         </message>
         <message>
             <source>Phone</source>
@@ -712,12 +854,43 @@
             <source>Now</source>
             <translation>Зараз</translation>
         </message>
+        <message>
+            <source>%1 TB</source>
+            <translation>%1 ТБ</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>
         <message>
             <source>Remove %1</source>
             <translation>Видалити %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>WidgetMenu</name>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Змінити віджети</translation>
+        </message>
+        <message>
+            <source>Small</source>
+            <translation>Малий</translation>
+        </message>
+        <message>
+            <source>Regular</source>
+            <translation>Звичайний</translation>
+        </message>
+        <message>
+            <source>Large</source>
+            <translation>Великий</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Розмір</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Видалити</translation>
         </message>
     </context>
     <context>

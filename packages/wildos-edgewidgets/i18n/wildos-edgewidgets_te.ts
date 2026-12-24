@@ -2,14 +2,32 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="te">
     <context>
+        <name>BatterySmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>CalendarSmall</name>
+        <message>
+            <source>All day</source>
+            <translation>రోజంతా</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>ఇప్పుడు</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>పేరులేని ఈవెంట్</translation>
+        </message>
+    </context>
+    <context>
         <name>ClockCityPicker</name>
         <message>
             <source>Clock cities</source>
             <translation>గడియారం నగరాలు</translation>
-        </message>
-        <message>
-            <source>Show the time in up to two other places under the clock.</source>
-            <translation>గడియారం కింద గరిష్ఠంగా మరో రెండు ప్రదేశాల సమయాన్ని చూపుతుంది.</translation>
         </message>
         <message>
             <source>Remove %1</source>
@@ -22,6 +40,10 @@
         <message>
             <source>Remove a place to add another</source>
             <translation>మరొకటి జోడించడానికి ఒక ప్రదేశాన్ని తీసివేయి</translation>
+        </message>
+        <message>
+            <source>Show the time in up to four other places. The regular clock shows the first two and the large one all of them.</source>
+            <translation>మరో నాలుగు ప్రదేశాల వరకు సమయాన్ని చూపండి. సాధారణ గడియారం మొదటి రెండింటిని, పెద్దది అన్నింటినీ చూపుతుంది.</translation>
         </message>
     </context>
     <context>
@@ -36,10 +58,87 @@
         </message>
     </context>
     <context>
+        <name>DisksSmall</name>
+        <message>
+            <source>free on %1</source>
+            <translation>%1లో ఖాళీ</translation>
+        </message>
+        <message>
+            <source>No disks to show</source>
+            <translation>చూపడానికి డిస్క్‌లు ఏవీ లేవు</translation>
+        </message>
+    </context>
+    <context>
         <name>EditOverlay</name>
         <message>
             <source>Edit widgets</source>
             <translation>విడ్జెట్‌లను సవరించు</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsDial</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsLarge</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Asleep</source>
+            <translation>నిద్రలో ఉంది</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaControls</name>
+        <message>
+            <source>Previous track</source>
+            <translation>మునుపటి ట్రాక్</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>పాజ్ చేయి</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>ప్లే చేయి</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>తదుపరి ట్రాక్</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkLarge</name>
+        <message>
+            <source>MB/s</source>
+            <translation>MB/s</translation>
+        </message>
+        <message>
+            <source>Highest this minute</source>
+            <translation>ఈ నిమిషంలో గరిష్ఠం</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkSmall</name>
+        <message>
+            <source>MB/s</source>
+            <translation>MB/s</translation>
         </message>
     </context>
     <context>
@@ -105,6 +204,36 @@
         </message>
     </context>
     <context>
+        <name>ProcessorLarge</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Using the most</source>
+            <translation>ఎక్కువగా ఉపయోగిస్తున్నవి</translation>
+        </message>
+        <message>
+            <source>Nothing busy right now</source>
+            <translation>ప్రస్తుతం ఏదీ బిజీగా లేదు</translation>
+        </message>
+        <message>
+            <source>&lt;1%</source>
+            <translation>&lt;1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProcessorSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
         <name>Stack</name>
         <message>
             <source>Drop widgets here</source>
@@ -116,14 +245,6 @@
         <message>
             <source>Widgets</source>
             <translation>విడ్జెట్‌లు</translation>
-        </message>
-        <message>
-            <source>Edit widgets</source>
-            <translation>విడ్జెట్‌లను సవరించు</translation>
-        </message>
-        <message>
-            <source>Remove</source>
-            <translation>తీసివేయి</translation>
         </message>
     </context>
     <context>
@@ -147,6 +268,21 @@
         <message>
             <source>Drive %1</source>
             <translation>డ్రైవ్ %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>TemperaturesSmall</name>
+        <message>
+            <source>Hottest</source>
+            <translation>అత్యంత వేడి</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>No sensors on this PC</source>
+            <translation>ఈ PCలో సెన్సార్‌లు లేవు</translation>
         </message>
     </context>
     <context>
@@ -200,6 +336,21 @@
         </message>
     </context>
     <context>
+        <name>WeatherLarge</name>
+        <message>
+            <source>Type a place to see its weather.</source>
+            <translation>వాతావరణం చూడటానికి ఒక ప్రదేశాన్ని టైప్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Choose a place</source>
+            <translation>ప్రదేశాన్ని ఎంచుకో</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>ఇప్పుడు</translation>
+        </message>
+    </context>
+    <context>
         <name>WeatherPlacePicker</name>
         <message>
             <source>Weather place</source>
@@ -228,6 +379,13 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>ప్రదేశాలు ఏవీ కనిపించలేదు. స్పెల్లింగ్‌ను తనిఖీ చేయండి, లేదా సమీపంలోని పెద్ద పట్టణాన్ని ప్రయత్నించండి.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherSmall</name>
+        <message>
+            <source>Choose a place</source>
+            <translation>ప్రదేశాన్ని ఎంచుకో</translation>
         </message>
     </context>
     <context>
@@ -399,22 +557,6 @@
         <message>
             <source>Untitled</source>
             <translation>పేరులేనిది</translation>
-        </message>
-        <message>
-            <source>Previous track</source>
-            <translation>మునుపటి ట్రాక్</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>పాజ్ చేయి</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>ప్లే చేయి</translation>
-        </message>
-        <message>
-            <source>Next track</source>
-            <translation>తదుపరి ట్రాక్</translation>
         </message>
         <message>
             <source>Phone</source>
@@ -712,12 +854,43 @@
             <source>Now</source>
             <translation>ఇప్పుడు</translation>
         </message>
+        <message>
+            <source>%1 TB</source>
+            <translation>%1 TB</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>
         <message>
             <source>Remove %1</source>
             <translation>%1 తీసివేయి</translation>
+        </message>
+    </context>
+    <context>
+        <name>WidgetMenu</name>
+        <message>
+            <source>Edit widgets</source>
+            <translation>విడ్జెట్‌లను సవరించు</translation>
+        </message>
+        <message>
+            <source>Small</source>
+            <translation>చిన్నది</translation>
+        </message>
+        <message>
+            <source>Regular</source>
+            <translation>సాధారణ</translation>
+        </message>
+        <message>
+            <source>Large</source>
+            <translation>పెద్దది</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>పరిమాణం</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>తీసివేయి</translation>
         </message>
     </context>
     <context>

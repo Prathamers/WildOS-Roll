@@ -52,8 +52,8 @@ Item {
         return today.length === 6 && today[1] !== "N/U" ? today[1] : "";
     }
 
-    // The days after today: [{ name, high, highest, lowest,
-    // iconName }], at most four. highest and lowest are numbers in the
+    // The days after today: [{ name, high, low, highest,
+    // lowest, iconName }], at most four. highest and lowest are numbers in the
     // report's own unit, NaN when the provider leaves one out.
     readonly property var days: {
         const list = [];
@@ -67,9 +67,32 @@ Item {
             }
             // Some providers leave the high out at night; the low stands in.
             const high = temperatureText(t[3]) || temperatureText(t[4]);
-            list.push({ name: dayName(t[0]), high: high.replace(/[CF]$/, ""), highest: parseFloat(t[3]), lowest: parseFloat(t[4]), iconName: t[1] });
+            list.push({ name: dayName(t[0]), high: high.replace(/[CF]$/, ""), low: temperatureText(t[4]).replace(/[CF]$/, ""), highest: parseFloat(t[3]), lowest: parseFloat(t[4]), iconName: t[1] });
         }
         return list;
+    }
+
+    // The hours from this one on: [{ now, hour, temperature, iconName }], at
+    // most six; hour is that of the place. Only Open-Meteo gives them:
+    // Plasma's providers report whole days.
+    readonly property var hours: {
+        const from = clock.time - 3600000;
+        return (report && report["Hours"] || []).filter(hour => hour.time > from).slice(0, 6).map((hour, i) => ({
+            now: i === 0,
+            hour: hour.hour,
+            temperature: temperatureText(hour.temperature).replace(/[CF]$/, ""),
+            iconName: hour.icon
+        }));
+    }
+    Timer {
+        id: clock
+
+        property real time: Date.now()
+
+        running: weather.report !== null && weather.report["Hours"] !== undefined
+        repeat: true
+        interval: 60000
+        onTriggered: time = Date.now()
     }
 
     // Plasma's weather providers name the days in English ("Fri"), whatever

@@ -17,10 +17,18 @@ EdgeWidget {
     readonly property real share: Memory.total > 0 ? Memory.used / Memory.total : 0
     readonly property color colour: share > 0.85 ? dangerColour : memoryColour
 
+    readonly property string used: qsTr("%1 GB").arg((Memory.used / gib).toLocaleString(Qt.locale(UI.RegionFormat.numeric), "f", 1))
+
     title: qsTr("Memory")
     iconName: "memory"
     stripWidth: 160
     implicitHeight: content.height + 2 * padY
+
+    smallFace: Component {
+        MemorySmall {
+            owner: widget
+        }
+    }
 
     Uses {
         reading: Memory
@@ -37,6 +45,7 @@ EdgeWidget {
 
     Column {
         id: content
+        visible: widget.regular
 
         x: 0
         y: 0
@@ -80,7 +89,7 @@ EdgeWidget {
 
         Label {
             width: parent.width
-            text: qsTr("%1 GB").arg((Memory.used / widget.gib).toLocaleString(Qt.locale(UI.RegionFormat.numeric), "f", 1))
+            text: widget.used
             font.pixelSize: widget.strip ? 23 : 27
             font.weight: UI.Style.weightLight
         }
@@ -105,33 +114,11 @@ EdgeWidget {
             animate: widget.animate
         }
 
-        Row {
-            id: blocks
-
-            readonly property int count: 24
-
+        MemoryBlocks {
             visible: !widget.strip
             width: parent.width
             height: 14
-            spacing: 2
-
-            Repeater {
-                model: widget.strip ? 0 : blocks.count
-
-                Rectangle {
-                    required property int index
-
-                    width: (blocks.width - blocks.spacing * (blocks.count - 1)) / blocks.count
-                    height: blocks.height
-                    radius: 2
-                    color: index < Math.round(widget.share * blocks.count) ? widget.colour : EdgeInk.track
-
-                    Behavior on color {
-                        enabled: widget.animate
-                        ColorAnimation { duration: 500 }
-                    }
-                }
-            }
+            owner: widget
         }
     }
 }

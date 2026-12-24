@@ -5,7 +5,8 @@ import WildOS.UI as UI
 import org.wildos.edgewidgets
 
 // The time and date in the model's large light numbers, and up to two
-// other cities the person picks (none until they do). The strip leaves the
+// other cities the person picks (none until they do), or four in a large
+// one. The strip leaves the
 // cities out, as the model does. The cities are picked from the time zone
 // list Settings > Time and language > Date and time uses.
 EdgeWidget {
@@ -26,15 +27,41 @@ EdgeWidget {
     // The regional long date without its year: "Tuesday 30 November",
     // "Tuesday, November 30", "Dienstag, 30. November".
     readonly property string dateFormat: UI.RegionFormat.weekdayAndDay
+    // The same with short names: "Tue 30 Nov".
+    readonly property string shortDateFormat: dateFormat.replace("dddd", "ddd").replace("MMMM", "MMM")
+
+    function dayIn(zone: string): bool {
+        now;
+        const hour = Number(WorldClock.timeIn(zone, "H"));
+        return hour >= 7 && hour < 19;
+    }
+    // A day ahead or behind is said the short way world clocks say it.
+    function timeIn(zone: string): string {
+        now;
+        const time = WorldClock.timeIn(zone, UI.TimeFormat.shortFormat);
+        const day = WorldClock.dayOffset(zone);
+        return day > 0 ? qsTr("%1 +1").arg(time) : day < 0 ? qsTr("%1 -1").arg(time) : time;
+    }
 
     AppsConfig {
         id: config
         widgetId: "clock"
-        onChanged: widget.cities = config.list("Cities").slice(0, 2)
+        onChanged: widget.cities = config.list("Cities")
+    }
+
+    smallFace: Component {
+        ClockSmall {
+            owner: widget
+        }
+    }
+    largeFace: Component {
+        ClockLarge {
+            owner: widget
+        }
     }
 
     Component.onCompleted: {
-        cities = config.list("Cities").slice(0, 2);
+        cities = config.list("Cities");
         tick();
     }
 
@@ -43,7 +70,7 @@ EdgeWidget {
     // whatever `animate` says; coming back into view catches up at once in
     // case the PC slept. A second only moves the seconds and their line: the
     // rest is worked out again when the minute turns.
-    readonly property bool seconds: showing && !strip
+    readonly property bool seconds: showing && (small || !strip)
 
     function tick(): void {
         const time = new Date();
@@ -69,6 +96,7 @@ EdgeWidget {
 
     Column {
         id: column
+        visible: widget.regular
         width: parent.width
         spacing: widget.spacing
 
@@ -127,16 +155,12 @@ EdgeWidget {
             spacing: widget.spacing + 4
 
             Repeater {
-                model: widget.cities
+                model: widget.cities.slice(0, 2)
 
                 Row {
                     id: city
                     required property string modelData
-                    readonly property bool day: {
-                        widget.now;
-                        const hour = Number(WorldClock.timeIn(modelData, "H"));
-                        return hour >= 7 && hour < 19;
-                    }
+                    readonly property bool day: widget.dayIn(modelData)
                     spacing: 3
 
                     UI.Icon {
@@ -157,14 +181,7 @@ EdgeWidget {
                         size: 12
                         font.weight: UI.Style.weightMedium
                         font.features: { "tnum": 1 }
-                        text: {
-                            widget.now;
-                            const time = WorldClock.timeIn(city.modelData, UI.TimeFormat.shortFormat);
-                            const day = WorldClock.dayOffset(city.modelData);
-                            // A day ahead or behind, said the short way
-                            // world clocks say it.
-                            return day > 0 ? qsTr("%1 +1").arg(time) : day < 0 ? qsTr("%1 -1").arg(time) : time;
-                        }
+                        text: widget.timeIn(city.modelData)
                     }
                 }
             }
@@ -178,7 +195,7 @@ EdgeWidget {
         anchors.topMargin: -5
         width: 26
         height: 26
-        visible: !widget.strip && !widget.editing && (hover.hovered || activeFocus || pickerLoader.active)
+        visible: !widget.strip && !widget.small && !widget.editing && (hover.hovered || activeFocus || pickerLoader.active)
         iconName: "cog"
         iconColor: EdgeInk.icon
         iconSize: 14

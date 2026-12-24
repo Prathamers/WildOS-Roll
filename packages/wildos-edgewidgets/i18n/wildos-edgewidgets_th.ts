@@ -2,14 +2,32 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="th">
     <context>
+        <name>BatterySmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>CalendarSmall</name>
+        <message>
+            <source>All day</source>
+            <translation>ทั้งวัน</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>ตอนนี้</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>กิจกรรมที่ไม่มีชื่อ</translation>
+        </message>
+    </context>
+    <context>
         <name>ClockCityPicker</name>
         <message>
             <source>Clock cities</source>
             <translation>เมืองของนาฬิกา</translation>
-        </message>
-        <message>
-            <source>Show the time in up to two other places under the clock.</source>
-            <translation>แสดงเวลาของสถานที่อื่นได้สูงสุดสองแห่งใต้นาฬิกา</translation>
         </message>
         <message>
             <source>Remove %1</source>
@@ -22,6 +40,10 @@
         <message>
             <source>Remove a place to add another</source>
             <translation>เอาสถานที่หนึ่งออกเพื่อเพิ่มสถานที่อื่น</translation>
+        </message>
+        <message>
+            <source>Show the time in up to four other places. The regular clock shows the first two and the large one all of them.</source>
+            <translation>แสดงเวลาของที่อื่นได้สูงสุดสี่แห่ง นาฬิกาขนาดปกติแสดงสองแห่งแรก ส่วนขนาดใหญ่แสดงทั้งหมด</translation>
         </message>
     </context>
     <context>
@@ -36,10 +58,87 @@
         </message>
     </context>
     <context>
+        <name>DisksSmall</name>
+        <message>
+            <source>free on %1</source>
+            <translation>ว่างใน %1</translation>
+        </message>
+        <message>
+            <source>No disks to show</source>
+            <translation>ไม่มีดิสก์ที่จะแสดง</translation>
+        </message>
+    </context>
+    <context>
         <name>EditOverlay</name>
         <message>
             <source>Edit widgets</source>
             <translation>แก้ไขวิดเจ็ต</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsDial</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsLarge</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Asleep</source>
+            <translation>สลีปอยู่</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaControls</name>
+        <message>
+            <source>Previous track</source>
+            <translation>แทร็กก่อนหน้า</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>หยุดชั่วคราว</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>เล่น</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>แทร็กถัดไป</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkLarge</name>
+        <message>
+            <source>MB/s</source>
+            <translation>MB/s</translation>
+        </message>
+        <message>
+            <source>Highest this minute</source>
+            <translation>สูงสุดในนาทีนี้</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkSmall</name>
+        <message>
+            <source>MB/s</source>
+            <translation>MB/s</translation>
         </message>
     </context>
     <context>
@@ -105,6 +204,36 @@
         </message>
     </context>
     <context>
+        <name>ProcessorLarge</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Using the most</source>
+            <translation>ใช้มากที่สุด</translation>
+        </message>
+        <message>
+            <source>Nothing busy right now</source>
+            <translation>ขณะนี้ไม่มีอะไรทำงานหนัก</translation>
+        </message>
+        <message>
+            <source>&lt;1%</source>
+            <translation>&lt;1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProcessorSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
         <name>Stack</name>
         <message>
             <source>Drop widgets here</source>
@@ -116,14 +245,6 @@
         <message>
             <source>Widgets</source>
             <translation>วิดเจ็ต</translation>
-        </message>
-        <message>
-            <source>Edit widgets</source>
-            <translation>แก้ไขวิดเจ็ต</translation>
-        </message>
-        <message>
-            <source>Remove</source>
-            <translation>เอาออก</translation>
         </message>
     </context>
     <context>
@@ -147,6 +268,21 @@
         <message>
             <source>Drive %1</source>
             <translation>ไดรฟ์ %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>TemperaturesSmall</name>
+        <message>
+            <source>Hottest</source>
+            <translation>ร้อนที่สุด</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>No sensors on this PC</source>
+            <translation>พีซีเครื่องนี้ไม่มีเซ็นเซอร์</translation>
         </message>
     </context>
     <context>
@@ -200,6 +336,21 @@
         </message>
     </context>
     <context>
+        <name>WeatherLarge</name>
+        <message>
+            <source>Type a place to see its weather.</source>
+            <translation>พิมพ์สถานที่เพื่อดูสภาพอากาศ</translation>
+        </message>
+        <message>
+            <source>Choose a place</source>
+            <translation>เลือกสถานที่</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>ตอนนี้</translation>
+        </message>
+    </context>
+    <context>
         <name>WeatherPlacePicker</name>
         <message>
             <source>Weather place</source>
@@ -228,6 +379,13 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>ไม่พบสถานที่ ตรวจสอบการสะกด หรือลองใช้เมืองใหญ่ที่อยู่ใกล้เคียง</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherSmall</name>
+        <message>
+            <source>Choose a place</source>
+            <translation>เลือกสถานที่</translation>
         </message>
     </context>
     <context>
@@ -399,22 +557,6 @@
         <message>
             <source>Untitled</source>
             <translation>ไม่มีชื่อ</translation>
-        </message>
-        <message>
-            <source>Previous track</source>
-            <translation>แทร็กก่อนหน้า</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>หยุดชั่วคราว</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>เล่น</translation>
-        </message>
-        <message>
-            <source>Next track</source>
-            <translation>แทร็กถัดไป</translation>
         </message>
         <message>
             <source>Phone</source>
@@ -712,12 +854,43 @@
             <source>Now</source>
             <translation>ตอนนี้</translation>
         </message>
+        <message>
+            <source>%1 TB</source>
+            <translation>%1 TB</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>
         <message>
             <source>Remove %1</source>
             <translation>เอา %1 ออก</translation>
+        </message>
+    </context>
+    <context>
+        <name>WidgetMenu</name>
+        <message>
+            <source>Edit widgets</source>
+            <translation>แก้ไขวิดเจ็ต</translation>
+        </message>
+        <message>
+            <source>Small</source>
+            <translation>เล็ก</translation>
+        </message>
+        <message>
+            <source>Regular</source>
+            <translation>ปกติ</translation>
+        </message>
+        <message>
+            <source>Large</source>
+            <translation>ใหญ่</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>ขนาด</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>เอาออก</translation>
         </message>
     </context>
     <context>

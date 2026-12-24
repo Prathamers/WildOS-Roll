@@ -2,14 +2,32 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="fi">
     <context>
+        <name>BatterySmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1 %</translation>
+        </message>
+    </context>
+    <context>
+        <name>CalendarSmall</name>
+        <message>
+            <source>All day</source>
+            <translation>Koko päivä</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Nyt</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>Nimetön tapahtuma</translation>
+        </message>
+    </context>
+    <context>
         <name>ClockCityPicker</name>
         <message>
             <source>Clock cities</source>
             <translation>Kellon kaupungit</translation>
-        </message>
-        <message>
-            <source>Show the time in up to two other places under the clock.</source>
-            <translation>Näytä aika enintään kahdessa muussa paikassa kellon alla.</translation>
         </message>
         <message>
             <source>Remove %1</source>
@@ -22,6 +40,10 @@
         <message>
             <source>Remove a place to add another</source>
             <translation>Poista paikka, jotta voit lisätä toisen</translation>
+        </message>
+        <message>
+            <source>Show the time in up to four other places. The regular clock shows the first two and the large one all of them.</source>
+            <translation>Näytä kellonaika enintään neljässä muussa paikassa. Tavallinen kello näyttää kaksi ensimmäistä ja suuri kaikki.</translation>
         </message>
     </context>
     <context>
@@ -36,10 +58,87 @@
         </message>
     </context>
     <context>
+        <name>DisksSmall</name>
+        <message>
+            <source>free on %1</source>
+            <translation>vapaana: %1</translation>
+        </message>
+        <message>
+            <source>No disks to show</source>
+            <translation>Ei näytettäviä levyjä</translation>
+        </message>
+    </context>
+    <context>
         <name>EditOverlay</name>
         <message>
             <source>Edit widgets</source>
             <translation>Muokkaa pienoisohjelmia</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsDial</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsLarge</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1 %</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1 %</translation>
+        </message>
+        <message>
+            <source>Asleep</source>
+            <translation>Lepotilassa</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaControls</name>
+        <message>
+            <source>Previous track</source>
+            <translation>Edellinen kappale</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Keskeytä</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Toista</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Seuraava kappale</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkLarge</name>
+        <message>
+            <source>MB/s</source>
+            <translation>Mt/s</translation>
+        </message>
+        <message>
+            <source>Highest this minute</source>
+            <translation>Minuutin huippu</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkSmall</name>
+        <message>
+            <source>MB/s</source>
+            <translation>Mt/s</translation>
         </message>
     </context>
     <context>
@@ -105,6 +204,36 @@
         </message>
     </context>
     <context>
+        <name>ProcessorLarge</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1 %</translation>
+        </message>
+        <message>
+            <source>Using the most</source>
+            <translation>Eniten käyttää</translation>
+        </message>
+        <message>
+            <source>Nothing busy right now</source>
+            <translation>Mikään ei kuormita juuri nyt</translation>
+        </message>
+        <message>
+            <source>&lt;1%</source>
+            <translation>&lt;1 %</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProcessorSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1 %</translation>
+        </message>
+    </context>
+    <context>
         <name>Stack</name>
         <message>
             <source>Drop widgets here</source>
@@ -116,14 +245,6 @@
         <message>
             <source>Widgets</source>
             <translation>Pienoisohjelmat</translation>
-        </message>
-        <message>
-            <source>Edit widgets</source>
-            <translation>Muokkaa pienoisohjelmia</translation>
-        </message>
-        <message>
-            <source>Remove</source>
-            <translation>Poista</translation>
         </message>
     </context>
     <context>
@@ -147,6 +268,21 @@
         <message>
             <source>Drive %1</source>
             <translation>Asema %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>TemperaturesSmall</name>
+        <message>
+            <source>Hottest</source>
+            <translation>Kuumin</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>No sensors on this PC</source>
+            <translation>Tässä tietokoneessa ei ole antureita</translation>
         </message>
     </context>
     <context>
@@ -200,6 +336,21 @@
         </message>
     </context>
     <context>
+        <name>WeatherLarge</name>
+        <message>
+            <source>Type a place to see its weather.</source>
+            <translation>Kirjoita paikka nähdäksesi sen sään.</translation>
+        </message>
+        <message>
+            <source>Choose a place</source>
+            <translation>Valitse paikka</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Nyt</translation>
+        </message>
+    </context>
+    <context>
         <name>WeatherPlacePicker</name>
         <message>
             <source>Weather place</source>
@@ -228,6 +379,13 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Paikkoja ei löytynyt. Tarkista kirjoitusasu tai kokeile lähellä olevaa suurempaa kaupunkia.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherSmall</name>
+        <message>
+            <source>Choose a place</source>
+            <translation>Valitse paikka</translation>
         </message>
     </context>
     <context>
@@ -399,22 +557,6 @@
         <message>
             <source>Untitled</source>
             <translation>Nimetön</translation>
-        </message>
-        <message>
-            <source>Previous track</source>
-            <translation>Edellinen kappale</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Keskeytä</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Toista</translation>
-        </message>
-        <message>
-            <source>Next track</source>
-            <translation>Seuraava kappale</translation>
         </message>
         <message>
             <source>Phone</source>
@@ -712,12 +854,43 @@
             <source>Now</source>
             <translation>Nyt</translation>
         </message>
+        <message>
+            <source>%1 TB</source>
+            <translation>%1 Tt</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>
         <message>
             <source>Remove %1</source>
             <translation>Poista %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>WidgetMenu</name>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Muokkaa pienoisohjelmia</translation>
+        </message>
+        <message>
+            <source>Small</source>
+            <translation>Pieni</translation>
+        </message>
+        <message>
+            <source>Regular</source>
+            <translation>Tavallinen</translation>
+        </message>
+        <message>
+            <source>Large</source>
+            <translation>Suuri</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Koko</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Poista</translation>
         </message>
     </context>
     <context>

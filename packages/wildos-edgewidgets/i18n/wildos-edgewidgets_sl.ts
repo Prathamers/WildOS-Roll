@@ -2,14 +2,32 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="sl">
     <context>
+        <name>BatterySmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1 %</translation>
+        </message>
+    </context>
+    <context>
+        <name>CalendarSmall</name>
+        <message>
+            <source>All day</source>
+            <translation>Ves dan</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Zdaj</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>Dogodek brez naslova</translation>
+        </message>
+    </context>
+    <context>
         <name>ClockCityPicker</name>
         <message>
             <source>Clock cities</source>
             <translation>Mesta za uro</translation>
-        </message>
-        <message>
-            <source>Show the time in up to two other places under the clock.</source>
-            <translation>Pod uro prikaži čas za največ dva druga kraja.</translation>
         </message>
         <message>
             <source>Remove %1</source>
@@ -22,6 +40,10 @@
         <message>
             <source>Remove a place to add another</source>
             <translation>Odstranite kraj, če želite dodati drugega</translation>
+        </message>
+        <message>
+            <source>Show the time in up to four other places. The regular clock shows the first two and the large one all of them.</source>
+            <translation>Pokažite čas na največ štirih drugih krajih. Običajna ura prikazuje prva dva, velika pa vse.</translation>
         </message>
     </context>
     <context>
@@ -36,10 +58,87 @@
         </message>
     </context>
     <context>
+        <name>DisksSmall</name>
+        <message>
+            <source>free on %1</source>
+            <translation>prosto na %1</translation>
+        </message>
+        <message>
+            <source>No disks to show</source>
+            <translation>Ni diskov za prikaz</translation>
+        </message>
+    </context>
+    <context>
         <name>EditOverlay</name>
         <message>
             <source>Edit widgets</source>
             <translation>Uredi pripomočke</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsDial</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsLarge</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1 %</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1 %</translation>
+        </message>
+        <message>
+            <source>Asleep</source>
+            <translation>V spanju</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaControls</name>
+        <message>
+            <source>Previous track</source>
+            <translation>Prejšnja skladba</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Začasno ustavi</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Predvajaj</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Naslednja skladba</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkLarge</name>
+        <message>
+            <source>MB/s</source>
+            <translation>MB/s</translation>
+        </message>
+        <message>
+            <source>Highest this minute</source>
+            <translation>Najvišje to minuto</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkSmall</name>
+        <message>
+            <source>MB/s</source>
+            <translation>MB/s</translation>
         </message>
     </context>
     <context>
@@ -105,6 +204,36 @@
         </message>
     </context>
     <context>
+        <name>ProcessorLarge</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1 %</translation>
+        </message>
+        <message>
+            <source>Using the most</source>
+            <translation>Največja poraba</translation>
+        </message>
+        <message>
+            <source>Nothing busy right now</source>
+            <translation>Trenutno nič ne obremenjuje računalnika</translation>
+        </message>
+        <message>
+            <source>&lt;1%</source>
+            <translation>&lt;1 %</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProcessorSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1 %</translation>
+        </message>
+    </context>
+    <context>
         <name>Stack</name>
         <message>
             <source>Drop widgets here</source>
@@ -116,14 +245,6 @@
         <message>
             <source>Widgets</source>
             <translation>Pripomočki</translation>
-        </message>
-        <message>
-            <source>Edit widgets</source>
-            <translation>Uredi pripomočke</translation>
-        </message>
-        <message>
-            <source>Remove</source>
-            <translation>Odstrani</translation>
         </message>
     </context>
     <context>
@@ -147,6 +268,21 @@
         <message>
             <source>Drive %1</source>
             <translation>Pogon %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>TemperaturesSmall</name>
+        <message>
+            <source>Hottest</source>
+            <translation>Najtopleje</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>No sensors on this PC</source>
+            <translation>Ta računalnik nima senzorjev</translation>
         </message>
     </context>
     <context>
@@ -200,6 +336,21 @@
         </message>
     </context>
     <context>
+        <name>WeatherLarge</name>
+        <message>
+            <source>Type a place to see its weather.</source>
+            <translation>Vnesite kraj, da vidite vreme.</translation>
+        </message>
+        <message>
+            <source>Choose a place</source>
+            <translation>Izberi kraj</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Zdaj</translation>
+        </message>
+    </context>
+    <context>
         <name>WeatherPlacePicker</name>
         <message>
             <source>Weather place</source>
@@ -228,6 +379,13 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Ni najdenih krajev. Preverite črkovanje ali poskusite z večjim krajem v bližini.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherSmall</name>
+        <message>
+            <source>Choose a place</source>
+            <translation>Izberi kraj</translation>
         </message>
     </context>
     <context>
@@ -399,22 +557,6 @@
         <message>
             <source>Untitled</source>
             <translation>Brez naslova</translation>
-        </message>
-        <message>
-            <source>Previous track</source>
-            <translation>Prejšnja skladba</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Začasno ustavi</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Predvajaj</translation>
-        </message>
-        <message>
-            <source>Next track</source>
-            <translation>Naslednja skladba</translation>
         </message>
         <message>
             <source>Phone</source>
@@ -712,12 +854,43 @@
             <source>Now</source>
             <translation>Zdaj</translation>
         </message>
+        <message>
+            <source>%1 TB</source>
+            <translation>%1 TB</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>
         <message>
             <source>Remove %1</source>
             <translation>Odstrani %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>WidgetMenu</name>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Uredi pripomočke</translation>
+        </message>
+        <message>
+            <source>Small</source>
+            <translation>Majhna</translation>
+        </message>
+        <message>
+            <source>Regular</source>
+            <translation>Običajna</translation>
+        </message>
+        <message>
+            <source>Large</source>
+            <translation>Velika</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Velikost</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Odstrani</translation>
         </message>
     </context>
     <context>

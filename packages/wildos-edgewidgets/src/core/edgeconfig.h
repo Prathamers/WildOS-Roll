@@ -11,7 +11,9 @@
 //
 //   [General]            Enabled, Style (cards or bare), Colours (lively
 //                        or theme), Reserve
-//   [Display][<output>]  Top, Bottom, Left, Right: ordered widget ids
+//   [Display][<output>]  Top, Bottom, Left, Right: ordered widget ids;
+//                        Sizes: <id>:small or <id>:large for each widget
+//                        there that is not its regular size
 //   [Widget][<id>]       each widget's own settings
 //
 // Settings writes [General] with KConfig::Notify and this follows it live.
@@ -41,7 +43,8 @@ public:
     bool lively() const { return m_lively; }
     bool reserve() const { return m_reserve; }
 
-    // { top: [ids], bottom: [ids], left: [ids], right: [ids] }
+    // { top: [ids], bottom: [ids], left: [ids], right: [ids],
+    //   sizes: { id: "small" or "large" } }
     Q_INVOKABLE QVariantMap layout(const QString &display);
     Q_INVOKABLE void setLayout(const QString &display, const QVariantMap &layout);
 

@@ -44,12 +44,15 @@ Window {
     // The four drop areas differ only in place and edge.
     component EditStack: Stack {
         ids: overlay.owner.ids(edge)
+        sizeOf: id => overlay.owner.sizeOn(id, edge)
         editing: true
         bare: EdgeConfig.bare
         animate: overlay.animate
         controller: overlay
         draggedId: overlay.drag && overlay.drag.from === edge ? overlay.drag.id : ""
         dropIndex: overlay.dropEdge === edge ? overlay.dropIndex : -1
+        // One from the tray arrives regular.
+        dropSmall: overlay.drag !== null && overlay.drag.from.length > 0 && overlay.owner.sizeOn(overlay.drag.id, edge) === "small"
         hot: overlay.dropEdge === edge
         // The widgets move under a pointer that stays where it is.
         onScrolled: if (hot) overlay.moveDrag(overlay.dragPoint)
@@ -109,6 +112,18 @@ Window {
         drag = null;
         dropEdge = "";
         dropIndex = -1;
+    }
+
+    function openMenu(host, point) {
+        const from = EdgeMetrics.edges.map(edge => stackFor(edge)).find(stack => host ? stack.edge === host.edge : false);
+        if (from) {
+            menu.openFor(from, host, point);
+        }
+    }
+
+    WidgetMenu {
+        id: menu
+        owner: overlay.owner
     }
 
     function removeWidget(edge, id) {

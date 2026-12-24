@@ -30,6 +30,8 @@ class Graphics : public SystemReading
     // Bytes; 0 when unknown.
     Q_PROPERTY(qint64 memoryUsed READ memoryUsed NOTIFY changed)
     Q_PROPERTY(qint64 memoryTotal READ memoryTotal NOTIFY changed)
+    // The load each second of the last minute, oldest first.
+    Q_PROPERTY(QList<double> history READ history NOTIFY historyChanged)
     // A laptop's second card switched off while nothing needs it.
     Q_PROPERTY(bool asleep READ asleep NOTIFY changed)
 
@@ -43,6 +45,10 @@ public:
     qint64 memoryUsed() const { return m_memoryUsed; }
     qint64 memoryTotal() const { return m_memoryTotal; }
     bool asleep() const { return m_asleep; }
+    QList<double> history() const { return m_history; }
+
+Q_SIGNALS:
+    void historyChanged();
 
 protected:
     void start() override;
@@ -52,6 +58,7 @@ protected:
 private:
     explicit Graphics(QObject *parent = nullptr);
     void find();
+    void remember();
     void fromNvidia(double usage, double temperature, qint64 used, qint64 total);
 
     // NVIDIA's driver: the card's PCI folder, for its power state.
@@ -93,4 +100,7 @@ private:
     qint64 m_memoryUsed = 0;
     qint64 m_memoryTotal = 0;
     bool m_asleep = false;
+    static constexpr int historyLength = 60;
+    QList<double> m_history;
+    bool m_started = false;
 };

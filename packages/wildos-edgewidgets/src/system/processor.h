@@ -23,7 +23,7 @@ class Processor : public SystemReading
     Q_PROPERTY(double temperature READ temperature NOTIFY changed)
 
 public:
-    static constexpr int historyLength = 48;
+    static constexpr int historyLength = 60;
 
     static Processor *instance();
     static Processor *create(QQmlEngine *, QJSEngine *engine);

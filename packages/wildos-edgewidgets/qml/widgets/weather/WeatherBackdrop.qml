@@ -17,19 +17,22 @@ Item {
     property bool animate: false
     // Off, the same skies in shades of the theme's accent.
     property bool lively: true
+    // A small widget: a smaller sun and moon, nearer the corner.
+    property bool small: false
 
     readonly property string scene: /showers|rain|storm|drizzle/.test(condition) ? "rain"
         : condition.length > 0 && !/clear|few-clouds/.test(condition) ? "cloud"
         : condition.indexOf("night") >= 0 ? "night" : "day"
-    // Seconds of motion, moved on about thirty times a second: smooth for a
-    // slow sky and half the work of drawing at the screen's rate.
+    // Seconds of motion, moved on thirty times a second for falling rain and
+    // ten for the rest, which drift a few pixels a second. Every step draws
+    // the card again, so it takes no more of them than it needs.
     property real time: 0
 
     Timer {
         running: backdrop.animate
         repeat: true
-        interval: 33
-        onTriggered: backdrop.time += 0.033
+        interval: backdrop.scene === "rain" ? 33 : 100
+        onTriggered: backdrop.time += interval / 1000
     }
 
     function shade(colour: string, saturation: real): color {
@@ -88,11 +91,11 @@ Item {
         }
 
         Shape {
-            x: parent.width - 60
-            y: 14
+            x: parent.width - (backdrop.small ? 43 : 60)
+            y: backdrop.small ? 3 : 14
             width: 40
             height: 40
-            scale: 1.075 - 0.075 * Math.cos(backdrop.time * Math.PI / 5)
+            scale: (backdrop.small ? 0.75 : 1) * (1.075 - 0.075 * Math.cos(backdrop.time * Math.PI / 5))
             preferredRendererType: Shape.CurveRenderer
 
             ShapePath {
@@ -179,11 +182,11 @@ Item {
         }
 
         UI.BoxShadow {
-            x: parent.width - 48
-            y: 16
-            width: 22
-            height: 22
-            radius: 11
+            x: parent.width - (backdrop.small ? 26 : 48)
+            y: backdrop.small ? 10 : 16
+            width: backdrop.small ? 16 : 22
+            height: width
+            radius: width / 2
             surfaceColor: "#f1f3ff"
             color: Qt.rgba(200 / 255, 210 / 255, 1, 0.6)
             blurMax: 24

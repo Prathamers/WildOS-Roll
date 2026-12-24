@@ -18,6 +18,17 @@ EdgeWidget {
     stripWidth: 190
     implicitHeight: content.height + 2 * padY
 
+    smallFace: Component {
+        ProcessorSmall {
+            owner: widget
+        }
+    }
+    largeFace: Component {
+        ProcessorLarge {
+            owner: widget
+        }
+    }
+
     Uses {
         reading: Processor
         when: widget.shown
@@ -33,6 +44,7 @@ EdgeWidget {
 
     Column {
         id: content
+        visible: widget.regular
 
         x: 0
         y: 0
@@ -89,40 +101,14 @@ EdgeWidget {
         EdgeGraph {
             width: parent.width
             height: widget.strip ? 26 : 34
-            values: Processor.history
+            values: Processor.history.slice(-48)
             moving: widget.animate
         }
 
-        Row {
-            id: cores
-
+        ProcessorCores {
             visible: !widget.strip && Processor.cores.length > 0
             width: parent.width
-            height: 22
-            spacing: 3
-
-            Repeater {
-                model: Processor.cores.length
-
-                Rectangle {
-                    required property int index
-
-                    anchors.bottom: parent.bottom
-                    width: (cores.width - cores.spacing * (Processor.cores.length - 1)) / Processor.cores.length
-                    height: cores.height * Math.max(8, Math.min(100, Processor.cores[index] || 0)) / 100
-                    radius: 2
-                    color: widget.heat(Processor.cores[index] / 100)
-
-                    Behavior on height {
-                        enabled: widget.animate
-                        NumberAnimation { duration: 800; easing: UI.Style.easeOut }
-                    }
-                    Behavior on color {
-                        enabled: widget.animate
-                        ColorAnimation { duration: 800 }
-                    }
-                }
-            }
+            owner: widget
         }
     }
 }

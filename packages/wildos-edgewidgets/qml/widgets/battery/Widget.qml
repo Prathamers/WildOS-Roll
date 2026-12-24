@@ -34,11 +34,20 @@ EdgeWidget {
 
     readonly property bool charging: Battery.state === "charging"
 
+    // The model's plain battery outline.
+    readonly property string glyph: "M4 7h13a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-13a2 2 0 0 1 -2 -2v-6a2 2 0 0 1 2 -2zM22 10.5v3"
+
     title: qsTr("Battery")
     iconName: "battery"
     stripWidth: 170
     available: Battery.available
     implicitHeight: content.height + 2 * padY
+
+    smallFace: Component {
+        BatterySmall {
+            owner: widget
+        }
+    }
 
     Uses {
         reading: Battery
@@ -55,6 +64,7 @@ EdgeWidget {
 
     Column {
         id: content
+        visible: widget.regular
 
         x: 0
         y: 0
@@ -65,12 +75,11 @@ EdgeWidget {
             height: 15
             spacing: 6
 
-            // The model's plain battery outline; the level is drawn below.
             UI.Glyph {
                 anchors.verticalCenter: parent.verticalCenter
                 width: 13
                 height: 13
-                path: "M4 7h13a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-13a2 2 0 0 1 -2 -2v-6a2 2 0 0 1 2 -2zM22 10.5v3"
+                path: widget.glyph
                 color: widget.batteryColour
             }
 
@@ -93,73 +102,9 @@ EdgeWidget {
                 font.weight: UI.Style.weightLight
             }
 
-            // The model's battery: an outline with a nub, filled to the
-            // level.
-            Item {
+            BatteryShape {
                 anchors.verticalCenter: parent.verticalCenter
-                width: 48
-                height: 21
-
-                Rectangle {
-                    id: shell
-
-                    width: 44
-                    height: 21
-                    radius: 5
-                    color: "transparent"
-                    border.width: 1.5
-                    border.color: EdgeInk.sub
-
-                    Rectangle {
-                        x: 3
-                        y: 3
-                        height: parent.height - 6
-                        width: (parent.width - 6) * Math.max(0, Math.min(1, Battery.level / 100))
-                        radius: 2
-                        color: Battery.level < 10 ? widget.dangerColour : Battery.level < 20 ? widget.cautionColour : widget.batteryColour
-                        clip: true
-
-                        Behavior on width {
-                            enabled: widget.animate
-                            NumberAnimation { duration: 800; easing: UI.Style.easeOut }
-                        }
-
-                        Rectangle {
-                            id: shimmer
-
-                            visible: shimmerMotion.running
-                            width: parent.width
-                            height: parent.height
-                            gradient: Gradient {
-                                orientation: Gradient.Horizontal
-                                GradientStop { position: 0; color: Qt.rgba(1, 1, 1, 0) }
-                                GradientStop { position: 0.5; color: Qt.rgba(1, 1, 1, 0.55) }
-                                GradientStop { position: 1; color: Qt.rgba(1, 1, 1, 0) }
-                            }
-
-                            NumberAnimation {
-                                id: shimmerMotion
-                                target: shimmer
-                                property: "x"
-                                running: widget.charging && widget.animate
-                                loops: Animation.Infinite
-                                from: -shimmer.width
-                                to: shimmer.width
-                                duration: 1800
-                            }
-                        }
-                    }
-                }
-
-                Rectangle {
-                    x: shell.width + 1
-                    y: 6
-                    width: 3
-                    height: 9
-                    topRightRadius: 2
-                    bottomRightRadius: 2
-                    color: EdgeInk.sub
-                }
+                owner: widget
             }
 
             UI.Glyph {

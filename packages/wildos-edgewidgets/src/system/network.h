@@ -24,7 +24,7 @@ class Network : public SystemReading
     Q_PROPERTY(QList<double> upHistory READ upHistory NOTIFY changed)
 
 public:
-    static constexpr int historyLength = 48;
+    static constexpr int historyLength = 60;
 
     static Network *instance();
     static Network *create(QQmlEngine *, QJSEngine *engine);

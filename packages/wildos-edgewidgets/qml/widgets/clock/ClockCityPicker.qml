@@ -6,7 +6,7 @@ import QtQuick.Templates as T
 import WildOS.UI as UI
 import org.wildos.edgewidgets
 
-// Picking the Clock widget's other cities: up to two, from the same time
+// Picking the Clock widget's other cities: up to four, from the same time
 // zone list and search as Settings > Time and language > Date and time.
 // A window of its own, since a strip is too short to hold a list and the
 // widgets' layer takes no typing.
@@ -17,7 +17,7 @@ UI.AppWindow {
     property var chosen: []
     signal picked(var list)
 
-    readonly property int most: 2
+    readonly property int most: 4
     readonly property var zones: WorldClock.timeZones()
     readonly property var shown: {
         const words = search.text.toLowerCase().split(/\s+/).filter(word => word.length > 0);
@@ -78,7 +78,7 @@ UI.AppWindow {
                 Layout.fillWidth: true
                 wrapMode: Text.WordWrap
                 color: UI.Style.inkMuted
-                text: qsTr("Show the time in up to two other places under the clock.")
+                text: qsTr("Show the time in up to four other places. The regular clock shows the first two and the large one all of them.")
             }
 
             Repeater {

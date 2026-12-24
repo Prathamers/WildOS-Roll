@@ -2,14 +2,32 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="et">
     <context>
+        <name>BatterySmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>CalendarSmall</name>
+        <message>
+            <source>All day</source>
+            <translation>Terve päev</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Praegu</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>Pealkirjata sündmus</translation>
+        </message>
+    </context>
+    <context>
         <name>ClockCityPicker</name>
         <message>
             <source>Clock cities</source>
             <translation>Kella linnad</translation>
-        </message>
-        <message>
-            <source>Show the time in up to two other places under the clock.</source>
-            <translation>Kuva kella all aega kuni kahes muus kohas.</translation>
         </message>
         <message>
             <source>Remove %1</source>
@@ -22,6 +40,10 @@
         <message>
             <source>Remove a place to add another</source>
             <translation>Teise lisamiseks eemalda üks koht</translation>
+        </message>
+        <message>
+            <source>Show the time in up to four other places. The regular clock shows the first two and the large one all of them.</source>
+            <translation>Näita kellaaega kuni neljas muus kohas. Tavaline kell näitab kahte esimest ja suur kõiki.</translation>
         </message>
     </context>
     <context>
@@ -36,10 +58,87 @@
         </message>
     </context>
     <context>
+        <name>DisksSmall</name>
+        <message>
+            <source>free on %1</source>
+            <translation>vaba: %1</translation>
+        </message>
+        <message>
+            <source>No disks to show</source>
+            <translation>Pole kettaid, mida kuvada</translation>
+        </message>
+    </context>
+    <context>
         <name>EditOverlay</name>
         <message>
             <source>Edit widgets</source>
             <translation>Muuda vidinaid</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsDial</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsLarge</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Asleep</source>
+            <translation>Unerežiimis</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaControls</name>
+        <message>
+            <source>Previous track</source>
+            <translation>Eelmine lugu</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Peata ajutiselt</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Esita</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Järgmine lugu</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkLarge</name>
+        <message>
+            <source>MB/s</source>
+            <translation>MB/s</translation>
+        </message>
+        <message>
+            <source>Highest this minute</source>
+            <translation>Minuti kõrgeim</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkSmall</name>
+        <message>
+            <source>MB/s</source>
+            <translation>MB/s</translation>
         </message>
     </context>
     <context>
@@ -105,6 +204,36 @@
         </message>
     </context>
     <context>
+        <name>ProcessorLarge</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Using the most</source>
+            <translation>Kasutab kõige rohkem</translation>
+        </message>
+        <message>
+            <source>Nothing busy right now</source>
+            <translation>Praegu pole midagi hõivatud</translation>
+        </message>
+        <message>
+            <source>&lt;1%</source>
+            <translation>&lt;1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProcessorSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
         <name>Stack</name>
         <message>
             <source>Drop widgets here</source>
@@ -116,14 +245,6 @@
         <message>
             <source>Widgets</source>
             <translation>Vidinad</translation>
-        </message>
-        <message>
-            <source>Edit widgets</source>
-            <translation>Muuda vidinaid</translation>
-        </message>
-        <message>
-            <source>Remove</source>
-            <translation>Eemalda</translation>
         </message>
     </context>
     <context>
@@ -147,6 +268,21 @@
         <message>
             <source>Drive %1</source>
             <translation>Draiv %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>TemperaturesSmall</name>
+        <message>
+            <source>Hottest</source>
+            <translation>Kuumim</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>No sensors on this PC</source>
+            <translation>Selles arvutis pole andureid</translation>
         </message>
     </context>
     <context>
@@ -200,6 +336,21 @@
         </message>
     </context>
     <context>
+        <name>WeatherLarge</name>
+        <message>
+            <source>Type a place to see its weather.</source>
+            <translation>Sisesta koht, et näha selle ilma.</translation>
+        </message>
+        <message>
+            <source>Choose a place</source>
+            <translation>Vali koht</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Praegu</translation>
+        </message>
+    </context>
+    <context>
         <name>WeatherPlacePicker</name>
         <message>
             <source>Weather place</source>
@@ -228,6 +379,13 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Kohti ei leitud. Kontrolli õigekirja või proovi lähedalasuvat suuremat asulat.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherSmall</name>
+        <message>
+            <source>Choose a place</source>
+            <translation>Vali koht</translation>
         </message>
     </context>
     <context>
@@ -399,22 +557,6 @@
         <message>
             <source>Untitled</source>
             <translation>Nimetu</translation>
-        </message>
-        <message>
-            <source>Previous track</source>
-            <translation>Eelmine lugu</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Peata ajutiselt</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Esita</translation>
-        </message>
-        <message>
-            <source>Next track</source>
-            <translation>Järgmine lugu</translation>
         </message>
         <message>
             <source>Phone</source>
@@ -712,12 +854,43 @@
             <source>Now</source>
             <translation>Praegu</translation>
         </message>
+        <message>
+            <source>%1 TB</source>
+            <translation>%1 TB</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>
         <message>
             <source>Remove %1</source>
             <translation>Eemalda %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>WidgetMenu</name>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Muuda vidinaid</translation>
+        </message>
+        <message>
+            <source>Small</source>
+            <translation>Väike</translation>
+        </message>
+        <message>
+            <source>Regular</source>
+            <translation>Tavaline</translation>
+        </message>
+        <message>
+            <source>Large</source>
+            <translation>Suur</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Suurus</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Eemalda</translation>
         </message>
     </context>
     <context>

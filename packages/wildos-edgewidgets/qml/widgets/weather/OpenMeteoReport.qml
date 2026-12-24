@@ -97,6 +97,7 @@ Item {
         request.open("GET", "https://api.open-meteo.com/v1/forecast?latitude=" + parts[1] + "&longitude=" + parts[2]
             + "&current=temperature_2m,relative_humidity_2m,weather_code,is_day"
             + "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max"
+            + "&hourly=temperature_2m,weather_code,is_day&forecast_hours=8"
             + "&timezone=auto&forecast_days=5");
         request.send();
     }
@@ -113,6 +114,15 @@ Item {
             "Condition Icon": now.icon,
             "Credit Url": "https://open-meteo.com/"
         };
+        // The hours are written in the place's own time, with how far that is
+        // from UTC beside them.
+        const hourly = data.hourly;
+        result["Hours"] = !hourly ? [] : hourly.time.map((time, i) => ({
+            time: Date.parse(time + ":00Z") - (Number(data.utc_offset_seconds) || 0) * 1000,
+            hour: Number(time.slice(11, 13)),
+            temperature: hourly.temperature_2m[i],
+            icon: describe(Number(hourly.weather_code[i]), hourly.is_day[i] === 1).icon
+        }));
         const daily = data.daily;
         for (let i = 0; i < daily.time.length; ++i) {
             const day = describe(Number(daily.weather_code[i]), true);

@@ -1,4 +1,5 @@
 import QtQuick
+import "../widgets/registry.js" as Registry
 import org.wildos.edgewidgets
 
 // Everything on one display: its saved layout, a surface for each edge and,
@@ -17,6 +18,7 @@ QtObject {
     property var bottomIds: []
     property var leftIds: []
     property var rightIds: []
+    property var sizes: ({})
 
     function ids(edge) {
         return edge === "top" ? topIds : edge === "bottom" ? bottomIds : edge === "left" ? leftIds : rightIds;
@@ -36,6 +38,9 @@ QtObject {
         }
         if (!same(next.right, rightIds)) {
             rightIds = next.right;
+        }
+        if (!same(next.sizes, sizes)) {
+            sizes = next.sizes;
         }
     }
     // The edge the last drop went to; clicking a widget in the tray adds it
@@ -62,6 +67,7 @@ QtObject {
         for (const edge of EdgeMetrics.edges) {
             copy[edge] = (from[edge] || []).slice();
         }
+        copy.sizes = Object.assign({}, from.sizes);
         return copy;
     }
 
@@ -86,6 +92,22 @@ QtObject {
     function removeWidget(edge, id) {
         const next = copyLayout();
         next[edge] = next[edge].filter(x => x !== id);
+        delete next.sizes[id];
+        save(next);
+    }
+
+    // The size a widget shows at on an edge.
+    function sizeOn(id, edge) {
+        return Registry.sizeOn(id, sizes[id], EdgeMetrics.vertical(edge));
+    }
+
+    function setSize(id, size) {
+        const next = copyLayout();
+        if (size === "regular") {
+            delete next.sizes[id];
+        } else {
+            next.sizes[id] = size;
+        }
         save(next);
     }
 
@@ -95,6 +117,9 @@ QtObject {
         const next = copyLayout();
         for (const edge of EdgeMetrics.edges) {
             next[edge] = next[edge].filter(x => x !== id);
+        }
+        if (fromEdge.length === 0) {
+            delete next.sizes[id];
         }
         const list = next[toEdge];
         list.splice(Math.max(0, Math.min(index, list.length)), 0, id);

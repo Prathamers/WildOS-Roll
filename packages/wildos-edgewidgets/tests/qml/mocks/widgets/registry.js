@@ -12,3 +12,12 @@ function ids() {
     }
     return all;
 }
+
+// The last ones come in no other size.
+function sizes(id, vertical) {
+    return Number(id.slice(1)) > 15 ? [] : vertical ? ["small", "regular", "large"] : ["small", "regular"];
+}
+
+function sizeOn(id, saved, vertical) {
+    return sizes(id, vertical).indexOf(saved) >= 0 ? saved : "regular";
+}

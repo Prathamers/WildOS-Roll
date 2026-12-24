@@ -2,14 +2,32 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="lt">
     <context>
+        <name>BatterySmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>CalendarSmall</name>
+        <message>
+            <source>All day</source>
+            <translation>Visą dieną</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Dabar</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>Įvykis be pavadinimo</translation>
+        </message>
+    </context>
+    <context>
         <name>ClockCityPicker</name>
         <message>
             <source>Clock cities</source>
             <translation>Laikrodžio miestai</translation>
-        </message>
-        <message>
-            <source>Show the time in up to two other places under the clock.</source>
-            <translation>Rodyti laiką po laikrodžiu dar daugiausia dviejose vietose.</translation>
         </message>
         <message>
             <source>Remove %1</source>
@@ -22,6 +40,10 @@
         <message>
             <source>Remove a place to add another</source>
             <translation>Pašalinkite vietą, kad galėtumėte pridėti kitą</translation>
+        </message>
+        <message>
+            <source>Show the time in up to four other places. The regular clock shows the first two and the large one all of them.</source>
+            <translation>Rodykite laiką dar iki keturių vietų. Įprastas laikrodis rodo pirmas dvi, o didelis visas.</translation>
         </message>
     </context>
     <context>
@@ -36,10 +58,87 @@
         </message>
     </context>
     <context>
+        <name>DisksSmall</name>
+        <message>
+            <source>free on %1</source>
+            <translation>laisva: %1</translation>
+        </message>
+        <message>
+            <source>No disks to show</source>
+            <translation>Nėra rodomų diskų</translation>
+        </message>
+    </context>
+    <context>
         <name>EditOverlay</name>
         <message>
             <source>Edit widgets</source>
             <translation>Redaguoti valdiklius</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsDial</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsLarge</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Asleep</source>
+            <translation>Miega</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaControls</name>
+        <message>
+            <source>Previous track</source>
+            <translation>Ankstesnis kūrinys</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pristabdyti</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Groti</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Kitas kūrinys</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkLarge</name>
+        <message>
+            <source>MB/s</source>
+            <translation>MB/s</translation>
+        </message>
+        <message>
+            <source>Highest this minute</source>
+            <translation>Daugiausia šią minutę</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkSmall</name>
+        <message>
+            <source>MB/s</source>
+            <translation>MB/s</translation>
         </message>
     </context>
     <context>
@@ -105,6 +204,36 @@
         </message>
     </context>
     <context>
+        <name>ProcessorLarge</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Using the most</source>
+            <translation>Daugiausia naudoja</translation>
+        </message>
+        <message>
+            <source>Nothing busy right now</source>
+            <translation>Šiuo metu niekas neapkrauna</translation>
+        </message>
+        <message>
+            <source>&lt;1%</source>
+            <translation>&lt;1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProcessorSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
         <name>Stack</name>
         <message>
             <source>Drop widgets here</source>
@@ -116,14 +245,6 @@
         <message>
             <source>Widgets</source>
             <translation>Valdikliai</translation>
-        </message>
-        <message>
-            <source>Edit widgets</source>
-            <translation>Redaguoti valdiklius</translation>
-        </message>
-        <message>
-            <source>Remove</source>
-            <translation>Pašalinti</translation>
         </message>
     </context>
     <context>
@@ -147,6 +268,21 @@
         <message>
             <source>Drive %1</source>
             <translation>Diskas %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>TemperaturesSmall</name>
+        <message>
+            <source>Hottest</source>
+            <translation>Karščiausia</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>No sensors on this PC</source>
+            <translation>Šiame kompiuteryje nėra jutiklių</translation>
         </message>
     </context>
     <context>
@@ -200,6 +336,21 @@
         </message>
     </context>
     <context>
+        <name>WeatherLarge</name>
+        <message>
+            <source>Type a place to see its weather.</source>
+            <translation>Įveskite vietą, kad matytumėte jos orus.</translation>
+        </message>
+        <message>
+            <source>Choose a place</source>
+            <translation>Pasirinkite vietą</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Dabar</translation>
+        </message>
+    </context>
+    <context>
         <name>WeatherPlacePicker</name>
         <message>
             <source>Weather place</source>
@@ -228,6 +379,13 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Vietų nerasta. Patikrinkite rašybą arba išbandykite didesnį netoliese esantį miestą.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherSmall</name>
+        <message>
+            <source>Choose a place</source>
+            <translation>Pasirinkite vietą</translation>
         </message>
     </context>
     <context>
@@ -399,22 +557,6 @@
         <message>
             <source>Untitled</source>
             <translation>Be pavadinimo</translation>
-        </message>
-        <message>
-            <source>Previous track</source>
-            <translation>Ankstesnis kūrinys</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Pristabdyti</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Groti</translation>
-        </message>
-        <message>
-            <source>Next track</source>
-            <translation>Kitas kūrinys</translation>
         </message>
         <message>
             <source>Phone</source>
@@ -712,12 +854,43 @@
             <source>Now</source>
             <translation>Dabar</translation>
         </message>
+        <message>
+            <source>%1 TB</source>
+            <translation>%1 TB</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>
         <message>
             <source>Remove %1</source>
             <translation>Pašalinti %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>WidgetMenu</name>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Redaguoti valdiklius</translation>
+        </message>
+        <message>
+            <source>Small</source>
+            <translation>Mažas</translation>
+        </message>
+        <message>
+            <source>Regular</source>
+            <translation>Įprastas</translation>
+        </message>
+        <message>
+            <source>Large</source>
+            <translation>Didelis</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Dydis</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Pašalinti</translation>
         </message>
     </context>
     <context>

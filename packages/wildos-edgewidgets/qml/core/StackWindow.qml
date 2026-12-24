@@ -1,5 +1,4 @@
 import QtQuick
-import QtQuick.Templates as T
 import WildOS.UI as UI
 import org.wildos.edgewidgets
 
@@ -57,33 +56,21 @@ Window {
         visible: window.shown
         edge: window.edge
         ids: window.ids
+        sizeOf: id => window.owner.sizeOn(id, window.edge)
         bare: EdgeConfig.bare
         showing: !EdgeApp.locked && !EdgeApp.gaming && surface.exposed && window.shown
         animate: showing && !UI.Style.reducedMotion
         controller: window
     }
 
-    property string menuId: ""
+    readonly property string menuId: menu.widgetId
 
-    // `point` is in the stack's coordinates.
     function openMenu(host, point) {
-        menuId = host ? host.widgetId : "";
-        const entries = [{ text: qsTr("Edit widgets"), icon: "pencil", run: () => EdgeApp.edit() }];
-        if (host) {
-            entries.push({ text: qsTr("Remove"), icon: "menu-uninstall", danger: true, run: () => window.removeWidget(window.edge, window.menuId) });
-        }
-        menu.close();
-        menu.entries = entries;
-        menu.popup(stack, point.x, point.y);
+        menu.openFor(stack, host, point);
     }
 
-    function removeWidget(edge, id) {
-        owner.removeWidget(edge, id);
-    }
-
-    UI.Menu {
+    WidgetMenu {
         id: menu
-        popupType: T.Popup.Window
-        minimumWidth: 180
+        owner: window.owner
     }
 }

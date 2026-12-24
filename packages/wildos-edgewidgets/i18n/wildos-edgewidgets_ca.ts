@@ -2,14 +2,32 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ca">
     <context>
+        <name>BatterySmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>CalendarSmall</name>
+        <message>
+            <source>All day</source>
+            <translation>Tot el dia</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Ara</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>Esdeveniment sense títol</translation>
+        </message>
+    </context>
+    <context>
         <name>ClockCityPicker</name>
         <message>
             <source>Clock cities</source>
             <translation>Ciutats del rellotge</translation>
-        </message>
-        <message>
-            <source>Show the time in up to two other places under the clock.</source>
-            <translation>Mostra l'hora de fins a dos llocs més sota el rellotge.</translation>
         </message>
         <message>
             <source>Remove %1</source>
@@ -22,6 +40,10 @@
         <message>
             <source>Remove a place to add another</source>
             <translation>Treu un lloc per afegir-ne un altre</translation>
+        </message>
+        <message>
+            <source>Show the time in up to four other places. The regular clock shows the first two and the large one all of them.</source>
+            <translation>Mostra l'hora de fins a quatre llocs més. El rellotge normal mostra els dos primers i el gran els mostra tots.</translation>
         </message>
     </context>
     <context>
@@ -36,10 +58,87 @@
         </message>
     </context>
     <context>
+        <name>DisksSmall</name>
+        <message>
+            <source>free on %1</source>
+            <translation>lliures a %1</translation>
+        </message>
+        <message>
+            <source>No disks to show</source>
+            <translation>No hi ha discs per mostrar</translation>
+        </message>
+    </context>
+    <context>
         <name>EditOverlay</name>
         <message>
             <source>Edit widgets</source>
             <translation>Edita els ginys</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsDial</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsLarge</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Asleep</source>
+            <translation>En repòs</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaControls</name>
+        <message>
+            <source>Previous track</source>
+            <translation>Pista anterior</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Posa en pausa</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Reprodueix</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Pista següent</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkLarge</name>
+        <message>
+            <source>MB/s</source>
+            <translation>MB/s</translation>
+        </message>
+        <message>
+            <source>Highest this minute</source>
+            <translation>Màxim d'aquest minut</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkSmall</name>
+        <message>
+            <source>MB/s</source>
+            <translation>MB/s</translation>
         </message>
     </context>
     <context>
@@ -105,6 +204,36 @@
         </message>
     </context>
     <context>
+        <name>ProcessorLarge</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Using the most</source>
+            <translation>Els que més consumeixen</translation>
+        </message>
+        <message>
+            <source>Nothing busy right now</source>
+            <translation>Ara no hi ha res ocupat</translation>
+        </message>
+        <message>
+            <source>&lt;1%</source>
+            <translation>&lt;1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProcessorSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
         <name>Stack</name>
         <message>
             <source>Drop widgets here</source>
@@ -116,14 +245,6 @@
         <message>
             <source>Widgets</source>
             <translation>Ginys</translation>
-        </message>
-        <message>
-            <source>Edit widgets</source>
-            <translation>Edita els ginys</translation>
-        </message>
-        <message>
-            <source>Remove</source>
-            <translation>Treu</translation>
         </message>
     </context>
     <context>
@@ -147,6 +268,21 @@
         <message>
             <source>Drive %1</source>
             <translation>Unitat %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>TemperaturesSmall</name>
+        <message>
+            <source>Hottest</source>
+            <translation>Més calent</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>No sensors on this PC</source>
+            <translation>Aquest PC no té sensors</translation>
         </message>
     </context>
     <context>
@@ -200,6 +336,21 @@
         </message>
     </context>
     <context>
+        <name>WeatherLarge</name>
+        <message>
+            <source>Type a place to see its weather.</source>
+            <translation>Escriu un lloc per veure'n el temps.</translation>
+        </message>
+        <message>
+            <source>Choose a place</source>
+            <translation>Tria un lloc</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Ara</translation>
+        </message>
+    </context>
+    <context>
         <name>WeatherPlacePicker</name>
         <message>
             <source>Weather place</source>
@@ -228,6 +379,13 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>No s'ha trobat cap lloc. Comprova l'ortografia o prova amb una població més gran propera.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherSmall</name>
+        <message>
+            <source>Choose a place</source>
+            <translation>Tria un lloc</translation>
         </message>
     </context>
     <context>
@@ -399,22 +557,6 @@
         <message>
             <source>Untitled</source>
             <translation>Sense títol</translation>
-        </message>
-        <message>
-            <source>Previous track</source>
-            <translation>Pista anterior</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Posa en pausa</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Reprodueix</translation>
-        </message>
-        <message>
-            <source>Next track</source>
-            <translation>Pista següent</translation>
         </message>
         <message>
             <source>Phone</source>
@@ -712,12 +854,43 @@
             <source>Now</source>
             <translation>Ara</translation>
         </message>
+        <message>
+            <source>%1 TB</source>
+            <translation>%1 TB</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>
         <message>
             <source>Remove %1</source>
             <translation>Treu %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>WidgetMenu</name>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Edita els ginys</translation>
+        </message>
+        <message>
+            <source>Small</source>
+            <translation>Petita</translation>
+        </message>
+        <message>
+            <source>Regular</source>
+            <translation>Normal</translation>
+        </message>
+        <message>
+            <source>Large</source>
+            <translation>Gran</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Mida</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Treu</translation>
         </message>
     </context>
     <context>

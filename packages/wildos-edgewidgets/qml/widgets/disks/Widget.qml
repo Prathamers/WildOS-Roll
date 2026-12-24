@@ -17,6 +17,14 @@ EdgeWidget {
     // A strip has room for two.
     readonly property int count: Math.min(Disks.disks.length, strip ? 2 : 4)
 
+    // "212 GB", "1.8 TB"
+    function amount(bytes: real): string {
+        const gigabytes = bytes / gib;
+        const number = (value, places) => value.toLocaleString(Qt.locale(UI.RegionFormat.numeric), "f", places);
+        return gigabytes >= 1000 ? qsTr("%1 TB").arg(number(gigabytes / 1024, 1))
+            : qsTr("%1 GB").arg(number(gigabytes, gigabytes < 10 ? 1 : 0));
+    }
+
     function free(bytes) {
         const gigabytes = bytes / gib
         if (gigabytes >= 1000) {
@@ -25,10 +33,24 @@ EdgeWidget {
         return qsTr("%1 GB free").arg(gigabytes.toLocaleString(Qt.locale(UI.RegionFormat.numeric), "f", gigabytes < 10 ? 1 : 0))
     }
 
+    // The model's disk, a box with a shelf and a light, rather than the drive
+    // icon used elsewhere.
+    readonly property string glyph: "M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2zM3 14h18M7 17h.01"
+
+    function fullColour(share: real): color {
+        return share > 0.9 ? dangerColour : share > 0.8 ? cautionColour : diskColour;
+    }
+
     title: qsTr("Disks")
     iconName: "drive"
     stripWidth: 220
     implicitHeight: content.height + 2 * padY
+
+    smallFace: Component {
+        DisksSmall {
+            owner: widget
+        }
+    }
 
     Uses {
         reading: Disks
@@ -45,6 +67,7 @@ EdgeWidget {
 
     Column {
         id: content
+        visible: widget.regular
 
         x: 0
         y: 0
@@ -55,13 +78,11 @@ EdgeWidget {
             height: 15
             spacing: 6
 
-            // The model's disk, a box with a shelf and a light, rather than
-            // the drive icon used elsewhere.
             UI.Glyph {
                 anchors.verticalCenter: parent.verticalCenter
                 width: 13
                 height: 13
-                path: "M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2zM3 14h18M7 17h.01"
+                path: widget.glyph
                 color: widget.diskColour
             }
 
@@ -127,7 +148,7 @@ EdgeWidget {
                     // A strip squeezes the bars to fit two disks.
                     height: widget.strip ? 3 : 6
                     value: disk.full
-                    colour: disk.full > 0.9 ? widget.dangerColour : disk.full > 0.8 ? widget.cautionColour : widget.diskColour
+                    colour: widget.fullColour(disk.full)
                     animate: widget.animate
                 }
             }

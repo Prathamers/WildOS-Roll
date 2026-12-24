@@ -10,6 +10,7 @@
 #include <QThread>
 
 #include <unistd.h>
+#include <algorithm>
 
 namespace
 {
@@ -269,6 +270,9 @@ void Graphics::readFdinfo()
 
 void Graphics::start()
 {
+    // A minute that ended before a pause is not the last minute.
+    m_history.clear();
+    m_started = false;
     if (!m_nvidia) {
         return;
     }
@@ -294,8 +298,27 @@ void Graphics::stop()
     m_thread = nullptr;
 }
 
+// The load as of the reading before this one, so that a card that answers
+// later, or is asked less often, still gives the graph one value a second.
+void Graphics::remember()
+{
+    if (!m_started) {
+        m_started = true;
+        return;
+    }
+    const double load = std::max(0.0, m_usage);
+    if (m_history.isEmpty()) {
+        m_history.fill(load, historyLength);
+    } else {
+        m_history.removeFirst();
+        m_history << load;
+    }
+    Q_EMIT historyChanged();
+}
+
 void Graphics::read()
 {
+    remember();
     if (m_nvidia) {
         if (m_nvidiaSleeps && SysFiles::firstLine(m_nvidiaDevice + QStringLiteral("/power/runtime_status")) != "active") {
             m_wait = 0;

@@ -2,14 +2,32 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="hu">
     <context>
+        <name>BatterySmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>CalendarSmall</name>
+        <message>
+            <source>All day</source>
+            <translation>Egész nap</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Most</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>Névtelen esemény</translation>
+        </message>
+    </context>
+    <context>
         <name>ClockCityPicker</name>
         <message>
             <source>Clock cities</source>
             <translation>Városok az órán</translation>
-        </message>
-        <message>
-            <source>Show the time in up to two other places under the clock.</source>
-            <translation>Legfeljebb két további hely idejének megjelenítése az óra alatt.</translation>
         </message>
         <message>
             <source>Remove %1</source>
@@ -22,6 +40,10 @@
         <message>
             <source>Remove a place to add another</source>
             <translation>Egy újabb hely hozzáadásához távolítson el egyet</translation>
+        </message>
+        <message>
+            <source>Show the time in up to four other places. The regular clock shows the first two and the large one all of them.</source>
+            <translation>Legfeljebb négy másik hely idejét jelenítheti meg. A normál óra az első kettőt mutatja, a nagy az összeset.</translation>
         </message>
     </context>
     <context>
@@ -36,10 +58,87 @@
         </message>
     </context>
     <context>
+        <name>DisksSmall</name>
+        <message>
+            <source>free on %1</source>
+            <translation>szabad itt: %1</translation>
+        </message>
+        <message>
+            <source>No disks to show</source>
+            <translation>Nincs megjeleníthető lemez</translation>
+        </message>
+    </context>
+    <context>
         <name>EditOverlay</name>
         <message>
             <source>Edit widgets</source>
             <translation>Widgetek szerkesztése</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsDial</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsLarge</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Asleep</source>
+            <translation>Alvó állapotban</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaControls</name>
+        <message>
+            <source>Previous track</source>
+            <translation>Előző szám</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Szüneteltetés</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Lejátszás</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Következő szám</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkLarge</name>
+        <message>
+            <source>MB/s</source>
+            <translation>MB/s</translation>
+        </message>
+        <message>
+            <source>Highest this minute</source>
+            <translation>A perc csúcsa</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkSmall</name>
+        <message>
+            <source>MB/s</source>
+            <translation>MB/s</translation>
         </message>
     </context>
     <context>
@@ -105,6 +204,36 @@
         </message>
     </context>
     <context>
+        <name>ProcessorLarge</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Using the most</source>
+            <translation>Legtöbbet használók</translation>
+        </message>
+        <message>
+            <source>Nothing busy right now</source>
+            <translation>Jelenleg semmi sem terhel</translation>
+        </message>
+        <message>
+            <source>&lt;1%</source>
+            <translation>&lt;1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProcessorSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
         <name>Stack</name>
         <message>
             <source>Drop widgets here</source>
@@ -116,14 +245,6 @@
         <message>
             <source>Widgets</source>
             <translation>Widgetek</translation>
-        </message>
-        <message>
-            <source>Edit widgets</source>
-            <translation>Widgetek szerkesztése</translation>
-        </message>
-        <message>
-            <source>Remove</source>
-            <translation>Eltávolítás</translation>
         </message>
     </context>
     <context>
@@ -147,6 +268,21 @@
         <message>
             <source>Drive %1</source>
             <translation>%1. meghajtó</translation>
+        </message>
+    </context>
+    <context>
+        <name>TemperaturesSmall</name>
+        <message>
+            <source>Hottest</source>
+            <translation>Legmelegebb</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>No sensors on this PC</source>
+            <translation>A számítógépen nincsenek érzékelők</translation>
         </message>
     </context>
     <context>
@@ -200,6 +336,21 @@
         </message>
     </context>
     <context>
+        <name>WeatherLarge</name>
+        <message>
+            <source>Type a place to see its weather.</source>
+            <translation>Írjon be egy helyet az időjárás megtekintéséhez.</translation>
+        </message>
+        <message>
+            <source>Choose a place</source>
+            <translation>Hely kiválasztása</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Most</translation>
+        </message>
+    </context>
+    <context>
         <name>WeatherPlacePicker</name>
         <message>
             <source>Weather place</source>
@@ -228,6 +379,13 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Nincs találat. Ellenőrizze a helyesírást, vagy próbáljon egy közeli nagyobb települést.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherSmall</name>
+        <message>
+            <source>Choose a place</source>
+            <translation>Hely kiválasztása</translation>
         </message>
     </context>
     <context>
@@ -399,22 +557,6 @@
         <message>
             <source>Untitled</source>
             <translation>Névtelen</translation>
-        </message>
-        <message>
-            <source>Previous track</source>
-            <translation>Előző szám</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Szüneteltetés</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Lejátszás</translation>
-        </message>
-        <message>
-            <source>Next track</source>
-            <translation>Következő szám</translation>
         </message>
         <message>
             <source>Phone</source>
@@ -712,12 +854,43 @@
             <source>Now</source>
             <translation>Most</translation>
         </message>
+        <message>
+            <source>%1 TB</source>
+            <translation>%1 TB</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>
         <message>
             <source>Remove %1</source>
             <translation>Eltávolítás: %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>WidgetMenu</name>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Widgetek szerkesztése</translation>
+        </message>
+        <message>
+            <source>Small</source>
+            <translation>Kicsi</translation>
+        </message>
+        <message>
+            <source>Regular</source>
+            <translation>Normál</translation>
+        </message>
+        <message>
+            <source>Large</source>
+            <translation>Nagy</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Méret</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Eltávolítás</translation>
         </message>
     </context>
     <context>

@@ -2,14 +2,32 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ro">
     <context>
+        <name>BatterySmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>CalendarSmall</name>
+        <message>
+            <source>All day</source>
+            <translation>Toată ziua</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Acum</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>Eveniment fără titlu</translation>
+        </message>
+    </context>
+    <context>
         <name>ClockCityPicker</name>
         <message>
             <source>Clock cities</source>
             <translation>Orașe pentru ceas</translation>
-        </message>
-        <message>
-            <source>Show the time in up to two other places under the clock.</source>
-            <translation>Afișați ora din cel mult alte două locuri sub ceas.</translation>
         </message>
         <message>
             <source>Remove %1</source>
@@ -22,6 +40,10 @@
         <message>
             <source>Remove a place to add another</source>
             <translation>Eliminați un loc pentru a adăuga altul</translation>
+        </message>
+        <message>
+            <source>Show the time in up to four other places. The regular clock shows the first two and the large one all of them.</source>
+            <translation>Afișați ora din cel mult patru alte locuri. Ceasul normal le arată pe primele două, iar cel mare pe toate.</translation>
         </message>
     </context>
     <context>
@@ -36,10 +58,87 @@
         </message>
     </context>
     <context>
+        <name>DisksSmall</name>
+        <message>
+            <source>free on %1</source>
+            <translation>liberi pe %1</translation>
+        </message>
+        <message>
+            <source>No disks to show</source>
+            <translation>Niciun disc de afișat</translation>
+        </message>
+    </context>
+    <context>
         <name>EditOverlay</name>
         <message>
             <source>Edit widgets</source>
             <translation>Editare widgeturi</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsDial</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsLarge</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Asleep</source>
+            <translation>În repaus</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaControls</name>
+        <message>
+            <source>Previous track</source>
+            <translation>Piesa anterioară</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pauză</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Redare</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Piesa următoare</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkLarge</name>
+        <message>
+            <source>MB/s</source>
+            <translation>MB/s</translation>
+        </message>
+        <message>
+            <source>Highest this minute</source>
+            <translation>Maximul din acest minut</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkSmall</name>
+        <message>
+            <source>MB/s</source>
+            <translation>MB/s</translation>
         </message>
     </context>
     <context>
@@ -105,6 +204,36 @@
         </message>
     </context>
     <context>
+        <name>ProcessorLarge</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Using the most</source>
+            <translation>Cele mai solicitante</translation>
+        </message>
+        <message>
+            <source>Nothing busy right now</source>
+            <translation>Nimic ocupat acum</translation>
+        </message>
+        <message>
+            <source>&lt;1%</source>
+            <translation>&lt;1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProcessorSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
         <name>Stack</name>
         <message>
             <source>Drop widgets here</source>
@@ -116,14 +245,6 @@
         <message>
             <source>Widgets</source>
             <translation>Widgeturi</translation>
-        </message>
-        <message>
-            <source>Edit widgets</source>
-            <translation>Editare widgeturi</translation>
-        </message>
-        <message>
-            <source>Remove</source>
-            <translation>Eliminare</translation>
         </message>
     </context>
     <context>
@@ -147,6 +268,21 @@
         <message>
             <source>Drive %1</source>
             <translation>Unitatea %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>TemperaturesSmall</name>
+        <message>
+            <source>Hottest</source>
+            <translation>Cel mai cald</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>No sensors on this PC</source>
+            <translation>Niciun senzor pe acest PC</translation>
         </message>
     </context>
     <context>
@@ -200,6 +336,21 @@
         </message>
     </context>
     <context>
+        <name>WeatherLarge</name>
+        <message>
+            <source>Type a place to see its weather.</source>
+            <translation>Tastați un loc pentru a vedea vremea de acolo.</translation>
+        </message>
+        <message>
+            <source>Choose a place</source>
+            <translation>Alegeți un loc</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Acum</translation>
+        </message>
+    </context>
+    <context>
         <name>WeatherPlacePicker</name>
         <message>
             <source>Weather place</source>
@@ -228,6 +379,13 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Nu s-au găsit locuri. Verificați ortografia sau încercați un oraș mai mare din apropiere.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherSmall</name>
+        <message>
+            <source>Choose a place</source>
+            <translation>Alegeți un loc</translation>
         </message>
     </context>
     <context>
@@ -399,22 +557,6 @@
         <message>
             <source>Untitled</source>
             <translation>Fără titlu</translation>
-        </message>
-        <message>
-            <source>Previous track</source>
-            <translation>Piesa anterioară</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Pauză</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Redare</translation>
-        </message>
-        <message>
-            <source>Next track</source>
-            <translation>Piesa următoare</translation>
         </message>
         <message>
             <source>Phone</source>
@@ -712,12 +854,43 @@
             <source>Now</source>
             <translation>Acum</translation>
         </message>
+        <message>
+            <source>%1 TB</source>
+            <translation>%1 TB</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>
         <message>
             <source>Remove %1</source>
             <translation>Eliminare %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>WidgetMenu</name>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Editare widgeturi</translation>
+        </message>
+        <message>
+            <source>Small</source>
+            <translation>Mică</translation>
+        </message>
+        <message>
+            <source>Regular</source>
+            <translation>Normală</translation>
+        </message>
+        <message>
+            <source>Large</source>
+            <translation>Mare</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Dimensiune</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Eliminare</translation>
         </message>
     </context>
     <context>

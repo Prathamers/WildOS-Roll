@@ -1,5 +1,4 @@
 import QtQuick
-import QtQuick.Shapes
 import QtQuick.Window
 import WildOS.UI as UI
 import org.wildos.edgewidgets
@@ -22,10 +21,24 @@ EdgeWidget {
         return value.toLocaleString(Qt.locale(UI.RegionFormat.numeric), "f", value < 10 ? 1 : 0)
     }
 
+    // In the theme's colour alone, upload is told apart by being grey.
+    readonly property color sendColour: lively ? upColour : sub
+
     title: qsTr("Network")
     iconName: "network-speed"
     stripWidth: 200
     implicitHeight: content.height + 2 * padY
+
+    smallFace: Component {
+        NetworkSmall {
+            owner: widget
+        }
+    }
+    largeFace: Component {
+        NetworkLarge {
+            owner: widget
+        }
+    }
 
     Uses {
         reading: Network
@@ -40,42 +53,9 @@ EdgeWidget {
         elide: Text.ElideRight
     }
 
-    // The model's arrows, drawn on the 24px icon grid and scaled down as
-    // UI.Icon scales its own.
-    component Arrow: Item {
-        id: arrow
-
-        property bool down
-        property color colour: EdgeInk.sub
-
-        width: 11
-        height: 11
-
-        Shape {
-            width: 24
-            height: 24
-            preferredRendererType: Shape.CurveRenderer
-            transform: Scale {
-                xScale: arrow.width / 24
-                yScale: arrow.height / 24
-            }
-
-            ShapePath {
-                strokeColor: arrow.colour
-                strokeWidth: 2
-                fillColor: "transparent"
-                capStyle: ShapePath.RoundCap
-                joinStyle: ShapePath.RoundJoin
-
-                PathSvg {
-                    path: arrow.down ? "M12 5v14M6 13l6 6 6-6" : "M12 19V5M6 11l6-6 6 6"
-                }
-            }
-        }
-    }
-
     Column {
         id: content
+        visible: widget.regular
 
         x: 0
         y: 0
@@ -108,7 +88,7 @@ EdgeWidget {
             Row {
                 spacing: 4
 
-                Arrow {
+                NetworkArrow {
                     anchors.verticalCenter: parent.verticalCenter
                     down: true
                     colour: widget.downColour
@@ -123,10 +103,10 @@ EdgeWidget {
             Row {
                 spacing: 4
 
-                Arrow {
+                NetworkArrow {
                     anchors.verticalCenter: parent.verticalCenter
                     down: false
-                    colour: widget.lively ? widget.upColour : EdgeInk.sub
+                    colour: widget.sendColour
                 }
 
                 Label {
@@ -142,48 +122,12 @@ EdgeWidget {
             }
         }
 
-        Item {
-            id: graph
-
-            readonly property real downPeak: Network.downHistory.reduce((most, value) => Math.max(most, value), 0)
-            readonly property real upPeak: Network.upHistory.reduce((most, value) => Math.max(most, value), 0)
-            // The scale follows the busiest moment of the minute, never
-            // under 1 MB/s so an idle line stays low.
-            readonly property real downCeiling: Math.max(widget.megabyte, downPeak, widget.strip ? upPeak : 0) * 1.15
-            readonly property real upCeiling: widget.strip ? downCeiling : Math.max(widget.megabyte / 2, upPeak) * 1.15
-
+        NetworkGraph {
             width: parent.width
             height: widget.strip ? 26 : 44
-
-            EdgeGraph {
-                width: parent.width
-                height: widget.strip ? parent.height : Math.round(parent.height * 0.68)
-                values: Network.downHistory
-                ceiling: graph.downCeiling
-                colour: widget.downColour
-                moving: widget.animate
-            }
-
-            Rectangle {
-                visible: !widget.strip
-                y: Math.round(parent.height * 0.68)
-                width: parent.width
-                height: 1
-                color: EdgeInk.track
-            }
-
-            EdgeGraph {
-                y: widget.strip ? 0 : Math.round(parent.height * 0.68) + 1
-                width: parent.width
-                height: parent.height - y
-                values: Network.upHistory
-                ceiling: graph.upCeiling
-                colour: widget.lively ? widget.upColour : EdgeInk.sub
-                downward: !widget.strip
-                fill: widget.strip ? 0 : 0.42
-                point: !widget.strip
-                moving: widget.animate
-            }
+            shared: widget.strip
+            samples: 48
+            owner: widget
         }
     }
 }

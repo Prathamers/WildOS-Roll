@@ -10,7 +10,7 @@ QtObject {
     property var saved: ({})
     signal layoutChanged(string display)
     function layout(display) {
-        return Object.assign({ top: [], bottom: [], left: [], right: [] }, saved);
+        return Object.assign({ top: [], bottom: [], left: [], right: [], sizes: {} }, saved);
     }
     function setLayout(display, layout) {
         saved = layout;

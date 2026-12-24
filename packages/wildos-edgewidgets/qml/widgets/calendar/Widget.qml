@@ -24,6 +24,29 @@ EdgeWidget {
 
     TodayEvents {
         id: events
+        markFrom: widget.gridStart
+        markDays: widget.large ? widget.weeks * 7 : 0
+    }
+
+    // The month the large card shows: whole weeks from the regional first day
+    // of the week, as many as the month touches.
+    readonly property int firstDay: Qt.locale(UI.RegionFormat.time).firstDayOfWeek
+    readonly property int year: now.getFullYear()
+    readonly property int month: now.getMonth()
+    readonly property int lead: (new Date(year, month, 1).getDay() - firstDay + 7) % 7
+    readonly property int weeks: Math.ceil((lead + new Date(year, month + 1, 0).getDate()) / 7)
+    readonly property date gridStart: new Date(year, month, 1 - lead)
+    readonly property alias agenda: events
+
+    smallFace: Component {
+        CalendarSmall {
+            owner: widget
+        }
+    }
+    largeFace: Component {
+        CalendarLarge {
+            owner: widget
+        }
     }
 
     // The date turns over at midnight; the minute tick is what moves it.
@@ -81,7 +104,7 @@ EdgeWidget {
     // The card: date and weekday over the events.
     Column {
         id: column
-        visible: !widget.strip
+        visible: widget.regular && !widget.strip
         width: parent.width
         spacing: widget.spacing
 
@@ -116,51 +139,20 @@ EdgeWidget {
             }
         }
 
-        Rectangle {
-            id: dayLine
-
+        CalendarDayLine {
             width: parent.width
-            height: 8
-            radius: 4
-            color: EdgeInk.track
-
-            Repeater {
-                model: widget.strip ? [] : widget.timed
-
-                Rectangle {
-                    required property var modelData
-                    readonly property real from: widget.along(modelData.start)
-                    readonly property real to: widget.along(modelData.end)
-
-                    // Nothing to draw for one outside the line's hours.
-                    visible: to > from || (from > 0 && from < 1)
-                    x: Math.min(dayLine.width - width, from * dayLine.width)
-                    width: Math.max(4, (to - from) * dayLine.width)
-                    height: parent.height
-                    radius: 3
-                    color: modelData.colour.length > 0 ? modelData.colour : EdgeInk.accent
-                }
-            }
-
-            Rectangle {
-                x: widget.along(widget.now) * (dayLine.width - width)
-                y: -3
-                width: 2
-                height: 14
-                radius: 1
-                color: EdgeInk.ink
-            }
+            owner: widget
         }
 
         Repeater {
-            model: widget.strip ? [] : widget.shown
+            model: widget.regular && !widget.strip ? widget.shown : []
             delegate: eventLine
         }
     }
 
     // The strip: the card's date line on the left, two events beside it.
     Row {
-        visible: widget.strip
+        visible: widget.regular && widget.strip
         width: parent.width
         height: parent.height
         spacing: 14
@@ -212,11 +204,13 @@ EdgeWidget {
             spacing: widget.spacing + 2
 
             Repeater {
-                model: widget.strip ? widget.shown : []
+                model: widget.regular && widget.strip ? widget.shown : []
                 delegate: eventLine
             }
         }
     }
+
+    readonly property Component eventDelegate: eventLine
 
     Component {
         id: eventLine

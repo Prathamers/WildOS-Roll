@@ -12,6 +12,7 @@ Item {
     required property string widgetId
     property string edge: "right"
     property string shape: "card"
+    property string size: "regular"
     property bool animate: false
     property bool showing: animate
     property bool editing: false
@@ -25,8 +26,10 @@ Item {
     readonly property string iconName: ready ? widget.iconName : ""
     readonly property bool online: ready && widget.online
 
-    implicitWidth: shape === "strip" ? (ready ? widget.stripWidth : 0) : EdgeMetrics.stackWidth - 2 * EdgeMetrics.padding
-    implicitHeight: shape === "strip" ? EdgeMetrics.stripHeight - 2 * EdgeMetrics.padding : (ready ? widget.implicitHeight : 0)
+    implicitWidth: shape === "strip" ? (!ready ? 0 : size === "small" ? EdgeMetrics.stripTile : widget.stripWidth)
+        : size === "small" ? EdgeMetrics.half : EdgeMetrics.stackWidth - 2 * EdgeMetrics.padding
+    implicitHeight: shape === "strip" ? EdgeMetrics.stripTile
+        : !ready ? 0 : size === "small" ? EdgeMetrics.tile : size === "large" ? widget.largeHeight : widget.implicitHeight
 
     // Made with the core's properties already set, so a widget never
     // starts out believing it is a card when it is a strip; the bindings
@@ -39,6 +42,7 @@ Item {
             if (file.length > 0) {
                 setSource(Qt.resolvedUrl("../widgets/" + file), {
                     shape: host.shape,
+                    size: host.size,
                     stackWidth: EdgeMetrics.stackWidth,
                     stripHeight: EdgeMetrics.stripHeight,
                     animate: false,
@@ -50,6 +54,7 @@ Item {
     }
 
     Binding { target: host.widget; when: host.ready; property: "shape"; value: host.shape }
+    Binding { target: host.widget; when: host.ready; property: "size"; value: host.size }
     Binding { target: host.widget; when: host.ready; property: "stackWidth"; value: EdgeMetrics.stackWidth }
     Binding { target: host.widget; when: host.ready; property: "stripHeight"; value: EdgeMetrics.stripHeight }
     Binding { target: host.widget; when: host.ready; property: "animate"; value: host.animate && host.visible }

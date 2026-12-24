@@ -32,7 +32,7 @@ Item {
 
     function refresh(): void {
         canvas.requestPaint();
-        if (moving) {
+        if (moving && visible) {
             slide.restart();
         } else {
             settle();

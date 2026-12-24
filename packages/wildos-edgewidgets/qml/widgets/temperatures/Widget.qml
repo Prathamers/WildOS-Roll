@@ -25,6 +25,12 @@ EdgeWidget {
     stripWidth: 230
     implicitHeight: content.height + 2 * padY
 
+    smallFace: Component {
+        TemperaturesSmall {
+            owner: widget
+        }
+    }
+
     Uses {
         reading: Temperatures
         when: widget.shown
@@ -65,6 +71,7 @@ EdgeWidget {
 
     Column {
         id: content
+        visible: widget.regular
 
         x: 0
         y: 0

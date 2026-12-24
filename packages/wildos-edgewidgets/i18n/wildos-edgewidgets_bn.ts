@@ -2,14 +2,32 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="bn">
     <context>
+        <name>BatterySmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>CalendarSmall</name>
+        <message>
+            <source>All day</source>
+            <translation>সারাদিন</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>এখন</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>শিরোনামহীন ইভেন্ট</translation>
+        </message>
+    </context>
+    <context>
         <name>ClockCityPicker</name>
         <message>
             <source>Clock cities</source>
             <translation>ঘড়ির শহর</translation>
-        </message>
-        <message>
-            <source>Show the time in up to two other places under the clock.</source>
-            <translation>ঘড়ির নিচে আরও সর্বোচ্চ দুটি জায়গার সময় দেখান।</translation>
         </message>
         <message>
             <source>Remove %1</source>
@@ -22,6 +40,10 @@
         <message>
             <source>Remove a place to add another</source>
             <translation>আরেকটি যোগ করতে একটি জায়গা সরান</translation>
+        </message>
+        <message>
+            <source>Show the time in up to four other places. The regular clock shows the first two and the large one all of them.</source>
+            <translation>আরও চারটি পর্যন্ত জায়গার সময় দেখান। সাধারণ ঘড়ি প্রথম দুটি দেখায়, বড়টি সবগুলো দেখায়।</translation>
         </message>
     </context>
     <context>
@@ -36,10 +58,87 @@
         </message>
     </context>
     <context>
+        <name>DisksSmall</name>
+        <message>
+            <source>free on %1</source>
+            <translation>%1-এ খালি</translation>
+        </message>
+        <message>
+            <source>No disks to show</source>
+            <translation>দেখানোর মতো কোনো ডিস্ক নেই</translation>
+        </message>
+    </context>
+    <context>
         <name>EditOverlay</name>
         <message>
             <source>Edit widgets</source>
             <translation>উইজেট সম্পাদনা</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsDial</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsLarge</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>GraphicsSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Asleep</source>
+            <translation>স্লিপে আছে</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaControls</name>
+        <message>
+            <source>Previous track</source>
+            <translation>আগের ট্র্যাক</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>বিরতি দিন</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>চালান</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>পরের ট্র্যাক</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkLarge</name>
+        <message>
+            <source>MB/s</source>
+            <translation>MB/s</translation>
+        </message>
+        <message>
+            <source>Highest this minute</source>
+            <translation>এই মিনিটে সর্বোচ্চ</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkSmall</name>
+        <message>
+            <source>MB/s</source>
+            <translation>MB/s</translation>
         </message>
     </context>
     <context>
@@ -105,6 +204,36 @@
         </message>
     </context>
     <context>
+        <name>ProcessorLarge</name>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Using the most</source>
+            <translation>সবচেয়ে বেশি ব্যবহার করছে</translation>
+        </message>
+        <message>
+            <source>Nothing busy right now</source>
+            <translation>এখন কিছুই ব্যস্ত নেই</translation>
+        </message>
+        <message>
+            <source>&lt;1%</source>
+            <translation>&lt;1%</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProcessorSmall</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+    </context>
+    <context>
         <name>Stack</name>
         <message>
             <source>Drop widgets here</source>
@@ -116,14 +245,6 @@
         <message>
             <source>Widgets</source>
             <translation>উইজেট</translation>
-        </message>
-        <message>
-            <source>Edit widgets</source>
-            <translation>উইজেট সম্পাদনা</translation>
-        </message>
-        <message>
-            <source>Remove</source>
-            <translation>সরান</translation>
         </message>
     </context>
     <context>
@@ -147,6 +268,21 @@
         <message>
             <source>Drive %1</source>
             <translation>ড্রাইভ %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>TemperaturesSmall</name>
+        <message>
+            <source>Hottest</source>
+            <translation>সবচেয়ে গরম</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>No sensors on this PC</source>
+            <translation>এই পিসিতে কোনো সেন্সর নেই</translation>
         </message>
     </context>
     <context>
@@ -200,6 +336,21 @@
         </message>
     </context>
     <context>
+        <name>WeatherLarge</name>
+        <message>
+            <source>Type a place to see its weather.</source>
+            <translation>আবহাওয়া দেখতে একটি জায়গার নাম লিখুন।</translation>
+        </message>
+        <message>
+            <source>Choose a place</source>
+            <translation>একটি জায়গা বেছে নিন</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>এখন</translation>
+        </message>
+    </context>
+    <context>
         <name>WeatherPlacePicker</name>
         <message>
             <source>Weather place</source>
@@ -228,6 +379,13 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>কোনো জায়গা পাওয়া যায়নি। বানান দেখে নিন, অথবা কাছের কোনো বড় শহর দিয়ে চেষ্টা করুন।</translation>
+        </message>
+    </context>
+    <context>
+        <name>WeatherSmall</name>
+        <message>
+            <source>Choose a place</source>
+            <translation>একটি জায়গা বেছে নিন</translation>
         </message>
     </context>
     <context>
@@ -399,22 +557,6 @@
         <message>
             <source>Untitled</source>
             <translation>শিরোনামহীন</translation>
-        </message>
-        <message>
-            <source>Previous track</source>
-            <translation>আগের ট্র্যাক</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>বিরতি দিন</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>চালান</translation>
-        </message>
-        <message>
-            <source>Next track</source>
-            <translation>পরের ট্র্যাক</translation>
         </message>
         <message>
             <source>Phone</source>
@@ -712,12 +854,43 @@
             <source>Now</source>
             <translation>এখন</translation>
         </message>
+        <message>
+            <source>%1 TB</source>
+            <translation>%1 TB</translation>
+        </message>
     </context>
     <context>
         <name>WidgetHost</name>
         <message>
             <source>Remove %1</source>
             <translation>%1 সরান</translation>
+        </message>
+    </context>
+    <context>
+        <name>WidgetMenu</name>
+        <message>
+            <source>Edit widgets</source>
+            <translation>উইজেট সম্পাদনা</translation>
+        </message>
+        <message>
+            <source>Small</source>
+            <translation>ছোট</translation>
+        </message>
+        <message>
+            <source>Regular</source>
+            <translation>সাধারণ</translation>
+        </message>
+        <message>
+            <source>Large</source>
+            <translation>বড়</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>আকার</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>সরান</translation>
         </message>
     </context>
     <context>

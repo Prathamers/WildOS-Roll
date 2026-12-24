@@ -2,6 +2,8 @@ import QtQuick
 
 Item {
     property string shape: "card"
+    property string size: "regular"
+    property real largeHeight: 200
     property real stackWidth
     property real stripHeight
     property bool animate

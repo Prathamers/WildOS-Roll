@@ -37,8 +37,8 @@ Item {
 
         function test_menuStays_data() {
             return [
-                { tag: "on a widget", x: 60, rows: 2, id: "w0" },
-                { tag: "on the next one", x: 280, rows: 2, id: "w1" },
+                { tag: "on a widget", x: 60, rows: 3, id: "w0" },
+                { tag: "on the next one", x: 280, rows: 3, id: "w1" },
                 { tag: "past the last one", x: 900, rows: 1, id: "" }
             ];
         }

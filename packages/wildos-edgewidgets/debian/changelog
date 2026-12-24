@@ -1,3 +1,14 @@
+wildos-edgewidgets (0.1.32) trixie; urgency=medium
+
+  * Small and large widgets, chosen from a widget's right-click menu. Two
+    small ones side by side share a row.
+  * An analogue Clock, a month in Calendar, the next hours and each day's low
+    in Weather, and longer graphs in the large ones.
+  * Up to four other cities on the large Clock.
+  * The moving sky behind Weather takes less of the processor.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 17:12:52 +0000
+
 wildos-edgewidgets (0.1.31) trixie; urgency=medium
 
   * A colour for each reading, one that changes as it runs hot or fills up,

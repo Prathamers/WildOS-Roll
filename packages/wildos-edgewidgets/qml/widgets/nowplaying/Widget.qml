@@ -2,7 +2,6 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import QtQuick.Effects
-import QtQuick.Shapes
 import WildOS.UI as UI
 import org.kde.plasma.private.mpris as Mpris
 import org.wildos.edgewidgets
@@ -31,7 +30,13 @@ EdgeWidget {
     readonly property real length: container ? Number(container.length) || 0 : 0
     readonly property real position: container ? Number(container.position) || 0 : 0
 
-    readonly property bool hasArt: art.status === Image.Ready
+    readonly property string trackName: !current ? qsTr("Nothing playing")
+        : current.track.length > 0 ? current.track
+        : hasTrack ? qsTr("Untitled") : qsTr("Nothing playing")
+    readonly property string artistName: current ? (current.artist || current.identity || "") : ""
+
+    readonly property alias art: cover
+    readonly property bool hasArt: cover.status === Image.Ready
     property color picked: "#c9cdd6"
     readonly property color colour: lively && hasArt ? legibleText(picked) : accent
 
@@ -44,7 +49,40 @@ EdgeWidget {
         return (hours > 0 ? hours + ":" + pad(minutes) : minutes) + ":" + pad(seconds % 60);
     }
 
-    backdrop: strip || !hasArt ? null : artBackdrop
+    backdrop: small ? (hasTrack ? coverBackdrop : null) : strip || !hasArt ? null : artBackdrop
+
+    smallFace: Component {
+        NowPlayingSmall {
+            owner: widget
+        }
+    }
+    largeFace: Component {
+        NowPlayingLarge {
+            owner: widget
+        }
+    }
+
+    // A small widget is the cover itself, darker where the names are.
+    Component {
+        id: coverBackdrop
+
+        Item {
+            AlbumArt {
+                anchors.fill: parent
+                owner: widget
+                radius: 0
+                shadow: false
+            }
+            Rectangle {
+                anchors.fill: parent
+                gradient: Gradient {
+                    GradientStop { position: 0; color: Qt.rgba(0, 0, 0, 0) }
+                    GradientStop { position: 0.3; color: Qt.rgba(0, 0, 0, 0.06) }
+                    GradientStop { position: 1; color: Qt.rgba(0, 0, 0, 0.74) }
+                }
+            }
+        }
+    }
 
     Component {
         id: artBackdrop
@@ -57,8 +95,8 @@ EdgeWidget {
                 anchors.fill: parent
                 anchors.margins: -30
                 fillMode: Image.PreserveAspectCrop
-                sourceSize: art.sourceSize
-                source: art.source
+                sourceSize: Qt.size(156, 156)
+                source: cover.source
                 visible: false
             }
             MultiEffect {
@@ -70,6 +108,23 @@ EdgeWidget {
                 blurMax: 64
                 saturation: 0.3
                 opacity: 0.4
+            }
+        }
+    }
+
+    // Read here for every size, and drawn by what shows it.
+    Image {
+        id: cover
+        width: 104
+        height: 104
+        asynchronous: true
+        fillMode: Image.PreserveAspectCrop
+        sourceSize: widget.large ? Qt.size(560, 560) : widget.small ? Qt.size(280, 280) : Qt.size(156, 156)
+        source: widget.current ? widget.current.artUrl : ""
+        visible: false
+        onStatusChanged: {
+            if (status === Image.Ready) {
+                grabToImage(result => widget.picked = ArtColour.pick(result.image), Qt.size(32, 32));
             }
         }
     }
@@ -104,6 +159,7 @@ EdgeWidget {
 
     Column {
         id: column
+        visible: widget.regular
         width: parent.width
         height: widget.strip ? parent.height : implicitHeight
         spacing: widget.spacing
@@ -113,87 +169,13 @@ EdgeWidget {
             width: parent.width
             spacing: 10
 
-            Item {
+            AlbumArt {
                 id: artBox
                 width: widget.strip ? 42 : 52
                 height: width
-
-                UI.BoxShadow {
-                    anchors.fill: parent
-                    visible: !widget.strip
-                    radius: 9
-                    color: Qt.rgba(0, 0, 0, 0.4)
-                    verticalOffset: 6
-                    blurMax: 16
-                }
-
-                // No cover: a tile in the theme's accent with a note on it,
-                // where the model has its gradient.
-                // A track without a cover gets the model's own art: a sweep of
-                // the theme's accent round a point low and left of centre.
-                Shape {
-                    anchors.fill: parent
-                    visible: art.status !== Image.Ready
-                    preferredRendererType: Shape.CurveRenderer
-
-                    ShapePath {
-                        strokeWidth: -1
-                        fillGradient: ConicalGradient {
-                            centerX: artBox.width * 0.4
-                            centerY: artBox.height * 0.6
-                            angle: 240
-                            GradientStop { position: 0; color: widget.accent }
-                            GradientStop { position: 0.33; color: "#7b5cff" }
-                            GradientStop { position: 0.67; color: widget.accentDeep }
-                            GradientStop { position: 1; color: widget.accent }
-                        }
-                        PathRectangle {
-                            width: artBox.width
-                            height: artBox.height
-                            radius: widget.strip ? 8 : 9
-                        }
-                    }
-                }
-
-                Image {
-                    id: art
-                    anchors.fill: parent
-                    asynchronous: true
-                    fillMode: Image.PreserveAspectCrop
-                    sourceSize: Qt.size(104, 104)
-                    source: widget.current ? widget.current.artUrl : ""
-                    visible: false
-                    onStatusChanged: {
-                        if (status === Image.Ready) {
-                            grabToImage(result => widget.picked = ArtColour.pick(result.image), Qt.size(32, 32));
-                        }
-                    }
-                }
-
-                // Rounded like the model's tile.
-                MultiEffect {
-                    anchors.fill: parent
-                    source: art
-                    visible: art.status === Image.Ready
-                    maskEnabled: true
-                    maskSource: artMask
-                }
-
-                Rectangle {
-                    id: artMask
-                    width: artBox.width
-                    height: artBox.height
-                    radius: widget.strip ? 8 : 9
-                    visible: false
-                    layer.enabled: true
-                }
-
-                MouseArea {
-                    anchors.fill: parent
-                    enabled: !widget.editing && widget.current !== null && widget.current.canRaise === true
-                    cursorShape: Qt.PointingHandCursor
-                    onClicked: widget.container.Raise()
-                }
+                radius: widget.strip ? 8 : 9
+                shadow: !widget.strip
+                owner: widget
             }
 
             Column {
@@ -206,47 +188,23 @@ EdgeWidget {
                     width: parent.width
                     size: 13.5
                     font.weight: UI.Style.weightMedium
-                    text: !widget.current ? qsTr("Nothing playing")
-                        : widget.current.track.length > 0 ? widget.current.track
-                        : widget.hasTrack ? qsTr("Untitled") : qsTr("Nothing playing")
+                    text: widget.trackName
                 }
                 UI.Label {
                     width: parent.width
                     visible: text.length > 0
                     size: 12
                     color: EdgeInk.sub
-                    text: widget.current ? (widget.current.artist || widget.current.identity || "") : ""
+                    text: widget.artistName
                 }
             }
 
-            // Four bars, as the model draws them; at rest when paused.
-            Item {
+            LevelMeter {
                 id: meter
                 anchors.verticalCenter: parent.verticalCenter
-                width: 26
-                height: 22
-                property real t: 0
-
-                FrameAnimation {
-                    running: widget.playing && widget.animate
-                    onTriggered: meter.t += frameTime
-                }
-
-                Repeater {
-                    model: 4
-
-                    Rectangle {
-                        required property int index
-                        readonly property real level: widget.playing
-                            ? 0.25 + 0.7 * Math.abs(Math.sin(meter.t * (2.2 + index * 0.7) + index * 1.7)) : 0.25
-                        x: index * meter.width / 7 * 1.9
-                        width: meter.width / 7
-                        height: meter.height * level
-                        y: meter.height - height
-                        radius: width / 2
-                        color: widget.colour
-                    }
-                }
+                playing: widget.playing
+                animate: widget.animate
+                colour: widget.colour
             }
         }
 
@@ -257,28 +215,10 @@ EdgeWidget {
             spacing: 12
             enabled: widget.current !== null && widget.current.canControl !== false && !widget.editing
 
-            Row {
+            MediaControls {
                 id: buttons
                 anchors.verticalCenter: parent.verticalCenter
-                spacing: 4
-
-                MediaButton {
-                    iconName: "media-previous"
-                    tip: qsTr("Previous track")
-                    enabled: widget.current !== null && widget.current.canGoPrevious
-                    onClicked: widget.container.Previous()
-                }
-                MediaButton {
-                    iconName: widget.playing ? "media-pause" : "play"
-                    tip: widget.playing ? qsTr("Pause") : qsTr("Play")
-                    onClicked: widget.container.PlayPause()
-                }
-                MediaButton {
-                    iconName: "media-next"
-                    tip: qsTr("Next track")
-                    enabled: widget.current !== null && widget.current.canGoNext
-                    onClicked: widget.container.Next()
-                }
+                owner: widget
             }
 
             EdgeBar {
@@ -291,32 +231,10 @@ EdgeWidget {
             }
         }
 
-        Item {
+        TrackTimes {
             visible: !widget.strip && widget.length > 0
             width: parent.width
-            height: elapsed.implicitHeight
-
-            UI.Label {
-                id: elapsed
-                size: 11
-                color: EdgeInk.sub
-                font.features: { "tnum": 1 }
-                text: widget.clock(widget.position)
-            }
-            UI.Label {
-                anchors.right: parent.right
-                size: 11
-                color: EdgeInk.sub
-                font.features: { "tnum": 1 }
-                text: widget.clock(widget.length)
-            }
+            owner: widget
         }
-    }
-
-    component MediaButton: UI.IconButton {
-        width: 23
-        height: 23
-        iconSize: 17
-        iconColor: EdgeInk.ink
     }
 }
