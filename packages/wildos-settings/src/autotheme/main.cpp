@@ -436,10 +436,52 @@ private:
 };
 }
 
+// wildos-auto-theme --set dark|light: the theme by hand, for quick settings.
+// Like Settings it ends automatic switching and keeps the accent; the one
+// running in the session brings the rest in step.
+int setTheme(const QString &mode)
+{
+    const bool light = mode == QLatin1String("light");
+    if (!light && mode != QLatin1String("dark")) {
+        return 2;
+    }
+    const QString scheme = light ? lightScheme : darkScheme;
+    KSharedConfigPtr globals = KSharedConfig::openConfig(QStringLiteral("kdeglobals"));
+    KConfigGroup general = globals->group(QStringLiteral("General"));
+    // High contrast is Accessibility's to turn off.
+    if (general.readEntry("ColorScheme") == contrastScheme
+        || QStandardPaths::locate(QStandardPaths::GenericDataLocation, QStringLiteral("color-schemes/%1.colors").arg(scheme)).isEmpty()) {
+        return 1;
+    }
+    const QString accent = general.readEntry("AccentColor");
+    KSharedConfigPtr wildos = KSharedConfig::openConfig(QStringLiteral("wildosrc"));
+    wildos->group(QStringLiteral("Theme")).writeEntry("Mode", mode, KConfig::Notify);
+    wildos->sync();
+    const QString tool = QStringLiteral("plasma-apply-colorscheme");
+    if (QProcess::execute(tool, {scheme}) != 0) {
+        return 1;
+    }
+    if (accent.isEmpty()) {
+        return 0;
+    }
+    const QStringList rgb = accent.split(QLatin1Char(','));
+    const QColor colour = rgb.size() >= 3 ? QColor(rgb[0].trimmed().toInt(), rgb[1].trimmed().toInt(), rgb[2].trimmed().toInt()) : QColor(accent);
+    QProcess::execute(tool, {QStringLiteral("--accent-color"), colour.name(QColor::HexRgb)});
+    globals->reparseConfiguration();
+    general.writeEntry("AccentColor", accent, KConfig::Notify);
+    general.writeEntry("LastUsedCustomAccentColor", accent, KConfig::Notify);
+    globals->sync();
+    return 0;
+}
+
 int main(int argc, char **argv)
 {
     QCoreApplication app(argc, argv);
     app.setApplicationName(QStringLiteral("wildos-auto-theme"));
+    const QStringList arguments = app.arguments();
+    if (arguments.value(1) == QLatin1String("--set")) {
+        return setTheme(arguments.value(2));
+    }
     Switcher switcher;
     return app.exec();
 }

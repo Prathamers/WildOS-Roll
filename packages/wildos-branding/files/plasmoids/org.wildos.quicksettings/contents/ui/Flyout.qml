@@ -200,14 +200,14 @@ FocusScope {
     // Ethernet moves up to the first slot. The fillers below take the free
     // slots of a six-tile grid, or stay once someone adds them. There is no
     // Cast tile until Wild OS can show the screen on a wireless display (#513).
-    readonly property var builtInTiles: ["wifi", "ethernet", "bluetooth", "flight", "dnd", "nightlight", "vpn", "accessibility", "awake", "arrange"]
+    readonly property var builtInTiles: ["wifi", "ethernet", "bluetooth", "flight", "dnd", "nightlight", "vpn", "dark", "accessibility", "awake", "arrange"]
     // In the order they were dragged into in edit mode, with any tile that
     // order does not name after them.
     readonly property var allTiles: {
         const saved = Array.from(quick.tileOrder || []).filter(id => builtInTiles.indexOf(id) >= 0);
         return saved.concat(builtInTiles.filter(id => saved.indexOf(id) < 0));
     }
-    readonly property var fillers: ["accessibility", "awake", "arrange"]
+    readonly property var fillers: ["dark", "accessibility", "awake", "arrange"]
     readonly property var presentTiles: allTiles.filter(id => tileApplies(id))
 
     // Edit mode: the tile being dragged and the one whose place it would take.
@@ -276,6 +276,9 @@ FocusScope {
             return power !== null && power.nightLightAvailable;
         case "vpn":
             return network !== null;
+        case "dark":
+            // High contrast is dark whatever the theme.
+            return !UI.Style.contrast;
         case "accessibility":
             return quick.access !== null;
         case "awake":
@@ -381,6 +384,17 @@ FocusScope {
                 description: net.vpnConnected ? qsTr("VPN, connected to %1").arg(net.connectedVpnName) : qsTr("VPN, %1").arg(status.toLowerCase())
             };
         }
+        case "dark":
+            return {
+                label: qsTr("Dark mode"),
+                status: "",
+                icon: Icons.halfDisc,
+                fill: Icons.halfDiscDark,
+                checked: UI.Style.dark,
+                hasPage: false,
+                pageName: "",
+                description: UI.Style.dark ? "" : qsTr("Off")
+            };
         case "accessibility":
             return {
                 label: qsTr("Accessibility"),
@@ -455,6 +469,9 @@ FocusScope {
             if (!net.toggleVpn()) {
                 showPage("vpn");
             }
+            break;
+        case "dark":
+            quick.run("wildos-auto-theme --set " + (UI.Style.dark ? "light" : "dark"));
             break;
         case "accessibility":
             showPage("accessibility");

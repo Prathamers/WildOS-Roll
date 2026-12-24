@@ -48,6 +48,9 @@ QtObject {
     readonly property string headphones: "M4 15v-3a8 8 0 0 1 16 0v3M4 15h3v5H4zM17 15h3v5h-3z"
     readonly property string keyboard: "M3 7h18v10H3zM6.5 10.5h1M10.5 10.5h1M14.5 10.5h1M8 14h8"
     readonly property string mouse: "M12 3a6 6 0 0 1 6 6v6a6 6 0 0 1-12 0V9a6 6 0 0 1 6-6zM12 7v3"
+    // Dark mode: a disc, half of it filled.
+    readonly property string halfDisc: "M12 3a9 9 0 1 1 0 18a9 9 0 1 1 0-18z"
+    readonly property string halfDiscDark: "M12 3a9 9 0 0 1 0 18z"
     // Accessibility, as EmptyStates.dc draws them.
     readonly property string accessibility: "M13.8 4.5a1.8 1.8 0 1 1-3.6 0a1.8 1.8 0 1 1 3.6 0zM5 8.5l7 1.5 7-1.5M12 10v5M9 21l3-6 3 6"
     readonly property string bolt: "M13 3L5 14h6l-1 7 8-11h-6z"
