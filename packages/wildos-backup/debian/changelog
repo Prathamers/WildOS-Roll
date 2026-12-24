@@ -1,3 +1,10 @@
+wildos-backup (0.1.21) trixie; urgency=medium
+
+  * No longer wakes the processor 60 times a second while it is open and
+    doing nothing.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 15:45:32 +0000
+
 wildos-backup (0.1.20) trixie; urgency=medium
 
   * Dates read properly in every language, and its notifications carry the

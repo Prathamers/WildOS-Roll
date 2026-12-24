@@ -1,3 +1,12 @@
+wildos-archive (0.1.15) trixie; urgency=medium
+
+  * No longer wakes the processor 60 times a second while it is open and
+    doing nothing.
+  * Extract here ends once it is done. A quick one that never showed its
+    window stayed running, unseen, until sign-out.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 15:45:32 +0000
+
 wildos-archive (0.1.14) trixie; urgency=medium
 
   * Times follow the regional format chosen in Settings as it is now,

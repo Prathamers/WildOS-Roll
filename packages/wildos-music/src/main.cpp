@@ -41,11 +41,20 @@ public:
     {
         m_timer.setInterval(16);
         QObject::connect(&m_timer, &QTimer::timeout, &m_timer, [this]() {
-            if (incubatingObjectCount() > 0) {
-                incubateFor(12);
-            }
+            incubateFor(12);
         });
-        m_timer.start();
+    }
+
+protected:
+    // Runs only while something is being built, so an open app that is
+    // doing nothing leaves the processor asleep.
+    void incubatingObjectCountChanged(int count) override
+    {
+        if (count == 0) {
+            m_timer.stop();
+        } else if (!m_timer.isActive()) {
+            m_timer.start();
+        }
     }
 
 private:

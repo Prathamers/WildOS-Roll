@@ -28,8 +28,14 @@ UI.AppWindow {
     deep: true
     title: qsTr("Extracting %1").arg(archive.fileName)
 
+    // Closing a window that was never shown does nothing, not even
+    // onClosing, which left a quick extraction running for good.
     function finish() {
-        window.close();
+        if (window.visible) {
+            window.close();
+        } else {
+            ArchiveApp.windowClosed(window);
+        }
     }
     function appear() {
         window.show();

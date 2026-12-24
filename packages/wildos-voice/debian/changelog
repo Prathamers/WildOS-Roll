@@ -1,3 +1,10 @@
+wildos-voice (0.1.12) trixie; urgency=medium
+
+  * No longer wakes the processor 60 times a second while it is open and
+    doing nothing.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 15:45:32 +0000
+
 wildos-voice (0.1.11) trixie; urgency=medium
 
   * Opens straight into its window.
