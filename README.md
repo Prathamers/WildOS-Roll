@@ -430,6 +430,8 @@ Help is welcome, and so are reports of how Wild OS runs on your hardware.
 
 **Code and translations:** [stevedat](https://github.com/stevedat)
 
+**Community:** [Coal-public](https://github.com/Coal-public), who runs the Wild OS [Discord](https://discord.gg/N58PBYKJDv)
+
 **Testing and reports:** [tonystorcke](https://github.com/tonystorcke), [stevenabeyta](https://github.com/stevenabeyta), [xela-ai](https://github.com/xela-ai), [deepakeeeeeey](https://github.com/deepakeeeeeey), [lightla](https://github.com/lightla), [gonewild8](https://github.com/gonewild8), [atenttai](https://github.com/atenttai), [falcones2401](https://github.com/falcones2401), [toilinh237](https://github.com/toilinh237), [luciamcardozo-lab](https://github.com/luciamcardozo-lab), [BartB25](https://github.com/BartB25), [PauloSlayer666](https://github.com/PauloSlayer666), [Fabioribeirodahora](https://github.com/Fabioribeirodahora), [jlwallen](https://github.com/jlwallen), [tiagomta](https://github.com/tiagomta), [Coal-public](https://github.com/Coal-public), [Noriju](https://github.com/Noriju), [phongleo1107](https://github.com/phongleo1107), [batmanzz-web](https://github.com/batmanzz-web), [czarneckijanusz23-tech](https://github.com/czarneckijanusz23-tech)
 
 Thank you to them, and to [everyone else who reported a problem](https://github.com/wildorigins/wildos/issues?q=is%3Aissue+is%3Aclosed). If you're listed here and would rather not be, say so in [Discussions](https://github.com/wildorigins/wildos/discussions) and your name comes off.
