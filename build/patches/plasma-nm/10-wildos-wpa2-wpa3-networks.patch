@@ -1,0 +1,25 @@
+Description: Join a network that takes both WPA2 and WPA3 with either
+ The applet and Settings saved such a network as WPA3 only ("sae"), which
+ needs protected management frames. Older Wi-Fi cards don't have those, so
+ they were turned away right after the password was accepted, on networks
+ the same laptop joins from other systems (wildos#506). With "wpa-psk"
+ NetworkManager still uses WPA3 wherever the card can.
+Author: Wild OS Developers <dev@wildos.io>
+Forwarded: no
+
+--- a/libs/handler.cpp
++++ b/libs/handler.cpp
+@@ -346,9 +346,12 @@
+         } else {
+             if (ap->mode() == NetworkManager::AccessPoint::Adhoc) {
+                 wifiSecurity->setKeyMgmt(NetworkManager::WirelessSecuritySetting::WpaNone);
+-            } else if (securityType == NetworkManager::SAE) {
++            } else if (securityType == NetworkManager::SAE && !((ap->wpaFlags() | ap->rsnFlags()) & NetworkManager::AccessPoint::KeyMgmtPsk)) {
+                 wifiSecurity->setKeyMgmt(NetworkManager::WirelessSecuritySetting::SAE);
+             } else {
++                // Also a network that takes both WPA2 and WPA3: NetworkManager
++                // offers WPA3 for "wpa-psk" too when the Wi-Fi card can do it,
++                // where "sae" shuts out cards that can't.
+                 wifiSecurity->setKeyMgmt(NetworkManager::WirelessSecuritySetting::WpaPsk);
+             }
+             wifiSecurity->setPsk(password);
