@@ -39,6 +39,10 @@ Player::Player(QObject *parent)
 {
     s_instance = this;
     m_player.setAudioOutput(&m_output);
+    // main() set these for this player only, which has read them by now. An
+    // app started from here must still find the graphics card.
+    qunsetenv("QT_FFMPEG_DECODING_HW_DEVICE_TYPES");
+    qunsetenv("QT_FFMPEG_ENCODING_HW_DEVICE_TYPES");
 
     connect(&m_player, &QMediaPlayer::playbackStateChanged, this, &Player::playingChanged);
     connect(&m_player, &QMediaPlayer::positionChanged, this, &Player::positionChanged);

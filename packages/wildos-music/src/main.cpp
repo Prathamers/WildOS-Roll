@@ -87,6 +87,12 @@ QObject *makeSplash(QQmlEngine *engine)
 
 int main(int argc, char *argv[])
 {
+    // Songs need no video hardware. Unless told so, Qt's player tries every
+    // kind of video decoder and encoder the graphics card has before the
+    // window can open: most of a second and 200 MB with an NVIDIA card. A
+    // lone comma is an empty list.
+    qputenv("QT_FFMPEG_DECODING_HW_DEVICE_TYPES", ",");
+    qputenv("QT_FFMPEG_ENCODING_HW_DEVICE_TYPES", ",");
     // A QApplication, not a QGuiApplication: only then does the KDE
     // platform theme hand dialogs to the Wild OS ones.
     QApplication app(argc, argv);
