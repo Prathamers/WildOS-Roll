@@ -23414,6 +23414,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>শেষবার %1 চলেছে এবং আপডেট ইনস্টল করেছে।</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>শেষবার %1 চলেছে এবং নতুন কিছু পায়নি।</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>শেষবার %1 চেষ্টা হয়েছে, কিন্তু আপডেট ইনস্টল করা যায়নি। আবার চেষ্টা করা হবে।</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>শেষবার %1 চেষ্টা হয়েছে, কিন্তু পিসি অফলাইনে, ব্যাটারিতে বা মিটারযুক্ত সংযোগে ছিল।</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 %2 রিস্টার্ট আটকে রেখেছিল।</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1, বিল্ড %2।</translation>
         </message>

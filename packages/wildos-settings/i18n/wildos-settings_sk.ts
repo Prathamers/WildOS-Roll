@@ -23429,6 +23429,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>Naposledy spustené %1, aktualizácie nainštalované.</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>Naposledy spustené %1, nič nové.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>Posledný pokus %1, ale aktualizácie sa nepodarilo nainštalovať. Pokus sa zopakuje.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>Posledný pokus %1, ale počítač bol offline, na batérii alebo na meranom pripojení.</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 zdržal reštart %2.</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1, zostavenie %2.</translation>
         </message>

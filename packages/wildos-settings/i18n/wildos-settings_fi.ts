@@ -23414,6 +23414,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>Suoritettu viimeksi %1, päivitykset asennettiin.</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>Suoritettu viimeksi %1, ei mitään uutta.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>Viimeisin yritys %1, mutta päivityksiä ei voitu asentaa. Yritetään uudelleen.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>Viimeisin yritys %1, mutta tietokone oli offline-tilassa, akkuvirralla tai käytön mukaan laskutettavassa yhteydessä.</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 viivästytti uudelleenkäynnistystä %2.</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1, koontiversio %2.</translation>
         </message>

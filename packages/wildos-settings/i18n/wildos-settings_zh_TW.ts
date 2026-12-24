@@ -23399,6 +23399,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>上次執行：%1，已安裝更新。</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>上次執行：%1，沒有新內容。</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>上次嘗試：%1，但無法安裝更新。系統會再試一次。</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>上次嘗試：%1，但電腦當時處於離線、使用電池或計量付費連線狀態。</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 延後了重新啟動（%2）。</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1，組建 %2。</translation>
         </message>

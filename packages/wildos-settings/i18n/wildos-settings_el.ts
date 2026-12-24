@@ -23414,6 +23414,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>Τελευταία εκτέλεση %1, εγκαταστάθηκαν ενημερώσεις.</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>Τελευταία εκτέλεση %1, δεν βρέθηκε κάτι νέο.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>Τελευταία προσπάθεια %1, αλλά οι ενημερώσεις δεν εγκαταστάθηκαν. Θα γίνει νέα προσπάθεια.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>Τελευταία προσπάθεια %1, αλλά ο υπολογιστής ήταν εκτός σύνδεσης, με μπαταρία ή σε σύνδεση με ογκοχρέωση.</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>Η εφαρμογή %1 καθυστέρησε την επανεκκίνηση %2.</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1, έκδοση %2.</translation>
         </message>

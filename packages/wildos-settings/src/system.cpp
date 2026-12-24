@@ -3,6 +3,7 @@
 #include "themes.h"
 #include "updateschedule.h"
 
+#include <KConfig>
 #include <KConfigGroup>
 #include <KPluginMetaData>
 #include <KConfigWatcher>
@@ -2270,6 +2271,17 @@ void System::readUpdateSchedule()
     m_updatePolicy.insert(QStringLiteral("activeStart"), hours.start);
     m_updatePolicy.insert(QStringLiteral("activeEnd"), hours.end);
     m_updatePolicy.insert(QStringLiteral("autoInstall"), QFileInfo::exists(UpdateSchedule::autoInstallFile));
+
+    const KConfig last(UpdateSchedule::lastInstallFile, KConfig::SimpleConfig);
+    const KConfigGroup install = last.group(QStringLiteral("Install"));
+    const qint64 ran = install.readEntry("Time", qint64(0));
+    m_updatePolicy.insert(QStringLiteral("lastInstall"), ran > 0 ? QDateTime::fromSecsSinceEpoch(ran) : QDateTime());
+    m_updatePolicy.insert(QStringLiteral("lastInstallResult"), install.readEntry("Result", QString()));
+    const KConfig waited(QStandardPaths::writableLocation(QStandardPaths::RuntimeLocation) + UpdateSchedule::heldFileName, KConfig::SimpleConfig);
+    const KConfigGroup held = waited.group(QStringLiteral("Held"));
+    const qint64 heldAt = held.readEntry("Time", qint64(0));
+    m_updatePolicy.insert(QStringLiteral("restartHeld"), heldAt > 0 ? QDateTime::fromSecsSinceEpoch(heldAt) : QDateTime());
+    m_updatePolicy.insert(QStringLiteral("restartHeldBy"), held.readEntry("By", QString()));
 }
 
 // No password: settings-update-schedule takes only a pause, resume or

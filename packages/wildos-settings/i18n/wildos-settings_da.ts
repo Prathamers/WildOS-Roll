@@ -23414,6 +23414,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>Kørte sidst %1 og installerede opdateringer.</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>Kørte sidst %1 og fandt intet nyt.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>Sidste forsøg %1, men opdateringerne kunne ikke installeres. Der prøves igen.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>Sidste forsøg %1, men pc'en var offline, på batteri eller på en forbindelse med forbrugsafregning.</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 forsinkede genstarten %2.</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1, build %2.</translation>
         </message>

@@ -23399,6 +23399,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>前回の実行: %1。更新プログラムをインストールしました。</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>前回の実行: %1。新しい更新はありませんでした。</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>前回の試行: %1。更新プログラムをインストールできませんでした。もう一度試します。</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>前回の試行: %1。PC がオフライン、バッテリー使用中、または従量制課金接続でした。</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 が再起動を保留にしました (%2)。</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1、ビルド %2。</translation>
         </message>

@@ -95,6 +95,24 @@ PageScroll {
     readonly property int activeStart: typeof page.policy.activeStart === "number" ? page.policy.activeStart : 8
     readonly property int activeEnd: typeof page.policy.activeEnd === "number" ? page.policy.activeEnd : 17
 
+    // How the last automatic install went, so nobody has to guess whether
+    // it happens at all.
+    function lastInstallText() {
+        if (!Format.isValid(policy.lastInstall)) {
+            return "";
+        }
+        const when = Format.ago(policy.lastInstall);
+        switch (policy.lastInstallResult) {
+        case "installed": return " " + qsTr("Last ran %1 and installed updates.").arg(when);
+        case "nothing": return " " + qsTr("Last ran %1 and found nothing new.").arg(when);
+        case "failed": return " " + qsTr("Last tried %1, but the updates could not be installed. It will try again.").arg(when);
+        case "offline":
+        case "battery":
+        case "metered": return " " + qsTr("Last tried %1, but the PC was offline, on battery or on a metered connection.").arg(when);
+        }
+        return "";
+    }
+
     function hourText(hour) {
         return Format.time(new Date(2000, 0, 1, hour, 0));
     }
@@ -497,7 +515,7 @@ PageScroll {
 
             UI.SettingRow {
                 title: qsTr("Install updates automatically")
-                description: page.policy.autoInstall === true ? qsTr("Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.")
+                description: page.policy.autoInstall === true ? qsTr("Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.") + page.lastInstallText()
                     : qsTr("Wild OS finds updates and waits for you to install them.")
                 enabled: page.policy.available === true
                 status: page.policy.autoInstall === true ? qsTr("On") : qsTr("Off")
@@ -530,7 +548,12 @@ PageScroll {
 
             UI.SettingRow {
                 title: qsTr("When a restart is needed")
-                description: qsTr("Wild OS will never restart in the middle of your work")
+                description: {
+                    const by = page.policy.restartHeldBy || "";
+                    const promise = qsTr("Wild OS will never restart in the middle of your work");
+                    return page.policy.restart !== "idle" || by.length === 0 || by.startsWith("*") || !Format.isValid(page.policy.restartHeld) ? promise
+                        : promise + ". " + qsTr("%1 held up the restart %2.").arg(by).arg(Format.ago(page.policy.restartHeld));
+                }
 
                 UI.ComboBox {
                     anchors.verticalCenter: parent.verticalCenter

@@ -23399,6 +23399,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>Chạy lần cuối %1 và đã cài đặt bản cập nhật.</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>Chạy lần cuối %1 và không có gì mới.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>Thử lần cuối %1 nhưng không cài đặt được bản cập nhật. Hệ thống sẽ thử lại.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>Thử lần cuối %1 nhưng máy tính đang ngoại tuyến, dùng pin hoặc dùng kết nối có giới hạn dữ liệu.</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 đã trì hoãn việc khởi động lại %2.</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1, bản dựng %2.</translation>
         </message>

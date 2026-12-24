@@ -23399,6 +23399,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>마지막 실행: %1, 업데이트를 설치했습니다.</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>마지막 실행: %1, 새로운 업데이트가 없었습니다.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>마지막 시도: %1, 업데이트를 설치하지 못했습니다. 다시 시도합니다.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>마지막 시도: %1, PC가 오프라인이거나 배터리 사용 중이거나 데이터 통신 연결 상태였습니다.</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 때문에 다시 시작이 미뤄졌습니다(%2).</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1, 빌드 %2.</translation>
         </message>

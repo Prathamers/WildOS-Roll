@@ -23429,6 +23429,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>Последний запуск %1, обновления установлены.</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>Последний запуск %1, ничего нового.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>Последняя попытка %1, но обновления установить не удалось. Попытка повторится.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>Последняя попытка %1, но компьютер был не в сети, работал от батареи или через лимитное подключение.</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 задержал перезагрузку %2.</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1, сборка %2.</translation>
         </message>

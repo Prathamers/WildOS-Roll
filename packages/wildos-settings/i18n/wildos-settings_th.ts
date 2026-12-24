@@ -23399,6 +23399,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>ทำงานล่าสุด %1 และติดตั้งอัปเดตแล้ว</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>ทำงานล่าสุด %1 และไม่พบสิ่งใหม่</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>ลองล่าสุด %1 แต่ติดตั้งอัปเดตไม่ได้ ระบบจะลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>ลองล่าสุด %1 แต่พีซีออฟไลน์ ใช้แบตเตอรี่ หรือใช้การเชื่อมต่อแบบคิดค่าบริการตามปริมาณ</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 ทำให้การรีสตาร์ทล่าช้า %2</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1 บิลด์ %2</translation>
         </message>

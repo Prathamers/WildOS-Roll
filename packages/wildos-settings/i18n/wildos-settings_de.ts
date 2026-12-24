@@ -23414,6 +23414,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>Zuletzt %1 ausgeführt, Updates wurden installiert.</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>Zuletzt %1 ausgeführt, nichts Neues gefunden.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>Letzter Versuch %1, die Updates konnten aber nicht installiert werden. Es wird erneut versucht.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>Letzter Versuch %1, aber der PC war offline, im Akkubetrieb oder in einem getakteten Netzwerk.</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 hat den Neustart %2 aufgehalten.</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1, Build %2.</translation>
         </message>

@@ -182,6 +182,9 @@ private:
     void tellLockScreen();
     void startCountdown(bool automatic);
     bool busy(bool strict) const;
+    QString busyWith(bool strict) const;
+    bool heldUp(const QDateTime &now);
+    static QString heldFile();
     bool aloneOnPc() const;
     void restartUnattended();
     void forceReboot();
@@ -206,6 +209,9 @@ private:
     QTimer m_restartCheck;
     // Keeps the lock screen's line about updates true, while locked.
     QTimer m_lockLine;
+    int m_lockLooks = 0;
+    // What last held an automatic restart up; empty when nothing does.
+    QString m_heldBy;
     QTimer m_scheduleTimer;
     QTimer m_countdownTimer;
     int m_countdown = 0;

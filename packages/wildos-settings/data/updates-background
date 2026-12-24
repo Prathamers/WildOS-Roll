@@ -13,8 +13,8 @@ systemd; changes only the files named below.
                                   "Install updates automatically" is on,
                                   then asks for a restart if one is needed.
   updates-background away         checks for updates when the screen is
-                                  locked, unless that was done within the
-                                  hour, and leaves installing to the choice
+                                  locked, and every hour while it stays
+                                  locked, and leaves installing to the choice
                                   above. Started by the session
                                   (wildos-dialogs, wildos-away-update).
   updates-background learn        notes once an hour whether someone is
@@ -37,6 +37,9 @@ settings-update-schedule, and /etc/wildos/updates-auto-install and the
 restart choice (52wildos-restart, there only for "Restart when no one is
 using the PC") through settings-update-policy. What learn finds is kept in
 /var/lib/wildos/active-hours, which Settings and the restart prompt read.
+How the last automatic install went is kept in
+/var/lib/wildos/updates-last-install ([Install] Time, Result, Changed,
+Detail), for Settings > Updates.
 """
 
 import configparser
@@ -52,6 +55,8 @@ LEARNED = "/var/lib/wildos/active-hours"
 RESTART = "/etc/apt/apt.conf.d/52wildos-restart"
 RUN_DIR = "/run/wildos-updates"
 REBOOT_REQUIRED = "/run/reboot-required"
+LAST_INSTALL = "/var/lib/wildos/updates-last-install"
+UPGRADE_LOG = "/var/log/unattended-upgrades/unattended-upgrades.log"
 AWAY_STAMP = os.path.join(RUN_DIR, "away-checked")
 
 DEFAULT_HOURS = (8, 17)
@@ -69,6 +74,11 @@ SETTLED_SECONDS = 30 * 60
 
 # Locking the PC again and again asks the update servers once an hour at most.
 AWAY_GAP = 60 * 60
+# The Store, Settings or the updates icon may be busy with apt just as the
+# screen locks. unattended-upgrades gives up at once when it is, so it is
+# started again after this long, this many times.
+LOCK_WAIT = 60
+LOCK_TRIES = 10
 
 # What only takes effect after a restart, as Settings decides for the
 # updates it installs (updates.cpp needsRestart).
@@ -238,11 +248,14 @@ def refresh():
 
 
 def on_battery():
-    """As unattended-upgrades asks: only a plain no is a no."""
+    """As the lock screen's line asks. unattended-upgrades' own question goes
+    to on_ac_power, which Wild OS does not come with."""
     try:
-        return subprocess.run(["on_ac_power"]).returncode == 1
-    except OSError:
+        out = subprocess.run(["busctl", "--timeout=5", "get-property", "org.freedesktop.UPower", "/org/freedesktop/UPower",
+                              "org.freedesktop.UPower", "OnBattery"], capture_output=True, text=True, timeout=10).stdout
+    except (OSError, subprocess.SubprocessError):
         return False
+    return out.split()[-1:] == ["true"]
 
 
 def network(name):
@@ -265,38 +278,91 @@ def offline():
     return network("State") in (10, 20, 30, 50)
 
 
+def stamp(path):
+    try:
+        return os.stat(path).st_mtime
+    except OSError:
+        return 0
+
+
 def last_check():
     """When the lists were last fetched, by anyone. apt gives the lists the
     server's times, so the folder it downloads them into tells."""
-    newest = 0
-    for path in (AWAY_STAMP, "/var/lib/apt/periodic/update-success-stamp", "/var/lib/apt/periodic/update-stamp",
-                 "/var/lib/apt/lists/partial"):
-        try:
-            newest = max(newest, os.stat(path).st_mtime)
-        except OSError:
-            pass
-    return newest
+    return max(stamp(path) for path in (AWAY_STAMP, "/var/lib/apt/periodic/update-success-stamp",
+                                        "/var/lib/apt/periodic/update-stamp", "/var/lib/apt/lists/partial"))
 
 
 def away():
     if paused() or not checks_on() or on_battery() or offline() or metered():
         return 0
+    auto = os.path.exists(AUTO_INSTALL)
+    # With updates installing by themselves, only an install counts: someone
+    # who looked at Settings > Updates and then locked the PC has fresh lists
+    # and updates still waiting (#232).
+    last = stamp(AWAY_STAMP) if auto else last_check()
     # A time still to come is from a clock that has been put right since.
-    if 0 <= time.time() - last_check() < AWAY_GAP:
+    if 0 <= time.time() - last < AWAY_GAP:
         return 0
-    write_file(AWAY_STAMP, "")
-    if os.path.exists(AUTO_INSTALL):
+    if auto:
         # Its own service, so there is one install at a time, and the next
         # one is counted from this.
         return subprocess.run(["systemctl", "start", "--no-block", "wildos-auto-update.service"]).returncode
+    write_file(AWAY_STAMP, "")
     # A check that failed is not worth a failed service: the daily one comes.
     refresh()
     return 0
 
 
+def log_size():
+    try:
+        return os.stat(UPGRADE_LOG).st_size
+    except OSError:
+        return 0
+
+
+def log_since(size):
+    """What unattended-upgrades has written since its log was this long."""
+    try:
+        with open(UPGRADE_LOG, encoding="utf-8", errors="replace") as f:
+            # Shorter means it was rotated in between.
+            f.seek(size if log_size() >= size else 0)
+            return f.read()
+    except OSError:
+        return ""
+
+
+def note_install(result, changed=0, detail=""):
+    """For Settings > Updates, and in the journal for a problem report."""
+    print("Automatic updates: %s, %d packages changed. %s" % (result, changed, detail))
+    line = " ".join(detail.split())[:300]
+    try:
+        write_file(LAST_INSTALL, "[Install]\nTime=%d\nResult=%s\nChanged=%d\nDetail=%s\n" % (time.time(), result, changed, line))
+    except OSError:
+        pass
+
+
+def upgrade(env):
+    """One run of unattended-upgrades, started again while something else is
+    using apt. Returns its exit code and what it logged."""
+    for attempt in range(LOCK_TRIES):
+        size = log_size()
+        env = dict(env, LC_ALL="C.UTF-8")
+        code = subprocess.run(["unattended-upgrade"], env=env).returncode
+        said = log_since(size)
+        if "Lock could not be acquired" not in said and "Lock file is already taken" not in said:
+            return code, said
+        if attempt + 1 < LOCK_TRIES:
+            time.sleep(LOCK_WAIT)
+    return code, said
+
+
 def install():
     if not os.path.exists(AUTO_INSTALL) or paused():
         return 0
+    for reason, held in (("offline", offline), ("battery", on_battery), ("metered", metered)):
+        if held():
+            note_install(reason)
+            return 0
     # The daily check stays off when it was turned off for privacy
     # (Welcome, Settings > Privacy): then only lists already fetched count.
     if checks_on():
@@ -323,7 +389,7 @@ def install():
 
     before = versions()
     env = dict(os.environ, APT_CONFIG=os.path.join(RUN_DIR, "apt.conf"))
-    result = subprocess.run(["unattended-upgrade"], env=env).returncode
+    result, said = upgrade(env)
     after = versions()
 
     changed = sorted(name for name, version in after.items() if before.get(name) != version)
@@ -338,6 +404,15 @@ def install():
                 write_file(REBOOT_REQUIRED, "*** System restart required ***\n")
         except OSError:
             pass
+    problems = re.findall(r"^\S+ \S+ (?:WARNING|ERROR) (.*)$", said, re.MULTILINE)
+    if changed:
+        note_install("installed", len(changed), problems[-1] if result and problems else "")
+    elif result:
+        note_install("failed", 0, problems[-1] if problems else "unattended-upgrade ended with %d" % result)
+    else:
+        note_install("nothing")
+    if result == 0:
+        write_file(AWAY_STAMP, "")
     return result
 
 
@@ -355,11 +430,15 @@ def signed_in():
         if not fields:
             continue
         try:
-            shown = subprocess.run(["loginctl", "show-session", fields[0], "-p", "Class", "--value"],
-                                   capture_output=True, text=True, timeout=10).stdout.strip()
+            shown = subprocess.run(["loginctl", "show-session", fields[0], "-p", "Class", "-p", "State"],
+                                   capture_output=True, text=True, timeout=10).stdout
         except (OSError, subprocess.SubprocessError):
             return True
-        if shown.startswith("user") or not shown:
+        props = dict(l.split("=", 1) for l in shown.splitlines() if "=" in l)
+        # Signed out already, with a program left behind.
+        if props.get("State") == "closing":
+            continue
+        if props.get("Class", "user").startswith("user"):
             return True
     return False
 

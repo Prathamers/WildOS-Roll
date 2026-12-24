@@ -23399,6 +23399,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>Son çalışma %1, güncellemeler yüklendi.</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>Son çalışma %1, yeni bir şey yok.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>Son deneme %1, ancak güncellemeler yüklenemedi. Yeniden denenecek.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>Son deneme %1, ancak bilgisayar çevrimdışıydı, pildeydi veya tarifeli bir bağlantıdaydı.</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 yeniden başlatmayı geciktirdi (%2).</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1, derleme %2.</translation>
         </message>

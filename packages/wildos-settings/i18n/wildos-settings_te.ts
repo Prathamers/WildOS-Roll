@@ -23414,6 +23414,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>చివరిగా %1 నడిచి, అప్‌డేట్‌లను ఇన్‌స్టాల్ చేసింది.</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>చివరిగా %1 నడిచింది, కొత్తవి ఏవీ లేవు.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>చివరిగా %1 ప్రయత్నించింది, కానీ అప్‌డేట్‌లు ఇన్‌స్టాల్ కాలేదు. మళ్లీ ప్రయత్నిస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>చివరిగా %1 ప్రయత్నించింది, కానీ PC ఆఫ్‌లైన్‌లో, బ్యాటరీపై లేదా మీటర్డ్ కనెక్షన్‌లో ఉంది.</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 %2 రీస్టార్ట్‌ను ఆపింది.</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1, బిల్డ్ %2.</translation>
         </message>

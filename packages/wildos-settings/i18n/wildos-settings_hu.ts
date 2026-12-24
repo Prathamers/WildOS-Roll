@@ -23399,6 +23399,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>Utoljára %1 futott, és telepítette a frissítéseket.</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>Utoljára %1 futott, és nem talált újat.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>Utolsó próbálkozás %1, de a frissítéseket nem sikerült telepíteni. Újra megpróbálja.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>Utolsó próbálkozás %1, de a gép offline volt, akkumulátorról ment vagy forgalomkorlátos kapcsolaton volt.</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>A(z) %1 késleltette az újraindítást %2.</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1, %2. összeállítás.</translation>
         </message>

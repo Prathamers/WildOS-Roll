@@ -23414,6 +23414,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>Laatst uitgevoerd %1, updates geïnstalleerd.</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>Laatst uitgevoerd %1, niets nieuws gevonden.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>Laatste poging %1, maar de updates konden niet worden geïnstalleerd. Er volgt een nieuwe poging.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>Laatste poging %1, maar de pc was offline, werkte op de accu of gebruikte een verbinding met datalimiet.</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 hield de herstart tegen (%2).</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1, build %2.</translation>
         </message>

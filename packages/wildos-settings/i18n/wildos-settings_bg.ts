@@ -23414,6 +23414,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>Последно изпълнение %1, актуализациите са инсталирани.</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>Последно изпълнение %1, няма нищо ново.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>Последен опит %1, но актуализациите не можаха да се инсталират. Ще има нов опит.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>Последен опит %1, но компютърът беше офлайн, на батерия или на връзка с ограничен трафик.</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 забави рестартирането %2.</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1, компилация %2.</translation>
         </message>

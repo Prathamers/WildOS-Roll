@@ -23414,6 +23414,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>Viimati käivitus %1 ja paigaldas uuendused.</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>Viimati käivitus %1 ega leidnud midagi uut.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>Viimane katse %1, kuid uuendusi ei saanud paigaldada. Proovitakse uuesti.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>Viimane katse %1, kuid arvuti oli võrguühenduseta, akutoitel või mahupiiranguga ühendusel.</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 lükkas taaskäivituse edasi %2.</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1, järk %2.</translation>
         </message>

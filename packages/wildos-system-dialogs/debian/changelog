@@ -1,3 +1,12 @@
+wildos-system-dialogs (0.1.59) trixie; urgency=medium
+
+  * While the PC stays locked, updates that come out are installed too, not
+    only those there as it was locked (#232).
+  * A signed-out account that left a program running no longer stops the
+    automatic restart, and what does hold one up is noted for Settings.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 12:00:00 +0000
+
 wildos-system-dialogs (0.1.58) trixie; urgency=medium
 
   * The install card and the new network question no longer take the

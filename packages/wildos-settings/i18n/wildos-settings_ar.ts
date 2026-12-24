@@ -23474,6 +23474,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>آخر تشغيل %1 وتم تثبيت التحديثات.</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>آخر تشغيل %1 ولم يُعثر على جديد.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>آخر محاولة %1، لكن تعذّر تثبيت التحديثات. ستُعاد المحاولة.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>آخر محاولة %1، لكن الكمبيوتر كان غير متصل أو يعمل على البطارية أو على اتصال محدود البيانات.</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>أخّر %1 إعادة التشغيل %2.</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1، الإصدار %2.</translation>
         </message>

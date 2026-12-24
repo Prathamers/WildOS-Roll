@@ -23399,6 +23399,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>上次运行：%1，已安装更新。</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>上次运行：%1，没有新内容。</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>上次尝试：%1，但无法安装更新。系统会再试一次。</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>上次尝试：%1，但电脑当时处于离线、使用电池或按流量计费的连接状态。</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 推迟了重启（%2）。</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1，版本 %2。</translation>
         </message>

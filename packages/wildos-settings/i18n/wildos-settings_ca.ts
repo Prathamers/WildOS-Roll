@@ -23414,6 +23414,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>Última execució %1, amb actualitzacions instal·lades.</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>Última execució %1, sense res de nou.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>Últim intent %1, però no s'han pogut instal·lar les actualitzacions. Es tornarà a provar.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>Últim intent %1, però l'ordinador estava sense connexió, amb bateria o en una connexió d'ús mesurat.</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 ha retardat el reinici %2.</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1, compilació %2.</translation>
         </message>

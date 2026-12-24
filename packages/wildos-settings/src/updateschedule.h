@@ -16,6 +16,10 @@ namespace UpdateSchedule
 inline const QString scheduleFile = QStringLiteral("/etc/wildos/updates-schedule");
 inline const QString learnedFile = QStringLiteral("/var/lib/wildos/active-hours");
 inline const QString autoInstallFile = QStringLiteral("/etc/wildos/updates-auto-install");
+// How the last automatic install went (updates-background), and what last
+// held up an automatic restart (wildos-dialogs, gone after a restart).
+inline const QString lastInstallFile = QStringLiteral("/var/lib/wildos/updates-last-install");
+inline const QString heldFileName = QStringLiteral("/wildos-update-held");
 // The learned hours count once the PC has been on for two days of hourly
 // samples; until then active hours are Windows' default, 08:00 to 17:00.
 constexpr int enoughSamples = 48;

@@ -23414,6 +23414,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>கடைசியாக %1 இயங்கி புதுப்பிப்புகளை நிறுவியது.</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>கடைசியாக %1 இயங்கியது, புதிதாக எதுவும் இல்லை.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>கடைசியாக %1 முயன்றது, ஆனால் புதுப்பிப்புகளை நிறுவ முடியவில்லை. மீண்டும் முயலும்.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>கடைசியாக %1 முயன்றது, ஆனால் கணினி ஆஃப்லைனில், பேட்டரியில் அல்லது அளவிடப்பட்ட இணைப்பில் இருந்தது.</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 மறுதொடக்கத்தை %2 தாமதப்படுத்தியது.</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1, பதிப்பு %2.</translation>
         </message>

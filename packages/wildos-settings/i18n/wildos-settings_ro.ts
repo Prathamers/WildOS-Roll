@@ -23429,6 +23429,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>Ultima rulare %1, actualizări instalate.</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>Ultima rulare %1, nimic nou.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>Ultima încercare %1, dar actualizările nu au putut fi instalate. Se va încerca din nou.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>Ultima încercare %1, dar PC-ul era offline, pe baterie sau pe o conexiune contorizată.</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 a întârziat repornirea %2.</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1, build-ul %2.</translation>
         </message>

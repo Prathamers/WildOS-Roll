@@ -4,6 +4,7 @@
 #include "lockupdates.h"
 #include "updaterestart.h"
 
+#include <KConfig>
 #include <KConfigGroup>
 #include <KIdleTime>
 #include <KService>
@@ -437,6 +438,7 @@ void Prompts::watch()
     });
     connect(idle, &KIdleTime::resumingFromIdle, this, [this] {
         m_idle = false;
+        m_heldBy.clear();
         if (m_autoCountdown && m_countdownTimer.isActive()) {
             // Someone is back: no restart under their hands. The usual
             // question takes the countdown's place.
@@ -458,7 +460,14 @@ void Prompts::watch()
     m_restartCheck.start();
 
     m_lockLine.setInterval(30 * 1000);
-    connect(&m_lockLine, &QTimer::timeout, this, &Prompts::tellLockScreen);
+    connect(&m_lockLine, &QTimer::timeout, this, [this] {
+        // An update that comes out while the PC stays locked installs then
+        // too. updates-background asks the servers once an hour at most.
+        if (++m_lockLooks % 30 == 0 && QFileInfo::exists(QStringLiteral("/etc/wildos/updates-auto-install"))) {
+            LockUpdates::check();
+        }
+        tellLockScreen();
+    });
     QDBusConnection::sessionBus().connect(QStringLiteral("org.freedesktop.ScreenSaver"), QStringLiteral("/ScreenSaver"),
                                           QStringLiteral("org.freedesktop.ScreenSaver"), QStringLiteral("ActiveChanged"), this,
                                           SLOT(screenLocked(bool)));
@@ -1059,7 +1068,7 @@ void Prompts::checkRestart()
 bool Prompts::checkAutoRestart(const QDateTime &now)
 {
     const bool allowed = !m_demo && restartPending() && QFileInfo::exists(restartChoice) && !quietForUpdates(now)
-        && (!m_autoHeldUntil.isValid() || now >= m_autoHeldUntil) && away() && !busy(true) && aloneOnPc();
+        && (!m_autoHeldUntil.isValid() || now >= m_autoHeldUntil) && away() && !heldUp(now);
     if (!allowed) {
         dropAutoRestart();
         return false;
@@ -1076,6 +1085,33 @@ bool Prompts::checkAutoRestart(const QDateTime &now)
     return true;
 }
 
+// Everything else is ready for the restart, so what holds it up now is what
+// someone coming back to a PC that never restarted wants to know (#232).
+bool Prompts::heldUp(const QDateTime &now)
+{
+    const QString app = busyWith(true);
+    const QString by = !app.isEmpty() ? app : aloneOnPc() ? QString() : QStringLiteral("*signed-in");
+    if (by == m_heldBy) {
+        return !by.isEmpty();
+    }
+    m_heldBy = by;
+    if (by.isEmpty()) {
+        qInfo("wildos-dialogs: nothing holds the update restart up any more");
+        return false;
+    }
+    qInfo("wildos-dialogs: the update restart waits for %s", qPrintable(by));
+    KConfig file(heldFile(), KConfig::SimpleConfig);
+    KConfigGroup held = file.group(QStringLiteral("Held"));
+    held.writeEntry("Time", now.toSecsSinceEpoch());
+    held.writeEntry("By", by);
+    return true;
+}
+
+QString Prompts::heldFile()
+{
+    return QStandardPaths::writableLocation(QStandardPaths::RuntimeLocation) + QStringLiteral("/wildos-update-held");
+}
+
 // Locking the PC is when most people leave it to update, so that is when to
 // look for updates (#441). The lock screen is up by the time this is heard,
 // and nothing in it waits for this.
@@ -1083,10 +1119,12 @@ void Prompts::screenLocked(bool locked)
 {
     if (!locked) {
         m_lockLine.stop();
+        m_heldBy.clear();
         LockUpdates::write({});
         return;
     }
     LockUpdates::check();
+    m_lockLooks = 0;
     tellLockScreen();
     m_lockLine.start();
 }
@@ -1158,6 +1196,43 @@ bool inhibited(uint policy)
     const QDBusReply<bool> held = QDBusConnection::sessionBus().call(has, QDBus::Block, 1500);
     return held.isValid() && held.value();
 }
+
+// The first app holding any of those policies. Browsers give the path of
+// their program, so its file name stands for them.
+QString keepingAwake()
+{
+    const auto list = QDBusMessage::createMethodCall(profileService, QStringLiteral("/org/kde/Solid/PowerManagement/PolicyAgent"),
+                                                     QStringLiteral("org.kde.Solid.PowerManagement.PolicyAgent"), QStringLiteral("ListInhibitions"));
+    const QDBusMessage reply = QDBusConnection::sessionBus().call(list, QDBus::Block, 1500);
+    if (reply.type() != QDBusMessage::ReplyMessage || reply.arguments().isEmpty() || reply.signature() != QLatin1String("a(ss)")) {
+        return {};
+    }
+    const QDBusArgument arg = reply.arguments().constFirst().value<QDBusArgument>();
+    QString first;
+    arg.beginArray();
+    while (!arg.atEnd()) {
+        QString who, why;
+        arg.beginStructure();
+        arg >> who >> why;
+        arg.endStructure();
+        if (first.isEmpty()) {
+            first = who.section(QLatin1Char('/'), -1);
+        }
+    }
+    arg.endArray();
+    if (!first.isEmpty()) {
+        first[0] = first.at(0).toUpper();
+    }
+    return first;
+}
+
+// Signed out, but kept by a program that is still running.
+bool closing(const QString &session)
+{
+    QProcess loginctl;
+    loginctl.start(QStringLiteral("loginctl"), {QStringLiteral("show-session"), session, QStringLiteral("-p"), QStringLiteral("State"), QStringLiteral("--value")});
+    return loginctl.waitForFinished(3000) && loginctl.readAllStandardOutput().trimmed() == "closing";
+}
 }
 
 bool Prompts::watching() const
@@ -1178,19 +1253,26 @@ bool Prompts::watching() const
 // nobody picked: also music or a download keeping the PC awake.
 bool Prompts::busy(bool strict) const
 {
+    return !busyWith(strict).isEmpty();
+}
+
+// What busy() found, by the name it gave; never empty when there is one.
+QString Prompts::busyWith(bool strict) const
+{
     if (watching() || (strict && inhibited(1))) {
-        return true;
+        const QString app = keepingAwake();
+        return app.isEmpty() ? QStringLiteral("GameMode") : app;
     }
 
     auto list = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.login1"), QStringLiteral("/org/freedesktop/login1"),
                                                QStringLiteral("org.freedesktop.login1.Manager"), QStringLiteral("ListInhibitors"));
     const QDBusMessage reply = QDBusConnection::systemBus().call(list, QDBus::Block, 1500);
     if (reply.type() != QDBusMessage::ReplyMessage || reply.arguments().isEmpty()) {
-        return false;
+        return {};
     }
     const QDBusArgument arg = reply.arguments().constFirst().value<QDBusArgument>();
     arg.beginArray();
-    bool blocked = false;
+    QString blocked;
     while (!arg.atEnd()) {
         QString what, who, why, mode;
         uint uid = 0;
@@ -1203,7 +1285,7 @@ bool Prompts::busy(bool strict) const
         }
         const QStringList kinds = what.split(QLatin1Char(':'));
         if (kinds.contains(QLatin1String("shutdown")) || (strict && (kinds.contains(QLatin1String("sleep")) || kinds.contains(QLatin1String("idle"))))) {
-            blocked = true;
+            blocked = who.isEmpty() ? QStringLiteral("systemd-inhibit") : who;
         }
     }
     arg.endArray();
@@ -1222,7 +1304,9 @@ bool Prompts::aloneOnPc() const
     const QJsonArray sessions = QJsonDocument::fromJson(loginctl.readAllStandardOutput()).array();
     int people = 0;
     for (const QJsonValue &session : sessions) {
-        if (session.toObject().value(QStringLiteral("class")).toString().startsWith(QLatin1String("user"))) {
+        const QJsonObject about = session.toObject();
+        if (about.value(QStringLiteral("class")).toString().startsWith(QLatin1String("user"))
+            && !closing(about.value(QStringLiteral("session")).toString())) {
             ++people;
         }
     }

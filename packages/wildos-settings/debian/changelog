@@ -1,3 +1,14 @@
+wildos-settings (0.1.321) trixie; urgency=medium
+
+  * Updates that install by themselves: locking the PC installs what is
+    waiting even right after a check, the install waits for apt when
+    something else is using it, runs by the clock so sleep no longer delays
+    it, and stays off battery power on laptops (#232).
+  * Updates shows when the last automatic install ran and how it went, and
+    which app held up an automatic restart.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 12:00:00 +0000
+
 wildos-settings (0.1.320) trixie; urgency=medium
 
   * Gaming: an information button beside Wild OS Proton says what it is and

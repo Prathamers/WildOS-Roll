@@ -23429,6 +23429,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>Zadnje pokretanje %1, ažuriranja su instalirana.</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>Zadnje pokretanje %1, nema ničeg novog.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>Zadnji pokušaj %1, ali ažuriranja se nisu mogla instalirati. Pokušat će se ponovno.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>Zadnji pokušaj %1, ali računalo je bilo izvan mreže, na bateriji ili na vezi s ograničenim prometom.</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 je zadržao ponovno pokretanje %2.</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1, izgradnja %2.</translation>
         </message>

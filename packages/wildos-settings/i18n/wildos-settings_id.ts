@@ -23399,6 +23399,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>Terakhir berjalan %1 dan memasang pembaruan.</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>Terakhir berjalan %1 dan tidak menemukan yang baru.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>Terakhir dicoba %1, tetapi pembaruan tidak dapat dipasang. Akan dicoba lagi.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>Terakhir dicoba %1, tetapi PC sedang offline, memakai baterai, atau memakai koneksi terukur.</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 menahan mulai ulang %2.</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1, build %2.</translation>
         </message>

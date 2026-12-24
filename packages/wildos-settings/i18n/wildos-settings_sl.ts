@@ -23444,6 +23444,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>Zadnji zagon %1, posodobitve so nameščene.</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>Zadnji zagon %1, nič novega.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>Zadnji poskus %1, vendar posodobitev ni bilo mogoče namestiti. Poskus bo ponovljen.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>Zadnji poskus %1, vendar je bil računalnik brez povezave, na bateriji ali na povezavi z omejenim prometom.</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 je zadržal vnovični zagon %2.</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1, različica %2.</translation>
         </message>

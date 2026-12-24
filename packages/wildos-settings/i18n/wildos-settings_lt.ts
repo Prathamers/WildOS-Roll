@@ -23429,6 +23429,26 @@
     <context>
         <name>UpdatePage</name>
         <message>
+            <source>Last ran %1 and installed updates.</source>
+            <translation>Paskutinį kartą vykdyta %1, naujinimai įdiegti.</translation>
+        </message>
+        <message>
+            <source>Last ran %1 and found nothing new.</source>
+            <translation>Paskutinį kartą vykdyta %1, nieko naujo.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the updates could not be installed. It will try again.</source>
+            <translation>Paskutinį kartą bandyta %1, bet naujinimų įdiegti nepavyko. Bus bandoma dar kartą.</translation>
+        </message>
+        <message>
+            <source>Last tried %1, but the PC was offline, on battery or on a metered connection.</source>
+            <translation>Paskutinį kartą bandyta %1, bet kompiuteris buvo neprisijungęs, veikė iš akumuliatoriaus arba naudojo matuojamą ryšį.</translation>
+        </message>
+        <message>
+            <source>%1 held up the restart %2.</source>
+            <translation>%1 sulaikė paleidimą iš naujo %2.</translation>
+        </message>
+        <message>
             <source>%1, build %2.</source>
             <translation>%1, versija %2.</translation>
         </message>
