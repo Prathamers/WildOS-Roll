@@ -105,6 +105,7 @@ private:
     void start(bool grace = false);
     void wake();
     void finish();
+    void showPointer();
     bool blocked() const;
     void watchScreens();
     void updateScreensOn();
@@ -129,6 +130,8 @@ private:
     QPointF m_graceMoved;
     bool m_grace = false;
     bool m_locking = false;
+    // The pointer is out of sight while the saver runs (#496).
+    bool m_pointerHidden = false;
     QTimer m_lockFallback;
     // When the saver's own wake last asked for the lock screen.
     QElapsedTimer m_lockAsked;

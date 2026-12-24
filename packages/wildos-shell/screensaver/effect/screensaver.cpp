@@ -153,6 +153,7 @@ ScreenSaverEffect::ScreenSaverEffect()
 
 ScreenSaverEffect::~ScreenSaverEffect()
 {
+    showPointer();
     QDBusConnection::sessionBus().unregisterObject(QStringLiteral("/WildOS/ScreenSaver"));
     if (m_idle) {
         KWin::input()->removeIdleDetector(m_idle.get());
@@ -260,6 +261,19 @@ void ScreenSaverEffect::start(bool grace)
         KWin::input()->installInputEventSpy(m_spy.get());
     }
     setRunning(true);
+    // KWin counts these, so each one is matched in showPointer.
+    if (isRunning() && !m_pointerHidden) {
+        m_pointerHidden = true;
+        KWin::effects->hideCursor();
+    }
+}
+
+void ScreenSaverEffect::showPointer()
+{
+    if (m_pointerHidden) {
+        m_pointerHidden = false;
+        KWin::effects->showCursor();
+    }
 }
 
 void ScreenSaverEffect::Preview(const QString &saver)
@@ -347,6 +361,7 @@ void ScreenSaverEffect::finish()
         m_spy.reset();
     }
     setRunning(false);
+    showPointer();
     if (!m_previewSaver.isEmpty()) {
         m_previewSaver.clear();
         Q_EMIT previewSaverChanged();
