@@ -1,3 +1,11 @@
+wildos-proton (0.1.8) trixie; urgency=medium
+
+  * GE-Proton 11-19 in place of 11-15: fixes wrong graphics that 11-15
+    brought to some games, controllers that weren't found again after being
+    plugged back in, and full screen games minimising themselves.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 11:35:00 +0000
+
 wildos-proton (0.1.7) trixie; urgency=medium
 
   * Starting a game no longer asks whether to close your Windows apps.
