@@ -9,23 +9,25 @@ Description: Four-finger holds start as quickly as one and two-finger holds
 Author: Wild OS Developers <dev@wildos.io>
 Forwarded: not-needed
 ---
-diff --git a/src/evdev-mt-touchpad-gestures.c b/src/evdev-mt-touchpad-gestures.c
-index c429bd2..8aed6d0 100644
+
 --- a/src/evdev-mt-touchpad-gestures.c
 +++ b/src/evdev-mt-touchpad-gestures.c
-@@ -537,7 +537,11 @@ tp_gesture_set_hold_timer(struct tp_dispatch *tp, uint64_t time)
+@@ -531,8 +531,13 @@
  		return;
  
  	if (tp_gesture_use_hold_timer(tp)) {
--		timeout = tp_gesture_is_quick_hold(tp) ?
+-		timeout = tp_gesture_is_quick_hold(tp) ? QUICK_GESTURE_HOLD_TIMEOUT
+-						       : DEFAULT_GESTURE_HOLD_TIMEOUT;
 +		/* Four fingers can't tap, so a quick hold that ends without
 +		 * moving is the only way a four-finger tap can be told apart.
 +		 */
-+		timeout = tp_gesture_is_quick_hold(tp) ||
-+			  tp->gesture.finger_count > 3 ?
- 			  QUICK_GESTURE_HOLD_TIMEOUT :
- 			  DEFAULT_GESTURE_HOLD_TIMEOUT;
++		timeout = (tp_gesture_is_quick_hold(tp) ||
++			   tp->gesture.finger_count > 3)
++				  ? QUICK_GESTURE_HOLD_TIMEOUT
++				  : DEFAULT_GESTURE_HOLD_TIMEOUT;
  
+ 		libinput_timer_set(&tp->gesture.hold_timer, usec_add(time, timeout));
+ 	}
 diff --git a/test/test-gestures.c b/test/test-gestures.c
 index c4f3f49..2bae03d 100644
 --- a/test/test-gestures.c

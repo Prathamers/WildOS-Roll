@@ -12,16 +12,15 @@ Forwarded: not-needed
 
 --- a/src/gui/kprocessrunner.cpp
 +++ b/src/gui/kprocessrunner.cpp
-@@ -18,6 +18,8 @@
- #include "desktopexecparser.h"
+@@ -20,6 +20,7 @@
  #include "gpudetection_p.h"
  #include "krecentdocument.h"
+ 
 +#include <KConfig>
-+#include <KConfigGroup>
+ #include <KConfigGroup>
  #include <KDesktopFile>
  #include <KLocalizedString>
- #include <KWindowSystem>
-@@ -82,6 +84,22 @@
+@@ -86,6 +87,22 @@
      }
      env.insert(mod);
      process.setProcessEnvironment(env);
@@ -44,7 +43,7 @@ Forwarded: not-needed
  }
  #endif
  
-@@ -137,7 +155,7 @@
+@@ -142,7 +159,7 @@
      *instance->m_process << args;
  
  #ifndef Q_OS_ANDROID
@@ -53,7 +52,7 @@ Forwarded: not-needed
          modifyEnv(*instance->m_process, KIO::discreteGpuEnvironment());
      }
  #endif
-@@ -206,6 +224,13 @@
+@@ -222,6 +239,13 @@
      instance->m_executable = KIO::DesktopExecParser::executablePath(executable);
      instance->m_process->setProgram(actualExec, args);
      instance->initFromDesktopName(desktopName, executable, asn, workingDirectory, environment);

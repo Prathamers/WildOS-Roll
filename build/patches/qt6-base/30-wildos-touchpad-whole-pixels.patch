@@ -1,0 +1,87 @@
+Description: Hold back touchpad scrolling of less than a pixel
+ Fingers moving slowly on a touchpad move less than a pixel between frames.
+ Such a frame was sent on as a wheel event with an angle but no pixels, and
+ Qt Quick's Flickable takes an event with no pixels for a mouse wheel and
+ flicks the list on from it. The next frame, with pixels again, dragged the
+ list back to the fingers, so slow scrolling shook, and a flick that reached
+ the end of the list made the Flickable forget the drag, so the list jumped
+ back to where the stroke began. A movement of less than 1/24 pixel was
+ dropped altogether. The movement is now held back until it adds up to a
+ whole pixel and its angle is reported with that event. A frame with no
+ scrolling of its own, such as the pointer leaving the window, drops what
+ is held back rather than sending it on to a window the pointer has left
+ (Wild OS #255: that crashed the app).
+Author: Wild OS Developers <dev@wildos.io>
+Bug: https://github.com/wildorigins/wildos/issues/246
+Forwarded: no
+Last-Update: 2026-12-18
+
+--- a/src/plugins/platforms/wayland/qwaylandinputdevice.cpp
++++ b/src/plugins/platforms/wayland/qwaylandinputdevice.cpp
+@@ -880,6 +880,7 @@
+         mFocus = nullptr;
+     }
+     mEnterSerial = 0;
++    mScrollAngleCarry = QPointF();
+ }
+ 
+ void QWaylandInputDevice::Pointer::releaseButtons()
+@@ -1143,7 +1144,31 @@
+ 
+ void QWaylandInputDevice::Pointer::flushScrollEvent()
+ {
++    // Fingers moving slowly on a touchpad move less than a pixel between
++    // frames. Sent on, such a frame was a wheel event with an angle but no
++    // pixels, which Qt Quick's Flickable takes for a mouse wheel and flicks
++    // on from, so a slow scroll shook and jumped back (Wild OS #246); when
++    // the movement came to less than 1/24 pixel it was dropped altogether.
++    // Hold it back instead until it adds up to a whole pixel, and report
++    // its angle with that event.
++    if (mFrameData.axisSource == axis_source_finger && mFrameData.delta120.isNull() && !mFrameData.delta.isNull()) {
++        const QPointF moved = mFrameData.delta + mScrollDeltaRemainder;
++        if (moved.toPoint().isNull()) {
++            mScrollDeltaRemainder = moved;
++            mScrollAngleCarry += mFrameData.delta;
++            mFrameData.resetScrollData();
++            return;
++        }
++    }
+     QPoint angleDelta = mFrameData.angleDelta();
++    // Only a frame that scrolls takes the held back movement with it. A
++    // frame with no scrolling of its own, such as the one that ends with
++    // the pointer leaving the window, would otherwise be sent as a scroll
++    // to a window that no longer has the pointer, and there is none.
++    if (!mScrollAngleCarry.isNull() && mFrameData.delta120.isNull() && !mFrameData.delta.isNull()) {
++        angleDelta = ((mFrameData.delta + mScrollAngleCarry) * -12).toPoint();
++    }
++    mScrollAngleCarry = QPointF();
+ 
+     // The wayland protocol has separate horizontal and vertical axes, Qt has just the one inverted flag
+     // Pragmatically it should't come up
+@@ -1171,7 +1196,6 @@
+                                                     Qt::MouseEventNotSynthesized,
+                                                     mParent->modifiers(), false));
+             mScrollBeginSent = true;
+-            mScrollDeltaRemainder = QPointF();
+             mScrollTarget = target;
+         }
+ 
+@@ -1192,6 +1216,7 @@
+             }
+             mScrollBeginSent = false;
+             mScrollDeltaRemainder = QPointF();
++            mScrollAngleCarry = QPointF();
+         } else {
+             // May receive axis_stop for events we haven't sent a ScrollBegin for because
+             // most axis_sources do not mandate an axis_stop event to be sent.
+--- a/src/plugins/platforms/wayland/qwaylandinputdevice_p.h
++++ b/src/plugins/platforms/wayland/qwaylandinputdevice_p.h
+@@ -390,6 +390,8 @@
+     bool mScrollBeginSent = false;
+     bool mScrollEnd = false;
+     QPointF mScrollDeltaRemainder;
++    // Movement held back while it is less than a pixel, for the angle.
++    QPointF mScrollAngleCarry;
+     QPointer<QWaylandWindow> mScrollTarget;
+ 
+     QWaylandEventCompressionPrivate mEventCompression;

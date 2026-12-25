@@ -9,19 +9,19 @@ Forwarded: no
 
 --- a/libnotificationmanager/notification.cpp
 +++ b/libnotificationmanager/notification.cpp
-@@ -13,8 +13,11 @@
- 
+@@ -15,9 +15,11 @@
+ #include <QBuffer>
  #include <QDBusArgument>
  #include <QDebug>
 +#include <QDir>
-+#include <QFileInfo>
+ #include <QFileInfo>
  #include <QImageReader>
  #include <QRegularExpression>
 +#include <QStandardPaths>
  #include <QXmlStreamReader>
  
  #include <KApplicationTrader>
-@@ -243,7 +246,24 @@
+@@ -280,7 +282,24 @@
          return;
      }
  
@@ -45,5 +45,5 @@ Forwarded: no
 +
 +    QImageReader reader(localPath);
      reader.setAutoTransform(true);
- 
-     if (QSize imageSize = reader.size(); imageSize.isValid()) {
+     loadFromImageReader(reader);
+ }

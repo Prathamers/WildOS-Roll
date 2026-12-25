@@ -1,4 +1,4 @@
-FROM debian:trixie
+FROM debian:forky
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
@@ -38,7 +38,7 @@ RUN apt-get update \
         libqtermwidget-dev \
         libutf8proc-dev \
         qt6-wayland-dev \
-        qt6-wayland-dev-tools \
+        qt6-base-dev-tools \
         plasma-wayland-protocols \
         libwayland-dev \
         libpolkit-qt6-1-dev \
@@ -79,23 +79,19 @@ RUN apt-get update \
 # A layer of its own, so adding it does not rebuild the one above.
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
-        mono-mcs \
-        libmono-system-serviceprocess4.0-cil \
-        mono-utils \
+        mono-devel \
+        mono-libraries \
         python3-gi \
         gir1.2-glib-2.0 \
     && rm -rf /var/lib/apt/lists/*
 
-# wildos-rdp, Windows mode's window client, builds against FreeRDP 3.32
-# from trixie-backports, the version the image pins (wildos-base's
-# wildos-freerdp.pref); trixie's own 3.15 drew RemoteApp windows wrongly.
+# wildos-rdp, Windows mode's window client, builds against FreeRDP 3.34+
+# from Debian forky directly (trixie's 3.15 drew RemoteApp windows wrongly).
 # wayland-protocols has the window icon protocol it speaks to KWin.
-RUN echo "deb http://deb.debian.org/debian trixie-backports main" > /etc/apt/sources.list.d/backports.list \
-    && apt-get update \
-    && apt-get install -y --no-install-recommends -t trixie-backports \
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends \
         freerdp3-dev \
         libwinpr3-dev \
-    && apt-get install -y --no-install-recommends \
         wayland-protocols \
     && rm -rf /var/lib/apt/lists/*
 
@@ -137,7 +133,7 @@ RUN apt-get update \
     && apt-get install -y --no-install-recommends libpoppler-qt6-dev \
     && rm -rf /var/lib/apt/lists/*
 
-# Music (wildos-music) plays through Qt Multimedia, whose trixie build
+# Music (wildos-music) plays through Qt Multimedia, whose Debian build
 # decodes with FFmpeg, and reads tags, covers and lyrics with TagLib 2.
 RUN apt-get update     && apt-get install -y --no-install-recommends qt6-multimedia-dev libtag-dev     && rm -rf /var/lib/apt/lists/*
 
@@ -151,7 +147,7 @@ RUN apt-get update \
 # build dependencies come to about 1000 packages and 3 GB, so they are
 # installed once here instead of at every rebuild. Debian's own build
 # profiles leave out the tests and documentation.
-RUN echo "deb-src http://deb.debian.org/debian trixie main" > /etc/apt/sources.list.d/libreoffice-src.list \
+RUN echo "deb-src http://deb.debian.org/debian forky main" > /etc/apt/sources.list.d/libreoffice-src.list \
     && apt-get update \
     && DEBIAN_FRONTEND=noninteractive apt-get build-dep -y -P nocheck,nodoc,noinsttest libreoffice \
     && rm /etc/apt/sources.list.d/libreoffice-src.list \

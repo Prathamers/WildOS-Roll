@@ -14,7 +14,7 @@ Depends:
  security-misc-desktop,
  network-manager,
  sudo,
-# trixie dropped login from the essential set, so the image build no longer
+# Debian dropped login from the essential set (since trixie), so the image build no longer
 # brings it in, and without it the text consoles can never sign anyone in.
  login,
 # mount.ntfs3 hands hibernated Windows drives to it, and asks it whether a

@@ -18,7 +18,7 @@ Forwarded: no
 
 --- a/src/modules/partition/core/BootLoaderModel.cpp
 +++ b/src/modules/partition/core/BootLoaderModel.cpp
-@@ -77,7 +77,12 @@ void
+@@ -77,7 +77,12 @@
  BootLoaderModel::updateInternal()
  {
      QMutexLocker lock( &m_lock );
@@ -34,10 +34,11 @@ Forwarded: no
      // An empty model is possible if you don't have permissions: don't crash though.
 --- a/src/modules/partition/core/PartitionActions.cpp
 +++ b/src/modules/partition/core/PartitionActions.cpp
-@@ -118,6 +118,24 @@ doAutopartition( PartitionCoreModule* core, Device* dev, Choices::AutoPartitionO
+@@ -130,6 +130,24 @@
+     core->partitionLayout().setDefaultFsType( type == FileSystem::Unknown ? FileSystem::Ext4 : type );
  
      core->createPartitionTable( dev, partType );
- 
++
 +    // GRUB for BIOS keeps its core on a GPT disk in a small partition of its
 +    // own, flagged bios_grub, which nothing mounts or formats.
 +    if ( !isEfi && partType == PartitionTable::gpt )
@@ -55,13 +56,12 @@ Forwarded: no
 +        core->createPartition( dev, biosBoot, KPM_PARTITION_FLAG( BiosGrub ) );
 +        firstFreeSector = lastSector + 1;
 +    }
-+
-     if ( isEfi )
+ 
+     if ( createHybridBootloaderLayout || isEfi )
      {
-         qint64 uefisys_part_sizeB = PartUtils::efiFilesystemRecommendedSize();
 --- a/src/modules/partition/core/PartitionLayout.cpp
 +++ b/src/modules/partition/core/PartitionLayout.cpp
-@@ -288,6 +288,15 @@ PartitionLayout::createPartitions( Device* dev,
+@@ -288,6 +288,15 @@
      availableSectors = totalSectors;
      for ( const auto& entry : std::as_const( m_partLayout ) )
      {
@@ -79,7 +79,7 @@ Forwarded: no
          sectors = std::min( sectors, availableSectors );
 --- a/src/modules/partition/core/PartitionLayout.h
 +++ b/src/modules/partition/core/PartitionLayout.h
-@@ -111,6 +111,9 @@ public:
+@@ -111,6 +111,9 @@
       */
      void setDefaultFsType( FileSystem::Type defaultFsType );
  

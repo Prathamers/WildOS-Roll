@@ -12,10 +12,9 @@ Description: Wild OS crash traces: where a program stopped, without its memory
 Author: Wild OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
-diff -ruN a/src/CMakeLists.txt b/src/CMakeLists.txt
 --- a/src/CMakeLists.txt
 +++ b/src/CMakeLists.txt
-@@ -10,6 +10,8 @@
+@@ -14,6 +14,8 @@
  target_sources(KF6Crash PRIVATE
      coreconfig.cpp
      coreconfig_p.h
@@ -24,8 +23,53 @@ diff -ruN a/src/CMakeLists.txt b/src/CMakeLists.txt
      kcrash.cpp
      kcrash.h
      metadata.cpp
-diff -ruN a/src/crashtrace.cpp b/src/crashtrace.cpp
---- a/src/crashtrace.cpp
+--- a/src/kcrash.cpp
++++ b/src/kcrash.cpp
+@@ -56,6 +56,9 @@
+ #endif
+ 
+ #include "coreconfig_p.h"
++#ifdef Q_OS_LINUX
++#include "crashtrace_p.h"
++#endif
+ #include "exception_p.h"
+ #include "metadata_p.h"
+ 
+@@ -257,6 +260,18 @@
+         const QString path = QCoreApplication::applicationFilePath();
+         s_appFilePath.reset(qstrdup(qPrintable(path))); // This intentionally cannot be changed by the application!
+         KCrash::setApplicationFilePath(path);
++#ifdef Q_OS_LINUX
++        // Wild OS: crashes go to systemd-coredump, which keeps no core, so
++        // the handler writes where the program stopped instead. Not after an
++        // automatic restart: the handler comes 10 seconds later there, so a
++        // program crashing at start-up is not restarted for ever.
++        if (!s_coreConfig.isFile()) {
++            KCrash::Trace::prepare(s_appFilePath.get());
++            if (!s_crashHandler && !qEnvironmentVariableIsSet("KCRASH_AUTO_RESTARTED")) {
++                setCrashHandler(defaultCrashHandler);
++            }
++        }
++#endif
+         loadPlatformDetails();
+     } else {
+         qWarning() << "This process needs a QCoreApplication instance in order to use KCrash";
+@@ -490,6 +505,14 @@
+ #if !defined(Q_OS_WIN)
+     signal(SIGALRM, SIG_DFL);
+     alarm(3); // Kill me... (in case we deadlock in malloc)
++#endif
++
++#ifdef Q_OS_LINUX
++    // First, before anything that might crash again: if the trace itself
++    // fails, the handler runs again with a higher count and goes on.
++    if (crashRecursionCounter == 1) {
++        KCrash::Trace::write(sig);
++    }
+ #endif
+ 
+     if (crashRecursionCounter < 2) {
+--- /dev/null
 +++ b/src/crashtrace.cpp
 @@ -0,0 +1,372 @@
 +/*
@@ -400,8 +444,7 @@ diff -ruN a/src/crashtrace.cpp b/src/crashtrace.cpp
 +    }
 +    close(fd);
 +}
-diff -ruN a/src/crashtrace_p.h b/src/crashtrace_p.h
---- a/src/crashtrace_p.h
+--- /dev/null
 +++ b/src/crashtrace_p.h
 @@ -0,0 +1,28 @@
 +/*
@@ -432,50 +475,3 @@ diff -ruN a/src/crashtrace_p.h b/src/crashtrace_p.h
 +void write(int signal);
 +}
 +}
-diff -ruN a/src/kcrash.cpp b/src/kcrash.cpp
---- a/src/kcrash.cpp
-+++ b/src/kcrash.cpp
-@@ -53,6 +53,9 @@
- #endif
- 
- #include "coreconfig_p.h"
-+#ifdef Q_OS_LINUX
-+#include "crashtrace_p.h"
-+#endif
- #include "exception_p.h"
- #include "metadata_p.h"
- 
-@@ -212,6 +215,18 @@
-         const QString path = QCoreApplication::applicationFilePath();
-         s_appFilePath.reset(qstrdup(qPrintable(path))); // This intentionally cannot be changed by the application!
-         KCrash::setApplicationFilePath(path);
-+#ifdef Q_OS_LINUX
-+        // Wild OS: crashes go to systemd-coredump, which keeps no core, so
-+        // the handler writes where the program stopped instead. Not after an
-+        // automatic restart: the handler comes 10 seconds later there, so a
-+        // program crashing at start-up is not restarted for ever.
-+        if (s_coreConfig.isProcess()) {
-+            KCrash::Trace::prepare(s_appFilePath.get());
-+            if (!s_crashHandler && !qEnvironmentVariableIsSet("KCRASH_AUTO_RESTARTED")) {
-+                setCrashHandler(defaultCrashHandler);
-+            }
-+        }
-+#endif
-     } else {
-         qWarning() << "This process needs a QCoreApplication instance in order to use KCrash";
-     }
-@@ -439,6 +454,14 @@
-     alarm(3); // Kill me... (in case we deadlock in malloc)
- #endif
- 
-+#ifdef Q_OS_LINUX
-+    // First, before anything that might crash again: if the trace itself
-+    // fails, the handler runs again with a higher count and goes on.
-+    if (crashRecursionCounter == 1) {
-+        KCrash::Trace::write(sig);
-+    }
-+#endif
-+
-     if (crashRecursionCounter < 2) {
-         if (s_emergencySaveFunction) {
-             s_emergencySaveFunction(sig);

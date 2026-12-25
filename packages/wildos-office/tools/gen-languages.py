@@ -4,7 +4,7 @@ language pack and dictionaries libexec/office-language fetches.
 
     tools/gen-languages.py PACKAGES... > data/languages.tsv
 
-PACKAGES are apt's package indexes for trixie and trixie-security
+PACKAGES are apt's package indexes for forky and forky-security
 (/var/lib/apt/lists/*_Packages). Run it again when Debian gains a language.
 """
 import re

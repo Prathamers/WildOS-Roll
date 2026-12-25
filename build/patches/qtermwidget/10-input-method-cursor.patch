@@ -9,7 +9,7 @@ Author: Wild OS Developers <dev@wildos.io>
 
 --- a/lib/TerminalDisplay.h
 +++ b/lib/TerminalDisplay.h
-@@ -847,6 +847,9 @@
+@@ -894,6 +894,9 @@
      {
          std::wstring preeditString;
          QRect previousPreeditRect;
@@ -21,7 +21,7 @@ Author: Wild OS Developers <dev@wildos.io>
  
 --- a/lib/TerminalDisplay.cpp
 +++ b/lib/TerminalDisplay.cpp
-@@ -1471,9 +1471,10 @@
+@@ -1629,9 +1629,10 @@
      if ( preeditLength == 0 )
          return {};
  
@@ -33,7 +33,7 @@ Author: Wild OS Developers <dev@wildos.io>
                   _fontHeight);
  }
  
-@@ -1490,8 +1491,19 @@
+@@ -1648,8 +1649,19 @@
      const Character* style = &_image[loc(cursorPos.x(),cursorPos.y())];
  
      drawBackground(painter,rect,background,true);
@@ -55,18 +55,18 @@ Author: Wild OS Developers <dev@wildos.io>
  
      _inputMethodData.previousPreeditRect = rect;
  }
-@@ -1797,7 +1809,9 @@
- void TerminalDisplay::updateCursor()
- {
-   QRect cursorRect = imageToWidget( QRect(cursorPosition(),QSize(1,1)) );
--  update(cursorRect);
-+  // While a word is being composed its cursor is drawn after the word, so
-+  // that cell blinks too.
-+  update(cursorRect | preeditRect());
+@@ -2011,7 +2023,9 @@
+     if (_image && _image[ qMin(loc(cPos.x(),cPos.y())+1,_imageSize) ].character == 0)
+         cWidth = 2;
+     QRect cursorRect = imageToWidget( QRect(cPos,QSize(cWidth,1)) );
+-    update(cursorRect);
++    // While a word is being composed its cursor is drawn after the word, so
++    // that cell blinks too.
++    update(cursorRect | preeditRect());
  }
  
  void TerminalDisplay::blinkCursorEvent()
-@@ -2895,6 +2909,14 @@
+@@ -3362,6 +3376,14 @@
      emit keyPressedSignal(&keyEvent, false);
  
      _inputMethodData.preeditString = event->preeditString().toStdWString();

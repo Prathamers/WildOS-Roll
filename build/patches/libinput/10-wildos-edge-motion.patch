@@ -376,10 +376,10 @@ index 909e8f0..f22a33d 100644
  }
  
  static void
-@@ -2025,6 +2027,7 @@ tp_interface_destroy(struct evdev_dispatch *dispatch)
- 	libinput_timer_destroy(&tp->gesture.finger_count_switch_timer);
+@@ -2006,6 +2007,7 @@ tp_interface_destroy(struct evdev_dispatch *dispatch)
  	libinput_timer_destroy(&tp->gesture.hold_timer);
  	libinput_timer_destroy(&tp->gesture.drag_3fg_timer);
+ 	libinput_timer_destroy(&tp->gesture.drag_3fg_or_swipe_timer);
 +	libinput_timer_destroy(&tp->edge_motion.timer);
  	free(tp->touches);
  	free(tp);

@@ -49,7 +49,9 @@ BUILD_THREADS=$(( mem_kib / 1572864 ))
 [ "$BUILD_THREADS" -gt "$(nproc)" ] && BUILD_THREADS=$(nproc)
 [ "$BUILD_THREADS" -lt 2 ] && BUILD_THREADS=2
 OUT=/out
-SUITE=trixie
+SUITE=forky
+# Kicksecure does not publish a forky suite yet (only bullseye, bookworm, trixie).
+KICKSECURE_SUITE=trixie
 VOLID=WILDOS
 VERSION=$(sed -n '1s/.*(\(.*\)).*/\1/p' "$SRC/packages/wildos-base/debian/changelog")
 ISO_NAME="wildos-${VERSION}-amd64.iso"
@@ -414,9 +416,8 @@ done
     cp "$cached"/*.deb "$WORK/repo/"
 )
 # MangoHud, which draws the performance overlay in Settings > Steam and
-# games, from Debian's newer release: trixie's 0.7.2 draws HDR games' overlay
-# in SDR colours (grey, washed out), 0.8 converts them for HDR10 and scRGB.
-# Debian's own source for it, pinned by checksum, with the patches from
+# games, at Debian forky's 0.8.4+dfsg-1 (pinned by checksum; 0.8 converts
+# overlay colours for HDR10 and scRGB), with the patches from
 # build/patches/mangohud. Cached like Kvantum.
 (
     cd "$WORK"
@@ -927,50 +928,9 @@ COPYRIGHT
     fi
     cp "$cached"/*.deb "$WORK/repo/"
 )
-# Flatpak with the patch from build/patches/flatpak: apps that start at
-# sign-in no longer fail when other programs rename files at that moment
-# (#444). Flatpak's fixes are mostly security ones, so wildos.pref lets a
-# newer Debian version replace this one until the next build has it patched.
-(
-    cd "$WORK"
-    version=$(apt-cache policy flatpak | sed -n 's/^  Candidate: //p')
-    if [ -z "$version" ] || [ "$version" = "(none)" ]; then
-        apt-get update -qq
-        version=$(apt-cache policy flatpak | sed -n 's/^  Candidate: //p')
-    fi
-    stamp=$(cat "$SRC"/build/patches/flatpak/*.patch | sha256sum | cut -c1-12)
-    cached="$REBUILDS/flatpak/$version$(wildos_suffix flatpak)-$stamp"
-    if [ ! -d "$cached" ]; then
-        log "Building patched Flatpak $version"
-        printf 'deb-src http://deb.debian.org/debian %s main\ndeb-src http://deb.debian.org/debian-security %s-security main\n' "$SUITE" "$SUITE" > /etc/apt/sources.list.d/wildos-src.list
-        apt-get update -qq
-        DEBIAN_FRONTEND=noninteractive apt-get build-dep -y -qq -P nocheck,nodoc,noinsttest --only-source "flatpak=$version" >/dev/null
-        rm -rf flatpak-src && mkdir flatpak-src && cd flatpak-src
-        apt-get source -qq --only-source "flatpak=$version" >/dev/null
-        cd flatpak-*/
-        mkdir -p debian/patches
-        for patch in "$SRC"/build/patches/flatpak/*.patch; do
-            cp "$patch" debian/patches/
-            basename "$patch" >> debian/patches/series
-        done
-        {
-            printf 'flatpak (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix flatpak)" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/flatpak" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
-            cat debian/changelog
-        } > debian/changelog.new
-        mv debian/changelog.new debian/changelog
-        DEB_BUILD_PROFILES="nocheck nodoc noinsttest" DEB_BUILD_OPTIONS="nocheck nodoc parallel=$BUILD_THREADS" dpkg-buildpackage -us -uc -B >/dev/null
-        fill="$cached.part.$BASHPID"
-        rm -rf "$fill" && mkdir -p "$fill"
-        cp ../flatpak_*+wildos[0-9]*_*.deb ../libflatpak0_*+wildos[0-9]*_*.deb ../gir1.2-flatpak-1.0_*+wildos[0-9]*_*.deb "$fill/"
-        cd "$WORK" && rm -rf flatpak-src
-        mv -T "$fill" "$cached" 2>/dev/null || rm -rf "$fill"
-    fi
-    cp "$cached"/*.deb "$WORK/repo/"
-)
 # FreeRDP, which Windows mode's own client (wildos-rdp) is built on, from
-# trixie-backports with the patches from build/patches/freerdp3: the shared
+# Debian forky directly (3.34+; trixie's 3.15 drew RemoteApp windows
+# wrongly), with the patches from build/patches/freerdp3: the shared
 # drive (Z:) hides Linux-only files from Windows and refuses the named
 # streams that became stray files. dpkg-source only applies the appended
 # patches when the first of them applies, so a patch upstream has taken in
@@ -979,20 +939,19 @@ COPYRIGHT
 # exact version. Cached like Calamares.
 (
     cd "$WORK"
-    grep -rqs "$SUITE-backports" /etc/apt/sources.list /etc/apt/sources.list.d/ || echo "deb http://deb.debian.org/debian $SUITE-backports main" > /etc/apt/sources.list.d/wildos-backports.list
-    version=$(apt-cache madison libwinpr3-3 | awk -v s="$SUITE-backports" '$0 ~ s && /Packages/ {print $3; exit}')
-    if [ -z "$version" ]; then
+    version=$(apt-cache policy libwinpr3-3 | sed -n 's/^  Candidate: //p')
+    if [ -z "$version" ] || [ "$version" = "(none)" ]; then
         apt-get update -qq
-        version=$(apt-cache madison libwinpr3-3 | awk -v s="$SUITE-backports" '$0 ~ s && /Packages/ {print $3; exit}')
+        version=$(apt-cache policy libwinpr3-3 | sed -n 's/^  Candidate: //p')
     fi
-    [ -n "$version" ] || { echo "no FreeRDP in $SUITE-backports" >&2; exit 1; }
+    [ -n "$version" ] && [ "$version" != "(none)" ] || { echo "no FreeRDP in $SUITE" >&2; exit 1; }
     stamp=$(cat "$SRC"/build/patches/freerdp3/*.patch | sha256sum | cut -c1-12)
     cached="$REBUILDS/freerdp3/$version$(wildos_suffix freerdp3)-$stamp"
     if [ ! -d "$cached" ]; then
         log "Building patched FreeRDP $version"
-        echo "deb-src http://deb.debian.org/debian $SUITE-backports main" > /etc/apt/sources.list.d/wildos-src.list
+        echo "deb-src http://deb.debian.org/debian $SUITE main" > /etc/apt/sources.list.d/wildos-src.list
         apt-get update -qq
-        DEBIAN_FRONTEND=noninteractive apt-get build-dep -y -qq -t "$SUITE-backports" "freerdp3=$version" >/dev/null
+        DEBIAN_FRONTEND=noninteractive apt-get build-dep -y -qq "freerdp3=$version" >/dev/null
         rm -rf freerdp3-src && mkdir freerdp3-src && cd freerdp3-src
         apt-get source -qq "freerdp3=$version" >/dev/null
         cd freerdp3-*/
@@ -1002,7 +961,7 @@ COPYRIGHT
             basename "$patch" >> debian/patches/series
         done
         {
-            printf 'freerdp3 (%s%s) %s-backports; urgency=medium\n\n' "$version" "$(wildos_suffix freerdp3)" "$SUITE"
+            printf 'freerdp3 (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix freerdp3)" "$SUITE"
             printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/freerdp3" && ls *.patch | tr '\n' ' ')"
             printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
             cat debian/changelog
@@ -1063,9 +1022,8 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
 )
 # The gaming scheduler (scx_lavd) behind Settings > Gaming, from the scx
 # release named in build/patches/wildos-scx-lavd/source, checked against the
-# SHA-256 there. It needs a newer Rust than Debian stable has. The backports
-# one is unpacked beside the source rather than installed, so everything else
-# is still built with Debian stable's. Cached like Lotus.
+# SHA-256 there. Debian forky ships Rust 1.99+, so it builds directly with
+# the builder's cargo and rustc. Cached like Lotus.
 (
     cd "$WORK"
     package=wildos-scx-lavd
@@ -1076,17 +1034,12 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
     cached="$REBUILDS/wildos-scx-lavd/$version$(wildos_suffix wildos-scx-lavd)-$stamp"
     if [ ! -d "$cached" ]; then
         log "Building the gaming scheduler $version"
-        rm -rf scx-src && mkdir -p scx-src/debs/partial scx-src/rust && cd scx-src
-        grep -rqs "$SUITE-backports" /etc/apt/sources.list /etc/apt/sources.list.d/ || echo "deb http://deb.debian.org/debian $SUITE-backports main" > /etc/apt/sources.list.d/wildos-backports.list
+        rm -rf scx-src && mkdir -p scx-src && cd scx-src
         apt-get update -qq
         python3 -I -c 'import sys, urllib.request, shutil
 with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "wb") as f:
     shutil.copyfileobj(r, f, 1 << 20)' "$url" scx.tar.gz
         echo "$sum  scx.tar.gz" | sha256sum -c --quiet
-        DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --download-only -t "$SUITE-backports" \
-            -o Dir::Cache::archives="$PWD/debs" cargo rustc >/dev/null
-        for deb in debs/*.deb; do dpkg-deb -x "$deb" rust; done
-        rust=$PWD/rust/usr
         tar xzf scx.tar.gz
         cd "scx-${tag#v}"
         # Asks rustup for a toolchain of its own.
@@ -1099,8 +1052,7 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
             printf ' -- Wild OS Developers <dev@wildos.io>  %s\n' "$(date -R)"
         } > debian/changelog
         DEBIAN_FRONTEND=noninteractive apt-get build-dep -y -qq ./ >/dev/null
-        PATH="$rust/bin:$PATH" LD_LIBRARY_PATH="$rust/lib/x86_64-linux-gnu:$rust/lib" \
-            DEB_BUILD_OPTIONS="nocheck nodoc parallel=$BUILD_THREADS" dpkg-buildpackage -us -uc -b >/dev/null
+        DEB_BUILD_OPTIONS="nocheck nodoc parallel=$BUILD_THREADS" dpkg-buildpackage -us -uc -b >/dev/null
         fill="$cached.part.$BASHPID"
         rm -rf "$fill" && mkdir -p "$fill"
         cp ../*+wildos[0-9]*_*.deb "$fill/"
@@ -1484,103 +1436,12 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
     fi
     cp "$cached"/*.deb "$WORK/repo/"
 )
-# KPipeWire, which encodes Capture's screen recordings, with the patch from
-# build/patches/kpipewire: a window or area with an odd width or height
-# recorded as an empty MP4 when H.264 was done in software (any PC with an
-# NVIDIA card).
-(
-    cd "$WORK"
-    version=$(apt-cache policy libkpipewirerecord6 | sed -n 's/^  Candidate: //p')
-    if [ -z "$version" ] || [ "$version" = "(none)" ]; then
-        apt-get update -qq
-        version=$(apt-cache policy libkpipewirerecord6 | sed -n 's/^  Candidate: //p')
-    fi
-    stamp=$(cat "$SRC"/build/patches/kpipewire/*.patch | sha256sum | cut -c1-12)
-    cached="$REBUILDS/kpipewire/$version$(wildos_suffix kpipewire)-$stamp"
-    if [ ! -d "$cached" ]; then
-        log "Building patched KPipeWire $version"
-        echo "deb-src http://deb.debian.org/debian $SUITE main" > /etc/apt/sources.list.d/wildos-src.list
-        apt-get update -qq
-        DEBIAN_FRONTEND=noninteractive apt-get build-dep -y -qq "kpipewire=$version" >/dev/null
-        rm -rf kpipewire-src && mkdir kpipewire-src && cd kpipewire-src
-        apt-get source -qq "kpipewire=$version" >/dev/null
-        cd kpipewire-*/
-        mkdir -p debian/patches
-        for patch in "$SRC"/build/patches/kpipewire/*.patch; do
-            cp "$patch" debian/patches/
-            basename "$patch" >> debian/patches/series
-        done
-        {
-            printf 'kpipewire (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix kpipewire)" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/kpipewire" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
-            cat debian/changelog
-        } > debian/changelog.new
-        mv debian/changelog.new debian/changelog
-        DEB_BUILD_OPTIONS="nocheck nodoc parallel=$BUILD_THREADS" dpkg-buildpackage -us -uc -b >/dev/null
-        fill="$cached.part.$BASHPID"
-        rm -rf "$fill" && mkdir -p "$fill"
-        cp ../*+wildos[0-9]*_*.deb "$fill/"
-        rm -f "$fill"/*dbgsym*
-        cd "$WORK" && rm -rf kpipewire-src
-        # Another build may have made the same one meanwhile; either copy is good.
-        mv -T "$fill" "$cached" 2>/dev/null || rm -rf "$fill"
-    fi
-    cp "$cached"/*.deb "$WORK/repo/"
-)
-# Qt's Wayland support with the patches from build/patches/qt6-wayland: slow
-# two-finger scrolling on a touchpad reached apps as wheel events with no
-# pixels, which Qt Quick flicks on from, so slow scrolling shook and jumped
-# back up near the end of a list, in every Qt app and the shell (#246). And
-# a new window with two monitors could keep the screen it first touched
-# instead of the one it opened on, so full screen went to the other monitor
-# (#408).
-(
-    cd "$WORK"
-    version=$(apt-cache policy libqt6waylandclient6 | sed -n 's/^  Candidate: //p')
-    if [ -z "$version" ] || [ "$version" = "(none)" ]; then
-        apt-get update -qq
-        version=$(apt-cache policy libqt6waylandclient6 | sed -n 's/^  Candidate: //p')
-    fi
-    stamp=$(cat "$SRC"/build/patches/qt6-wayland/*.patch | sha256sum | cut -c1-12)
-    cached="$REBUILDS/qt6-wayland/$version$(wildos_suffix qt6-wayland)-$stamp"
-    if [ ! -d "$cached" ]; then
-        log "Building patched Qt Wayland $version"
-        echo "deb-src http://deb.debian.org/debian $SUITE main" > /etc/apt/sources.list.d/wildos-src.list
-        apt-get update -qq
-        DEBIAN_FRONTEND=noninteractive apt-get build-dep -y -qq "qt6-wayland=$version" >/dev/null
-        rm -rf qt6-wayland-src && mkdir qt6-wayland-src && cd qt6-wayland-src
-        apt-get source -qq "qt6-wayland=$version" >/dev/null
-        cd qt6-wayland-*/
-        mkdir -p debian/patches
-        for patch in "$SRC"/build/patches/qt6-wayland/*.patch; do
-            cp "$patch" debian/patches/
-            basename "$patch" >> debian/patches/series
-        done
-        {
-            printf 'qt6-wayland (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix qt6-wayland)" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/qt6-wayland" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
-            cat debian/changelog
-        } > debian/changelog.new
-        mv debian/changelog.new debian/changelog
-        DEB_BUILD_OPTIONS="nocheck nodoc parallel=$BUILD_THREADS" dpkg-buildpackage -us -uc -b >/dev/null
-        fill="$cached.part.$BASHPID"
-        rm -rf "$fill" && mkdir -p "$fill"
-        cp ../*+wildos[0-9]*_*.deb "$fill/"
-        rm -f "$fill"/*dbgsym*
-        cd "$WORK" && rm -rf qt6-wayland-src
-        # Another build may have made the same one meanwhile; either copy is good.
-        mv -T "$fill" "$cached" 2>/dev/null || rm -rf "$fill"
-    fi
-    cp "$cached"/*.deb "$WORK/repo/"
-)
-# Qt's base libraries with the patches from build/patches/qt6-base: an
-# HTTP/2 redirect that failed left its stream active after the reply was
-# freed, and data still arriving crashed the app (#296, Mail in the
-# background fetching a sender's logo). And the print dialog of a KDE app
-# that hands it a preview widget is laid out as Wild OS's own, with a live
-# preview of the pages (#308).
+# Qt's base libraries (which include Wayland client support since Qt 6.11)
+# with the patches from build/patches/qt6-base: the print dialog of a KDE
+# app that hands it a preview widget is laid out as Wild OS's own with a
+# live preview of the pages (#308), and slow two-finger touchpad scrolling
+# is held back to whole pixels (#246). #296 (HTTP/2 failed redirect) and
+# #408 (screen after enter/leave) are already fixed upstream in Qt 6.11.2.
 (
     cd "$WORK"
     version=$(apt-cache policy libqt6core6t64 | sed -n 's/^  Candidate: //p')
@@ -1983,10 +1844,10 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
 # space can't be moved or resized, which crashed Disks on Apply.
 (
     cd "$WORK"
-    version=$(apt-cache policy libkpmcore12 | sed -n 's/^  Candidate: //p')
+    version=$(apt-cache policy libkpmcore13 | sed -n 's/^  Candidate: //p')
     if [ -z "$version" ] || [ "$version" = "(none)" ]; then
         apt-get update -qq
-        version=$(apt-cache policy libkpmcore12 | sed -n 's/^  Candidate: //p')
+        version=$(apt-cache policy libkpmcore13 | sed -n 's/^  Candidate: //p')
     fi
     stamp=$(cat "$SRC"/build/patches/kpmcore/*.patch | sha256sum | cut -c1-12)
     cached="$REBUILDS/kpmcore/$version$(wildos_suffix kpmcore)-$stamp"
@@ -2019,51 +1880,6 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
         cp ../*+wildos[0-9]*_*.deb "$fill/"
         rm -f "$fill"/*dbgsym*
         cd "$WORK" && rm -rf kpmcore-src
-        # Another build may have made the same one meanwhile; either copy is good.
-        mv -T "$fill" "$cached" 2>/dev/null || rm -rf "$fill"
-    fi
-    cp "$cached"/*.deb "$WORK/repo/"
-)
-# The library behind keyboard shortcuts with the patch from
-# build/patches/kglobalaccel: a malformed request can't crash the desktop.
-(
-    cd "$WORK"
-    version=$(apt-cache policy libkf6globalaccel6 | sed -n 's/^  Candidate: //p')
-    if [ -z "$version" ] || [ "$version" = "(none)" ]; then
-        apt-get update -qq
-        version=$(apt-cache policy libkf6globalaccel6 | sed -n 's/^  Candidate: //p')
-    fi
-    stamp=$(cat "$SRC"/build/patches/kglobalaccel/*.patch | sha256sum | cut -c1-12)
-    cached="$REBUILDS/kglobalaccel/$version$(wildos_suffix kglobalaccel)-$stamp"
-    if [ ! -d "$cached" ]; then
-        log "Building patched kglobalaccel $version"
-        echo "deb-src http://deb.debian.org/debian $SUITE main" > /etc/apt/sources.list.d/wildos-src.list
-        apt-get update -qq
-        DEBIAN_FRONTEND=noninteractive apt-get build-dep -y -qq "kf6-kglobalaccel=$version" >/dev/null
-        rm -rf kglobalaccel-src && mkdir kglobalaccel-src && cd kglobalaccel-src
-        apt-get source -qq "kf6-kglobalaccel=$version" >/dev/null
-        cd kf6-kglobalaccel-*/
-        mkdir -p debian/patches
-        for patch in "$SRC"/build/patches/kglobalaccel/*.patch; do
-            # dpkg-source leaves out a patch that no longer fits Debian's
-            # source without a word; this stops the build instead.
-            patch -p1 --dry-run --quiet < "$patch"
-            cp "$patch" debian/patches/
-            basename "$patch" >> debian/patches/series
-        done
-        {
-            printf 'kf6-kglobalaccel (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix kglobalaccel)" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/kglobalaccel" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
-            cat debian/changelog
-        } > debian/changelog.new
-        mv debian/changelog.new debian/changelog
-        DEB_BUILD_OPTIONS="nocheck nodoc parallel=$BUILD_THREADS" dpkg-buildpackage -us -uc -b >/dev/null
-        fill="$cached.part.$BASHPID"
-        rm -rf "$fill" && mkdir -p "$fill"
-        cp ../*+wildos[0-9]*_*.deb "$fill/"
-        rm -f "$fill"/*dbgsym*
-        cd "$WORK" && rm -rf kglobalaccel-src
         # Another build may have made the same one meanwhile; either copy is good.
         mv -T "$fill" "$cached" 2>/dev/null || rm -rf "$fill"
     fi
@@ -2157,50 +1973,6 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
     fi
     cp "$cached"/*.deb "$WORK/repo/"
 )
-# Plasma's platform theme for Qt apps with the patch from
-# build/patches/plasma-integration: a Qt or KDE app's Open and Save dialog
-# (Wild OS's, through the desktop portal) is attached to the app's window on
-# Wayland, with no taskbar button of its own. Republished +wildos1 like KIO.
-(
-    cd "$WORK"
-    version=$(apt-cache policy plasma-integration | sed -n 's/^  Candidate: //p')
-    if [ -z "$version" ] || [ "$version" = "(none)" ]; then
-        apt-get update -qq
-        version=$(apt-cache policy plasma-integration | sed -n 's/^  Candidate: //p')
-    fi
-    stamp=$(cat "$SRC"/build/patches/plasma-integration/*.patch | sha256sum | cut -c1-12)
-    cached="$REBUILDS/plasma-integration/$version$(wildos_suffix plasma-integration)-$stamp"
-    if [ ! -d "$cached" ]; then
-        log "Building patched plasma-integration $version"
-        echo "deb-src http://deb.debian.org/debian $SUITE main" > /etc/apt/sources.list.d/wildos-src.list
-        apt-get update -qq
-        DEBIAN_FRONTEND=noninteractive apt-get build-dep -y -qq "plasma-integration=$version" >/dev/null
-        rm -rf plasma-integration-src && mkdir plasma-integration-src && cd plasma-integration-src
-        apt-get source -qq "plasma-integration=$version" >/dev/null
-        cd plasma-integration-*/
-        mkdir -p debian/patches
-        for patch in "$SRC"/build/patches/plasma-integration/*.patch; do
-            cp "$patch" debian/patches/
-            basename "$patch" >> debian/patches/series
-        done
-        {
-            printf 'plasma-integration (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix plasma-integration)" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/plasma-integration" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
-            cat debian/changelog
-        } > debian/changelog.new
-        mv debian/changelog.new debian/changelog
-        DEB_BUILD_OPTIONS="nocheck nodoc parallel=$BUILD_THREADS" dpkg-buildpackage -us -uc -b >/dev/null
-        fill="$cached.part.$BASHPID"
-        rm -rf "$fill" && mkdir -p "$fill"
-        cp ../*+wildos[0-9]*_*.deb "$fill/"
-        rm -f "$fill"/*dbgsym*
-        cd "$WORK" && rm -rf plasma-integration-src
-        # Another build may have made the same one meanwhile; either copy is good.
-        mv -T "$fill" "$cached" 2>/dev/null || rm -rf "$fill"
-    fi
-    cp "$cached"/*.deb "$WORK/repo/"
-)
 # evolution-data-server with Camel's mail modules (IMAP, SMTP and the rest)
 # split into evolution-data-server-camel-providers, which needs only
 # libcamel, and its calendar and contacts services into
@@ -2213,10 +1985,10 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
 # each other's exact version.
 (
     cd "$WORK"
-    version=$(apt-cache policy libcamel-1.2-64t64 | sed -n 's/^  Candidate: //p')
+    version=$(apt-cache policy libcamel-1.2-68 | sed -n 's/^  Candidate: //p')
     if [ -z "$version" ] || [ "$version" = "(none)" ]; then
         apt-get update -qq
-        version=$(apt-cache policy libcamel-1.2-64t64 | sed -n 's/^  Candidate: //p')
+        version=$(apt-cache policy libcamel-1.2-68 | sed -n 's/^  Candidate: //p')
     fi
     stamp=$(sed -n '/^# evolution-data-server with Camel/,/^)$/p' "$SRC/build/build.sh" | sha256sum | cut -c1-12)
     cached="$REBUILDS/eds/$version$(wildos_suffix eds)-$stamp"
@@ -2284,7 +2056,7 @@ usr/share/applications/org.gnome.Evolution-alarm-notify.desktop
 usr/share/applications/org.gnome.evolution-data-server.OAuth2-handler.desktop
 usr/share/icons/hicolor/scalable/apps/org.gnome.Evolution-alarm-notify.svg
 LIST
-        sed -i 's/^         libcamel-1.2-64t64 (= ${binary:Version}),$/&\n         evolution-data-server-camel-providers (= ${binary:Version}),\n         evolution-data-server-core (= ${binary:Version}),/' debian/control
+        sed -i 's/^         libcamel-1.2-68 (= ${binary:Version}),$/&\n         evolution-data-server-camel-providers (= ${binary:Version}),\n         evolution-data-server-core (= ${binary:Version}),/' debian/control
         grep -q 'evolution-data-server-core (= ' debian/control \
             || { echo "ERROR: evolution-data-server's Depends changed shape; update the split" >&2; exit 1; }
         cat >> debian/control <<'STANZA'
@@ -2293,7 +2065,7 @@ Package: evolution-data-server-camel-providers
 Architecture: any
 Depends: ${shlibs:Depends},
          ${misc:Depends},
-         libcamel-1.2-64t64 (= ${binary:Version}),
+         libcamel-1.2-68 (= ${binary:Version}),
 Breaks: evolution-data-server (<< ${binary:Version})
 Replaces: evolution-data-server (<< ${binary:Version})
 Description: Camel mail providers (IMAP, SMTP, POP3 and local mail)
@@ -2306,7 +2078,7 @@ Architecture: any
 Depends: ${shlibs:Depends},
          ${misc:Depends},
          evolution-data-server-common (>= ${source:Version}),
-         libcamel-1.2-64t64 (= ${binary:Version}),
+         libcamel-1.2-68 (= ${binary:Version}),
 Breaks: evolution-data-server (<< ${binary:Version})
 Replaces: evolution-data-server (<< ${binary:Version})
 Description: Evolution Data Server's calendar and contacts services
@@ -2394,7 +2166,7 @@ rm -rf "$KS_APT"
 mkdir -p "$KS_APT/etc/apt/apt.conf.d" "$KS_APT/etc/apt/preferences.d" "$KS_APT/var/lib/apt/lists/partial" \
     "$KS_APT/var/cache/apt/archives/partial" "$KS_APT/var/lib/dpkg"
 : > "$KS_APT/var/lib/dpkg/status"
-echo "deb [signed-by=$SRC/build/keys/kicksecure.asc] https://deb.kicksecure.com $SUITE main contrib non-free" \
+echo "deb [signed-by=$SRC/build/keys/kicksecure.asc] https://deb.kicksecure.com $KICKSECURE_SUITE main contrib non-free" \
     > "$KS_APT/etc/apt/sources.list"
 cat > "$KS_APT/apt.conf" <<EOF
 Dir "$KS_APT/";
@@ -2589,6 +2361,27 @@ ks_repacks() {
     )
     repack_close
 
+    # Kicksecure's trixie packages reference apparmor-profiles-extra and vrms,
+    # both removed from Debian forky. Repack both without those removed
+    # Debian dependencies until Kicksecure publishes a forky suite.
+    REPACK_REVISION=1 repack_open apparmor-profiles-kicksecure
+    (
+        cd "$REPACK/pkg"
+        grep -q 'apparmor-profiles-extra' DEBIAN/control || repack_fail apparmor-profiles-kicksecure
+        sed -i 's/, apparmor-profiles-extra//g; s/apparmor-profiles-extra, //g' DEBIAN/control
+        ! grep -q 'apparmor-profiles-extra' DEBIAN/control || repack_fail apparmor-profiles-kicksecure
+    )
+    repack_close
+
+    REPACK_REVISION=1 repack_open systemcheck
+    (
+        cd "$REPACK/pkg"
+        grep -q '\bvrms\b' DEBIAN/control || repack_fail systemcheck
+        sed -i 's/, vrms\b//g; s/\bvrms, //g' DEBIAN/control
+        ! grep -q '\bvrms\b' DEBIAN/control || repack_fail systemcheck
+    )
+    repack_close
+
 }
 [ "$ks_online" = 0 ] || ks_repacks
 rm -rf "$KS_APT"
@@ -2659,9 +2452,9 @@ log "Bootstrapping root filesystem"
 # adduser goes in straight after the essential packages: security-misc
 # creates groups in its preinst, which runs before apt has configured
 # adduser unless something else pulled adduser in earlier.
-# wildos-base's apt pins go in before anything is chosen, so the image gets
-# the same kernel, firmware, Mesa and FreeRDP versions as an updated PC
-# rather than trixie's own.
+# wildos-base's apt pins go in before anything is chosen. Debian forky ships
+# Linux 7.3.9, Mesa 26.3.2, and FreeRDP 3.34 directly, so no backports pin
+# file is needed here.
 mmdebstrap \
     --mode=root \
     --variant=apt \
@@ -2671,8 +2464,6 @@ mmdebstrap \
     --skip=download/empty \
     --skip=essential/unlink \
     --setup-hook='mkdir -p "$1/var/cache/apt/archives" "$1/usr/share/keyrings" "$1/var/lib/security-misc" "$1/etc/dpkg/dpkg.cfg.d" "$1/etc/apt/preferences.d"' \
-    --setup-hook="copy-in $SRC/packages/wildos-base/files/apt/wildos-freerdp.pref /etc/apt/preferences.d/" \
-    --setup-hook="copy-in $SRC/packages/wildos-base/files/apt/wildos-newer.pref /etc/apt/preferences.d/" \
     --setup-hook="copy-in $SRC/build/90-wildos-slim /etc/dpkg/dpkg.cfg.d/" \
     --essential-hook='APT_CONFIG="$MMDEBSTRAP_APT_CONFIG" apt-get install --yes -qq adduser >/dev/null' \
     --setup-hook='touch "$1/var/lib/security-misc/skip_install_check"' \
@@ -2682,10 +2473,8 @@ mmdebstrap \
     --customize-hook="bash $SRC/build/run-hooks.sh \"\$1\" $SRC/build/hooks" \
     "$SUITE" "$ROOTFS" \
     "deb http://deb.debian.org/debian $SUITE $DEBIAN_COMPONENTS" \
-    "deb http://deb.debian.org/debian $SUITE-updates $DEBIAN_COMPONENTS" \
-    "deb http://deb.debian.org/debian $SUITE-backports $DEBIAN_COMPONENTS" \
     "deb http://security.debian.org/debian-security $SUITE-security $DEBIAN_COMPONENTS" \
-    "deb [signed-by=$KICKSECURE_KEY] https://deb.kicksecure.com $SUITE main contrib non-free" \
+    "deb [signed-by=$KICKSECURE_KEY] https://deb.kicksecure.com $KICKSECURE_SUITE main contrib non-free" \
     "deb [signed-by=$BRAVE_KEY arch=amd64] https://brave-browser-apt-release.s3.brave.com/ stable main" \
     "deb [signed-by=$MULLVAD_KEY arch=amd64] https://repository.mullvad.net/deb/stable stable main" \
     "deb [trusted=yes] copy://$WORK/repo ./"

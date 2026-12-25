@@ -37,9 +37,9 @@ ROOT = os.path.dirname(os.path.dirname(PKG))
 PATCHES = sorted(glob.glob(os.path.join(ROOT, 'build', 'patches', 'calamares', '*.patch')))
 ENGLISH = os.path.join(PKG, 'strings', 'en.ts')
 
-VERSION = '3.3.14'
-SOURCE = f'https://deb.debian.org/debian/pool/main/c/calamares/calamares_{VERSION}.orig.tar.gz'
-SOURCE_SHA256 = 'fa158d679bb9384beaf4a2f821be6da63500b13631ad14acec9bb446565dad4a'
+VERSION = '3.4.3'
+SOURCE = f'https://deb.debian.org/debian/pool/main/c/calamares/calamares_{VERSION}.orig.tar.xz'
+SOURCE_SHA256 = 'b62832265be9e1b80ab4a0851f28cae28ef6808ae6c4969c5ac0369f748f0c29'
 
 # Calamares' own strings, unchanged, that Wild OS's installer can show: a
 # failed install, a computer it refuses, and disks it cannot use. An entry
@@ -201,7 +201,7 @@ def source():
     tree = os.path.join(cache, f'calamares-{VERSION}')
     if not os.path.isdir(os.path.join(tree, 'lang')):
         os.makedirs(cache, exist_ok=True)
-        archive = os.path.join(cache, f'calamares-{VERSION}.tar.gz')
+        archive = os.path.join(cache, f'calamares-{VERSION}.tar.xz')
         urllib.request.urlretrieve(SOURCE, archive)
         with open(archive, 'rb') as f:
             if hashlib.sha256(f.read()).hexdigest() != SOURCE_SHA256:

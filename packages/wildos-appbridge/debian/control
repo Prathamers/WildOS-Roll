@@ -39,9 +39,6 @@ Depends:
 Recommends:
  osslsigncode,
  ca-certificates,
-# AppImages mount themselves with FUSE 2. Without it they are told to
-# unpack themselves each time instead, which is slower.
- libfuse2t64,
 Description: Wild OS App Bridge for Windows programs
  Opens Windows programs and installers. Recognises common ones and points
  to their Wild OS versions in the Store, explains the few that can't run,

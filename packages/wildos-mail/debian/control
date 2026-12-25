@@ -33,7 +33,7 @@ Depends:
  ${misc:Depends},
  evolution-data-server-camel-providers,
  evolution-data-server-core,
- evolution-ews-core (>= 3.56.1-1+wildos2),
+ evolution-ews-core (>= 3.62.2-1+wildos2),
  pst-utils,
  bubblewrap,
  gpg,

@@ -13,9 +13,8 @@ Build-Depends:
  python3,
  python3-gi,
  gir1.2-glib-2.0,
- mono-mcs,
- libmono-system-serviceprocess4.0-cil,
- mono-utils,
+ mono-devel,
+ mono-libraries,
 Standards-Version: 4.7.0
 Rules-Requires-Root: no
 

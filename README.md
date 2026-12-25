@@ -10,7 +10,7 @@
 
 [![Release](https://img.shields.io/github/v/release/wildorigins/wildos?include_prereleases&label=release&style=flat-square)](https://github.com/wildorigins/wildos/releases)
 [![Licence](https://img.shields.io/badge/licence-GPL--3.0--or--later-3a56c4?style=flat-square)](LICENSE)
-[![Debian 13](https://img.shields.io/badge/base-Debian%2013-a80030?style=flat-square)](https://www.debian.org)
+[![Debian 14 (forky)](https://img.shields.io/badge/base-Debian%2014%20(testing)-a80030?style=flat-square)](https://www.debian.org)
 [![KDE Plasma](https://img.shields.io/badge/engine-KDE%20Plasma%206-5a72c8?style=flat-square)](https://kde.org/plasma-desktop/)
 
 <a href="https://www.youtube.com/watch?v=rSHQM93AHvI">
@@ -122,7 +122,7 @@ Checked in November 2026. If something here is out of date, [open an issue](http
 
 | | Wild OS | Zorin OS 18 | CachyOS | Winux |
 | --- | --- | --- | --- | --- |
-| **Built on** | Debian 13 | Ubuntu 24.04 | Arch, rolling | Ubuntu 24.04 |
+| **Built on** | Debian 14 (testing / forky) | Ubuntu 24.04 | Arch, rolling | Ubuntu 24.04 |
 | **Windows programs** | Real Windows 11 in a hidden virtual machine, set up for you | Wine | WinBoat, offered in the Welcome app | WinBoat, preinstalled |
 | **Price** | Free | Free, or Pro at $47.99 | Free | Free, or PowerTools at $19.99 |
 | **Made for** | People leaving Windows | People leaving Windows or macOS | Performance and gaming | People who want the Windows look |
@@ -133,7 +133,7 @@ Wild OS has three parts.
 
 | Part | What it does |
 | --- | --- |
-| **Hardened base** | Debian 13 with Kicksecure's security packages: kernel and sysctl hardening, AppArmor, USB device control and RAM wiped on shutdown. Full-disk encryption is on by default at install, and updates are signed. |
+| **Hardened base** | Debian 14 (testing / forky) with Kicksecure's security packages (from Kicksecure's trixie suite until Kicksecure publishes forky): kernel and sysctl hardening, AppArmor, USB device control and RAM wiped on shutdown. Full-disk encryption is on by default at install, and updates are signed. |
 | **The Wild desktop** | KDE Plasma 6 underneath, with the screens you use redesigned: Start, the taskbar, Settings, Files, the Store, edge widgets, the installer, first start and the system dialogs. |
 | **Windows mode** | A copy of Windows 11 Pro running out of sight, with each Windows program shown as its own window on your desktop. |
 
@@ -147,7 +147,7 @@ One person makes Wild OS, with AI assistance. Claude Code, Anthropic's AI coding
 
 Most of what runs on a Wild OS PC is other people's work. Wild OS installs it from their repositories, or rebuilds the Debian package with a small patch kept in [build/patches](build/patches).
 
-- **[Debian 13](https://www.debian.org)**: the base system and most packages, with a newer Linux kernel and Mesa from Debian's backports.
+- **[Debian 14 (testing / forky)](https://www.debian.org)**: the base system, Linux kernel, Mesa, FreeRDP, Rust, and most packages.
 - **[Kicksecure](https://www.kicksecure.com)**: the security hardening packages. One of them, security-misc, is rebuilt with a fix to its emergency shutdown helper.
 - **[KDE Plasma 6](https://kde.org/plasma-desktop/)**: KWin, the desktop shell and KDE's frameworks, under Wild OS's own Start, taskbar, Settings and Files.
 - **[LibreOffice](https://www.libreoffice.org)**: the engine under Write, Tables and Slides, patched for their look.

@@ -1,9 +1,9 @@
 #!/bin/bash
-# Follows real apt and dpkg runs through wildos-installs in a plain Debian 13
-# container (no PackageKit, no systemd), with the system bus started by
+# Follows real apt and dpkg runs through wildos-installs in a plain Debian 14
+# (forky) container (no PackageKit, no systemd), with the system bus started by
 # hand and the service started by bus activation, as on a PC.
 #
-#   docker run --rm -v "$PWD/out/debs":/debs:ro debian:trixie \
+#   docker run --rm -v "$PWD/out/debs":/debs:ro debian:forky \
 #       bash /debs/../../packages/wildos-installs/tests/apt-run.sh
 # or with the script mounted anywhere: bash apt-run.sh /path/to/debs
 set -u

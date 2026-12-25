@@ -11,34 +11,34 @@ Forwarded: not-needed
 
 --- a/kcalc.cpp
 +++ b/kcalc.cpp
-@@ -109,6 +109,7 @@ KCalculator::KCalculator(QWidget *parent)
+@@ -114,6 +114,7 @@
      }
  
      calc_display->changeSettings();
 +    input_display->changeSettings();
      calc_history->changeSettings();
-     update_history_window_ = true;
-     setPrecision();
-@@ -2324,6 +2325,7 @@ void KCalculator::updateSettings()
+     numeralSystemView->changeSettings();
+     m_updateHistoryWindow = true;
+@@ -2344,6 +2345,7 @@
      }
  
      calc_display->changeSettings();
 +    input_display->changeSettings();
      calc_history->changeSettings();
+     numeralSystemView->changeSettings();
      updateGeometry();
- }
-@@ -2511,6 +2513,7 @@ int KCalculator::load_Constants_(const QString &filePath)
- void KCalculator::setColors()
- {
+@@ -2534,6 +2536,7 @@
+     KColorScheme schemeFonts(QPalette::Active, KColorScheme::Button);
+ 
      calc_display->changeSettings();
 +    input_display->changeSettings();
      calc_history->changeSettings();
  
-     const QColor numFontColor(KCalcSettings::numberFontsColor());
+     const QColor numFontColor(KCalcSettings::followSystemTheme() ? schemeFonts.foreground().color() : KCalcSettings::numberFontsColor());
 --- a/kcalc_display.cpp
 +++ b/kcalc_display.cpp
-@@ -93,6 +93,16 @@ void KCalcDisplay::changeSettings()
-         setPalette(basePalette_);
+@@ -91,6 +91,16 @@
+         setPalette(m_basePalette);
          updateDisplay();
      }
 +
@@ -46,15 +46,15 @@ Forwarded: not-needed
 +    // takes over sizeHint(), so a bigger display font was cut off instead of
 +    // the display growing. Keep the designed height as the floor and grow
 +    // with the font straight away.
-+    if (designMinimumHeight_ < 0) {
-+        designMinimumHeight_ = minimumHeight();
++    if (m_designMinimumHeight < 0) {
++        m_designMinimumHeight = minimumHeight();
 +    }
-+    setMinimumHeight(qMax(designMinimumHeight_, sizeHint().height()));
++    setMinimumHeight(qMax(m_designMinimumHeight, sizeHint().height()));
 +    updateGeometry();
  }
  
  void KCalcDisplay::updateFromCore(const CalcEngine &core)
-@@ -598,6 +608,17 @@ void KCalcDisplay::paintEvent(QPaintEvent *)
+@@ -488,6 +498,17 @@
      cr.adjust(margin * 2, 0, -margin * 2, 0); // provide a margin
  
      const int align = QStyle::visualAlignment(layoutDirection(), Qt::AlignRight | Qt::AlignVCenter);
@@ -62,26 +62,26 @@ Forwarded: not-needed
 +    // rather than losing its first digits off the left edge.
 +    QFont textFont(font());
 +    for (int tries = 0; tries < 4 && textFont.pointSizeF() > 7.0; ++tries) {
-+        const int textWidth = QFontMetrics(textFont).horizontalAdvance(text_);
++        const int textWidth = QFontMetrics(textFont).horizontalAdvance(m_text);
 +        if (textWidth <= cr.width()) {
 +            break;
 +        }
 +        textFont.setPointSizeF(qMax(7.0, textFont.pointSizeF() * cr.width() / textWidth));
 +    }
 +    painter.setFont(textFont);
-     painter.drawText(cr, align | Qt::TextSingleLine, text_);
+     painter.drawText(cr, align | Qt::TextSingleLine, m_text);
  
      // draw the status texts using half of the normal
 --- a/kcalc_display.h
 +++ b/kcalc_display.h
-@@ -129,6 +129,7 @@ private:
+@@ -113,6 +113,7 @@
  
-     QFont baseFont_;
-     QPalette basePalette_;
-+    int designMinimumHeight_ = -1;
+     QFont m_baseFont;
+     QPalette m_basePalette;
++    int m_designMinimumHeight = -1;
  
-     // only used for input of new numbers
-     QString str_status_[NUM_STATUS_TEXT];
+     QString m_lastDecimalAmount;
+ 
 --- a/kcalc_input_display.cpp
 +++ b/kcalc_input_display.cpp
 @@ -4,6 +4,7 @@
@@ -90,12 +90,13 @@ Forwarded: not-needed
  #include "kcalc_input_display.h"
 +#include "kcalc_settings.h"
  
- #include <QKeyEvent>
- #include <QLineEdit>
-@@ -26,6 +27,26 @@ KCalcInputDisplay::KCalcInputDisplay(QWidget *parent)
+ //------------------------------------------------------------------------------
+ // Name: KCalcInputDisplay
+@@ -23,6 +24,26 @@
+ // Desc:
  //------------------------------------------------------------------------------
  KCalcInputDisplay::~KCalcInputDisplay() = default;
- 
++
 +//------------------------------------------------------------------------------
 +// Name: changeSettings
 +// Desc: The expression line follows the display font from the settings, a
@@ -115,13 +116,12 @@ Forwarded: not-needed
 +    setFont(expressionFont);
 +    updateGeometry();
 +}
-+
+ 
  //------------------------------------------------------------------------------
  // Name: reset
- // Desc:
 --- a/kcalc_input_display.h
 +++ b/kcalc_input_display.h
-@@ -20,6 +20,7 @@ public:
+@@ -20,6 +20,7 @@
      void insertToken(const QString &token);
      void insertTokenNumeric(const QString &token);
      void insertTokenFunction(const QString &token);

@@ -1,67 +1,20 @@
-Description: Shapes drawn by the curve renderer no longer go missing
- A Shape with the curve renderer that synced twice before the scene graph
- picked up the first result kept the first result and dropped the second:
- the outdated run was still there, so the new path was set aside for a
- later sync that never came. A Shape built by an asynchronous Loader syncs
- while it is still being completed (its window doesn't take its paint node
- until then), so the icons on a page built in the background sometimes
- stayed blank for the life of the app. The outdated run is now thrown away
- and its work done again with the new changes, as upstream does from Qt
- 6.9.3, keeping the outdated run's dirty flags so nothing it was asked for
- is lost.
- .
- Two further upstream fixes in the same place: a stroke-only path that
- changes gets its colour again (QTBUG-144907), and a colour change reaches
- every node of the path, not only the ones made in that round
- (QTBUG-148598).
-Origin: upstream, https://code.qt.io/cgit/qt/qtdeclarative.git/commit/?id=b09b103736 https://code.qt.io/cgit/qt/qtdeclarative.git/commit/?id=dc10dc19f3 https://code.qt.io/cgit/qt/qtdeclarative.git/commit/?id=66aabeb8c6
-Bug: https://bugreports.qt.io/browse/QTBUG-133267
+Description: Keep outdated curve-renderer dirty flags when restarting sync
+ Qt 6.11.2 includes the async runner restart and QTBUG-144907 / QTBUG-148598
+ fixes, but still deletes an outdated synchronous runner without carrying
+ its dirty flags into the replacement round.
 Bug: https://github.com/wildorigins/wildos/issues/316
-Author: Wild OS Developers <dev@wildos.io>
-Forwarded: not-needed
-Last-Update: 2026-12-19
+Forwarded: no
 
 --- a/src/quickshapes/qquickshapecurverenderer.cpp
 +++ b/src/quickshapes/qquickshapecurverenderer.cpp
-@@ -322,10 +322,20 @@
-         }
- 
-         if (pathData.currentRunner) {
--            // Already performing async computing. New dirty flags will be handled in the next sync
--            // after the current computation is done and the item is updated
--            asyncThreadsRunning = true;
--            continue;
-+            // We are in a new sync round before updateNode() has been called to commit the results
-+            // of the previous sync and processing round
-+            if (pathData.currentRunner->isAsync) {
-+                // Already performing async processing. A new run of the runner will be started in
-+                // updateNode() to take care of the new dirty flags
-+                asyncThreadsRunning = true;
-+                continue;
-+            } else {
+@@ -397,7 +397,9 @@
+                 asyncThreadsRunning = true;
+                 continue;
+             } else {
+-                // Throw away outdated results and start a new processing
 +                // Throw away outdated results and start a new processing. What the outdated
 +                // round was asked to do is still owed to the scene graph, so keep its dirty flags.
 +                pathData.m_dirty |= pathData.currentRunner->pathData.m_dirty;
-+                delete pathData.currentRunner;
-+                pathData.currentRunner = nullptr;
-+            }
-         }
- 
-         pathData.currentRunner = new QQuickShapeCurveRunnable;
-@@ -458,7 +468,7 @@
-                 pathData.strokeNodes = newData.strokeNodes;
+                 delete pathData.currentRunner;
+                 pathData.currentRunner = nullptr;
              }
-             if (newData.m_dirty & UniformsDirty)
--                updateUniforms(newData);
-+                updateUniforms(pathData);
- 
-             // Ownership of new nodes have been transferred to root node
-             newData.fillNodes.clear();
-@@ -532,6 +542,7 @@
-                 pathData->strokeNodes = addTriangulatingStrokerNodes(strokePath, pen);
-             else
-                 pathData->strokeNodes = addCurveStrokeNodes(strokePath, pen);
-+            dirtyFlags |= UniformsDirty;
-         }
-     }
- }

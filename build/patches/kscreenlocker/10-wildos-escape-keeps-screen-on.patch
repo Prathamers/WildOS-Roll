@@ -8,7 +8,7 @@ Forwarded: no
 
 --- a/greeter/greeterapp.cpp
 +++ b/greeter/greeterapp.cpp
-@@ -23,7 +23,6 @@
+@@ -26,7 +26,6 @@
  #include <KCrash>
  #include <KLocalizedContext>
  #include <KLocalizedQmlContext>
@@ -16,15 +16,15 @@ Forwarded: no
  #include <KWindowSystem>
  #include <PlasmaQuick/QuickViewSharedEngine>
  
-@@ -35,7 +34,6 @@
- #include <QAbstractNativeEventFilter>
+@@ -42,7 +41,6 @@
  #include <QClipboard>
  #include <QDBusConnection>
+ #include <QFile>
 -#include <QKeyEvent>
  #include <QMimeData>
  #include <QSocketNotifier>
  #include <QThread>
-@@ -611,28 +609,6 @@
+@@ -575,28 +573,6 @@
          return false;
      }
  

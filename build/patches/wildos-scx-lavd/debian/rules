@@ -1,7 +1,6 @@
 #!/usr/bin/make -f
 
-# cargo and rustc come from PATH: scx needs a newer Rust than Debian stable
-# has, so build/build.sh unpacks the backports one beside the source.
+# cargo and rustc come from PATH (Debian forky ships Rust 1.99+).
 export CARGO_HOME = $(CURDIR)/debian/cargo-home
 export CARGO_TARGET_DIR = $(CURDIR)/debian/cargo-target
 JOBS = $(patsubst parallel=%,%,$(filter parallel=%,$(DEB_BUILD_OPTIONS)))

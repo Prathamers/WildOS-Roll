@@ -76,10 +76,8 @@ Depends:
  fonts-noto-core,
  fonts-noto-color-emoji,
  usbguard-notifier,
-# AppImages mount themselves with FUSE 2, which Debian no longer installs
-# for anything else since the image left out Recommends (plasma-vault
-# brought it in before). fuse3 already gives them fusermount.
- libfuse2t64,
+# AppImages on forky use FUSE 3 (fuse3 / libfuse3-4); libfuse2t64 was removed
+# from Debian forky.
  python3,
 # Bluetooth battery levels handed to BlueZ (files/bluetooth/bt-battery).
  python3-dbus,
@@ -129,7 +127,7 @@ Recommends:
 # The on-screen keyboard and the screen reader, for Settings > Accessibility.
 # Settings recommended them before, but the image left them out (fixed in
 # build.sh); new here, so the next update brings them to those PCs.
- maliit-keyboard,
+ plasma-keyboard,
  orca,
  speech-dispatcher-espeak-ng,
  wildos-mail,

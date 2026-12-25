@@ -23,7 +23,7 @@ Depends:
  ${shlibs:Depends},
  ${misc:Depends},
  wildos-ui (>= 0.1.44),
- plasma-workspace (>= 4:6.3),
+ plasma-workspace (>= 4:6.7),
  kio6,
  qml6-module-qtcore,
  qml6-module-qtquick,

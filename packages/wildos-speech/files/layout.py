@@ -8,7 +8,7 @@ LIB = os.path.dirname(os.path.abspath(__file__))
 
 # Microsoft's own build of ONNX Runtime: Debian's runs Kokoro about four
 # times slower. Only the Python binding is kept, which carries the whole
-# runtime; it is built for Python 3.13, trixie's Python.
+# runtime; it is built for Python 3.14, forky's Python.
 ORT_VERSION = '1.32.0'
 ORT_DIR = os.path.join(DATA, 'onnxruntime-' + ORT_VERSION)
 MODEL = os.path.join(DATA, 'kokoro-v1.0.int8.onnx')
@@ -17,10 +17,10 @@ VOCAB = os.path.join(LIB, 'vocab.json')
 
 DOWNLOADS = [
     {
-        'name': 'onnxruntime-1.32.0-cp313-cp313-manylinux_2_28_x86_64.whl',
-        'url': 'https://files.pythonhosted.org/packages/92/74/1f7c51522822e93aa91f633ebcd75688e2deebeca5901b2e6da8a8c5ad7c/onnxruntime-1.32.0-cp313-cp313-manylinux_2_28_x86_64.whl',
-        'sha256': '02ea12a28c069ea8510093d95a7f6ff8126bfd9fc5c0d3381c03b80fb2b424ba',
-        'size': 27780404,
+        'name': 'onnxruntime-1.32.0-cp314-cp314-manylinux_2_28_x86_64.whl',
+        'url': 'https://files.pythonhosted.org/packages/94/b5/cd55e7f1dfcf2e5fbf3a6915a8c6b4cf81df091e81de2db40e58357ffba4/onnxruntime-1.32.0-cp314-cp314-manylinux_2_28_x86_64.whl',
+        'sha256': '48b878f9551d465aa79ee94ecaf49a1f6b5d27f2975efa775ded374db14d0af1',
+        'size': 27780528,
         'unpack': ORT_DIR,
     },
     {

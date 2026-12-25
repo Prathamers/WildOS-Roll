@@ -23,7 +23,7 @@ Depends:
  wildos-base (>= 0.1.50),
  ntfs-3g,
  util-linux,
- policykit-1 | polkitd,
+ polkitd,
  wildos-scx-lavd [amd64],
 Description: Wild OS Proton: Windows games in Steam, set up the way they run on Windows
  A Steam compatibility tool built on GE-Proton, downloaded at a pinned and

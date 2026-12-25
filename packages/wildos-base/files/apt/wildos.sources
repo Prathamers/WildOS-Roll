@@ -1,6 +1,10 @@
 # Wild OS's own packages and the Debian packages it rebuilds with its
 # changes. Built and signed by CI from the wildos repository. Testers
 # switch Suites to beta.
+# Disabled on WildOS-Roll (Debian forky) so upstream trixie packages pinned
+# at 1001 in wildos.pref do not overwrite or downgrade forky packages.
+# Re-enable once a forky repository URI is configured.
+Enabled: no
 Types: deb
 URIs: https://deb.wildos.io
 Suites: stable

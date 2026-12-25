@@ -11,7 +11,7 @@ Architecture: all
 Depends:
  ${misc:Depends},
 # With the patch that lists each word once and types a clicked one.
- fcitx5-varnam (>= 0.0.2-1+wildos1),
+ fcitx5-varnam (>= 0.0.2-2+wildos1),
  python3,
 # Debian's Hindi scheme is the same file and needs Varnam's exact spelling.
 Conflicts: varnam-schemes-hi
