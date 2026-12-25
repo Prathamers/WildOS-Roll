@@ -24,7 +24,12 @@
 # own and so never waits behind a development build.
 set -euo pipefail
 cd "$(dirname "$0")"
-. tools/game-lib.sh
+if [ -f tools/game-lib.sh ]; then
+    . tools/game-lib.sh
+else
+    # Upstream omits tools/game-lib.sh; skip automatic CPU throttling while gaming.
+    game_running() { return 1; }
+fi
 
 # A worktree made from Windows records its git directory as a Windows path
 # (gitdir: C:/...), which git under WSL cannot follow. Without git the patch
